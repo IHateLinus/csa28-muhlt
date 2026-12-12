@@ -28,7 +28,7 @@ Questions put to him on 12 Dec, still open.
 8. Path B outside-in starts from the L1 muon directly, or from an L2 standalone muon built from muon-system hits.
 
 ## Decisions
-- 12 Dec 13:3x PT (time of his message not read, reply read the clock at the line above in the session), "we set up 2 paths. one using what is in the release, anothe one is the one I described. No new track reco. just usage of general tracks."
+- 12 Dec, his message answered at 13:37 PT, "we set up 2 paths. one using what is in the release, anothe one is the one I described. No new track reco. just usage of general tracks."
   Answers. Path A is the Phase-2 HLT muon reconstruction as in the release. Path B is his path. It builds no new tracks and only uses the HLT general tracks, for both inside-out and outside-in.
 - 12 Dec 13:25 PT, "lets resolve priorities btw the threads as needed" (thread resource sharing).
 
