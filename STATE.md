@@ -52,6 +52,9 @@ Questions put to him on 12 Dec, still open.
   - L1 option c (both kinds), aimed at displaced muons. Tested separately once a displaced sample exists and/or we see what it adds. Candidate sample RelValDisplacedSUSY_14TeV pre5 PU200 D128, muon content not checked.
   - ΔR plots with truth matching, wider window. Plot 1 case a at the origin. Plot 2 case b at the outer tracker surface. Plot 2 proposed 15:43 with two curves, L1 standalone muon and L2 muon against the truth-matched general track, both at the outer tracker surface. No objection from him at 15:46.
 
+- 12 Dec, answered 15:55 PT, "go for the pre5 and the analyzer". Read pre5 RelValTTbar_14TeV PU200 D128 GEN-SIM-DIGI-RAW over xrootd, use its stored HLT products as Path A (no HLT rerun), write an analyzer for the ntuple and ΔR plots. Local pre4 TTbar only for debugging.
+
 ## Where files are
+- muhlt release area: /ceph/users/yagil/muhlt/CMSSW_20_1_0_pre5
 - Record repo: ~/csa28/exchange/muhlt (IHateLinus/csa28-muhlt)
 - Work area: ~/csa28/muhlt
