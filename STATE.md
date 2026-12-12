@@ -44,6 +44,14 @@ Questions put to him on 12 Dec, still open.
   6. Inside-out uses segment matching to start.
   3. Still open, options sent 13:47.
 
+- 12 Dec, answered 15:44 PT, "agree w 1 & 2. I want both to be chep and fast and no global fits. at trigger, if pT is high enough (e.g. 200 GeV, accept anyhow) samples. ok w proposals. L1 options. c I want c for displaced muons option. Sample to test on? agree w doing L1 tracker muons 1st. and test the other option separately, once we have displaced muon sample and/or see what/if it adds. Delta R distributions with truth matching. maybe start w wider window and show two plots. - for case a, at the origin - for case b, at the outer trackr surface"
+  - Ntuple stores both L1 muon kinds and the L1 seed bits. Path B runs first from L1 tracker muons (l1tTkMuonsGmt).
+  - Path B inside-out and outside-in are both cheap and fast. No global fits.
+  - High-pT accept, e.g. 200 GeV, accepted anyhow. Which object's pT and what "anyhow" skips is asked 15:44.
+  - Samples: ZMM, SingleMuPt10, SingleMuPt100, BsToMuMu, MinBias (pre5, PU200, D128). TTbar first.
+  - L1 option c (both kinds), aimed at displaced muons. Tested separately once a displaced sample exists and/or we see what it adds. Candidate sample RelValDisplacedSUSY_14TeV pre5 PU200 D128, muon content not checked.
+  - ΔR plots with truth matching, wider window. Plot 1 case a at the origin. Plot 2 case b at the outer tracker surface. Exact objects of plot 2 asked 15:44.
+
 ## Where files are
 - Record repo: ~/csa28/exchange/muhlt (IHateLinus/csa28-muhlt)
 - Work area: ~/csa28/muhlt
