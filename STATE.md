@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 12 Dec 2026 13:31 PT (session on cgpu-1)
+Last updated: 12 Dec 2026 (second entry) (session on cgpu-1)
 
 ## What muhlt is about
 An alternative path for muon reconstruction at HLT, in A. Yagil's words (12 Dec 2026, about 13:29 PT):
@@ -19,9 +19,17 @@ So, per L1 muon in L1-muon-accepted events, two candidate kinds are built and bo
 - Local samples: /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre4/ RelValTTbar_14TeV and RelValQCD_Pt15To7000_Flat_14, GEN-SIM-DIGI-RAW, PU200, D128. No dedicated muon sample (single muon, DY to mumu) found locally.
 
 ## Open (needs his word)
-See the design questions in the session reply of 12 Dec 13:31 PT. Repeated here once he answers.
+Questions put to him on 12 Dec, still open.
+1. Conditions. Phase-2 with CMSSW_20_1_0_pre5, D128 and PU200, or Run 3?
+2. Samples. DY to mumu or a single-muon gun with PU200 for efficiency, and QCD for fakes. Fetching one needs his go.
+3. L1 objects. Standalone GMT muons, L1 tracker muons, or both. Which seeds count as an L1 muon accept, and with what quality.
+4. Cone. ΔR between what, and its size. Proposal is to measure ΔR(L1, gen-matched track) against pT and η first.
+6. Inside-out muon hits. Segment matching (like a tracker muon) or a refit with the muon rechits.
+8. Path B outside-in starts from the L1 muon directly, or from an L2 standalone muon built from muon-system hits.
 
 ## Decisions
+- 12 Dec 13:3x PT (time of his message not read, reply read the clock at the line above in the session), "we set up 2 paths. one using what is in the release, anothe one is the one I described. No new track reco. just usage of general tracks."
+  Answers. Path A is the Phase-2 HLT muon reconstruction as in the release. Path B is his path. It builds no new tracks and only uses the HLT general tracks, for both inside-out and outside-in.
 - 12 Dec 13:25 PT, "lets resolve priorities btw the threads as needed" (thread resource sharing).
 
 ## Where files are
