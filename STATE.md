@@ -32,6 +32,9 @@ Questions put to him on 12 Dec, still open.
   Answers. Path A is the Phase-2 HLT muon reconstruction as in the release. Path B is his path. It builds no new tracks and only uses the HLT general tracks, for both inside-out and outside-in.
 - 12 Dec 13:25 PT, "lets resolve priorities btw the threads as needed" (thread resource sharing).
 
+- 12 Dec, answered 13:39 PT, "the in-out starts from L1 muon (at origin) and the out-in from teh L2 standalone. Does this makes sense? any suggestions/corrections??"
+  Path B inside-out starts from the L1 muon direction at the origin. Path B outside-in starts from the L2 standalone muon. Answers question 8 and the "between what" part of question 4. Suggestions were sent back for his review the same reply.
+
 ## Where files are
 - Record repo: ~/csa28/exchange/muhlt (IHateLinus/csa28-muhlt)
 - Work area: ~/csa28/muhlt
