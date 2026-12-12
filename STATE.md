@@ -15,6 +15,8 @@ So, per L1 muon in L1-muon-accepted events, two candidate kinds are built and bo
 - Duplicates between IO and OI are studied later.
 
 ## Found so far (not decided, for his choices)
+- Release HLT muon reco (Phase-2 menu HLT_75e33 in CMSSW_20_1_0_pre5) is seeded only by L1 tracker muons, l1tTkMuonsGmt. Both its L2 seeds (hltL2MuonSeedsFromL1TkMuon) and its inside-out iterations (Phase2L3FromL1TkMuon) use them. Muon paths start from L1 filters hltSingleTkMuon22L1TkMuonFilter, hltDoubleTkMuon157L1TkMuonFilter, triple muon filters.
+- DAS, PU200 D128 GEN-SIM-DIGI-RAW in both pre4 and pre5: ZMM_14, SingleMuPt1/10/100/1000, WToMuNu, TTbarToDilepton, TTbar, Upsilon1SToMuMu, BsToMuMu, B0ToKstarMuMu, MinBias, NuGun, QCD. Grid proxy is valid.
 - Release area: /ceph/users/yagil/CMSSW_20_1_0_pre5 (Phase-2).
 - Local samples: /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre4/ RelValTTbar_14TeV and RelValQCD_Pt15To7000_Flat_14, GEN-SIM-DIGI-RAW, PU200, D128. No dedicated muon sample (single muon, DY to mumu) found locally.
 
@@ -34,6 +36,13 @@ Questions put to him on 12 Dec, still open.
 
 - 12 Dec, answered 13:39 PT, "the in-out starts from L1 muon (at origin) and the out-in from teh L2 standalone. Does this makes sense? any suggestions/corrections??"
   Path B inside-out starts from the L1 muon direction at the origin. Path B outside-in starts from the L2 standalone muon. Answers question 8 and the "between what" part of question 4. Suggestions were sent back for his review the same reply.
+
+- 12 Dec, answered 13:47 PT, "1. all of these. yes. 2. not sure need to look. launch an agent?, can stat w ttbar 3. options we have and thoughts? 4. I'd like to see the distributions of these DeltaR btw the two, but to start w 0.1? 5. matching to start with"
+  1. Phase-2, CMSSW_20_1_0_pre5, D128, PU200. He also accepted suggestions 1 to 6 of the 13:39 reply (loose cone as preselection, match at muon system, L2 matched on common surface with release matcher, build from release tracker-muon and global-muon code, measure general-track efficiency ceiling first, duplicates by shared track, timing in the comparison).
+  2. Start with TTbar. Muon samples were looked up in DAS (13:46). Choice of muon sample still open.
+  4. Start with cone 0.1, and show him the ΔR distributions.
+  6. Inside-out uses segment matching to start.
+  3. Still open, options sent 13:47.
 
 ## Where files are
 - Record repo: ~/csa28/exchange/muhlt (IHateLinus/csa28-muhlt)
