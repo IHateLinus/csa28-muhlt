@@ -1,8 +1,13 @@
-// muhlt probe ntuple (12 Dec 2026).
+// muhlt probe ntuple (12 Dec 2026; v7 13 Dec 2026: L1 SA at muon station 1, KMTF rerun, track at muon surfaces).
 // Reads stored objects of a Phase-2 RelVal GEN-SIM-DIGI-RAW file (L1 muons, HLT general tracks,
 // L2 muons, Path A HLT muons, truth) and writes one flat TTree per event.
 // Positions "at the outer tracker surface" (OTS): a cylinder of radius otsR closed by planes at |z| = otsZ.
 // No Path B reconstruction here: this is the input for the DeltaR study.
+// v7: L1 SA muons are NOT at the vertex. Barrel (KMTF) SA phi is phi at muon station 1
+// (Phase2L1TGMTKMTFProducer.cc:108, KMTFCore.cc:1278); OMTF/EMTF reference surface not checked.
+// The SA swim to the OTS (l1sa_ots_*, v1-v6) is removed. Instead: tracks are propagated out to muon
+// surfaces (MB1 cylinder, ME1 and ME2 planes, radii and z from the muon geometry), the truth muon's own
+// sim hits give its position per station, and KMTF is rerun from the stored stubs to read phi at the vertex.
 
 #include <cmath>
 #include <map>
@@ -26,6 +31,10 @@
 #include "DataFormats/MuonReco/interface/MuonFwd.h"
 #include "DataFormats/HepMCCandidate/interface/GenParticle.h"
 #include "DataFormats/L1TMuonPhase2/interface/SAMuon.h"
+#include "DataFormats/L1TMuonPhase2/interface/KMTFTrack.h"
+#include "Geometry/DTGeometry/interface/DTGeometry.h"
+#include "Geometry/CSCGeometry/interface/CSCGeometry.h"
+#include "Geometry/Records/interface/MuonGeometryRecord.h"
 #include "DataFormats/L1TMuonPhase2/interface/TrackerMuon.h"
 #include "DataFormats/L1Trigger/interface/P2GTAlgoBlock.h"
 #include "DataFormats/GeometrySurface/interface/Cylinder.h"
@@ -33,6 +42,7 @@
 #include "SimDataFormats/TrackingAnalysis/interface/TrackingParticle.h"
 #include "SimDataFormats/TrackingHit/interface/PSimHitContainer.h"
 #include "DataFormats/MuonDetId/interface/DTChamberId.h"
+#include "DataFormats/MuonDetId/interface/DTWireId.h"
 #include "DataFormats/MuonDetId/interface/CSCDetId.h"
 #include "DataFormats/MuonDetId/interface/RPCDetId.h"
 #include "DataFormats/MuonDetId/interface/GEMDetId.h"
@@ -58,6 +68,11 @@ public:
 private:
   // propagate a free state to the OTS; returns false if it fails
   bool toOTS(const FreeTrajectoryState& fts, const Propagator& prop, float& eta, float& phi, float& r, float& z) const;
+  // propagate a free state to one surface; returns false if it fails
+  bool toSurface(const FreeTrajectoryState& fts, const Propagator& prop, const Surface& surf, float& eta, float& phi,
+                 float& r, float& z) const;
+  // muon surfaces from the geometry (first event): MB1 cylinder radius, ME1 and ME2 plane |z|
+  void initMuonSurfaces(const DTGeometry& dt, const CSCGeometry& csc);
   FreeTrajectoryState ftsFromKinematics(double pt, double eta, double phi, int q, double x, double y, double z,
                                         const MagneticField* field) const;
 
@@ -68,6 +83,16 @@ private:
   edm::EDGetTokenT<l1t::TrackerMuonCollection> l1TkTok_;
   edm::EDGetTokenT<l1t::SAMuonCollection> l1SaPromptTok_;
   edm::EDGetTokenT<l1t::SAMuonCollection> l1SaDisplTok_;
+  // KMTF rerun from the stored stubs (v7): prompt SA muons and KMTF tracks, same order for prompt
+  edm::EDGetTokenT<l1t::SAMuonCollection> kmtfSaTok_;
+  edm::EDGetTokenT<std::vector<l1t::KMTFTrack>> kmtfTrkTok_;
+  edm::ESGetToken<DTGeometry, MuonGeometryRecord> dtGeomTok_;
+  edm::ESGetToken<CSCGeometry, MuonGeometryRecord> cscGeomTok_;
+  bool muSurfInit_ = false;
+  float mb1R_ = 0, me1Z_ = 0, me2Z_ = 0;
+  Cylinder::CylinderPointer mb1Cyl_;
+  Plane::PlanePointer me1Pos_, me1Neg_, me2Pos_, me2Neg_;
+  double muPreselDEta_;
   edm::EDGetTokenT<l1t::P2GTAlgoBlockMap> gtTok_;
   edm::EDGetTokenT<TrackingParticleCollection> tpTok_;
   edm::EDGetTokenT<reco::TrackToTrackingParticleAssociator> assocTok_;
@@ -98,17 +123,27 @@ private:
   // L1 tracks (GMT tkMuon input) whose principal TP is this muon: count and highest pT
   std::vector<int> tpNL1Trk_;
   std::vector<float> tpL1TrkPt_;
+  // v7: mean global position of the muon's own sim hits in DT station 1, DT station 2, CSC station 1, CSC station 2
+  // [station][eta, phi, r, z]; -999 when none
+  std::vector<float> tpSt_[4][4];
   // HLT general tracks
   std::vector<float> trkPt_, trkEta_, trkPhi_, trkDxy_, trkDz_, trkOtsEta_, trkOtsPhi_, trkOtsR_, trkOtsZ_;
   std::vector<int> trkQ_, trkNHits_, trkTp_;
+  // v7: track outer state propagated out to the MB1 cylinder and the ME1, ME2 planes (side of the track's eta)
+  // [surface: mb1, me1, me2][eta, phi, r, z]; -999 when not propagated or failed.
+  // Propagated only if pT > trkPtMinOTS and |deta| < muPreselDEta to a prompt L1 SA or a signal truth muon (cost).
+  std::vector<float> trkMu_[3][4];
   // L1 tracker muons
   std::vector<float> l1tkPt_, l1tkEta_, l1tkPhi_, l1tkZ0_, l1tkD0_, l1tkOtsEta_, l1tkOtsPhi_;
   std::vector<int> l1tkQ_, l1tkQual_, l1tkNSt_;
   // truth of the L1 track of the L1 tracker muon: index in tp_ arrays (signal muon) or -1; pdgId of its TP (0: none)
   std::vector<int> l1tkTp_, l1tkTpPdg_;
-  // L1 standalone muons, prompt (kind 0) and displaced (kind 1)
-  std::vector<float> l1saPt_, l1saEta_, l1saPhi_, l1saZ0_, l1saD0_, l1saOtsEta_, l1saOtsPhi_;
-  std::vector<int> l1saQ_, l1saQual_, l1saKind_;
+  // L1 standalone muons, prompt (kind 0) and displaced (kind 1). tf: l1t::tftype (0 bmtf, 1-2 omtf, 3-4 emtf)
+  std::vector<float> l1saPt_, l1saEta_, l1saPhi_, l1saZ0_, l1saD0_;
+  std::vector<int> l1saQ_, l1saQual_, l1saKind_, l1saTf_, l1saHwPt_, l1saHwEta_, l1saHwPhi_;
+  // KMTF rerun, prompt SA muons with their KMTF track: phi at vertex and at muon (rad), curvature at vertex, stubs
+  std::vector<float> rsaPhiV_, rsaPhiM_;
+  std::vector<int> rsaHwPt_, rsaHwEta_, rsaHwPhi_, rsaCurvV_, rsaNStub_;
   // L2 muons, innermost state propagated back to the OTS
   std::vector<float> l2Pt_, l2Eta_, l2Phi_, l2OtsEta_, l2OtsPhi_, l2OtsR_, l2OtsZ_;
   std::vector<int> l2Q_, l2NHits_, l2Tp_, l2TpPdg_;
@@ -126,6 +161,11 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
       l1TkTok_(consumes(p.getParameter<edm::InputTag>("l1TkMuons"))),
       l1SaPromptTok_(consumes(p.getParameter<edm::InputTag>("l1SaMuonsPrompt"))),
       l1SaDisplTok_(consumes(p.getParameter<edm::InputTag>("l1SaMuonsDisplaced"))),
+      kmtfSaTok_(consumes(p.getParameter<edm::InputTag>("kmtfRerunPrompt"))),
+      kmtfTrkTok_(consumes(p.getParameter<edm::InputTag>("kmtfRerunTracks"))),
+      dtGeomTok_(esConsumes()),
+      cscGeomTok_(esConsumes()),
+      muPreselDEta_(p.getParameter<double>("muPreselDEta")),
       gtTok_(consumes(p.getParameter<edm::InputTag>("gtAlgoBlocks"))),
       tpTok_(consumes(p.getParameter<edm::InputTag>("trackingParticles"))),
       assocTok_(consumes(p.getParameter<edm::InputTag>("trackAssociator"))),
@@ -161,6 +201,17 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
   B("tp_ndt", tpNDT_); B("tp_ncsc", tpNCSC_); B("tp_nrpc", tpNRPC_); B("tp_ngem", tpNGEM_); B("tp_nme0", tpNME0_);
   B("tp_nst_dt", tpNStDT_); B("tp_nst_csc", tpNStCSC_); B("tp_nst_rpc", tpNStRPC_); B("tp_nst_gem", tpNStGEM_);
   B("tp_nl1trk", tpNL1Trk_); B("tp_l1trk_pt", tpL1TrkPt_);
+  {
+    const char* st[4] = {"dt1", "dt2", "csc1", "csc2"};
+    const char* sf[3] = {"mb1", "me1", "me2"};
+    const char* c[4] = {"eta", "phi", "r", "z"};
+    for (int i = 0; i < 4; ++i)
+      for (int j = 0; j < 4; ++j)
+        tree_->Branch((std::string("tp_") + st[i] + "_" + c[j]).c_str(), &tpSt_[i][j]);
+    for (int i = 0; i < 3; ++i)
+      for (int j = 0; j < 4; ++j)
+        tree_->Branch((std::string("trk_") + sf[i] + "_" + c[j]).c_str(), &trkMu_[i][j]);
+  }
   B("trk_pt", trkPt_); B("trk_eta", trkEta_); B("trk_phi", trkPhi_); B("trk_q", trkQ_);
   B("trk_dxy", trkDxy_); B("trk_dz", trkDz_); B("trk_nhits", trkNHits_); B("trk_tp", trkTp_);
   B("trk_ots_eta", trkOtsEta_); B("trk_ots_phi", trkOtsPhi_); B("trk_ots_r", trkOtsR_); B("trk_ots_z", trkOtsZ_);
@@ -169,7 +220,9 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
   B("l1tk_ots_eta", l1tkOtsEta_); B("l1tk_ots_phi", l1tkOtsPhi_); B("l1tk_tp", l1tkTp_); B("l1tk_tp_pdg", l1tkTpPdg_);
   B("l1sa_pt", l1saPt_); B("l1sa_eta", l1saEta_); B("l1sa_phi", l1saPhi_); B("l1sa_q", l1saQ_);
   B("l1sa_z0", l1saZ0_); B("l1sa_d0", l1saD0_); B("l1sa_qual", l1saQual_); B("l1sa_kind", l1saKind_);
-  B("l1sa_ots_eta", l1saOtsEta_); B("l1sa_ots_phi", l1saOtsPhi_);
+  B("l1sa_tf", l1saTf_); B("l1sa_hwpt", l1saHwPt_); B("l1sa_hweta", l1saHwEta_); B("l1sa_hwphi", l1saHwPhi_);
+  B("rsa_hwpt", rsaHwPt_); B("rsa_hweta", rsaHwEta_); B("rsa_hwphi", rsaHwPhi_);
+  B("rsa_phiv", rsaPhiV_); B("rsa_phim", rsaPhiM_); B("rsa_curvv", rsaCurvV_); B("rsa_nstub", rsaNStub_);
   B("l2_pt", l2Pt_); B("l2_eta", l2Eta_); B("l2_phi", l2Phi_); B("l2_q", l2Q_); B("l2_nhits", l2NHits_);
   B("l2_tp", l2Tp_); B("l2_tp_pdg", l2TpPdg_); B("l2_tp_qual", l2TpQual_);
   B("l2_ots_eta", l2OtsEta_); B("l2_ots_phi", l2OtsPhi_); B("l2_ots_r", l2OtsR_); B("l2_ots_z", l2OtsZ_);
@@ -201,6 +254,54 @@ bool MuhltProbeNtuple::toOTS(
   return true;
 }
 
+bool MuhltProbeNtuple::toSurface(const FreeTrajectoryState& fts, const Propagator& prop, const Surface& surf,
+                                 float& eta, float& phi, float& r, float& z) const {
+  eta = phi = r = z = -999.f;
+  TrajectoryStateOnSurface tsos = prop.propagate(fts, surf);
+  if (!tsos.isValid())
+    return false;
+  const GlobalPoint& gp = tsos.globalPosition();
+  eta = gp.eta();
+  phi = gp.phi();
+  r = gp.perp();
+  z = gp.z();
+  return true;
+}
+
+void MuhltProbeNtuple::initMuonSurfaces(const DTGeometry& dt, const CSCGeometry& csc) {
+  double sr = 0, s1 = 0, s2 = 0;
+  int nr = 0, n1 = 0, n2 = 0;
+  for (const auto* ch : dt.chambers()) {
+    if (ch->id().station() == 1) {
+      sr += ch->surface().position().perp();
+      ++nr;
+    }
+  }
+  for (const auto* ch : csc.chambers()) {
+    const CSCDetId id = ch->id();
+    if (id.station() == 1 && id.ring() == 2) {  // ME1/2 (the middle ring of ME1); choice, FIXME: ME1/1 sits ~1 m closer
+      s1 += std::abs(ch->surface().position().z());
+      ++n1;
+    } else if (id.station() == 2) {
+      s2 += std::abs(ch->surface().position().z());
+      ++n2;
+    }
+  }
+  mb1R_ = nr ? sr / nr : 0;
+  me1Z_ = n1 ? s1 / n1 : 0;
+  me2Z_ = n2 ? s2 / n2 : 0;
+  Surface::RotationType rot;
+  mb1Cyl_ = Cylinder::build(mb1R_, GlobalPoint(0, 0, 0), rot);
+  me1Pos_ = Plane::build(GlobalPoint(0, 0, me1Z_), rot);
+  me1Neg_ = Plane::build(GlobalPoint(0, 0, -me1Z_), rot);
+  me2Pos_ = Plane::build(GlobalPoint(0, 0, me2Z_), rot);
+  me2Neg_ = Plane::build(GlobalPoint(0, 0, -me2Z_), rot);
+  edm::LogPrint("MuhltProbe") << "muon surfaces from geometry: MB1 r = " << mb1R_ << " cm (" << nr
+                              << " chambers), ME1/2 |z| = " << me1Z_ << " cm (" << n1 << "), ME2 |z| = " << me2Z_
+                              << " cm (" << n2 << ")";
+  muSurfInit_ = true;
+}
+
 void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) {
   run_ = ev.id().run();
   lumi_ = ev.id().luminosityBlock();
@@ -208,15 +309,26 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
   for (auto* v : {&tpPt_, &tpEta_, &tpPhi_, &tpVx_, &tpVy_, &tpVz_, &tpOtsEta_, &tpOtsPhi_, &tpOtsR_, &tpOtsZ_,
                   &tpTrkQual_, &tpL1TrkPt_, &trkPt_, &trkEta_, &trkPhi_, &trkDxy_, &trkDz_, &trkOtsEta_, &trkOtsPhi_, &trkOtsR_,
                   &trkOtsZ_, &l1tkPt_, &l1tkEta_, &l1tkPhi_, &l1tkZ0_, &l1tkD0_, &l1tkOtsEta_, &l1tkOtsPhi_, &l1saPt_,
-                  &l1saEta_, &l1saPhi_, &l1saZ0_, &l1saD0_, &l1saOtsEta_, &l1saOtsPhi_, &l2Pt_, &l2Eta_, &l2Phi_,
+                  &l1saEta_, &l1saPhi_, &l1saZ0_, &l1saD0_, &rsaPhiV_, &rsaPhiM_, &l2Pt_, &l2Eta_, &l2Phi_,
                   &l2OtsEta_, &l2OtsPhi_, &l2OtsR_, &l2OtsZ_, &l2TpQual_, &l3Pt_, &l3Eta_, &l3Phi_})
     v->clear();
   for (auto* v : {&tpQ_, &tpMotherId_, &tpTrk_, &tpNDT_, &tpNCSC_, &tpNRPC_, &tpNGEM_, &tpNME0_, &tpNStDT_,
                   &tpNStCSC_, &tpNStRPC_, &tpNStGEM_, &tpNL1Trk_, &trkQ_, &trkNHits_, &trkTp_, &l1tkQ_, &l1tkQual_, &l1tkNSt_, &l1tkTp_, &l1tkTpPdg_, &l1saQ_,
-                  &l1saQual_, &l1saKind_, &l2Q_, &l2NHits_, &l2Tp_, &l2TpPdg_, &l3Q_, &l3Type_})
+                  &l1saQual_, &l1saKind_, &l1saTf_, &l1saHwPt_, &l1saHwEta_, &l1saHwPhi_, &rsaHwPt_, &rsaHwEta_,
+                  &rsaHwPhi_, &rsaCurvV_, &rsaNStub_, &l2Q_, &l2NHits_, &l2Tp_, &l2TpPdg_, &l3Q_, &l3Type_})
     v->clear();
   gtName_.clear();
   gtPass_.clear();
+  for (auto& a : tpSt_)
+    for (auto& v : a)
+      v.clear();
+  for (auto& a : trkMu_)
+    for (auto& v : a)
+      v.clear();
+  const DTGeometry& dtGeom = es.getData(dtGeomTok_);
+  const CSCGeometry& cscGeom = es.getData(cscGeomTok_);
+  if (!muSurfInit_)
+    initMuonSurfaces(dtGeom, cscGeom);
 
   const MagneticField* field = &es.getData(fieldTok_);
   const Propagator& prop = es.getData(propAlongTok_);
@@ -244,6 +356,8 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
   struct MuHits {
     int n[5] = {0, 0, 0, 0, 0};
     std::set<int> st[5];
+    double pos[4][3] = {};  // v7: sum of global x, y, z of hits in DT st1, DT st2, CSC st1, CSC st2
+    int npos[4] = {0, 0, 0, 0};
   };
   std::map<std::pair<uint32_t, unsigned>, MuHits> muHits;
   for (size_t sys = 0; sys < muSimHitToks_.size() && sys < 5; ++sys) {
@@ -253,15 +367,34 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
       auto& mh = muHits[{h.eventId().rawId(), h.trackId()}];
       mh.n[sys]++;
       int st = 1;
-      if (sys == 0)
-        st = DTChamberId(h.detUnitId()).station();
-      else if (sys == 1)
-        st = CSCDetId(h.detUnitId()).station();
+      int ipos = -1;
+      GlobalPoint gp;
+      if (sys == 0) {
+        const DTWireId wid(h.detUnitId());
+        st = wid.station();
+        if (st <= 2) {
+          ipos = st - 1;
+          gp = dtGeom.layer(wid.layerId())->toGlobal(h.localPosition());
+        }
+      } else if (sys == 1) {
+        const CSCDetId cid(h.detUnitId());
+        st = cid.station();
+        if (st <= 2) {
+          ipos = 2 + st - 1;
+          gp = cscGeom.layer(cid)->toGlobal(h.localPosition());
+        }
+      }
       else if (sys == 2)
         st = RPCDetId(h.detUnitId()).station();
       else if (sys == 3)
         st = GEMDetId(h.detUnitId()).station();
       mh.st[sys].insert(st);
+      if (ipos >= 0) {
+        mh.pos[ipos][0] += gp.x();
+        mh.pos[ipos][1] += gp.y();
+        mh.pos[ipos][2] += gp.z();
+        mh.npos[ipos]++;
+      }
     }
   }
   const auto& l1TrkAssoc = ev.get(l1TrkAssocTok_);
@@ -320,6 +453,23 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
         sum.n[s] += hit->second.n[s];
         sum.st[s].insert(hit->second.st[s].begin(), hit->second.st[s].end());
       }
+      for (int s = 0; s < 4; ++s) {
+        for (int c = 0; c < 3; ++c)
+          sum.pos[s][c] += hit->second.pos[s][c];
+        sum.npos[s] += hit->second.npos[s];
+      }
+    }
+    for (int s = 0; s < 4; ++s) {
+      if (sum.npos[s] > 0) {
+        const GlobalPoint m(sum.pos[s][0] / sum.npos[s], sum.pos[s][1] / sum.npos[s], sum.pos[s][2] / sum.npos[s]);
+        tpSt_[s][0].push_back(m.eta());
+        tpSt_[s][1].push_back(m.phi());
+        tpSt_[s][2].push_back(m.perp());
+        tpSt_[s][3].push_back(m.z());
+      } else {
+        for (int c = 0; c < 4; ++c)
+          tpSt_[s][c].push_back(-999.f);
+      }
     }
     tpNDT_.push_back(sum.n[0]);
     tpNCSC_.push_back(sum.n[1]);
@@ -344,6 +494,7 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
     tpL1TrkPt_.push_back(l1pt);
   }
 
+  const auto& saPrompt = ev.get(l1SaPromptTok_);
   for (size_t i = 0; i < trkH->size(); ++i) {
     const reco::Track& t = (*trkH)[i];
     trkPt_.push_back(t.pt());
@@ -368,6 +519,28 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
     trkOtsPhi_.push_back(f);
     trkOtsR_.push_back(r);
     trkOtsZ_.push_back(z);
+    // v7: out to the muon surfaces, from the outer state, along the momentum
+    bool presel = false;
+    if (t.pt() > trkPtMinOTS_) {
+      for (const auto& m : saPrompt)
+        presel = presel || std::abs(m.phEta() - t.eta()) < muPreselDEta_;
+      for (float te : tpEta_)
+        presel = presel || std::abs(te - t.eta()) < muPreselDEta_;
+    }
+    float v[3][4];
+    for (auto& a : v)
+      for (auto& x : a)
+        x = -999.f;
+    if (presel) {
+      const FreeTrajectoryState fo = trajectoryStateTransform::outerFreeState(t, field);
+      const bool fwd = t.eta() > 0;
+      toSurface(fo, prop, *mb1Cyl_, v[0][0], v[0][1], v[0][2], v[0][3]);
+      toSurface(fo, prop, fwd ? *me1Pos_ : *me1Neg_, v[1][0], v[1][1], v[1][2], v[1][3]);
+      toSurface(fo, prop, fwd ? *me2Pos_ : *me2Neg_, v[2][0], v[2][1], v[2][2], v[2][3]);
+    }
+    for (int a = 0; a < 3; ++a)
+      for (int c = 0; c < 4; ++c)
+        trkMu_[a][c].push_back(v[a][c]);
   }
 
   // L1 tracker muons: helix from (0,0,z0) with the L1 kinematics
@@ -398,7 +571,7 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
     l1tkOtsEta_.push_back(e);
     l1tkOtsPhi_.push_back(f);
   }
-  // L1 standalone muons. FIXME: assumes eta, phi of SAMuon are at the vertex; to be checked in the GMT producer.
+  // L1 standalone muons, as stored (v7: no swim; barrel phi is at muon station 1)
   int kind = 0;
   for (const auto& tok : {l1SaPromptTok_, l1SaDisplTok_}) {
     for (const auto& m : ev.get(tok)) {
@@ -410,14 +583,35 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
       l1saD0_.push_back(m.phD0());
       l1saQual_.push_back(m.hwQual());
       l1saKind_.push_back(kind);
-      float e = -999, f = -999, r, z;
-      if (m.phPt() > 0)
-        toOTS(ftsFromKinematics(m.phPt(), m.phEta(), m.phPhi(), m.phCharge(), 0, 0, m.phZ0(), field), prop, e, f, r,
-              z);
-      l1saOtsEta_.push_back(e);
-      l1saOtsPhi_.push_back(f);
+      l1saTf_.push_back(int(m.tfType()));
+      l1saHwPt_.push_back(m.hwPt());
+      l1saHwEta_.push_back(m.hwEta());
+      l1saHwPhi_.push_back(m.hwPhi());
     }
     ++kind;
+  }
+  // KMTF rerun: prompt SA muon i was made from KMTF track i (Phase2L1TGMTKMTFProducer.cc: same loop)
+  {
+    const auto& rsa = ev.get(kmtfSaTok_);
+    const auto& rtk = ev.get(kmtfTrkTok_);
+    for (size_t i = 0; i < rsa.size(); ++i) {
+      rsaHwPt_.push_back(rsa[i].hwPt());
+      rsaHwEta_.push_back(rsa[i].hwEta());
+      rsaHwPhi_.push_back(rsa[i].hwPhi());
+      float pv = -999, pm = -999;
+      int cv = 0, ns = 0;
+      if (i < rtk.size()) {
+        // phi LSB pi/2^17, as in KMTFCore::setFourVectors (phiAtMuon/32 * pi/2^12)
+        pv = rtk[i].phiAtVertex() * M_PI / (1 << 17);
+        pm = rtk[i].phiAtMuon() * M_PI / (1 << 17);
+        cv = rtk[i].curvatureAtVertex();
+        ns = rtk[i].stubs().size();
+      }
+      rsaPhiV_.push_back(pv);
+      rsaPhiM_.push_back(pm);
+      rsaCurvV_.push_back(cv);
+      rsaNStub_.push_back(ns);
+    }
   }
 
   // L2 muons: innermost state, propagated inwards to the OTS

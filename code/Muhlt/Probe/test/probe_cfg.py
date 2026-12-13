@@ -47,6 +47,11 @@ process.l2MuonAssociatorByHits = MABHhlt.clone(
     inputCSCSegmentCollection='hltCscSegments',
 )
 
+# v7: KMTF rerun from the stored GMT stubs, release settings, to read the KMTF phi at the vertex
+# (KMTF tracks are not stored in the RelVal RAW). Checked in the analysis against the stored barrel SA muons.
+from L1Trigger.Phase2L1GMT.gmtKMTFMuons_cfi import gmtKMTFMuons
+process.muhltKMTF = gmtKMTFMuons.clone(stubs=cms.InputTag('l1tStubsGmt', 'kmtf'))
+
 process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
     generalTracks=cms.InputTag('hltGeneralTracks'),
     l2Muons=cms.InputTag('hltL2MuonsFromL1TkMuon'),
@@ -55,6 +60,9 @@ process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
     l1TkMuons=cms.InputTag('l1tTkMuonsGmt'),
     l1SaMuonsPrompt=cms.InputTag('l1tSAMuonsGmt', 'prompt'),
     l1SaMuonsDisplaced=cms.InputTag('l1tSAMuonsGmt', 'displaced'),
+    kmtfRerunPrompt=cms.InputTag('muhltKMTF', 'prompt'),
+    kmtfRerunTracks=cms.InputTag('muhltKMTF', 'kmtfTracks'),
+    muPreselDEta=cms.double(0.5),  # tracks propagated to the muon surfaces only within this |deta| of a prompt L1 SA or truth muon (cost)
     gtAlgoBlocks=cms.InputTag('l1tGTAlgoBlockProducer'),
     trackingParticles=cms.InputTag('mix', 'MergedTrackTruth'),
     trackAssociator=cms.InputTag('hltTrackAssociatorByHits'),
@@ -70,4 +78,4 @@ process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
     tpPtMin=cms.double(0.5),
 )
 process.p = cms.Path(process.hltTPClusterProducer + process.hltTrackAssociatorByHits
-                     + process.hltDt1DRecHits + process.l2MuonAssociatorByHits + process.probe)
+                     + process.hltDt1DRecHits + process.l2MuonAssociatorByHits + process.muhltKMTF + process.probe)
