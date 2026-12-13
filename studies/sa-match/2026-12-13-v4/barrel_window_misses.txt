@@ -1,0 +1,23 @@
+== zmm-pre5-pu200-d128-f4to5
+  pt 16.9 eta 0.81 SA pt 18.3 eta 0.47 | deta -0.347 dphi(MB1) -0.001 | dt1 hits True
+  pt 35.0 eta 0.54 SA pt 24.8 eta 0.14 | deta -0.400 dphi(MB1) -0.001 | dt1 hits True
+  pt 40.6 eta 0.63 SA pt 29.6 eta 0.38 | deta -0.245 dphi(MB1) -0.005 | dt1 hits True
+  pt 49.0 eta -0.65 SA pt 49.0 eta -0.33 | deta +0.321 dphi(MB1) -0.001 | dt1 hits True
+  pt 16.9 eta -0.66 SA pt 16.5 eta -0.41 | deta +0.255 dphi(MB1) +0.001 | dt1 hits True
+  pt 10.4 eta -0.77 SA pt 7.1 eta -0.46 | deta +0.304 dphi(MB1) -0.014 | dt1 hits True
+  pt 32.7 eta 0.49 SA pt 27.6 eta 0.24 | deta -0.247 dphi(MB1) -0.002 | dt1 hits True
+  pt 56.5 eta 0.22 SA pt 38.4 eta 0.02 | deta -0.208 dphi(MB1) -0.002 | dt1 hits True
+  pt 8.5 eta 0.77 SA pt 7.5 eta 0.56 | deta -0.208 dphi(MB1) -0.016 | dt1 hits True
+  pt 10.6 eta 0.84 SA pt 11.1 eta 0.52 | deta -0.316 dphi(MB1) -0.010 | dt1 hits True
+== singlemupt100-pre5-pu200-d128-f1to3
+  pt 100.0 eta -0.08 SA pt 98.2 eta -0.43 | deta -0.349 dphi(MB1) -0.000 | dt1 hits True
+  pt 100.0 eta 0.24 SA pt 84.3 eta 0.02 | deta -0.219 dphi(MB1) +0.003 | dt1 hits True
+  pt 100.0 eta 0.27 SA pt 7.2 eta 0.25 | deta -0.021 dphi(MB1) -0.116 | dt1 hits False
+  pt 100.0 eta -0.77 SA pt 71.2 eta -0.55 | deta +0.219 dphi(MB1) -0.002 | dt1 hits True
+  pt 100.0 eta 0.00 SA pt 86.2 eta -0.23 | deta -0.231 dphi(MB1) -0.002 | dt1 hits True
+  pt 100.0 eta -0.83 SA pt 111.5 eta -0.55 | deta +0.283 dphi(MB1) -0.002 | dt1 hits True
+  pt 100.0 eta -0.80 SA pt 134.4 eta -0.59 | deta +0.211 dphi(MB1) -0.001 | dt1 hits True
+  pt 100.0 eta -0.57 SA pt 82.9 eta -0.33 | deta +0.247 dphi(MB1) -0.000 | dt1 hits True
+  pt 100.0 eta 0.01 SA pt 73.0 eta 0.38 | deta +0.366 dphi(MB1) +0.002 | dt1 hits True
+  pt 100.0 eta -0.70 SA pt 117.0 eta -0.25 | deta +0.446 dphi(MB1) +0.002 | dt1 hits True
+  pt 100.0 eta 0.85 SA pt 119.2 eta 0.45 | deta -0.395 dphi(MB1) +0.000 | dt1 hits True

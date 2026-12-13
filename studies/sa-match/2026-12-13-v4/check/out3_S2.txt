@@ -1,0 +1,88 @@
+==============================================================================
+Sample S2alone  files=['/ceph/users/yagil/muhlt/probe-v7/singlemupt10-pre5-pu200-d128-f2to5/probe_numEvent400.root']
+events=400  prompt truth muons pT>2: 800
+(a) truth-matched SA (d<0.1), tp_trk>=0. N = all such; true inside requires the true track to pass trk_pt>2 and surface phi != -999
+    group    pT          trueIn k/N       frac   meanIn  maxIn   n(>1 in) nearest k/kIn
+    barrel   all            202/202     1.0000    1.079      3         15      202/202
+    barrel   (2,5]              0/0
+    barrel   (5,10]           97/97     1.0000    1.093      3          8        97/97
+    barrel   (10,20]        105/105     1.0000    1.067      2          7      105/105
+    barrel   (20,50]            0/0
+    barrel   (50,inf]           0/0
+    overlap  all            102/102     1.0000    1.108      2         11      100/102
+    overlap  (2,5]              0/0
+    overlap  (5,10]           60/60     1.0000    1.133      2          8        58/60
+    overlap  (10,20]          42/42     1.0000    1.071      2          3        42/42
+    overlap  (20,50]            0/0
+    overlap  (50,inf]           0/0
+    endcap   all            171/171     1.0000    1.158      3         23      169/171
+    endcap   (2,5]              0/0
+    endcap   (5,10]           79/79     1.0000    1.101      3          7        79/79
+    endcap   (10,20]          92/92     1.0000    1.207      3         16        90/92
+    endcap   (20,50]            0/0
+    endcap   (50,inf]           0/0
+(b) phi-only association. N = associated with tp_trk>=0, trk_pt>2, surface phi != -999 (assoc = all associated)
+    group    pT          trueIn k/N       frac    assoc
+    barrel   all            213/217     0.9816      218
+    barrel   (2,5]              0/0        n/a        0
+    barrel   (5,10]         103/105     0.9810      106
+    barrel   (10,20]        110/112     0.9821      112
+    barrel   (20,50]            0/0        n/a        0
+    barrel   (50,inf]           0/0        n/a        0
+    overlap  all            102/102     1.0000      103
+    overlap  (2,5]              0/0        n/a        0
+    overlap  (5,10]           60/60     1.0000       60
+    overlap  (10,20]          42/42     1.0000       43
+    overlap  (20,50]            0/0        n/a        0
+    overlap  (50,inf]           0/0        n/a        0
+    endcap   all            171/171     1.0000      171
+    endcap   (2,5]              0/0        n/a        0
+    endcap   (5,10]           79/79     1.0000       79
+    endcap   (10,20]          92/92     1.0000       92
+    endcap   (20,50]            0/0        n/a        0
+    endcap   (50,inf]           0/0        n/a        0
+[odd] none
+==============================================================================
+Sample S2  files=['/ceph/users/yagil/muhlt/probe-v7/singlemupt10-pre5-pu200-d128-f1/probe_numEvent100.root', '/ceph/users/yagil/muhlt/probe-v7/singlemupt10-pre5-pu200-d128-f2to5/probe_numEvent400.root']
+events=500  prompt truth muons pT>2: 1000
+(a) truth-matched SA (d<0.1), tp_trk>=0. N = all such; true inside requires the true track to pass trk_pt>2 and surface phi != -999
+    group    pT          trueIn k/N       frac   meanIn  maxIn   n(>1 in) nearest k/kIn
+    barrel   all            251/251     1.0000    1.072      3         17      251/251
+    barrel   (2,5]              0/0
+    barrel   (5,10]         121/121     1.0000    1.074      3          8      121/121
+    barrel   (10,20]        130/130     1.0000    1.069      2          9      130/130
+    barrel   (20,50]            0/0
+    barrel   (50,inf]           0/0
+    overlap  all            125/125     1.0000    1.112      2         14      123/125
+    overlap  (2,5]              0/0
+    overlap  (5,10]           73/73     1.0000    1.137      2         10        71/73
+    overlap  (10,20]          52/52     1.0000    1.077      2          4        52/52
+    overlap  (20,50]            0/0
+    overlap  (50,inf]           0/0
+    endcap   all            231/231     1.0000    1.156      3         31      228/231
+    endcap   (2,5]              0/0
+    endcap   (5,10]         113/113     1.0000    1.124      3         12      112/113
+    endcap   (10,20]        118/118     1.0000    1.186      3         19      116/118
+    endcap   (20,50]            0/0
+    endcap   (50,inf]           0/0
+(b) phi-only association. N = associated with tp_trk>=0, trk_pt>2, surface phi != -999 (assoc = all associated)
+    group    pT          trueIn k/N       frac    assoc
+    barrel   all            263/269     0.9777      271
+    barrel   (2,5]              0/0        n/a        0
+    barrel   (5,10]         128/131     0.9771      132
+    barrel   (10,20]        135/138     0.9783      139
+    barrel   (20,50]            0/0        n/a        0
+    barrel   (50,inf]           0/0        n/a        0
+    overlap  all            125/125     1.0000      126
+    overlap  (2,5]              0/0        n/a        0
+    overlap  (5,10]           73/73     1.0000       73
+    overlap  (10,20]          52/52     1.0000       53
+    overlap  (20,50]            0/0        n/a        0
+    overlap  (50,inf]           0/0        n/a        0
+    endcap   all            231/231     1.0000      231
+    endcap   (2,5]              0/0        n/a        0
+    endcap   (5,10]         113/113     1.0000      113
+    endcap   (10,20]        118/118     1.0000      118
+    endcap   (20,50]            0/0        n/a        0
+    endcap   (50,inf]           0/0        n/a        0
+[odd] none

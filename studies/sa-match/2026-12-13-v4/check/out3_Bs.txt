@@ -1,0 +1,44 @@
+==============================================================================
+Sample Bs  files=['/ceph/users/yagil/muhlt/probe-v7/bstomumu-pre5-pu200-d128-f1/probe_numEvent100.root']
+events=100  prompt truth muons pT>2: 206
+(a) truth-matched SA (d<0.1), tp_trk>=0. N = all such; true inside requires the true track to pass trk_pt>2 and surface phi != -999
+    group    pT          trueIn k/N       frac   meanIn  maxIn   n(>1 in) nearest k/kIn
+    barrel   all              19/19     1.0000    1.000      1          0        19/19
+    barrel   (2,5]              3/3     1.0000    1.000      1          0          3/3
+    barrel   (5,10]           12/12     1.0000    1.000      1          0        12/12
+    barrel   (10,20]            4/4     1.0000    1.000      1          0          4/4
+    barrel   (20,50]            0/0
+    barrel   (50,inf]           0/0
+    overlap  all              23/24     0.9583    1.042      2          2        23/23
+    overlap  (2,5]              6/7     0.8571    0.857      1          0          6/6
+    overlap  (5,10]           15/15     1.0000    1.133      2          2        15/15
+    overlap  (10,20]            2/2     1.0000    1.000      1          0          2/2
+    overlap  (20,50]            0/0
+    overlap  (50,inf]           0/0
+    endcap   all                6/6     1.0000    1.167      2          1          6/6
+    endcap   (2,5]              0/0
+    endcap   (5,10]             2/2     1.0000    1.500      2          1          2/2
+    endcap   (10,20]            4/4     1.0000    1.000      1          0          4/4
+    endcap   (20,50]            0/0
+    endcap   (50,inf]           0/0
+(b) phi-only association. N = associated with tp_trk>=0, trk_pt>2, surface phi != -999 (assoc = all associated)
+    group    pT          trueIn k/N       frac    assoc
+    barrel   all              24/25     0.9600       25
+    barrel   (2,5]              4/4     1.0000        4
+    barrel   (5,10]           13/14     0.9286       14
+    barrel   (10,20]            6/6     1.0000        6
+    barrel   (20,50]            1/1     1.0000        1
+    barrel   (50,inf]           0/0        n/a        0
+    overlap  all              23/31     0.7419       31
+    overlap  (2,5]             6/12     0.5000       12
+    overlap  (5,10]           15/16     0.9375       16
+    overlap  (10,20]            2/3     0.6667        3
+    overlap  (20,50]            0/0        n/a        0
+    overlap  (50,inf]           0/0        n/a        0
+    endcap   all                6/7     0.8571        7
+    endcap   (2,5]              0/0        n/a        0
+    endcap   (5,10]             2/3     0.6667        3
+    endcap   (10,20]            4/4     1.0000        4
+    endcap   (20,50]            0/0        n/a        0
+    endcap   (50,inf]           0/0        n/a        0
+[odd] none
