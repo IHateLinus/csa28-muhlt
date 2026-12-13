@@ -1,0 +1,36 @@
+:root { --dark:#14213D; --light:#FBFBF8; --soft:#4A5568; --accent:#C2410C; --line:#D9DCE3; --panel:#F1F2F5; }
+section { padding:128px 128px 160px; background:var(--light); color:var(--dark); font-family:'Inter', Arial, sans-serif; font-size:28px; counter-increment: page; }
+section h1, section h2, section h3 { font-family:'Space Grotesk', Arial, sans-serif; color:var(--dark); margin:0; }
+section h2 { font-size:52px; line-height:1.1; font-weight:600; margin-bottom:40px; }
+section h3 { font-size:28px; font-weight:600; color:var(--accent); margin:0 0 12px 0; }
+section p, section li { font-size:28px; line-height:1.35; color:var(--soft); margin:0 0 12px 0; }
+section ul { margin:0; padding-left:32px; }
+.cols { display:flex; gap:64px; }
+.col { flex:1; display:flex; flex-direction:column; }
+.code { font-family:'Courier New', monospace; font-size:24px; color:var(--dark); background:var(--panel); padding:16px 20px; margin:0 0 16px 0; }
+.source { position:absolute; left:128px; bottom:64px; width:1500px; font-size:24px; color:var(--soft); margin:0; }
+.pg { position:absolute; right:128px; bottom:64px; width:80px; height:32px; text-align:right; font-size:24px; color:var(--soft); margin:0; }
+.pg::after { content: counter(page); }
+.status { font-size:24px; font-weight:600; color:var(--accent); margin:0 0 24px 0; }
+table { border-collapse:collapse; }
+th, td { font-size:24px; padding:8px 18px; border-bottom:1px solid var(--line); text-align:left; color:var(--dark); }
+th { font-weight:600; }
+.cover { background:var(--dark); display:flex; flex-direction:column; justify-content:center; }
+.cover h1 { color:var(--light); font-size:80px; line-height:1.1; font-weight:600; margin-bottom:40px; width:1500px; }
+.cover p { color:#BFC8D9; font-size:32px; width:1500px; }
+.divider { background:var(--dark); display:flex; flex-direction:column; justify-content:center; }
+.divider h2 { color:var(--light); font-size:64px; width:1500px; }
+.divider p, .divider li { color:#BFC8D9; }
+.divider .pg { color:#BFC8D9; }
+.divider h3 { color:#F3B58A; }
+.cols3 { display:flex; gap:56px; }
+.cols3 .col { flex:1; display:flex; flex-direction:column; }
+.bottom { margin-top:32px; }
+.small { font-size:24px; }
+.plotrow { display:flex; gap:48px; align-items:flex-start; }
+.plotrow img { flex:none; object-fit:contain; background:#FFFFFF; }
+.plotrow .col li { font-size:26px; }
+.plotcol { display:flex; flex-direction:column; }
+.plotcol img { object-fit:contain; background:#FFFFFF; }
+.plotcol li { font-size:24px; margin-bottom:8px; }
+.plotrow .col .small li { font-size:24px; }

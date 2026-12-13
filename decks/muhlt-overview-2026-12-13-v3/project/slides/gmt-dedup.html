@@ -1,0 +1,17 @@
+<section id="gmt-dedup">
+<h2>Stubs of one muon seen by two track finders sit at the same phi but never compare equal</h2>
+<div class="plotrow">
+<img src="/_blob/819490c1ccaf2d5a696264e8b1a010b1" alt="Distance in phi between two stubs in the same chamber, same-muon pairs, pairs with one unmatched candidate, and any two distinct stubs, three samples" style="width:720px;height:613px">
+<div class="col">
+<ul class="small">
+<li>The GMT cleans KMTF against OMTF SA muons only through stubs that compare exactly equal. OMTF candidates carry hybrid copies of the DT stubs, coordinates divided by 256 and quality 3, so they never match and the duplicates survive.</li>
+<li>Same-muon stub pairs sit in one chamber within 1e-6 rad in 952 of 964 pairs, all within 0.021. Distinct barrel stubs in one chamber come as close, 5 or 6 pairs per sample within 0.001 rad. Not checked.</li>
+<li>A tested option counts two stubs in one chamber within 0.001 rad as the same. Barrel duplicates fall from 27 to 19 of 251 in SingleMuPt10 and 13 to 3 in ZMM. Unmatched SA muons per event fall from 0.188 to 0.118 and 0.223 to 0.104. One ZMM muon is lost. Not checked.</li>
+<li>The tolerance is open, 0.001 rad is recommended. Any tolerance gives the same output here, since no two muons share a chamber. The option is tested, not adopted.</li>
+</ul>
+</div>
+</div>
+<p class="source">SingleMuPt10 500, ZMM 260, TTbar 200 events, bypass with relevance at least 120 and barrel stub eta from z. Same chamber means same type, eta, phi and depth region and bunch crossing.</p>
+<div class="pg"></div>
+<aside>None of these numbers is independently checked. The code cause is read from the release, the data confirm it.</aside>
+</section>

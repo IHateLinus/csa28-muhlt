@@ -1,0 +1,19 @@
+<section id="gmt-bypass">
+<h2>Loosening the relevance cut and fixing the barrel stub eta recover nearly all lost muons</h2>
+<table>
+<tr><th>Variant</th><th>Endcap, SingleMu</th><th>Overlap, SingleMu</th><th>Overlap, ZMM</th><th>Unmatched SA per event, SingleMu / ZMM / TTbar</th></tr>
+<tr><td>Released</td><td>275/444</td><td>99/133</td><td>57/78</td><td>0.16 / 0.18 / 0.09</td></tr>
+<tr><td>Relevance at least 120</td><td>411/444</td><td>100/133</td><td>57/78</td><td>0.17 / 0.19 / 0.11</td></tr>
+<tr><td>No relevance cut</td><td>439/444</td><td>100/133</td><td>57/78</td><td>0.81 / 0.95 / 0.92</td></tr>
+<tr><td>Barrel stub eta from z</td><td>275/444</td><td>130/133</td><td>78/78</td><td>0.17 / 0.21 / 0.11</td></tr>
+<tr><td>Both, relevance at least 120</td><td>411/444</td><td>131/133</td><td>78/78</td><td>0.19 / 0.22 / 0.13</td></tr>
+</table>
+<ul style="margin-top:32px">
+<li>Relevance at least 120 recovers most endcap muons at little cost. At |eta| 2.2 to 2.4 it goes from 6 to 67 of 80.</li>
+<li>Computing the barrel stub eta from z and the station radius lets DT stubs attach, and the overlap loss disappears.</li>
+<li>Duplicates grow. Barrel and overlap muons found twice by OMTF and KMTF are not cleaned, because the stubs of the two never compare equal.</li>
+</ul>
+<p class="source">RelValSingleMuPt10 500 events, RelValZMM_14 260 events, RelValTTbar 200 events. Unmatched means no signal muon within dR 0.3, which counts pileup muons too.</p>
+<p class="pg">11</p>
+<aside>Measured with a copy of the GMT translator and cleaner with the cuts as parameters. Checked by an independent recomputation. Removing the stub requirement in the cleaner gives the same overlap gain but three to five times more unmatched OMTF muons, so the eta fix is the better repair. Trigger rates were not measured.</aside>
+</section>

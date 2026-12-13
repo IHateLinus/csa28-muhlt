@@ -1,0 +1,27 @@
+<section id="windows">
+<h2>The true track is inside the windows for 1,676 of 1,678 truth-matched SA muons</h2>
+<div class="cols" style="gap:48px">
+<div class="col" style="flex:1.15">
+<table>
+<tr><th>Sample</th><th>Barrel, KMTF</th><th>Overlap, OMTF</th><th>Endcap, EMTF++</th></tr>
+<tr><td>SingleMuPt10, 500 ev</td><td>251/251, 1.16</td><td>125/125, 1.11</td><td>231/231, 1.16</td></tr>
+<tr><td>SingleMuPt100, 300 ev</td><td>181/182, 1.21</td><td>50/50, 1.06</td><td>175/175, 1.13</td></tr>
+<tr><td>ZMM, 435 ev</td><td>205/205, 1.16</td><td>83/83, 1.01</td><td>247/247, 1.21</td></tr>
+<tr><td>TTbar, 200 ev</td><td>45/45, 1.29</td><td>10/10, 1.20</td><td>25/25, 1.40</td></tr>
+<tr><td>BsToMuMu, 100 ev</td><td>19/19, 1.00</td><td>23/24, 1.04</td><td>6/6, 1.17</td></tr>
+</table>
+<p class="small" style="margin-top:16px">Each cell gives true track inside k/N, then the mean number of tracks above 2 GeV inside. Columns are the track finder that built the SA muon. dR is the distance in eta and phi. ZMM is five files of 84 to 91 events.</p>
+</div>
+<div class="col">
+<ul>
+<li>Usually one track is inside. The true track is the nearest one in all but 10 cases.</li>
+<li>Barrel SA eta is coarse. For barrel SA muons associated by phi only, a looser selection, a 0.2 window loses the true track for 10 of 234 ZMM and 11 of 202 SingleMuPt100 muons. The 0.5 window loses 1 of these 436.</li>
+<li>BsToMuMu overlap at low pT is the weak spot. For SA muons associated by phi only, the true track is inside for 23 of 31, and for 6 of 12 at pT 2 to 5 GeV.</li>
+<li>A. Yagil expects these to gain mostly from inside-out, "Bsmumu is challenging at low pT and will likely benefit mostly from in-out" (13 Dec). This is an expectation. Inside-out has no results yet.</li>
+</ul>
+</div>
+</div>
+<p class="source">N counts prompt truth muons (production radius below 1 cm) above 2 GeV with an SA muon within dR 0.1 at its station and a truth-matched track. Phi only takes the SA muon nearest in phi, |dphi| &lt; 0.05, |deta| &lt; 0.5.</p>
+<div class="pg"></div>
+<aside>Checked by independent recomputations, of this version and, for the 0.2 window counts, of the previous one. In larger samples, not checked, SingleMuPt100 with 500 events gives 295/296, 83/83, 311/311 and BsToMuMu with 200 events 40/40, 49/51, 18/18.</aside>
+</section>

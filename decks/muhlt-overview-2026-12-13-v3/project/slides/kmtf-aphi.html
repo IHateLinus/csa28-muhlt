@@ -1,0 +1,24 @@
+<section id="kmtf-aphi">
+<h2>KMTF steps phi to the vertex with a wrapped constant</h2>
+<div class="cols">
+<div class="col">
+<ul>
+<li>The step from station 1 to the vertex multiplies the curvature by aPhi[0] = 5.653.</li>
+<li>It is held in ap_fixed&lt;15,2&gt;, range -2 to 2, and becomes 1.653.</li>
+<li>Only the KMTF vertex phi changes. The L1 SA muons use phi at station 1 and are bit for bit the same after the fix. muHLT is not affected.</li>
+</ul>
+<p class="code">KMTFCore.cc:570<br>ap_fixed&lt;BITSPARAM+1,2&gt;(aPhi_[step-1]) * K</p>
+</div>
+<div class="col">
+<table>
+<tr><th>Median of q times (vertex phi minus true phi)</th><th>released</th><th>fixed</th></tr>
+<tr><td>SingleMuPt10, 64 tracks</td><td>-0.229</td><td>+0.067</td></tr>
+<tr><td>ZMM, 54 tracks</td><td>-0.065</td><td>+0.014</td></tr>
+</table>
+<p style="margin-top:24px">The fixed vertex phi is closer to the true phi for 52 of 64 and 41 of 54 tracks. A bias of about +0.07 rad remains at 10 GeV, which is not understood.</p>
+</div>
+</div>
+<p class="source">One SingleMuPt10 file, 100 events, and ZMM file 1, 84 events. KMTF prompt tracks matched to a generator muon. q is the charge of the generator muon. Values in rad.</p>
+<div class="pg"></div>
+<aside>Measured on released and fixed reruns and checked by an independent recomputation. A search of the release finds no reader of the vertex phi apart from printouts. A bug report is drafted and not sent.</aside>
+</section>
