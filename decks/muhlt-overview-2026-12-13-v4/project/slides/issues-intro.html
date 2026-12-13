@@ -1,0 +1,30 @@
+<section id="issues-intro" class="divider">
+<h2>Issues found in the Phase-2 L1 muon emulation</h2>
+<p>Found while matching L1 SA muons to tracks. None of these emulator issues has been reported yet.</p>
+<div class="cols" style="margin-top:24px">
+<div class="col">
+<h3>Issues</h3>
+<ul>
+<li>Endcap SA muons dropped by a relevance cut in the GMT.</li>
+<li>Overlap SA muons lost because barrel stubs carry z in the eta field.</li>
+<li>KMTF vertex phi uses a wrapped constant.</li>
+<li>Two more wraps with no effect, and a product a fix must widen.</li>
+<li>Barrel SA eta flips sign above |eta| about 0.85, because the DT theta slope wraps.</li>
+<li>KMTF and OMTF duplicates are not cleaned against each other.</li>
+</ul>
+</div>
+<div class="col">
+<h3>Remedies</h3>
+<ul>
+<li>A bypass of the two GMT cuts, tested.</li>
+<li>Cleaning of KMTF and OMTF duplicates by stub position, tested, not adopted.</li>
+</ul>
+<h3 style="margin-top:24px">Observations, not established as issues</h3>
+<ul>
+<li>A barrel loss in the release, a file-to-file endcap difference, full-scale EMTF++ pT, and one SA muon built from stray hits.</li>
+</ul>
+</div>
+</div>
+<p class="pg">17</p>
+<aside>Each issue comes from a rerun of the emulator that reproduces the stored L1 SA muons. The next slide defines the words used.</aside>
+</section>

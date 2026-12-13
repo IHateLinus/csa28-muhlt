@@ -1,0 +1,24 @@
+SingleMuPt10: prompt barrel 279, found 244, lost 35
+  no released SA muon in the event: 6
+  nearest SA at the right phi (|dphi| < 0.05 at the found station) but |deta| >= 0.1: 18; |deta| 0.1-0.2: 10, 0.2-0.5: 5, >= 0.5: 3; max |dphi| 0.034
+  SA muons in the event but none within |dphi| 0.05: 11; their nearest SA |dphi| min 1.51
+  of the wrong-eta ones, SA eta has the same sign as truth: 17
+  lost with an SA within dR 0.1 of the MB1 position: 0
+  |eta| 0-0.2: lost 9 of 90
+  |eta| 0.2-0.4: lost 12 of 63
+  |eta| 0.4-0.7: lost 3 of 102
+  |eta| 0.7-0.83: lost 11 of 24
+  wrong-eta at truth |eta| >= 0.78: 5; SA eta closer to 0 than truth (|eta_SA| < |eta_truth| or opposite sign): 14 of 18
+  no SA near: lost muons in events with no SA 6 (events 3), others 11; |eta| of these 17+: 0.00 0.16 0.18 0.19 0.19 0.19 0.20 0.20 0.20 0.21 0.26 0.31 0.35 0.80 0.80 0.80 0.81
+ZMM: prompt barrel 131, found 110, lost 21
+  no released SA muon in the event: 1
+  nearest SA at the right phi (|dphi| < 0.05 at the found station) but |deta| >= 0.1: 18; |deta| 0.1-0.2: 12, 0.2-0.5: 5, >= 0.5: 1; max |dphi| 0.017
+  SA muons in the event but none within |dphi| 0.05: 2; their nearest SA |dphi| min 2.74
+  of the wrong-eta ones, SA eta has the same sign as truth: 18
+  lost with an SA within dR 0.1 of the MB1 position: 0
+  |eta| 0-0.2: lost 3 of 34
+  |eta| 0.2-0.4: lost 4 of 26
+  |eta| 0.4-0.7: lost 8 of 42
+  |eta| 0.7-0.83: lost 6 of 29
+  wrong-eta at truth |eta| >= 0.78: 4; SA eta closer to 0 than truth (|eta_SA| < |eta_truth| or opposite sign): 13 of 18
+  no SA near: lost muons in events with no SA 1 (events 1), others 2; |eta| of these 17+: 0.22 0.28 0.82

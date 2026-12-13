@@ -1,0 +1,18 @@
+<section id="barrel-eta-wrap">
+<h2>Barrel SA eta flips sign above |eta| about 0.85 because the DT theta slope wraps in 16 bits</h2>
+<div class="plotrow">
+<img src="/_blob/26dab485a60042e5cf823384c9a23f4f" alt="Left, DT theta stub slope k against the truth slope with the wrap line. Right, barrel SA eta against truth eta, the 31 barrel-edge muons circled" style="width:900px;height:489px">
+<div class="col">
+<ul class="small">
+<li>The DT emulator writes the theta slope as k, the slope times 2 to the 15, a plain int. The GMT stub conversion casts it to 16 bits, so a slope of 1 or more wraps to the opposite sign.</li>
+<li>A clamp exists, but only for stubs without a theta segment.</li>
+<li>The KMTF SA eta comes from the fitted slope alone, so it follows the wrapped k.</li>
+<li>In five samples the barrel SA eta has the opposite sign for 63 of 66 muons at truth |eta| 0.9 to 1.0, 34 of 42 at 1.0 to 1.3, 28 of 101 at 0.8 to 0.9 and 26 of 938 below 0.8. At 0.9 and above, 90 of the 97 lie on the predicted wrapped eta.</li>
+<li>SA eta between the two lines at |eta| 0.8 to 1.05 we infer comes from fits that mix wrapped and unwrapped stubs.</li>
+</ul>
+</div>
+</div>
+<p class="source">L1TPhase2GMTBarrelStubProcessor.cc line 146, ap_int&lt;16&gt; k, clamp at lines 165 to 173. KMTFCore.cc lines 1249 to 1252. Barrel SA muons associated by phi only, within 0.05 at MB1 or MB2, no eta bound. Left, SingleMuPt10 stubs.</p>
+<p class="pg">28</p>
+<aside>The sign counts are from the independent check, which confirmed the code chain line by line. The plot title still says not checked, and its 70 of 74 is the study number for |eta| 0.9 to 1.1.</aside>
+</section>

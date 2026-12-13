@@ -1,0 +1,11 @@
+SingleMuPt10: 500 events, per_muon.csv check 0 differing of 1000
+SingleMuPt100: 500 events, per_muon.csv check 0 differing of 1000
+ZMM: 435 events, per_muon.csv check 0 differing of 884
+TTbar: 200 events, per_muon.csv check 0 differing of 164
+BsToMuMu: 200 events, per_muon.csv check 0 differing of 422
+p1_hist_barrel.csv vs p1_hist.csv rows of region bmtf: 820 vs 820, identical: True
+p2_scan_barrel.csv vs p2_scan.csv rows of region bmtf: 395 vs 395, identical: True
+p1_hist_overlap.csv vs p1_hist.csv rows of region omtf: 820 vs 820, identical: True
+p2_scan_overlap.csv vs p2_scan.csv rows of region omtf: 490 vs 490, identical: True
+p1_hist_endcap.csv vs p1_hist.csv rows of region emtf: 820 vs 820, identical: True
+p2_scan_endcap.csv vs p2_scan.csv rows of region emtf: 490 vs 490, identical: True

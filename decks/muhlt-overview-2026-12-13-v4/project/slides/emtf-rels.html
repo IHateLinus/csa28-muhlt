@@ -1,0 +1,28 @@
+<section id="emtf-rels">
+<h2>169 of 444 endcap muons lose their L1 SA muon at a relevance cut in the GMT</h2>
+<div class="cols">
+<div class="col">
+<ul>
+<li>EMTF++ gives each track a relevance score of at most 127. The GMT keeps an EMTF++ track only if the score is exactly 127.</li>
+<li>All 169 lost muons have a valid in-time EMTF++ track within dR 0.3. None scores 127.</li>
+<li>For 165 of them the relevance cut is the only cut failed. The other 4 also fail the track quality cut.</li>
+<li>Without the relevance cut 439 or 440 of 444 are found, in two independent counts. 440 equals 275 plus 165.</li>
+</ul>
+<p class="code">Phase2L1TGMTFwdMuonTranslator.cc:131<br>if (track.emtfRels() != 127) { continue; }</p>
+</div>
+<div class="col">
+<table>
+<tr><th>|eta|</th><th>lost</th></tr>
+<tr><td>1.24 to 1.4</td><td>0 of 44</td></tr>
+<tr><td>1.4 to 1.6</td><td>19 of 86</td></tr>
+<tr><td>1.6 to 1.8</td><td>17 of 94</td></tr>
+<tr><td>1.8 to 2.0</td><td>19 of 70</td></tr>
+<tr><td>2.0 to 2.2</td><td>40 of 70</td></tr>
+<tr><td>2.2 to 2.4</td><td>74 of 80</td></tr>
+</table>
+</div>
+</div>
+<p class="source">RelValSingleMuPt10, 500 events, prompt 10 GeV muons at |eta| 1.24 to 2.4. Lost means not found, as defined on the words slide.</p>
+<p class="pg">19</p>
+<aside>Measured on a rerun of the emulator and checked by an independent recomputation. The relevance score comes from a network lookup table (ActivationLut.cc), where only 30 of 1024 addresses give 127. The bypass study counts 439 without the cut, its check 440, not investigated.</aside>
+</section>

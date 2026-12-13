@@ -1,0 +1,13 @@
+<section id="kmtf-other-wraps">
+<h2>Two more KMTF constants wrap with no effect, and a fix must widen the product too</h2>
+<table>
+<tr><th>Where</th><th>Value</th><th>Becomes</th><th>Effect today</th></tr>
+<tr><td>KMTFCore.cc:582</td><td>aPhiB[0] = -2.02 in ap_fixed&lt;14,1&gt;</td><td>-0.020</td><td>none, overwritten at step 1</td></tr>
+<tr><td>KMTFCore.cc:584</td><td>bPhiB[0] = -1 in ap_ufixed&lt;15,1&gt;</td><td>+1.0</td><td>none, overwritten at step 1</td></tr>
+<tr><td>KMTFCore.cc:570</td><td>16-bit product of the wrapped constant and K</td><td>wraps for |K| above 19820</td><td>vertex phi of 1 displaced-list track per sample</td></tr>
+</table>
+<p style="margin-top:40px">With the correct 5.653 the 16-bit product would overflow for |K| above 5796, pT below about 4.5 GeV. So a fix of aPhi[0] must widen the product too.</p>
+<p class="source">Same reruns as the previous slide. K is the track curvature at the muon station in hardware units. The displaced list is the second KMTF track list, cleaned with the ranking without vertex constraint.</p>
+<p class="pg">27</p>
+<aside>Measured with a compiled test of the conversions and on the released and fixed reruns, and checked by an independent recomputation. All other configured KMTF constants are in range. The gain lookup tables were not checked.</aside>
+</section>

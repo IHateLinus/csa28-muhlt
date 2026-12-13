@@ -1,0 +1,17 @@
+<section id="gmt-dedup">
+<h2>Stubs of one muon seen by two track finders sit at the same phi but never compare equal</h2>
+<div class="plotrow">
+<img src="/_blob/cd748e461bdd99ffcd1f882ea9fd4daf" alt="Distance in phi between two stubs in one chamber, for one muon seen by two track finders, for pairs with an unmatched candidate, and for two different stubs, three samples" style="width:900px;height:605px">
+<div class="col">
+<ul class="small">
+<li>The GMT cleans KMTF against OMTF SA muons only through stubs that compare exactly equal.</li>
+<li>OMTF candidates carry hybrid copies of the DT stubs, with coordinates divided by 256 and quality set to 3, so a KMTF stub and its copy never compare equal. This is read from the code.</li>
+<li>952 of the 964 same-muon stub pairs have the same phi. 12 lie at 0.004 to 0.021 rad, 10 of them OMTF and EMTF++ pairs. The 964 include 864 OMTF and EMTF++ pairs. Not checked.</li>
+<li>Two different stubs in one barrel chamber can come as close, 5 or 6 pairs per sample within 0.001 rad. In SingleMuPt10 one pair in each panel sits at exactly the same phi. Not checked.</li>
+</ul>
+</div>
+</div>
+<p class="source">SingleMuPt10 500, ZMM 260, TTbar 200 events, bypass with relevance at least 120 and barrel stub eta from z. Code, Phase2L1TGMTStubProducer.cc lines 84 to 88 and MuonStub.cc lines 52 to 77.</p>
+<p class="pg">15</p>
+<aside>The stub pair counts are not independently checked. The check confirmed that KMTF and OMTF copies of one stub differ in coord1, coord2 and quality.</aside>
+</section>

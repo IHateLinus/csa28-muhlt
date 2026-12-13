@@ -1,0 +1,35 @@
+<section id="outside-in-sa">
+<h2>Outside-in matches L1 standalone muons to general tracks at the muon station</h2>
+<div class="cols3">
+<div class="col">
+<h3>Why standalone muons</h3>
+<ul>
+<li>Path B first used L1 tracker muons, as the release does.</li>
+<li>In TTbar, 34 of 46 truth muons with |eta| below 0.8 and pT above 10 GeV have no L1 tracker muon. This count is not checked.</li>
+<li>So outside-in also starts from the L1 standalone (SA) muons. Path B still uses the L1 tracker muons as well.</li>
+<li>The Global Muon Trigger (GMT) builds them from the Kalman (KMTF), overlap (OMTF) and endcap (EMTF++) track finders.</li>
+</ul>
+</div>
+<div class="col">
+<h3>Where the SA phi is</h3>
+<ul>
+<li>Barrel SA phi is at the first DT station (MB1), also for muons with no MB1 hits.</li>
+<li>Overlap and endcap SA muons are compared at CSC station 2 (ME2).</li>
+<li>The general track is swum out to that surface.</li>
+<li>For 24 SingleMuPt10 muons without MB1 hits, 68% of |dphi| is below 0.010 at MB1 and 0.032 at station 2 (MB2). This is not checked.</li>
+</ul>
+</div>
+<div class="col">
+<h3>Windows</h3>
+<ul>
+<li>|dphi| &lt; 0.08 everywhere.</li>
+<li>|deta| &lt; 0.5 in the barrel, about one DT wheel length seen from MB1.</li>
+<li>|deta| &lt; 0.1 in overlap and endcap.</li>
+<li>deta uses the track eta at the vertex.</li>
+</ul>
+</div>
+</div>
+<p class="source">The TTbar count uses 200 events and all truth muons of the hard interaction, prompt or not, unlike the prompt muons above 2 GeV on the next slide.</p>
+<p class="pg">4</p>
+<aside>The barrel SA eta is coarse, hence the wide barrel window. The barrel track finder rerun in our job reproduces every stored barrel SA muon.</aside>
+</section>
