@@ -1,0 +1,39 @@
+<section id="two-paths">
+<h2>muHLT is a second HLT muon path beside the release</h2>
+<svg aria-label="Path A, the release, goes from L1 tracker muons through L2 seeds and inside-out iterations that build new tracks to the HLT muon. Path B goes from the L1 muon along two routes that both use only the HLT general tracks. Inside-out starts from the L1 muon direction at the origin and looks for a general track and muon segments. Outside-in starts from an L2 or L1 standalone muon and matches it to a general track at the muon station. Both kinds are kept, and duplicates between them are handled in a later step." width="1664" height="420" viewBox="0 0 1664 420">
+<defs><marker id="ar" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#4A5568"/></marker></defs>
+<text x="0" y="34" font-family="Space Grotesk, Arial" font-size="30" font-weight="600" fill="#14213D">Path A, release</text>
+<rect x="0" y="54" width="360" height="90" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="180" y="108" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">L1 tracker muon</text>
+<rect x="470" y="54" width="660" height="90" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="800" y="94" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">L2 seeds and inside-out iterations</text>
+<text x="800" y="128" text-anchor="middle" font-family="Inter, Arial" font-size="24" fill="#C2410C">builds new tracks</text>
+<rect x="1240" y="54" width="424" height="90" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="1452" y="108" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">HLT muon</text>
+<line x1="360" y1="99" x2="466" y2="99" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="1130" y1="99" x2="1236" y2="99" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<text x="0" y="214" font-family="Space Grotesk, Arial" font-size="30" font-weight="600" fill="#14213D">Path B, muHLT</text>
+<rect x="0" y="234" width="360" height="80" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="180" y="282" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">L1 muon direction</text>
+<rect x="0" y="334" width="360" height="80" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="180" y="382" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">L2 or L1 SA muon</text>
+<rect x="470" y="234" width="660" height="80" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="800" y="282" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">Inside-out, general track at the origin</text>
+<rect x="470" y="334" width="660" height="80" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="800" y="382" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">Outside-in, general track at the muon station</text>
+<rect x="1240" y="234" width="424" height="180" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="1452" y="312" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">both kinds kept</text>
+<text x="1452" y="350" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">duplicates handled later</text>
+<line x1="360" y1="274" x2="466" y2="274" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="360" y1="374" x2="466" y2="374" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="1130" y1="274" x2="1236" y2="274" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="1130" y1="374" x2="1236" y2="374" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+</svg>
+<ul class="bottom">
+<li>Path A is the release, seeded only by L1 tracker muons. It is read from the HLT products stored in the RelVal files, with no HLT rerun.</li>
+<li>Path B uses only the HLT general tracks, cheap and fast, with no global fits. An L2 muon is the HLT standalone muon built from muon hits.</li>
+<li>Both kinds are kept. Duplicates are not studied, inside-out has no results, and the paths are not compared yet.</li>
+</ul>
+<div class="pg"></div>
+<aside>Path A is the reference, kept as released. Path B is the alternative. Everything shown next is outside-in from L1 standalone muons.</aside>
+</section>

@@ -1,0 +1,17 @@
+<section id="gmt-bypass">
+<h2>Two GMT changes recover 136 of 169 lost endcap and 32 of 34 lost overlap SingleMuPt10 muons</h2>
+<table>
+<tr><th>Variant</th><th>SingleMu barrel</th><th>SingleMu overlap</th><th>SingleMu endcap</th><th>ZMM overlap</th><th>ZMM endcap</th><th>Unmatched per event, SingleMu</th><th>ZMM</th><th>TTbar</th></tr>
+<tr><td style="white-space:nowrap">Released</td><td>244/279</td><td>99/133</td><td>275/444</td><td>57/78</td><td>159/175</td><td>0.16</td><td>0.18</td><td>0.09</td></tr>
+<tr><td style="white-space:nowrap">Both changes</td><td>251/279</td><td>131/133</td><td>411/444</td><td>78/78</td><td>170/175</td><td>0.19</td><td>0.22</td><td>0.13</td></tr>
+<tr><td style="white-space:nowrap">No relevance cut</td><td>244/279</td><td>100/133</td><td>439/444, check 440</td><td>57/78</td><td>175/175</td><td>0.81</td><td>0.95</td><td>0.92</td></tr>
+</table>
+<ul style="margin-top:24px">
+<li>Both changes means EMTF++ relevance at least 120 in place of exactly 127, and a barrel stub eta computed from z.</li>
+<li>Duplicates grow. In SingleMu, found muons with two or more SA muons go from 17 of 244 to 27 of 251 in the barrel and from 11 of 99 to 29 of 131 in the overlap. Most added ones pair a KMTF and an OMTF SA muon, which the GMT does not clean against each other.</li>
+<li>Unmatched SA muons have no truth muon of the hard interaction within dR 0.3 at a station. Pileup muons are not in the truth, so this is an upper bound on fakes.</li>
+</ul>
+<p class="source">SingleMuPt10 500 events, ZMM files 1 to 3 with 260 events, TTbar 200 events. Prompt truth muons above 2 GeV by true |eta|, barrel below 0.83, overlap 0.83 to 1.24, endcap 1.24 to 2.4. Found means an SA muon within dR 0.1 at station 2.</p>
+<div class="pg"></div>
+<aside>Checked by an independent recomputation from the bypass outputs and the truth ntuples. It agrees on every count but the one marked in the table, which is not investigated. Dropping the relevance cut finds almost all endcap muons but adds many unmatched SA muons. Found uses station 1 when a muon has no station 2 position. The bypass is a test copy, not a proposed fix.</aside>
+</section>

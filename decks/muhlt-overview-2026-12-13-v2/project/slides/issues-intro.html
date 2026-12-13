@@ -1,0 +1,27 @@
+<section id="issues-intro" class="divider">
+<h2>Issues found in the Phase-2 L1 muon emulation</h2>
+<p>Found while matching L1 SA muons to tracks. The Global Muon Trigger (GMT) builds the SA muons from the tracks of three track finders, the Kalman track finder (KMTF) in the barrel, the overlap track finder (OMTF) and the endcap track finder (EMTF++). None of these emulator issues has been reported yet.</p>
+<div class="cols" style="margin-top:24px">
+<div class="col">
+<h3>Issues, one slide each</h3>
+<ul>
+<li>Endcap SA muons dropped by a relevance cut in the GMT.</li>
+<li>Overlap SA muons lost because barrel stubs carry z in the eta field.</li>
+<li>KMTF vertex phi uses a wrapped constant.</li>
+<li>Two more wraps with no effect, and a product a fix must widen.</li>
+</ul>
+</div>
+<div class="col">
+<h3>A remedy, tested</h3>
+<ul>
+<li>A bypass of the two GMT cuts.</li>
+</ul>
+<h3 style="margin-top:24px">Observations, not established as issues</h3>
+<ul>
+<li>Listed so they are not lost.</li>
+</ul>
+</div>
+</div>
+<div class="pg"></div>
+<aside>Each issue comes from a rerun of the emulator that reproduces the stored L1 SA muons.</aside>
+</section>
