@@ -1,0 +1,98 @@
+=== sample singlemu-500 | EDM events 500 | truth events 500 | EDM events with truth 500 | distinct EDM ids 500
+truth muons (prompt, pT>2, |eta|<2.4): {'barrel': 284, 'endcap': 444, 'overlap': 134} total 862 | without any station position: {'barrel': 5, 'overlap': 1} total 6
+N below = muons with a reference position: {'barrel': 279, 'overlap': 133, 'endcap': 444} total 856
+
+-- efficiency and duplicates (found = SA within dR<0.1 of reference; duplicate = found with >=2 SA within dR<0.1)
+   68% Clopper-Pearson intervals in brackets
+sar120bz      | found 793/856 = 0.9264 [0.9164,0.9354] | barrel found 251/279 dup 27/251 | overlap found 131/133 dup 29/131 | endcap found 411/444 dup 66/411
+sar120bzoff   | found 793/856 = 0.9264 [0.9164,0.9354] | barrel found 251/279 dup 27/251 | overlap found 131/133 dup 29/131 | endcap found 411/444 dup 66/411
+sar120bzd1    | found 793/856 = 0.9264 [0.9164,0.9354] | barrel found 251/279 dup 19/251 | overlap found 131/133 dup 22/131 | endcap found 411/444 dup 66/411
+sar120bzd30   | found 793/856 = 0.9264 [0.9164,0.9354] | barrel found 251/279 dup 19/251 | overlap found 131/133 dup 22/131 | endcap found 411/444 dup 66/411
+sar120bzd30e  | found 793/856 = 0.9264 [0.9164,0.9354] | barrel found 251/279 dup 19/251 | overlap found 131/133 dup 22/131 | endcap found 411/444 dup 66/411
+
+-- SA counts and unmatched SA (no truth TP with pT>=0.5, any vertex, with any station position within dR<0.3)
+   events used 500
+sar120bz      SA total 1037 (B 342 O 177 E 518) | unmatched total 94 = 0.188/ev | B 51 (0.102/ev) O 31 (0.062/ev) E 12 (0.024/ev)
+sar120bzoff   SA total 1037 (B 342 O 177 E 518) | unmatched total 94 = 0.188/ev | B 51 (0.102/ev) O 31 (0.062/ev) E 12 (0.024/ev)
+sar120bzd1    SA total 977 (B 282 O 177 E 518) | unmatched total 59 = 0.118/ev | B 16 (0.032/ev) O 31 (0.062/ev) E 12 (0.024/ev)
+sar120bzd30   SA total 977 (B 282 O 177 E 518) | unmatched total 59 = 0.118/ev | B 16 (0.032/ev) O 31 (0.062/ev) E 12 (0.024/ev)
+sar120bzd30e  SA total 977 (B 282 O 177 E 518) | unmatched total 59 = 0.118/ev | B 16 (0.032/ev) O 31 (0.062/ev) E 12 (0.024/ev)
+
+-- identity of SA collections between variants (events where the collection differs, compared as sorted lists of (tf,hwpt,eta,phi,qual,stub keys))
+sar120bz      vs sar120bzoff  : events differing 0 (ignoring stubs: 0) of 500
+sar120bz      vs sar120bzd1   : events differing 38 (ignoring stubs: 38) of 500
+sar120bz      vs sar120bzd30  : events differing 38 (ignoring stubs: 38) of 500
+sar120bz      vs sar120bzd30e : events differing 38 (ignoring stubs: 38) of 500
+sar120bzoff   vs sar120bzd1   : events differing 38 (ignoring stubs: 38) of 500
+sar120bzoff   vs sar120bzd30  : events differing 38 (ignoring stubs: 38) of 500
+sar120bzoff   vs sar120bzd30e : events differing 38 (ignoring stubs: 38) of 500
+sar120bzd1    vs sar120bzd30  : events differing 0 (ignoring stubs: 0) of 500
+sar120bzd1    vs sar120bzd30e : events differing 0 (ignoring stubs: 0) of 500
+sar120bzd30   vs sar120bzd30e : events differing 0 (ignoring stubs: 0) of 500
+
+-- truth muons lost or gained relative to sar120bzoff (found status), and duplicate status changes
+sar120bz: lost 0 gained 0 | duplicates removed 0 added 0
+sar120bzd1: lost 0 gained 0 | duplicates removed 15 added 0
+   DUP-REMOVED run:lumi:evt 1:11:1064 tp#0 overlap pT 9.99 eta -0.838 phi -1.814
+   DUP-REMOVED run:lumi:evt 1:11:1064 tp#1 overlap pT 9.99 eta 0.838 phi 1.328
+   DUP-REMOVED run:lumi:evt 1:42:4103 tp#1 barrel pT 10.00 eta 0.804 phi 1.770
+   DUP-REMOVED run:lumi:evt 1:80:7926 tp#0 overlap pT 9.99 eta 0.845 phi -0.322
+   DUP-REMOVED run:lumi:evt 1:80:7963 tp#1 overlap pT 9.99 eta -0.833 phi -0.669
+   DUP-REMOVED run:lumi:evt 1:80:7967 tp#0 overlap pT 10.00 eta 0.865 phi 0.707
+   DUP-REMOVED run:lumi:evt 1:80:7998 tp#0 barrel pT 9.99 eta -0.821 phi -0.919
+   DUP-REMOVED run:lumi:evt 1:80:7998 tp#1 barrel pT 9.99 eta 0.821 phi 2.223
+   DUP-REMOVED run:lumi:evt 1:40:3935 tp#0 overlap pT 10.01 eta 0.847 phi -1.475
+   DUP-REMOVED run:lumi:evt 1:40:3935 tp#1 overlap pT 10.01 eta -0.847 phi 1.666
+   DUP-REMOVED run:lumi:evt 1:83:8233 tp#0 barrel pT 10.01 eta -0.748 phi -2.803
+   DUP-REMOVED run:lumi:evt 1:83:8233 tp#1 barrel pT 10.01 eta 0.748 phi 0.338
+   DUP-REMOVED run:lumi:evt 1:83:8260 tp#0 barrel pT 10.00 eta 0.763 phi 0.987
+   DUP-REMOVED run:lumi:evt 1:83:8276 tp#0 barrel pT 10.01 eta -0.767 phi -2.176
+   DUP-REMOVED run:lumi:evt 1:83:8276 tp#1 barrel pT 10.01 eta 0.767 phi 0.965
+sar120bzd30: lost 0 gained 0 | duplicates removed 15 added 0
+   DUP-REMOVED run:lumi:evt 1:11:1064 tp#0 overlap pT 9.99 eta -0.838 phi -1.814
+   DUP-REMOVED run:lumi:evt 1:11:1064 tp#1 overlap pT 9.99 eta 0.838 phi 1.328
+   DUP-REMOVED run:lumi:evt 1:42:4103 tp#1 barrel pT 10.00 eta 0.804 phi 1.770
+   DUP-REMOVED run:lumi:evt 1:80:7926 tp#0 overlap pT 9.99 eta 0.845 phi -0.322
+   DUP-REMOVED run:lumi:evt 1:80:7963 tp#1 overlap pT 9.99 eta -0.833 phi -0.669
+   DUP-REMOVED run:lumi:evt 1:80:7967 tp#0 overlap pT 10.00 eta 0.865 phi 0.707
+   DUP-REMOVED run:lumi:evt 1:80:7998 tp#0 barrel pT 9.99 eta -0.821 phi -0.919
+   DUP-REMOVED run:lumi:evt 1:80:7998 tp#1 barrel pT 9.99 eta 0.821 phi 2.223
+   DUP-REMOVED run:lumi:evt 1:40:3935 tp#0 overlap pT 10.01 eta 0.847 phi -1.475
+   DUP-REMOVED run:lumi:evt 1:40:3935 tp#1 overlap pT 10.01 eta -0.847 phi 1.666
+   DUP-REMOVED run:lumi:evt 1:83:8233 tp#0 barrel pT 10.01 eta -0.748 phi -2.803
+   DUP-REMOVED run:lumi:evt 1:83:8233 tp#1 barrel pT 10.01 eta 0.748 phi 0.338
+   DUP-REMOVED run:lumi:evt 1:83:8260 tp#0 barrel pT 10.00 eta 0.763 phi 0.987
+   DUP-REMOVED run:lumi:evt 1:83:8276 tp#0 barrel pT 10.01 eta -0.767 phi -2.176
+   DUP-REMOVED run:lumi:evt 1:83:8276 tp#1 barrel pT 10.01 eta 0.767 phi 0.965
+sar120bzd30e: lost 0 gained 0 | duplicates removed 15 added 0
+   DUP-REMOVED run:lumi:evt 1:11:1064 tp#0 overlap pT 9.99 eta -0.838 phi -1.814
+   DUP-REMOVED run:lumi:evt 1:11:1064 tp#1 overlap pT 9.99 eta 0.838 phi 1.328
+   DUP-REMOVED run:lumi:evt 1:42:4103 tp#1 barrel pT 10.00 eta 0.804 phi 1.770
+   DUP-REMOVED run:lumi:evt 1:80:7926 tp#0 overlap pT 9.99 eta 0.845 phi -0.322
+   DUP-REMOVED run:lumi:evt 1:80:7963 tp#1 overlap pT 9.99 eta -0.833 phi -0.669
+   DUP-REMOVED run:lumi:evt 1:80:7967 tp#0 overlap pT 10.00 eta 0.865 phi 0.707
+   DUP-REMOVED run:lumi:evt 1:80:7998 tp#0 barrel pT 9.99 eta -0.821 phi -0.919
+   DUP-REMOVED run:lumi:evt 1:80:7998 tp#1 barrel pT 9.99 eta 0.821 phi 2.223
+   DUP-REMOVED run:lumi:evt 1:40:3935 tp#0 overlap pT 10.01 eta 0.847 phi -1.475
+   DUP-REMOVED run:lumi:evt 1:40:3935 tp#1 overlap pT 10.01 eta -0.847 phi 1.666
+   DUP-REMOVED run:lumi:evt 1:83:8233 tp#0 barrel pT 10.01 eta -0.748 phi -2.803
+   DUP-REMOVED run:lumi:evt 1:83:8233 tp#1 barrel pT 10.01 eta 0.748 phi 0.338
+   DUP-REMOVED run:lumi:evt 1:83:8260 tp#0 barrel pT 10.00 eta 0.763 phi 0.987
+   DUP-REMOVED run:lumi:evt 1:83:8276 tp#0 barrel pT 10.01 eta -0.767 phi -2.176
+   DUP-REMOVED run:lumi:evt 1:83:8276 tp#1 barrel pT 10.01 eta 0.767 phi 0.965
+
+-- stub sharing: pairs of SA candidates from two different track finders, both within dR<0.1 of the same truth muon reference
+ collection: inputs (inputs = l1tKMTFMuonsGmt:prompt + fwdr120bz:prompt, before the ghost cleaner)
+   BMTF-OMTF: {'pairs': 21, 'exact-equal stub': 0, 'same stub ref': 0, 'same chamber': 21, 'same chamber and bx': 21, 'same chamber, no exact-equal': 21, 'non-equal same-chamber stub pair present': 21, '  of which min|dphi|==0': 21, '  of which 0<min|dphi|<=0.001': 0, '  of which 0.001<min|dphi|<=0.03': 0, '  of which min|dphi|>0.03': 0, 'pairs in overlap': 13, 'pairs in barrel': 8}
+     min|dphi(offline_coord1)| same-chamber values (n=21): 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000
+     min|dphi(offline_coord1)| same-chamber non-equal values (n=21): 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000
+   EMTF-OMTF: {'pairs': 145, 'exact-equal stub': 145, 'same stub ref': 145, 'same chamber': 145, 'same chamber and bx': 145, 'same chamber, no exact-equal': 0, 'pairs in endcap': 116, 'pairs in overlap': 29, 'non-equal same-chamber stub pair present': 3, '  of which min|dphi|==0': 0, '  of which 0<min|dphi|<=0.001': 0, '  of which 0.001<min|dphi|<=0.03': 3, '  of which min|dphi|>0.03': 0}
+     min|dphi(offline_coord1)| same-chamber values (n=145): 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000 ...
+     min|dphi(offline_coord1)| same-chamber non-equal values (n=3): 0.01629, 0.01745, 0.02095
+ collection: sar120bzoff 
+   BMTF-OMTF: {'pairs': 21, 'exact-equal stub': 0, 'same stub ref': 0, 'same chamber': 21, 'same chamber and bx': 21, 'same chamber, no exact-equal': 21, 'non-equal same-chamber stub pair present': 21, '  of which min|dphi|==0': 21, '  of which 0<min|dphi|<=0.001': 0, '  of which 0.001<min|dphi|<=0.03': 0, '  of which min|dphi|>0.03': 0, 'pairs in overlap': 13, 'pairs in barrel': 8}
+     min|dphi(offline_coord1)| same-chamber values (n=21): 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000
+     min|dphi(offline_coord1)| same-chamber non-equal values (n=21): 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000
+   EMTF-OMTF: {'pairs': 1, 'exact-equal stub': 0, 'same stub ref': 0, 'same chamber': 0, 'same chamber and bx': 0, 'same chamber, no exact-equal': 0, 'pairs in overlap': 1}
+ collection: sar120bzd30 
+   EMTF-OMTF: {'pairs': 1, 'exact-equal stub': 0, 'same stub ref': 0, 'same chamber': 0, 'same chamber and bx': 0, 'same chamber, no exact-equal': 0, 'pairs in overlap': 1}

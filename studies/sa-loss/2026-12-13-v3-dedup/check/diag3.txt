@@ -1,0 +1,34 @@
+singlemu-500 (1, 11, 1008) BMTF pt 7.7 eta 0.701 phi -2.736 nstub 2 | OMTF sharing chambers: ['pt 10.0 eta -1.040 phi -2.754'] | truth nearest in phi: |dphi| 0.002 eta -1.008 pt 10.0
+singlemu-500 (1, 11, 1028) BMTF pt 8.5 eta 0.673 phi -2.614 nstub 2 | OMTF sharing chambers: ['pt 8.0 eta -1.052 phi -2.629'] | truth nearest in phi: |dphi| 0.001 eta -1.038 pt 10.0
+singlemu-500 (1, 11, 1028) BMTF pt 7.4 eta -0.642 phi 0.989 nstub 2 | OMTF sharing chambers: ['pt 10.0 eta 1.043 phi 1.006'] | truth nearest in phi: |dphi| 0.001 eta 1.026 pt 10.0
+singlemu-500 (1, 11, 1035) BMTF pt 8.1 eta -0.399 phi -3.006 nstub 2 | OMTF sharing chambers: ['pt 10.0 eta 0.966 phi -3.022'] | truth nearest in phi: |dphi| 0.000 eta 0.951 pt 10.0
+singlemu-500 (1, 11, 1035) BMTF pt 7.8 eta 0.783 phi 0.594 nstub 2 | OMTF sharing chambers: ['pt 8.0 eta -0.911 phi 0.611'] | truth nearest in phi: |dphi| 0.002 eta -0.958 pt 10.0
+singlemu-500 (1, 11, 1083) BMTF pt 9.1 eta -0.783 phi -2.151 nstub 2 | OMTF sharing chambers: ['pt 10.0 eta 0.917 phi -2.135'] | truth nearest in phi: |dphi| 0.000 eta 0.963 pt 10.0
+singlemu-500 (1, 11, 1083) BMTF pt 8.0 eta 0.781 phi 0.534 nstub 2 | OMTF sharing chambers: ['pt 8.0 eta -0.969 phi 0.518'] | truth nearest in phi: |dphi| 0.000 eta -0.939 pt 10.0
+singlemu-500 (1, 11, 1098) BMTF pt 6.9 eta 0.710 phi 1.563 nstub 2 | OMTF sharing chambers: ['pt 8.0 eta -1.006 phi 1.546'] | truth nearest in phi: |dphi| 0.000 eta -1.001 pt 10.0
+singlemu-500 (1, 42, 4134) BMTF pt 6.9 eta -0.778 phi -1.401 nstub 2 | OMTF sharing chambers: ['pt 10.0 eta 1.003 phi -1.420'] | truth nearest in phi: |dphi| 0.000 eta 0.978 pt 10.0
+singlemu-500 (1, 42, 4139) BMTF pt 8.2 eta -0.730 phi -1.838 nstub 2 | OMTF sharing chambers: ['pt 10.0 eta 1.009 phi -1.819'] | truth nearest in phi: |dphi| 0.002 eta 0.973 pt 10.0
+singlemu-500 (1, 42, 4141) BMTF pt 11.9 eta 0.070 phi -0.744 nstub 3 | OMTF sharing chambers: ['pt 8.0 eta 0.859 phi -0.729'] | truth nearest in phi: |dphi| 0.002 eta 0.828 pt 10.0
+singlemu-500 (1, 42, 4144) BMTF pt 6.7 eta 0.720 phi -1.695 nstub 2 | OMTF sharing chambers: ['pt 10.0 eta -0.969 phi -1.718'] | truth nearest in phi: |dphi| 0.002 eta -0.930 pt 10.0
+== singlemu-500 removed BMTF with no truth within dR<0.3: 35 {'truth within |dphi|<0.1': 35, 'same eta sign as that truth': 4, 'has OMTF sharing chamber': 35, 'OMTF partner dR<0.3 to truth': 35}
+zmm-260 (1, 114, 11319) BMTF pt 43.3 eta 0.802 phi 2.605 nstub 2 | OMTF sharing chambers: ['pt 35.0 eta -0.973 phi 2.600'] | truth nearest in phi: |dphi| 0.001 eta -0.968 pt 41.7
+zmm-260 (1, 114, 11332) BMTF pt 16.0 eta -0.387 phi -2.297 nstub 2 | OMTF sharing chambers: ['pt 70.0 eta -1.040 phi -2.294'] | truth nearest in phi: |dphi| 0.001 eta -1.034 pt 39.1
+zmm-260 (1, 114, 11334) BMTF pt 46.4 eta -0.151 phi -0.528 nstub 3 | OMTF sharing chambers: ['pt 35.0 eta -0.973 phi -0.525'] | truth nearest in phi: |dphi| 0.000 eta -0.884 pt 37.5
+zmm-260 (1, 114, 11342) BMTF pt 17.8 eta -0.824 phi 1.711 nstub 2 | OMTF sharing chambers: ['pt 22.0 eta 0.966 phi 1.720'] | truth nearest in phi: |dphi| 0.002 eta 0.933 pt 23.1
+zmm-260 (1, 114, 11343) BMTF pt 37.1 eta -0.835 phi 2.717 nstub 2 | OMTF sharing chambers: ['pt 45.0 eta 0.969 phi 2.721'] | truth nearest in phi: |dphi| 0.001 eta 0.940 pt 60.5
+zmm-260 (1, 114, 11354) BMTF pt 31.3 eta 0.734 phi 0.400 nstub 2 | OMTF sharing chambers: ['pt 35.0 eta -1.015 phi 0.403'] | truth nearest in phi: |dphi| 0.000 eta -0.991 pt 37.7
+zmm-260 (1, 114, 11359) BMTF pt 19.8 eta -0.634 phi 2.497 nstub 2 | OMTF sharing chambers: ['pt 26.0 eta 1.077 phi 2.503'] | truth nearest in phi: |dphi| 0.000 eta 1.033 pt 29.0
+zmm-260 (1, 114, 11360) BMTF pt 16.1 eta -0.110 phi -1.765 nstub 2 | OMTF sharing chambers: ['pt 50.0 eta 0.859 phi -1.774'] | truth nearest in phi: |dphi| 0.004 eta 0.886 pt 39.6
+zmm-260 (1, 114, 11377) BMTF pt 40.9 eta -0.686 phi -2.679 nstub 2 | OMTF sharing chambers: ['pt 35.0 eta 1.006 phi -2.684'] | truth nearest in phi: |dphi| 0.001 eta 1.024 pt 41.3
+zmm-260 (1, 114, 11391) BMTF pt 5.4 eta -0.854 phi -2.120 nstub 2 | OMTF sharing chambers: ['pt 5.0 eta 0.914 phi -2.092'] | truth nearest in phi: |dphi| 1.005 eta -1.604 pt 32.0
+zmm-260 (1, 114, 11398) BMTF pt 18.3 eta 0.468 phi 2.638 nstub 3 | OMTF sharing chambers: ['pt 16.0 eta 0.813 phi 2.649'] | truth nearest in phi: |dphi| 0.001 eta 0.802 pt 16.9
+zmm-260 (1, 116, 11509) BMTF pt 37.8 eta 0.729 phi -2.405 nstub 2 | OMTF sharing chambers: ['pt 80.0 eta -0.957 phi -2.402'] | truth nearest in phi: |dphi| 0.001 eta -0.921 pt 103.3
+== zmm-260 removed BMTF with no truth within dR<0.3: 31 {'truth within |dphi|<0.1': 30, 'same eta sign as that truth': 4, 'has OMTF sharing chamber': 31, 'OMTF partner dR<0.3 to truth': 30}
+ttbar-200 (1, 76, 7507) BMTF pt 17.1 eta 0.611 phi 0.298 nstub 2 | OMTF sharing chambers: ['pt 45.0 eta -1.040 phi 0.301'] | truth nearest in phi: |dphi| 0.002 eta -1.033 pt 46.1
+ttbar-200 (1, 76, 7509) BMTF pt 3.2 eta 0.779 phi 0.156 nstub 2 | OMTF sharing chambers: ['pt 10.0 eta 0.788 phi 0.228', 'pt 10.0 eta 0.788 phi 0.228'] | truth nearest in phi: |dphi| 2.913 eta -0.692 pt 29.8
+ttbar-200 (1, 76, 7575) BMTF pt 18.6 eta 0.795 phi 0.476 nstub 2 | OMTF sharing chambers: ['pt 24.0 eta -0.973 phi 0.469'] | truth nearest in phi: |dphi| 0.000 eta -0.925 pt 23.2
+ttbar-200 (1, 76, 7592) BMTF pt 57.0 eta 0.008 phi -3.016 nstub 3 | OMTF sharing chambers: ['pt 50.0 eta 0.844 phi -3.020'] | truth nearest in phi: |dphi| 0.000 eta 0.860 pt 59.7
+ttbar-200 (1, 52, 5154) BMTF pt 15.8 eta -0.758 phi 0.917 nstub 2 | OMTF sharing chambers: ['pt 20.0 eta 0.966 phi 0.908'] | truth nearest in phi: |dphi| 0.000 eta 0.966 pt 24.8
+ttbar-200 (1, 52, 5168) BMTF pt 67.4 eta -0.625 phi 0.251 nstub 2 | OMTF sharing chambers: ['pt 45.0 eta 0.859 phi 0.251'] | truth nearest in phi: |dphi| 0.001 eta 0.816 pt 74.9
+ttbar-200 (1, 52, 5196) BMTF pt 5.2 eta 0.720 phi -3.117 nstub 2 | OMTF sharing chambers: ['pt 6.0 eta -1.003 phi 3.133'] | truth nearest in phi: |dphi| 0.002 eta -0.993 pt 6.8
+== ttbar-200 removed BMTF with no truth within dR<0.3: 7 {'truth within |dphi|<0.1': 6, 'same eta sign as that truth': 1, 'has OMTF sharing chamber': 7, 'OMTF partner dR<0.3 to truth': 6}

@@ -1,0 +1,44 @@
+== singlemu-500 SA candidates in sar120bzoff not in sar120bzd1 (TF, nearest truth station position, other SA nearby):
+    ('B', 'truth0.1-0.3', 'no other SA within 0.1') 7
+    ('B', 'truth<0.1', 'other SA within 0.1: O') 15
+    ('B', 'truth<0.1', 'other SA within 0.1: OO') 3
+    ('B', 'unmatched(>0.3)', 'no other SA within 0.1') 35
+  duplicates by TF composition of the SA within dR<0.1:
+    ('sar120bzd1', 'barrel') {'BB': 17, 'OO': 2}
+    ('sar120bzd1', 'endcap') {'EE': 66}
+    ('sar120bzd1', 'overlap') {'OO': 18, 'EO': 1, 'EE': 3}
+    ('sar120bzoff', 'barrel') {'BB': 17, 'BO': 8, 'OO': 2}
+    ('sar120bzoff', 'endcap') {'EE': 66}
+    ('sar120bzoff', 'overlap') {'OO': 15, 'BO': 7, 'BOO': 3, 'EO': 1, 'EE': 3}
+LOST muon detail: tp {'pt': 17.122, 'eta': 0.764, 'phi': -0.119, 'vx': -0.002, 'vy': 0.001, 'csc2': (-999.0, -999.0), 'dt2': (0.7584792375564575, 0.019954269751906395), 'csc1': (-999.0, -999.0), 'dt1': (0.75698322057724, 0.00987920444458723)} ref (0.7584792375564575, 0.019954269751906395)
+    l1tKMTFMuonsGmt B pt 15.8 eta 0.741 phi 0.009 qual 2 dR_ref 0.021 stubs [(794, 4, 1, 2, 0, 4, 0.0275), (794, 2, 1, 2, 0, 2, 0.0196), (794, 1, 1, 1, 0, 1, 0.0095)]
+    fwdr120bz O pt 18.0 eta 0.859 phi 0.018 qual 12 dR_ref 0.101 stubs [(795, 12, 1, 1, 0, 1, 0.0095), (795, 13, 1, 2, 0, 2, 0.0196), (795, 14, 1, 2, 0, 3, 0.0267), (795, 15, 1, 2, 0, 4, 0.0275)]
+    sar120bzoff O pt 18.0 eta 0.859 phi 0.018 qual 12 dR_ref 0.101 stubs [(795, 12, 1, 1, 0, 1, 0.0095), (795, 13, 1, 2, 0, 2, 0.0196), (795, 14, 1, 2, 0, 3, 0.0267), (795, 15, 1, 2, 0, 4, 0.0275)]
+    sar120bzoff B pt 15.8 eta 0.741 phi 0.009 qual 0 dR_ref 0.021 stubs [(794, 4, 1, 2, 0, 4, 0.0275), (794, 2, 1, 2, 0, 2, 0.0196), (794, 1, 1, 1, 0, 1, 0.0095)]
+    sar120bzd1 O pt 18.0 eta 0.859 phi 0.018 qual 12 dR_ref 0.101 stubs [(795, 12, 1, 1, 0, 1, 0.0095), (795, 13, 1, 2, 0, 2, 0.0196), (795, 14, 1, 2, 0, 3, 0.0267), (795, 15, 1, 2, 0, 4, 0.0275)]
+== zmm-260 SA candidates in sar120bzoff not in sar120bzd1 (TF, nearest truth station position, other SA nearby):
+    ('B', 'truth0.1-0.3', 'no other SA within 0.1') 2
+    ('B', 'truth<0.1', 'no other SA within 0.1') 1
+    ('B', 'truth<0.1', 'other SA within 0.1: BO') 4
+    ('B', 'truth<0.1', 'other SA within 0.1: O') 9
+    ('B', 'truth<0.1', 'other SA within 0.1: OO') 2
+    ('B', 'unmatched(>0.3)', 'no other SA within 0.1') 31
+  duplicates by TF composition of the SA within dR<0.1:
+    ('sar120bzd1', 'barrel') {'BB': 1, 'OO': 2}
+    ('sar120bzd1', 'endcap') {'EE': 34}
+    ('sar120bzd1', 'overlap') {'OO': 6}
+    ('sar120bzoff', 'barrel') {'BO': 8, 'BB': 1, 'BOO': 2, 'BBO': 2}
+    ('sar120bzoff', 'endcap') {'EE': 34}
+    ('sar120bzoff', 'overlap') {'OO': 6, 'BO': 1}
+== ttbar-200 SA candidates in sar120bzoff not in sar120bzd1 (TF, nearest truth station position, other SA nearby):
+    ('B', 'truth<0.1', 'no other SA within 0.1') 1
+    ('B', 'truth<0.1', 'other SA within 0.1: O') 4
+    ('B', 'unmatched(>0.3)', 'no other SA within 0.1') 6
+    ('B', 'unmatched(>0.3)', 'other SA within 0.1: OO') 1
+  duplicates by TF composition of the SA within dR<0.1:
+    ('sar120bzd1', 'barrel') {'BB': 2}
+    ('sar120bzd1', 'endcap') {'EE': 3}
+    ('sar120bzd1', 'overlap') {'EE': 1, 'OO': 1}
+    ('sar120bzoff', 'barrel') {'BO': 2, 'BB': 2}
+    ('sar120bzoff', 'endcap') {'EE': 3}
+    ('sar120bzoff', 'overlap') {'EE': 1, 'BO': 2, 'OO': 1}
