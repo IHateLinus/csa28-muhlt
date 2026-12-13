@@ -8,6 +8,12 @@ Step 2. Where is the SA phi defined: per truth muon, the prompt SA muon nearest 
         its own stations. This loose association is a diagnostic only, used to find the reference surface; it is not
         the truth rule of the study. Then dphi(SA, truth) at the vertex, DT st1, DT st2, CSC st1, CSC st2,
         by SA track finder and truth pT.
+Step 4 (v2, decided by A. Yagil 13 Dec 09:38 PT). Truth rule: an SA muon is truth-matched to a truth muon if
+        dR(SA, truth muon at the SA reference station) < SA_TRUTH_DR, with deta = eta(SA) - eta(truth at the vertex).
+        Reference station: bmtf DT st1, emtf CSC st2, omtf the smallest dR over DT st1, DT st2, CSC st1, CSC st2
+        (OMTF reference measured to follow DT st2 when present, else CSC st1; choice, stated on the page).
+        Nearest such SA per truth muon. Then deta and dphi separately against the truth-matched general track at the
+        muon surface: bmtf MB1, emtf ME2, omtf MB1, ME1/2 and ME2 shown.
 Step 3. Matching: dR(SA, truth-matched general track) at the muon surface (track swum out: MB1 cylinder, ME1/2 or
         ME2 plane) and at the origin (barrel: KMTF rerun phi at the vertex against the track phi at the vertex).
 
@@ -29,6 +35,8 @@ import matplotlib.pyplot as plt
 TP_PT_MIN = 2.0
 SA_DETA = 0.3          # diagnostic association, step 2 (choice, to be shown to A. Yagil)
 SA_DPHI_LOOSE = 1.0    # diagnostic association, step 2 (choice, to be shown to A. Yagil)
+SA_TRUTH_DR = float(os.environ.get("SA_TRUTH_DR", "0.1"))  # truth rule, step 4 (A. Yagil 13 Dec 09:38 PT, "do all your suggestions"); env only for a sensitivity check
+REF_OF_TF = {0: ['dt1'], 1: ['dt1', 'dt2', 'csc1', 'csc2'], 2: ['dt1', 'dt2', 'csc1', 'csc2'], 3: ['csc2'], 4: ['csc2']}
 PT_BINS = [2, 5, 10, 20, 50, 1e9]
 TF_NAME = {0: 'bmtf', 1: 'omtf', 2: 'omtf', 3: 'emtf', 4: 'emtf'}
 REFS = ['vtx', 'dt1', 'dt2', 'csc1', 'csc2']
@@ -86,6 +94,24 @@ def main(fn, outdir, label):
             for s in REFS:
                 ok = best >= 0 and ref[s][0] > -900
                 r[f'dphi_sa_{s}'] = float(dphi(sa['phi'][best], ref[s][1])) if ok else np.nan
+            # step 4 truth rule
+            tbest, tdr, nrule = -1, SA_TRUTH_DR, 0
+            for j in range(len(sa['pt'])):
+                if sa['pt'][j] <= 0:
+                    continue
+                dmin = np.inf
+                for st in REF_OF_TF[int(sa['tf'][j])]:
+                    if ref[st][0] > -900:
+                        dmin = min(dmin, float(np.hypot(sa['eta'][j] - ref['vtx'][0], dphi(sa['phi'][j], ref[st][1]))))
+                if dmin < SA_TRUTH_DR:
+                    nrule += 1
+                    if dmin < tdr:
+                        tbest, tdr = j, dmin
+            r['t_sa'] = tbest
+            r['t_nsa'] = nrule
+            r['t_dr_truth'] = tdr if tbest >= 0 else np.nan
+            for c in ('pt', 'eta', 'phi', 'tf'):
+                r[f't_sa_{c}'] = float(sa[c][tbest]) if tbest >= 0 else np.nan
             # KMTF rerun partner of a barrel SA: identical hw words
             r['sa_phiv'] = np.nan
             if best >= 0 and sa['tf'][best] == 0:
@@ -180,6 +206,57 @@ def main(fn, outdir, label):
                  f'Last bin holds overflow. Not checked.', fontsize=10)
     fig.tight_layout()
     fig.savefig(os.path.join(outdir, 'dr_sa_track.png'), dpi=110)
+    # step 4: truth rule, efficiency and separate deta, dphi to the truth-matched track
+    out.append(f'Step 4, truth rule dR(SA, truth at SA station) < {SA_TRUTH_DR}: truth muons with a matched SA, by |eta| '
+               f'region (truth eta) and truth pT, k/N; muons with more than one SA passing')
+    aeta = np.abs(R['tp_eta'])
+    regions = [('|eta|<0.83', aeta < 0.83), ('0.83-1.24', (aeta >= 0.83) & (aeta < 1.24)),
+               ('1.24-2.4', (aeta >= 1.24) & (aeta < 2.4)), ('>2.4', aeta >= 2.4)]
+    for rname, rmask in regions:
+        parts = []
+        for lo, hi in [(2, 1e9)] + list(zip(PT_BINS[:-1], PT_BINS[1:])):
+            m = rmask & (R['tp_pt'] > lo) & (R['tp_pt'] <= hi)
+            parts.append(f'({lo},{hi:g}] {int(np.sum(m & (R["t_sa"] >= 0)))}/{int(m.sum())}')
+        out.append(f'  {rname}: ' + ', '.join(parts) + f'; more than one SA: {int(np.sum(rmask & (R["t_nsa"] > 1)))}')
+    tfn2 = np.array([TF_NAME.get(int(x), 'none') if not np.isnan(x) else 'none' for x in R['t_sa_tf']])
+    has2 = (R['t_sa'] >= 0) & (R['trk'] >= 0)
+    de2 = R['t_sa_eta'] - R['trk_eta']
+    E = {'bmtf at MB1': (tfn2 == 'bmtf', 'mb1'), 'omtf at MB1': (tfn2 == 'omtf', 'mb1'),
+         'omtf at ME1/2': (tfn2 == 'omtf', 'me1'), 'omtf at ME2': (tfn2 == 'omtf', 'me2'),
+         'emtf at ME2': (tfn2 == 'emtf', 'me2')}
+    out.append('Step 4, truth-matched SA vs truth-matched track: |deta| and |dphi| quantiles 68%, 95%, 99%, max (N with value), '
+               'by truth pT')
+    sep = {}
+    for name, (m0, sf) in E.items():
+        dp2 = dphi(R['t_sa_phi'], R[f'trk_{sf}_phi'])
+        sep[name] = (m0, de2, dp2)
+        for lo, hi in [(2, 1e9)] + list(zip(PT_BINS[:-1], PT_BINS[1:])):
+            m = m0 & has2 & (R['tp_pt'] > lo) & (R['tp_pt'] <= hi)
+            ok = m & ~np.isnan(dp2)
+            if ok.sum() == 0:
+                out.append(f'  {name}, pT ({lo},{hi:g}]: N {int(m.sum())}, with value 0')
+                continue
+            qe = np.quantile(np.abs(de2[ok]), [0.68, 0.95, 0.99, 1.0])
+            qp = np.quantile(np.abs(dp2[ok]), [0.68, 0.95, 0.99, 1.0])
+            out.append(f'  {name}, pT ({lo},{hi:g}]: N {int(m.sum())}, with value {int(ok.sum())}; |deta| '
+                       + ' '.join(f'{x:.3f}' for x in qe) + '; |dphi| ' + ' '.join(f'{x:.3f}' for x in qp))
+    fig, axs = plt.subplots(2, 5, figsize=(22, 8))
+    for k, (name, (m0, a1, a2)) in enumerate(sep.items()):
+        for row, (vals, xl, bins) in enumerate([(a1, 'deta = eta(SA) - eta(track)', np.linspace(-0.2, 0.2, 41)),
+                                                (a2, 'dphi = phi(SA) - phi(track at surface)', np.linspace(-0.2, 0.2, 41))]):
+            ax = axs[row, k]
+            for lo, hi in [(2, 10), (10, 50), (50, 1e9)]:
+                m = m0 & has2 & (R['tp_pt'] > lo) & (R['tp_pt'] <= hi)
+                x = vals[m]; x = x[~np.isnan(x)]
+                nu, no = int((x < bins[0]).sum()), int((x > bins[-1]).sum())
+                ax.hist(np.clip(x, bins[0] + 1e-6, bins[-1] - 1e-6), bins=bins, histtype='step', lw=1.5,
+                        label=f'pT ({lo},{hi:g}]: N={len(x)}, under {nu}, over {no}')
+            ax.set_title(name, fontsize=10); ax.set_xlabel(xl); ax.set_ylabel('truth muons')
+            ax.legend(fontsize=7)
+    fig.suptitle(f'{label}. Truth-matched L1 SA (dR < {SA_TRUTH_DR} at its station) vs truth-matched HLT general track. '
+                 f'CMSSW_20_1_0_pre5 PU200 D128. First and last bins hold under- and overflow. Not checked.', fontsize=10)
+    fig.tight_layout()
+    fig.savefig(os.path.join(outdir, 'deta_dphi_sa_track.png'), dpi=100)
     txt = '\n'.join(out)
     print(txt)
     open(os.path.join(outdir, 'summary.txt'), 'w').write(txt + '\n')
