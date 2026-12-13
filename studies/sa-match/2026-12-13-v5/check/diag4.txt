@@ -1,0 +1,2 @@
+W_eta = {'barrel': inf, 'overlap': 0.1, 'endcap': 0.1}
+event 36 SA 1 l1sa_pt 7.2 eta 0.249 phi -1.0784 | tp 0 pt 100.0 eta 0.270 q? st dt2 st_phi -1.1093 | d_truthrule 0.0370 dphi_st 0.0309 | trk 1162 pt 102.2 mb1_phi -0.9619288 dphi_mb1 -0.11645978689193726

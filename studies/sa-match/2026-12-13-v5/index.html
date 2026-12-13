@@ -31,7 +31,7 @@ pre{font-size:12px;line-height:1.35;overflow-x:auto;border:1px solid var(--rule)
 <main>
 <h1>The true track falls inside the SA windows for almost every muon. The barrel needs a wide eta window</h1>
 <p class="meta">muhlt, 13 Dec 2026, version 2026-12-13-v5 (ntuples probe-v7, MB2 check on probe-v8). CMSSW_20_1_0_pre5, PU200, D128. Five RelVal samples, each shown separately. Prompt truth muons (production radius below 1 cm), pT above 2 GeV.</p>
-<p class="warn">Checks. The window numbers with the barrel window at 0.2 (v4) were recomputed by an independent agent with its own code and agree everywhere. The v5 numbers (barrel window 0.5) are being recomputed now and are not checked yet. Small counts in TTbar and BsToMuMu.</p>
+<p class="warn">Checks. The window numbers with the barrel window at 0.2 (v4) were recomputed by an independent agent with its own code and agree everywhere. The v5 numbers (barrel window 0.5 and no barrel eta match) were also recomputed independently and agree everywhere (check/, 11:46 PT). Small counts in TTbar and BsToMuMu.</p>
 
 <h2>Bottom line</h2>
 <ul>
@@ -100,7 +100,7 @@ pre{font-size:12px;line-height:1.35;overflow-x:auto;border:1px solid var(--rule)
 
 <h2>Still running</h2>
 <ul>
-<li>Independent recomputation of the v5 numbers.</li>
+<li>The one barrel muon missed at any eta window (SingleMuPt100): no DT st1 hits, SA pT 7.2 for a 100 GeV muon, and truth phi at DT st2 and the true track phi at MB1 differ by about 0.15, large for 100 GeV. Not looked into yet.</li>
 <li>KMTF fix: which outputs use the vertex phi, and released vs fixed on SingleMu and ZMM.</li>
 <li>Why some endcap and overlap muons with hits have no L1 SA muon (16 of 94 in the SingleMu endcap earlier).</li>
 </ul>
