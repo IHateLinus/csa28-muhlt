@@ -1,5 +1,6 @@
-// FIXME (muhlt probe-v9): copy of the CMSSW_20_1_0_pre5 release L1Trigger/Phase2L1GMT SAMuonCleaner with the OMTF stub requirement made a parameter (omtfMinStubs, release 2), to test the SA losses found in the sa-loss study (13 Dec 2026). Defaults reproduce the release. Taken from studies/sa-loss/2026-12-13-v2-bypass/plugins (v1 bypass).
+// FIXME (muhlt probe-v9): copy of the CMSSW_20_1_0_pre5 release L1Trigger/Phase2L1GMT SAMuonCleaner with the OMTF stub requirement made a parameter (omtfMinStubs, release 2), to test the SA losses found in the sa-loss study (13 Dec 2026). Defaults reproduce the release. Taken from studies/sa-loss/2026-12-13-v2-bypass/plugins (v1 bypass). probe-v10: plus the optional inter-track-finder stub comparison by position (interStubDPhiMax, interStubDEtaMax, interStubDZMax; -1 = release) from studies/sa-loss/2026-12-13-v3-dedup/dedup.diff.
 #include "BypassSAMuonCleaner.h"
+#include <cmath>
 
 void BypassSAMuonCleaner::overlapCleanTrack(l1t::SAMuon& source, const l1t::SAMuon& other, bool eq) {
   int rank1 = source.hwQual();
@@ -21,13 +22,36 @@ void BypassSAMuonCleaner::overlapCleanTrack(l1t::SAMuon& source, const l1t::SAMu
   source.setStubs(stubs);
 }
 
+bool BypassSAMuonCleaner::sameStubInter(const l1t::MuonStub& a, const l1t::MuonStub& b) const {
+  if (a == b)
+    return true;
+  if (interStubDPhiMax_ < 0)  // release behaviour: exact equality only
+    return false;
+  if (a.type() != b.type() || a.etaRegion() != b.etaRegion() || a.phiRegion() != b.phiRegion() ||
+      a.depthRegion() != b.depthRegion() || a.bxNum() != b.bxNum())
+    return false;
+  float dphi = a.offline_coord1() - b.offline_coord1();
+  if (dphi > M_PI)
+    dphi -= 2 * M_PI;
+  if (dphi < -M_PI)
+    dphi += 2 * M_PI;
+  if (std::fabs(dphi) > interStubDPhiMax_)
+    return false;
+  const float deta1 = std::fabs(a.offline_eta1() - b.offline_eta1());  // barrel: z (cm), endcap: eta
+  if (a.isBarrel() && interStubDZMax_ >= 0 && deta1 > interStubDZMax_)
+    return false;
+  if (a.isEndcap() && interStubDEtaMax_ >= 0 && deta1 > interStubDEtaMax_)
+    return false;
+  return true;
+}
+
 void BypassSAMuonCleaner::overlapCleanTrackInter(l1t::SAMuon& source, const l1t::SAMuon& other) {
   bool keep = false;
   l1t::MuonStubRefVector stubs;
   for (const auto& s1 : source.stubs()) {
     bool ok = true;
     for (const auto& s2 : other.stubs()) {
-      if ((*s1) == (*s2) && (!keep))
+      if (sameStubInter(*s1, *s2) && (!keep))
         ok = false;
     }
     if (ok) {

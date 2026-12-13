@@ -1,4 +1,4 @@
-// FIXME (muhlt probe-v9): copy of the CMSSW_20_1_0_pre5 release module L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTSAMuonGhostCleaner.cc using BypassSAMuonCleaner, whose OMTF stub requirement is a parameter (omtfMinStubs, release 2), to test the SA losses found in the sa-loss study (13 Dec 2026). Defaults reproduce the release. Taken from studies/sa-loss/2026-12-13-v2-bypass/plugins (v1 bypass).
+// FIXME (muhlt probe-v9): copy of the CMSSW_20_1_0_pre5 release module L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTSAMuonGhostCleaner.cc using BypassSAMuonCleaner, whose OMTF stub requirement is a parameter (omtfMinStubs, release 2), to test the SA losses found in the sa-loss study (13 Dec 2026). Defaults reproduce the release. Taken from studies/sa-loss/2026-12-13-v2-bypass/plugins (v1 bypass). probe-v10: plus the optional inter-track-finder stub comparison by position (interStubDPhiMax, interStubDEtaMax, interStubDZMax; -1 = release) from studies/sa-loss/2026-12-13-v3-dedup/dedup.diff.
 // -*- C++ -*-
 // muhlt gmtbypass: copy of L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTSAMuonGhostCleaner.cc (CMSSW_20_1_0_pre5),
 // using BypassSAMuonCleaner with parameter omtfMinStubs (2 = release).
@@ -60,6 +60,13 @@ MuhltBypassSAMuonGhostCleaner::MuhltBypassSAMuonGhostCleaner(const edm::Paramete
       fwdTokenPrompt_(consumes<std::vector<l1t::SAMuon> >(iConfig.getParameter<edm::InputTag>("forwardPrompt"))),
       fwdTokenDisp_(consumes<std::vector<l1t::SAMuon> >(iConfig.getParameter<edm::InputTag>("forwardDisp"))) {
   ghostCleaner.omtfMinStubs_ = iConfig.getParameter<unsigned int>("omtfMinStubs");  // release behaviour: 2
+  // muhlt gmt-dedup: optional, absent = -1 = release behaviour (exact stub equality), so existing configs are unchanged.
+  if (iConfig.existsAs<double>("interStubDPhiMax"))
+    ghostCleaner.interStubDPhiMax_ = iConfig.getParameter<double>("interStubDPhiMax");
+  if (iConfig.existsAs<double>("interStubDEtaMax"))
+    ghostCleaner.interStubDEtaMax_ = iConfig.getParameter<double>("interStubDEtaMax");
+  if (iConfig.existsAs<double>("interStubDZMax"))
+    ghostCleaner.interStubDZMax_ = iConfig.getParameter<double>("interStubDZMax");
   produces<std::vector<l1t::SAMuon> >("prompt");
   produces<std::vector<l1t::SAMuon> >("displaced");
 }

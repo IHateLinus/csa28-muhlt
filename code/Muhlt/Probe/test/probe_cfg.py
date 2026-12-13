@@ -3,6 +3,9 @@
 # v9 (13 Dec 2026): GMT bypass (Muhlt/GmtBypass) as second SA list l1sb_*, switch saBypass=1 (default on).
 #   Bypass settings default to the variant A. Yagil adopted 13 Dec 2026 12:17 PT ("both"): EMTF++ rels >= 120,
 #   barrel stub eta from z on, OMTF min stubs 2 (release). Release settings: bypassRelsMin=127 bypassEtaFromZ=0.
+# v10 (13 Dec 2026): the bypass cleaner also treats two stubs of different track finders as the same stub if they are in
+#   the same chamber and |dphi| <= bypassInterStubDPhiMax (default 0.001 rad, A. Yagil 13 Dec 13:07 PT, "try it but I want
+#   to see the plot justifying it"); -1 = release behaviour (exact stub equality), which gives probe-v9.
 import FWCore.ParameterSet.Config as cms
 from FWCore.ParameterSet.VarParsing import VarParsing
 from Configuration.Eras.Era_Phase2C26I13M9_cff import Phase2C26I13M9
@@ -13,6 +16,7 @@ opts.register('saBypass', 1, VarParsing.multiplicity.singleton, VarParsing.varTy
 opts.register('bypassRelsMin', 120, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'v9: EMTF++ emtfRels minimum (release 127)')
 opts.register('bypassEtaFromZ', 1, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'v9: barrel stub eta from z (release 0)')
 opts.register('bypassOmtfMinStubs', 2, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'v9: OMTF min stubs in the cleaner (release 2)')
+opts.register('bypassInterStubDPhiMax', 0.001, VarParsing.multiplicity.singleton, VarParsing.varType.float, 'v10: inter-TF stub dphi tolerance (rad) in the cleaner, -1 = release')
 opts.parseArguments()
 
 process = cms.Process('MUHLTPROBE', Phase2C26I13M9)
@@ -92,12 +96,13 @@ if opts.saBypass == 1:
         barrelDisp=cms.InputTag('muhltKMTF', 'displaced'),
         forwardPrompt=cms.InputTag('muhltFwdBypass', 'prompt'),
         forwardDisp=cms.InputTag('muhltFwdBypass', 'displaced'),
-        omtfMinStubs=cms.uint32(opts.bypassOmtfMinStubs))
+        omtfMinStubs=cms.uint32(opts.bypassOmtfMinStubs),
+        interStubDPhiMax=cms.double(opts.bypassInterStubDPhiMax), interStubDEtaMax=cms.double(-1.), interStubDZMax=cms.double(-1.))
     for m in ('simCscTriggerPrimitiveDigisForEMTF', 'rpcRecHitsForEMTF', 'gemRecHits', 'gemSegments',
               'ge0TriggerConvertedPseudoDigis', 'simEmtfDigisPhase2', 'simOmtfPhase2Digis', 'muhltFwdBypass', 'muhltSaBypass'):
         bypassTask.add(getattr(process, m))
     print('muhlt v9 GMT bypass on: emtfRelsMin', opts.bypassRelsMin, 'barrelStubEtaFromZ', opts.bypassEtaFromZ == 1,
-          'omtfMinStubs', opts.bypassOmtfMinStubs)
+          'omtfMinStubs', opts.bypassOmtfMinStubs, 'interStubDPhiMax', opts.bypassInterStubDPhiMax)
 else:
     print('muhlt v9 GMT bypass off: l1sb_* empty')
 
