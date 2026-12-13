@@ -1,0 +1,19 @@
+--- /cvmfs/cms.cern.ch/el8_amd64_gcc14/cms/cmssw/CMSSW_20_1_0_pre5/src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc	2026-10-30 03:55:52.000000000 -0700
++++ KMTFCore.cc	2026-12-13 11:43:00.584583781 -0800
+@@ -567,12 +567,14 @@
+   }
+ 
+   //phi propagation
+-  ap_fixed<BITSCURV, BITSCURV> phi11 = ap_fixed<BITSPARAM + 1, 2>(aPhi_[step - 1]) * ap_fixed<BITSCURV, BITSCURV>(K);
++  // kmtffix (muhlt test, 13 Dec 2026): aPhi[0] = 5.65 does not fit ap_fixed<BITSPARAM + 1, 2> (range [-2,2)) and wrapped to 1.65.
++  // Two more integer bits, same 13 fractional bits; product kept in BITSPHI bits (wraps modulo 2 pi like phi itself).
++  ap_fixed<BITSPHI, BITSPHI> phi11 = ap_fixed<BITSPARAM + 3, 4>(aPhi_[step - 1]) * ap_fixed<BITSCURV, BITSCURV>(K);
+   ap_fixed<BITSPHIB, BITSPHIB> phi12 =
+       ap_fixed<BITSPARAM + 1, 2>(-bPhi_[step - 1]) * ap_fixed<BITSPHIB, BITSPHIB>(phiB);
+ 
+   if (verbose_) {
+-    edm::LogInfo("KMTFCore") << "phi prop = " << K << " * " << ap_fixed<BITSPARAM + 1, 2>(aPhi_[step - 1]).to_float()
++    edm::LogInfo("KMTFCore") << "phi prop = " << K << " * " << ap_fixed<BITSPARAM + 3, 4>(aPhi_[step - 1]).to_float()
+                              << " = " << phi11.to_int() << ", " << phiB << " * "
+                              << ap_fixed<BITSPARAM + 1, 2>(-bPhi_[step - 1]).to_float() << " = " << phi12.to_int();
+   }

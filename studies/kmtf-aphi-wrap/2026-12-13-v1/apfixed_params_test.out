@@ -1,0 +1,52 @@
+L570 aPhi[0]                                     F15_2                  in= 5.65333494  out= 1.65332031  <-- WRAP/SAT
+L570 aPhi[1]                                     F15_2                  in= 0.03477876  out= 0.03466797  
+L570 aPhi[2]                                     F15_2                  in= 0.03250652  out= 0.03247070  
+L570 aPhi[3]                                     F15_2                  in= 0.02475281  out= 0.02465820  
+L572 -bPhi[0]                                    F15_2                  in= 1.00000000  out= 1.00000000  
+L572 -bPhi[1]                                    F15_2                  in=-0.18245000  out=-0.18249512  
+L572 -bPhi[2]                                    F15_2                  in=-0.20898000  out=-0.20898438  
+L572 -bPhi[3]                                    F15_2                  in=-0.17286000  out=-0.17297363  
+L582 aPhiB[0]                                    F14_1                  in=-2.02000000  out=-0.02001953  <-- WRAP/SAT
+L582 aPhiB[1]                                    F14_1                  in=-0.29940877  out=-0.29943848  
+L582 aPhiB[2]                                    F14_1                  in=-0.40336685  out=-0.40344238  
+L582 aPhiB[3]                                    F14_1                  in=-0.35922317  out=-0.35925293  
+L584 bPhiB[0]                                    U15_1                  in=-1.00000000  out= 1.00000000  <-- WRAP/SAT
+L584 bPhiB[1]                                    U15_1                  in= 1.18245000  out= 1.18243408  
+L584 bPhiB[2]                                    U15_1                  in= 1.20898000  out= 1.20892334  
+L584 bPhiB[3]                                    U15_1                  in= 1.17286000  out= 1.17285156  
+L615 aPhiB[0] (vertex step, 2nd order)           F10_4                  in=-2.02000000  out=-2.03125000  
+L616 aPhiBNLO[0]                                 U16_0                  in= 0.00009041  out= 0.00007629  
+L557 eLoss[0]                                    U17_0                  in= 0.00006778  out= 0.00006104  
+L100/533 phiB scale                              U16_5                  in= 28.52056580  out= 28.52050781  
+L599 zdeltaR[0]*2/1500                           U14_1                  in= 0.59333333  out= 0.59326172  
+L599 zdeltaR[1]*2/1500                           U14_1                  in= 0.10800000  out= 0.10791016  
+L599 zdeltaR[2]*2/1500                           U14_1                  in= 0.14533333  out= 0.14526367  
+L599 zdeltaR[3]*2/1500                           U14_1                  in= 0.12666667  out= 0.12658691  
+L1383 chiSquarePrompt[0]                         F8_2                   in=-0.32300000  out=-0.32812500  
+L1383 chiSquarePrompt[1]                         F8_2                   in=-0.50800000  out=-0.51562500  
+L1383 chiSquarePrompt[2]                         F8_2                   in=-0.57800000  out=-0.57812500  
+L1383 chiSquarePrompt[3]                         F8_2                   in=-0.22800000  out=-0.23437500  
+L1383 chiSquarePrompt[4]                         F8_2                   in=-0.34300000  out=-0.34375000  
+L1383 chiSquarePrompt[5]                         F8_2                   in=-0.10000000  out=-0.10937500  
+L1383 chiSquareDisp[0]                           F8_2                   in= 0.24100000  out= 0.23437500  
+L1383 chiSquareDisp[1]                           F8_2                   in= 0.57500000  out= 0.56250000  
+L1383 chiSquareDisp[2]                           F8_2                   in= 0.89200000  out= 0.89062500  
+L1383 chiSquareDisp[3]                           F8_2                   in= 0.34700000  out= 0.34375000  
+L1383 chiSquareDisp[4]                           F8_2                   in= 0.70700000  out= 0.70312500  
+L1383 chiSquareDisp[5]                           F8_2                   in= 0.33600000  out= 0.32812500  
+L1382 chiSquareErrBPrompt[0]                     F8_2                   in= 0.04500000  out= 0.03125000  
+L1382 chiSquareErrBPrompt[1]                     F8_2                   in= 0.08000000  out= 0.07812500  
+L1382 chiSquareErrBPrompt[2]                     F8_2                   in= 0.06000000  out= 0.04687500  
+L1382 chiSquareErrBPrompt[3]                     F8_2                   in= 0.06500000  out= 0.06250000  
+L1382 chiSquareErrBPrompt[4]                     F8_2                   in= 0.27500000  out= 0.26562500  
+L1382 chiSquareErrBPrompt[5]                     F8_2                   in= 0.05000000  out= 0.04687500  
+L1382 chiSquareErrBDisp[0]                       F8_2                   in= 0.54000000  out= 0.53125000  
+L1382 chiSquareErrBDisp[1]                       F8_2                   in= 0.80500000  out= 0.79687500  
+L1382 chiSquareErrBDisp[2]                       F8_2                   in= 0.74000000  out= 0.73437500  
+L1382 chiSquareErrBDisp[3]                       F8_2                   in= 0.73000000  out= 0.71875000  
+L1382 chiSquareErrBDisp[4]                       F8_2                   in= 0.94500000  out= 0.93750000  
+L1382 chiSquareErrBDisp[5]                       F8_2                   in= 0.50000000  out= 0.50000000  
+L1250 eta m                                      U18_0                  in= 0.03602000  out= 0.03601837  
+L1251 eta b                                      U18_0                  in= 0.66840000  out= 0.66839981  
+Producer L103 z0 scale                           U18_0                  in= 0.00089407  out= 0.00089264  
+Producer L131 dxy scale                          U8_1                   in= 1.60600000  out= 1.60156250  

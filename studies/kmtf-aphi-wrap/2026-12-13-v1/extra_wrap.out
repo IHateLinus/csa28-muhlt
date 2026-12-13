@@ -1,0 +1,4 @@
+singlemu10 displaced Kmuon 22082 1.6533*K 36508 ptPrompt 102 ptDisp 102 gen_pt  hitPattern 3
+singlemu10 tracks with extra 2^16 wrap: 1 of 137 ; |Kmuon|>19820 count: 1
+zmm displaced Kmuon 21385 1.6533*K 35356 ptPrompt 102 ptDisp 102 gen_pt 38.33798599243164 hitPattern 5
+zmm tracks with extra 2^16 wrap: 1 of 113 ; |Kmuon|>19820 count: 1

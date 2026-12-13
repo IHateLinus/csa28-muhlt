@@ -1,0 +1,65 @@
+DRAFT, not sent. KMTF (Phase-2 barrel L1 muon Kalman track finder) phi propagation to the vertex uses a wrapped coefficient
+
+Release: CMSSW_20_1_0_pre5 (el8_amd64_gcc14). Package L1Trigger/Phase2L1GMT.
+
+What
+The emulator propagates phi from muon station 1 to the vertex with the coefficient aPhi[0].
+The configured value is 5.6533 (L1Trigger/Phase2L1GMT/python/gmtKMTFMuons_cfi.py:15).
+The code converts it to ap_fixed<BITSPARAM+1,2> = ap_fixed<15,2> before the multiplication
+(L1Trigger/Phase2L1GMT/src/KMTFCore.cc:570, BITSPARAM = 14 in interface/KMTFCore.h:142).
+The range of ap_fixed<15,2> is [-2, 2). With the default AP_WRAP overflow mode the value becomes 1.6533.
+So the station-1-to-vertex phi propagation uses 1.6533 * K where 5.6533 * K is configured.
+The other aPhi entries (0.035, 0.033, 0.025) and all -bPhi entries are represented correctly.
+
+Compiled evidence
+A test program built with the release HLS headers (external/hls/2025.05-37fdef59d218f151e0f4e23fa6669650/include)
+prints ap_fixed<15,2>(5.6533349391874275) = 1.65332031.
+The same test shows two more wraps in propagate(), at KMTFCore.cc:582 (ap_fixed<14,1>(aPhiB[0] = -2.02) = -0.0200)
+and KMTFCore.cc:584 (ap_ufixed<15,1>(bPhiB[0] = -1) = +1.0).
+Both are at step 1 only, and phiBNew from them is overwritten by the second-order vertex block at KMTFCore.cc:614-628,
+which uses ap_fixed<10,4>(aPhiB[0]) = -2.03125. So as far as we can see these two have no effect on any output.
+The verbose printout at KMTFCore.cc:587 also uses ap_fixed<BITSPARAM+1,2> for aPhiB, which is only cosmetic.
+In the released code the product phi11 is stored in ap_fixed<16,16> (KMTFCore.cc:570). With the correct coefficient
+5.65 this product would itself overflow 16 bits for |K| above about 5800 (pT below about 4.5 GeV).
+
+What it affects
+Only KMTFTrack::phiAtVertex(). It is set by the vertex constraint from the propagated phi
+(KMTFCore.cc:1214-1215, vertexConstraintLUT) or directly (KMTFCore.cc:259-260 for one-stub tracks).
+The prompt curvature and pT come from the vertex constraint on phiB (KMTFCore.cc:1202-1204), which does not use phi.
+The SA muon phi is phiAtMuon / 32 for both prompt and displaced (plugins/Phase2L1TGMTKMTFProducer.cc:108 and 138),
+and the four-vector phi is also phiAtMuon (KMTFCore.cc:1278).
+We found no consumer of phiAtVertex in the release outside debug printouts. The tracker-muon producer uses the stubs
+and the L1 tracks only (plugins/Phase2L1TGMTTkMuonProducer.cc:40-41). The SA ghost cleaner uses the SA muons.
+KMTFTrack collections are written out by "keep *_l1tKMTFMuonsGmt_*_*" (L1Trigger/Configuration/python/L1Trigger_EventContent_cff.py:175),
+so any analysis that reads phiAtVertex from them gets the wrapped value.
+
+Measured effect
+We reran gmtKMTFMuons from the stored l1tStubsGmt:kmtf stubs on one RelValSingleMuPt10 PU200 D128 file (100 events)
+and one RelValZMM_14 PU200 D128 file (84 events) of CMSSW_20_1_0_pre5, once with the release and once with a patched copy
+(fix below). Everything else was identical.
+- Every KMTF track output was identical between the two runs except phiAtVertex (137 of 137 and 113 of 113 tracks differ).
+  curvatureAtVertex, ptPrompt, ptDisplaced, dxy, phiAtMuon, chi2s, ranks, id flag, hit pattern and quality were identical
+  for every track, and all SA muons (hwPt, hwPhi, hwEta, hwD0, hwZ0, hwQual, charge, word) were identical.
+- The phiAtVertex change equals exactly 4 * K (K = curvature at station 1, phi LSB pi/2^17) for all tracks but two.
+  The two exceptions have |K| > 19800, where the released 16-bit product also wraps.
+- phiAtVertex minus the generated muon phi, multiplied by the generated charge, prompt-list tracks matched to a generated
+  muon (nearest in eta with |phiAtMuon - gen phi| < 0.5)
+  SingleMuPt10, N = 64 tracks. Median released -0.229 rad, fixed +0.067 rad (bootstrap 68% intervals -0.237..-0.227
+  and +0.061..+0.076). 68% quantile of the absolute difference 0.251 released, 0.114 fixed. The fixed value is closer to the
+  generated phi for 52 of 64 tracks.
+  ZMM, N = 54 tracks. Median released -0.065 rad, fixed +0.014 rad. 68% quantile of the absolute difference 0.087 released,
+  0.033 fixed. 95% quantile 0.136 released, 0.230 fixed (larger tails after the fix, the largest at 0.645 rad).
+  The fixed value is closer for 41 of 54 tracks.
+- After the fix a bias of about +0.07 rad (charge-signed) remains at pT 10 GeV. We have not looked into its origin.
+  One possibility is that the vertex-constraint phi gain (KMTFCore.cc:1212-1213) was tuned on the wrapped propagation.
+These are small samples and are meant only to show the size and sign of the effect.
+
+Suggested fix
+Give the coefficient enough integer bits, keeping its 13 fractional bits, and keep the product in the phi width so that
+it wraps modulo 2 pi like phi itself. In KMTFCore.cc:570
+  ap_fixed<BITSPHI, BITSPHI> phi11 = ap_fixed<BITSPARAM + 3, 4>(aPhi_[step - 1]) * ap_fixed<BITSCURV, BITSCURV>(K);
+(and the same type in the verbose printout at line 575). Steps 2 to 4 are bit-identical with this change, because their
+coefficients are below 2 and the products fit in 16 bits.
+If the firmware has the same constant width, it should be checked there too. If the firmware is correct, the emulator
+does not match it for phiAtVertex.
+For safety the conversions at KMTFCore.cc:582 and 584 could also be widened, or skipped at step 1 where their result is overwritten.

@@ -1,0 +1,96 @@
+===== singlemu10: 137 KMTF tracks (64 prompt-list, 73 displaced-list), 137 SA muons
+KMTF track fields, number of tracks with released != fixed:
+  curvatureAtVertex=0, phiAtVertex=137, dxy=0, ptPrompt=0, ptDisplaced=0, curvatureAtMuon=0, phiAtMuon=0, phiBAtMuon=0, kSlope=0, zPosition=0, approxPromptChi2=0, approxDispChi2=0, rankPrompt=0, rankDisp=0, id=0, hitPattern=0, quality=0, sector=0, wheel=0
+SA muon (kmtfRerun prompt+displaced) fields, number with released != fixed:
+  hwPt=0, hwPhi=0, hwEta=0, hwD0=0, hwZ0=0, hwQual=0, hwCharge=0, word=0
+prompt-list tracks matched to a gen muon (nearest in eta, |dphi(phiAtMuon,gen)|<0.5): 64 of 64
+-- gen pT [5,20) GeV, all matched prompt-list tracks: N=64
+   phiAtMuon - gen phi                  median=-0.2298  q*median=-0.2435  q16/q84(q*d)=-0.2500/-0.2351  |d| median=0.2435 68%=0.2469 95%=0.2575 max=0.2725
+   released phiAtVertex - gen phi       median=+0.0110  q*median=-0.2293  q16/q84(q*d)=-0.2641/-0.0624  |d| median=0.2293 68%=0.2509 95%=0.2883 max=0.3256
+   fixed phiAtVertex - gen phi          median=+0.0143  q*median=+0.0665  q16/q84(q*d)=-0.0128/+0.1563  |d| median=0.0808 68%=0.1144 95%=0.2648 max=0.3547
+   released phiAtVertex - phiAtMuon     median=-0.0001  q*median=+0.0090  q16/q84(q*d)=-0.0132/+0.1755  |d| median=0.0241 68%=0.0529 95%=0.3275 max=0.3943
+   fixed phiAtVertex - phiAtMuon        median=+0.1250  q*median=+0.3106  q16/q84(q*d)=+0.2255/+0.4021  |d| median=0.3106 68%=0.3386 95%=0.5029 max=0.5978
+   |fixed-gen| < |released-gen|: 52, equal: 0, greater: 12
+-- gen pT [5,20) GeV, tracks with >=2 stubs: N=64
+   phiAtMuon - gen phi                  median=-0.2298  q*median=-0.2435  q16/q84(q*d)=-0.2500/-0.2351  |d| median=0.2435 68%=0.2469 95%=0.2575 max=0.2725
+   released phiAtVertex - gen phi       median=+0.0110  q*median=-0.2293  q16/q84(q*d)=-0.2641/-0.0624  |d| median=0.2293 68%=0.2509 95%=0.2883 max=0.3256
+   fixed phiAtVertex - gen phi          median=+0.0143  q*median=+0.0665  q16/q84(q*d)=-0.0128/+0.1563  |d| median=0.0808 68%=0.1144 95%=0.2648 max=0.3547
+   released phiAtVertex - phiAtMuon     median=-0.0001  q*median=+0.0090  q16/q84(q*d)=-0.0132/+0.1755  |d| median=0.0241 68%=0.0529 95%=0.3275 max=0.3943
+   fixed phiAtVertex - phiAtMuon        median=+0.1250  q*median=+0.3106  q16/q84(q*d)=+0.2255/+0.4021  |d| median=0.3106 68%=0.3386 95%=0.5029 max=0.5978
+   |fixed-gen| < |released-gen|: 52, equal: 0, greater: 12
+-- gen pT [0,inf) GeV, all matched prompt-list tracks: N=64
+   phiAtMuon - gen phi                  median=-0.2298  q*median=-0.2435  q16/q84(q*d)=-0.2500/-0.2351  |d| median=0.2435 68%=0.2469 95%=0.2575 max=0.2725
+   released phiAtVertex - gen phi       median=+0.0110  q*median=-0.2293  q16/q84(q*d)=-0.2641/-0.0624  |d| median=0.2293 68%=0.2509 95%=0.2883 max=0.3256
+   fixed phiAtVertex - gen phi          median=+0.0143  q*median=+0.0665  q16/q84(q*d)=-0.0128/+0.1563  |d| median=0.0808 68%=0.1144 95%=0.2648 max=0.3547
+   released phiAtVertex - phiAtMuon     median=-0.0001  q*median=+0.0090  q16/q84(q*d)=-0.0132/+0.1755  |d| median=0.0241 68%=0.0529 95%=0.3275 max=0.3943
+   fixed phiAtVertex - phiAtMuon        median=+0.1250  q*median=+0.3106  q16/q84(q*d)=+0.2255/+0.4021  |d| median=0.3106 68%=0.3386 95%=0.5029 max=0.5978
+   |fixed-gen| < |released-gen|: 52, equal: 0, greater: 12
+-- gen pT [0,inf) GeV, tracks with >=2 stubs: N=64
+   phiAtMuon - gen phi                  median=-0.2298  q*median=-0.2435  q16/q84(q*d)=-0.2500/-0.2351  |d| median=0.2435 68%=0.2469 95%=0.2575 max=0.2725
+   released phiAtVertex - gen phi       median=+0.0110  q*median=-0.2293  q16/q84(q*d)=-0.2641/-0.0624  |d| median=0.2293 68%=0.2509 95%=0.2883 max=0.3256
+   fixed phiAtVertex - gen phi          median=+0.0143  q*median=+0.0665  q16/q84(q*d)=-0.0128/+0.1563  |d| median=0.0808 68%=0.1144 95%=0.2648 max=0.3547
+   released phiAtVertex - phiAtMuon     median=-0.0001  q*median=+0.0090  q16/q84(q*d)=-0.0132/+0.1755  |d| median=0.0241 68%=0.0529 95%=0.3275 max=0.3943
+   fixed phiAtVertex - phiAtMuon        median=+0.1250  q*median=+0.3106  q16/q84(q*d)=+0.2255/+0.4021  |d| median=0.3106 68%=0.3386 95%=0.5029 max=0.5978
+   |fixed-gen| < |released-gen|: 52, equal: 0, greater: 12
+===== zmm: 113 KMTF tracks (56 prompt-list, 57 displaced-list), 113 SA muons
+KMTF track fields, number of tracks with released != fixed:
+  curvatureAtVertex=0, phiAtVertex=113, dxy=0, ptPrompt=0, ptDisplaced=0, curvatureAtMuon=0, phiAtMuon=0, phiBAtMuon=0, kSlope=0, zPosition=0, approxPromptChi2=0, approxDispChi2=0, rankPrompt=0, rankDisp=0, id=0, hitPattern=0, quality=0, sector=0, wheel=0
+SA muon (kmtfRerun prompt+displaced) fields, number with released != fixed:
+  hwPt=0, hwPhi=0, hwEta=0, hwD0=0, hwZ0=0, hwQual=0, hwCharge=0, word=0
+prompt-list tracks matched to a gen muon (nearest in eta, |dphi(phiAtMuon,gen)|<0.5): 54 of 56
+-- gen pT [5,20) GeV, all matched prompt-list tracks: N=6
+   phiAtMuon - gen phi                  median=+0.0044  q*median=-0.1440  q16/q84(q*d)=-0.1800/-0.1271  |d| median=0.1440 68%=0.1584 95%=0.2003 max=0.2095
+   released phiAtVertex - gen phi       median=-0.0085  q*median=-0.1320  q16/q84(q*d)=-0.1757/-0.1269  |d| median=0.1320 68%=0.1454 95%=0.2068 max=0.2209
+   fixed phiAtVertex - gen phi          median=+0.0120  q*median=+0.0017  q16/q84(q*d)=-0.0580/+0.0535  |d| median=0.0353 68%=0.0542 95%=0.1776 max=0.2180
+   released phiAtVertex - phiAtMuon     median=-0.0134  q*median=-0.0076  q16/q84(q*d)=-0.0122/+0.0284  |d| median=0.0134 68%=0.0192 95%=0.0382 max=0.0426
+   fixed phiAtVertex - phiAtMuon        median=+0.0959  q*median=+0.1596  q16/q84(q*d)=+0.0878/+0.1913  |d| median=0.1596 68%=0.1777 95%=0.2079 max=0.2155
+   |fixed-gen| < |released-gen|: 5, equal: 0, greater: 1
+-- gen pT [5,20) GeV, tracks with >=2 stubs: N=6
+   phiAtMuon - gen phi                  median=+0.0044  q*median=-0.1440  q16/q84(q*d)=-0.1800/-0.1271  |d| median=0.1440 68%=0.1584 95%=0.2003 max=0.2095
+   released phiAtVertex - gen phi       median=-0.0085  q*median=-0.1320  q16/q84(q*d)=-0.1757/-0.1269  |d| median=0.1320 68%=0.1454 95%=0.2068 max=0.2209
+   fixed phiAtVertex - gen phi          median=+0.0120  q*median=+0.0017  q16/q84(q*d)=-0.0580/+0.0535  |d| median=0.0353 68%=0.0542 95%=0.1776 max=0.2180
+   released phiAtVertex - phiAtMuon     median=-0.0134  q*median=-0.0076  q16/q84(q*d)=-0.0122/+0.0284  |d| median=0.0134 68%=0.0192 95%=0.0382 max=0.0426
+   fixed phiAtVertex - phiAtMuon        median=+0.0959  q*median=+0.1596  q16/q84(q*d)=+0.0878/+0.1913  |d| median=0.1596 68%=0.1777 95%=0.2079 max=0.2155
+   |fixed-gen| < |released-gen|: 5, equal: 0, greater: 1
+-- gen pT [20,50) GeV, all matched prompt-list tracks: N=44
+   phiAtMuon - gen phi                  median=-0.0242  q*median=-0.0619  q16/q84(q*d)=-0.0952/-0.0527  |d| median=0.0619 68%=0.0749 95%=0.1020 max=0.1037
+   released phiAtVertex - gen phi       median=-0.0170  q*median=-0.0619  q16/q84(q*d)=-0.0915/+0.0060  |d| median=0.0699 68%=0.0814 95%=0.1156 max=0.1431
+   fixed phiAtVertex - gen phi          median=-0.0006  q*median=+0.0164  q16/q84(q*d)=-0.0129/+0.0514  |d| median=0.0220 68%=0.0330 95%=0.2437 max=0.6450
+   released phiAtVertex - phiAtMuon     median=-0.0056  q*median=+0.0035  q16/q84(q*d)=-0.0155/+0.0604  |d| median=0.0150 68%=0.0303 95%=0.1626 max=0.2001
+   fixed phiAtVertex - phiAtMuon        median=-0.0392  q*median=+0.0821  q16/q84(q*d)=+0.0583/+0.1411  |d| median=0.0821 68%=0.1004 95%=0.3393 max=0.6426
+   |fixed-gen| < |released-gen|: 33, equal: 0, greater: 11
+-- gen pT [20,50) GeV, tracks with >=2 stubs: N=44
+   phiAtMuon - gen phi                  median=-0.0242  q*median=-0.0619  q16/q84(q*d)=-0.0952/-0.0527  |d| median=0.0619 68%=0.0749 95%=0.1020 max=0.1037
+   released phiAtVertex - gen phi       median=-0.0170  q*median=-0.0619  q16/q84(q*d)=-0.0915/+0.0060  |d| median=0.0699 68%=0.0814 95%=0.1156 max=0.1431
+   fixed phiAtVertex - gen phi          median=-0.0006  q*median=+0.0164  q16/q84(q*d)=-0.0129/+0.0514  |d| median=0.0220 68%=0.0330 95%=0.2437 max=0.6450
+   released phiAtVertex - phiAtMuon     median=-0.0056  q*median=+0.0035  q16/q84(q*d)=-0.0155/+0.0604  |d| median=0.0150 68%=0.0303 95%=0.1626 max=0.2001
+   fixed phiAtVertex - phiAtMuon        median=-0.0392  q*median=+0.0821  q16/q84(q*d)=+0.0583/+0.1411  |d| median=0.0821 68%=0.1004 95%=0.3393 max=0.6426
+   |fixed-gen| < |released-gen|: 33, equal: 0, greater: 11
+-- gen pT [50,inf) GeV, all matched prompt-list tracks: N=4
+   phiAtMuon - gen phi                  median=+0.0361  q*median=-0.0361  q16/q84(q*d)=-0.0439/-0.0276  |d| median=0.0361 68%=0.0406 95%=0.0461 max=0.0472
+   released phiAtVertex - gen phi       median=-0.0108  q*median=-0.0326  q16/q84(q*d)=-0.0436/+0.0139  |d| median=0.0434 68%=0.0480 95%=0.0506 max=0.0511
+   fixed phiAtVertex - gen phi          median=+0.0083  q*median=+0.0075  q16/q84(q*d)=-0.0142/+0.0158  |d| median=0.0158 68%=0.0172 95%=0.0257 max=0.0273
+   released phiAtVertex - phiAtMuon     median=-0.0226  q*median=+0.0069  q16/q84(q*d)=-0.0160/+0.0575  |d| median=0.0226 68%=0.0270 95%=0.0814 max=0.0914
+   fixed phiAtVertex - phiAtMuon        median=-0.0259  q*median=+0.0361  q16/q84(q*d)=+0.0257/+0.0480  |d| median=0.0361 68%=0.0409 95%=0.0529 max=0.0552
+   |fixed-gen| < |released-gen|: 3, equal: 0, greater: 1
+-- gen pT [50,inf) GeV, tracks with >=2 stubs: N=4
+   phiAtMuon - gen phi                  median=+0.0361  q*median=-0.0361  q16/q84(q*d)=-0.0439/-0.0276  |d| median=0.0361 68%=0.0406 95%=0.0461 max=0.0472
+   released phiAtVertex - gen phi       median=-0.0108  q*median=-0.0326  q16/q84(q*d)=-0.0436/+0.0139  |d| median=0.0434 68%=0.0480 95%=0.0506 max=0.0511
+   fixed phiAtVertex - gen phi          median=+0.0083  q*median=+0.0075  q16/q84(q*d)=-0.0142/+0.0158  |d| median=0.0158 68%=0.0172 95%=0.0257 max=0.0273
+   released phiAtVertex - phiAtMuon     median=-0.0226  q*median=+0.0069  q16/q84(q*d)=-0.0160/+0.0575  |d| median=0.0226 68%=0.0270 95%=0.0814 max=0.0914
+   fixed phiAtVertex - phiAtMuon        median=-0.0259  q*median=+0.0361  q16/q84(q*d)=+0.0257/+0.0480  |d| median=0.0361 68%=0.0409 95%=0.0529 max=0.0552
+   |fixed-gen| < |released-gen|: 3, equal: 0, greater: 1
+-- gen pT [0,inf) GeV, all matched prompt-list tracks: N=54
+   phiAtMuon - gen phi                  median=+0.0172  q*median=-0.0620  q16/q84(q*d)=-0.1008/-0.0516  |d| median=0.0620 68%=0.0805 95%=0.1426 max=0.2095
+   released phiAtVertex - gen phi       median=-0.0170  q*median=-0.0649  q16/q84(q*d)=-0.1084/-0.0085  |d| median=0.0703 68%=0.0870 95%=0.1363 max=0.2209
+   fixed phiAtVertex - gen phi          median=+0.0016  q*median=+0.0144  q16/q84(q*d)=-0.0157/+0.0505  |d| median=0.0209 68%=0.0326 95%=0.2300 max=0.6450
+   released phiAtVertex - phiAtMuon     median=-0.0093  q*median=+0.0028  q16/q84(q*d)=-0.0154/+0.0591  |d| median=0.0154 68%=0.0290 95%=0.1536 max=0.2001
+   fixed phiAtVertex - phiAtMuon        median=-0.0255  q*median=+0.0821  q16/q84(q*d)=+0.0511/+0.1592  |d| median=0.0821 68%=0.1057 95%=0.2872 max=0.6426
+   |fixed-gen| < |released-gen|: 41, equal: 0, greater: 13
+-- gen pT [0,inf) GeV, tracks with >=2 stubs: N=54
+   phiAtMuon - gen phi                  median=+0.0172  q*median=-0.0620  q16/q84(q*d)=-0.1008/-0.0516  |d| median=0.0620 68%=0.0805 95%=0.1426 max=0.2095
+   released phiAtVertex - gen phi       median=-0.0170  q*median=-0.0649  q16/q84(q*d)=-0.1084/-0.0085  |d| median=0.0703 68%=0.0870 95%=0.1363 max=0.2209
+   fixed phiAtVertex - gen phi          median=+0.0016  q*median=+0.0144  q16/q84(q*d)=-0.0157/+0.0505  |d| median=0.0209 68%=0.0326 95%=0.2300 max=0.6450
+   released phiAtVertex - phiAtMuon     median=-0.0093  q*median=+0.0028  q16/q84(q*d)=-0.0154/+0.0591  |d| median=0.0154 68%=0.0290 95%=0.1536 max=0.2001
+   fixed phiAtVertex - phiAtMuon        median=-0.0255  q*median=+0.0821  q16/q84(q*d)=+0.0511/+0.1592  |d| median=0.0821 68%=0.1057 95%=0.2872 max=0.6426
+   |fixed-gen| < |released-gen|: 41, equal: 0, greater: 13

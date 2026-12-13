@@ -1,0 +1,8 @@
+singlemu10: tracks=137  (fixed-released phiAtVertex - 4*curvatureAtMuon) mod 2^18: distinct values [0, 65536]
+   |fixed-released| in rad: median=0.3470 max=2.5953
+   rel: N=64 q*median(phiAtVertex-gen phi)=-0.2293  bootstrap 16-84%: -0.2371 .. -0.2267
+   fix: N=64 q*median(phiAtVertex-gen phi)=+0.0665  bootstrap 16-84%: +0.0612 .. +0.0764
+zmm: tracks=113  (fixed-released phiAtVertex - 4*curvatureAtMuon) mod 2^18: distinct values [0, 65536]
+   |fixed-released| in rad: median=0.1158 max=2.6621
+   rel: N=54 q*median(phiAtVertex-gen phi)=-0.0649  bootstrap 16-84%: -0.0701 .. -0.0577
+   fix: N=54 q*median(phiAtVertex-gen phi)=+0.0144  bootstrap 16-84%: +0.0088 .. +0.0177
