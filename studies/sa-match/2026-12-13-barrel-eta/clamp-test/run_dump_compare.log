@@ -1,0 +1,55 @@
+Sun Dec 13 13:39:32 PST 2026
+released events dumped 500 collections missing in some events: ['fwd_displaced_HLT', 'fwd_prompt_HLT', 'kmtf_displaced_HLT', 'kmtf_prompt_HLT']
+clamped events dumped 500 collections missing in some events: ['fwd_displaced_HLT', 'fwd_prompt_HLT', 'kmtf_displaced_HLT', 'kmtf_prompt_HLT']
+clamp-test, RelValSingleMuPt10 PU200 D128, CMSSW_20_1_0_pre5, events in the dump (DT pair digis): 485
+
+1. Validation: released rerun (process KTHETA, plain release) against the stored HLT products, all columns, in order
+  stub_kmtf     rerun  1570 objects, stored  1570 objects, events that differ 0
+  stub_tps      rerun  8119 objects, stored  8119 objects, events that differ 0
+  sa_prompt     rerun   789 objects, stored   789 objects, events that differ 0
+  sa_displaced  rerun   705 objects, stored   705 objects, events that differ 0
+
+2. Clamped against released, all columns, in order (events that differ)
+  stub_kmtf       released  1570 objects, clamped  1570 objects, events that differ 84
+  stub_tps        released  8119 objects, clamped  8119 objects, events that differ 84
+  kmtf_prompt     released   342 objects, clamped   322 objects, events that differ 29
+  kmtf_displaced  released   386 objects, clamped   376 objects, events that differ 22
+  fwd_prompt      released   667 objects, clamped   667 objects, events that differ 0
+  fwd_displaced   released   518 objects, clamped   518 objects, events that differ 0
+  sa_prompt       released   789 objects, clamped   769 objects, events that differ 29
+  sa_displaced    released   705 objects, clamped   695 objects, events that differ 22
+  kmtf stubs changed: 173. Columns that change (number of stubs): {'eta2': 173}
+  eta2 (= k after the cast) of the changed stubs: released range [-32760, 32600], clamped values [-32768, 32767]
+  raw DT theta k (stored pair digis, theta quality >= 0): 2345; |k| > 32767 or k < -32768: 394 (k > 32767: 193, k < -32768: 201)
+  (pair digis also feed stubs outside the bx window and without phi quality, so this count can exceed the changed-stub count)
+
+3. Truth (probe-v7 SingleMuPt10): 500 events; dump events found in truth: 494 of 485
+  released: barrel KMTF prompt SA (tf 0) 342, associated to a truth muon by phi 331
+  clamped: barrel KMTF prompt SA (tf 0) 322, associated to a truth muon by phi 311
+
+4. Per truth |eta| bin, barrel KMTF prompt SA associated by phi. N, opposite sign (SA eta * truth eta < 0), |deta| < 0.5,
+   SA at the maximum |hwEta| >= 1180 (|eta| 0.905), and median |deta|
+            | released                               | clamped                               
+   |eta|    |     N   opp dEta<.5 atMax med|dE| |     N   opp dEta<.5 atMax med|dE|
+   0-0.8    |   279     6     277     0   0.021 |   279     7     277     0   0.021
+   0.8-0.9  |    29     9      18     0   0.179 |    28     0      27     0   0.034
+   0.9-1.0  |    18    18       0     0   1.719 |     4     0       4     0   0.080
+   1.0-1.3  |     5     4       1     0   1.697 |     0     0       0     0     nan
+   >=1.3    |     0     0       0     0     nan |     0     0       0     0     nan
+
+5. Paired per (event, truth muon): SA associated in both variants (nearest in phi if more than one)
+  truth muons with an SA: released 307, clamped 287, both 287, only released 20, only clamped 0
+  eta changed: 17, phi changed: 1, pt changed: 2 (of 287)
+    |dphi| of changed: max 0.0031, median 0.0031
+    pt changed: relative change median -0.262, 16-84% [-0.450, -0.075], max |rel| 0.538
+  by truth |eta| bin: N both, eta changed, sign flipped back to truth sign (released opposite, clamped same sign)
+    0-0.8    N  256, eta changed    1, fixed sign    0, newly wrong sign    1
+    0.8-0.9  N   27, eta changed   12, fixed sign    8, newly wrong sign    0
+    0.9-1.0  N    4, eta changed    4, fixed sign    4, newly wrong sign    0
+    1.0-1.3  N    0, eta changed    0, fixed sign    0, newly wrong sign    0
+    >=1.3    N    0, eta changed    0, fixed sign    0, newly wrong sign    0
+  sa_prompt_KTHETA: number of SA per event and tf type differs in 16 (event, tf) cells; totals released 789, clamped 769
+  sa_displaced_KTHETA: number of SA per event and tf type differs in 9 (event, tf) cells; totals released 705, clamped 695
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/sa-match/2026-12-13-barrel-eta/clamp-test
+END rc=0
+Sun Dec 13 13:39:45 PST 2026

@@ -1,0 +1,91 @@
+Sun Dec 13 13:40:49 PST 2026
+clamp-test, RelValSingleMuPt10 PU200 D128, CMSSW_20_1_0_pre5, events in the dump (DT pair digis): 485
+
+1. Validation: released rerun (process KTHETA, plain release) against the stored HLT products, all columns, in order
+  stub_kmtf     rerun  1570 objects, stored  1570 objects, events that differ 0
+  stub_tps      rerun  8119 objects, stored  8119 objects, events that differ 0
+  sa_prompt     rerun   789 objects, stored   789 objects, events that differ 0
+  sa_displaced  rerun   705 objects, stored   705 objects, events that differ 0
+
+2. Clamped against released, all columns, in order (events that differ)
+  stub_kmtf       released  1570 objects, clamped  1570 objects, events that differ 84
+  stub_tps        released  8119 objects, clamped  8119 objects, events that differ 84
+  kmtf_prompt     released   342 objects, clamped   322 objects, events that differ 29
+  kmtf_displaced  released   386 objects, clamped   376 objects, events that differ 22
+  fwd_prompt      released   667 objects, clamped   667 objects, events that differ 0
+  fwd_displaced   released   518 objects, clamped   518 objects, events that differ 0
+  sa_prompt       released   789 objects, clamped   769 objects, events that differ 29
+  sa_displaced    released   705 objects, clamped   695 objects, events that differ 22
+  kmtf stubs changed: 173. Columns that change (number of stubs): {'eta2': 173}
+  eta2 (= k after the cast) of the changed stubs: released range [-32760, 32600], clamped values [-32768, 32767]
+  raw DT theta k (stored pair digis, theta quality >= 0): 2345; |k| > 32767 or k < -32768: 394 (k > 32767: 193, k < -32768: 201)
+  (pair digis also feed stubs outside the bx window and without phi quality, so this count can exceed the changed-stub count)
+
+3. Truth (probe-v7 SingleMuPt10): 500 events; events with any dumped object: 494, of them found in the truth: 494
+  released: barrel KMTF prompt SA (tf 0) 342, associated to a truth muon by phi 331
+  clamped: barrel KMTF prompt SA (tf 0) 322, associated to a truth muon by phi 311
+
+4. Per truth |eta| bin, barrel KMTF prompt SA associated by phi. N, opposite sign (SA eta * truth eta < 0), |deta| < 0.5,
+   SA at the maximum |hwEta| >= 1180 (|eta| 0.905), and median |deta|
+            | released                               | clamped                               
+   |eta|    |     N   opp dEta<.5 atMax med|dE| |     N   opp dEta<.5 atMax med|dE|
+   0-0.8    |   279     6     277     0   0.021 |   279     7     277     0   0.021
+   0.8-0.9  |    29     9      18     0   0.179 |    28     0      27     0   0.034
+   0.9-1.0  |    18    18       0     0   1.719 |     4     0       4     0   0.080
+   1.0-1.3  |     5     4       1     0   1.697 |     0     0       0     0     nan
+   >=1.3    |     0     0       0     0     nan |     0     0       0     0     nan
+
+5. Paired per (event, truth muon): SA associated in both variants (nearest in phi if more than one)
+  truth muons with an SA: released 307, clamped 287, both 287, only released 20, only clamped 0
+  eta changed: 17, phi changed: 1, pt changed: 2 (of 287)
+    |dphi| of changed: max 0.0031, median 0.0031
+    pt changed: relative change median -0.262, 16-84% [-0.450, -0.075], max |rel| 0.538
+  by truth |eta| bin: N both, eta changed, sign flipped back to truth sign (released opposite, clamped same sign)
+    0-0.8    N  256, eta changed    1, fixed sign    0, newly wrong sign    1
+    0.8-0.9  N   27, eta changed   12, fixed sign    8, newly wrong sign    0
+    0.9-1.0  N    4, eta changed    4, fixed sign    4, newly wrong sign    0
+    1.0-1.3  N    0, eta changed    0, fixed sign    0, newly wrong sign    0
+    >=1.3    N    0, eta changed    0, fixed sign    0, newly wrong sign    0
+  listed: truth muons whose SA changed or was lost (evt, truth eta, released SA eta and pt, clamped SA eta and pt, kmtf stubs changed by the clamp / all kmtf stubs in the event)
+    evt  1008 truth eta -0.998 | released eta +0.701 pt   7.69 | clamped LOST | stubs clamped 3/3
+    evt  1016 truth eta -0.115 | released eta -0.733 pt   6.84 | clamped eta +0.770 pt   6.84 | stubs clamped 1/9
+    evt  1028 truth eta -1.023 | released eta +0.673 pt   8.50 | clamped LOST | stubs clamped 4/6
+    evt  1028 truth eta +1.023 | released eta -0.642 pt   7.44 | clamped LOST | stubs clamped 4/6
+    evt  1035 truth eta +0.946 | released eta -0.399 pt   8.06 | clamped eta +0.899 pt   8.06 | stubs clamped 3/4
+    evt  1035 truth eta -0.946 | released eta +0.783 pt   7.84 | clamped LOST | stubs clamped 3/4
+    evt  1083 truth eta -0.937 | released eta +0.781 pt   8.03 | clamped LOST | stubs clamped 4/4
+    evt  1083 truth eta +0.937 | released eta -0.783 pt   9.12 | clamped LOST | stubs clamped 4/4
+    evt  1098 truth eta -0.987 | released eta +0.710 pt   6.94 | clamped LOST | stubs clamped 5/7
+    evt  3918 truth eta -0.991 | released eta +0.423 pt   7.78 | clamped eta -0.877 pt   7.78 | stubs clamped 3/6
+    evt  3918 truth eta +0.991 | released eta -0.783 pt   9.28 | clamped LOST | stubs clamped 3/6
+    evt  3941 truth eta +0.843 | released eta -0.421 pt  11.69 | clamped eta +0.502 pt  11.69 | stubs clamped 2/7
+    evt  3942 truth eta -0.898 | released eta -0.235 pt   5.06 | clamped eta -0.430 pt   5.06 | stubs clamped 2/5
+    evt  3949 truth eta -0.863 | released eta -0.738 pt  12.19 | clamped eta -0.881 pt  12.19 | stubs clamped 3/6
+    evt  3962 truth eta +0.894 | released eta +0.490 pt   8.09 | clamped eta +0.903 pt   8.09 | stubs clamped 3/11
+    evt  3963 truth eta +0.857 | released eta -0.585 pt  10.22 | clamped eta +0.903 pt  10.22 | stubs clamped 3/8
+    evt  3977 truth eta +0.987 | released eta -0.766 pt   6.84 | clamped LOST | stubs clamped 4/4
+    evt  3977 truth eta -0.987 | released eta +0.787 pt   7.25 | clamped LOST | stubs clamped 4/4
+    evt  4134 truth eta +0.995 | released eta -0.778 pt   6.94 | clamped LOST | stubs clamped 2/2
+    evt  4139 truth eta +0.962 | released eta -0.730 pt   8.22 | clamped LOST | stubs clamped 4/4
+    evt  4141 truth eta +0.804 | released eta +0.070 pt  11.88 | clamped eta +0.877 pt  11.88 | stubs clamped 2/5
+    evt  4144 truth eta -0.954 | released eta +0.720 pt   6.72 | clamped eta -0.778 pt   6.72 | stubs clamped 2/3
+    evt  4165 truth eta +1.026 | released eta -0.673 pt  13.19 | clamped LOST | stubs clamped 4/4
+    evt  7904 truth eta +0.888 | released eta -0.503 pt   6.84 | clamped eta +0.904 pt   6.84 | stubs clamped 2/4
+    evt  7926 truth eta -0.845 | released eta +0.517 pt   7.25 | clamped eta -0.899 pt   7.25 | stubs clamped 2/5
+    evt  7928 truth eta -0.879 | released eta +0.241 pt   8.72 | clamped eta -0.893 pt   8.72 | stubs clamped 4/7
+    evt  7963 truth eta +0.833 | released eta -0.688 pt  11.97 | clamped eta +0.895 pt  11.97 | stubs clamped 1/4
+    evt  7967 truth eta -0.865 | released eta +0.869 pt   7.19 | clamped eta -0.894 pt   7.28 | stubs clamped 2/8
+    evt  7971 truth eta +1.063 | released eta -0.636 pt  10.66 | clamped LOST | stubs clamped 4/5
+    evt  8232 truth eta +1.018 | released eta +0.644 pt   6.38 | clamped LOST | stubs clamped 2/5
+    evt  8244 truth eta +0.947 | released eta -0.847 pt   6.72 | clamped LOST | stubs clamped 4/5
+    evt  8252 truth eta -0.913 | released eta +0.847 pt  14.94 | clamped eta -0.900 pt   6.91 | stubs clamped 4/5
+    evt  8252 truth eta +0.913 | released eta -0.778 pt   7.97 | clamped LOST | stubs clamped 4/5
+    evt  8254 truth eta -0.980 | released eta +0.762 pt   9.03 | clamped LOST | stubs clamped 4/5
+    evt  8254 truth eta +0.980 | released eta -0.693 pt   7.44 | clamped LOST | stubs clamped 4/5
+    evt  8283 truth eta -0.852 | released eta +0.163 pt   7.84 | clamped eta -0.187 pt   7.84 | stubs clamped 5/8
+    evt  8283 truth eta +0.852 | released eta -0.751 pt   9.03 | clamped LOST | stubs clamped 5/8
+  sa_prompt_KTHETA: number of SA per event and tf type differs in 16 (event, tf) cells; totals released 789, clamped 769
+  sa_displaced_KTHETA: number of SA per event and tf type differs in 9 (event, tf) cells; totals released 705, clamped 695
+wrote .
+END rc=0
+Sun Dec 13 13:40:53 PST 2026

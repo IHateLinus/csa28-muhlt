@@ -1,0 +1,96 @@
+Sun Dec 13 13:35:19 PST 2026
+area /ceph/users/yagil/muhlt/CMSSW_20_1_0_pre5
+CMSSW_BASE /ceph/users/yagil/muhlt/CMSSW_20_1_0_pre5
+gemRecHits digi label: cms.InputTag("simMuonGEMDigis")  GE0Enabled cms.bool(True) ME0Enabled cms.bool(False)
+13-Dec-2026 13:35:43 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/006d5f7d-ed8e-4f89-b868-55aed026d67c.root
+13-Dec-2026 13:35:47 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/006d5f7d-ed8e-4f89-b868-55aed026d67c.root
+constructing InputMakerPhase2
+ using Phase2 DT trigger primitives
+Begin processing the 1st record. Run 1, Event 1001, LumiSection 11 on stream 0 at 13-Dec-2026 13:36:00.890 PST
+Begin processing the 11th record. Run 1, Event 1011, LumiSection 11 on stream 0 at 13-Dec-2026 13:36:04.570 PST
+Begin processing the 21st record. Run 1, Event 1021, LumiSection 11 on stream 0 at 13-Dec-2026 13:36:07.016 PST
+Begin processing the 31st record. Run 1, Event 1031, LumiSection 11 on stream 0 at 13-Dec-2026 13:36:09.501 PST
+Begin processing the 41st record. Run 1, Event 1041, LumiSection 11 on stream 0 at 13-Dec-2026 13:36:11.990 PST
+Begin processing the 51st record. Run 1, Event 1051, LumiSection 11 on stream 0 at 13-Dec-2026 13:36:14.447 PST
+Begin processing the 61st record. Run 1, Event 1061, LumiSection 11 on stream 0 at 13-Dec-2026 13:36:16.857 PST
+Begin processing the 71st record. Run 1, Event 1071, LumiSection 11 on stream 0 at 13-Dec-2026 13:36:19.248 PST
+Begin processing the 81st record. Run 1, Event 1081, LumiSection 11 on stream 0 at 13-Dec-2026 13:36:21.799 PST
+Begin processing the 91st record. Run 1, Event 1091, LumiSection 11 on stream 0 at 13-Dec-2026 13:36:24.336 PST
+13-Dec-2026 13:36:26 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/006d5f7d-ed8e-4f89-b868-55aed026d67c.root
+13-Dec-2026 13:36:26 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01b6f87e-307c-4130-b090-f9aa94e5a445.root
+13-Dec-2026 13:36:26 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01b6f87e-307c-4130-b090-f9aa94e5a445.root
+Begin processing the 101st record. Run 1, Event 4101, LumiSection 42 on stream 0 at 13-Dec-2026 13:36:33.590 PST
+Begin processing the 111th record. Run 1, Event 4111, LumiSection 42 on stream 0 at 13-Dec-2026 13:36:37.872 PST
+Begin processing the 121st record. Run 1, Event 4121, LumiSection 42 on stream 0 at 13-Dec-2026 13:36:40.291 PST
+Begin processing the 131st record. Run 1, Event 4131, LumiSection 42 on stream 0 at 13-Dec-2026 13:36:42.739 PST
+Begin processing the 141st record. Run 1, Event 4141, LumiSection 42 on stream 0 at 13-Dec-2026 13:36:45.302 PST
+Begin processing the 151st record. Run 1, Event 4151, LumiSection 42 on stream 0 at 13-Dec-2026 13:36:47.794 PST
+Begin processing the 161st record. Run 1, Event 4161, LumiSection 42 on stream 0 at 13-Dec-2026 13:36:50.227 PST
+Begin processing the 171st record. Run 1, Event 4171, LumiSection 42 on stream 0 at 13-Dec-2026 13:36:52.722 PST
+Begin processing the 181st record. Run 1, Event 4181, LumiSection 42 on stream 0 at 13-Dec-2026 13:36:55.181 PST
+Begin processing the 191st record. Run 1, Event 4191, LumiSection 42 on stream 0 at 13-Dec-2026 13:36:57.678 PST
+13-Dec-2026 13:37:00 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01b6f87e-307c-4130-b090-f9aa94e5a445.root
+13-Dec-2026 13:37:00 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02c5218a-9ea3-43cf-8993-ff946b6167ac.root
+13-Dec-2026 13:37:00 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02c5218a-9ea3-43cf-8993-ff946b6167ac.root
+Begin processing the 201st record. Run 1, Event 7901, LumiSection 80 on stream 0 at 13-Dec-2026 13:37:02.582 PST
+Begin processing the 211th record. Run 1, Event 7911, LumiSection 80 on stream 0 at 13-Dec-2026 13:37:05.594 PST
+Begin processing the 221st record. Run 1, Event 7921, LumiSection 80 on stream 0 at 13-Dec-2026 13:37:08.111 PST
+Begin processing the 231st record. Run 1, Event 7931, LumiSection 80 on stream 0 at 13-Dec-2026 13:37:10.620 PST
+Begin processing the 241st record. Run 1, Event 7941, LumiSection 80 on stream 0 at 13-Dec-2026 13:37:13.021 PST
+Begin processing the 251st record. Run 1, Event 7951, LumiSection 80 on stream 0 at 13-Dec-2026 13:37:15.536 PST
+Begin processing the 261st record. Run 1, Event 7961, LumiSection 80 on stream 0 at 13-Dec-2026 13:37:18.033 PST
+Begin processing the 271st record. Run 1, Event 7971, LumiSection 80 on stream 0 at 13-Dec-2026 13:37:20.485 PST
+Begin processing the 281st record. Run 1, Event 7981, LumiSection 80 on stream 0 at 13-Dec-2026 13:37:22.951 PST
+Begin processing the 291st record. Run 1, Event 7991, LumiSection 80 on stream 0 at 13-Dec-2026 13:37:25.503 PST
+13-Dec-2026 13:37:27 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02c5218a-9ea3-43cf-8993-ff946b6167ac.root
+13-Dec-2026 13:37:27 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/051d2f88-7b7c-449e-8a63-76edafdcd936.root
+13-Dec-2026 13:37:28 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/051d2f88-7b7c-449e-8a63-76edafdcd936.root
+Begin processing the 301st record. Run 1, Event 3901, LumiSection 40 on stream 0 at 13-Dec-2026 13:37:54.578 PST
+Begin processing the 311th record. Run 1, Event 3911, LumiSection 40 on stream 0 at 13-Dec-2026 13:37:58.138 PST
+Begin processing the 321st record. Run 1, Event 3921, LumiSection 40 on stream 0 at 13-Dec-2026 13:38:00.589 PST
+Begin processing the 331st record. Run 1, Event 3931, LumiSection 40 on stream 0 at 13-Dec-2026 13:38:03.058 PST
+Begin processing the 341st record. Run 1, Event 3941, LumiSection 40 on stream 0 at 13-Dec-2026 13:38:05.594 PST
+Begin processing the 351st record. Run 1, Event 3951, LumiSection 40 on stream 0 at 13-Dec-2026 13:38:08.113 PST
+Begin processing the 361st record. Run 1, Event 3961, LumiSection 40 on stream 0 at 13-Dec-2026 13:38:10.609 PST
+Begin processing the 371st record. Run 1, Event 3971, LumiSection 40 on stream 0 at 13-Dec-2026 13:38:13.066 PST
+Begin processing the 381st record. Run 1, Event 3981, LumiSection 40 on stream 0 at 13-Dec-2026 13:38:15.647 PST
+Begin processing the 391st record. Run 1, Event 3991, LumiSection 40 on stream 0 at 13-Dec-2026 13:38:18.095 PST
+13-Dec-2026 13:38:20 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/051d2f88-7b7c-449e-8a63-76edafdcd936.root
+13-Dec-2026 13:38:20 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/09bc107e-e194-45f4-b4a4-1334a082fb4f.root
+13-Dec-2026 13:38:20 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/09bc107e-e194-45f4-b4a4-1334a082fb4f.root
+Begin processing the 401st record. Run 1, Event 8201, LumiSection 83 on stream 0 at 13-Dec-2026 13:38:46.601 PST
+Begin processing the 411th record. Run 1, Event 8211, LumiSection 83 on stream 0 at 13-Dec-2026 13:38:49.718 PST
+Begin processing the 421st record. Run 1, Event 8221, LumiSection 83 on stream 0 at 13-Dec-2026 13:38:52.232 PST
+Begin processing the 431st record. Run 1, Event 8231, LumiSection 83 on stream 0 at 13-Dec-2026 13:38:54.677 PST
+Begin processing the 441st record. Run 1, Event 8241, LumiSection 83 on stream 0 at 13-Dec-2026 13:38:57.179 PST
+Begin processing the 451st record. Run 1, Event 8251, LumiSection 83 on stream 0 at 13-Dec-2026 13:38:59.683 PST
+Begin processing the 461st record. Run 1, Event 8261, LumiSection 83 on stream 0 at 13-Dec-2026 13:39:02.108 PST
+Begin processing the 471st record. Run 1, Event 8271, LumiSection 83 on stream 0 at 13-Dec-2026 13:39:04.597 PST
+Begin processing the 481st record. Run 1, Event 8281, LumiSection 83 on stream 0 at 13-Dec-2026 13:39:06.989 PST
+Begin processing the 491st record. Run 1, Event 8291, LumiSection 83 on stream 0 at 13-Dec-2026 13:39:09.567 PST
+13-Dec-2026 13:39:12 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/09bc107e-e194-45f4-b4a4-1334a082fb4f.root
+	Command being timed: "cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/sa-match/2026-12-13-barrel-eta/clamp-test/rerun_l1mu_stubs_cfg.py inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/006d5f7d-ed8e-4f89-b868-55aed026d67c.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01b6f87e-307c-4130-b090-f9aa94e5a445.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02c5218a-9ea3-43cf-8993-ff946b6167ac.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/051d2f88-7b7c-449e-8a63-76edafdcd936.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/09bc107e-e194-45f4-b4a4-1334a082fb4f.root maxEvents=-1 outputFile=/ceph/users/yagil/muhlt/ktheta-clamp-test/released-sm10-500.root"
+	User time (seconds): 140.42
+	System time (seconds): 3.45
+	Percent of CPU this job got: 61%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:52.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1844672
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 439662
+	Voluntary context switches: 185677
+	Involuntary context switches: 2277
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32384
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+RUN END rc=0
+Sun Dec 13 13:39:12 PST 2026
