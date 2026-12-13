@@ -277,8 +277,11 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
       tpi = tpIndexOfKey[it->val.front().first.key()];  // -1 when best TP is not a signal muon
     trkTp_.push_back(tpi);
     float e = -999, f = -999, r = -999, z = -999;
-    if (t.pt() > trkPtMinOTS_)
-      toOTS(trajectoryStateTransform::outerFreeState(t, field), prop, e, f, r, z);
+    if (t.pt() > trkPtMinOTS_) {
+      // outer state beyond the OTS (last hit outside r = otsR or |z| = otsZ): propagate back inwards (v5 fix)
+      const bool beyond = t.outerPosition().rho() > otsR_ || std::abs(t.outerPosition().z()) > otsZ_;
+      toOTS(trajectoryStateTransform::outerFreeState(t, field), beyond ? propOpp : prop, e, f, r, z);
+    }
     trkOtsEta_.push_back(e);
     trkOtsPhi_.push_back(f);
     trkOtsR_.push_back(r);

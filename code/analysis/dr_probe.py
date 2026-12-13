@@ -55,6 +55,8 @@ def main(fn, outdir, label):
         sa_sel = np.asarray(e.l1sa_kind) == 0
         l1sa_oe = np.asarray(e.l1sa_ots_eta)[sa_sel]; l1sa_op = np.asarray(e.l1sa_ots_phi)[sa_sel]
         l2_oe = np.asarray(e.l2_ots_eta); l2_op = np.asarray(e.l2_ots_phi)
+        l2_oe_all, l2_op_all = l2_oe, l2_op
+        l2_tp_all = np.asarray(e.l2_tp) if 'l2_tp' in a.fields else np.full(len(l2_oe), -1)
         l1sa_oe, l1sa_op = l1sa_oe[l1sa_oe > -900], l1sa_op[l1sa_oe > -900]
         l2_ok = l2_oe > -900
         l2_oe, l2_op = l2_oe[l2_ok], l2_op[l2_ok]
@@ -63,7 +65,8 @@ def main(fn, outdir, label):
             j = tp_trk[k]
             r = dict(event=int(e.evt), l1mu_accept=int(np.sum(np.asarray(e.gt_pass)) > 0), tp=k, tp_pt=float(tp_pt[k]), tp_eta=float(e.tp_eta[k]),
                      has_trk=int(j >= 0), trk_pt=np.nan, dr_l1tk=np.nan, dr_l1sa_ots=np.nan, dr_l2_ots=np.nan,
-                     trk_ots_ok=0, n_l1tk_truth=int(np.sum(l1tk_tp == k)), dr_l1tk_truth=np.nan)
+                     trk_ots_ok=0, n_l1tk_truth=int(np.sum(l1tk_tp == k)), dr_l1tk_truth=np.nan,
+                     n_l2_truth=int(np.sum(l2_tp_all == k)), dr_l2_truth_ots=np.nan)
             if j >= 0:
                 r['trk_pt'] = float(trk_pt[j])
                 if len(l1tk_eta):
@@ -77,6 +80,9 @@ def main(fn, outdir, label):
                         r['dr_l1sa_ots'] = float(dr(trk_oe[j], trk_op[j], l1sa_oe, l1sa_op).min())
                     if len(l2_oe):
                         r['dr_l2_ots'] = float(dr(trk_oe[j], trk_op[j], l2_oe, l2_op).min())
+                    tm2 = (l2_tp_all == k) & l2_ok  # L2 muons truth-matched (muon hits) to this muon, with an OTS point
+                    if tm2.any():
+                        r['dr_l2_truth_ots'] = float(dr(trk_oe[j], trk_op[j], l2_oe_all[tm2], l2_op_all[tm2]).min())
             rows.append(r)
 
         bkg = (trk_tp < 0) & (trk_pt > TRK_PT_MIN_BKG)
@@ -138,32 +144,40 @@ def main(fn, outdir, label):
 
     n_truth = int((sel & (R['n_l1tk_truth'] > 0)).sum())
     summary.append(f'truth-matched L1 tracker muon exists for {n_truth} of {nsel} truth muons with a matched track')
-    # Plot 1: truth-matched L1 tracker muon only, fine bins up to 0.1, overflow counted (A. Yagil, 12 Dec 2026)
-    P1_MAX, P1_BIN = 0.1, 0.002
-    v = R['dr_l1tk_truth'][sel]
-    v = v[~np.isnan(v)]
-    n_ovf = int((v >= P1_MAX).sum())
-    fig, ax = plt.subplots(figsize=(7.5, 4.8))
-    ax.hist(v[v < P1_MAX], bins=np.arange(0, P1_MAX + 1e-9, P1_BIN), histtype='step', lw=1.5,
-            label=f'truth-matched L1 tk muon: N={len(v)}\nin range: {len(v) - n_ovf}, overflow (dR >= {P1_MAX}): {n_ovf}\n'
-                  f'truth muons with no truth-matched L1 tk muon: {nsel - len(v)}')
-    ax.set_xlim(0, P1_MAX)
-    ax.set_xlabel('$\\Delta R$(L1 tracker muon, truth-matched general track), at the origin')
-    ax.set_ylabel(f'truth muons / {P1_BIN}')
-    ax.legend(fontsize=8)
-    ax.set_title('Plot 1. L1 tracker muon truth-matched via its L1 track, vs the muon\'s general track\n'
-                 f'{label}, truth muons pT>{TP_PT_MIN} GeV with a hit-matched track', fontsize=9)
-    fig.tight_layout()
-    fig.savefig(os.path.join(outdir, 'plot1_l1tk_origin.png'), dpi=110)
-    plt.close(fig)
-    summary.append(f'plot1 truth-matched: N={len(v)}, in [0,{P1_MAX}): {len(v) - n_ovf}, overflow: {n_ovf}, '
-                   f'median {np.median(v):.4f}, 90% quantile {np.quantile(v, 0.9):.4f}')
-    panel('plot2_ots', 'Plot 2. L1 standalone (prompt) and L2 muon, NEAREST object (not truth-matched), vs general track, at outer tracker surface',
-          [('L1 standalone prompt', R['dr_l1sa_ots']), ('L2 muon', R['dr_l2_ots'])],
-          [('L1 standalone prompt', load['l1sa']), ('L2 muon', load['l2'])])
+    # Truth-matched plots: fine bins up to 0.1, overflow counted (A. Yagil, 12 Dec 2026)
+    P_MAX, P_BIN = 0.1, 0.002
+
+    def truth_plot(fname, key, nkey, objname, where, title):
+        v = R[key][sel]
+        v = v[~np.isnan(v)]
+        n_ovf = int((v >= P_MAX).sum())
+        n_none = int((sel & (R[nkey] == 0)).sum())
+        fig, ax = plt.subplots(figsize=(7.5, 4.8))
+        ax.hist(v[v < P_MAX], bins=np.arange(0, P_MAX + 1e-9, P_BIN), histtype='step', lw=1.5,
+                label=f'truth-matched {objname}: N={len(v)}\nin range: {len(v) - n_ovf}, overflow (dR >= {P_MAX}): {n_ovf}\n'
+                      f'truth muons with no truth-matched {objname}: {n_none}')
+        ax.set_xlim(0, P_MAX)
+        ax.set_xlabel(f'$\\Delta R$({objname}, truth-matched general track), {where}')
+        ax.set_ylabel(f'truth muons / {P_BIN}')
+        ax.legend(fontsize=8)
+        ax.set_title(f'{title}\n{label}, truth muons pT>{TP_PT_MIN} GeV with a hit-matched track', fontsize=9)
+        fig.tight_layout()
+        fig.savefig(os.path.join(outdir, fname + '.png'), dpi=110)
+        plt.close(fig)
+        med = f'{np.median(v):.4f}' if len(v) else '-'
+        q90 = f'{np.quantile(v, 0.9):.4f}' if len(v) else '-'
+        summary.append(f'{fname} truth-matched {objname}: N={len(v)}, in [0,{P_MAX}): {len(v) - n_ovf}, '
+                       f'overflow: {n_ovf}, no truth-matched object: {n_none}, median {med}, 90% quantile {q90}')
+
+    truth_plot('plot1_l1tk_origin', 'dr_l1tk_truth', 'n_l1tk_truth', 'L1 tk muon', 'at the origin',
+               "Plot 1. L1 tracker muon truth-matched via its L1 track, vs the muon's general track")
+    truth_plot('plot2_l2_ots', 'dr_l2_truth_ots', 'n_l2_truth', 'L2 muon', 'at the outer tracker surface',
+               "Plot 2. L2 muon truth-matched by muon hits, vs the muon's general track, at the outer tracker surface")
+
+    # (v1 nearest-object plot 2 dropped in v3 of the plots: L1 standalone moves to the option-c study)
 
     # pT-binned medians and counts at 0.1 (counts only, no rates on small samples)
-    for name, key in [('l1tk_truth', 'dr_l1tk_truth'), ('l1tk', 'dr_l1tk'), ('l1sa_ots', 'dr_l1sa_ots'), ('l2_ots', 'dr_l2_ots')]:
+    for name, key in [('l1tk_truth', 'dr_l1tk_truth'), ('l2_truth_ots', 'dr_l2_truth_ots'), ('l1tk', 'dr_l1tk'), ('l1sa_ots', 'dr_l1sa_ots'), ('l2_ots', 'dr_l2_ots')]:
         for lo, hi in zip(PT_BINS[:-1], PT_BINS[1:]):
             s = sel & (R['tp_pt'] >= lo) & (R['tp_pt'] < hi)
             v = R[key][s]
