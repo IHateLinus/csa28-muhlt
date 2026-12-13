@@ -136,6 +136,8 @@ Questions put to him on 12 Dec, still open.
 
 - 13 Dec 13:42 PT: clamp test (agent, not checked, studies/sa-match/2026-12-13-barrel-eta/clamp-test): clamping k removes all opposite-sign barrel SA at truth |eta| 0.8-1.3 (31 -> 0) but 20 prompt KMTF SA at truth |eta| 0.85-1.06 are lost (inferred: Kalman update rejected when kSlope leaves 16 bits, KMTFCore.cc 1108). Clamp alone is not a usable fix.
 
+- 13 Dec 13:46 PT, A. Yagil, answering my 13:46 list (1 BsToMuMu wording, 2 fresh reader, 3 barrel loss, 4 clamp check + verbose rerun + add to decks): "yours on bsmumu / fresh reader / dig into barrel losses / yes and lets review results when done". Done: overview v4 slide 5 now reads "BsToMuMu at low pT is the weak spot. Below 5 GeV most muons have no SA muon (17 of 207 have one), and the window keeps 15 of those 17." Launched: fresh reader of overview v4 + issues v5; barrel-loss dig (35/279 SingleMuPt10); independent check of the clamp test; verbose KMTF rerun of 2 lost events. Clamp result goes into decks, plots page and report after the check, then reviewed with him.
+
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
