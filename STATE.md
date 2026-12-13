@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 12 Dec 2026 (second entry) (session on cgpu-1)
+Last updated: 13 Dec 2026 07:49 PT (session on cgpu-1)
 
 ## What muhlt is about
 An alternative path for muon reconstruction at HLT, in A. Yagil's words (12 Dec 2026, about 13:29 PT):
@@ -66,6 +66,9 @@ Questions put to him on 12 Dec, still open.
   - [D] Outside-in option (1) (L1 muon at the origin) requires muon hits and standalone quality cut(s). Which cuts: open, to be proposed.
   - Done: dR plots with right panel 0 to 1.0 (studies/dr-probe/2026-12-12-v5). Missing L1 tk muons vs truth pT with muon sim hits (same place).
   - Candidate (not checked), TTbar 200 ev: barrel |eta|<0.8 pT>10, 34 of 46 truth muons have no L1 tk muon. All 34 have DT sim hits in >=2 stations, 31 have a truth L1 track, 33 an L1 SA within 0.5, none any L1 tk muon or Path A HLT muon within 0.1, 2 a truth L2. 0.8<|eta|<2.4 pT>10: 8 of 45 missing.
+- 13 Dec, message read 07:48 PT, his words: "lets add SA muons to our out-in path. we compare/match tracks in outer tracker to SA muons".
+  - [D] The outside-in path of Path B also starts from SA muons, matched to general tracks in the outer tracker.
+  - Open, asked 07:49: SA means L1 standalone muons (l1tSAMuonsGmt) or the L2 standalone muons. Also whether to match at the outer tracker surface (needs the SA swum from where its eta, phi are defined, which is not checked yet) or at the origin. Proposal: plot dR(truth SA, truth track) at both places first.
 
 ## Where files are
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
