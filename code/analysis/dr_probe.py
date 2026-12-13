@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""muhlt probe: DeltaR between L1/L2 muon objects and the truth-matched HLT general track.
+
+Plot 1 (case a): L1 tracker muon vs truth-matched general track, both at the origin (track eta, phi at the
+                 point of closest approach, L1 eta, phi as given by the GMT).
+Plot 2 (case b): L1 standalone muon (prompt collection) and L2 muon vs truth-matched general track, all at the
+                 outer tracker surface (OTS, cylinder r=110 cm closed at |z|=270 cm, see probe_cfg.py).
+
+Per truth muon (signal TrackingParticle, |pdgId|=13, with a hit-associated general track):
+  dR_min = smallest DeltaR between that track and any object of the given kind in the event.
+Also, per object: number of general tracks that are NOT truth-matched to a signal muon, with pT > trkPtMin,
+within DeltaR < x, versus x (the pileup load of a cone).
+
+usage: dr_probe.py <probe.root> <outdir> <label>
+Writes PNG plots and a CSV table of the per-muon values (the data behind every number).
+"""
+import sys, os
+import numpy as np
+import awkward as ak
+import uproot
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+
+TRK_PT_MIN_BKG = 2.0   # pT of non-muon tracks counted in the cone load
+TP_PT_MIN = 2.0        # truth muons used in the plots (muons below about 2-3 GeV do not reach the muon system)
+DR_MAX = 1.0
+NBINS = 50
+PT_BINS = [2, 5, 10, 20, 50, 1e9]
+
+
+def dphi(a, b):
+    d = a - b
+    return (d + np.pi) % (2 * np.pi) - np.pi
+
+
+def dr(e1, p1, e2, p2):
+    return np.sqrt((e1 - e2) ** 2 + dphi(p1, p2) ** 2)
+
+
+def main(fn, outdir, label):
+    os.makedirs(outdir, exist_ok=True)
+    t = uproot.open(fn)['probe/t']
+    a = t.arrays(library='ak')
+    nev = len(a)
+
+    rows = []  # per truth muon
+    load = {'l1tk': [], 'l1sa': [], 'l2': []}  # per object: arrays of non-muon track dR
+    for i in range(nev):
+        e = a[i]
+        tp_pt = np.asarray(e.tp_pt); tp_trk = np.asarray(e.tp_trk)
+        trk_eta = np.asarray(e.trk_eta); trk_phi = np.asarray(e.trk_phi); trk_pt = np.asarray(e.trk_pt)
+        trk_oe = np.asarray(e.trk_ots_eta); trk_op = np.asarray(e.trk_ots_phi); trk_tp = np.asarray(e.trk_tp)
+        l1tk_eta = np.asarray(e.l1tk_eta); l1tk_phi = np.asarray(e.l1tk_phi)
+        sa_sel = np.asarray(e.l1sa_kind) == 0
+        l1sa_oe = np.asarray(e.l1sa_ots_eta)[sa_sel]; l1sa_op = np.asarray(e.l1sa_ots_phi)[sa_sel]
+        l2_oe = np.asarray(e.l2_ots_eta); l2_op = np.asarray(e.l2_ots_phi)
+        l1sa_oe, l1sa_op = l1sa_oe[l1sa_oe > -900], l1sa_op[l1sa_oe > -900]
+        l2_ok = l2_oe > -900
+        l2_oe, l2_op = l2_oe[l2_ok], l2_op[l2_ok]
+
+        for k in range(len(tp_pt)):
+            j = tp_trk[k]
+            r = dict(event=int(e.evt), tp=k, tp_pt=float(tp_pt[k]), tp_eta=float(e.tp_eta[k]),
+                     has_trk=int(j >= 0), trk_pt=np.nan, dr_l1tk=np.nan, dr_l1sa_ots=np.nan, dr_l2_ots=np.nan,
+                     trk_ots_ok=0)
+            if j >= 0:
+                r['trk_pt'] = float(trk_pt[j])
+                if len(l1tk_eta):
+                    r['dr_l1tk'] = float(dr(trk_eta[j], trk_phi[j], l1tk_eta, l1tk_phi).min())
+                if trk_oe[j] > -900:
+                    r['trk_ots_ok'] = 1
+                    if len(l1sa_oe):
+                        r['dr_l1sa_ots'] = float(dr(trk_oe[j], trk_op[j], l1sa_oe, l1sa_op).min())
+                    if len(l2_oe):
+                        r['dr_l2_ots'] = float(dr(trk_oe[j], trk_op[j], l2_oe, l2_op).min())
+            rows.append(r)
+
+        bkg = (trk_tp < 0) & (trk_pt > TRK_PT_MIN_BKG)
+        for m in range(len(l1tk_eta)):
+            load['l1tk'].append(dr(trk_eta[bkg], trk_phi[bkg], l1tk_eta[m], l1tk_phi[m]))
+        bo = bkg & (trk_oe > -900)
+        for m in range(len(l1sa_oe)):
+            load['l1sa'].append(dr(trk_oe[bo], trk_op[bo], l1sa_oe[m], l1sa_op[m]))
+        for m in range(len(l2_oe)):
+            load['l2'].append(dr(trk_oe[bo], trk_op[bo], l2_oe[m], l2_op[m]))
+
+    import csv
+    keys = list(rows[0].keys()) if rows else []
+    with open(os.path.join(outdir, 'per_muon.csv'), 'w', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=keys)
+        w.writeheader()
+        w.writerows(rows)
+
+    R = {k: np.array([r[k] for r in rows]) for k in keys}
+    sel = (R['tp_pt'] > TP_PT_MIN) & (R['has_trk'] == 1)
+    ntp = int(((R['tp_pt'] > TP_PT_MIN)).sum())
+    nsel = int(sel.sum())
+    summary = [f'{label}: {nev} events, {ntp} truth muons pT>{TP_PT_MIN}, {nsel} with a matched general track']
+
+    xs = np.linspace(0, DR_MAX, 101)
+
+    def panel(fig_name, title, curves, loads):
+        fig, ax = plt.subplots(1, 2, figsize=(12, 4.8))
+        bins = np.linspace(0, DR_MAX, NBINS + 1)
+        for name, vals in curves:
+            v = vals[sel]
+            nnone = int(np.isnan(v).sum())
+            vv = np.clip(v[~np.isnan(v)], 0, DR_MAX - 1e-6)  # overflow into last bin
+            n_in = int((vv < 0.1).sum())
+            ax[0].hist(vv, bins=bins, histtype='step', lw=1.5,
+                       label=f'{name}: N={len(vv)}, <0.1: {n_in}, no object: {nnone}')
+            summary.append(f'{fig_name} {name}: N={len(vv)} with object, {n_in} at dR<0.1, '
+                           f'{int((vv >= DR_MAX - 1e-6).sum())} in overflow, {nnone} with no object')
+        ax[0].axvline(0.1, color='k', ls='--', lw=1)
+        ax[0].set_yscale('log')
+        ax[0].set_xlabel('min $\\Delta R$(object, truth-matched track)  [last bin = overflow]')
+        ax[0].set_ylabel('truth muons / 0.02')
+        ax[0].legend(fontsize=8)
+        for name, L in loads:
+            if not L:
+                continue
+            mean = [np.mean([np.sum(d < x) for d in L]) for x in xs]
+            ax[1].plot(xs, mean, label=f'{name}: {len(L)} objects')
+        ax[1].axvline(0.1, color='k', ls='--', lw=1)
+        ax[1].set_xlabel('$\\Delta R$ cone size')
+        ax[1].set_ylabel(f'mean non-muon tracks pT>{TRK_PT_MIN_BKG} GeV in cone')
+        ax[1].legend(fontsize=8)
+        fig.suptitle(f'{title}\n{label}, truth muons pT>{TP_PT_MIN} GeV (signal TP, hit-matched track)', fontsize=9)
+        fig.tight_layout()
+        fig.savefig(os.path.join(outdir, fig_name + '.png'), dpi=110)
+        plt.close(fig)
+
+    panel('plot1_l1tk_origin', 'Plot 1. L1 tracker muon vs general track, at the origin',
+          [('L1 tracker muon', R['dr_l1tk'])], [('L1 tracker muon', load['l1tk'])])
+    panel('plot2_ots', 'Plot 2. L1 standalone (prompt) and L2 muon vs general track, at outer tracker surface',
+          [('L1 standalone prompt', R['dr_l1sa_ots']), ('L2 muon', R['dr_l2_ots'])],
+          [('L1 standalone prompt', load['l1sa']), ('L2 muon', load['l2'])])
+
+    # pT-binned medians and counts at 0.1 (counts only, no rates on small samples)
+    for name, key in [('l1tk', 'dr_l1tk'), ('l1sa_ots', 'dr_l1sa_ots'), ('l2_ots', 'dr_l2_ots')]:
+        for lo, hi in zip(PT_BINS[:-1], PT_BINS[1:]):
+            s = sel & (R['tp_pt'] >= lo) & (R['tp_pt'] < hi)
+            v = R[key][s]
+            v = v[~np.isnan(v)]
+            med = f'{np.median(v):.3f}' if len(v) else '-'
+            summary.append(f'  {name} pT [{lo},{hi if hi < 1e8 else "inf"}): N={len(v)}, '
+                           f'dR<0.1: {int((v < 0.1).sum())}, median {med}')
+    with open(os.path.join(outdir, 'summary.txt'), 'w') as f:
+        f.write('\n'.join(summary) + '\n')
+    print('\n'.join(summary))
+
+
+if __name__ == '__main__':
+    main(*sys.argv[1:4])

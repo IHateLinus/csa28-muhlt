@@ -17,7 +17,8 @@ process.load('Configuration.StandardSequences.MagneticField_cff')
 process.load('Configuration.StandardSequences.FrontierConditions_GlobalTag_cff')
 from Configuration.AlCa.GlobalTag import GlobalTag
 process.GlobalTag = GlobalTag(process.GlobalTag, 'auto:phase2_realistic_T35', '')
-process.load('TrackPropagation.SteppingHelixPropagator.SteppingHelixPropagatorAny_cfi')
+process.load('TrackPropagation.SteppingHelixPropagator.SteppingHelixPropagatorAlong_cfi')
+process.load('TrackPropagation.SteppingHelixPropagator.SteppingHelixPropagatorOpposite_cfi')
 
 process.source = cms.Source('PoolSource', fileNames=cms.untracked.vstring(opts.inputFiles))
 process.maxEvents = cms.untracked.PSet(input=cms.untracked.int32(opts.maxEvents))
@@ -39,7 +40,8 @@ process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
     gtAlgoBlocks=cms.InputTag('l1tGTAlgoBlockProducer'),
     trackingParticles=cms.InputTag('mix', 'MergedTrackTruth'),
     trackAssociator=cms.InputTag('hltTrackAssociatorByHits'),
-    propagator=cms.string('SteppingHelixPropagatorAny'),
+    propagatorAlong=cms.string('SteppingHelixPropagatorAlong'),
+    propagatorOpposite=cms.string('SteppingHelixPropagatorOpposite'),
     # outer tracker surface: cylinder r = 110 cm closed by planes at |z| = 270 cm (choice, to be checked vs D128)
     otsR=cms.double(110.),
     otsZ=cms.double(270.),

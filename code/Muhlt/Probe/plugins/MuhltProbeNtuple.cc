@@ -62,7 +62,8 @@ private:
   edm::EDGetTokenT<TrackingParticleCollection> tpTok_;
   edm::EDGetTokenT<reco::TrackToTrackingParticleAssociator> assocTok_;
   edm::ESGetToken<MagneticField, IdealMagneticFieldRecord> fieldTok_;
-  edm::ESGetToken<Propagator, TrackingComponentsRecord> propTok_;
+  // along momentum: from the origin and from a track's outer state outwards. opposite: L2 inwards.
+  edm::ESGetToken<Propagator, TrackingComponentsRecord> propAlongTok_, propOppTok_;
 
   double otsR_, otsZ_, trkPtMinOTS_, tpPtMin_;
   Cylinder::CylinderPointer cyl_;
@@ -106,7 +107,8 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
       tpTok_(consumes(p.getParameter<edm::InputTag>("trackingParticles"))),
       assocTok_(consumes(p.getParameter<edm::InputTag>("trackAssociator"))),
       fieldTok_(esConsumes()),
-      propTok_(esConsumes(edm::ESInputTag("", p.getParameter<std::string>("propagator")))),
+      propAlongTok_(esConsumes(edm::ESInputTag("", p.getParameter<std::string>("propagatorAlong")))),
+      propOppTok_(esConsumes(edm::ESInputTag("", p.getParameter<std::string>("propagatorOpposite")))),
       otsR_(p.getParameter<double>("otsR")),
       otsZ_(p.getParameter<double>("otsZ")),
       trkPtMinOTS_(p.getParameter<double>("trkPtMinOTS")),
@@ -185,7 +187,8 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
   gtPass_.clear();
 
   const MagneticField* field = &es.getData(fieldTok_);
-  const Propagator& prop = es.getData(propTok_);
+  const Propagator& prop = es.getData(propAlongTok_);
+  const Propagator& propOpp = es.getData(propOppTok_);
 
   // L1 GT
   for (const auto& [name, blk] : ev.get(gtTok_)) {
@@ -317,7 +320,7 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
     l2Q_.push_back(t.charge());
     l2NHits_.push_back(t.numberOfValidHits());
     float e, f, r, z;
-    toOTS(trajectoryStateTransform::innerFreeState(t, field), prop, e, f, r, z);
+    toOTS(trajectoryStateTransform::innerFreeState(t, field), propOpp, e, f, r, z);
     l2OtsEta_.push_back(e);
     l2OtsPhi_.push_back(f);
     l2OtsR_.push_back(r);
