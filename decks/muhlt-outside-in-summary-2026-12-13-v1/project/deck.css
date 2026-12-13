@@ -1,0 +1,14 @@
+section{padding:128px 128px 160px;background:#FBFBF8;color:#14213D;font-family:'Inter',Arial,sans-serif;display:flex;flex-direction:column}
+h1{font-family:'Space Grotesk',Arial,sans-serif;font-size:72px;line-height:1.1;font-weight:700;margin:0 0 32px;color:#14213D}
+h2{font-family:'Space Grotesk',Arial,sans-serif;font-size:52px;line-height:1.1;font-weight:700;margin:0 0 40px;color:#14213D}
+ul{margin:0;padding-left:40px}
+li{font-size:32px;line-height:1.35;margin:0 0 18px;color:#2B3445}
+p{font-size:32px;line-height:1.35;margin:0;color:#2B3445}
+.sub{font-size:32px;color:#4A5568}
+.names{font-size:32px;color:#1F5FAF;margin-top:48px}
+.cond{font-size:24px;color:#4A5568;margin-top:auto}
+.pg{position:absolute;right:128px;bottom:64px;width:200px;text-align:right;font-size:24px;color:#4A5568}
+.cover{background:#14213D;justify-content:center}
+.cover h1{color:#FBFBF8}
+.cover .sub{color:#C9D3E3}
+.cover .names{color:#9EC2F0}
