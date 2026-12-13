@@ -1,14 +1,14 @@
 <section id="setup">
 <h2>The outside-in path</h2>
 <ul>
-<li>Start from each L1 standalone muon.</li>
-<li>Match it to an HLT general track swum out to the muon station.</li>
-<li>Barrel at MB1. Overlap and endcap at ME2.</li>
-<li>Windows |Δφ| &lt; 0.08, |Δη| &lt; 0.5 barrel and 0.1 elsewhere.</li>
-<li>No new tracking and no global fit.</li>
-<li>A muon counts as found when its true track is inside the windows.</li>
+<li>It starts from each L1 standalone muon, built in the muon system alone.</li>
+<li>The muon is matched to an HLT general track swum out to the muon station.</li>
+<li>Barrel muons are matched at MB1, overlap and endcap muons at ME2.</li>
+<li>The windows are |Δφ| &lt; 0.08, and |Δη| &lt; 0.5 in the barrel and 0.1 elsewhere.</li>
+<li>The path builds no new tracks and does no global fit.</li>
+<li>A true muon is found when an L1 muon lies within ΔR 0.1 of it and its true track is inside that muon’s windows.</li>
 </ul>
-<p class="cond">CMSSW_20_1_0_pre5, PU200, D128. SingleMuPt10, SingleMuPt100, ZMM, TTbar, BsToMuMu. Prompt muons, pT &gt; 2 GeV.</p>
+<p class="cond">CMSSW_20_1_0_pre5, PU200, D128. SingleMuPt10, SingleMuPt100, ZMM, TTbar, BsToMuMu. Prompt muons with pT &gt; 2 GeV.</p>
 <p class="pg">2</p>
-<aside>Results are given under two truth rules. One asks for an L1 muon within dR 0.1 of the true muon. The other only asks that the true track be inside the windows of some L1 muon. Both tell the same story.</aside>
+<aside>A looser rule, the true track inside the windows of any L1 muon, gives the same conclusions. Its numbers are in the study tables.</aside>
 </section>

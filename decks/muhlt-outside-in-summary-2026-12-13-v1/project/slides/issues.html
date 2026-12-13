@@ -1,14 +1,13 @@
 <section id="issues">
 <h2>L1 emulator issues found</h2>
 <ul>
-<li>EMTF++ muons kept only at relevance 127. 169 of 444 SingleMuPt10 endcap muons lost.</li>
-<li>Barrel stub eta filled from the stub z. 35 of 134 overlap muons lost.</li>
-<li>KMTF φ wraps around.</li>
-<li>Smaller KMTF overflows.</li>
-<li>DT theta slope wraps around. Barrel L1 eta has the wrong sign near |η| 0.9 to 1.3.</li>
-<li>Also, the GMT cleaner misses KMTF and OMTF duplicates. Their stubs never compare equal.</li>
+<li>The endcap track finder keeps only muons of top relevance. Many endcap muons are lost.</li>
+<li>Barrel muon η is computed from the wrong stub quantity. Many overlap muons are lost.</li>
+<li>Barrel muon η has the wrong sign at |η| 0.9 to 1.3, from an overflow in the DT θ slope.</li>
+<li>The barrel track finder has smaller overflows, in φ and elsewhere.</li>
+<li>Barrel and overlap duplicates are never removed, because their stubs never compare equal.</li>
 </ul>
-<p class="cond">Not reported outside yet. Issue report in preparation.</p>
+<p class="cond">Not reported outside yet. The gains from fixing the first two are on slide 5.</p>
 <p class="pg">3</p>
-<aside>Wrong-sign eta at truth |eta| 0.9 to 1.0 for 63 of 66 SA muons. Full numbers are in the L1 emulator issues deck.</aside>
+<aside>Wrong-sign η for 63 of 66 L1 muons at true |η| 0.9 to 1.0 and 34 of 42 at 1.0 to 1.3.</aside>
 </section>
