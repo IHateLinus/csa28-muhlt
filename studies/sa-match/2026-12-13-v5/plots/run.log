@@ -1,0 +1,25 @@
+SingleMuPt10: 500 events, files /ceph/users/yagil/muhlt/probe-v7/singlemupt10-pre5-pu200-d128-f1/probe_numEvent100.root, /ceph/users/yagil/muhlt/probe-v7/singlemupt10-pre5-pu200-d128-f2to5/probe_numEvent400.root; reference 2026-12-13-v5/singlemupt10/per_muon.csv: 1000 truth muons here vs 1000 there, 0 with a differing value (columns event, sa, t_sa, t_nsa, w_true_in, w_ntrk, p_true_in, tp_pt)
+SingleMuPt100: 500 events, files /ceph/users/yagil/muhlt/probe-v8/singlemupt100-pre5-pu200-d128-f1to3/probe_numEvent300.root, /ceph/users/yagil/muhlt/probe-v8/singlemupt100-pre5-pu200-d128-f4to5/probe_numEvent200.root; reference 2026-12-13-v5-more/singlemupt100/per_muon.csv: 1000 truth muons here vs 1000 there, 0 with a differing value (columns event, sa, t_sa, t_nsa, w_true_in, w_ntrk, p_true_in, tp_pt)
+ZMM: 435 events, files /ceph/users/yagil/muhlt/probe-v7/zmm-pre5-pu200-d128-f1to3/probe_numEvent300.root, /ceph/users/yagil/muhlt/probe-v7/zmm-pre5-pu200-d128-f4to5/probe_numEvent200.root; reference 2026-12-13-v5/zmm/per_muon.csv: 884 truth muons here vs 884 there, 0 with a differing value (columns event, sa, t_sa, t_nsa, w_true_in, w_ntrk, p_true_in, tp_pt)
+TTbar: 200 events, files /ceph/users/yagil/muhlt/probe-v7/ttbar-pre5-pu200-d128-f2/probe_numEvent100.root, /ceph/users/yagil/muhlt/probe-v7/ttbar-pre5-pu200-d128-f3/probe_numEvent100.root; reference 2026-12-13-v5/ttbar/per_muon.csv: 164 truth muons here vs 164 there, 0 with a differing value (columns event, sa, t_sa, t_nsa, w_true_in, w_ntrk, p_true_in, tp_pt)
+BsToMuMu: 200 events, files /ceph/users/yagil/muhlt/probe-v8/bstomumu-pre5-pu200-d128-f1/probe_numEvent100.root, /ceph/users/yagil/muhlt/probe-v8/bstomumu-pre5-pu200-d128-f2/probe_numEvent100.root; reference 2026-12-13-v5-more/bstomumu/per_muon.csv: 422 truth muons here vs 422 there, 0 with a differing value (columns event, sa, t_sa, t_nsa, w_true_in, w_ntrk, p_true_in, tp_pt)
+SingleMuPt10 bmtf: step 5 true inside 251/251; tracks inside mean 1.16, max 3, more than 1: 38; step 5b 269/269
+SingleMuPt10 omtf: step 5 true inside 125/125; tracks inside mean 1.11, max 2, more than 1: 14; step 5b 125/125
+SingleMuPt10 emtf: step 5 true inside 231/231; tracks inside mean 1.16, max 3, more than 1: 31; step 5b 231/231
+SingleMuPt100 bmtf: step 5 true inside 295/296; tracks inside mean 1.22, max 4, more than 1: 55; step 5b 337/338
+SingleMuPt100 omtf: step 5 true inside 83/83; tracks inside mean 1.05, max 2, more than 1: 4; step 5b 83/83
+SingleMuPt100 emtf: step 5 true inside 311/311; tracks inside mean 1.15, max 3, more than 1: 44; step 5b 311/311
+ZMM bmtf: step 5 true inside 205/205; tracks inside mean 1.16, max 3, more than 1: 30; step 5b 234/234
+ZMM omtf: step 5 true inside 83/83; tracks inside mean 1.01, max 2, more than 1: 1; step 5b 82/82
+ZMM emtf: step 5 true inside 247/247; tracks inside mean 1.21, max 3, more than 1: 48; step 5b 247/247
+TTbar bmtf: step 5 true inside 45/45; tracks inside mean 1.29, max 3, more than 1: 12; step 5b 53/53
+TTbar omtf: step 5 true inside 10/10; tracks inside mean 1.20, max 2, more than 1: 2; step 5b 10/11
+TTbar emtf: step 5 true inside 25/25; tracks inside mean 1.40, max 4, more than 1: 7; step 5b 25/25
+BsToMuMu bmtf: step 5 true inside 40/40; tracks inside mean 1.15, max 2, more than 1: 6; step 5b 51/51
+BsToMuMu omtf: step 5 true inside 49/51; tracks inside mean 1.08, max 2, more than 1: 5; step 5b 49/58
+BsToMuMu emtf: step 5 true inside 18/18; tracks inside mean 1.22, max 2, more than 1: 4; step 5b 18/20
+SingleMuPt10: barrel SA with |dphi| < 0.08 and 0.5 <= |deta| < 1.0 to the true track (PW): 4; of these with a T SA 0, with a P SA 0, with a D SA 0; truth |eta| 0.12 0.80 0.90 0.72
+SingleMuPt100: barrel SA with |dphi| < 0.08 and 0.5 <= |deta| < 1.0 to the true track (PW): 16; of these with a T SA 0, with a P SA 0, with a D SA 0; truth |eta| 0.93 0.88 0.34 0.80 0.78 0.65 0.50 0.84 0.89 0.97 0.83 0.88 0.92 0.85 0.79 0.82
+ZMM: barrel SA with |dphi| < 0.08 and 0.5 <= |deta| < 1.0 to the true track (PW): 9; of these with a T SA 0, with a P SA 0, with a D SA 0; truth |eta| 0.89 0.89 0.81 0.80 0.96 0.87 0.85 0.89 0.26
+TTbar: barrel SA with |dphi| < 0.08 and 0.5 <= |deta| < 1.0 to the true track (PW): 1; of these with a T SA 0, with a P SA 0, with a D SA 0; truth |eta| 0.85
+BsToMuMu: barrel SA with |dphi| < 0.08 and 0.5 <= |deta| < 1.0 to the true track (PW): 1; of these with a T SA 0, with a P SA 0, with a D SA 1; truth |eta| 0.34
