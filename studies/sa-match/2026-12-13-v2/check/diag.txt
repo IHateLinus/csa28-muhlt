@@ -1,0 +1,11 @@
+S matched d<0.1 but no residual: {'barrel': 1}
+S region x matched-SA group: [(('A', 'barrel'), 43), (('B', 'barrel'), 2), (('B', 'endcap'), 1), (('B', 'overlap'), 13), (('C', 'endcap'), 59), (('C', 'overlap'), 10)]
+S d=inf by region: [('A', 9), ('C', 20), ('D', 26)]
+S finite d>=0.1 by region: [('A', 6), ('B', 6), ('C', 5)]
+   singlemupt10-pre5-pu200-d128-f1 truth pt>2: 200 no hits in all 4 stations: 24 of which |eta|>=2.4: 22 tp_trk<0: 1 prompt SA per tf: {0: 69, 1: 14, 2: 16, 3: 37, 4: 37} displaced SA: 143 trk mb1 -999: 181915/185970 trk me2 -999: 181744/185970
+T matched d<0.1 but no residual: {'barrel': 1}
+T region x matched-SA group: [(('A', 'barrel'), 44), (('B', 'barrel'), 1), (('B', 'endcap'), 2), (('B', 'overlap'), 11), (('C', 'endcap'), 26), (('C', 'overlap'), 4)]
+T d=inf by region: [('A', 30), ('B', 8), ('C', 7), ('D', 7)]
+T finite d>=0.1 by region: [('A', 12), ('B', 7), ('C', 5)]
+   ttbar-pre5-pu200-d128-f2 truth pt>2: 88 no hits in all 4 stations: 13 of which |eta|>=2.4: 4 tp_trk<0: 2 prompt SA per tf: {0: 46, 1: 6, 2: 4, 3: 8, 4: 6} displaced SA: 76 trk mb1 -999: 188775/193112 trk me2 -999: 189129/193112
+   ttbar-pre5-pu200-d128-f3 truth pt>2: 76 no hits in all 4 stations: 7 of which |eta|>=2.4: 2 tp_trk<0: 11 prompt SA per tf: {0: 28, 1: 8, 2: 4, 3: 11, 4: 9} displaced SA: 59 trk mb1 -999: 189567/193963 trk me2 -999: 189677/193963

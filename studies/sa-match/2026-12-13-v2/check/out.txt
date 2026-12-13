@@ -1,0 +1,88 @@
+======================================================================
+Sample S  files=['/ceph/users/yagil/muhlt/probe-v7/singlemupt10-pre5-pu200-d128-f1/probe_numEvent100.root']  events=100  truth muons pt>2: 200
+[1] rerun: matched/stored distinct = 69/69 = 1.0000  (stored incl. duplicates 69; with l1sa_pt>0 only: 69/69)
+[2] match threshold 0.1
+  region A: 43/58 = 0.7414
+     pt (2,5]: 0/0
+     pt (5,10]: 20/26
+     pt (10,20]: 23/32
+     pt (20,50]: 0/0
+     pt (50,inf]: 0/0
+  region B: 16/22 = 0.7273
+     pt (2,5]: 0/0
+     pt (5,10]: 7/12
+     pt (10,20]: 9/10
+     pt (20,50]: 0/0
+     pt (50,inf]: 0/0
+  region C: 69/94 = 0.7340
+     pt (2,5]: 0/0
+     pt (5,10]: 42/54
+     pt (10,20]: 27/40
+     pt (20,50]: 0/0
+     pt (50,inf]: 0/0
+  region D: 0/26 = 0.0000
+     pt (2,5]: 0/0
+     pt (5,10]: 0/12
+     pt (10,20]: 0/14
+     pt (20,50]: 0/0
+     pt (50,inf]: 0/0
+[4] match threshold 0.2
+  region A: 45/58 = 0.7759
+  region B: 16/22 = 0.7273
+  region C: 69/94 = 0.7340
+  region D: 0/26 = 0.0000
+[3] residuals vs general track (matched d<0.1, tp_trk>=0, surface phi != -999)
+  barrel   matched=45 used=44
+     |deta|  N=44 q68=0.03269 q95=0.07031 q99=0.09089 max=0.09163
+     |dphi_s|N=44 q68=0.01083 q95=0.01578 q99=0.01949 max=0.02144
+  overlap  matched=23 used=23
+     |deta|  N=23 q68=0.02291 q95=0.04047 q99=0.05564 max=0.05963
+     |dphi_s|N=23 q68=0.02040 q95=0.03272 q99=0.03607 max=0.03699
+  endcap   matched=60 used=60
+     |deta|  N=60 q68=0.03090 q95=0.05257 q99=0.06367 max=0.06913
+     |dphi_s|N=60 q68=0.01056 q95=0.01836 q99=0.03170 max=0.04700
+[odd] prompt SA with pt<=0 (dropped): 0; truth muons with d=inf to every SA (or no SA): 55
+======================================================================
+Sample T  files=['/ceph/users/yagil/muhlt/probe-v7/ttbar-pre5-pu200-d128-f2/probe_numEvent100.root', '/ceph/users/yagil/muhlt/probe-v7/ttbar-pre5-pu200-d128-f3/probe_numEvent100.root']  events=200  truth muons pt>2: 164
+[1] rerun: matched/stored distinct = 74/74 = 1.0000  (stored incl. duplicates 74; with l1sa_pt>0 only: 74/74)
+[2] match threshold 0.1
+  region A: 44/86 = 0.5116
+     pt (2,5]: 1/22
+     pt (5,10]: 7/16
+     pt (10,20]: 9/12
+     pt (20,50]: 20/25
+     pt (50,inf]: 7/11
+  region B: 14/29 = 0.4828
+     pt (2,5]: 1/6
+     pt (5,10]: 4/9
+     pt (10,20]: 2/3
+     pt (20,50]: 3/5
+     pt (50,inf]: 4/6
+  region C: 30/42 = 0.7143
+     pt (2,5]: 0/6
+     pt (5,10]: 3/7
+     pt (10,20]: 7/8
+     pt (20,50]: 13/14
+     pt (50,inf]: 7/7
+  region D: 0/7 = 0.0000
+     pt (2,5]: 0/4
+     pt (5,10]: 0/2
+     pt (10,20]: 0/0
+     pt (20,50]: 0/1
+     pt (50,inf]: 0/0
+[4] match threshold 0.2
+  region A: 51/86 = 0.5930
+  region B: 15/29 = 0.5172
+  region C: 30/42 = 0.7143
+  region D: 0/7 = 0.0000
+[3] residuals vs general track (matched d<0.1, tp_trk>=0, surface phi != -999)
+  barrel   matched=45 used=44
+     |deta|  N=44 q68=0.02794 q95=0.06361 q99=0.08611 max=0.09131
+     |dphi_s|N=44 q68=0.00626 q95=0.02319 q99=0.05408 max=0.07637
+  overlap  matched=15 used=15
+     |deta|  N=15 q68=0.02500 q95=0.07765 q99=0.08200 max=0.08309
+     |dphi_s|N=15 q68=0.00751 q95=0.02396 q99=0.02765 max=0.02857
+  endcap   matched=28 used=28
+     |deta|  N=28 q68=0.01981 q95=0.04809 q99=0.05479 max=0.05591
+     |dphi_s|N=28 q68=0.00723 q95=0.01158 q99=0.01943 max=0.02206
+[odd] prompt SA with pt<=0 (dropped): 0; truth muons with d=inf to every SA (or no SA): 52
