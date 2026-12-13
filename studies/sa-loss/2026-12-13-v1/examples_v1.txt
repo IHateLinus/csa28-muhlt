@@ -1,0 +1,57 @@
+=== counts per region x file x category
+reg      file   cat                                                                                  
+endcap   f1     found                                                                                     70
+                E: EMTF++ track quality>3, dropped by translator rels!=127                                24
+         f2to5  found                                                                                    205
+                E: EMTF++ track quality>3, dropped by translator rels!=127                               144
+                D: EMTF++ track, emtfQuality<=3 (translator cut)                                           1
+overlap  f1     found                                                                                     16
+                G: translated SA near truth, removed by GMT ghost cleaner (<=1 stub) [OMTF cand near]      5
+                E: EMTF++ track quality>3, dropped by translator rels!=127                                 1
+         f2to5  found                                                                                     83
+                G: translated SA near truth, removed by GMT ghost cleaner (<=1 stub) [OMTF cand near]     28
+                no muon-station position                                                                   1
+=== overlap: category x has CSC sim hits
+has_csc_simhits                                                                        False  True 
+cat                                                                                                
+E: EMTF++ track quality>3, dropped by translator rels!=127                                 0      1
+G: translated SA near truth, removed by GMT ghost cleaner (<=1 stub) [OMTF cand near]     16     17
+found                                                                                     10     89
+no muon-station position                                                                   1      0
+=== endcap f1 with ME2 hits: lost 20 of 89
+=== sensitivity: lost (dR>=0.1) with a stored SA within dR<0.3: {'endcap': 0, 'overlap': 1}  within 0.5: {'endcap': 0, 'overlap': 2}
+=== endcap 2.0-2.2 f1 vs f2to5 lost/kept [[1, 9], [39, 21]] Fisher p = 0.00152
+=== examples endcap E (rels!=127), by |eta|
+    file  run  lumi   evt       eta       phi  ref  lct_st  gem1  ge0  trk_valid  trk_bx  trk_quality  trk_rels    trk_pt  trk_modeV2      trk_mask  trk_deta  trk_dphi  n_gmt_stub_layers    fwd_dr  fwd_nstub fwd_layers  sa_hlt_dr
+93    f1    1    11  1079  1.450494  2.211745  ME2   234.0   0.0  0.0        1.0     0.0          6.0     101.0   8.90625         4.0  001110101000  0.009222 -0.005315                3.0  3.137642        2.0       12.0   3.137642
+108   f1    1    11  1095 -1.558887 -1.655197  ME2    23.0   0.0  0.0        1.0     0.0         15.0     126.0  15.09375        12.0  001101111000 -0.016244 -0.002792                4.0  3.372922        0.0        NaN   9.000000
+109   f1    1    11  1095  1.558887  1.486396  ME1   134.0   1.0  0.0        1.0     0.0         15.0     123.0  12.03125        12.0  000111111000  0.026602  0.019863                4.0  0.850675        0.0        NaN   9.000000
+14  f1  1  11  1011  1.606594  2.678160  ME1  134.0  0.0  0.0  1.0  0.0  14.0  126.0  11.15625  12.0  110110011000  0.012921 -0.063514  4.0  9.000000  NaN    NaN  9.000000
+15  f1  1  11  1011 -1.606594 -0.463432  ME1  134.0  0.0  0.0  1.0  0.0  14.0  126.0  16.25000  12.0  010111011000 -0.019151 -0.028998  4.0  9.000000  NaN    NaN  9.000000
+44  f1  1  11  1036 -1.609657 -3.134985  ME1  134.0  1.0  0.0  1.0  0.0  15.0  125.0  14.81250  12.0  000111111000 -0.003794 -0.033729  5.0  4.306241  4.0  134.0  4.306241
+115     f1  1  11  1099 -2.126659  0.818333  ME2    12.0  1.0  1.0  1.0  0.0  14.0  124.0   9.21875  12.0  101000001111 -0.000934 -0.006193  2.0  3.234114  0.0   NaN  5.185845
+128  f2to5  1  42  4114 -2.047772 -0.101858  ME2    23.0  1.0  1.0  1.0  0.0  15.0  126.0  38.65625  12.0  001100011101 -0.025982 -0.007294  4.0  5.055992  2.0  13.0  5.055992
+178  f2to5  1  42  4161 -2.167809  2.544279  ME2  1234.0  1.0  1.0  1.0  0.0  15.0  126.0  12.21875  12.0  101010011111 -0.004497 -0.007978  4.0  9.000000  NaN   NaN  9.000000
+0  f1  1  11  1003  2.333941 -0.647529  ME2   124.0  0.0  9.0  1.0  0.0  14.0  100.0  10.09375  12.0  100010011001  0.010611 -0.006166  4.0  9.0 NaN  NaN  9.0
+1  f1  1  11  1003 -2.333941  2.494063  ME2  1234.0  0.0  1.0  1.0  0.0  15.0   89.0   9.90625  12.0  101110011011 -0.002848  0.006344  4.0  9.0 NaN  NaN  9.0
+2  f1  1  11  1005 -2.392128 -1.639803  ME2  1234.0  0.0  1.0  1.0  0.0  15.0  126.0  13.00000  12.0  101110011011 -0.018310 -0.004076  4.0  9.0 NaN  NaN  9.0
+=== endcap other categories
+      file  run  lumi   evt      eta       phi  ref  lct_st  gem1  ge0  trk_valid  trk_bx  trk_quality  trk_rels   trk_pt  trk_modeV2      trk_mask  trk_deta  trk_dphi  n_gmt_stub_layers    fwd_dr  fwd_nstub fwd_layers  sa_hlt_dr                                               cat
+494  f2to5    1    83  8215 -1.47463  0.564046  ME2     4.0   0.0  0.0        1.0     0.0          2.0       0.0  3.28125         0.0  000010100000 -0.058125 -0.009788                3.0  4.063209        4.0     1234.0   4.063209  D: EMTF++ track, emtfQuality<=3 (translator cut)
+=== examples overlap G
+      file  run  lumi   evt       eta       phi  ref  lct_st  gem1  ge0  trk_valid  trk_bx  trk_quality  trk_rels  trk_pt  trk_modeV2 trk_mask  trk_deta  trk_dphi  n_gmt_stub_layers    fwd_dr  fwd_nstub fwd_layers  sa_hlt_dr   omtf_dr  ncsc  ndt
+42      f1    1    11  1035  0.945776 -2.782217  ME1     1.0   0.0  0.0        NaN     NaN          NaN       NaN     NaN         NaN      NaN       NaN       NaN                1.0  0.015718        1.0        4.0   1.354325  0.015718     5   25
+43      f1    1    11  1035 -0.945776  0.359375  MB2     NaN   0.0  0.0        NaN     NaN          NaN       NaN     NaN         NaN      NaN       NaN       NaN                1.0  0.047792        1.0        4.0   1.742059  0.047792     0   27
+98      f1    1    11  1083 -0.936744  0.765771  ME1     1.0   0.0  0.0        NaN     NaN          NaN       NaN     NaN         NaN      NaN       NaN       NaN                1.0  0.023070        1.0        4.0   1.729071  0.023070     6   23
+99      f1    1    11  1083  0.936744 -2.375822  ME1     1.0   0.0  0.0        NaN     NaN          NaN       NaN     NaN         NaN      NaN       NaN       NaN                1.0  0.049487        1.0        4.0   1.749584  0.049487     6   24
+100     f1    1    11  1084  0.983373  1.009610  ME1     1.0   0.0  0.0        NaN     NaN          NaN       NaN     NaN         NaN      NaN       NaN       NaN                1.0  0.020361        1.0        4.0   3.293142  0.020361     6   12
+117  f2to5    1    42  4102  0.888710  1.443215  ME1     1.0   0.0  0.0        NaN     NaN          NaN       NaN     NaN         NaN      NaN       NaN       NaN                1.0  0.058866        1.0        4.0   3.181706  0.058866     6   32
+=== overlap other lost
+      file  run  lumi   evt       eta       phi   ref  lct_st  gem1  ge0  trk_valid  trk_bx  trk_quality  trk_rels    trk_pt  trk_modeV2      trk_mask  trk_deta  trk_dphi  n_gmt_stub_layers    fwd_dr  fwd_nstub fwd_layers  sa_hlt_dr                                                         cat  ncsc  ndt
+97      f1    1    11  1082  1.217674 -0.950309   ME2   234.0   0.0  0.0        1.0     0.0          6.0     124.0  11.28125         4.0  001110011000  0.031682 -0.002834                3.0  3.635065        4.0     1234.0   3.635065  E: EMTF++ track quality>3, dropped by translator rels!=127    18    0
+151  f2to5    1    42  4134 -0.994781  1.983143  none     NaN   NaN  NaN        NaN     NaN          NaN       NaN       NaN         NaN           NaN       NaN       NaN                NaN       NaN        NaN        NaN        NaN                                    no muon-station position     0    0
+=== found endcap examples (control)
+  file  run  lumi   evt       eta       phi  ref  lct_st  gem1  ge0  trk_valid  trk_bx  trk_quality  trk_rels     trk_pt  trk_modeV2      trk_mask  trk_deta  trk_dphi  n_gmt_stub_layers    fwd_dr  fwd_nstub fwd_layers  sa_hlt_dr
+4   f1    1    11  1006 -1.915065  2.591663  ME2  1234.0   0.0  0.0        1.0     0.0         15.0     127.0  191.90625        12.0  101110011000 -0.005439 -0.005621                3.0  0.007822        3.0       13.0   0.007822
+5   f1    1    11  1006  1.915065 -0.549929  ME2  1234.0   1.0  0.0        1.0     0.0         15.0     127.0   18.71875        12.0  101110011110  0.004838  0.000811                3.0  0.004905        3.0      123.0   0.004905
+6   f1    1    11  1007  1.329151  0.484160  ME2   124.0   0.0  0.0        1.0     0.0         15.0     126.0  255.96875        12.0  011011111000  0.018996 -0.000783                4.0  0.015307        4.0     1234.0   0.015307

@@ -1,0 +1,4 @@
+endcap: stored muons 284, rerun muons 284, events with any: 165, identical events 165, differing events 0
+overlap: stored muons 163, rerun muons 163, events with any: 100, identical events 100, differing events 0
+barrel: stored muons 342, rerun muons 342, events with any: 174, identical events 174, differing events 0
+events in dump 401
