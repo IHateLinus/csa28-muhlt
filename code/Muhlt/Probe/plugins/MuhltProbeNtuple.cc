@@ -1,4 +1,5 @@
-// muhlt probe ntuple (12 Dec 2026; v7 13 Dec 2026: L1 SA at muon station 1, KMTF rerun, track at muon surfaces).
+// muhlt probe ntuple (12 Dec 2026; v7 13 Dec 2026: L1 SA at muon station 1, KMTF rerun, track at muon surfaces;
+// v8 13 Dec 2026: track also at the MB2 cylinder, for barrel SA muons whose phi is at DT station 2).
 // Reads stored objects of a Phase-2 RelVal GEN-SIM-DIGI-RAW file (L1 muons, HLT general tracks,
 // L2 muons, Path A HLT muons, truth) and writes one flat TTree per event.
 // Positions "at the outer tracker surface" (OTS): a cylinder of radius otsR closed by planes at |z| = otsZ.
@@ -89,8 +90,8 @@ private:
   edm::ESGetToken<DTGeometry, MuonGeometryRecord> dtGeomTok_;
   edm::ESGetToken<CSCGeometry, MuonGeometryRecord> cscGeomTok_;
   bool muSurfInit_ = false;
-  float mb1R_ = 0, me1Z_ = 0, me2Z_ = 0;
-  Cylinder::CylinderPointer mb1Cyl_;
+  float mb1R_ = 0, mb2R_ = 0, me1Z_ = 0, me2Z_ = 0;
+  Cylinder::CylinderPointer mb1Cyl_, mb2Cyl_;
   Plane::PlanePointer me1Pos_, me1Neg_, me2Pos_, me2Neg_;
   double muPreselDEta_;
   edm::EDGetTokenT<l1t::P2GTAlgoBlockMap> gtTok_;
@@ -132,7 +133,7 @@ private:
   // v7: track outer state propagated out to the MB1 cylinder and the ME1, ME2 planes (side of the track's eta)
   // [surface: mb1, me1, me2][eta, phi, r, z]; -999 when not propagated or failed.
   // Propagated only if pT > trkPtMinOTS and |deta| < muPreselDEta to a prompt L1 SA or a signal truth muon (cost).
-  std::vector<float> trkMu_[3][4];
+  std::vector<float> trkMu_[4][4];  // v8: [mb1, me1, me2, mb2]
   // L1 tracker muons
   std::vector<float> l1tkPt_, l1tkEta_, l1tkPhi_, l1tkZ0_, l1tkD0_, l1tkOtsEta_, l1tkOtsPhi_;
   std::vector<int> l1tkQ_, l1tkQual_, l1tkNSt_;
@@ -203,12 +204,12 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
   B("tp_nl1trk", tpNL1Trk_); B("tp_l1trk_pt", tpL1TrkPt_);
   {
     const char* st[4] = {"dt1", "dt2", "csc1", "csc2"};
-    const char* sf[3] = {"mb1", "me1", "me2"};
+    const char* sf[4] = {"mb1", "me1", "me2", "mb2"};
     const char* c[4] = {"eta", "phi", "r", "z"};
     for (int i = 0; i < 4; ++i)
       for (int j = 0; j < 4; ++j)
         tree_->Branch((std::string("tp_") + st[i] + "_" + c[j]).c_str(), &tpSt_[i][j]);
-    for (int i = 0; i < 3; ++i)
+    for (int i = 0; i < 4; ++i)
       for (int j = 0; j < 4; ++j)
         tree_->Branch((std::string("trk_") + sf[i] + "_" + c[j]).c_str(), &trkMu_[i][j]);
   }
@@ -269,12 +270,15 @@ bool MuhltProbeNtuple::toSurface(const FreeTrajectoryState& fts, const Propagato
 }
 
 void MuhltProbeNtuple::initMuonSurfaces(const DTGeometry& dt, const CSCGeometry& csc) {
-  double sr = 0, s1 = 0, s2 = 0;
-  int nr = 0, n1 = 0, n2 = 0;
+  double sr = 0, sr2 = 0, s1 = 0, s2 = 0;
+  int nr = 0, nr2 = 0, n1 = 0, n2 = 0;
   for (const auto* ch : dt.chambers()) {
     if (ch->id().station() == 1) {
       sr += ch->surface().position().perp();
       ++nr;
+    } else if (ch->id().station() == 2) {
+      sr2 += ch->surface().position().perp();
+      ++nr2;
     }
   }
   for (const auto* ch : csc.chambers()) {
@@ -288,15 +292,17 @@ void MuhltProbeNtuple::initMuonSurfaces(const DTGeometry& dt, const CSCGeometry&
     }
   }
   mb1R_ = nr ? sr / nr : 0;
+  mb2R_ = nr2 ? sr2 / nr2 : 0;
   me1Z_ = n1 ? s1 / n1 : 0;
   me2Z_ = n2 ? s2 / n2 : 0;
   Surface::RotationType rot;
   mb1Cyl_ = Cylinder::build(mb1R_, GlobalPoint(0, 0, 0), rot);
+  mb2Cyl_ = Cylinder::build(mb2R_, GlobalPoint(0, 0, 0), rot);
   me1Pos_ = Plane::build(GlobalPoint(0, 0, me1Z_), rot);
   me1Neg_ = Plane::build(GlobalPoint(0, 0, -me1Z_), rot);
   me2Pos_ = Plane::build(GlobalPoint(0, 0, me2Z_), rot);
   me2Neg_ = Plane::build(GlobalPoint(0, 0, -me2Z_), rot);
-  edm::LogPrint("MuhltProbe") << "muon surfaces from geometry: MB1 r = " << mb1R_ << " cm (" << nr
+  edm::LogPrint("MuhltProbe") << "muon surfaces from geometry: MB2 r = " << mb2R_ << " cm (" << nr2 << " chambers), MB1 r = " << mb1R_ << " cm (" << nr
                               << " chambers), ME1/2 |z| = " << me1Z_ << " cm (" << n1 << "), ME2 |z| = " << me2Z_
                               << " cm (" << n2 << ")";
   muSurfInit_ = true;
@@ -527,7 +533,7 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
       for (float te : tpEta_)
         presel = presel || std::abs(te - t.eta()) < muPreselDEta_;
     }
-    float v[3][4];
+    float v[4][4];
     for (auto& a : v)
       for (auto& x : a)
         x = -999.f;
@@ -535,10 +541,11 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
       const FreeTrajectoryState fo = trajectoryStateTransform::outerFreeState(t, field);
       const bool fwd = t.eta() > 0;
       toSurface(fo, prop, *mb1Cyl_, v[0][0], v[0][1], v[0][2], v[0][3]);
+      toSurface(fo, prop, *mb2Cyl_, v[3][0], v[3][1], v[3][2], v[3][3]);
       toSurface(fo, prop, fwd ? *me1Pos_ : *me1Neg_, v[1][0], v[1][1], v[1][2], v[1][3]);
       toSurface(fo, prop, fwd ? *me2Pos_ : *me2Neg_, v[2][0], v[2][1], v[2][2], v[2][3]);
     }
-    for (int a = 0; a < 3; ++a)
+    for (int a = 0; a < 4; ++a)
       for (int c = 0; c < 4; ++c)
         trkMu_[a][c].push_back(v[a][c]);
   }
