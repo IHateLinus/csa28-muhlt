@@ -10,7 +10,8 @@ Step 2. Where is the SA phi defined: per truth muon, the prompt SA muon nearest 
         by SA track finder and truth pT.
 Step 4 (v2, decided by A. Yagil 13 Dec 09:38 PT). Truth rule: an SA muon is truth-matched to a truth muon if
         dR(SA, truth muon at the SA reference station) < SA_TRUTH_DR, with deta = eta(SA) - eta(truth at the vertex).
-        Reference station: bmtf DT st1, emtf CSC st2, omtf the smallest dR over DT st1, DT st2, CSC st1, CSC st2
+        Reference station: bmtf DT st1, or DT st2 when the truth muon has no DT st1 hits (v3: measured, muons in the
+        DT wheel gaps have barrel SA muons at DT st2), emtf CSC st2, omtf the smallest dR over DT st1, DT st2, CSC st1, CSC st2
         (OMTF reference measured to follow DT st2 when present, else CSC st1; choice, stated on the page).
         Nearest such SA per truth muon. Then deta and dphi separately against the truth-matched general track at the
         muon surface: bmtf MB1, emtf ME2, omtf MB1, ME1/2 and ME2 shown.
@@ -75,6 +76,7 @@ def main(fn, outdir, label):
             for s in REFS[1:]:
                 ref[s] = (float(e[f'tp_{s}_eta'][t]), float(e[f'tp_{s}_phi'][t]))
             r = dict(event=ie, tp_pt=pt, tp_eta=ref['vtx'][0], tp_phi=ref['vtx'][1], tp_q=int(e.tp_q[t]),
+                     tp_r=float(np.hypot(e.tp_vx[t], e.tp_vy[t])), tp_mother=int(e.tp_motherId[t]),
                      tp_ndt=int(e.tp_ndt[t]), tp_ncsc=int(e.tp_ncsc[t]))
             for s in REFS[1:]:
                 r[f'tp_{s}_eta'], r[f'tp_{s}_phi'] = ref[s]
@@ -100,7 +102,10 @@ def main(fn, outdir, label):
                 if sa['pt'][j] <= 0:
                     continue
                 dmin = np.inf
-                for st in REF_OF_TF[int(sa['tf'][j])]:
+                stations = REF_OF_TF[int(sa['tf'][j])]
+                if stations == ['dt1'] and ref['dt1'][0] < -900:
+                    stations = ['dt2']  # v3: barrel SA phi is at DT st2 when the muon has no DT st1 hits
+                for st in stations:
                     if ref[st][0] > -900:
                         dmin = min(dmin, float(np.hypot(sa['eta'][j] - ref['vtx'][0], dphi(sa['phi'][j], ref[st][1]))))
                 if dmin < SA_TRUTH_DR:
@@ -212,12 +217,14 @@ def main(fn, outdir, label):
     aeta = np.abs(R['tp_eta'])
     regions = [('|eta|<0.83', aeta < 0.83), ('0.83-1.24', (aeta >= 0.83) & (aeta < 1.24)),
                ('1.24-2.4', (aeta >= 1.24) & (aeta < 2.4)), ('>2.4', aeta >= 2.4)]
-    for rname, rmask in regions:
+    for rname, rmask0 in regions:
+      for pname, pmask in (('all', np.ones(n, bool)), ('prompt (production r < 1 cm)', R['tp_r'] < 1.0)):
+        rmask = rmask0 & pmask
         parts = []
         for lo, hi in [(2, 1e9)] + list(zip(PT_BINS[:-1], PT_BINS[1:])):
             m = rmask & (R['tp_pt'] > lo) & (R['tp_pt'] <= hi)
             parts.append(f'({lo},{hi:g}] {int(np.sum(m & (R["t_sa"] >= 0)))}/{int(m.sum())}')
-        out.append(f'  {rname}: ' + ', '.join(parts) + f'; more than one SA: {int(np.sum(rmask & (R["t_nsa"] > 1)))}')
+        out.append(f'  {rname}, {pname}: ' + ', '.join(parts) + f'; more than one SA: {int(np.sum(rmask & (R["t_nsa"] > 1)))}')
     tfn2 = np.array([TF_NAME.get(int(x), 'none') if not np.isnan(x) else 'none' for x in R['t_sa_tf']])
     has2 = (R['t_sa'] >= 0) & (R['trk'] >= 0)
     de2 = R['t_sa_eta'] - R['trk_eta']

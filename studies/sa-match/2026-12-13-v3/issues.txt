@@ -1,0 +1,95 @@
+===== singlemupt10
+  file singlemupt10-pre5-pu200-d128-f1: events 100, truth muons pT>2 without a hit-associated track: 1
+    event 0 pt 10.0 eta -0.57 vertex r 0.0 z -12.6 mother 990 | nearest track dR 0.0557 pt 1.2
+  Issue A, truth muons with no SA at dR < 0.1, by region: no hits in the 4 stations {'D': 22, 'A': 2} | hits, no prompt SA in event {'C': 16, 'D': 4, 'A': 2} | hits and SA muons, none within 0.1 {'A': 11, 'B': 6, 'C': 9}
+  region, truth pT, truth eta, stations with hits, nearest rule distance, its SA kind and pT, prompt SA in event:
+     ('A', 10.0, -0.31, ['dt2'], 'inf', '-', '-', 1)
+     ('A', 10.0, -0.29, ['dt2'], 'inf', '-', '-', 2)
+     ('A', 10.0, -0.28, ['dt2'], 'inf', '-', '-', 2)
+     ('A', 10.0, -0.12, ['dt1', 'dt2'], 0.618, 'barrel', 6.8, 2)
+     ('A', 10.0, -0.05, ['dt1'], 0.111, 'barrel', 7.6, 2)
+     ('A', 10.0, 0.15, ['dt1', 'dt2'], 0.147, 'barrel', 9.4, 3)
+     ('A', 10.0, 0.19, ['dt1'], 2.668, 'barrel', 5.5, 1)
+     ('A', 10.0, 0.25, ['dt1'], 0.235, 'barrel', 8.2, 2)
+     ('A', 10.0, 0.28, ['dt2'], 'inf', '-', '-', 2)
+     ('A', 10.0, 0.29, ['dt2'], 'inf', '-', '-', 2)
+     ('A', 10.0, 0.31, ['dt1'], 2.01, 'barrel', 12.7, 1)
+     ('B', 10.0, -0.95, ['dt1', 'dt2'], 1.729, 'barrel', 7.8, 2)
+     ('B', 10.0, -0.94, ['csc1', 'dt1', 'dt2'], 1.718, 'barrel', 8.0, 2)
+     ('B', 10.0, 0.94, ['csc1', 'dt1', 'dt2'], 1.72, 'barrel', 9.1, 2)
+     ('B', 10.0, 0.95, ['csc1', 'dt1', 'dt2'], 1.345, 'barrel', 8.1, 2)
+     ('B', 10.0, 0.98, ['csc1', 'dt1'], 3.301, 'overlap', 12.0, 2)
+     ('B', 10.0, 1.22, ['csc2'], 3.633, 'overlap', 6.0, 1)
+     ('C', 10.0, -2.23, ['csc1', 'csc2'], 5.387, 'endcap', 17.2, 1)
+     ('C', 10.0, -2.22, ['csc1', 'csc2'], 'inf', '-', '-', 1)
+     ('C', 10.0, -2.13, ['csc1', 'csc2'], 5.171, 'endcap', 16.2, 1)
+     ('C', 10.0, -1.61, ['csc1'], 'inf', '-', '-', 2)
+     ('C', 10.0, 1.45, ['csc1', 'csc2'], 3.125, 'overlap', 10.0, 2)
+     ('C', 10.0, 1.61, ['csc1'], 'inf', '-', '-', 2)
+     ('C', 10.0, 1.94, ['csc1', 'csc2'], 4.845, 'endcap', 14.5, 1)
+     ('C', 10.0, 2.22, ['csc1', 'csc2'], 'inf', '-', '-', 1)
+     ('C', 10.0, 2.24, ['csc1', 'csc2'], 5.391, 'endcap', 14.8, 1)
+  Issue C, overlap-region truth muons matched to a barrel or endcap SA (pT, eta, SA kind, distance): [(10.0, 1.18, 'endcap', 0.069), (10.0, -0.84, 'barrel', 0.01), (10.0, 0.84, 'barrel', 0.037)]
+  Issue D, |deta(SA, truth at vertex)| for phi-only association (|dphi at station| < 0.05, |deta| < 0.5):
+    barrel: N 48, 68% 0.035, 95% 0.105, 99% 0.374, max 0.497, above 0.1: 3
+    endcap: N 60, 68% 0.031, 95% 0.053, 99% 0.063, max 0.069, above 0.1: 0
+    overlap: N 23, 68% 0.023, 95% 0.041, 99% 0.056, max 0.059, above 0.1: 0
+===== ttbar
+  file ttbar-pre5-pu200-d128-f2: events 100, truth muons pT>2 without a hit-associated track: 2
+    event 37 pt 3.9 eta 2.42 vertex r 57.75 z 310.1 mother 0 | nearest track dR 0.1388 pt 4.2
+    event 71 pt 3.1 eta -0.71 vertex r 219.09 z -179.3 mother 0 | nearest track dR 0.1499 pt 1.2
+  file ttbar-pre5-pu200-d128-f3: events 100, truth muons pT>2 without a hit-associated track: 11
+    event 2 pt 2.2 eta -0.19 vertex r 117.55 z -30.7 mother 0 | nearest track dR 0.1202 pt 1.2
+    event 10 pt 3.2 eta 0.61 vertex r 119.04 z 76.9 mother 0 | nearest track dR 0.0517 pt 2.0
+    event 16 pt 2.9 eta 0.09 vertex r 204.52 z 18.7 mother 0 | nearest track dR 0.1552 pt 1.2
+    event 20 pt 2.6 eta -2.69 vertex r 6.18 z -52.0 mother 0 | nearest track dR 0.0942 pt 4.1
+    event 26 pt 4.0 eta 0.05 vertex r 102.65 z 1.6 mother 0 | nearest track dR 0.0083 pt 2.3
+    event 49 pt 2.6 eta -2.12 vertex r 16.26 z -65.0 mother 0 | nearest track dR 0.0216 pt 14.1
+    event 50 pt 2.7 eta 0.47 vertex r 56.39 z 30.3 mother 0 | nearest track dR 0.1566 pt 9.4
+    event 67 pt 2.9 eta -2.14 vertex r 72.1 z -306.0 mother 0 | nearest track dR 0.0162 pt 1.9
+    event 82 pt 10.1 eta 0.68 vertex r 76.07 z 59.1 mother 0 | nearest track dR 0.0414 pt 1.3
+    event 89 pt 2.4 eta -0.44 vertex r 39.56 z -15.5 mother 0 | nearest track dR 0.0605 pt 1.4
+    event 92 pt 2.3 eta -0.77 vertex r 110.38 z -101.5 mother 0 | nearest track dR 0.0668 pt 0.9
+  Issue A, truth muons with no SA at dR < 0.1, by region: no hits in the 4 stations {'A': 14, 'D': 6} | hits, no prompt SA in event {'B': 5, 'C': 5, 'A': 9, 'D': 1} | hits and SA muons, none within 0.1 {'B': 10, 'A': 19, 'C': 7}
+  region, truth pT, truth eta, stations with hits, nearest rule distance, its SA kind and pT, prompt SA in event:
+     ('A', 4.2, -0.25, ['dt1'], 2.214, 'barrel', 30.5, 1)
+     ('A', 4.6, 0.11, ['dt1', 'dt2'], 1.649, 'barrel', 14.8, 2)
+     ('A', 4.7, 0.44, ['dt1', 'dt2'], 0.105, 'barrel', 3.6, 3)
+     ('A', 5.5, -0.66, ['dt1', 'dt2'], 0.614, 'barrel', 17.6, 2)
+     ('A', 6.1, 0.35, ['dt2'], 'inf', '-', '-', 1)
+     ('A', 6.7, -0.61, ['dt1', 'dt2'], 0.136, 'barrel', 6.4, 3)
+     ('A', 7.9, -0.8, ['dt2'], 1.441, 'overlap', 3.0, 2)
+     ('A', 9.8, 0.41, ['dt1'], 'inf', '-', '-', 1)
+     ('A', 11.3, -0.71, ['dt1', 'dt2'], 0.104, 'barrel', 26.4, 2)
+     ('A', 14.6, 0.2, ['dt1', 'dt2'], 0.184, 'barrel', 14.8, 2)
+     ('A', 21.5, -0.31, ['dt2'], 'inf', '-', '-', 1)
+     ('A', 23.0, -0.63, ['dt2'], 'inf', '-', '-', 2)
+     ('A', 46.4, 0.67, ['dt1', 'dt2'], 0.146, 'barrel', 36.9, 2)
+     ('A', 47.6, -0.6, ['dt1', 'dt2'], 0.176, 'barrel', 26.6, 1)
+     ('A', 47.9, -0.31, ['dt2'], 'inf', '-', '-', 1)
+     ('A', 55.9, 0.2, ['dt1', 'dt2'], 'inf', '-', '-', 1)
+     ('A', 74.9, 0.82, ['dt1', 'dt2'], 1.443, 'barrel', 67.4, 2)
+     ('A', 78.0, 0.67, ['dt1', 'dt2'], 0.189, 'barrel', 245.0, 1)
+     ('A', 98.1, 0.57, ['dt2'], 'inf', '-', '-', 3)
+     ('B', 2.8, 1.12, ['csc1'], 0.936, 'overlap', 14.0, 1)
+     ('B', 3.0, -1.18, ['csc1', 'csc2'], 'inf', '-', '-', 1)
+     ('B', 3.1, 1.01, ['csc1'], 'inf', '-', '-', 1)
+     ('B', 4.8, -1.18, ['csc1', 'csc2'], 0.108, 'overlap', 3.5, 1)
+     ('B', 5.1, 0.9, ['csc1', 'dt1'], 2.71, 'barrel', 57.0, 1)
+     ('B', 8.4, -1.01, ['csc2', 'dt1', 'dt2'], 1.126, 'barrel', 50.0, 1)
+     ('B', 16.0, -0.84, ['dt2'], 'inf', '-', '-', 2)
+     ('B', 23.2, -0.93, ['csc1', 'dt1', 'dt2'], 1.729, 'barrel', 18.6, 2)
+     ('B', 24.8, 0.98, ['csc1', 'dt1', 'dt2'], 1.736, 'barrel', 15.8, 1)
+     ('B', 59.7, 0.85, ['dt1', 'dt2'], 0.843, 'barrel', 57.0, 1)
+     ('C', 2.5, -2.23, ['csc1', 'csc2'], 1.771, 'overlap', 45.0, 2)
+     ('C', 2.6, -2.12, ['csc1', 'csc2'], 4.767, 'endcap', 206.7, 3)
+     ('C', 2.9, -2.14, ['csc1', 'csc2'], 4.798, 'endcap', 12.6, 2)
+     ('C', 5.4, -1.68, ['csc1', 'csc2'], 1.266, 'endcap', 233.7, 3)
+     ('C', 5.9, 1.59, ['csc1'], 'inf', '-', '-', 2)
+     ('C', 7.7, 1.58, ['csc1'], 'inf', '-', '-', 1)
+     ('C', 38.8, 1.28, ['csc1', 'csc2'], 3.051, 'endcap', 206.7, 3)
+  Issue C, overlap-region truth muons matched to a barrel or endcap SA (pT, eta, SA kind, distance): [(111.3, -1.22, 'endcap', 0.024), (12.0, -0.86, 'barrel', 0.028), (73.1, -1.24, 'endcap', 0.017)]
+  Issue D, |deta(SA, truth at vertex)| for phi-only association (|dphi at station| < 0.05, |deta| < 0.5):
+    overlap: N 16, 68% 0.029, 95% 0.088, 99% 0.101, max 0.104, above 0.1: 1
+    barrel: N 51, 68% 0.035, 95% 0.161, 99% 0.186, max 0.189, above 0.1: 7
+    endcap: N 28, 68% 0.020, 95% 0.048, 99% 0.055, max 0.056, above 0.1: 0

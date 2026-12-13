@@ -1,0 +1,88 @@
+======================================================================
+Sample S  files=['/ceph/users/yagil/muhlt/probe-v7/singlemupt10-pre5-pu200-d128-f1/probe_numEvent100.root']  events=100  truth muons pt>2: 200
+[1] rerun: matched/stored distinct = 69/69 = 1.0000  (stored incl. duplicates 69; with l1sa_pt>0 only: 69/69)
+[2] match threshold 0.1
+  region A: all 48/58 = 0.8276   prompt(r<1cm) 48/58 = 0.8276
+     pt (2,5]: all 0/0   prompt 0/0
+     pt (5,10]: all 22/26   prompt 22/26
+     pt (10,20]: all 26/32   prompt 26/32
+     pt (20,50]: all 0/0   prompt 0/0
+     pt (50,inf]: all 0/0   prompt 0/0
+  region B: all 16/22 = 0.7273   prompt(r<1cm) 16/22 = 0.7273
+     pt (2,5]: all 0/0   prompt 0/0
+     pt (5,10]: all 7/12   prompt 7/12
+     pt (10,20]: all 9/10   prompt 9/10
+     pt (20,50]: all 0/0   prompt 0/0
+     pt (50,inf]: all 0/0   prompt 0/0
+  region C: all 69/94 = 0.7340   prompt(r<1cm) 69/94 = 0.7340
+     pt (2,5]: all 0/0   prompt 0/0
+     pt (5,10]: all 42/54   prompt 42/54
+     pt (10,20]: all 27/40   prompt 27/40
+     pt (20,50]: all 0/0   prompt 0/0
+     pt (50,inf]: all 0/0   prompt 0/0
+  region D: all 0/26 = 0.0000   prompt(r<1cm) 0/26 = 0.0000
+     pt (2,5]: all 0/0   prompt 0/0
+     pt (5,10]: all 0/12   prompt 0/12
+     pt (10,20]: all 0/14   prompt 0/14
+     pt (20,50]: all 0/0   prompt 0/0
+     pt (50,inf]: all 0/0   prompt 0/0
+[4] match threshold 0.2
+  region A: all 50/58 = 0.8621   prompt(r<1cm) 50/58 = 0.8621
+  region B: all 16/22 = 0.7273   prompt(r<1cm) 16/22 = 0.7273
+  region C: all 69/94 = 0.7340   prompt(r<1cm) 69/94 = 0.7340
+  region D: all 0/26 = 0.0000   prompt(r<1cm) 0/26 = 0.0000
+[3] residuals vs general track (matched d<0.1, tp_trk>=0, surface phi != -999)
+  barrel   matched=50 used=49
+     |deta|  N=49 q68=0.03215 q95=0.06914 q99=0.09080 max=0.09163
+     |dphi_s|N=49 q68=0.01066 q95=0.01577 q99=0.01926 max=0.02144
+  overlap  matched=23 used=23
+     |deta|  N=23 q68=0.02291 q95=0.04047 q99=0.05564 max=0.05963
+     |dphi_s|N=23 q68=0.02040 q95=0.03272 q99=0.03607 max=0.03699
+  endcap   matched=60 used=60
+     |deta|  N=60 q68=0.03090 q95=0.05257 q99=0.06367 max=0.06913
+     |dphi_s|N=60 q68=0.01056 q95=0.01836 q99=0.03170 max=0.04700
+[odd] prompt SA with pt<=0 (dropped): 0; truth muons with d=inf to every SA (or no SA): 50
+======================================================================
+Sample T  files=['/ceph/users/yagil/muhlt/probe-v7/ttbar-pre5-pu200-d128-f2/probe_numEvent100.root', '/ceph/users/yagil/muhlt/probe-v7/ttbar-pre5-pu200-d128-f3/probe_numEvent100.root']  events=200  truth muons pt>2: 164
+[1] rerun: matched/stored distinct = 74/74 = 1.0000  (stored incl. duplicates 74; with l1sa_pt>0 only: 74/74)
+[2] match threshold 0.1
+  region A: all 49/86 = 0.5698   prompt(r<1cm) 43/66 = 0.6515
+     pt (2,5]: all 1/22   prompt 1/10
+     pt (5,10]: all 9/16   prompt 8/13
+     pt (10,20]: all 9/12   prompt 6/9
+     pt (20,50]: all 23/25   prompt 21/23
+     pt (50,inf]: all 7/11   prompt 7/11
+  region B: all 15/29 = 0.5172   prompt(r<1cm) 12/25 = 0.4800
+     pt (2,5]: all 1/6   prompt 0/4
+     pt (5,10]: all 4/9   prompt 3/8
+     pt (10,20]: all 3/3   prompt 2/2
+     pt (20,50]: all 3/5   prompt 3/5
+     pt (50,inf]: all 4/6   prompt 4/6
+  region C: all 30/42 = 0.7143   prompt(r<1cm) 25/34 = 0.7353
+     pt (2,5]: all 0/6   prompt 0/3
+     pt (5,10]: all 3/7   prompt 2/6
+     pt (10,20]: all 7/8   prompt 6/7
+     pt (20,50]: all 13/14   prompt 11/12
+     pt (50,inf]: all 7/7   prompt 6/6
+  region D: all 0/7 = 0.0000   prompt(r<1cm) 0/5 = 0.0000
+     pt (2,5]: all 0/4   prompt 0/2
+     pt (5,10]: all 0/2   prompt 0/2
+     pt (10,20]: all 0/0   prompt 0/0
+     pt (20,50]: all 0/1   prompt 0/1
+     pt (50,inf]: all 0/0   prompt 0/0
+[4] match threshold 0.2
+  region A: all 56/86 = 0.6512   prompt(r<1cm) 50/66 = 0.7576
+  region B: all 16/29 = 0.5517   prompt(r<1cm) 13/25 = 0.5200
+  region C: all 30/42 = 0.7143   prompt(r<1cm) 25/34 = 0.7353
+  region D: all 0/7 = 0.0000   prompt(r<1cm) 0/5 = 0.0000
+[3] residuals vs general track (matched d<0.1, tp_trk>=0, surface phi != -999)
+  barrel   matched=51 used=50
+     |deta|  N=50 q68=0.02765 q95=0.07061 q99=0.08538 max=0.09131
+     |dphi_s|N=50 q68=0.00630 q95=0.02081 q99=0.05097 max=0.07637
+  overlap  matched=15 used=15
+     |deta|  N=15 q68=0.02500 q95=0.07765 q99=0.08200 max=0.08309
+     |dphi_s|N=15 q68=0.00751 q95=0.02396 q99=0.02765 max=0.02857
+  endcap   matched=28 used=28
+     |deta|  N=28 q68=0.01981 q95=0.04809 q99=0.05479 max=0.05591
+     |dphi_s|N=28 q68=0.00723 q95=0.01158 q99=0.01943 max=0.02206
+[odd] prompt SA with pt<=0 (dropped): 0; truth muons with d=inf to every SA (or no SA): 46
