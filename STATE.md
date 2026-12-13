@@ -140,6 +140,8 @@ Questions put to him on 12 Dec, still open.
 
 - 13 Dec 13:49 PT, A. Yagil, answering "is it a good time to restart?" (my answer: not now, 5 agents running; let reader, clamp check, clamp rerun and bypass ntuple finish, report them, write the handoff, then restart; barrel-loss dig may outlive the session and leaves its results in studies/sa-loss/2026-12-13-barrel-loss-v2/): "we do as you suggested".
 
+- 13 Dec 13:53 PT: clamp test CHECKED by independent recomputation (clamp-test/check/): rows above 0.9, 307 vs 287 truth muons, 20 lost (truth |eta| 0.852-1.063, 19 of 20 wrong-sign in the release), 173 stubs differ only in eta2, forward SA identical. Study per-bin table counted SA muons (331), check counts truth muons (307); per-truth table added (per_truth_table.txt) and equals the check. Verbose KMTF (not checked): all 8 lost muons in 4 events rejected at KMTFCore.cc 1108-1111 ("kSlope has saturated"). Clamp alone trades wrong-sign SA for lost SA. To review with him before it goes into decks/report.
+
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/

@@ -1,0 +1,14 @@
+Per truth muon (nearest associated SA in phi), columns N, opposite sign, |deta| < 0.5, |hwEta| >= 1180, median |deta|
+and per SA (every associated SA, as compare_clamp.txt section 4), N and the number of truth muons with more than one SA
+released: SA rows 331, truth muons 307
+  0-0.8    per truth:  256    6  254   0   0.021   per SA:  279, truth muons with >1 SA: 23
+  0.8-0.9  per truth:   28    9   17   0   0.152   per SA:   29, truth muons with >1 SA: 1
+  0.9-1.0  per truth:   18   18    0   0   1.719   per SA:   18, truth muons with >1 SA: 0
+  1.0-1.3  per truth:    5    4    1   0   1.697   per SA:    5, truth muons with >1 SA: 0
+  >=1.3    per truth:    0    0    0   0     nan   per SA:    0, truth muons with >1 SA: 0
+clamped: SA rows 311, truth muons 287
+  0-0.8    per truth:  256    7  254   0   0.021   per SA:  279, truth muons with >1 SA: 23
+  0.8-0.9  per truth:   27    0   26   0   0.034   per SA:   28, truth muons with >1 SA: 1
+  0.9-1.0  per truth:    4    0    4   0   0.080   per SA:    4, truth muons with >1 SA: 0
+  1.0-1.3  per truth:    0    0    0   0     nan   per SA:    0, truth muons with >1 SA: 0
+  >=1.3    per truth:    0    0    0   0     nan   per SA:    0, truth muons with >1 SA: 0

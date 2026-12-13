@@ -1,0 +1,2045 @@
+Sun Dec 13 13:50:07 PST 2026
+variant released CMSSW_BASE /ceph/users/yagil/muhlt/CMSSW_20_1_0_pre5 events 1:11:1028,1:11:1083,1:40:3977,1:83:8254
+13-Dec-2026 13:50:21 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/006d5f7d-ed8e-4f89-b868-55aed026d67c.root
+13-Dec-2026 13:50:25 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/006d5f7d-ed8e-4f89-b868-55aed026d67c.root
+Begin processing the 1st record. Run 1, Event 1028, LumiSection 11 on stream 0 at 13-Dec-2026 13:50:32.116 PST
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Initial state: phiB=-3593 addr=-3593 K=3487 z=-27916 kSlope=25649
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+New Kalman fit staring at step=2, phi=-109728, phiB=-3593, z=-27916,kSlope =  25649, with curvature=3487
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+BITMASK:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+stubs:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+station=1 phi=-109063 phiB=-7101 qual=8 tag=0 sector=7 wheel=-2 z= -23643 kSlope = 24290
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+station=1 phi=-9519 phiB=10010 qual=3 tag=0 sector=11 wheel=-2 z= -19531 kSlope = -8438
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+station=1 phi=41273 phiB=7500 qual=8 tag=0 sector=2 wheel=2 z= 23281 kSlope = -23609
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+station=1 phi=-102880 phiB=-9468 qual=3 tag=0 sector=7 wheel=2 z= 23327 kSlope = 32767
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+phi prop = 3487 * 0.034668 = 120, -3593 * -0.182495 = 655
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+phiB prop = 3487 * -0.299438 = -1045, -3593 * 1.18243 = -4249
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Covariance term for phiB = 2.16173e+07
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Multiple scattering term for phiB = 214245
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Multiple scattering term for z = 1289.97
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Multiple scattering term for kSlope = 389592
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+propagated Coordinates step:1phi=-108953phiB=-5294K=3487, z=-30684, kSlope=25649
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Found match =1 index=0 number of all stubs=4
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+residual -109063 - -108953 = -110 -7101 - -5294 = -1807
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Looking up LUTs for mask=3 with hit pattern=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Gains (fp): 16.832 1.384 0.109737 0.986684
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Addr=108   16.8281 -1.38281 0.109375 0.986572
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+K = 4134 = 3487 + -1852 + -2499
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+phiupdate -10.3125 -1783 -13
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Stub station =1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Updated Hit Pattern =3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+updated Coordinates step:1 phi=-109063 phiB=-7064 K=4134, z=-30244, kSlope=24350
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_CHI2DBG] begin displaced chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=4134 curvVtx=0 phiMuon=-109063 phiVtx=0 z=-30244 kSlope=24350
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Error propagation coefficients A=21 B=0.54 BK = 8
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_CHI2DBG] per-stub displaced innerDepth=1 stubDepth=2 diffPhi=-42 diffPhiB=219 propC=0.234375 Kshifted=258 AK=-61 deltaSigned=116 deltaAbs=116 posErrA=21 errBTerm=137 errTotal=158 chiRunning=116 chiErrRunning=158
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_CHI2DBG] final displaced chi=116 chiErr=158 pass=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Rank Calculated for vertex=0  = 25
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Calculated Chi2 for displaced track =116  Passed Cut=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Coarse Eta mask=15 set = 4294966080
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Unconstrained PT  in Muon System: pt=6.3125
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Coarse Eta mask=15 set = 4294966080
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+propagate to vertex Kint=4134 ek=0.251953 Knew=3092
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+phi prop = 4134 * 1.65332 = 6834, -7064 * 1 = -7064
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+phiB prop = 4134 * 1.97998 = -83, -7064 * 1 = -7064
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+z saturated low during propagation, step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Vertex phiB prop = -7097(=-8398 +1301) - -7064 = -33
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Covariance term for phiB = 1.21562e+08
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Multiple scattering term for phiB = 893398
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Multiple scattering term for z = 523380
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Multiple scattering term for kSlope = 1.42737e+06
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+propagated Coordinates step:0phi=-109293phiB=-33K=3092, z=-32768, kSlope=24350
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+ Coordinates before vertex constraint step:0 phi=-109293 dxy=-33 K=3092, z=-32768, kSlope=24350
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+VERTEX GAIN(773)= -0.310547 * 33 = -11
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_CHI2DBG] begin prompt chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=4134 curvVtx=3081 phiMuon=-109063 phiVtx=-109348 z=-32768 kSlope=24350
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Error propagation coefficients A=21 B=0.045 BK = 0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_CHI2DBG] per-stub prompt innerDepth=1 stubDepth=2 diffPhi=-42 diffPhiB=0 propC=-0.328125 Kshifted=192 AK=63 deltaSigned=21 deltaAbs=21 posErrA=21 errBTerm=6 errTotal=27 chiRunning=21 chiErrRunning=27
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_CHI2DBG] final prompt chi=21 chiErr=27 pass=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Rank Calculated for vertex=1  = 120
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Calculated Chi2 for prompt track =21  Passed Cut=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+ Coordinates after vertex constraint step:0 phi=-109348 dxy=-33 K=3081  maximum local chi2=21
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_VALIDDBG] setIDFlag transition seed(st=2,sec=7,wh=-2,bx=0,id=0) mask=3 hitPattern=3 thetaPattern=3 passPrompt=1 passDisp=1 promptChi2=21 dispChi2=116 rankPrompt=120 rankDisp=25 oldID=0 newID=3 phiMuon=-109063 phiVertex=-109348 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_VALIDDBG_STA2] final-id-decision seed(st=2,sec=7,wh=-2,bx=0,id=0) mask=3 passPrompt=1 passDisp=1 oldID=0 newID=3 rankPrompt=120 rankDisp=25 promptChi2=21 dispChi2=116 phiMuon=-109063 phiVertex=-109348 z=-32768 kSlope=24350 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Floating point coordinates at vertex: pt=8.5, eta=0.673418 phi=-2.6139
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+-----Kalman Algo at station 2 (uncleaned)-----
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Kalman Track charge=1 pt=8.5 hit pattern = 3 eta=0.673418 phi=-2.6139 curvature=3081 curvature STA =4134 stubs=2 chi2=21,116 rank=120,25 pts=8.5 6.3125   ID=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Chain Reconstructed 1 pretracks, now cleaning them separately
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Chain Cleaning : Pre Track = pattern = 120 rank=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_VALIDDBG] clean(prompt) keeping selected pretrack seedStep=2 selectedPattern=3 id=3 rankPrompt=120 rankDisp=25 hitPattern=3 thetaPattern=3 phiMuon=-109063 phiVertex=-109348 curvMuon=4134 curvVertex=3081 z=-32768 kSlope=24350 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_VALIDDBG] clean(displaced) keeping selected pretrack seedStep=2 selectedPattern=3 id=3 rankPrompt=120 rankDisp=25 hitPattern=3 thetaPattern=3 phiMuon=-109063 phiVertex=-109348 curvMuon=4134 curvVertex=3081 z=-32768 kSlope=24350 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Cleaned Chain tracks prompt=1 displaced=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Initial state: phiB=4620 addr=4620 K=-5276 z=27872 kSlope=-23083
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+New Kalman fit staring at step=2, phi=42018, phiB=4620, z=27872,kSlope =  -23083, with curvature=-5276
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+BITMASK:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+stubs:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+station=1 phi=-9519 phiB=10010 qual=3 tag=0 sector=11 wheel=-2 z= -19531 kSlope = -8438
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+station=1 phi=41273 phiB=7500 qual=8 tag=0 sector=2 wheel=2 z= 23281 kSlope = -23609
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+station=1 phi=-102880 phiB=-9468 qual=3 tag=0 sector=7 wheel=2 z= 23327 kSlope = 32767
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+station=1 phi=-109063 phiB=-7101 qual=8 tag=0 sector=7 wheel=-2 z= -23643 kSlope = 24290
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+phi prop = -5276 * 0.034668 = -183, 4620 * -0.182495 = -844
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+phiB prop = -5276 * -0.299438 = 1579, 4620 * 1.18243 = 5462
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Covariance term for phiB = 4.94596e+07
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Multiple scattering term for phiB = 490473
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Multiple scattering term for z = 2953.14
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Multiple scattering term for kSlope = 891899
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+propagated Coordinates step:1phi=40991phiB=7041K=-5276, z=30362, kSlope=-23083
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Found match =1 index=1 number of all stubs=4
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+residual 41273 - 40991 = 282 7500 - 7041 = 459
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Looking up LUTs for mask=3 with hit pattern=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Gains (fp): 16.832 1.384 0.045 0.993267
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Addr=164   16.8281 -1.38281 0.0429688 0.993164
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+K = -1165 = -5276 + 4745 + 634
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+phiupdate 8.8125 455 12
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Stub station =1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Updated Hit Pattern =3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+updated Coordinates step:1 phi=41273 phiB=7484 K=-1165, z=29967, kSlope=-23247
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_CHI2DBG] begin displaced chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=-1165 curvVtx=0 phiMuon=41273 phiVtx=0 z=29967 kSlope=-23247
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Error propagation coefficients A=21 B=0.54 BK = 2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_CHI2DBG] per-stub displaced innerDepth=1 stubDepth=2 diffPhi=46 diffPhiB=-180 propC=0.234375 Kshifted=-73 AK=17 deltaSigned=-117 deltaAbs=117 posErrA=21 errBTerm=38 errTotal=59 chiRunning=117 chiErrRunning=59
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_CHI2DBG] final displaced chi=117 chiErr=59 pass=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Rank Calculated for vertex=0  = 24
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Calculated Chi2 for displaced track =117  Passed Cut=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Coarse Eta mask=15 set = 1216
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Unconstrained PT  in Muon System: pt=22.5
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Coarse Eta mask=15 set = 1216
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+propagate to vertex Kint=-1165 ek=0.0712891 Knew=-1082
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+phi prop = -1165 * 1.65332 = -1927, 7484 * 1 = 7484
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+phiB prop = -1165 * 1.97998 = 23, 7484 * 1 = 7484
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+z saturated high during propagation, step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Vertex phiB prop = 2261(=2366 +-104) - 7484 = -5223
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Covariance term for phiB = 2.76285e+08
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Multiple scattering term for phiB = 70950.6
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Multiple scattering term for z = 41565
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Multiple scattering term for kSlope = 113357
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+propagated Coordinates step:0phi=46830phiB=-5223K=-1082, z=32767, kSlope=-23247
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+ Coordinates before vertex constraint step:0 phi=46830 dxy=-5223 K=-1082, z=32767, kSlope=-23247
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+VERTEX GAIN(270)= -0.464844 * 5223 = -2428
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_CHI2DBG] begin prompt chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=-1165 curvVtx=-3510 phiMuon=41273 phiVtx=33519 z=32767 kSlope=-23247
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Error propagation coefficients A=21 B=0.045 BK = 0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_CHI2DBG] per-stub prompt innerDepth=1 stubDepth=2 diffPhi=46 diffPhiB=0 propC=-0.328125 Kshifted=-220 AK=-73 deltaSigned=-27 deltaAbs=27 posErrA=21 errBTerm=6 errTotal=27 chiRunning=27 chiErrRunning=27
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_CHI2DBG] final prompt chi=27 chiErr=27 pass=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Rank Calculated for vertex=1  = 114
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Calculated Chi2 for prompt track =27  Passed Cut=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+ Coordinates after vertex constraint step:0 phi=33519 dxy=-5223 K=-3510  maximum local chi2=27
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_VALIDDBG] setIDFlag transition seed(st=2,sec=2,wh=2,bx=0,id=0) mask=3 hitPattern=3 thetaPattern=3 passPrompt=1 passDisp=0 promptChi2=27 dispChi2=117 rankPrompt=114 rankDisp=24 oldID=0 newID=1 phiMuon=41273 phiVertex=33519 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_VALIDDBG_STA2] final-id-decision seed(st=2,sec=2,wh=2,bx=0,id=0) mask=3 passPrompt=1 passDisp=0 oldID=0 newID=1 rankPrompt=114 rankDisp=24 promptChi2=27 dispChi2=117 phiMuon=41273 phiVertex=33519 z=32767 kSlope=-23247 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Floating point coordinates at vertex: pt=7.4375, eta=-0.641971 phi=0.988651
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+-----Kalman Algo at station 2 (uncleaned)-----
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Kalman Track charge=-1 pt=7.4375 hit pattern = 3 eta=-0.641971 phi=0.988651 curvature=-3510 curvature STA =-1165 stubs=2 chi2=27,117 rank=114,24 pts=7.4375 22.5   ID=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Chain Reconstructed 1 pretracks, now cleaning them separately
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Chain Cleaning : Pre Track = pattern = 114 rank=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_VALIDDBG] clean(prompt) keeping selected pretrack seedStep=2 selectedPattern=3 id=1 rankPrompt=114 rankDisp=24 hitPattern=3 thetaPattern=3 phiMuon=41273 phiVertex=33519 curvMuon=-1165 curvVertex=-3510 z=32767 kSlope=-23247 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+[KMTF_VALIDDBG] clean(displaced) dropping pretrack due to displaced ID bit=0 seedStep=2 id=1 hitPattern=3 rankPrompt=114 rankDisp=24 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1028
+Cleaned Chain tracks prompt=1 displaced=0
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:45 PST  Run: 1 Event: 1028
+Prompt pretracks 2=2 3=0 4=0
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:45 PST  Run: 1 Event: 1028
+Cleaned Tracks Prompt=2 Displaced=1
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:45 PST  Run: 1 Event: 1028
+final cleaned sector track from all chains  track pt=272 pattern=3 rank=120
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:45 PST  Run: 1 Event: 1028
+final cleaned sector track from all chains  track pt=238 pattern=3 rank=114
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:45 PST  Run: 1 Event: 1028
+final sorted sector track from all chains  track pt=272 pattern=3 rank=120
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:45 PST  Run: 1 Event: 1028
+final sorted sector track from all chains  track pt=238 pattern=3 rank=114
+%MSG
+Begin processing the 2nd record. Run 1, Event 1083, LumiSection 11 on stream 0 at 13-Dec-2026 13:50:45.053 PST
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Initial state: phiB=-4163 addr=-4163 K=4408 z=-24646 kSlope=27521
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+New Kalman fit staring at step=2, phi=21553, phiB=-4163, z=-24646,kSlope =  27521, with curvature=4408
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+BITMASK:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+stubs:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+station=1 phi=22286 phiB=-7786 qual=8 tag=0 sector=1 wheel=-2 z= -20752 kSlope = 28850
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+station=1 phi=-89733 phiB=6588 qual=8 tag=0 sector=8 wheel=2 z= 21415 kSlope = -28378
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+phi prop = 4408 * 0.034668 = 152, -4163 * -0.182495 = 759
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+phiB prop = 4408 * -0.299438 = -1320, -4163 * 1.18243 = -4923
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Covariance term for phiB = 3.45311e+07
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Multiple scattering term for phiB = 342365
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Multiple scattering term for z = 2061.38
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Multiple scattering term for kSlope = 622571
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+propagated Coordinates step:1phi=22464phiB=-6243K=4408, z=-27616, kSlope=27521
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Found match =1 index=0 number of all stubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+residual 22286 - 22464 = -178 -7786 - -6243 = -1543
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Looking up LUTs for mask=3 with hit pattern=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Gains (fp): 16.832 1.384 0.075 0.991
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Addr=137   16.8281 -1.38281 0.0742188 0.990967
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+K = 3546 = 4408 + -2996 + -2134
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+phiupdate -11.125 -1530 -14
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Stub station =1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Updated Hit Pattern =3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+updated Coordinates step:1 phi=22286 phiB=-7759 K=3546, z=-27301, kSlope=28254
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_CHI2DBG] begin displaced chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=3546 curvVtx=0 phiMuon=22286 phiVtx=0 z=-27301 kSlope=28254
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Error propagation coefficients A=21 B=0.54 BK = 6
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_CHI2DBG] per-stub displaced innerDepth=1 stubDepth=2 diffPhi=-46 diffPhiB=226 propC=0.234375 Kshifted=221 AK=-52 deltaSigned=128 deltaAbs=128 posErrA=21 errBTerm=117 errTotal=138 chiRunning=128 chiErrRunning=138
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_CHI2DBG] final displaced chi=128 chiErr=138 pass=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Rank Calculated for vertex=0  = 14
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Calculated Chi2 for displaced track =128  Passed Cut=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Coarse Eta mask=15 set = 4294966080
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Unconstrained PT  in Muon System: pt=7.375
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Coarse Eta mask=15 set = 4294966080
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+propagate to vertex Kint=3546 ek=0.216309 Knew=2778
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+phi prop = 3546 * 1.65332 = 5862, -7759 * 1 = -7759
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+phiB prop = 3546 * 1.97998 = -71, -7759 * 1 = -7759
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+z saturated low during propagation, step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Vertex phiB prop = -6244(=-7203 +959) - -7759 = 1515
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Covariance term for phiB = 1.93471e+08
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Multiple scattering term for phiB = 657327
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Multiple scattering term for z = 385082
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Multiple scattering term for kSlope = 1.0502e+06
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+propagated Coordinates step:0phi=20389phiB=1515K=2778, z=-32768, kSlope=28254
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+ Coordinates before vertex constraint step:0 phi=20389 dxy=1515 K=2778, z=-32768, kSlope=28254
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+VERTEX GAIN(694)= -0.316406 * -1515 = 479
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_CHI2DBG] begin prompt chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=3546 curvVtx=3257 phiMuon=22286 phiVtx=23112 z=-32768 kSlope=28254
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Error propagation coefficients A=21 B=0.045 BK = 0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_CHI2DBG] per-stub prompt innerDepth=1 stubDepth=2 diffPhi=-46 diffPhiB=0 propC=-0.328125 Kshifted=203 AK=66 deltaSigned=20 deltaAbs=20 posErrA=21 errBTerm=6 errTotal=27 chiRunning=20 chiErrRunning=27
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_CHI2DBG] final prompt chi=20 chiErr=27 pass=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Rank Calculated for vertex=1  = 121
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Calculated Chi2 for prompt track =20  Passed Cut=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+ Coordinates after vertex constraint step:0 phi=23112 dxy=1515 K=3257  maximum local chi2=20
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_VALIDDBG] setIDFlag transition seed(st=2,sec=1,wh=-2,bx=0,id=0) mask=3 hitPattern=3 thetaPattern=3 passPrompt=1 passDisp=1 promptChi2=20 dispChi2=128 rankPrompt=121 rankDisp=14 oldID=0 newID=3 phiMuon=22286 phiVertex=23112 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_VALIDDBG_STA2] final-id-decision seed(st=2,sec=1,wh=-2,bx=0,id=0) mask=3 passPrompt=1 passDisp=1 oldID=0 newID=3 rankPrompt=121 rankDisp=14 promptChi2=20 dispChi2=128 phiMuon=22286 phiVertex=23112 z=-32768 kSlope=28254 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Floating point coordinates at vertex: pt=8.03125, eta=0.780796 phi=0.533825
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+-----Kalman Algo at station 2 (uncleaned)-----
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Kalman Track charge=1 pt=8.03125 hit pattern = 3 eta=0.780796 phi=0.533825 curvature=3257 curvature STA =3546 stubs=2 chi2=20,128 rank=121,14 pts=8.03125 7.375   ID=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Chain Reconstructed 1 pretracks, now cleaning them separately
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Chain Cleaning : Pre Track = pattern = 121 rank=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_VALIDDBG] clean(prompt) keeping selected pretrack seedStep=2 selectedPattern=3 id=3 rankPrompt=121 rankDisp=14 hitPattern=3 thetaPattern=3 phiMuon=22286 phiVertex=23112 curvMuon=3546 curvVertex=3257 z=-32768 kSlope=28254 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_VALIDDBG] clean(displaced) keeping selected pretrack seedStep=2 selectedPattern=3 id=3 rankPrompt=121 rankDisp=14 hitPattern=3 thetaPattern=3 phiMuon=22286 phiVertex=23112 curvMuon=3546 curvVertex=3257 z=-32768 kSlope=28254 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Cleaned Chain tracks prompt=1 displaced=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Initial state: phiB=3450 addr=3450 K=-3280 z=25516 kSlope=-29445
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+New Kalman fit staring at step=2, phi=-89102, phiB=3450, z=25516,kSlope =  -29445, with curvature=-3280
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+BITMASK:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+stubs:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+station=1 phi=-89733 phiB=6588 qual=8 tag=0 sector=8 wheel=2 z= 21415 kSlope = -28378
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+station=1 phi=22286 phiB=-7786 qual=8 tag=0 sector=1 wheel=-2 z= -20752 kSlope = 28850
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+phi prop = -3280 * 0.034668 = -114, 3450 * -0.182495 = -630
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+phiB prop = -3280 * -0.299438 = 982, 3450 * 1.18243 = 4079
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Covariance term for phiB = 1.91295e+07
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Multiple scattering term for phiB = 189563
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Multiple scattering term for z = 1141.36
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Multiple scattering term for kSlope = 344710
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+propagated Coordinates step:1phi=-89846phiB=5061K=-3280, z=28693, kSlope=-29445
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Found match =1 index=0 number of all stubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+residual -89733 - -89846 = 113 6588 - 5061 = 1527
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Looking up LUTs for mask=3 with hit pattern=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Gains (fp): 16.832 1.384 0.135 0.985
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Addr=102   16.8281 -1.38281 0.132812 0.984863
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+K = -3490 = -3280 + 1901 + 2111
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+phiupdate 14.125 1503 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Stub station =1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Updated Hit Pattern =3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+updated Coordinates step:1 phi=-89733 phiB=6549 K=-3490, z=28252, kSlope=-28354
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_CHI2DBG] begin displaced chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=-3490 curvVtx=0 phiMuon=-89733 phiVtx=0 z=28252 kSlope=-28354
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Error propagation coefficients A=21 B=0.54 BK = 6
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_CHI2DBG] per-stub displaced innerDepth=1 stubDepth=2 diffPhi=39 diffPhiB=-197 propC=0.234375 Kshifted=-219 AK=51 deltaSigned=-107 deltaAbs=107 posErrA=21 errBTerm=116 errTotal=137 chiRunning=107 chiErrRunning=137
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_CHI2DBG] final displaced chi=107 chiErr=137 pass=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Rank Calculated for vertex=0  = 34
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Calculated Chi2 for displaced track =107  Passed Cut=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Coarse Eta mask=15 set = 1216
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Unconstrained PT  in Muon System: pt=7.5
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Coarse Eta mask=15 set = 1216
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+propagate to vertex Kint=-3490 ek=0.213379 Knew=-2746
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+phi prop = -3490 * 1.65332 = -5771, 6549 * 1 = 6549
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+phiB prop = -3490 * 1.97998 = 69, 6549 * 1 = 6549
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+z saturated high during propagation, step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Vertex phiB prop = 6158(=7089 +-930) - 6549 = -391
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Covariance term for phiB = 1.07407e+08
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Multiple scattering term for phiB = 636729
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Multiple scattering term for z = 373016
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Multiple scattering term for kSlope = 1.01729e+06
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+propagated Coordinates step:0phi=-88955phiB=-391K=-2746, z=32767, kSlope=-28354
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+ Coordinates before vertex constraint step:0 phi=-88955 dxy=-391 K=-2746, z=32767, kSlope=-28354
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+VERTEX GAIN(686)= -0.318359 * 391 = -125
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_CHI2DBG] begin prompt chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=-3490 curvVtx=-2871 phiMuon=-89733 phiVtx=-89666 z=32767 kSlope=-28354
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Error propagation coefficients A=21 B=0.045 BK = 0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_CHI2DBG] per-stub prompt innerDepth=1 stubDepth=2 diffPhi=39 diffPhiB=0 propC=-0.328125 Kshifted=-180 AK=-60 deltaSigned=-21 deltaAbs=21 posErrA=21 errBTerm=5 errTotal=26 chiRunning=21 chiErrRunning=26
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_CHI2DBG] final prompt chi=21 chiErr=26 pass=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Rank Calculated for vertex=1  = 120
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Calculated Chi2 for prompt track =21  Passed Cut=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+ Coordinates after vertex constraint step:0 phi=-89666 dxy=-391 K=-2871  maximum local chi2=21
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_VALIDDBG] setIDFlag transition seed(st=2,sec=8,wh=2,bx=0,id=0) mask=3 hitPattern=3 thetaPattern=3 passPrompt=1 passDisp=1 promptChi2=21 dispChi2=107 rankPrompt=120 rankDisp=34 oldID=0 newID=3 phiMuon=-89733 phiVertex=-89666 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_VALIDDBG_STA2] final-id-decision seed(st=2,sec=8,wh=2,bx=0,id=0) mask=3 passPrompt=1 passDisp=1 oldID=0 newID=3 rankPrompt=120 rankDisp=34 promptChi2=21 dispChi2=107 phiMuon=-89733 phiVertex=-89666 z=32767 kSlope=-28354 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Floating point coordinates at vertex: pt=9.125, eta=-0.783097 phi=-2.15064
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+-----Kalman Algo at station 2 (uncleaned)-----
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Kalman Track charge=-1 pt=9.125 hit pattern = 3 eta=-0.783097 phi=-2.15064 curvature=-2871 curvature STA =-3490 stubs=2 chi2=21,107 rank=120,34 pts=9.125 7.5   ID=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Chain Reconstructed 1 pretracks, now cleaning them separately
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Chain Cleaning : Pre Track = pattern = 120 rank=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_VALIDDBG] clean(prompt) keeping selected pretrack seedStep=2 selectedPattern=3 id=3 rankPrompt=120 rankDisp=34 hitPattern=3 thetaPattern=3 phiMuon=-89733 phiVertex=-89666 curvMuon=-3490 curvVertex=-2871 z=32767 kSlope=-28354 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+[KMTF_VALIDDBG] clean(displaced) keeping selected pretrack seedStep=2 selectedPattern=3 id=3 rankPrompt=120 rankDisp=34 hitPattern=3 thetaPattern=3 phiMuon=-89733 phiVertex=-89666 curvMuon=-3490 curvVertex=-2871 z=32767 kSlope=-28354 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:45 PST Run: 1 Event: 1083
+Cleaned Chain tracks prompt=1 displaced=1
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:45 PST  Run: 1 Event: 1083
+Prompt pretracks 2=2 3=0 4=0
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:45 PST  Run: 1 Event: 1083
+Cleaned Tracks Prompt=2 Displaced=2
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:45 PST  Run: 1 Event: 1083
+final cleaned sector track from all chains  track pt=257 pattern=3 rank=121
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:45 PST  Run: 1 Event: 1083
+final cleaned sector track from all chains  track pt=292 pattern=3 rank=120
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:45 PST  Run: 1 Event: 1083
+final sorted sector track from all chains  track pt=292 pattern=3 rank=120
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:45 PST  Run: 1 Event: 1083
+final sorted sector track from all chains  track pt=257 pattern=3 rank=121
+%MSG
+13-Dec-2026 13:50:45 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/006d5f7d-ed8e-4f89-b868-55aed026d67c.root
+13-Dec-2026 13:50:45 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01b6f87e-307c-4130-b090-f9aa94e5a445.root
+13-Dec-2026 13:50:45 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01b6f87e-307c-4130-b090-f9aa94e5a445.root
+13-Dec-2026 13:50:45 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01b6f87e-307c-4130-b090-f9aa94e5a445.root
+13-Dec-2026 13:50:45 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02c5218a-9ea3-43cf-8993-ff946b6167ac.root
+13-Dec-2026 13:50:45 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02c5218a-9ea3-43cf-8993-ff946b6167ac.root
+13-Dec-2026 13:50:46 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02c5218a-9ea3-43cf-8993-ff946b6167ac.root
+13-Dec-2026 13:50:46 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/051d2f88-7b7c-449e-8a63-76edafdcd936.root
+13-Dec-2026 13:50:46 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/051d2f88-7b7c-449e-8a63-76edafdcd936.root
+Begin processing the 3rd record. Run 1, Event 3977, LumiSection 40 on stream 0 at 13-Dec-2026 13:50:46.487 PST
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Initial state: phiB=4877 addr=4877 K=-5827 z=-26302 kSlope=29927
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+New Kalman fit staring at step=2, phi=86697, phiB=4877, z=-26302,kSlope =  29927, with curvature=-5827
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+BITMASK:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+stubs:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+station=1 phi=85893 phiB=8270 qual=8 tag=0 sector=4 wheel=-2 z= -22239 kSlope = 28378
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+station=1 phi=-65572 phiB=-8128 qual=8 tag=0 sector=9 wheel=2 z= 22020 kSlope = -27906
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+phi prop = -5827 * 0.034668 = -203, 4877 * -0.182495 = -891
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+phiB prop = -5827 * -0.299438 = 1744, 4877 * 1.18243 = 5766
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Covariance term for phiB = 6.03247e+07
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Multiple scattering term for phiB = 598268
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Multiple scattering term for z = 3602.17
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Multiple scattering term for kSlope = 1.08792e+06
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+propagated Coordinates step:1phi=85603phiB=7510K=-5827, z=-29532, kSlope=29927
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Found match =1 index=0 number of all stubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+residual 85893 - 85603 = 290 8270 - 7510 = 760
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Looking up LUTs for mask=3 with hit pattern=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Gains (fp): 16.832 1.384 0.045 0.995
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Addr=182   16.8281 -1.38281 0.0429688 0.994873
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+K = -1997 = -5827 + 4880 + 1050
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+phiupdate 9.0625 756 12
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Stub station =1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Updated Hit Pattern =3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+updated Coordinates step:1 phi=85893 phiB=8254 K=-1997, z=-29048, kSlope=28458
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_CHI2DBG] begin displaced chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=-1997 curvVtx=0 phiMuon=85893 phiVtx=0 z=-29048 kSlope=28458
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Error propagation coefficients A=21 B=0.54 BK = 3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_CHI2DBG] per-stub displaced innerDepth=1 stubDepth=2 diffPhi=50 diffPhiB=-213 propC=0.234375 Kshifted=-125 AK=29 deltaSigned=-134 deltaAbs=134 posErrA=21 errBTerm=66 errTotal=87 chiRunning=134 chiErrRunning=87
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_CHI2DBG] final displaced chi=134 chiErr=87 pass=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Rank Calculated for vertex=0  = 14
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Calculated Chi2 for displaced track =134  Passed Cut=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Coarse Eta mask=15 set = 4294966080
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Unconstrained PT  in Muon System: pt=13.125
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Coarse Eta mask=15 set = 4294966080
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+propagate to vertex Kint=-1997 ek=0.12207 Knew=-1754
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+phi prop = -1997 * 1.65332 = -3302, 8254 * 1 = 8254
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+phiB prop = -1997 * 1.97998 = 39, 8254 * 1 = 8254
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+z saturated low during propagation, step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Vertex phiB prop = 3750(=4056 +-305) - 8254 = -4504
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Covariance term for phiB = 3.37122e+08
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Multiple scattering term for phiB = 208478
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Multiple scattering term for z = 122133
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Multiple scattering term for kSlope = 333082
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+propagated Coordinates step:0phi=90845phiB=-4504K=-1754, z=-32768, kSlope=28458
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+ Coordinates before vertex constraint step:0 phi=90845 dxy=-4504 K=-1754, z=-32768, kSlope=28458
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+VERTEX GAIN(438)= -0.412109 * 4504 = -1857
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_CHI2DBG] begin prompt chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=-1997 curvVtx=-3611 phiMuon=85893 phiVtx=80618 z=-32768 kSlope=28458
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Error propagation coefficients A=21 B=0.045 BK = 0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_CHI2DBG] per-stub prompt innerDepth=1 stubDepth=2 diffPhi=50 diffPhiB=0 propC=-0.328125 Kshifted=-226 AK=-75 deltaSigned=-25 deltaAbs=25 posErrA=21 errBTerm=7 errTotal=28 chiRunning=25 chiErrRunning=28
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_CHI2DBG] final prompt chi=25 chiErr=28 pass=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Rank Calculated for vertex=1  = 116
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Calculated Chi2 for prompt track =25  Passed Cut=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+ Coordinates after vertex constraint step:0 phi=80618 dxy=-4504 K=-3611  maximum local chi2=25
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_VALIDDBG] setIDFlag transition seed(st=2,sec=4,wh=-2,bx=0,id=0) mask=3 hitPattern=3 thetaPattern=3 passPrompt=1 passDisp=0 promptChi2=25 dispChi2=134 rankPrompt=116 rankDisp=14 oldID=0 newID=1 phiMuon=85893 phiVertex=80618 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_VALIDDBG_STA2] final-id-decision seed(st=2,sec=4,wh=-2,bx=0,id=0) mask=3 passPrompt=1 passDisp=0 oldID=0 newID=1 rankPrompt=116 rankDisp=14 promptChi2=25 dispChi2=134 phiMuon=85893 phiVertex=80618 z=-32768 kSlope=28458 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Floating point coordinates at vertex: pt=7.25, eta=0.786932 phi=2.0586
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+-----Kalman Algo at station 2 (uncleaned)-----
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Kalman Track charge=-1 pt=7.25 hit pattern = 3 eta=0.786932 phi=2.0586 curvature=-3611 curvature STA =-1997 stubs=2 chi2=25,134 rank=116,14 pts=7.25 13.125   ID=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Chain Reconstructed 1 pretracks, now cleaning them separately
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Chain Cleaning : Pre Track = pattern = 116 rank=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_VALIDDBG] clean(prompt) keeping selected pretrack seedStep=2 selectedPattern=3 id=1 rankPrompt=116 rankDisp=14 hitPattern=3 thetaPattern=3 phiMuon=85893 phiVertex=80618 curvMuon=-1997 curvVertex=-3611 z=-32768 kSlope=28458 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_VALIDDBG] clean(displaced) dropping pretrack due to displaced ID bit=0 seedStep=2 id=1 hitPattern=3 rankPrompt=116 rankDisp=14 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Cleaned Chain tracks prompt=1 displaced=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Initial state: phiB=-5076 addr=-5076 K=6290 z=26266 kSlope=-28216
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+New Kalman fit staring at step=2, phi=-66373, phiB=-5076, z=26266,kSlope =  -28216, with curvature=6290
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+BITMASK:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+stubs:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+station=1 phi=-65572 phiB=-8128 qual=8 tag=0 sector=9 wheel=2 z= 22020 kSlope = -27906
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+station=1 phi=85893 phiB=8270 qual=8 tag=0 sector=4 wheel=-2 z= -22239 kSlope = 28378
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+phi prop = 6290 * 0.034668 = 218, -5076 * -0.182495 = 926
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+phiB prop = 6290 * -0.299438 = -1884, -5076 * 1.18243 = -6003
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Covariance term for phiB = 7.02884e+07
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Multiple scattering term for phiB = 697119
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Multiple scattering term for z = 4197.36
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Multiple scattering term for kSlope = 1.26767e+06
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+propagated Coordinates step:1phi=-65229phiB=-7887K=6290, z=29310, kSlope=-28216
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Found match =1 index=0 number of all stubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+residual -65572 - -65229 = -343 -8128 - -7887 = -241
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Looking up LUTs for mask=3 with hit pattern=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Gains (fp): 16.832 1.384 0.045 0.995
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Addr=196   16.8281 -1.38281 0.0429688 0.994873
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+K = 851 = 6290 + -5773 + -334
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+phiupdate -10.75 -240 -15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Stub station =1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Updated Hit Pattern =3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+updated Coordinates step:1 phi=-65572 phiB=-8112 K=851, z=28858, kSlope=-27751
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_CHI2DBG] begin displaced chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=851 curvVtx=0 phiMuon=-65572 phiVtx=0 z=28858 kSlope=-27751
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Error propagation coefficients A=21 B=0.54 BK = 1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_CHI2DBG] per-stub displaced innerDepth=1 stubDepth=2 diffPhi=-51 diffPhiB=190 propC=0.234375 Kshifted=53 AK=-13 deltaSigned=126 deltaAbs=126 posErrA=21 errBTerm=28 errTotal=49 chiRunning=126 chiErrRunning=49
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_CHI2DBG] final displaced chi=126 chiErr=49 pass=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Rank Calculated for vertex=0  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Calculated Chi2 for displaced track =126  Passed Cut=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Coarse Eta mask=15 set = 1216
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Unconstrained PT  in Muon System: pt=30.7812
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Coarse Eta mask=15 set = 1216
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+propagate to vertex Kint=851 ek=0.0517578 Knew=806
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+phi prop = 851 * 1.65332 = 1406, -8112 * 1 = -8112
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+phiB prop = 851 * 1.97998 = -18, -8112 * 1 = -8112
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+z saturated high during propagation, step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Vertex phiB prop = -1675(=-1729 +54) - -8112 = 6437
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Covariance term for phiB = 3.92615e+08
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Multiple scattering term for phiB = 37858.5
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Multiple scattering term for z = 22178.7
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Multiple scattering term for kSlope = 60486
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+propagated Coordinates step:0phi=-72278phiB=6437K=806, z=32767, kSlope=-27751
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+ Coordinates before vertex constraint step:0 phi=-72278 dxy=6437 K=806, z=32767, kSlope=-27751
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+VERTEX GAIN(201)= -0.46875 * -6437 = 3017
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_CHI2DBG] begin prompt chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=851 curvVtx=3823 phiMuon=-65572 phiVtx=-55373 z=32767 kSlope=-27751
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Error propagation coefficients A=21 B=0.045 BK = 0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_CHI2DBG] per-stub prompt innerDepth=1 stubDepth=2 diffPhi=-51 diffPhiB=0 propC=-0.328125 Kshifted=238 AK=78 deltaSigned=27 deltaAbs=27 posErrA=21 errBTerm=7 errTotal=28 chiRunning=27 chiErrRunning=28
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_CHI2DBG] final prompt chi=27 chiErr=28 pass=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Rank Calculated for vertex=1  = 114
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Calculated Chi2 for prompt track =27  Passed Cut=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+ Coordinates after vertex constraint step:0 phi=-55373 dxy=6437 K=3823  maximum local chi2=27
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_VALIDDBG] setIDFlag transition seed(st=2,sec=9,wh=2,bx=0,id=0) mask=3 hitPattern=3 thetaPattern=3 passPrompt=1 passDisp=0 promptChi2=27 dispChi2=126 rankPrompt=114 rankDisp=15 oldID=0 newID=1 phiMuon=-65572 phiVertex=-55373 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_VALIDDBG_STA2] final-id-decision seed(st=2,sec=9,wh=2,bx=0,id=0) mask=3 passPrompt=1 passDisp=0 oldID=0 newID=1 rankPrompt=114 rankDisp=15 promptChi2=27 dispChi2=126 phiMuon=-65572 phiVertex=-55373 z=32767 kSlope=-27751 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Floating point coordinates at vertex: pt=6.84375, eta=-0.766223 phi=-1.57156
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+-----Kalman Algo at station 2 (uncleaned)-----
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Kalman Track charge=1 pt=6.84375 hit pattern = 3 eta=-0.766223 phi=-1.57156 curvature=3823 curvature STA =851 stubs=2 chi2=27,126 rank=114,15 pts=6.84375 30.7812   ID=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Chain Reconstructed 1 pretracks, now cleaning them separately
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Chain Cleaning : Pre Track = pattern = 114 rank=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_VALIDDBG] clean(prompt) keeping selected pretrack seedStep=2 selectedPattern=3 id=1 rankPrompt=114 rankDisp=15 hitPattern=3 thetaPattern=3 phiMuon=-65572 phiVertex=-55373 curvMuon=851 curvVertex=3823 z=32767 kSlope=-27751 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+[KMTF_VALIDDBG] clean(displaced) dropping pretrack due to displaced ID bit=0 seedStep=2 id=1 hitPattern=3 rankPrompt=114 rankDisp=15 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 3977
+Cleaned Chain tracks prompt=1 displaced=0
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:46 PST  Run: 1 Event: 3977
+Prompt pretracks 2=2 3=0 4=0
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:46 PST  Run: 1 Event: 3977
+Cleaned Tracks Prompt=2 Displaced=0
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:46 PST  Run: 1 Event: 3977
+final cleaned sector track from all chains  track pt=232 pattern=3 rank=116
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:46 PST  Run: 1 Event: 3977
+final cleaned sector track from all chains  track pt=219 pattern=3 rank=114
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:46 PST  Run: 1 Event: 3977
+final sorted sector track from all chains  track pt=232 pattern=3 rank=116
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:46 PST  Run: 1 Event: 3977
+final sorted sector track from all chains  track pt=219 pattern=3 rank=114
+%MSG
+13-Dec-2026 13:50:46 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/051d2f88-7b7c-449e-8a63-76edafdcd936.root
+13-Dec-2026 13:50:46 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/09bc107e-e194-45f4-b4a4-1334a082fb4f.root
+13-Dec-2026 13:50:46 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/09bc107e-e194-45f4-b4a4-1334a082fb4f.root
+Begin processing the 4th record. Run 1, Event 8254, LumiSection 83 on stream 0 at 13-Dec-2026 13:50:46.975 PST
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Initial state: phiB=-3707 addr=-3707 K=3659 z=-26131 kSlope=30034
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+New Kalman fit staring at step=2, phi=116147, phiB=-3707, z=-26131,kSlope =  30034, with curvature=3659
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+BITMASK:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+stubs:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+station=1 phi=116790 phiB=-6787 qual=8 tag=0 sector=5 wheel=-2 z= -22200 kSlope = 27068
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+station=1 phi=5295 phiB=7443 qual=8 tag=0 sector=0 wheel=2 z= 22806 kSlope = -25443
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+station=1 phi=-22590 phiB=38445 qual=1 tag=0 sector=11 wheel=2 z= 23327 kSlope = 32767
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+phi prop = 3659 * 0.034668 = 126, -3707 * -0.182495 = 676
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+phiB prop = 3659 * -0.299438 = -1096, -3707 * 1.18243 = -4384
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Covariance term for phiB = 2.38002e+07
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Multiple scattering term for phiB = 235902
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Multiple scattering term for z = 1420.36
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Multiple scattering term for kSlope = 428974
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+propagated Coordinates step:1phi=116949phiB=-5480K=3659, z=-29372, kSlope=30034
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Found match =1 index=0 number of all stubs=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+residual 116790 - 116949 = -159 -6787 - -5480 = -1307
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Looking up LUTs for mask=3 with hit pattern=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Gains (fp): 16.832 1.384 0.105 0.987
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Addr=114   16.8281 -1.38281 0.101562 0.986816
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+K = 2791 = 3659 + -2676 + -1808
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+phiupdate -14.9375 -1290 -17
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Stub station =1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Updated Hit Pattern =3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+updated Coordinates step:1 phi=116790 phiB=-6753 K=2791, z=-28830, kSlope=27565
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_CHI2DBG] begin displaced chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=2791 curvVtx=0 phiMuon=116790 phiVtx=0 z=-28830 kSlope=27565
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Error propagation coefficients A=21 B=0.54 BK = 5
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_CHI2DBG] per-stub displaced innerDepth=1 stubDepth=2 diffPhi=-41 diffPhiB=192 propC=0.234375 Kshifted=174 AK=-41 deltaSigned=110 deltaAbs=110 posErrA=21 errBTerm=92 errTotal=113 chiRunning=110 chiErrRunning=113
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_CHI2DBG] final displaced chi=110 chiErr=113 pass=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Rank Calculated for vertex=0  = 31
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Calculated Chi2 for displaced track =110  Passed Cut=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Coarse Eta mask=15 set = 4294966080
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Unconstrained PT  in Muon System: pt=9.375
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Coarse Eta mask=15 set = 4294966080
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+propagate to vertex Kint=2791 ek=0.169922 Knew=2316
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+phi prop = 2791 * 1.65332 = 4614, -6753 * 1 = -6753
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+phiB prop = 2791 * 1.97998 = -56, -6753 * 1 = -6753
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+z saturated low during propagation, step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Vertex phiB prop = -5076(=-5670 +594) - -6753 = 1677
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Covariance term for phiB = 1.33271e+08
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Multiple scattering term for phiB = 407215
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Multiple scattering term for z = 238559
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Multiple scattering term for kSlope = 650602
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+propagated Coordinates step:0phi=114651phiB=1677K=2316, z=-32768, kSlope=27565
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+ Coordinates before vertex constraint step:0 phi=114651 dxy=1677 K=2316, z=-32768, kSlope=27565
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+VERTEX GAIN(579)= -0.345703 * -1677 = 579
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_CHI2DBG] begin prompt chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=2791 curvVtx=2895 phiMuon=116790 phiVtx=118059 z=-32768 kSlope=27565
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Error propagation coefficients A=21 B=0.045 BK = 0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_CHI2DBG] per-stub prompt innerDepth=1 stubDepth=2 diffPhi=-41 diffPhiB=0 propC=-0.328125 Kshifted=180 AK=59 deltaSigned=18 deltaAbs=18 posErrA=21 errBTerm=5 errTotal=26 chiRunning=18 chiErrRunning=26
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_CHI2DBG] final prompt chi=18 chiErr=26 pass=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Rank Calculated for vertex=1  = 123
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Calculated Chi2 for prompt track =18  Passed Cut=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+ Coordinates after vertex constraint step:0 phi=118059 dxy=1677 K=2895  maximum local chi2=18
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_VALIDDBG] setIDFlag transition seed(st=2,sec=5,wh=-2,bx=0,id=0) mask=3 hitPattern=3 thetaPattern=3 passPrompt=1 passDisp=1 promptChi2=18 dispChi2=110 rankPrompt=123 rankDisp=31 oldID=0 newID=3 phiMuon=116790 phiVertex=118059 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_VALIDDBG_STA2] final-id-decision seed(st=2,sec=5,wh=-2,bx=0,id=0) mask=3 passPrompt=1 passDisp=1 oldID=0 newID=3 rankPrompt=123 rankDisp=31 promptChi2=18 dispChi2=110 phiMuon=116790 phiVertex=118059 z=-32768 kSlope=27565 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Floating point coordinates at vertex: pt=9.03125, eta=0.762388 phi=2.79875
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+-----Kalman Algo at station 2 (uncleaned)-----
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Kalman Track charge=1 pt=9.03125 hit pattern = 3 eta=0.762388 phi=2.79875 curvature=2895 curvature STA =2791 stubs=2 chi2=18,110 rank=123,31 pts=9.03125 9.375   ID=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Chain Reconstructed 1 pretracks, now cleaning them separately
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Chain Cleaning : Pre Track = pattern = 123 rank=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_VALIDDBG] clean(prompt) keeping selected pretrack seedStep=2 selectedPattern=3 id=3 rankPrompt=123 rankDisp=31 hitPattern=3 thetaPattern=3 phiMuon=116790 phiVertex=118059 curvMuon=2791 curvVertex=2895 z=-32768 kSlope=27565 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_VALIDDBG] clean(displaced) keeping selected pretrack seedStep=2 selectedPattern=3 id=3 rankPrompt=123 rankDisp=31 hitPattern=3 thetaPattern=3 phiMuon=116790 phiVertex=118059 curvMuon=2791 curvVertex=2895 z=-32768 kSlope=27565 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Cleaned Chain tracks prompt=1 displaced=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Initial state: phiB=4677 addr=4677 K=-5394 z=27305 kSlope=-24901
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+New Kalman fit staring at step=2, phi=6043, phiB=4677, z=27305,kSlope =  -24901, with curvature=-5394
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+BITMASK:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+stubs:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+station=1 phi=5295 phiB=7443 qual=8 tag=0 sector=0 wheel=2 z= 22806 kSlope = -25443
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+station=1 phi=-22590 phiB=38445 qual=1 tag=0 sector=11 wheel=2 z= 23327 kSlope = 32767
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+station=1 phi=116790 phiB=-6787 qual=8 tag=0 sector=5 wheel=-2 z= -22200 kSlope = 27068
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+phi prop = -5394 * 0.034668 = -187, 4677 * -0.182495 = -854
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+phiB prop = -5394 * -0.299438 = 1615, 4677 * 1.18243 = 5530
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Covariance term for phiB = 5.16957e+07
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Multiple scattering term for phiB = 512658
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Multiple scattering term for z = 3086.71
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Multiple scattering term for kSlope = 932240
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+propagated Coordinates step:1phi=5002phiB=7145K=-5394, z=29992, kSlope=-24901
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Found match =1 index=0 number of all stubs=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+residual 5295 - 5002 = 293 7443 - 7145 = 298
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Looking up LUTs for mask=3 with hit pattern=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Gains (fp): 16.832 1.384 0.045 0.995
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Addr=168   16.8281 -1.38281 0.0429688 0.994873
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+K = -876 = -5394 + 4930 + 412
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+phiupdate 9.125 296 12
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Stub station =1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Updated Hit Pattern =3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+updated Coordinates step:1 phi=5295 phiB=7429 K=-876, z=29592, kSlope=-25090
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_CHI2DBG] begin displaced chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=-876 curvVtx=0 phiMuon=5295 phiVtx=0 z=29592 kSlope=-25090
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Error propagation coefficients A=21 B=0.54 BK = 1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_CHI2DBG] per-stub displaced innerDepth=1 stubDepth=2 diffPhi=46 diffPhiB=-173 propC=0.234375 Kshifted=-55 AK=12 deltaSigned=-115 deltaAbs=115 posErrA=21 errBTerm=29 errTotal=50 chiRunning=115 chiErrRunning=50
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_CHI2DBG] final displaced chi=115 chiErr=50 pass=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Rank Calculated for vertex=0  = 26
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Calculated Chi2 for displaced track =115  Passed Cut=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Coarse Eta mask=15 set = 1216
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Unconstrained PT  in Muon System: pt=29.9062
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Mask  = 15
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Coarse Eta mask=15 set = 1216
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+propagate to vertex Kint=-876 ek=0.0537109 Knew=-829
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+phi prop = -876 * 1.65332 = -1449, 7429 * 1 = 7429
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+phiB prop = -876 * 1.97998 = 17, 7429 * 1 = 7429
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+z saturated high during propagation, step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Vertex phiB prop = 1720(=1779 +-58) - 7429 = -5709
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Covariance term for phiB = 2.88747e+08
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Multiple scattering term for phiB = 40115.5
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Multiple scattering term for z = 23500.9
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Multiple scattering term for kSlope = 64092
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+propagated Coordinates step:0phi=11275phiB=-5709K=-829, z=32767, kSlope=-25090
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+ Coordinates before vertex constraint step:0 phi=11275 dxy=-5709 K=-829, z=32767, kSlope=-25090
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+VERTEX GAIN(207)= -0.470703 * 5709 = -2688
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_CHI2DBG] begin prompt chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=-876 curvVtx=-3517 phiMuon=5295 phiVtx=-3675 z=32767 kSlope=-25090
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Error propagation coefficients A=21 B=0.045 BK = 0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_CHI2DBG] per-stub prompt innerDepth=1 stubDepth=2 diffPhi=46 diffPhiB=0 propC=-0.328125 Kshifted=-220 AK=-73 deltaSigned=-27 deltaAbs=27 posErrA=21 errBTerm=6 errTotal=27 chiRunning=27 chiErrRunning=27
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_CHI2DBG] final prompt chi=27 chiErr=27 pass=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Rank Calculated for vertex=1  = 114
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Calculated Chi2 for prompt track =27  Passed Cut=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+ Coordinates after vertex constraint step:0 phi=-3675 dxy=-5709 K=-3517  maximum local chi2=27
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_VALIDDBG] setIDFlag transition seed(st=2,sec=0,wh=2,bx=0,id=0) mask=3 hitPattern=3 thetaPattern=3 passPrompt=1 passDisp=0 promptChi2=27 dispChi2=115 rankPrompt=114 rankDisp=26 oldID=0 newID=1 phiMuon=5295 phiVertex=-3675 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_VALIDDBG_STA2] final-id-decision seed(st=2,sec=0,wh=2,bx=0,id=0) mask=3 passPrompt=1 passDisp=0 oldID=0 newID=1 rankPrompt=114 rankDisp=26 promptChi2=27 dispChi2=115 phiMuon=5295 phiVertex=-3675 z=32767 kSlope=-25090 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Floating point coordinates at vertex: pt=7.4375, eta=-0.692592 phi=0.126553
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+-----Kalman Algo at station 2 (uncleaned)-----
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Kalman Track charge=-1 pt=7.4375 hit pattern = 3 eta=-0.692592 phi=0.126553 curvature=-3517 curvature STA =-876 stubs=2 chi2=27,115 rank=114,26 pts=7.4375 29.9062   ID=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Chain Reconstructed 1 pretracks, now cleaning them separately
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Chain Cleaning : Pre Track = pattern = 114 rank=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_VALIDDBG] clean(prompt) keeping selected pretrack seedStep=2 selectedPattern=3 id=1 rankPrompt=114 rankDisp=26 hitPattern=3 thetaPattern=3 phiMuon=5295 phiVertex=-3675 curvMuon=-876 curvVertex=-3517 z=32767 kSlope=-25090 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+[KMTF_VALIDDBG] clean(displaced) dropping pretrack due to displaced ID bit=0 seedStep=2 id=1 hitPattern=3 rankPrompt=114 rankDisp=26 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:46 PST Run: 1 Event: 8254
+Cleaned Chain tracks prompt=1 displaced=0
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:46 PST  Run: 1 Event: 8254
+Prompt pretracks 2=2 3=0 4=0
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:46 PST  Run: 1 Event: 8254
+Cleaned Tracks Prompt=2 Displaced=1
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:46 PST  Run: 1 Event: 8254
+final cleaned sector track from all chains  track pt=289 pattern=3 rank=123
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:46 PST  Run: 1 Event: 8254
+final cleaned sector track from all chains  track pt=238 pattern=3 rank=114
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:46 PST  Run: 1 Event: 8254
+final sorted sector track from all chains  track pt=289 pattern=3 rank=123
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:46 PST  Run: 1 Event: 8254
+final sorted sector track from all chains  track pt=238 pattern=3 rank=114
+%MSG
+13-Dec-2026 13:50:46 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/09bc107e-e194-45f4-b4a4-1334a082fb4f.root
+RUN END rc=0
+Sun Dec 13 13:50:47 PST 2026

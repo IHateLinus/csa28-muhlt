@@ -1,0 +1,118 @@
+==== clamped (CMSSW_20_1_0_pre5-ktheta)
+-- event 1028
+  seed station 2: z -27916 kSlope -32768 K 3487
+    stub station 1 sector 7 wheel -2 z -23643 kSlope -32768
+    stub station 1 sector 11 wheel -2 z -19531 kSlope -8438
+    stub station 1 sector 2 wheel 2 z 23281 kSlope 32767
+    stub station 1 sector 7 wheel 2 z 23327 kSlope 32767
+    BREAK at step 1 mask 3, message before it: kSlope has saturated
+      check: track z -24380 kSlope -32768, stub z -23643 kSlope -32768 -> residual z 737, residual kSlope 0; kSlopeNew ~ -32768 - 0.110*737 + 0.987*0 = -32849 (allowed -32768..32767)
+  seed station 2: z 27872 kSlope 32767 K -5276
+    stub station 1 sector 11 wheel -2 z -19531 kSlope -8438
+    stub station 1 sector 2 wheel 2 z 23281 kSlope 32767
+    stub station 1 sector 7 wheel 2 z 23327 kSlope 32767
+    stub station 1 sector 7 wheel -2 z -23643 kSlope -32768
+    BREAK at step 1 mask 3, message before it: kSlope has saturated
+      check: track z 24336 kSlope 32767, stub z 23281 kSlope 32767 -> residual z -1055, residual kSlope 0; kSlopeNew ~ 32767 - 0.045*-1055 + 0.993*0 = 32814 (allowed -32768..32767)
+  event result: cleaned prompt 0 displaced 0
+-- event 1083
+  seed station 2: z -24646 kSlope -32768 K 4408
+    stub station 1 sector 1 wheel -2 z -20752 kSlope -32768
+    stub station 1 sector 8 wheel 2 z 21415 kSlope 32767
+    BREAK at step 1 mask 3, message before it: kSlope has saturated
+      check: track z -21110 kSlope -32768, stub z -20752 kSlope -32768 -> residual z 358, residual kSlope 0; kSlopeNew ~ -32768 - 0.075*358 + 0.991*0 = -32795 (allowed -32768..32767)
+  seed station 2: z 25516 kSlope 32767 K -3280
+    stub station 1 sector 8 wheel 2 z 21415 kSlope 32767
+    stub station 1 sector 1 wheel -2 z -20752 kSlope -32768
+    BREAK at step 1 mask 3, message before it: kSlope has saturated
+      check: track z 21980 kSlope 32767, stub z 21415 kSlope 32767 -> residual z -565, residual kSlope 0; kSlopeNew ~ 32767 - 0.135*-565 + 0.985*0 = 32843 (allowed -32768..32767)
+  event result: cleaned prompt 0 displaced 0
+-- event 3977
+  seed station 2: z -26302 kSlope -32768 K -5827
+    stub station 1 sector 4 wheel -2 z -22239 kSlope -32768
+    stub station 1 sector 9 wheel 2 z 22020 kSlope 32767
+    BREAK at step 1 mask 3, message before it: kSlope has saturated
+      check: track z -22766 kSlope -32768, stub z -22239 kSlope -32768 -> residual z 527, residual kSlope 0; kSlopeNew ~ -32768 - 0.045*527 + 0.995*0 = -32792 (allowed -32768..32767)
+  seed station 2: z 26266 kSlope 32767 K 6290
+    stub station 1 sector 9 wheel 2 z 22020 kSlope 32767
+    stub station 1 sector 4 wheel -2 z -22239 kSlope -32768
+    BREAK at step 1 mask 3, message before it: kSlope has saturated
+      check: track z 22730 kSlope 32767, stub z 22020 kSlope 32767 -> residual z -710, residual kSlope 0; kSlopeNew ~ 32767 - 0.045*-710 + 0.995*0 = 32799 (allowed -32768..32767)
+  event result: cleaned prompt 0 displaced 0
+-- event 8254
+  seed station 2: z -26131 kSlope -32768 K 3659
+    stub station 1 sector 5 wheel -2 z -22200 kSlope -32768
+    stub station 1 sector 0 wheel 2 z 22806 kSlope 32767
+    stub station 1 sector 11 wheel 2 z 23327 kSlope 32767
+    BREAK at step 1 mask 3, message before it: kSlope has saturated
+      check: track z -22595 kSlope -32768, stub z -22200 kSlope -32768 -> residual z 395, residual kSlope 0; kSlopeNew ~ -32768 - 0.105*395 + 0.987*0 = -32809 (allowed -32768..32767)
+  seed station 2: z 27305 kSlope 32767 K -5394
+    stub station 1 sector 0 wheel 2 z 22806 kSlope 32767
+    stub station 1 sector 11 wheel 2 z 23327 kSlope 32767
+    stub station 1 sector 5 wheel -2 z -22200 kSlope -32768
+    BREAK at step 1 mask 3, message before it: kSlope has saturated
+      check: track z 23769 kSlope 32767, stub z 22806 kSlope 32767 -> residual z -963, residual kSlope 0; kSlopeNew ~ 32767 - 0.045*-963 + 0.995*0 = 32810 (allowed -32768..32767)
+  event result: cleaned prompt 0 displaced 0
+==== released (CMSSW_20_1_0_pre5 release)
+-- event 1028
+  seed station 2: z -27916 kSlope 25649 K 3487
+    stub station 1 sector 7 wheel -2 z -23643 kSlope 24290
+    stub station 1 sector 11 wheel -2 z -19531 kSlope -8438
+    stub station 1 sector 2 wheel 2 z 23281 kSlope -23609
+    stub station 1 sector 7 wheel 2 z 23327 kSlope 32767
+    update OK at step:1 phi=-109063 phiB=-7064 K=4134, z=-30244, kSlope=24350
+    track built, final displaced chi2 116 cut 158 pass 1
+    track built, final prompt chi2 21 cut 27 pass 1
+  seed station 2: z 27872 kSlope -23083 K -5276
+    stub station 1 sector 11 wheel -2 z -19531 kSlope -8438
+    stub station 1 sector 2 wheel 2 z 23281 kSlope -23609
+    stub station 1 sector 7 wheel 2 z 23327 kSlope 32767
+    stub station 1 sector 7 wheel -2 z -23643 kSlope 24290
+    update OK at step:1 phi=41273 phiB=7484 K=-1165, z=29967, kSlope=-23247
+    track built, final displaced chi2 117 cut 59 pass 0
+    track built, final prompt chi2 27 cut 27 pass 1
+  event result: cleaned prompt 2 displaced 1
+-- event 1083
+  seed station 2: z -24646 kSlope 27521 K 4408
+    stub station 1 sector 1 wheel -2 z -20752 kSlope 28850
+    stub station 1 sector 8 wheel 2 z 21415 kSlope -28378
+    update OK at step:1 phi=22286 phiB=-7759 K=3546, z=-27301, kSlope=28254
+    track built, final displaced chi2 128 cut 138 pass 1
+    track built, final prompt chi2 20 cut 27 pass 1
+  seed station 2: z 25516 kSlope -29445 K -3280
+    stub station 1 sector 8 wheel 2 z 21415 kSlope -28378
+    stub station 1 sector 1 wheel -2 z -20752 kSlope 28850
+    update OK at step:1 phi=-89733 phiB=6549 K=-3490, z=28252, kSlope=-28354
+    track built, final displaced chi2 107 cut 137 pass 1
+    track built, final prompt chi2 21 cut 26 pass 1
+  event result: cleaned prompt 2 displaced 2
+-- event 3977
+  seed station 2: z -26302 kSlope 29927 K -5827
+    stub station 1 sector 4 wheel -2 z -22239 kSlope 28378
+    stub station 1 sector 9 wheel 2 z 22020 kSlope -27906
+    update OK at step:1 phi=85893 phiB=8254 K=-1997, z=-29048, kSlope=28458
+    track built, final displaced chi2 134 cut 87 pass 0
+    track built, final prompt chi2 25 cut 28 pass 1
+  seed station 2: z 26266 kSlope -28216 K 6290
+    stub station 1 sector 9 wheel 2 z 22020 kSlope -27906
+    stub station 1 sector 4 wheel -2 z -22239 kSlope 28378
+    update OK at step:1 phi=-65572 phiB=-8112 K=851, z=28858, kSlope=-27751
+    track built, final displaced chi2 126 cut 49 pass 0
+    track built, final prompt chi2 27 cut 28 pass 1
+  event result: cleaned prompt 2 displaced 0
+-- event 8254
+  seed station 2: z -26131 kSlope 30034 K 3659
+    stub station 1 sector 5 wheel -2 z -22200 kSlope 27068
+    stub station 1 sector 0 wheel 2 z 22806 kSlope -25443
+    stub station 1 sector 11 wheel 2 z 23327 kSlope 32767
+    update OK at step:1 phi=116790 phiB=-6753 K=2791, z=-28830, kSlope=27565
+    track built, final displaced chi2 110 cut 113 pass 1
+    track built, final prompt chi2 18 cut 26 pass 1
+  seed station 2: z 27305 kSlope -24901 K -5394
+    stub station 1 sector 0 wheel 2 z 22806 kSlope -25443
+    stub station 1 sector 11 wheel 2 z 23327 kSlope 32767
+    stub station 1 sector 5 wheel -2 z -22200 kSlope 27068
+    update OK at step:1 phi=5295 phiB=7429 K=-876, z=29592, kSlope=-25090
+    track built, final displaced chi2 115 cut 50 pass 0
+    track built, final prompt chi2 27 cut 27 pass 1
+  event result: cleaned prompt 2 displaced 1
