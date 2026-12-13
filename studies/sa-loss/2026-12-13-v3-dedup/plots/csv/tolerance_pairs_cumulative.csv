@@ -1,0 +1,805 @@
+sample,population,n,tol,n_within,frac_within
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.0,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,1e-06,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,1.27e-06,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,1.61e-06,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,2.04e-06,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,2.59e-06,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,3.28e-06,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,4.16e-06,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,5.27e-06,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,6.68e-06,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,8.48e-06,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,1.075e-05,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,1.363e-05,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,1.728e-05,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,2.191e-05,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,2.779e-05,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,3.523e-05,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,4.468e-05,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,5.665e-05,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,7.183e-05,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,9.109e-05,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.0001155,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00014646,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00018571,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00023549,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00029861,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00037865,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00048014,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00060883,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00077201,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00097893,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.001,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00124131,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00157402,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.0019959,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00253087,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00320921,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00406937,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00516009,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.00654314,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.0082969,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.01052071,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.01334057,624,0.9936305732484076
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.01691624,626,0.9968152866242038
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.02145029,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.02719961,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.03,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.0344899,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.04373422,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.05545628,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.07032019,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.08916808,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.11306776,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.14337326,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.18180152,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.2305297,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.29231846,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.37066844,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.47001852,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.59599735,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.75574224,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,0.95830346,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,1.21515708,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,1.54085504,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,1.95384967,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,2.47753906,628,1.0
+SingleMuPt10,"same truth muon, cross-TF candidates",628,3.14159265,628,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.0,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,1e-06,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,1.27e-06,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,1.61e-06,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,2.04e-06,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,2.59e-06,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,3.28e-06,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,4.16e-06,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,5.27e-06,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,6.68e-06,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,8.48e-06,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,1.075e-05,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,1.363e-05,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,1.728e-05,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,2.191e-05,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,2.779e-05,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,3.523e-05,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,4.468e-05,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,5.665e-05,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,7.183e-05,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,9.109e-05,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.0001155,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00014646,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00018571,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00023549,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00029861,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00037865,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00048014,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00060883,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00077201,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00097893,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.001,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00124131,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00157402,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.0019959,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00253087,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00320921,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00406937,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00516009,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.00654314,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.0082969,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.01052071,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.01334057,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.01691624,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.02145029,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.02719961,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.03,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.0344899,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.04373422,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.05545628,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.07032019,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.08916808,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.11306776,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.14337326,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.18180152,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.2305297,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.29231846,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.37066844,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.47001852,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.59599735,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.75574224,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,0.95830346,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,1.21515708,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,1.54085504,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,1.95384967,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,2.47753906,127,1.0
+SingleMuPt10,"one candidate unmatched, cross-TF",127,3.14159265,127,1.0
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.0,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,1e-06,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,1.27e-06,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,1.61e-06,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,2.04e-06,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,2.59e-06,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,3.28e-06,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,4.16e-06,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,5.27e-06,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,6.68e-06,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,8.48e-06,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,1.075e-05,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,1.363e-05,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,1.728e-05,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,2.191e-05,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,2.779e-05,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,3.523e-05,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,4.468e-05,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,5.665e-05,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,7.183e-05,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,9.109e-05,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.0001155,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00014646,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00018571,1,0.012345679012345678
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00023549,2,0.024691358024691357
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00029861,3,0.037037037037037035
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00037865,3,0.037037037037037035
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00048014,3,0.037037037037037035
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00060883,3,0.037037037037037035
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00077201,5,0.06172839506172839
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00097893,5,0.06172839506172839
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.001,5,0.06172839506172839
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00124131,8,0.09876543209876543
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00157402,9,0.1111111111111111
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.0019959,11,0.13580246913580246
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00253087,14,0.1728395061728395
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00320921,20,0.24691358024691357
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00406937,23,0.2839506172839506
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00516009,27,0.3333333333333333
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.00654314,32,0.3950617283950617
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.0082969,35,0.43209876543209874
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.01052071,42,0.5185185185185185
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.01334057,52,0.6419753086419753
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.01691624,56,0.691358024691358
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.02145029,63,0.7777777777777778
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.02719961,69,0.8518518518518519
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.03,70,0.8641975308641975
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.0344899,71,0.8765432098765432
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.04373422,71,0.8765432098765432
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.05545628,71,0.8765432098765432
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.07032019,74,0.9135802469135802
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.08916808,74,0.9135802469135802
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.11306776,75,0.9259259259259259
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.14337326,76,0.9382716049382716
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.18180152,77,0.9506172839506173
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.2305297,78,0.9629629629629629
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.29231846,78,0.9629629629629629
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.37066844,80,0.9876543209876543
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.47001852,81,1.0
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.59599735,81,1.0
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.75574224,81,1.0
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,0.95830346,81,1.0
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,1.21515708,81,1.0
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,1.54085504,81,1.0
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,1.95384967,81,1.0
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,2.47753906,81,1.0
+SingleMuPt10,"distinct stubs, one chamber, barrel (tps)",81,3.14159265,81,1.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.0,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,1e-06,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,1.27e-06,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,1.61e-06,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,2.04e-06,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,2.59e-06,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,3.28e-06,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,4.16e-06,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,5.27e-06,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,6.68e-06,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,8.48e-06,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,1.075e-05,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,1.363e-05,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,1.728e-05,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,2.191e-05,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,2.779e-05,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,3.523e-05,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,4.468e-05,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,5.665e-05,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,7.183e-05,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,9.109e-05,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.0001155,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00014646,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00018571,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00023549,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00029861,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00037865,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00048014,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00060883,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00077201,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00097893,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.001,0,0.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00124131,3,0.005025125628140704
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00157402,10,0.01675041876046901
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.0019959,11,0.018425460636515914
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00253087,28,0.04690117252931323
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00320921,38,0.06365159128978225
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00406937,44,0.07370184254606366
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00516009,60,0.10050251256281408
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.00654314,72,0.12060301507537688
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.0082969,85,0.1423785594639866
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.01052071,106,0.17755443886097153
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.01334057,128,0.21440536013400335
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.01691624,169,0.2830820770519263
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.02145029,213,0.35678391959798994
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.02719961,267,0.4472361809045226
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.03,282,0.4723618090452261
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.0344899,309,0.5175879396984925
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.04373422,358,0.5996649916247906
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.05545628,398,0.6666666666666666
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.07032019,432,0.7236180904522613
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.08916808,465,0.7788944723618091
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.11306776,506,0.847571189279732
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.14337326,549,0.9195979899497487
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.18180152,575,0.9631490787269682
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.2305297,579,0.9698492462311558
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.29231846,584,0.9782244556113903
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.37066844,587,0.983249581239531
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.47001852,587,0.983249581239531
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.59599735,587,0.983249581239531
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.75574224,587,0.983249581239531
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,0.95830346,590,0.9882747068676717
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,1.21515708,592,0.9916247906197655
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,1.54085504,592,0.9916247906197655
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,1.95384967,594,0.9949748743718593
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,2.47753906,597,1.0
+SingleMuPt10,"distinct stubs, one chamber, endcap (tps)",597,3.14159265,597,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.0,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,1e-06,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,1.27e-06,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,1.61e-06,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,2.04e-06,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,2.59e-06,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,3.28e-06,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,4.16e-06,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,5.27e-06,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,6.68e-06,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,8.48e-06,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,1.075e-05,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,1.363e-05,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,1.728e-05,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,2.191e-05,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,2.779e-05,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,3.523e-05,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,4.468e-05,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,5.665e-05,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,7.183e-05,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,9.109e-05,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.0001155,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00014646,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00018571,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00023549,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00029861,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00037865,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00048014,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00060883,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00077201,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00097893,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.001,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00124131,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00157402,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.0019959,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00253087,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00320921,273,0.975
+ZMM,"same truth muon, cross-TF candidates",280,0.00406937,274,0.9785714285714285
+ZMM,"same truth muon, cross-TF candidates",280,0.00516009,274,0.9785714285714285
+ZMM,"same truth muon, cross-TF candidates",280,0.00654314,274,0.9785714285714285
+ZMM,"same truth muon, cross-TF candidates",280,0.0082969,274,0.9785714285714285
+ZMM,"same truth muon, cross-TF candidates",280,0.01052071,274,0.9785714285714285
+ZMM,"same truth muon, cross-TF candidates",280,0.01334057,276,0.9857142857142858
+ZMM,"same truth muon, cross-TF candidates",280,0.01691624,276,0.9857142857142858
+ZMM,"same truth muon, cross-TF candidates",280,0.02145029,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.02719961,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.03,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.0344899,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.04373422,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.05545628,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.07032019,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.08916808,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.11306776,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.14337326,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.18180152,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.2305297,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.29231846,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.37066844,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.47001852,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.59599735,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.75574224,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,0.95830346,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,1.21515708,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,1.54085504,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,1.95384967,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,2.47753906,280,1.0
+ZMM,"same truth muon, cross-TF candidates",280,3.14159265,280,1.0
+ZMM,"one candidate unmatched, cross-TF",84,0.0,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,1e-06,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,1.27e-06,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,1.61e-06,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,2.04e-06,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,2.59e-06,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,3.28e-06,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,4.16e-06,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,5.27e-06,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,6.68e-06,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,8.48e-06,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,1.075e-05,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,1.363e-05,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,1.728e-05,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,2.191e-05,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,2.779e-05,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,3.523e-05,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,4.468e-05,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,5.665e-05,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,7.183e-05,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,9.109e-05,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.0001155,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00014646,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00018571,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00023549,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00029861,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00037865,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00048014,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00060883,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00077201,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00097893,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.001,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00124131,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00157402,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.0019959,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00253087,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00320921,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00406937,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00516009,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.00654314,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.0082969,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.01052071,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.01334057,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.01691624,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.02145029,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.02719961,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.03,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.0344899,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.04373422,81,0.9642857142857143
+ZMM,"one candidate unmatched, cross-TF",84,0.05545628,83,0.9880952380952381
+ZMM,"one candidate unmatched, cross-TF",84,0.07032019,83,0.9880952380952381
+ZMM,"one candidate unmatched, cross-TF",84,0.08916808,83,0.9880952380952381
+ZMM,"one candidate unmatched, cross-TF",84,0.11306776,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,0.14337326,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,0.18180152,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,0.2305297,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,0.29231846,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,0.37066844,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,0.47001852,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,0.59599735,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,0.75574224,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,0.95830346,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,1.21515708,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,1.54085504,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,1.95384967,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,2.47753906,84,1.0
+ZMM,"one candidate unmatched, cross-TF",84,3.14159265,84,1.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.0,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,1e-06,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,1.27e-06,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,1.61e-06,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,2.04e-06,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,2.59e-06,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,3.28e-06,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,4.16e-06,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,5.27e-06,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,6.68e-06,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,8.48e-06,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,1.075e-05,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,1.363e-05,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,1.728e-05,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,2.191e-05,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,2.779e-05,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,3.523e-05,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,4.468e-05,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,5.665e-05,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,7.183e-05,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,9.109e-05,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.0001155,0,0.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00014646,1,0.01639344262295082
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00018571,1,0.01639344262295082
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00023549,1,0.01639344262295082
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00029861,2,0.03278688524590164
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00037865,5,0.08196721311475409
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00048014,6,0.09836065573770492
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00060883,6,0.09836065573770492
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00077201,6,0.09836065573770492
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00097893,6,0.09836065573770492
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.001,6,0.09836065573770492
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00124131,6,0.09836065573770492
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00157402,7,0.11475409836065574
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.0019959,10,0.16393442622950818
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00253087,13,0.21311475409836064
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00320921,14,0.22950819672131148
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00406937,16,0.26229508196721313
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00516009,16,0.26229508196721313
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.00654314,24,0.39344262295081966
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.0082969,30,0.4918032786885246
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.01052071,35,0.5737704918032787
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.01334057,40,0.6557377049180327
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.01691624,48,0.7868852459016393
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.02145029,49,0.8032786885245902
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.02719961,52,0.8524590163934426
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.03,55,0.9016393442622951
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.0344899,56,0.9180327868852459
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.04373422,57,0.9344262295081968
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.05545628,59,0.9672131147540983
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.07032019,59,0.9672131147540983
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.08916808,59,0.9672131147540983
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.11306776,59,0.9672131147540983
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.14337326,59,0.9672131147540983
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.18180152,59,0.9672131147540983
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.2305297,59,0.9672131147540983
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.29231846,60,0.9836065573770492
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.37066844,61,1.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.47001852,61,1.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.59599735,61,1.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.75574224,61,1.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,0.95830346,61,1.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,1.21515708,61,1.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,1.54085504,61,1.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,1.95384967,61,1.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,2.47753906,61,1.0
+ZMM,"distinct stubs, one chamber, barrel (tps)",61,3.14159265,61,1.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.0,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,1e-06,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,1.27e-06,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,1.61e-06,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,2.04e-06,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,2.59e-06,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,3.28e-06,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,4.16e-06,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,5.27e-06,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,6.68e-06,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,8.48e-06,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,1.075e-05,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,1.363e-05,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,1.728e-05,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,2.191e-05,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,2.779e-05,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,3.523e-05,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,4.468e-05,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,5.665e-05,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,7.183e-05,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,9.109e-05,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.0001155,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00014646,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00018571,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00023549,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00029861,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00037865,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00048014,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00060883,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00077201,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00097893,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.001,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00124131,0,0.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00157402,15,0.043731778425655975
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.0019959,15,0.043731778425655975
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00253087,25,0.0728862973760933
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00320921,29,0.08454810495626822
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00406937,32,0.09329446064139942
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00516009,37,0.10787172011661808
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.00654314,39,0.11370262390670553
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.0082969,46,0.13411078717201166
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.01052071,56,0.16326530612244897
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.01334057,75,0.21865889212827988
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.01691624,106,0.30903790087463556
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.02145029,127,0.37026239067055394
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.02719961,150,0.43731778425655976
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.03,159,0.46355685131195334
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.0344899,181,0.5276967930029155
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.04373422,209,0.60932944606414
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.05545628,231,0.673469387755102
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.07032019,251,0.7317784256559767
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.08916808,279,0.8134110787172012
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.11306776,304,0.8862973760932945
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.14337326,323,0.9416909620991254
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.18180152,330,0.9620991253644315
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.2305297,334,0.9737609329446064
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.29231846,339,0.9883381924198251
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.37066844,340,0.9912536443148688
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.47001852,340,0.9912536443148688
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.59599735,340,0.9912536443148688
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.75574224,340,0.9912536443148688
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,0.95830346,341,0.9941690962099126
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,1.21515708,341,0.9941690962099126
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,1.54085504,341,0.9941690962099126
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,1.95384967,341,0.9941690962099126
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,2.47753906,343,1.0
+ZMM,"distinct stubs, one chamber, endcap (tps)",343,3.14159265,343,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.0,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,1e-06,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,1.27e-06,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,1.61e-06,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,2.04e-06,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,2.59e-06,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,3.28e-06,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,4.16e-06,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,5.27e-06,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,6.68e-06,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,8.48e-06,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,1.075e-05,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,1.363e-05,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,1.728e-05,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,2.191e-05,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,2.779e-05,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,3.523e-05,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,4.468e-05,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,5.665e-05,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,7.183e-05,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,9.109e-05,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.0001155,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00014646,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00018571,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00023549,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00029861,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00037865,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00048014,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00060883,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00077201,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00097893,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.001,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00124131,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00157402,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.0019959,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00253087,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00320921,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00406937,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00516009,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.00654314,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.0082969,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.01052071,55,0.9821428571428571
+TTbar,"same truth muon, cross-TF candidates",56,0.01334057,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.01691624,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.02145029,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.02719961,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.03,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.0344899,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.04373422,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.05545628,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.07032019,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.08916808,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.11306776,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.14337326,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.18180152,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.2305297,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.29231846,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.37066844,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.47001852,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.59599735,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.75574224,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,0.95830346,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,1.21515708,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,1.54085504,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,1.95384967,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,2.47753906,56,1.0
+TTbar,"same truth muon, cross-TF candidates",56,3.14159265,56,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.0,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,1e-06,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,1.27e-06,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,1.61e-06,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,2.04e-06,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,2.59e-06,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,3.28e-06,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,4.16e-06,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,5.27e-06,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,6.68e-06,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,8.48e-06,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,1.075e-05,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,1.363e-05,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,1.728e-05,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,2.191e-05,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,2.779e-05,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,3.523e-05,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,4.468e-05,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,5.665e-05,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,7.183e-05,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,9.109e-05,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.0001155,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00014646,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00018571,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00023549,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00029861,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00037865,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00048014,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00060883,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00077201,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00097893,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.001,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00124131,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00157402,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.0019959,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00253087,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00320921,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00406937,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00516009,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.00654314,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.0082969,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.01052071,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.01334057,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.01691624,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.02145029,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.02719961,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.03,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.0344899,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.04373422,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.05545628,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.07032019,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.08916808,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.11306776,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.14337326,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.18180152,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.2305297,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.29231846,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.37066844,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.47001852,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.59599735,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.75574224,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,0.95830346,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,1.21515708,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,1.54085504,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,1.95384967,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,2.47753906,44,1.0
+TTbar,"one candidate unmatched, cross-TF",44,3.14159265,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.0,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,1e-06,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,1.27e-06,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,1.61e-06,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,2.04e-06,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,2.59e-06,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,3.28e-06,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,4.16e-06,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,5.27e-06,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,6.68e-06,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,8.48e-06,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,1.075e-05,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,1.363e-05,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,1.728e-05,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,2.191e-05,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,2.779e-05,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,3.523e-05,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,4.468e-05,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,5.665e-05,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,7.183e-05,0,0.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,9.109e-05,2,0.045454545454545456
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.0001155,2,0.045454545454545456
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00014646,2,0.045454545454545456
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00018571,2,0.045454545454545456
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00023549,2,0.045454545454545456
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00029861,3,0.06818181818181818
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00037865,3,0.06818181818181818
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00048014,5,0.11363636363636363
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00060883,5,0.11363636363636363
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00077201,6,0.13636363636363635
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00097893,6,0.13636363636363635
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.001,6,0.13636363636363635
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00124131,7,0.1590909090909091
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00157402,8,0.18181818181818182
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.0019959,11,0.25
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00253087,15,0.3409090909090909
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00320921,16,0.36363636363636365
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00406937,18,0.4090909090909091
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00516009,21,0.4772727272727273
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.00654314,21,0.4772727272727273
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.0082969,22,0.5
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.01052071,24,0.5454545454545454
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.01334057,26,0.5909090909090909
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.01691624,28,0.6363636363636364
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.02145029,30,0.6818181818181818
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.02719961,33,0.75
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.03,33,0.75
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.0344899,33,0.75
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.04373422,35,0.7954545454545454
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.05545628,36,0.8181818181818182
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.07032019,37,0.8409090909090909
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.08916808,38,0.8636363636363636
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.11306776,39,0.8863636363636364
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.14337326,43,0.9772727272727273
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.18180152,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.2305297,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.29231846,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.37066844,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.47001852,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.59599735,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.75574224,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,0.95830346,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,1.21515708,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,1.54085504,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,1.95384967,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,2.47753906,44,1.0
+TTbar,"distinct stubs, one chamber, barrel (tps)",44,3.14159265,44,1.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.0,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,1e-06,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,1.27e-06,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,1.61e-06,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,2.04e-06,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,2.59e-06,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,3.28e-06,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,4.16e-06,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,5.27e-06,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,6.68e-06,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,8.48e-06,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,1.075e-05,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,1.363e-05,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,1.728e-05,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,2.191e-05,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,2.779e-05,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,3.523e-05,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,4.468e-05,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,5.665e-05,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,7.183e-05,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,9.109e-05,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.0001155,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00014646,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00018571,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00023549,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00029861,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00037865,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00048014,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00060883,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00077201,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00097893,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.001,0,0.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00124131,1,0.004672897196261682
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00157402,5,0.02336448598130841
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.0019959,9,0.04205607476635514
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00253087,11,0.0514018691588785
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00320921,13,0.06074766355140187
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00406937,13,0.06074766355140187
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00516009,18,0.08411214953271028
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.00654314,21,0.09813084112149532
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.0082969,28,0.1308411214953271
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.01052071,41,0.19158878504672897
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.01334057,50,0.2336448598130841
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.01691624,60,0.2803738317757009
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.02145029,70,0.32710280373831774
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.02719961,85,0.397196261682243
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.03,95,0.4439252336448598
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.0344899,108,0.5046728971962616
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.04373422,125,0.5841121495327103
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.05545628,138,0.6448598130841121
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.07032019,150,0.7009345794392523
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.08916808,168,0.7850467289719626
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.11306776,179,0.8364485981308412
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.14337326,194,0.9065420560747663
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.18180152,204,0.9532710280373832
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.2305297,210,0.9813084112149533
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.29231846,212,0.9906542056074766
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.37066844,212,0.9906542056074766
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.47001852,212,0.9906542056074766
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.59599735,212,0.9906542056074766
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.75574224,212,0.9906542056074766
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,0.95830346,212,0.9906542056074766
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,1.21515708,212,0.9906542056074766
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,1.54085504,212,0.9906542056074766
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,1.95384967,213,0.9953271028037384
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,2.47753906,214,1.0
+TTbar,"distinct stubs, one chamber, endcap (tps)",214,3.14159265,214,1.0
