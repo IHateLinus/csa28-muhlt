@@ -1,0 +1,156 @@
+SingleMuPt100_500ev bypass l1sb (probe-v9): 500 events; SA list l1sb
+Step 1, KMTF rerun: 425 of 425 l1sb prompt barrel SA muons have an identical rerun SA muon (hwPt, hwEta, hwPhi)
+Truth muons pT > 2.0: 1000; with a diagnostic SA association: 805
+Step 2, median |dphi(SA, truth)| [rad] by SA track finder and truth pT, (N), per reference:
+  bmtf pT (2,5]: vtx - (0), dt1 - (0), dt2 - (0), csc1 - (0), csc2 - (0)
+  bmtf pT (5,10]: vtx - (0), dt1 - (0), dt2 - (0), csc1 - (0), csc2 - (0)
+  bmtf pT (10,20]: vtx - (0), dt1 - (0), dt2 - (0), csc1 - (0), csc2 - (0)
+  bmtf pT (20,50]: vtx - (0), dt1 - (0), dt2 - (0), csc1 - (0), csc2 - (0)
+  bmtf pT (50,1e+09]: vtx 0.023 (314), dt1 0.001 (268), dt2 0.002 (285), csc1 - (0), csc2 - (0)
+  omtf pT (2,5]: vtx - (0), dt1 - (0), dt2 - (0), csc1 - (0), csc2 - (0)
+  omtf pT (5,10]: vtx - (0), dt1 - (0), dt2 - (0), csc1 - (0), csc2 - (0)
+  omtf pT (10,20]: vtx - (0), dt1 - (0), dt2 - (0), csc1 - (0), csc2 - (0)
+  omtf pT (20,50]: vtx - (0), dt1 - (0), dt2 - (0), csc1 - (0), csc2 - (0)
+  omtf pT (50,1e+09]: vtx 0.024 (150), dt1 0.002 (138), dt2 0.001 (98), csc1 0.001 (69), csc2 0.001 (65)
+  emtf pT (2,5]: vtx - (0), dt1 - (0), dt2 - (0), csc1 - (0), csc2 - (0)
+  emtf pT (5,10]: vtx - (0), dt1 - (0), dt2 - (0), csc1 - (0), csc2 - (0)
+  emtf pT (10,20]: vtx - (0), dt1 - (0), dt2 - (0), csc1 - (0), csc2 - (0)
+  emtf pT (20,50]: vtx - (0), dt1 - (0), dt2 - (0), csc1 - (0), csc2 - (0)
+  emtf pT (50,1e+09]: vtx 0.013 (341), dt1 0.005 (3), dt2 - (0), csc1 0.005 (335), csc2 0.005 (329)
+Step 3, dR(SA, truth-matched track): N with SA and track, N with a value, median, 68% and 95% quantiles, by truth pT
+  bmtf at MB1, pT (2,1e+09]: N 314, with value 314, median 0.020, 68% 0.027, 95% 0.128
+  bmtf at MB1, pT (2,5]: N 0, with value 0, median nan, 68% nan, 95% nan
+  bmtf at MB1, pT (5,10]: N 0, with value 0, median nan, 68% nan, 95% nan
+  bmtf at MB1, pT (10,20]: N 0, with value 0, median nan, 68% nan, 95% nan
+  bmtf at MB1, pT (20,50]: N 0, with value 0, median nan, 68% nan, 95% nan
+  bmtf at MB1, pT (50,1e+09]: N 314, with value 314, median 0.020, 68% 0.027, 95% 0.128
+  bmtf at origin (KMTF phi at vertex), pT (2,1e+09]: N 314, with value 314, median 0.035, 68% 0.042, 95% 0.134
+  bmtf at origin (KMTF phi at vertex), pT (2,5]: N 0, with value 0, median nan, 68% nan, 95% nan
+  bmtf at origin (KMTF phi at vertex), pT (5,10]: N 0, with value 0, median nan, 68% nan, 95% nan
+  bmtf at origin (KMTF phi at vertex), pT (10,20]: N 0, with value 0, median nan, 68% nan, 95% nan
+  bmtf at origin (KMTF phi at vertex), pT (20,50]: N 0, with value 0, median nan, 68% nan, 95% nan
+  bmtf at origin (KMTF phi at vertex), pT (50,1e+09]: N 314, with value 314, median 0.035, 68% 0.042, 95% 0.134
+  bmtf at origin (SA phi as stored), pT (2,1e+09]: N 314, with value 314, median 0.031, 68% 0.035, 95% 0.131
+  bmtf at origin (SA phi as stored), pT (2,5]: N 0, with value 0, median nan, 68% nan, 95% nan
+  bmtf at origin (SA phi as stored), pT (5,10]: N 0, with value 0, median nan, 68% nan, 95% nan
+  bmtf at origin (SA phi as stored), pT (10,20]: N 0, with value 0, median nan, 68% nan, 95% nan
+  bmtf at origin (SA phi as stored), pT (20,50]: N 0, with value 0, median nan, 68% nan, 95% nan
+  bmtf at origin (SA phi as stored), pT (50,1e+09]: N 314, with value 314, median 0.031, 68% 0.035, 95% 0.131
+  omtf at MB1, pT (2,1e+09]: N 150, with value 150, median 0.021, 68% 0.038, 95% 0.070
+  omtf at MB1, pT (2,5]: N 0, with value 0, median nan, 68% nan, 95% nan
+  omtf at MB1, pT (5,10]: N 0, with value 0, median nan, 68% nan, 95% nan
+  omtf at MB1, pT (10,20]: N 0, with value 0, median nan, 68% nan, 95% nan
+  omtf at MB1, pT (20,50]: N 0, with value 0, median nan, 68% nan, 95% nan
+  omtf at MB1, pT (50,1e+09]: N 150, with value 150, median 0.021, 68% 0.038, 95% 0.070
+  omtf at ME1, pT (2,1e+09]: N 150, with value 150, median 0.021, 68% 0.038, 95% 0.070
+  omtf at ME1, pT (2,5]: N 0, with value 0, median nan, 68% nan, 95% nan
+  omtf at ME1, pT (5,10]: N 0, with value 0, median nan, 68% nan, 95% nan
+  omtf at ME1, pT (10,20]: N 0, with value 0, median nan, 68% nan, 95% nan
+  omtf at ME1, pT (20,50]: N 0, with value 0, median nan, 68% nan, 95% nan
+  omtf at ME1, pT (50,1e+09]: N 150, with value 150, median 0.021, 68% 0.038, 95% 0.070
+  omtf at ME2, pT (2,1e+09]: N 150, with value 150, median 0.021, 68% 0.038, 95% 0.070
+  omtf at ME2, pT (2,5]: N 0, with value 0, median nan, 68% nan, 95% nan
+  omtf at ME2, pT (5,10]: N 0, with value 0, median nan, 68% nan, 95% nan
+  omtf at ME2, pT (10,20]: N 0, with value 0, median nan, 68% nan, 95% nan
+  omtf at ME2, pT (20,50]: N 0, with value 0, median nan, 68% nan, 95% nan
+  omtf at ME2, pT (50,1e+09]: N 150, with value 150, median 0.021, 68% 0.038, 95% 0.070
+  emtf at ME2, pT (2,1e+09]: N 340, with value 340, median 0.013, 68% 0.017, 95% 0.037
+  emtf at ME2, pT (2,5]: N 0, with value 0, median nan, 68% nan, 95% nan
+  emtf at ME2, pT (5,10]: N 0, with value 0, median nan, 68% nan, 95% nan
+  emtf at ME2, pT (10,20]: N 0, with value 0, median nan, 68% nan, 95% nan
+  emtf at ME2, pT (20,50]: N 0, with value 0, median nan, 68% nan, 95% nan
+  emtf at ME2, pT (50,1e+09]: N 340, with value 340, median 0.013, 68% 0.017, 95% 0.037
+  emtf at ME1/2, pT (2,1e+09]: N 340, with value 340, median 0.013, 68% 0.016, 95% 0.037
+  emtf at ME1/2, pT (2,5]: N 0, with value 0, median nan, 68% nan, 95% nan
+  emtf at ME1/2, pT (5,10]: N 0, with value 0, median nan, 68% nan, 95% nan
+  emtf at ME1/2, pT (10,20]: N 0, with value 0, median nan, 68% nan, 95% nan
+  emtf at ME1/2, pT (20,50]: N 0, with value 0, median nan, 68% nan, 95% nan
+  emtf at ME1/2, pT (50,1e+09]: N 340, with value 340, median 0.013, 68% 0.016, 95% 0.037
+Step 2b, dR(SA, truth at station): N, median, 68%, 95%, max, by truth pT
+  bmtf vs truth DT st1, pT (2,1e+09]: N 268, median 0.021, 68% 0.028, 95% 0.129, max 0.247
+  bmtf vs truth DT st1, pT (2,5]: N 0, median nan, 68% nan, 95% nan, max nan
+  bmtf vs truth DT st1, pT (5,10]: N 0, median nan, 68% nan, 95% nan, max nan
+  bmtf vs truth DT st1, pT (10,20]: N 0, median nan, 68% nan, 95% nan, max nan
+  bmtf vs truth DT st1, pT (20,50]: N 0, median nan, 68% nan, 95% nan, max nan
+  bmtf vs truth DT st1, pT (50,1e+09]: N 268, median 0.021, 68% 0.028, 95% 0.129, max 0.247
+  omtf vs truth dt1, pT (2,1e+09]: N 138, median 0.027, 68% 0.040, 95% 0.071, max 0.166
+  omtf vs truth dt1, pT (2,5]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth dt1, pT (5,10]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth dt1, pT (10,20]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth dt1, pT (20,50]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth dt1, pT (50,1e+09]: N 138, median 0.027, 68% 0.040, 95% 0.071, max 0.166
+  omtf vs truth dt2, pT (2,1e+09]: N 98, median 0.022, 68% 0.039, 95% 0.076, max 0.117
+  omtf vs truth dt2, pT (2,5]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth dt2, pT (5,10]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth dt2, pT (10,20]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth dt2, pT (20,50]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth dt2, pT (50,1e+09]: N 98, median 0.022, 68% 0.039, 95% 0.076, max 0.117
+  omtf vs truth csc1, pT (2,1e+09]: N 69, median 0.014, 68% 0.027, 95% 0.053, max 0.070
+  omtf vs truth csc1, pT (2,5]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth csc1, pT (5,10]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth csc1, pT (10,20]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth csc1, pT (20,50]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth csc1, pT (50,1e+09]: N 69, median 0.014, 68% 0.027, 95% 0.053, max 0.070
+  omtf vs truth csc2, pT (2,1e+09]: N 65, median 0.018, 68% 0.032, 95% 0.056, max 0.166
+  omtf vs truth csc2, pT (2,5]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth csc2, pT (5,10]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth csc2, pT (10,20]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth csc2, pT (20,50]: N 0, median nan, 68% nan, 95% nan, max nan
+  omtf vs truth csc2, pT (50,1e+09]: N 65, median 0.018, 68% 0.032, 95% 0.056, max 0.166
+  emtf vs truth CSC st2, pT (2,1e+09]: N 329, median 0.013, 68% 0.016, 95% 0.033, max 0.071
+  emtf vs truth CSC st2, pT (2,5]: N 0, median nan, 68% nan, 95% nan, max nan
+  emtf vs truth CSC st2, pT (5,10]: N 0, median nan, 68% nan, 95% nan, max nan
+  emtf vs truth CSC st2, pT (10,20]: N 0, median nan, 68% nan, 95% nan, max nan
+  emtf vs truth CSC st2, pT (20,50]: N 0, median nan, 68% nan, 95% nan, max nan
+  emtf vs truth CSC st2, pT (50,1e+09]: N 329, median 0.013, 68% 0.016, 95% 0.033, max 0.071
+Step 5, windows (|deta| < 0.5 barrel, 0.1 elsewhere; |dphi| < 0.08), prompt truth muons with a truth-matched SA and a truth-matched track, by SA track finder and truth pT: true track inside k/N; tracks (pT > 2.0) inside: mean, max, N with more than 1; true track nearest k/(true inside)
+  bmtf pT (2,1e+09]: true inside 283/284; tracks inside mean 1.23, max 4, more than 1: 53; true nearest 282/283
+  bmtf pT (50,1e+09]: true inside 283/284; tracks inside mean 1.23, max 4, more than 1: 53; true nearest 282/283
+  omtf pT (2,1e+09]: true inside 149/149; tracks inside mean 1.03, max 2, more than 1: 5; true nearest 149/149
+  omtf pT (50,1e+09]: true inside 149/149; tracks inside mean 1.03, max 2, more than 1: 5; true nearest 149/149
+  emtf pT (2,1e+09]: true inside 328/328; tracks inside mean 1.16, max 3, more than 1: 47; true nearest 327/328
+  emtf pT (50,1e+09]: true inside 328/328; tracks inside mean 1.16, max 3, more than 1: 47; true nearest 327/328
+Step 5b, true track inside the windows for SA muons associated by phi only (prompt truth muons), k/N:
+  bmtf: (2,1e+09] 309/310, (50,1e+09] 309/310
+  omtf: (2,1e+09] 152/155, (50,1e+09] 152/155
+  emtf: (2,1e+09] 328/328, (50,1e+09] 328/328
+Step 4, truth rule dR(SA, truth at SA station) < 0.1: truth muons with a matched SA, by |eta| region (truth eta) and truth pT, k/N; muons with more than one SA passing
+  |eta|<0.83, all: (2,1e+09] 303/346, (2,5] 0/0, (5,10] 0/0, (10,20] 0/0, (20,50] 0/0, (50,1e+09] 303/346; more than one SA: 38
+  |eta|<0.83, prompt (production r < 1 cm): (2,1e+09] 303/346, (2,5] 0/0, (5,10] 0/0, (10,20] 0/0, (20,50] 0/0, (50,1e+09] 303/346; more than one SA: 38
+  0.83-1.24, all: (2,1e+09] 143/144, (2,5] 0/0, (5,10] 0/0, (10,20] 0/0, (20,50] 0/0, (50,1e+09] 143/144; more than one SA: 24
+  0.83-1.24, prompt (production r < 1 cm): (2,1e+09] 143/144, (2,5] 0/0, (5,10] 0/0, (10,20] 0/0, (20,50] 0/0, (50,1e+09] 143/144; more than one SA: 24
+  1.24-2.4, all: (2,1e+09] 314/340, (2,5] 0/0, (5,10] 0/0, (10,20] 0/0, (20,50] 0/0, (50,1e+09] 314/340; more than one SA: 36
+  1.24-2.4, prompt (production r < 1 cm): (2,1e+09] 314/340, (2,5] 0/0, (5,10] 0/0, (10,20] 0/0, (20,50] 0/0, (50,1e+09] 314/340; more than one SA: 36
+  >2.4, all: (2,1e+09] 2/170, (2,5] 0/0, (5,10] 0/0, (10,20] 0/0, (20,50] 0/0, (50,1e+09] 2/170; more than one SA: 0
+  >2.4, prompt (production r < 1 cm): (2,1e+09] 2/170, (2,5] 0/0, (5,10] 0/0, (10,20] 0/0, (20,50] 0/0, (50,1e+09] 2/170; more than one SA: 0
+Step 4, truth-matched SA vs truth-matched track: |deta| and |dphi| quantiles 68%, 95%, 99%, max (N with value), by truth pT
+  bmtf at MB1, pT (2,1e+09]: N 284, with value 284; |deta| 0.024 0.057 0.086 0.098; |dphi| 0.002 0.004 0.006 0.116
+  bmtf at MB1, pT (2,5]: N 0, with value 0
+  bmtf at MB1, pT (5,10]: N 0, with value 0
+  bmtf at MB1, pT (10,20]: N 0, with value 0
+  bmtf at MB1, pT (20,50]: N 0, with value 0
+  bmtf at MB1, pT (50,1e+09]: N 284, with value 284; |deta| 0.024 0.057 0.086 0.098; |dphi| 0.002 0.004 0.006 0.116
+  omtf at MB1, pT (2,1e+09]: N 149, with value 149; |deta| 0.037 0.067 0.087 0.091; |dphi| 0.003 0.004 0.006 0.008
+  omtf at MB1, pT (2,5]: N 0, with value 0
+  omtf at MB1, pT (5,10]: N 0, with value 0
+  omtf at MB1, pT (10,20]: N 0, with value 0
+  omtf at MB1, pT (20,50]: N 0, with value 0
+  omtf at MB1, pT (50,1e+09]: N 149, with value 149; |deta| 0.037 0.067 0.087 0.091; |dphi| 0.003 0.004 0.006 0.008
+  omtf at ME1/2, pT (2,1e+09]: N 149, with value 149; |deta| 0.037 0.067 0.087 0.091; |dphi| 0.002 0.004 0.005 0.009
+  omtf at ME1/2, pT (2,5]: N 0, with value 0
+  omtf at ME1/2, pT (5,10]: N 0, with value 0
+  omtf at ME1/2, pT (10,20]: N 0, with value 0
+  omtf at ME1/2, pT (20,50]: N 0, with value 0
+  omtf at ME1/2, pT (50,1e+09]: N 149, with value 149; |deta| 0.037 0.067 0.087 0.091; |dphi| 0.002 0.004 0.005 0.009
+  omtf at ME2, pT (2,1e+09]: N 149, with value 149; |deta| 0.037 0.067 0.087 0.091; |dphi| 0.002 0.004 0.006 0.010
+  omtf at ME2, pT (2,5]: N 0, with value 0
+  omtf at ME2, pT (5,10]: N 0, with value 0
+  omtf at ME2, pT (10,20]: N 0, with value 0
+  omtf at ME2, pT (20,50]: N 0, with value 0
+  omtf at ME2, pT (50,1e+09]: N 149, with value 149; |deta| 0.037 0.067 0.087 0.091; |dphi| 0.002 0.004 0.006 0.010
+  emtf at ME2, pT (2,1e+09]: N 328, with value 328; |deta| 0.015 0.033 0.053 0.070; |dphi| 0.006 0.009 0.011 0.011
+  emtf at ME2, pT (2,5]: N 0, with value 0
+  emtf at ME2, pT (5,10]: N 0, with value 0
+  emtf at ME2, pT (10,20]: N 0, with value 0
+  emtf at ME2, pT (20,50]: N 0, with value 0
+  emtf at ME2, pT (50,1e+09]: N 328, with value 328; |deta| 0.015 0.033 0.053 0.070; |dphi| 0.006 0.009 0.011 0.011

@@ -1,0 +1,10 @@
+SingleMuPt100 500 events, probe-v9. Prompt truth muons (r < 1 cm, pT > 2). A = stored l1sa, B = bypass l1sb (rels >= 120, barrel stub eta from z). Columns: N, SA, in/N5, trk mean, >1, nearest, 5b in/N
+region              list            N          SA       in/N5    trk mean          >1     nearest     5b in/N
+barrel |eta|<0.83   A             346         290     289/290        1.22          53     288/289     328/329
+barrel |eta|<0.83   B             346         303     302/303        1.21          53     301/302     331/334
+overlap 0.83-1.24   A             144          95       95/95        1.07           7       95/95       98/98
+overlap 0.83-1.24   B             144         143     143/143        1.05           7     142/143     143/144
+endcap 1.24-2.4     A             340         305     304/304        1.15          43     304/304     304/304
+endcap 1.24-2.4     B             340         314     313/313        1.16          45     313/313     313/313
+|eta|>2.4           A             170           1         1/1        1.00           0         1/1         1/1
+|eta|>2.4           B             170           2         2/2        1.00           0         2/2         2/2
