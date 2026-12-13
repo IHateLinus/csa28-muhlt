@@ -138,9 +138,26 @@ def main(fn, outdir, label):
 
     n_truth = int((sel & (R['n_l1tk_truth'] > 0)).sum())
     summary.append(f'truth-matched L1 tracker muon exists for {n_truth} of {nsel} truth muons with a matched track')
-    panel('plot1_l1tk_origin', 'Plot 1. L1 tracker muon (truth-matched via its L1 track) vs general track, at the origin',
-          [('L1 tk muon, truth-matched', R['dr_l1tk_truth']), ('L1 tk muon, nearest (any)', R['dr_l1tk'])],
-          [('L1 tracker muon', load['l1tk'])])
+    # Plot 1: truth-matched L1 tracker muon only, fine bins up to 0.1, overflow counted (A. Yagil, 12 Dec 2026)
+    P1_MAX, P1_BIN = 0.1, 0.002
+    v = R['dr_l1tk_truth'][sel]
+    v = v[~np.isnan(v)]
+    n_ovf = int((v >= P1_MAX).sum())
+    fig, ax = plt.subplots(figsize=(7.5, 4.8))
+    ax.hist(v[v < P1_MAX], bins=np.arange(0, P1_MAX + 1e-9, P1_BIN), histtype='step', lw=1.5,
+            label=f'truth-matched L1 tk muon: N={len(v)}\nin range: {len(v) - n_ovf}, overflow (dR >= {P1_MAX}): {n_ovf}\n'
+                  f'truth muons with no truth-matched L1 tk muon: {nsel - len(v)}')
+    ax.set_xlim(0, P1_MAX)
+    ax.set_xlabel('$\\Delta R$(L1 tracker muon, truth-matched general track), at the origin')
+    ax.set_ylabel(f'truth muons / {P1_BIN}')
+    ax.legend(fontsize=8)
+    ax.set_title('Plot 1. L1 tracker muon truth-matched via its L1 track, vs the muon\'s general track\n'
+                 f'{label}, truth muons pT>{TP_PT_MIN} GeV with a hit-matched track', fontsize=9)
+    fig.tight_layout()
+    fig.savefig(os.path.join(outdir, 'plot1_l1tk_origin.png'), dpi=110)
+    plt.close(fig)
+    summary.append(f'plot1 truth-matched: N={len(v)}, in [0,{P1_MAX}): {len(v) - n_ovf}, overflow: {n_ovf}, '
+                   f'median {np.median(v):.4f}, 90% quantile {np.quantile(v, 0.9):.4f}')
     panel('plot2_ots', 'Plot 2. L1 standalone (prompt) and L2 muon, NEAREST object (not truth-matched), vs general track, at outer tracker surface',
           [('L1 standalone prompt', R['dr_l1sa_ots']), ('L2 muon', R['dr_l2_ots'])],
           [('L1 standalone prompt', load['l1sa']), ('L2 muon', load['l2'])])
