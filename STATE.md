@@ -1,6 +1,46 @@
 # muhlt STATE
 
-Last updated: 13 Dec 2026 11:48 PT (session on cgpu-1)
+Last updated: 13 Dec 2026 14:05 PT (session on cgpu-1)
+
+## Handoff for the next session (13 Dec 2026 14:05 PT)
+Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
+
+### Where things stand
+- Path B outside-in: L1 SA muon -> HLT general track at the SA station surface (MB1 for barrel SA, ME2 for overlap/endcap), windows |dphi| < 0.08, |deta| < 0.5 barrel (his decision 13:20, "barrel 0.5 is ok"), 0.1 elsewhere, tracks pT > 2, prompt truth (r < 1 cm).
+- Five L1 emulator issues (report draft reports/l1-emulator-issues-2026-12-13-v3.md; v4 must add issue 5 and the clamp result). Nothing sent outside; reported together later.
+  1. EMTF++ relevance == 127 in Phase2L1TGMTFwdMuonTranslator.cc:131. CHECKED: 169/444 SingleMuPt10 endcap lost; >=120 finds 411/444; no cut 439 (study) / 440 (check), not reconciled.
+  2. Barrel stub eta: zPhys into offline_eta1 (L1TPhase2GMTBarrelStubProcessor.cc 177-183). CHECKED: 35/134 overlap lost; bz fix 130/133, both fixes 131/133.
+  3. KMTF aPhi wrap (KMTFCore.cc:570). CHECKED numbers in report v3.
+  4. Smaller KMTF overflows. In report v3.
+  5. DT theta slope wrap, ap_int<16> k at L1TPhase2GMTBarrelStubProcessor.cc:146. CHECKED: opposite-sign SA eta 63/66 at truth |eta| 0.9-1.0, 34/42 at 1.0-1.3. Clamp test CHECKED (clamp-test/check): clamp removes all wrong-sign barrel SA (truth |eta| 0.8-1.3) and loses 20 truth muons (0.852-1.063), gains none; 19/20 were wrong-sign in the release. Verbose KMTF (not checked): 8/8 lost muons rejected at KMTFCore.cc 1108-1111 "kSlope has saturated". A real fix needs headroom in KMTF too [P, not tested].
+- GMT bypass (rels>=120 + bz) CHECKED in sa-loss v2-bypass. Duplicate cleaning (interStubDPhiMax) CHECKED in sa-loss v3-dedup; any tolerance 0..pi gives the same output.
+- probe-v9 (bypass list l1sb_*) and probe-v10 (bypass + dedup 0.001), all 5 samples, ntuples /ceph/users/yagil/muhlt/probe-v9, probe-v10. Window studies studies/sa-match/2026-12-13-v6-bypass and v7-bypass-dedup. NOT CHECKED. Agent findings: bypass gives many more truth-matched SA (e.g. SingleMuPt10 overlap 99->130, endcap 268->392), true track inside stays complete, tracks inside unchanged; weak spot BsToMuMu barrel 120/129 with bypass (8 low-pT muons matched to OMTF SA with no ME2 position; OMTF surface choice is his); dedup drops KMTF-OMTF duplicate pairs 23->0 on SingleMuPt10 but loses a few barrel-edge muons (OMTF kept over KMTF, OMTF eta ~0.1 off): SingleMuPt100 1, ZMM 2, BsToMuMu 3 barrel + 2 overlap.
+
+### Decks and pages (artifacts, owner-only)
+- Overview deck v4 "muHLT overview 2026-12-13-v4 13:38 PT", 35 slides, numbers written in: https://claude.ai/artifact/HXLAbpjajiggJ1prGT4zhL (sources decks/muhlt-overview-2026-12-13-v4, generator in decks/.../generator). Slide 5 BsToMuMu wording is his decision 13:46.
+- Issues deck v5, 18 slides: https://claude.ai/artifact/NFkcNcrtQvasGL4u9dcz5F (decks/l1-emulator-issues-2026-12-13-v5).
+- All plots page "muhlt plots 2026-12-13 13:33 PT": https://claude.ai/artifact/KxobK1RcxCMjpmXg8t7RFr (pages/plots-2026-12-13).
+- Fresh reader report on both decks: decks/reader-2026-12-13-overview-v4-issues-v5.md. All its points OPEN.
+
+### Waiting for his word (asked 13:56 and 14:05)
+1. Reader points 1, 2, 3, 4, 7 with my proposals: (1) barrel loss 35/279 and 21/131 into the bottom-line weak spots; (2) "1,676 of 1,678" title states its condition; (3) "0.5 keeps all" is true by construction since the phi-only association stops at 0.5; with the association at 1.0 the 0.5 window keeps 337/354 SingleMuPt100 and 234/243 ZMM: rewrite with those; (4) one name per association; (7) slide 33: any tolerance works, keep 0.001.
+2. Reader point 10: the unchecked "34 of 46 TTbar barrel muons above 10 GeV have no L1 tracker muon" on overview slide 4: check it or move to notes.
+3. Issue 5 wording with the clamp result, then into decks, plots page, report v4.
+4. Mechanical reader fixes (number mismatches, notes, labels, unreadable plots, issue numbering) now or in the new session.
+5. Independent check of probe-v9/v10 window results (v6-bypass, v7-bypass-dedup).
+6. OMTF window surface: ME2 only, or MB1 when the track has no ME2 position.
+7. Dedup adoption given the barrel-edge losses.
+8. Held-out test of the windows (chosen and tested on the same events).
+
+### Running at 14:05
+- Barrel-loss dig agent (35/279 SingleMuPt10, 21/131 ZMM barrel muons not found by the release), started 13:47, up to about 2 hours, writes to studies/sa-loss/2026-12-13-barrel-loss-v2/ with README. If this session ends, its folder holds what it found; a new session reads it and checks the README is complete.
+
+### Lessons today (for the skills; proposals not yet made to him)
+- Slide numbers must be written into each slide; the CSS counter does not render in the Slides viewer. Check decks in the real viewer before pointing him to a slide; refer as link + visible number + title.
+- Artifact titles carry date and time.
+- Agents must not delete files from inside scripts either (Python file-removal calls count as deletes); state this in every brief.
+- A per-bin table must say whether it counts SA muons or truth muons.
+
 
 ## What muhlt is about
 An alternative path for muon reconstruction at HLT, in A. Yagil's words (12 Dec 2026, about 13:29 PT):
