@@ -15,6 +15,14 @@ Step 4 (v2, decided by A. Yagil 13 Dec 09:38 PT). Truth rule: an SA muon is trut
         (OMTF reference measured to follow DT st2 when present, else CSC st1; choice, stated on the page).
         Nearest such SA per truth muon. Then deta and dphi separately against the truth-matched general track at the
         muon surface: bmtf MB1, emtf ME2, omtf MB1, ME1/2 and ME2 shown.
+Step 5 (v4, A. Yagil 13 Dec 09:58 PT). Prompt truth muons by default (production radius < 1 cm). Matching windows at
+        the SA station: |deta| < 0.2 barrel, < 0.1 overlap and endcap; |dphi| < 0.08 all, with deta = eta(SA) - eta(track
+        at the vertex), dphi = phi(SA) - phi(track on the surface: barrel MB1, overlap ME2, endcap ME2). For each truth-
+        matched SA with a truth-matched track: is the true track inside the windows, how many general tracks with
+        pT > 2 GeV are inside, and is the true track the nearest in dR inside the windows.
+        The truth rule (dR < 0.1) already bounds deta, so the window efficiency is also given for SA muons associated by
+        phi only (|dphi(SA, truth at the SA station)| < 0.05, |deta(SA, truth at vertex)| < 0.5, nearest in phi).
+        FIXME: barrel SA at DT st2 (muon without DT st1 hits) is still compared with the track at MB1.
 Step 3. Matching: dR(SA, truth-matched general track) at the muon surface (track swum out: MB1 cylinder, ME1/2 or
         ME2 plane) and at the origin (barrel: KMTF rerun phi at the vertex against the track phi at the vertex).
 
@@ -37,6 +45,10 @@ TP_PT_MIN = 2.0
 SA_DETA = 0.3          # diagnostic association, step 2 (choice, to be shown to A. Yagil)
 SA_DPHI_LOOSE = 1.0    # diagnostic association, step 2 (choice, to be shown to A. Yagil)
 SA_TRUTH_DR = float(os.environ.get("SA_TRUTH_DR", "0.1"))  # truth rule, step 4 (A. Yagil 13 Dec 09:38 PT, "do all your suggestions"); env only for a sensitivity check
+WIN_DETA = {0: 0.2, 1: 0.1, 2: 0.1, 3: 0.1, 4: 0.1}   # A. Yagil 13 Dec 09:58 PT, "widen deta cut"
+WIN_DPHI = 0.08                                         # A. Yagil 13 Dec 09:52 PT
+SURF_OF_TF = {0: 'mb1', 1: 'me2', 2: 'me2', 3: 'me2', 4: 'me2'}
+TRK_PT_MIN = 2.0  # tracks below are not propagated to the muon surfaces in the ntuple
 REF_OF_TF = {0: ['dt1'], 1: ['dt1', 'dt2', 'csc1', 'csc2'], 2: ['dt1', 'dt2', 'csc1', 'csc2'], 3: ['csc2'], 4: ['csc2']}
 PT_BINS = [2, 5, 10, 20, 50, 1e9]
 TF_NAME = {0: 'bmtf', 1: 'omtf', 2: 'omtf', 3: 'emtf', 4: 'emtf'}
@@ -112,6 +124,40 @@ def main(fn, outdir, label):
                     nrule += 1
                     if dmin < tdr:
                         tbest, tdr = j, dmin
+            # step 5: windows around the truth-matched SA, and around the phi-only associated SA
+            pbest, bp = -1, 0.05
+            for j in range(len(sa['pt'])):
+                if sa['pt'][j] <= 0 or abs(sa['eta'][j] - ref['vtx'][0]) >= 0.5:
+                    continue
+                stations = REF_OF_TF[int(sa['tf'][j])]
+                if stations == ['dt1'] and ref['dt1'][0] < -900:
+                    stations = ['dt2']
+                for st in stations:
+                    if ref[st][0] > -900 and abs(dphi(sa['phi'][j], ref[st][1])) < bp:
+                        pbest, bp = j, abs(dphi(sa['phi'][j], ref[st][1]))
+            jt = int(e.tp_trk[t])
+            r['p_sa_tf'], r['p_true_in'] = np.nan, np.nan
+            if pbest >= 0 and jt >= 0 and int(e.trk_pt[jt] > TRK_PT_MIN):
+                tf = int(sa['tf'][pbest])
+                spj = float(e[f'trk_{SURF_OF_TF[tf]}_phi'][jt])
+                if spj > -900:
+                    r['p_sa_tf'] = float(tf)
+                    r['p_true_in'] = float(abs(sa['eta'][pbest] - float(e.trk_eta[jt])) < WIN_DETA[tf]
+                                           and abs(dphi(sa['phi'][pbest], spj)) < WIN_DPHI)
+            r['w_true_in'], r['w_ntrk'], r['w_true_nearest'] = np.nan, np.nan, np.nan
+            if tbest >= 0 and jt >= 0:
+                tf = int(sa['tf'][tbest])
+                sp_ = np.asarray(e[f'trk_{SURF_OF_TF[tf]}_phi'])
+                te_ = np.asarray(e.trk_eta)
+                ok = (np.asarray(e.trk_pt) > TRK_PT_MIN) & (sp_ > -900)
+                dE = sa['eta'][tbest] - te_
+                dP = dphi(sa['phi'][tbest], sp_)
+                inw = ok & (np.abs(dE) < WIN_DETA[tf]) & (np.abs(dP) < WIN_DPHI)
+                r['w_true_in'] = float(inw[jt])
+                r['w_ntrk'] = float(inw.sum())
+                if inw[jt]:
+                    d_ = np.where(inw, np.hypot(dE, dP), np.inf)
+                    r['w_true_nearest'] = float(int(np.argmin(d_)) == jt)
             r['t_sa'] = tbest
             r['t_nsa'] = nrule
             r['t_dr_truth'] = tdr if tbest >= 0 else np.nan
@@ -189,6 +235,30 @@ def main(fn, outdir, label):
             q = np.quantile(x, [0.5, 0.68, 0.95, 1.0]) if len(x) else [np.nan] * 4
             out.append(f'  {name}, pT ({lo},{hi:g}]: N {len(x)}, median {q[0]:.3f}, 68% {q[1]:.3f}, 95% {q[2]:.3f}, '
                        f'max {q[3]:.3f}')
+    # step 5
+    prm = R['tp_r'] < 1.0
+    out.append(f'Step 5, windows (|deta| < 0.2 barrel, 0.1 elsewhere; |dphi| < {WIN_DPHI}), prompt truth muons with a '
+               f'truth-matched SA and a truth-matched track, by SA track finder and truth pT: true track inside k/N; '
+               f'tracks (pT > {TRK_PT_MIN}) inside: mean, max, N with more than 1; true track nearest k/(true inside)')
+    tfn5 = np.array([TF_NAME.get(int(x), 'none') if not np.isnan(x) else 'none' for x in R['t_sa_tf']])
+    for tf in ('bmtf', 'omtf', 'emtf'):
+        for lo, hi in [(2, 1e9)] + list(zip(PT_BINS[:-1], PT_BINS[1:])):
+            m = prm & (tfn5 == tf) & ~np.isnan(R['w_true_in']) & (R['tp_pt'] > lo) & (R['tp_pt'] <= hi)
+            if m.sum() == 0:
+                continue
+            ti = R['w_true_in'][m]; nt = R['w_ntrk'][m]; tn = R['w_true_nearest'][m]
+            out.append(f'  {tf} pT ({lo},{hi:g}]: true inside {int(ti.sum())}/{int(m.sum())}; tracks inside mean '
+                       f'{nt.mean():.2f}, max {int(nt.max())}, more than 1: {int((nt > 1).sum())}; true nearest '
+                       f'{int(np.nansum(tn))}/{int(np.sum(~np.isnan(tn)))}')
+    tfp = np.array([TF_NAME.get(int(x), 'none') if not np.isnan(x) else 'none' for x in R['p_sa_tf']])
+    out.append('Step 5b, true track inside the windows for SA muons associated by phi only (prompt truth muons), k/N:')
+    for tf in ('bmtf', 'omtf', 'emtf'):
+        parts = []
+        for lo, hi in [(2, 1e9)] + list(zip(PT_BINS[:-1], PT_BINS[1:])):
+            m = prm & (tfp == tf) & ~np.isnan(R['p_true_in']) & (R['tp_pt'] > lo) & (R['tp_pt'] <= hi)
+            if m.sum():
+                parts.append(f'({lo},{hi:g}] {int(R["p_true_in"][m].sum())}/{int(m.sum())}')
+        out.append(f'  {tf}: ' + ', '.join(parts))
     # plots: one panel per case, full range 0 to 1.0 with overflow counted, truth pT bins as curves
     cases = list(D.items())
     fig, axs = plt.subplots(3, 3, figsize=(15, 12))

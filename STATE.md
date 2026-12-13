@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 13 Dec 2026 11:01 PT (session on cgpu-1)
+Last updated: 13 Dec 2026 11:10 PT (session on cgpu-1)
 
 ## What muhlt is about
 An alternative path for muon reconstruction at HLT, in A. Yagil's words (12 Dec 2026, about 13:29 PT):
@@ -91,6 +91,7 @@ Questions put to him on 12 Dec, still open.
 - 13 Dec, read about 09:58 PT, his words "1. widen deta cut 2. yes. copy the samples" (answers to the 09:56 proposals). [D] Matching windows: barrel |deta| < 0.2, overlap and endcap |deta| < 0.1, |dphi| < 0.08 all regions. [D] Truth muons are prompt only by default (production radius < 1 cm); decays in flight shown separately. [D] Copy the 19 remaining sample files (go file messages/to-cc/go-samples-pre5-muon-v1-rest.txt).
 - 13 Dec 09:59 PT: 19 copies started, two workers (list lines 2-10 and 11-20), logs /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/logs/copy-2-10.log, copy-11-20.log. Expected about 75 min.
 - 13 Dec 11:01 PT: push to GitHub works. A. Yagil set up a fine-grained token (credential.helper store) and pushed all commits up to 2f13368. From now on the session pushes after each commit.
+- 13 Dec, read about 11:05 PT, his words "we can use what we have now" (copies still running). 11:08 PT: 5 probe-v7 ntuple jobs started on the copied files: SingleMuPt10 f2-5 (400 ev), SingleMuPt100 f1-3 (300), ZMM f1-3 (300) and f4-5 (200), BsToMuMu f1 (100). /ceph/users/yagil/muhlt/probe-v7/<sample>/ with inputs.txt. sa_match.py v4: windows and prompt default (step 5, 5b).
 
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
