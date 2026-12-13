@@ -1,0 +1,3 @@
+Check A (s10-f1-50-rel/probe_numEvent50.root): 50 events, l1sa muons 174, l1sb muons 174; events with identical lists 50/50
+Check B (s10-f1-50-r120bz/probe_numEvent50.root): l1sb prompt vs sa-loss table r120bz: 50 ntuple events, 50 of them in the table; prompt muons ours 111, table 111; events with all muons matched one to one (same tf, hwQual, pt, |deta|, |dphi| < 0.002) 50/50; largest |deta| 0.0004, |dphi| 0.0004 among matched
+Check B (s10-f1-50-r120bz/probe_numEvent50.root): l1sa prompt vs sa-loss table hlt: 50 ntuple events, 50 of them in the table; prompt muons ours 95, table 95; events with all muons matched one to one (same tf, hwQual, pt, |deta|, |dphi| < 0.002) 50/50; largest |deta| 0.0004, |dphi| 0.0004 among matched

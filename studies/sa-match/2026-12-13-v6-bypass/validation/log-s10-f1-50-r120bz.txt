@@ -1,0 +1,37 @@
+Sun Dec 13 12:24:51 PST 2026
+muhlt v9 GMT bypass on: emtfRelsMin 120 barrelStubEtaFromZ True omtfMinStubs 2
+13-Dec-2026 12:25:05 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/006d5f7d-ed8e-4f89-b868-55aed026d67c.root
+13-Dec-2026 12:25:09 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/006d5f7d-ed8e-4f89-b868-55aed026d67c.root
+constructing InputMakerPhase2
+ using Phase2 DT trigger primitives
+Begin processing the 1st record. Run 1, Event 1001, LumiSection 11 on stream 0 at 13-Dec-2026 12:25:30.912 PST
+muon surfaces from geometry: MB2 r = 512.928 cm (60 chambers), MB1 r = 432.955 cm (60 chambers), ME1/2 |z| = 698.877 cm (72), ME2 |z| = 828.457 cm (108)
+Begin processing the 11th record. Run 1, Event 1011, LumiSection 11 on stream 0 at 13-Dec-2026 12:25:54.885 PST
+Begin processing the 21st record. Run 1, Event 1021, LumiSection 11 on stream 0 at 13-Dec-2026 12:26:21.189 PST
+Begin processing the 31st record. Run 1, Event 1031, LumiSection 11 on stream 0 at 13-Dec-2026 12:26:51.671 PST
+Begin processing the 41st record. Run 1, Event 1041, LumiSection 11 on stream 0 at 13-Dec-2026 12:27:21.318 PST
+13-Dec-2026 12:27:49 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/006d5f7d-ed8e-4f89-b868-55aed026d67c.root
+	Command being timed: "nice -n 15 cmsRun /ceph/users/yagil/muhlt/CMSSW_20_1_0_pre5/src/Muhlt/Probe/test/probe_cfg.py inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/006d5f7d-ed8e-4f89-b868-55aed026d67c.root maxEvents=50 nThreads=1 outputFile=/ceph/users/yagil/muhlt/probe-v9/validation/s10-f1-50-r120bz/probe.root"
+	User time (seconds): 119.08
+	System time (seconds): 6.38
+	Percent of CPU this job got: 70%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:58.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2368816
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 183
+	Minor (reclaiming a frame) page faults: 1264456
+	Voluntary context switches: 175422
+	Involuntary context switches: 1995
+	Swaps: 0
+	File system inputs: 328
+	File system outputs: 5072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sun Dec 13 12:27:50 PST 2026

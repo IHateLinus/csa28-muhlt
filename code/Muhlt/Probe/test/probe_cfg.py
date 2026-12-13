@@ -1,11 +1,18 @@
 # muhlt probe: ntuple from stored objects of Phase-2 RelVal GEN-SIM-DIGI-RAW (no HLT rerun).
 # usage: probe_cfg.py inputFiles=<file1>,<file2> maxEvents=10 outputFile=probe.root nThreads=1
+# v9 (13 Dec 2026): GMT bypass (Muhlt/GmtBypass) as second SA list l1sb_*, switch saBypass=1 (default on).
+#   Bypass settings default to the variant A. Yagil adopted 13 Dec 2026 12:17 PT ("both"): EMTF++ rels >= 120,
+#   barrel stub eta from z on, OMTF min stubs 2 (release). Release settings: bypassRelsMin=127 bypassEtaFromZ=0.
 import FWCore.ParameterSet.Config as cms
 from FWCore.ParameterSet.VarParsing import VarParsing
 from Configuration.Eras.Era_Phase2C26I13M9_cff import Phase2C26I13M9
 
 opts = VarParsing('analysis')
 opts.register('nThreads', 1, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'threads')
+opts.register('saBypass', 1, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'v9: 1 = rerun L1 muon inputs and GMT bypass, write l1sb_*')
+opts.register('bypassRelsMin', 120, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'v9: EMTF++ emtfRels minimum (release 127)')
+opts.register('bypassEtaFromZ', 1, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'v9: barrel stub eta from z (release 0)')
+opts.register('bypassOmtfMinStubs', 2, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'v9: OMTF min stubs in the cleaner (release 2)')
 opts.parseArguments()
 
 process = cms.Process('MUHLTPROBE', Phase2C26I13M9)
@@ -52,6 +59,48 @@ process.l2MuonAssociatorByHits = MABHhlt.clone(
 from L1Trigger.Phase2L1GMT.gmtKMTFMuons_cfi import gmtKMTFMuons
 process.muhltKMTF = gmtKMTFMuons.clone(stubs=cms.InputTag('l1tStubsGmt', 'kmtf'))
 
+# v9: GMT bypass. The L1 muon inputs not stored in the RelVal RAW are rerun with the release module configurations,
+# as in studies/sa-loss/2026-12-13-v2-bypass (rerun_l1mu_cfg.py): CSC TPs for EMTF, RPC rechits, GE0 pseudo stubs,
+# EMTF++ (simEmtfDigisPhase2), OMTF Phase-2 (simOmtfPhase2Digis). Then the bypass translator (copy of
+# Phase2L1TGMTFwdMuonTranslator with cuts as parameters) from the stored l1tStubsGmt:tps, and the bypass ghost cleaner
+# with the KMTF rerun above (muhltKMTF) as barrel input.
+bypassTask = cms.Task()
+if opts.saBypass == 1:
+    process.load('CalibMuon.CSCCalibration.CSCL1TPLookupTableEP_cff')
+    from L1Trigger.L1TMuonEndCapPhase2.simCscTriggerPrimitiveDigisForEMTF_cfi import simCscTriggerPrimitiveDigisForEMTF
+    from L1Trigger.L1TMuonEndCapPhase2.rpcRecHitsForEMTF_cfi import rpcRecHitsForEMTF
+    from L1Trigger.L1TMuonEndCapPhase2.simEmtfDigisPhase2_cfi import simEmtfDigisPhase2
+    from L1Trigger.L1TGEM.me0TriggerPseudoDigis_cff import gemRecHits, gemSegments
+    from L1Trigger.L1TGEM.me0TriggerConvertedPseudoDigis_cfi import ge0TriggerConvertedPseudoDigis
+    from L1Trigger.L1TMuonOverlapPhase2.simOmtfPhase2Digis_cfi import simOmtfPhase2Digis
+    process.simCscTriggerPrimitiveDigisForEMTF = simCscTriggerPrimitiveDigisForEMTF.clone()
+    process.rpcRecHitsForEMTF = rpcRecHitsForEMTF.clone()
+    process.simEmtfDigisPhase2 = simEmtfDigisPhase2.clone(Verbosity=0)
+    process.gemRecHits = gemRecHits.clone()
+    process.gemSegments = gemSegments.clone()
+    process.ge0TriggerConvertedPseudoDigis = ge0TriggerConvertedPseudoDigis.clone()
+    process.simOmtfPhase2Digis = simOmtfPhase2Digis.clone()
+    process.muhltFwdBypass = cms.EDProducer('MuhltBypassFwdMuonTranslator',
+        stubs=cms.InputTag('l1tStubsGmt', 'tps'),
+        emtfTracks=cms.InputTag('simEmtfDigisPhase2', '', 'MUHLTPROBE'),
+        omtfConstrSAMs=cms.InputTag('simOmtfPhase2Digis', 'constrCands', 'MUHLTPROBE'),
+        omtfUnconstrSAMs=cms.InputTag('simOmtfPhase2Digis', 'unconstrCands', 'MUHLTPROBE'),
+        emtfRelsMin=cms.int32(opts.bypassRelsMin), emtfQualityMin=cms.int32(4),
+        barrelStubEtaFromZ=cms.bool(opts.bypassEtaFromZ == 1))
+    process.muhltSaBypass = cms.EDProducer('MuhltBypassSAMuonGhostCleaner',
+        barrelPrompt=cms.InputTag('muhltKMTF', 'prompt'),
+        barrelDisp=cms.InputTag('muhltKMTF', 'displaced'),
+        forwardPrompt=cms.InputTag('muhltFwdBypass', 'prompt'),
+        forwardDisp=cms.InputTag('muhltFwdBypass', 'displaced'),
+        omtfMinStubs=cms.uint32(opts.bypassOmtfMinStubs))
+    for m in ('simCscTriggerPrimitiveDigisForEMTF', 'rpcRecHitsForEMTF', 'gemRecHits', 'gemSegments',
+              'ge0TriggerConvertedPseudoDigis', 'simEmtfDigisPhase2', 'simOmtfPhase2Digis', 'muhltFwdBypass', 'muhltSaBypass'):
+        bypassTask.add(getattr(process, m))
+    print('muhlt v9 GMT bypass on: emtfRelsMin', opts.bypassRelsMin, 'barrelStubEtaFromZ', opts.bypassEtaFromZ == 1,
+          'omtfMinStubs', opts.bypassOmtfMinStubs)
+else:
+    print('muhlt v9 GMT bypass off: l1sb_* empty')
+
 process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
     generalTracks=cms.InputTag('hltGeneralTracks'),
     l2Muons=cms.InputTag('hltL2MuonsFromL1TkMuon'),
@@ -60,6 +109,8 @@ process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
     l1TkMuons=cms.InputTag('l1tTkMuonsGmt'),
     l1SaMuonsPrompt=cms.InputTag('l1tSAMuonsGmt', 'prompt'),
     l1SaMuonsDisplaced=cms.InputTag('l1tSAMuonsGmt', 'displaced'),
+    l1SbMuonsPrompt=cms.InputTag('muhltSaBypass', 'prompt') if opts.saBypass == 1 else cms.InputTag(''),  # v9
+    l1SbMuonsDisplaced=cms.InputTag('muhltSaBypass', 'displaced') if opts.saBypass == 1 else cms.InputTag(''),
     kmtfRerunPrompt=cms.InputTag('muhltKMTF', 'prompt'),
     kmtfRerunTracks=cms.InputTag('muhltKMTF', 'kmtfTracks'),
     muPreselDEta=cms.double(0.5),  # tracks propagated to the muon surfaces only within this |deta| of a prompt L1 SA or truth muon (cost)
@@ -78,4 +129,4 @@ process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
     tpPtMin=cms.double(0.5),
 )
 process.p = cms.Path(process.hltTPClusterProducer + process.hltTrackAssociatorByHits
-                     + process.hltDt1DRecHits + process.l2MuonAssociatorByHits + process.muhltKMTF + process.probe)
+                     + process.hltDt1DRecHits + process.l2MuonAssociatorByHits + process.muhltKMTF + process.probe, bypassTask)

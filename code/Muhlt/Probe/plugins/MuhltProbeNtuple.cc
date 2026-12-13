@@ -1,5 +1,7 @@
 // muhlt probe ntuple (12 Dec 2026; v7 13 Dec 2026: L1 SA at muon station 1, KMTF rerun, track at muon surfaces;
-// v8 13 Dec 2026: track also at the MB2 cylinder, for barrel SA muons whose phi is at DT station 2).
+// v8 13 Dec 2026: track also at the MB2 cylinder, for barrel SA muons whose phi is at DT station 2;
+// v9 13 Dec 2026: second L1 SA list l1sb_* from l1SbMuonsPrompt/l1SbMuonsDisplaced (the GMT bypass, Muhlt/GmtBypass),
+// same content as l1sa_*; empty when the tags are empty. Tracks are also preselected for the muon surfaces near l1sb prompt muons).
 // Reads stored objects of a Phase-2 RelVal GEN-SIM-DIGI-RAW file (L1 muons, HLT general tracks,
 // L2 muons, Path A HLT muons, truth) and writes one flat TTree per event.
 // Positions "at the outer tracker surface" (OTS): a cylinder of radius otsR closed by planes at |z| = otsZ.
@@ -84,6 +86,10 @@ private:
   edm::EDGetTokenT<l1t::TrackerMuonCollection> l1TkTok_;
   edm::EDGetTokenT<l1t::SAMuonCollection> l1SaPromptTok_;
   edm::EDGetTokenT<l1t::SAMuonCollection> l1SaDisplTok_;
+  // v9: second SA list (GMT bypass); not read when its tags are empty
+  bool useSb_ = false;
+  edm::EDGetTokenT<l1t::SAMuonCollection> l1SbPromptTok_;
+  edm::EDGetTokenT<l1t::SAMuonCollection> l1SbDisplTok_;
   // KMTF rerun from the stored stubs (v7): prompt SA muons and KMTF tracks, same order for prompt
   edm::EDGetTokenT<l1t::SAMuonCollection> kmtfSaTok_;
   edm::EDGetTokenT<std::vector<l1t::KMTFTrack>> kmtfTrkTok_;
@@ -142,6 +148,9 @@ private:
   // L1 standalone muons, prompt (kind 0) and displaced (kind 1). tf: l1t::tftype (0 bmtf, 1-2 omtf, 3-4 emtf)
   std::vector<float> l1saPt_, l1saEta_, l1saPhi_, l1saZ0_, l1saD0_;
   std::vector<int> l1saQ_, l1saQual_, l1saKind_, l1saTf_, l1saHwPt_, l1saHwEta_, l1saHwPhi_;
+  // v9: the same for the second SA list (l1sb)
+  std::vector<float> l1sbPt_, l1sbEta_, l1sbPhi_, l1sbZ0_, l1sbD0_;
+  std::vector<int> l1sbQ_, l1sbQual_, l1sbKind_, l1sbTf_, l1sbHwPt_, l1sbHwEta_, l1sbHwPhi_;
   // KMTF rerun, prompt SA muons with their KMTF track: phi at vertex and at muon (rad), curvature at vertex, stubs
   std::vector<float> rsaPhiV_, rsaPhiM_;
   std::vector<int> rsaHwPt_, rsaHwEta_, rsaHwPhi_, rsaCurvV_, rsaNStub_;
@@ -162,6 +171,7 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
       l1TkTok_(consumes(p.getParameter<edm::InputTag>("l1TkMuons"))),
       l1SaPromptTok_(consumes(p.getParameter<edm::InputTag>("l1SaMuonsPrompt"))),
       l1SaDisplTok_(consumes(p.getParameter<edm::InputTag>("l1SaMuonsDisplaced"))),
+      useSb_(!p.getParameter<edm::InputTag>("l1SbMuonsPrompt").label().empty()),
       kmtfSaTok_(consumes(p.getParameter<edm::InputTag>("kmtfRerunPrompt"))),
       kmtfTrkTok_(consumes(p.getParameter<edm::InputTag>("kmtfRerunTracks"))),
       dtGeomTok_(esConsumes()),
@@ -179,6 +189,11 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
       otsZ_(p.getParameter<double>("otsZ")),
       trkPtMinOTS_(p.getParameter<double>("trkPtMinOTS")),
       tpPtMin_(p.getParameter<double>("tpPtMin")) {
+  if (useSb_) {
+    l1SbPromptTok_ = consumes<l1t::SAMuonCollection>(p.getParameter<edm::InputTag>("l1SbMuonsPrompt"));
+    l1SbDisplTok_ = consumes<l1t::SAMuonCollection>(p.getParameter<edm::InputTag>("l1SbMuonsDisplaced"));
+  } else
+    edm::LogWarning("MuhltProbe") << "l1SbMuonsPrompt empty: l1sb_* branches stay empty";
   usesResource("TFileService");
   for (const auto& tag : p.getParameter<std::vector<edm::InputTag>>("muonSimHits"))
     muSimHitToks_.push_back(consumes<edm::PSimHitContainer>(tag));
@@ -222,6 +237,9 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
   B("l1sa_pt", l1saPt_); B("l1sa_eta", l1saEta_); B("l1sa_phi", l1saPhi_); B("l1sa_q", l1saQ_);
   B("l1sa_z0", l1saZ0_); B("l1sa_d0", l1saD0_); B("l1sa_qual", l1saQual_); B("l1sa_kind", l1saKind_);
   B("l1sa_tf", l1saTf_); B("l1sa_hwpt", l1saHwPt_); B("l1sa_hweta", l1saHwEta_); B("l1sa_hwphi", l1saHwPhi_);
+  B("l1sb_pt", l1sbPt_); B("l1sb_eta", l1sbEta_); B("l1sb_phi", l1sbPhi_); B("l1sb_q", l1sbQ_);
+  B("l1sb_z0", l1sbZ0_); B("l1sb_d0", l1sbD0_); B("l1sb_qual", l1sbQual_); B("l1sb_kind", l1sbKind_);
+  B("l1sb_tf", l1sbTf_); B("l1sb_hwpt", l1sbHwPt_); B("l1sb_hweta", l1sbHwEta_); B("l1sb_hwphi", l1sbHwPhi_);
   B("rsa_hwpt", rsaHwPt_); B("rsa_hweta", rsaHwEta_); B("rsa_hwphi", rsaHwPhi_);
   B("rsa_phiv", rsaPhiV_); B("rsa_phim", rsaPhiM_); B("rsa_curvv", rsaCurvV_); B("rsa_nstub", rsaNStub_);
   B("l2_pt", l2Pt_); B("l2_eta", l2Eta_); B("l2_phi", l2Phi_); B("l2_q", l2Q_); B("l2_nhits", l2NHits_);
@@ -315,12 +333,13 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
   for (auto* v : {&tpPt_, &tpEta_, &tpPhi_, &tpVx_, &tpVy_, &tpVz_, &tpOtsEta_, &tpOtsPhi_, &tpOtsR_, &tpOtsZ_,
                   &tpTrkQual_, &tpL1TrkPt_, &trkPt_, &trkEta_, &trkPhi_, &trkDxy_, &trkDz_, &trkOtsEta_, &trkOtsPhi_, &trkOtsR_,
                   &trkOtsZ_, &l1tkPt_, &l1tkEta_, &l1tkPhi_, &l1tkZ0_, &l1tkD0_, &l1tkOtsEta_, &l1tkOtsPhi_, &l1saPt_,
-                  &l1saEta_, &l1saPhi_, &l1saZ0_, &l1saD0_, &rsaPhiV_, &rsaPhiM_, &l2Pt_, &l2Eta_, &l2Phi_,
+                  &l1saEta_, &l1saPhi_, &l1saZ0_, &l1saD0_, &l1sbPt_, &l1sbEta_, &l1sbPhi_, &l1sbZ0_, &l1sbD0_, &rsaPhiV_, &rsaPhiM_, &l2Pt_, &l2Eta_, &l2Phi_,
                   &l2OtsEta_, &l2OtsPhi_, &l2OtsR_, &l2OtsZ_, &l2TpQual_, &l3Pt_, &l3Eta_, &l3Phi_})
     v->clear();
   for (auto* v : {&tpQ_, &tpMotherId_, &tpTrk_, &tpNDT_, &tpNCSC_, &tpNRPC_, &tpNGEM_, &tpNME0_, &tpNStDT_,
                   &tpNStCSC_, &tpNStRPC_, &tpNStGEM_, &tpNL1Trk_, &trkQ_, &trkNHits_, &trkTp_, &l1tkQ_, &l1tkQual_, &l1tkNSt_, &l1tkTp_, &l1tkTpPdg_, &l1saQ_,
-                  &l1saQual_, &l1saKind_, &l1saTf_, &l1saHwPt_, &l1saHwEta_, &l1saHwPhi_, &rsaHwPt_, &rsaHwEta_,
+                  &l1saQual_, &l1saKind_, &l1saTf_, &l1saHwPt_, &l1saHwEta_, &l1saHwPhi_, &l1sbQ_, &l1sbQual_, &l1sbKind_, &l1sbTf_,
+                  &l1sbHwPt_, &l1sbHwEta_, &l1sbHwPhi_, &rsaHwPt_, &rsaHwEta_,
                   &rsaHwPhi_, &rsaCurvV_, &rsaNStub_, &l2Q_, &l2NHits_, &l2Tp_, &l2TpPdg_, &l3Q_, &l3Type_})
     v->clear();
   gtName_.clear();
@@ -501,6 +520,8 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
   }
 
   const auto& saPrompt = ev.get(l1SaPromptTok_);
+  const l1t::SAMuonCollection noSb;
+  const auto& sbPrompt = useSb_ ? ev.get(l1SbPromptTok_) : noSb;
   for (size_t i = 0; i < trkH->size(); ++i) {
     const reco::Track& t = (*trkH)[i];
     trkPt_.push_back(t.pt());
@@ -529,6 +550,8 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
     bool presel = false;
     if (t.pt() > trkPtMinOTS_) {
       for (const auto& m : saPrompt)
+        presel = presel || std::abs(m.phEta() - t.eta()) < muPreselDEta_;
+      for (const auto& m : sbPrompt)  // v9
         presel = presel || std::abs(m.phEta() - t.eta()) < muPreselDEta_;
       for (float te : tpEta_)
         presel = presel || std::abs(te - t.eta()) < muPreselDEta_;
@@ -596,6 +619,27 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
       l1saHwPhi_.push_back(m.hwPhi());
     }
     ++kind;
+  }
+  // v9: second SA list (GMT bypass), same content
+  if (useSb_) {
+    int kindb = 0;
+    for (const auto& tok : {l1SbPromptTok_, l1SbDisplTok_}) {
+      for (const auto& m : ev.get(tok)) {
+        l1sbPt_.push_back(m.phPt());
+        l1sbEta_.push_back(m.phEta());
+        l1sbPhi_.push_back(m.phPhi());
+        l1sbQ_.push_back(m.phCharge());
+        l1sbZ0_.push_back(m.phZ0());
+        l1sbD0_.push_back(m.phD0());
+        l1sbQual_.push_back(m.hwQual());
+        l1sbKind_.push_back(kindb);
+        l1sbTf_.push_back(int(m.tfType()));
+        l1sbHwPt_.push_back(m.hwPt());
+        l1sbHwEta_.push_back(m.hwEta());
+        l1sbHwPhi_.push_back(m.hwPhi());
+      }
+      ++kindb;
+    }
   }
   // KMTF rerun: prompt SA muon i was made from KMTF track i (Phase2L1TGMTKMTFProducer.cc: same loop)
   {

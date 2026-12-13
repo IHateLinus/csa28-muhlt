@@ -27,6 +27,9 @@ Step 3. Matching: dR(SA, truth-matched general track) at the muon surface (track
         ME2 plane) and at the origin (barrel: KMTF rerun phi at the vertex against the track phi at the vertex).
 
 usage: sa_match.py <probe1.root,...> <outdir> <label>
+SA list (v6, 13 Dec 2026): environment SA_LIST=l1sa (default, the stored l1tSAMuonsGmt) or SA_LIST=l1sb (probe-v9 and later:
+the GMT bypass list, EMTF++ rels >= 120 and barrel stub eta from z, adopted by A. Yagil 13 Dec 12:17 PT). Every step uses
+the chosen list.
 Writes per_muon.csv (data behind every number), summary.txt and PNG plots.
 Definitions (choices, to be shown to A. Yagil): at a muon surface, deta = eta(SA) - eta(track at the vertex), since the
 SA eta is a vertex-like eta (KMTF: fit of gen eta against kSlope; EMTF, OMTF: not checked), and dphi = phi(SA) - phi of
@@ -56,6 +59,8 @@ REF_OF_TF = {0: ['dt1'], 1: ['dt1', 'dt2', 'csc1', 'csc2'], 2: ['dt1', 'dt2', 'c
 PT_BINS = [2, 5, 10, 20, 50, 1e9]
 TF_NAME = {0: 'bmtf', 1: 'omtf', 2: 'omtf', 3: 'emtf', 4: 'emtf'}
 REFS = ['vtx', 'dt1', 'dt2', 'csc1', 'csc2']
+SA = os.environ.get('SA_LIST', 'l1sa')  # branch prefix of the SA list
+assert SA == 'l1sa' or SA == 'l1sb', SA
 
 
 def dphi(a, b):
@@ -69,19 +74,19 @@ def main(fn, outdir, label):
     # step 1
     n_st, n_ok = 0, 0
     for e in a:
-        k = (np.asarray(e.l1sa_kind) == 0) & (np.asarray(e.l1sa_tf) == 0)
-        stored = set(zip(np.asarray(e.l1sa_hwpt)[k], np.asarray(e.l1sa_hweta)[k], np.asarray(e.l1sa_hwphi)[k]))
+        k = (np.asarray(e[f'{SA}_kind']) == 0) & (np.asarray(e[f'{SA}_tf']) == 0)
+        stored = set(zip(np.asarray(e[f'{SA}_hwpt'])[k], np.asarray(e[f'{SA}_hweta'])[k], np.asarray(e[f'{SA}_hwphi'])[k]))
         rerun = set(zip(np.asarray(e.rsa_hwpt), np.asarray(e.rsa_hweta), np.asarray(e.rsa_hwphi)))
         n_st += len(stored)
         n_ok += len(stored & rerun)
-    out.append(f'{label}: {len(a)} events')
-    out.append(f'Step 1, KMTF rerun: {n_ok} of {n_st} stored prompt barrel SA muons have an identical rerun SA muon '
+    out.append(f'{label}: {len(a)} events; SA list {SA}')
+    out.append(f'Step 1, KMTF rerun: {n_ok} of {n_st} {SA} prompt barrel SA muons have an identical rerun SA muon '
                f'(hwPt, hwEta, hwPhi)')
     # steps 2 and 3, per truth muon
     rows = []
     for ie, e in enumerate(a):
-        sa_k = np.asarray(e.l1sa_kind) == 0
-        sa = {c: np.asarray(e[f'l1sa_{c}'])[sa_k] for c in ('pt', 'eta', 'phi', 'tf', 'hwpt', 'hweta', 'hwphi', 'q', 'qual')}
+        sa_k = np.asarray(e[f'{SA}_kind']) == 0
+        sa = {c: np.asarray(e[f'{SA}_{c}'])[sa_k] for c in ('pt', 'eta', 'phi', 'tf', 'hwpt', 'hweta', 'hwphi', 'q', 'qual')}
         rs = {c: np.asarray(e[f'rsa_{c}']) for c in ('hwpt', 'hweta', 'hwphi', 'phiv', 'phim', 'nstub')}
         for t in range(len(e.tp_pt)):
             pt = float(e.tp_pt[t])
