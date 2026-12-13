@@ -1,0 +1,16 @@
+singlemupt10   rel    rows 1000: tp_pt 0, has SA 0, n SA rule 0, step5 rows 607, true inside 0, tracks inside 0, step5b rows 625, 5b inside 0  OK
+singlemupt10   byp    rows 1000: tp_pt 0, has SA 0, n SA rule 0, step5 rows 772, true inside 0, tracks inside 0, step5b rows 785, 5b inside 0  OK
+singlemupt10   dedup  rows 1000: tp_pt 0, has SA 0, n SA rule 0, step5 rows 772, true inside 0, tracks inside 0, step5b rows 785, 5b inside 0  OK
+singlemupt100  rel    rows 1000: tp_pt 0, has SA 0, n SA rule 0, step5 rows 690, true inside 0, tracks inside 0, step5b rows 732, 5b inside 0  OK
+singlemupt100  byp    rows 1000: tp_pt 0, has SA 0, n SA rule 0, step5 rows 761, true inside 0, tracks inside 0, step5b rows 793, 5b inside 0  OK
+singlemupt100  dedup  rows 1000: tp_pt 0, has SA 0, n SA rule 0, step5 rows 760, true inside 0, tracks inside 0, step5b rows 793, 5b inside 0  OK
+zmm            rel    rows 884: tp_pt 0, has SA 0, n SA rule 0, step5 rows 535, true inside 0, tracks inside 0, step5b rows 563, 5b inside 0  OK
+zmm            byp    rows 884: tp_pt 0, has SA 0, n SA rule 0, step5 rows 590, true inside 0, tracks inside 0, step5b rows 610, 5b inside 0  OK
+zmm            dedup  rows 884: tp_pt 0, has SA 0, n SA rule 0, step5 rows 588, true inside 0, tracks inside 0, step5b rows 610, 5b inside 0  OK
+ttbar          rel    rows 164: tp_pt 0, has SA 0, n SA rule 0, step5 rows 93, true inside 0, tracks inside 0, step5b rows 101, 5b inside 0  OK
+ttbar          byp    rows 164: tp_pt 0, has SA 0, n SA rule 0, step5 rows 104, true inside 0, tracks inside 0, step5b rows 113, 5b inside 0  OK
+ttbar          dedup  rows 164: tp_pt 0, has SA 0, n SA rule 0, step5 rows 103, true inside 0, tracks inside 0, step5b rows 113, 5b inside 0  OK
+bstomumu       rel    rows 1223: tp_pt 0, has SA 0, n SA rule 0, step5 rows 294, true inside 0, tracks inside 0, step5b rows 348, 5b inside 0  OK
+bstomumu       byp    rows 1223: tp_pt 0, has SA 0, n SA rule 0, step5 rows 386, true inside 0, tracks inside 0, step5b rows 426, 5b inside 0  OK
+bstomumu       dedup  rows 1223: tp_pt 0, has SA 0, n SA rule 0, step5 rows 381, true inside 0, tracks inside 0, step5b rows 424, 5b inside 0  OK
+ALL IDENTICAL

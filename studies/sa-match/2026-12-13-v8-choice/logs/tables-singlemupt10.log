@@ -1,0 +1,2 @@
+singlemupt10: 500 events, probe-v9 files ['/ceph/users/yagil/muhlt/probe-v9/singlemupt10-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v9/singlemupt10-pre5-pu200-d128-f4to5/probe.root'], probe-v10 files ['/ceph/users/yagil/muhlt/probe-v10/singlemupt10-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/singlemupt10-pre5-pu200-d128-f4to5/probe.root']; used-event keys u1 100, u2 500
+singlemupt10: wrote 20000 muon rows, 19510 SA rows, 500 events (u1 100, u2 500), 60 dedup pairs

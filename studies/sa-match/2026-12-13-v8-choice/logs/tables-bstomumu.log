@@ -1,0 +1,2 @@
+bstomumu: 586 events, probe-v9 files ['/ceph/users/yagil/muhlt/probe-v9/bstomumu-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v9/bstomumu-pre5-pu200-d128-f4to5/probe.root'], probe-v10 files ['/ceph/users/yagil/muhlt/probe-v10/bstomumu-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/bstomumu-pre5-pu200-d128-f4to5/probe.root']; used-event keys u1 0, u2 100
+bstomumu: wrote 24460 muon rows, 11619 SA rows, 586 events (u1 0, u2 100), 48 dedup pairs

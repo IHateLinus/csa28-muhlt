@@ -1,0 +1,9 @@
+omtf loose 502 outside deta 0.1: 64
+sample
+bstomumu    63
+ttbar        1
+dtype: int64
+of outside: has an R1 SA 1  R1 SA is omtf 1  R1 found 0
+truth |eta| quantiles [0.97, 1.31, 1.99] pt q [3.2, 4.2, 8.9]
+deta quantiles [0.11, 0.21, 0.76]
+inside: pt median 10.002840995788574

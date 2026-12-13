@@ -1,0 +1,2 @@
+zmm: 435 events, probe-v9 files ['/ceph/users/yagil/muhlt/probe-v9/zmm-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v9/zmm-pre5-pu200-d128-f4to5/probe.root'], probe-v10 files ['/ceph/users/yagil/muhlt/probe-v10/zmm-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/zmm-pre5-pu200-d128-f4to5/probe.root']; used-event keys u1 0, u2 435
+zmm: wrote 17680 muon rows, 15431 SA rows, 435 events (u1 0, u2 435), 82 dedup pairs
