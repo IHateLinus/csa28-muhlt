@@ -116,6 +116,8 @@ Questions put to him on 12 Dec, still open.
 
 - 13 Dec 12:43 PT, his answers: "1. no" to "whether the status lines and the Running now box stay on slides" (check status moves to speaker notes, "not checked" stays next to unchecked numbers); "4. the last two" to the three wording choices in the report draft (kept "we do not know why the cut is set at 127" and "we consider the eta fix the better repair"; struck "a threshold chosen with the EMTF++ developers", now "Replace the equality with a lower threshold."). Issues deck now 2026-12-13-v3.
 
+- 13 Dec 12:46 PT, his words "no plots tio justify cuts. or failures. or dup cut." Three plot agents started 12:47: windows (studies/sa-match/2026-12-13-v5/plots), failures and bypass (studies/sa-loss/2026-12-13-plots), dedup tolerance (studies/sa-loss/2026-12-13-v3-dedup/plots). Report v2 reader done 12:46, v3 being written.
+
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
