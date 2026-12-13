@@ -1,14 +1,14 @@
 <section id="emtf-rels">
 <h2>169 of 444 endcap muons lose their L1 standalone muon, nearly all at a relevance cut in the GMT</h2>
-<p class="status">Measured on a rerun of the emulator. Not yet checked independently.</p>
+<p class="status">Measured on a rerun of the emulator. Checked by an independent recomputation.</p>
 <div class="cols">
 <div class="col">
 <h3>What happens</h3>
 <ul>
 <li>The GMT keeps an EMTF++ track only if its relevance score is exactly 127, the maximum.</li>
-<li>For 168 of the 169 lost muons an in-time EMTF++ track with quality above 3 lies within 0.3 in eta and phi of the muon. 166 are within dR 0.1, and 165 have quality 14 or 15.</li>
-<li>Their scores were 126 for 63 tracks, 120 to 125 for 74, 98 to 119 for 18 and below 98 for 13.</li>
-<li>The one other muon has a trigger primitive in station 4 only.</li>
+<li>All 169 lost muons have a valid in-time EMTF++ track within dR 0.3, 167 within dR 0.1. None scores 127.</li>
+<li>For 165 the relevance cut is the only cut failed. The other 4 also fail the quality cut.</li>
+<li>Scores were 126 for 63 tracks, 120 to 125 for 73, 98 to 119 for 18 and below 98 for 15. Quality is 14 or 15 for 162.</li>
 </ul>
 <p class="code">Phase2L1TGMTFwdMuonTranslator.cc:131<br>if (track.emtfRels() != 127) { continue; }</p>
 </div>
@@ -25,7 +25,7 @@
 </table>
 </div>
 </div>
-<p class="source">RelValSingleMuPt10, 500 events, prompt muons of 10 GeV at |eta| 1.24 to 2.4. Lost means no stored SA muon within dR 0.1 at CSC station 2. The rerun gives the same 284 stored endcap SA muons, event by event.</p>
+<p class="source">RelValSingleMuPt10, 500 events, prompt muons of 10 GeV at |eta| 1.24 to 2.4. Lost means no stored SA muon within dR 0.1 at CSC station 2. The rerun gives the same 284 stored endcap SA muons, event by event. The two independent counts differ by one or two tracks in the breakdown, from how a nearby track is defined.</p>
 <p class="pg">2</p>
 <aside>The loss is largest above |eta| 2.0. The relevance score comes from a network lookup table in the EMTF++ emulator (ActivationLut.cc), where only 30 of 1024 addresses give 127.</aside>
 </section>

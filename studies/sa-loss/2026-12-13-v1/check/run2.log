@@ -1,0 +1,47 @@
+found endcap 275 : with a translator-passing track (valid,bx0,constrained,q>3,rels127) dR<0.1: 232  dR<0.3: 232
+found: region x matched SA tf {('endcap', 3): 126, ('endcap', 4): 106, ('overlap', 1): 44, ('overlap', 2): 39, ('endcap', 2): 23, ('endcap', 1): 20, ('overlap', 0): 10, ('overlap', 4): 5, ('overlap', 3): 1}
+event (1, 11, 1082)
+        tp_pt    tp_eta    tp_phi      reta      rphi  rsrc   region  dr_sa_hlt
+162  9.994059 -1.217674  2.191284 -1.244559  1.953394  csc2  overlap   0.010921
+163  9.994059  1.217674 -0.950309  1.221318 -0.703466  csc2  overlap   3.635065
+      endcap  bx  valid  unconstrained  quality  rels         pt     eta     phi         d
+3748       1   0      1              0        6   124   11.28125  1.2530 -0.7063  0.246553
+3749       1   0      0              0        0     0    0.00000  1.2530 -0.7249  0.228160
+3751       1   0      1              1        6   127   47.59375  1.2530 -0.7063  0.246553
+3752       1   0      0              1        0     0    0.00000  1.2530 -0.7295  0.223617
+3759      -1   0      1              0       15   126   11.56250 -1.2625  1.9513  0.244134
+3760      -1   0      0              0        0     0    0.00000 -1.2530  1.9373  0.256429
+3761      -1   0      0              0        0     0    0.00000 -1.2530  1.9187  0.274863
+3763      -1   0      1              1       15   122   10.84375 -1.2625  1.9513  0.244134
+3764      -1   0      0              1        0     0    0.00000 -1.2530  1.9373  0.256429
+3765      -1   0      0              1        0     0    0.00000 -1.2625  1.9280  0.267072
+3766      -1   0      0              1        0     0    0.00000 -1.2530  1.9140  0.279525
+3770      -1   0      1              0        0     0    2.84375 -1.5286  2.5144  0.448419
+3772      -1   0      1              1        0    64  255.96875 -1.5286  2.5144  0.448419
+3774      -1   0      0              1        0     0    0.00000 -1.5286  2.5237  0.455166
+         coll   pt     eta     phi  tf  nstub  stub_layers
+546    sa_hlt  6.0 -1.2487  1.9635   1      4       1234.0
+547  sa_rerun  6.0 -1.2487  1.9635   1      4       1234.0
+548       fwd  6.0 -1.2487  1.9635   1      4       1234.0
+549      omtf  6.0 -1.2487  1.9635   1      0          NaN
+event (1, 42, 4134)
+        tp_pt    tp_eta    tp_phi      reta      rphi  rsrc   region  dr_sa_hlt
+266  9.994444  0.994781 -1.158450  0.977757 -1.430349  csc1  overlap   0.027581
+267  9.994444 -0.994781  1.983143       NaN       NaN  none  overlap        inf
+Empty DataFrame
+Columns: [endcap, bx, valid, unconstrained, quality, rels, pt, eta, phi, d]
+Index: []
+         coll       pt     eta     phi  tf  nstub  stub_layers
+860    sa_hlt  10.0000  1.0032 -1.4197   2      2         24.0
+861    sa_hlt   6.9375 -0.7777 -1.4005   0      2         10.0
+862  sa_rerun  10.0000  1.0032 -1.4197   2      2         24.0
+863  sa_rerun   6.9375 -0.7777 -1.4005   0      2         10.0
+864       fwd  10.0000  1.0032 -1.4197   2      2         24.0
+865      omtf  10.0000  1.0032 -1.4197   2      0          NaN
+866      kmtf   6.9375 -0.7777 -1.4005   0      2         10.0
+lost overlap muons: bx0 DT stubs in their events 182  passing |eta_field - tp_eta|<0.3 (no phi cut): 0
+all DT stubs, eta field used by associateStubs: |field|<0.53 count 117 ; values in (-1.5,1.5): [-1.1673, -1.1444, 0.5035, 0.8469]
+DT etaQuality==0 eta1 values: {0.503: 117, 533.913: 114, -533.066: 111, -267.723: 80, 268.478: 66}
+ntuple l1sa by kind: {0: 789, 1: 705}
+ kind 0: n 789, sa_hlt rows matched on (event,eta 3dp): 796
+ kind 1: n 705, sa_hlt rows matched on (event,eta 3dp): 342

@@ -1,0 +1,86 @@
+
+===== singlemu10 tracks: rows=137  by coll: {'displaced': 73, 'prompt': 64}  events=34
+  Q2 differ [prompt n=64]: curvatureAtVertex=0 phiAtVertex=64 dxy=0 ptPrompt=0 ptDisplaced=0 curvatureAtMuon=0 phiAtMuon=0 phiBAtMuon=0 kSlope=0 zPosition=0 approxPromptChi2=0 approxDispChi2=0 rankPrompt=0 rankDisp=0 id=0 hitPattern=0 quality=0 sector=0 wheel=0
+  Q2 differ [displaced n=73]: curvatureAtVertex=0 phiAtVertex=73 dxy=0 ptPrompt=0 ptDisplaced=0 curvatureAtMuon=0 phiAtMuon=0 phiBAtMuon=0 kSlope=0 zPosition=0 approxPromptChi2=0 approxDispChi2=0 rankPrompt=0 rankDisp=0 id=0 hitPattern=0 quality=0 sector=0 wheel=0
+  Q2 differ [ALL n=137]: curvatureAtVertex=0 phiAtVertex=137 dxy=0 ptPrompt=0 ptDisplaced=0 curvatureAtMuon=0 phiAtMuon=0 phiBAtMuon=0 kSlope=0 zPosition=0 approxPromptChi2=0 approxDispChi2=0 rankPrompt=0 rankDisp=0 id=0 hitPattern=0 quality=0 sector=0 wheel=0
+
+===== singlemu10 samuons: rows=137  by coll: {'displaced': 73, 'prompt': 64}  events=34
+  Q2 differ [prompt n=64]: hwPt=0 hwPhi=0 hwEta=0 hwD0=0 hwZ0=0 hwQual=0 hwCharge=0 word=0
+  Q2 differ [displaced n=73]: hwPt=0 hwPhi=0 hwEta=0 hwD0=0 hwZ0=0 hwQual=0 hwCharge=0 word=0
+  Q2 differ [ALL n=137]: hwPt=0 hwPhi=0 hwEta=0 hwD0=0 hwZ0=0 hwQual=0 hwCharge=0 word=0
+
+  gen columns NaN counts: {'gen_pt': 1, 'gen_eta': 1, 'gen_phi': 1, 'gen_q': 1}
+  gen_q values: {1.0: 71, -1.0: 65}
+
+  --- Q3 singlemu10 prompt: matched tracks n=64; gen_q vs sign(rel K_vtx) disagree: 0; deta(trk_eta-gen_eta) |.|>0.3: 6
+    rel q*dphi: median=-0.22930 rad [boot68 -0.23713,-0.22681]  68% central [-0.26414,-0.06239]  95% central [-0.29735,+0.11455]
+    rel |dphi|: median=0.22930 rad [boot68 0.22673,0.23713]  q68=0.25087  q95=0.28827
+    fix q*dphi: median=+0.06646 rad [boot68 +0.06122,+0.07631]  68% central [-0.01280,+0.15635]  95% central [-0.16781,+0.31112]
+    fix |dphi|: median=0.08085 rad [boot68 0.07641,0.08957]  q68=0.11438  q95=0.26479
+    fix closer to gen phi: 52/64; rel closer: 12; equal: 0
+
+  --- Q3 singlemu10 displaced: matched tracks n=72; gen_q vs sign(rel K_vtx) disagree: 1; deta(trk_eta-gen_eta) |.|>0.3: 5
+    rel q*dphi: median=-0.21450 rad [boot68 -0.21989,-0.20993]  68% central [-0.25906,-0.16073]  95% central [-0.28956,+0.62175]
+    rel |dphi|: median=0.22159 rad [boot68 0.21570,0.22694]  q68=0.24300  q95=0.60480
+    fix q*dphi: median=+0.18472 rad [boot68 +0.13068,+0.21110]  68% central [-0.00125,+0.41099]  95% central [-0.23598,+1.55961]
+    fix |dphi|: median=0.20592 rad [boot68 0.17150,0.24714]  q68=0.32879  q95=1.40925
+    fix closer to gen phi: 39/72; rel closer: 33; equal: 0
+
+  --- Q3 singlemu10 ALL: matched tracks n=136; gen_q vs sign(rel K_vtx) disagree: 1; deta(trk_eta-gen_eta) |.|>0.3: 11
+    rel q*dphi: median=-0.22221 rad [boot68 -0.22694,-0.21789]  68% central [-0.26306,-0.13802]  95% central [-0.29705,+0.49765]
+    rel |dphi|: median=0.22673 rad [boot68 0.22205,0.22930]  q68=0.24810  q95=0.30596
+    fix q*dphi: median=+0.09204 rad [boot68 +0.08129,+0.10565]  68% central [-0.01034,+0.33378]  95% central [-0.20495,+1.34972]
+    fix |dphi|: median=0.11109 rad [boot68 0.10446,0.12379]  q68=0.20192  q95=0.58351
+    fix closer to gen phi: 91/136; rel closer: 45; equal: 0
+
+  --- Q4 singlemu10
+    curvatureAtMuon rel!=fix: 0
+    dphi - 4*K_muon: ==0 raw (no wrap) 129/137; ==0 modulo 2^18 136/137
+    tracks with |5.6533*K_muon| >= 2^15 (phi11 ap_fixed<16,16> would wrap): 22
+    exceptions:
+     run  lumi  event  itrk       coll  rel_curvatureAtMuon  rel_curvatureAtVertex  fix_curvatureAtVertex  rel_phiAtVertex  fix_phiAtVertex    dphi  fourK  resid  rel_hitPattern
+112    1    42   4186     0  displaced                22082                  32447                  32447          -127670            26194  153864  88328  65536               3
+    ratio dphi(wrapped)/K: unique values (rounded 4dp) [-4.9035  4.    ]  K==0 tracks: 0, their dphi: []
+
+===== zmm tracks: rows=113  by coll: {'displaced': 57, 'prompt': 56}  events=45
+  Q2 differ [prompt n=56]: curvatureAtVertex=0 phiAtVertex=56 dxy=0 ptPrompt=0 ptDisplaced=0 curvatureAtMuon=0 phiAtMuon=0 phiBAtMuon=0 kSlope=0 zPosition=0 approxPromptChi2=0 approxDispChi2=0 rankPrompt=0 rankDisp=0 id=0 hitPattern=0 quality=0 sector=0 wheel=0
+  Q2 differ [displaced n=57]: curvatureAtVertex=0 phiAtVertex=57 dxy=0 ptPrompt=0 ptDisplaced=0 curvatureAtMuon=0 phiAtMuon=0 phiBAtMuon=0 kSlope=0 zPosition=0 approxPromptChi2=0 approxDispChi2=0 rankPrompt=0 rankDisp=0 id=0 hitPattern=0 quality=0 sector=0 wheel=0
+  Q2 differ [ALL n=113]: curvatureAtVertex=0 phiAtVertex=113 dxy=0 ptPrompt=0 ptDisplaced=0 curvatureAtMuon=0 phiAtMuon=0 phiBAtMuon=0 kSlope=0 zPosition=0 approxPromptChi2=0 approxDispChi2=0 rankPrompt=0 rankDisp=0 id=0 hitPattern=0 quality=0 sector=0 wheel=0
+
+===== zmm samuons: rows=113  by coll: {'displaced': 57, 'prompt': 56}  events=45
+  Q2 differ [prompt n=56]: hwPt=0 hwPhi=0 hwEta=0 hwD0=0 hwZ0=0 hwQual=0 hwCharge=0 word=0
+  Q2 differ [displaced n=57]: hwPt=0 hwPhi=0 hwEta=0 hwD0=0 hwZ0=0 hwQual=0 hwCharge=0 word=0
+  Q2 differ [ALL n=113]: hwPt=0 hwPhi=0 hwEta=0 hwD0=0 hwZ0=0 hwQual=0 hwCharge=0 word=0
+
+  gen columns NaN counts: {'gen_pt': 3, 'gen_eta': 3, 'gen_phi': 3, 'gen_q': 3}
+  gen_q values: {1.0: 60, -1.0: 50}
+
+  --- Q3 zmm prompt: matched tracks n=54; gen_q vs sign(rel K_vtx) disagree: 3; deta(trk_eta-gen_eta) |.|>0.3: 10
+    rel q*dphi: median=-0.06486 rad [boot68 -0.07005,-0.05770]  68% central [-0.10835,-0.00850]  95% central [-0.15747,+0.10216]
+    rel |dphi|: median=0.07033 rad [boot68 0.06720,0.07399]  q68=0.08701  q95=0.13635
+    fix q*dphi: median=+0.01443 rad [boot68 +0.00882,+0.01739]  68% central [-0.01568,+0.05055]  95% central [-0.15106,+0.29944]
+    fix |dphi|: median=0.02089 rad [boot68 0.01861,0.02516]  q68=0.03261  q95=0.23001
+    fix closer to gen phi: 41/54; rel closer: 13; equal: 0
+
+  --- Q3 zmm displaced: matched tracks n=56; gen_q vs sign(rel K_vtx) disagree: 3; deta(trk_eta-gen_eta) |.|>0.3: 11
+    rel q*dphi: median=-0.06728 rad [boot68 -0.07237,-0.06575]  68% central [-0.11077,+0.01042]  95% central [-0.42375,+1.11457]
+    rel |dphi|: median=0.07330 rad [boot68 0.07058,0.07557]  q68=0.08880  q95=0.91266
+    fix q*dphi: median=+0.05639 rad [boot68 +0.04402,+0.06251]  68% central [+0.01269,+0.24455]  95% central [-0.29447,+2.38914]
+    fix |dphi|: median=0.06228 rad [boot68 0.05491,0.07156]  q68=0.09402  q95=2.19767
+    fix closer to gen phi: 33/56; rel closer: 23; equal: 0
+
+  --- Q3 zmm ALL: matched tracks n=110; gen_q vs sign(rel K_vtx) disagree: 6; deta(trk_eta-gen_eta) |.|>0.3: 21
+    rel q*dphi: median=-0.06717 rad [boot68 -0.07033,-0.06402]  68% central [-0.11228,+0.00578]  95% central [-0.22426,+0.38910]
+    rel |dphi|: median=0.07145 rad [boot68 0.07033,0.07441]  q68=0.08760  q95=0.22761
+    fix q*dphi: median=+0.02751 rad [boot68 +0.02294,+0.03381]  68% central [-0.00481,+0.10472]  95% central [-0.19465,+2.03418]
+    fix |dphi|: median=0.03561 rad [boot68 0.02997,0.04273]  q68=0.07038  q95=0.73055
+    fix closer to gen phi: 74/110; rel closer: 36; equal: 0
+
+  --- Q4 zmm
+    curvatureAtMuon rel!=fix: 0
+    dphi - 4*K_muon: ==0 raw (no wrap) 109/113; ==0 modulo 2^18 112/113
+    tracks with |5.6533*K_muon| >= 2^15 (phi11 ap_fixed<16,16> would wrap): 9
+    exceptions:
+    run  lumi  event  itrk       coll  rel_curvatureAtMuon  rel_curvatureAtVertex  fix_curvatureAtVertex  rel_phiAtVertex  fix_phiAtVertex    dphi  fourK  resid  rel_hitPattern
+69    1   114  11352     2  displaced                21385                  19669                  19669           -42426           108650  151076  85540  65536               5
+    ratio dphi(wrapped)/K: unique values (rounded 4dp) [-5.1937  4.    ]  K==0 tracks: 0, their dphi: []
