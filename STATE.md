@@ -6,7 +6,7 @@ Last updated: 13 Dec 2026 14:05 PT (session on cgpu-1)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
 
 ### Current focus (14:32 PT)
-Path B inside-out, until finalized. Then outside-in. Do not mix the two (his words, see Decisions).
+Path B outside-in, until finalized. Then inside-out. Do not mix the two (his words, see Decisions).
 
 ### Where things stand
 - Path B outside-in: L1 SA muon -> HLT general track at the SA station surface (MB1 for barrel SA, ME2 for overlap/endcap), windows |dphi| < 0.08, |deta| < 0.5 barrel (his decision 13:20, "barrel 0.5 is ok"), 0.1 elsewhere, tracks pT > 2, prompt truth (r < 1 cm).
@@ -191,7 +191,7 @@ Questions put to him on 12 Dec, still open.
 - 13 Dec 13:49 PT, A. Yagil, answering "is it a good time to restart?" (my answer: not now, 5 agents running; let reader, clamp check, clamp rerun and bypass ntuple finish, report them, write the handoff, then restart; barrel-loss dig may outlive the session and leaves its results in studies/sa-loss/2026-12-13-barrel-loss-v2/): "we do as you suggested".
 
 - 13 Dec 13:53 PT: clamp test CHECKED by independent recomputation (clamp-test/check/): rows above 0.9, 307 vs 287 truth muons, 20 lost (truth |eta| 0.852-1.063, 19 of 20 wrong-sign in the release), 173 stubs differ only in eta2, forward SA identical. Study per-bin table counted SA muons (331), check counts truth muons (307); per-truth table added (per_truth_table.txt) and equals the check. Verbose KMTF (not checked): all 8 lost muons in 4 events rejected at KMTFCore.cc 1108-1111 ("kSlope has saturated"). Clamp alone trades wrong-sign SA for lost SA. To review with him before it goes into decks/report.
-- 13 Dec, read 14:32 PT, his words "lets resolve and finalize in-out" then "then we swich to out-in. dont mix" (answer to my 14:32 question, outside-in or inside-out). [D] Work now on Path B inside-out until it is finalized, then switch to outside-in. The two are kept apart (separate studies, notes and slides). Inside-out design note drafted in the reply, choices put to him.
+- 13 Dec, read 14:32 PT, his words "lets resolve and finalize in-out" then "then we swich to out-in. dont mix" (answer to my 14:32 question, outside-in or inside-out). I first read this as inside-out first (wrong). Corrected by his next words, 14:33 PT, "ok. so out-in first". [D] Finalize Path B outside-in first, then switch to inside-out. The two are kept apart (separate studies, notes and slides).
 
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
