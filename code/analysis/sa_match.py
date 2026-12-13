@@ -12,12 +12,19 @@ Step 3. Matching: dR(SA, truth-matched general track) at the muon surface (track
         ME2 plane) and at the origin (barrel: KMTF rerun phi at the vertex against the track phi at the vertex).
 
 usage: sa_match.py <probe1.root,...> <outdir> <label>
-Writes per_muon.csv (data behind every number) and summary.txt; plots in a later step.
+Writes per_muon.csv (data behind every number), summary.txt and PNG plots.
+Definitions (choices, to be shown to A. Yagil): at a muon surface, deta = eta(SA) - eta(track at the vertex), since the
+SA eta is a vertex-like eta (KMTF: fit of gen eta against kSlope; EMTF, OMTF: not checked), and dphi = phi(SA) - phi of
+the track position on the surface. Surface per SA track finder: bmtf MB1 cylinder, emtf ME2 plane, omtf shown at MB1,
+ME1/2 and ME2. At the origin (bmtf only): dphi = KMTF rerun phi at vertex - track phi at the vertex.
 """
 import sys, os, csv
 import numpy as np
 import awkward as ak
 import uproot
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
 
 TP_PT_MIN = 2.0
 SA_DETA = 0.3          # diagnostic association, step 2 (choice, to be shown to A. Yagil)
@@ -112,6 +119,51 @@ def main(fn, outdir, label):
                 v = np.abs(R[f'dphi_sa_{s}'][m]); v = v[~np.isnan(v)]
                 parts.append(f'{s} {np.median(v):.3f} ({len(v)})' if len(v) else f'{s} - (0)')
             out.append(f'  {tf} pT ({lo},{hi:g}]: ' + ', '.join(parts))
+    # step 3: SA against its truth-matched general track (both sides truth: diagnostic SA association, hit-associated track)
+    def dr(de, dp):
+        return np.sqrt(de ** 2 + dp ** 2)
+    tfn = np.array([TF_NAME.get(int(x), 'none') if not np.isnan(x) else 'none' for x in R['sa_tf']])
+    has = (R['sa'] >= 0) & (R['trk'] >= 0)
+    de = R['sa_eta'] - R['trk_eta']
+    D = {}
+    D['bmtf at MB1'] = (tfn == 'bmtf', dr(de, dphi(R['sa_phi'], R['trk_mb1_phi'])))
+    D['bmtf at origin (KMTF phi at vertex)'] = (tfn == 'bmtf', dr(de, dphi(R['sa_phiv'], R['trk_phi'])))
+    D['bmtf at origin (SA phi as stored)'] = (tfn == 'bmtf', dr(de, dphi(R['sa_phi'], R['trk_phi'])))
+    for sf in ('mb1', 'me1', 'me2'):
+        D[f'omtf at {sf.upper()}'] = (tfn == 'omtf', dr(de, dphi(R['sa_phi'], R[f'trk_{sf}_phi'])))
+    D['emtf at ME2'] = (tfn == 'emtf', dr(de, dphi(R['sa_phi'], R['trk_me2_phi'])))
+    D['emtf at ME1/2'] = (tfn == 'emtf', dr(de, dphi(R['sa_phi'], R['trk_me1_phi'])))
+    out.append('Step 3, dR(SA, truth-matched track): N with SA and track, N with a value, median, 68% and 95% quantiles, '
+               'by truth pT')
+    for name, (m0, v) in D.items():
+        for lo, hi in [(2, 1e9)] + list(zip(PT_BINS[:-1], PT_BINS[1:])):
+            m = m0 & has & (R['tp_pt'] > lo) & (R['tp_pt'] <= hi)
+            x = v[m]; x = x[~np.isnan(x)]
+            q = np.quantile(x, [0.5, 0.68, 0.95]) if len(x) else [np.nan] * 3
+            out.append(f'  {name}, pT ({lo},{hi:g}]: N {int(m.sum())}, with value {len(x)}, median {q[0]:.3f}, '
+                       f'68% {q[1]:.3f}, 95% {q[2]:.3f}')
+    # plots: one panel per case, full range 0 to 1.0 with overflow counted, truth pT bins as curves
+    cases = list(D.items())
+    fig, axs = plt.subplots(3, 3, figsize=(15, 12))
+    bins = np.linspace(0, 1.0, 51)
+    for ax, (name, (m0, v)) in zip(axs.flat, cases):
+        for lo, hi in [(2, 10), (10, 50), (50, 1e9)]:
+            m = m0 & has & (R['tp_pt'] > lo) & (R['tp_pt'] <= hi)
+            x = v[m]; nnan = int(np.isnan(x).sum()); x = x[~np.isnan(x)]
+            nof = int((x > 1.0).sum())
+            ax.hist(np.clip(x, 0, 0.9999), bins=bins, histtype='step', lw=1.5,
+                    label=f'pT ({lo},{hi:g}]: N={len(x)}, >1.0: {nof}, no value: {nnan}')
+        ax.set_title(name, fontsize=10)
+        ax.set_xlabel('dR(L1 SA, truth-matched general track)')
+        ax.set_ylabel('truth muons')
+        ax.set_yscale('log')
+        ax.legend(fontsize=7)
+    for ax in list(axs.flat)[len(cases):]:
+        ax.axis('off')
+    fig.suptitle(f'{label}. L1 SA (prompt) vs truth-matched HLT general track. CMSSW_20_1_0_pre5 PU200 D128. '
+                 f'Last bin holds overflow. Not checked.', fontsize=10)
+    fig.tight_layout()
+    fig.savefig(os.path.join(outdir, 'dr_sa_track.png'), dpi=110)
     txt = '\n'.join(out)
     print(txt)
     open(os.path.join(outdir, 'summary.txt'), 'w').write(txt + '\n')

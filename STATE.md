@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 13 Dec 2026 08:27 PT (session on cgpu-1)
+Last updated: 13 Dec 2026 09:22 PT (session on cgpu-1)
 
 ## What muhlt is about
 An alternative path for muon reconstruction at HLT, in A. Yagil's words (12 Dec 2026, about 13:29 PT):
@@ -79,6 +79,9 @@ Questions put to him on 12 Dec, still open.
 - 13 Dec, read 08:25 PT, his words "fetch the other samples", then "yes" to "copy 5 files each of SingleMuPt10, SingleMuPt100, ZMM and BsToMuMu (about 300 GB), with MinBias left for later". Go file messages/to-cc/go-samples-pre5-muon-v1.txt. File list code/samples/samples-pre5-muon-v1.txt. Copies to /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/<dataset>/, logs in .../logs/. Pilot (1 file) started 08:26 PT. Read as also yes to SingleMuPt10 in the redo (to be confirmed in the reply).
 - 13 Dec, read 08:27 PT, his words "not the full samples." and "we need a 1000 evts most". The plan is 5 files (500 events) per sample. Asked 08:27 whether 1000 is per sample or in total; the rest of the copies wait for that answer.
 - 13 Dec, read 08:34 PT, his words "what you have is OK. lets start with what we have" (answer to: 1000 events per sample or in total). Read as: start the redo now with the one SingleMuPt10 file copied (100 events) and the 200 TTbar events. The other 19 copies are not started, held until he asks.
+- 13 Dec 09:13 PT: probe-v7 jobs started (SingleMuPt10 1 file 100 ev, local; TTbar f2, f3 100 ev each, xrootd), /ceph/users/yagil/muhlt/probe-v7/. Code commit e734070.
+- Found 13 Dec, 10-event test [M, few muons, not checked]: KMTF rerun reproduces 9 of 9 stored barrel SA. SA phi at DT st1 (barrel), CSC st2 (EMTF), OMTF unclear. KMTF phiAtVertex stays within 0.04 of station-1 phi for 4 of 6 muons: not a vertex phi. KMTF "vertex" is the beam line (dxy = 0 constraint, LUT gains, KMTFCore.cc:1193), no measured vertex.
+- 13 Dec, read about 09:22 PT, his words "a." (answer to "(a) matching at the muon station ... (b) the other track finders first ... (c) the other samples"). [D] Path B outside-in from L1 SA muons: match every SA (barrel, overlap, endcap) to the general track swum out to the SA's own station. The barrel origin is left aside.
 
 ## Where files are
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
