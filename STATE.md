@@ -120,6 +120,8 @@ Questions put to him on 12 Dec, still open.
 
 - 13 Dec 13:08 PT, his answers to my 13:00 questions: "1. agree" (agent first finds why 31 barrel-edge SA muons have eta off by 0.5-1.0 before the barrel window choice 0.5 vs none), "2. try it but I want to see the plot justifying it" (duplicate cleaning at 0.001 rad into the ntuple bypass list; show him the tolerance plot), "3. yes" (independent check of the duplicate numbers and of the 31 barrel muons).
 
+- 13 Dec 13:11 PT, his words "I want all plots in artifacts". All plots on one page https://claude.ai/artifact/KxobK1RcxCMjpmXg8t7RFr ("muhlt plots 2026-12-13 13:15 PT", source pages/plots-2026-12-13/index.html); new plots get added there.
+
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/

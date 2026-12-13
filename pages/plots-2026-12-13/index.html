@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>muhlt plots 2026-12-13 13:15 PT</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:1600px;margin:20px auto;padding:0 16px;color:#14213D;background:#FBFBF8}
+img{width:100%;border:1px solid #ddd;margin:8px 0 32px;background:#fff}
+h1{font-size:28px}h2{font-size:24px;margin:40px 0 4px;border-bottom:2px solid #C2410C}h3{font-size:18px;margin:20px 0 4px}
+p{margin:4px 0;max-width:120ch}nav a{margin-right:18px;color:#C2410C}
+</style></head><body>
+<h1>muhlt plots</h1>
+<p>CMSSW_20_1_0_pre5, PU200, D128 RelVals. Prompt simulated muons (production radius below 1 cm, pT above 2 GeV). Each plot carries its full selection. The plots themselves are not independently checked. Their counts agree with the numbers that were checked, except where a section says otherwise.</p>
+<nav><a href="#win">Matching windows</a><a href="#fail">L1 emulator failures</a><a href="#dup">Duplicate cleaning</a></nav>
+
+<h2 id="win">1. Matching windows, L1 SA muon to track</h2>
+<p>Windows decided by A. Yagil: |dphi| below 0.08 at the SA station surface (MB1 for barrel SA muons, ME2 for overlap and endcap), |deta| below 0.5 in the barrel and 0.1 elsewhere, tracks above 2 GeV. Samples SingleMuPt10 500 events, SingleMuPt100 500, ZMM 435, TTbar 200, BsToMuMu 200. Folder studies/sa-match/2026-12-13-v5/plots.</p>
+<h3>dphi of the true track against the other tracks near the SA muon</h3>
+<p>The true track sits in a narrow peak well inside the cut. The neighbouring tracks are flat at about 0 to 5 per bin. Only 3 true tracks fall outside, at |dphi| 0.081 to 0.116 (one SingleMuPt100 barrel muon, two BsToMuMu overlap muons at 3 to 4 GeV).</p>
+<img src="p1_dphi_true_vs_other.png" alt="dphi true vs other">
+<h3>deta of the true track against the other tracks</h3>
+<img src="p1_deta_true_vs_other.png" alt="deta true vs other">
+<h3>Efficiency and tracks inside against the cut value</h3>
+<p>The efficiency reaches its plateau before the chosen values, and the number of tracks inside keeps rising past them. BsToMuMu overlap is the only place still gaining between 0.08 and 0.2 in dphi, from 48 to 51 of 54.</p>
+<img src="p2_scan_eff_ntrk.png" alt="scan">
+<h3>Barrel deta window, 0.2, 0.5 or none</h3>
+<p>0.2 loses 2 to 6 percent, 0.5 loses nothing among the SA muons of the standard association. Widening the association to |deta| below 1.0 shows 31 more barrel SA muons whose phi is right but whose eta is off by 0.5 to 1.0, 24 of them at truth |eta| 0.78 to 0.97. The 0.5 window misses them and no eta cut keeps them, at the cost of more tracks inside (ZMM 1.10 to 1.86). Their cause is being investigated before the window choice.</p>
+<img src="p3_barrel_deta.png" alt="barrel deta">
+<h3>BsToMuMu, dphi against pT</h3>
+<p>At low pT the loss is whether an SA muon exists at all. Between 2 and 5 GeV only 17 of 207 muons have one, and the window then keeps 15 of those 17.</p>
+<img src="p4_bstomumu_dphi_vs_pt.png" alt="bstomumu">
+
+<h2 id="fail">2. L1 emulator failures and the GMT bypass</h2>
+<p>SingleMuPt10 500 events, ZMM 260, TTbar 200. Variants are reruns of the GMT translator and cleaner on the same events with the cuts as parameters. Folder studies/sa-loss/2026-12-13-plots. New numbers not yet checked: the relevance scores of found muons (plot 2), the stub counts (plot 4), the SingleMuPt10 95 percent points (plot 5).</p>
+<h3>Endcap efficiency against |eta|</h3>
+<p>The release keeps EMTF++ tracks only at relevance 127 and loses endcap muons above |eta| 1.4, down to 6 of 80 at 2.2 to 2.4. Relevance of at least 120 recovers most of them (411 of 444).</p>
+<img src="plot1_endcap_eff_vs_eta.png" alt="endcap efficiency">
+<h3>Relevance score of the nearest EMTF++ track</h3>
+<p>No lost endcap muon has a nearby track at 127. 136 of 169 sit at 120 to 126. Found muons are at 127 in 224 of 275 cases.</p>
+<img src="plot2_relevance_nearest_track.png" alt="relevance">
+<h3>Overlap efficiency against |eta|</h3>
+<p>The loss sits at |eta| 0.83 to 1.0 and the barrel stub eta fix recovers almost all of it (130 of 133).</p>
+<img src="plot3_overlap_eff_vs_eta.png" alt="overlap efficiency">
+<h3>DT stub eta field against the muon eta</h3>
+<p>The field holds z in cm (from about -650 to 650), so 0 of 236 stubs next to overlap muons pass the 0.3 association window. With asinh(z/R), 198 of 236 pass.</p>
+<img src="plot4_dt_stub_eta_field.png" alt="dt stub eta">
+<h3>KMTF vertex phi, released against fixed</h3>
+<p>The aPhi constant wraps from 5.653 to 1.653. The fix moves the median of charge times (vertex phi minus true phi) from -0.229 to +0.066 (SingleMuPt10) and from -0.065 to +0.014 (ZMM), but the ZMM 95 percent point grows from 0.136 to 0.230.</p>
+<img src="plot5_kmtf_vertex_phi.png" alt="kmtf">
+<h3>Unmatched SA muons per event, by variant</h3>
+<p>Only removing the relevance cut costs much, about 0.7 to 0.8 per event. Relevance of at least 120 with the stub fix adds 0.03 to 0.05. These include pileup muons, so they are an upper bound on fakes.</p>
+<img src="plot6_unmatched_per_event.png" alt="unmatched">
+
+<h2 id="dup">3. Duplicate cleaning by stub position</h2>
+<p>Variant r120bz. SingleMuPt10 500 events, ZMM 260, TTbar 200. Folder studies/sa-loss/2026-12-13-v3-dedup/plots. Not independently checked yet. The check is running.</p>
+<h3>Distance in phi between stubs in the same chamber, before cleaning</h3>
+<p>Stubs of one muon seen by two track finders sit at |dphi| = 0 in 952 of 964 pairs. The other 12 lie at 0.004 to 0.021 rad and are OMTF-EMTF pairs, which the release cleaning already handles. No pair from two different muons shares a chamber. Distinct stubs in one chamber, the risk of a wide window, spread from 1e-4 to about 1 rad.</p>
+<img src="dphi_pairs.png" alt="dphi pairs">
+<h3>Output against the tolerance</h3>
+<p>A python copy of the cleaner reproduces the emulator outputs in every event. Every tolerance from 0 to pi gives the same output, so the same-chamber requirement with equal phi does the work, and the data set no upper limit.</p>
+<img src="tolerance_scan.png" alt="tolerance scan">
+<h3>Option off against on (0.001 rad)</h3>
+<p>Barrel duplicates 27 to 19, 13 to 3, 4 to 2. Overlap 29 to 22, 7 to 6, 4 to 2. Endcap unchanged. Unmatched SA per event 0.188 to 0.118, 0.223 to 0.104, 0.130 to 0.095. One ZMM barrel muon is lost. It is still triggered by an OMTF muon at dR 0.101.</p>
+<img src="dups_unmatched.png" alt="dups">
+</body></html>
