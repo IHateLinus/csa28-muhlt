@@ -108,6 +108,8 @@ Questions put to him on 12 Dec, still open.
 
 - 13 Dec 12:17 PT, his words "run 1 w agent / run 2 w agent / do 3 w agent / 4 is odd but not important now": agents started for (1) independent recompute of the GMT bypass, (2) bypass SA list (relevance >= 120 + barrel stub eta from z) into the ntuple as l1sb (probe-v9) and window study v6 stored vs bypass, (3) duplicate cleaning by stub position in the bypass cleaner. (4) file-to-file loss difference: not now.
 
+- 13 Dec 12:25 PT, his words "yes to both. agents. prepare a simple set of slides with one for each issue as part of a presentation of the muHLT overall. launch the real bypass test. agent. yes to both proposals. agent(s)". Read as: joint report draft, BsToMuMu with the last file, probe-v9 window check when ready, muHLT overview deck with one slide per issue, real bypass recomputation from the EDM outputs and truth ntuples. Agents started 12:26 for the bypass test, the report draft (reports/), the overview deck; the probe-v9 agent was told to add the last BsToMuMu file.
+
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
