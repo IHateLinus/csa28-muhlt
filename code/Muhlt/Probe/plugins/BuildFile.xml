@@ -12,6 +12,7 @@
 <use name="DataFormats/GeometrySurface"/>
 <use name="SimDataFormats/TrackingAnalysis"/>
 <use name="SimDataFormats/Associations"/>
+<use name="DataFormats/L1TrackTrigger"/>
 <use name="MagneticField/Engine"/>
 <use name="MagneticField/Records"/>
 <use name="TrackingTools/GeomPropagators"/>

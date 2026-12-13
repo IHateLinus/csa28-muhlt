@@ -11,7 +11,7 @@ Per truth muon (signal TrackingParticle, |pdgId|=13, with a hit-associated gener
 Also, per object: number of general tracks that are NOT truth-matched to a signal muon, with pT > trkPtMin,
 within DeltaR < x, versus x (the pileup load of a cone).
 
-usage: dr_probe.py <probe.root> <outdir> <label>
+usage: dr_probe.py <probe1.root,probe2.root,...> <outdir> <label>
 Writes PNG plots and a CSV table of the per-muon values (the data behind every number).
 """
 import sys, os
@@ -40,8 +40,7 @@ def dr(e1, p1, e2, p2):
 
 def main(fn, outdir, label):
     os.makedirs(outdir, exist_ok=True)
-    t = uproot.open(fn)['probe/t']
-    a = t.arrays(library='ak')
+    a = ak.concatenate([uproot.open(f)['probe/t'].arrays(library='ak') for f in fn.split(',')])
     nev = len(a)
 
     rows = []  # per truth muon
@@ -52,6 +51,7 @@ def main(fn, outdir, label):
         trk_eta = np.asarray(e.trk_eta); trk_phi = np.asarray(e.trk_phi); trk_pt = np.asarray(e.trk_pt)
         trk_oe = np.asarray(e.trk_ots_eta); trk_op = np.asarray(e.trk_ots_phi); trk_tp = np.asarray(e.trk_tp)
         l1tk_eta = np.asarray(e.l1tk_eta); l1tk_phi = np.asarray(e.l1tk_phi)
+        l1tk_tp = np.asarray(e.l1tk_tp) if 'l1tk_tp' in a.fields else np.full(len(l1tk_eta), -1)
         sa_sel = np.asarray(e.l1sa_kind) == 0
         l1sa_oe = np.asarray(e.l1sa_ots_eta)[sa_sel]; l1sa_op = np.asarray(e.l1sa_ots_phi)[sa_sel]
         l2_oe = np.asarray(e.l2_ots_eta); l2_op = np.asarray(e.l2_ots_phi)
@@ -61,13 +61,16 @@ def main(fn, outdir, label):
 
         for k in range(len(tp_pt)):
             j = tp_trk[k]
-            r = dict(event=int(e.evt), tp=k, tp_pt=float(tp_pt[k]), tp_eta=float(e.tp_eta[k]),
+            r = dict(event=int(e.evt), l1mu_accept=int(np.sum(np.asarray(e.gt_pass)) > 0), tp=k, tp_pt=float(tp_pt[k]), tp_eta=float(e.tp_eta[k]),
                      has_trk=int(j >= 0), trk_pt=np.nan, dr_l1tk=np.nan, dr_l1sa_ots=np.nan, dr_l2_ots=np.nan,
-                     trk_ots_ok=0)
+                     trk_ots_ok=0, n_l1tk_truth=int(np.sum(l1tk_tp == k)), dr_l1tk_truth=np.nan)
             if j >= 0:
                 r['trk_pt'] = float(trk_pt[j])
                 if len(l1tk_eta):
                     r['dr_l1tk'] = float(dr(trk_eta[j], trk_phi[j], l1tk_eta, l1tk_phi).min())
+                tm = l1tk_tp == k  # L1 tracker muons whose L1 track is truth-matched to this muon
+                if tm.any():
+                    r['dr_l1tk_truth'] = float(dr(trk_eta[j], trk_phi[j], l1tk_eta[tm], l1tk_phi[tm]).min())
                 if trk_oe[j] > -900:
                     r['trk_ots_ok'] = 1
                     if len(l1sa_oe):
@@ -96,7 +99,9 @@ def main(fn, outdir, label):
     sel = (R['tp_pt'] > TP_PT_MIN) & (R['has_trk'] == 1)
     ntp = int(((R['tp_pt'] > TP_PT_MIN)).sum())
     nsel = int(sel.sum())
-    summary = [f'{label}: {nev} events, {ntp} truth muons pT>{TP_PT_MIN}, {nsel} with a matched general track']
+    nacc = int(np.sum([np.sum(np.asarray(x)) > 0 for x in a.gt_pass]))
+    summary = [f'{label}: {nev} events ({nacc} with an L1 muon accept), {ntp} truth muons pT>{TP_PT_MIN}, '
+               f'{nsel} with a matched general track ({int((sel & (R["l1mu_accept"] == 1)).sum())} in L1-muon-accepted events)']
 
     xs = np.linspace(0, DR_MAX, 101)
 
@@ -131,14 +136,17 @@ def main(fn, outdir, label):
         fig.savefig(os.path.join(outdir, fig_name + '.png'), dpi=110)
         plt.close(fig)
 
-    panel('plot1_l1tk_origin', 'Plot 1. L1 tracker muon vs general track, at the origin',
-          [('L1 tracker muon', R['dr_l1tk'])], [('L1 tracker muon', load['l1tk'])])
-    panel('plot2_ots', 'Plot 2. L1 standalone (prompt) and L2 muon vs general track, at outer tracker surface',
+    n_truth = int((sel & (R['n_l1tk_truth'] > 0)).sum())
+    summary.append(f'truth-matched L1 tracker muon exists for {n_truth} of {nsel} truth muons with a matched track')
+    panel('plot1_l1tk_origin', 'Plot 1. L1 tracker muon (truth-matched via its L1 track) vs general track, at the origin',
+          [('L1 tk muon, truth-matched', R['dr_l1tk_truth']), ('L1 tk muon, nearest (any)', R['dr_l1tk'])],
+          [('L1 tracker muon', load['l1tk'])])
+    panel('plot2_ots', 'Plot 2. L1 standalone (prompt) and L2 muon, NEAREST object (not truth-matched), vs general track, at outer tracker surface',
           [('L1 standalone prompt', R['dr_l1sa_ots']), ('L2 muon', R['dr_l2_ots'])],
           [('L1 standalone prompt', load['l1sa']), ('L2 muon', load['l2'])])
 
     # pT-binned medians and counts at 0.1 (counts only, no rates on small samples)
-    for name, key in [('l1tk', 'dr_l1tk'), ('l1sa_ots', 'dr_l1sa_ots'), ('l2_ots', 'dr_l2_ots')]:
+    for name, key in [('l1tk_truth', 'dr_l1tk_truth'), ('l1tk', 'dr_l1tk'), ('l1sa_ots', 'dr_l1sa_ots'), ('l2_ots', 'dr_l2_ots')]:
         for lo, hi in zip(PT_BINS[:-1], PT_BINS[1:]):
             s = sel & (R['tp_pt'] >= lo) & (R['tp_pt'] < hi)
             v = R[key][s]

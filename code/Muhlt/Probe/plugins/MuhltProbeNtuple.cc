@@ -30,6 +30,8 @@
 #include "DataFormats/GeometrySurface/interface/Plane.h"
 #include "SimDataFormats/TrackingAnalysis/interface/TrackingParticle.h"
 #include "SimDataFormats/Associations/interface/TrackToTrackingParticleAssociator.h"
+#include "SimDataFormats/Associations/interface/TTTrackAssociationMap.h"
+#include "DataFormats/L1TrackTrigger/interface/TTTypes.h"
 #include "MagneticField/Engine/interface/MagneticField.h"
 #include "MagneticField/Records/interface/IdealMagneticFieldRecord.h"
 #include "TrackingTools/GeomPropagators/interface/Propagator.h"
@@ -61,6 +63,7 @@ private:
   edm::EDGetTokenT<l1t::P2GTAlgoBlockMap> gtTok_;
   edm::EDGetTokenT<TrackingParticleCollection> tpTok_;
   edm::EDGetTokenT<reco::TrackToTrackingParticleAssociator> assocTok_;
+  edm::EDGetTokenT<TTTrackAssociationMap<Ref_Phase2TrackerDigi_>> l1TrkAssocTok_;
   edm::ESGetToken<MagneticField, IdealMagneticFieldRecord> fieldTok_;
   // along momentum: from the origin and from a track's outer state outwards. opposite: L2 inwards.
   edm::ESGetToken<Propagator, TrackingComponentsRecord> propAlongTok_, propOppTok_;
@@ -85,6 +88,8 @@ private:
   // L1 tracker muons
   std::vector<float> l1tkPt_, l1tkEta_, l1tkPhi_, l1tkZ0_, l1tkD0_, l1tkOtsEta_, l1tkOtsPhi_;
   std::vector<int> l1tkQ_, l1tkQual_, l1tkNSt_;
+  // truth of the L1 track of the L1 tracker muon: index in tp_ arrays (signal muon) or -1; pdgId of its TP (0: none)
+  std::vector<int> l1tkTp_, l1tkTpPdg_;
   // L1 standalone muons, prompt (kind 0) and displaced (kind 1)
   std::vector<float> l1saPt_, l1saEta_, l1saPhi_, l1saZ0_, l1saD0_, l1saOtsEta_, l1saOtsPhi_;
   std::vector<int> l1saQ_, l1saQual_, l1saKind_;
@@ -106,6 +111,7 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
       gtTok_(consumes(p.getParameter<edm::InputTag>("gtAlgoBlocks"))),
       tpTok_(consumes(p.getParameter<edm::InputTag>("trackingParticles"))),
       assocTok_(consumes(p.getParameter<edm::InputTag>("trackAssociator"))),
+      l1TrkAssocTok_(consumes(p.getParameter<edm::InputTag>("l1TrackAssociator"))),
       fieldTok_(esConsumes()),
       propAlongTok_(esConsumes(edm::ESInputTag("", p.getParameter<std::string>("propagatorAlong")))),
       propOppTok_(esConsumes(edm::ESInputTag("", p.getParameter<std::string>("propagatorOpposite")))),
@@ -136,7 +142,7 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
   B("trk_ots_eta", trkOtsEta_); B("trk_ots_phi", trkOtsPhi_); B("trk_ots_r", trkOtsR_); B("trk_ots_z", trkOtsZ_);
   B("l1tk_pt", l1tkPt_); B("l1tk_eta", l1tkEta_); B("l1tk_phi", l1tkPhi_); B("l1tk_q", l1tkQ_);
   B("l1tk_z0", l1tkZ0_); B("l1tk_d0", l1tkD0_); B("l1tk_qual", l1tkQual_); B("l1tk_nst", l1tkNSt_);
-  B("l1tk_ots_eta", l1tkOtsEta_); B("l1tk_ots_phi", l1tkOtsPhi_);
+  B("l1tk_ots_eta", l1tkOtsEta_); B("l1tk_ots_phi", l1tkOtsPhi_); B("l1tk_tp", l1tkTp_); B("l1tk_tp_pdg", l1tkTpPdg_);
   B("l1sa_pt", l1saPt_); B("l1sa_eta", l1saEta_); B("l1sa_phi", l1saPhi_); B("l1sa_q", l1saQ_);
   B("l1sa_z0", l1saZ0_); B("l1sa_d0", l1saD0_); B("l1sa_qual", l1saQual_); B("l1sa_kind", l1saKind_);
   B("l1sa_ots_eta", l1saOtsEta_); B("l1sa_ots_phi", l1saOtsPhi_);
@@ -180,7 +186,7 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
                   &l1saEta_, &l1saPhi_, &l1saZ0_, &l1saD0_, &l1saOtsEta_, &l1saOtsPhi_, &l2Pt_, &l2Eta_, &l2Phi_,
                   &l2OtsEta_, &l2OtsPhi_, &l2OtsR_, &l2OtsZ_, &l3Pt_, &l3Eta_, &l3Phi_})
     v->clear();
-  for (auto* v : {&tpQ_, &tpMotherId_, &tpTrk_, &trkQ_, &trkNHits_, &trkTp_, &l1tkQ_, &l1tkQual_, &l1tkNSt_, &l1saQ_,
+  for (auto* v : {&tpQ_, &tpMotherId_, &tpTrk_, &trkQ_, &trkNHits_, &trkTp_, &l1tkQ_, &l1tkQual_, &l1tkNSt_, &l1tkTp_, &l1tkTpPdg_, &l1saQ_,
                   &l1saQual_, &l1saKind_, &l2Q_, &l2NHits_, &l3Q_, &l3Type_})
     v->clear();
   gtName_.clear();
@@ -276,7 +282,21 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
   }
 
   // L1 tracker muons: helix from (0,0,z0) with the L1 kinematics
+  const auto& l1TrkAssoc = ev.get(l1TrkAssocTok_);
   for (const auto& m : ev.get(l1TkTok_)) {
+    int l1tp = -1, l1pdg = 0;
+    if (m.trkPtr().isNonnull()) {
+      const TrackingParticlePtr& tpp = l1TrkAssoc.findTrackingParticlePtr(m.trkPtr());
+      if (tpp.isNonnull()) {
+        l1pdg = tpp->pdgId();
+        if (tpp.id() == tpH.id())
+          l1tp = tpIndexOfKey[tpp.key()];
+        else
+          edm::LogWarning("MuhltProbe") << "L1 track truth points to another TP collection; l1tk_tp left -1";  // FIXME if seen
+      }
+    }
+    l1tkTp_.push_back(l1tp);
+    l1tkTpPdg_.push_back(l1pdg);
     l1tkPt_.push_back(m.phPt());
     l1tkEta_.push_back(m.phEta());
     l1tkPhi_.push_back(m.phPhi());

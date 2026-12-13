@@ -40,6 +40,7 @@ process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
     gtAlgoBlocks=cms.InputTag('l1tGTAlgoBlockProducer'),
     trackingParticles=cms.InputTag('mix', 'MergedTrackTruth'),
     trackAssociator=cms.InputTag('hltTrackAssociatorByHits'),
+    l1TrackAssociator=cms.InputTag('TTTrackAssociatorFromPixelDigis', 'Level1TTTracks'),  # truth of l1tTTTracksFromTrackletEmulation, the GMT input
     propagatorAlong=cms.string('SteppingHelixPropagatorAlong'),
     propagatorOpposite=cms.string('SteppingHelixPropagatorOpposite'),
     # outer tracker surface: cylinder r = 110 cm closed by planes at |z| = 270 cm (choice, to be checked vs D128)
