@@ -57,7 +57,10 @@ Questions put to him on 12 Dec, still open.
 - 12 Dec, answered 16:14 PT, "go for the 200 etvs". Two jobs started 16:14 (probe-v2, one per pre5 TTbar file).
 - Found 16:15 (10 events, [M]). Path A HLT muons exist in events with no L1 muon seed fired. All of them point to an L1 tracker muon (dR < 0.03). Reason from the menu: muon reco (HLTMuonsSequence) also runs inside PF-based paths (jets, taus, MET, scouting, MC paths) without an L1 muon filter, and is seeded by all L1 tracker muons. So the L1 muon accept must be applied by us, to both paths alike.
 
+- 12 Dec, answered 16:53 PT, "lets do both. we start by looking at a web page and if need to save, will copy". Output area: each study gets a private claude.ai web page for viewing (plots, counts, notes), and the files also go to the record repo under studies/<study>/<version>/ (pushed once GitHub credentials exist on cgpu-1).
+
 ## Where files are
+- dR probe 2026-12-12-v1: page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
 - muhlt release area: /ceph/users/yagil/muhlt/CMSSW_20_1_0_pre5
 - Record repo: ~/csa28/exchange/muhlt (IHateLinus/csa28-muhlt)
 - Work area: ~/csa28/muhlt
