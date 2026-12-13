@@ -1,0 +1,10 @@
+TTbar 200 events. Prompt truth muons (r < 1 cm, pT > 2). A = l1sb without dedup (probe-v9), B = l1sb with dedup 0.001 rad (probe-v10). Columns: N, SA, >1SA, in/N5, trk mean, >1, nearest, 5b in/N
+region              list            N          SA        >1SA       in/N5    trk mean          >1     nearest     5b in/N
+barrel |eta|<0.83   A              66          44           4       44/44        1.27          11       44/44       52/52
+barrel |eta|<0.83   B              66          44           2       44/44        1.27          11       44/44       52/52
+overlap 0.83-1.24   A              25          19           4       19/19        1.21           4       18/19       19/21
+overlap 0.83-1.24   B              25          19           2       19/19        1.16           3       18/19       19/21
+endcap 1.24-2.4     A              34          28           3       28/28        1.43           9       27/28       28/28
+endcap 1.24-2.4     B              34          28           3       28/28        1.43           9       27/28       28/28
+|eta|>2.4           A               5           0           0         0/0           -           0         0/0         0/0
+|eta|>2.4           B               5           0           0         0/0           -           0         0/0         0/0

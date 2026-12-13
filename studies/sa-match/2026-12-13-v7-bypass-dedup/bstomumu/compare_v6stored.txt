@@ -1,0 +1,10 @@
+BsToMuMu 586 events. Prompt truth muons (r < 1 cm, pT > 2). A = stored l1sa (probe-v9), B = l1sb with dedup 0.001 rad (probe-v10). Columns: N, SA, >1SA, in/N5, trk mean, >1, nearest, 5b in/N
+region              list            N          SA        >1SA       in/N5    trk mean          >1     nearest     5b in/N
+barrel |eta|<0.83   A             404         115           9     114/115        1.28          27     111/114     135/137
+barrel |eta|<0.83   B             404         126          12     116/126        1.17          25     114/116     133/138
+overlap 0.83-1.24   A             203          85          10       80/84        1.08          10       76/80      81/104
+overlap 0.83-1.24   B             203         104          11      94/103        1.00           8       89/94      93/123
+endcap 1.24-2.4     A             479          96          10       94/95        1.15          14       90/94      94/107
+endcap 1.24-2.4     B             479         152          20     150/151        1.15          22     143/150     147/162
+|eta|>2.4           A             120           0           0         0/0           -           0         0/0         0/0
+|eta|>2.4           B             120           1           0         1/1        1.00           0         1/1         1/1

@@ -1,0 +1,10 @@
+ZMM 435 events. Prompt truth muons (r < 1 cm, pT > 2). A = stored l1sa (probe-v9), B = l1sb with dedup 0.001 rad (probe-v10). Columns: N, SA, >1SA, in/N5, trk mean, >1, nearest, 5b in/N
+region              list            N          SA        >1SA       in/N5    trk mean          >1     nearest     5b in/N
+barrel |eta|<0.83   A             238         198           5     198/198        1.16          30     197/198     225/225
+barrel |eta|<0.83   B             238         205           5     205/205        1.13          25     204/205     225/227
+overlap 0.83-1.24   A             129          96           7       96/96        1.04           4       96/96       97/97
+overlap 0.83-1.24   B             129         128          10     128/128        1.04           5     128/128     128/128
+endcap 1.24-2.4     A             278         242          45     241/241        1.20          45     239/241     241/241
+endcap 1.24-2.4     B             278         254          47     253/253        1.20          47     251/253     253/253
+|eta|>2.4           A             228           0           0         0/0           -           0         0/0         0/0
+|eta|>2.4           B             228           2           0         2/2        1.00           0         2/2         2/2
