@@ -1,0 +1,15 @@
+<section id="kmtf-other-wraps">
+<h2>Three smaller fixed-point overflows in the same propagation step</h2>
+<p>Two change nothing. One changes the vertex phi of one track per sample.</p>
+<table>
+<tr><th>Where</th><th>Value</th><th>Becomes</th><th>Effect</th></tr>
+<tr><td>KMTFCore.cc:582</td><td>aPhiB[0] = -2.02 in ap_fixed&lt;14,1&gt;</td><td>-0.020</td><td>Overwritten at step 1, none seen</td></tr>
+<tr><td>KMTFCore.cc:584</td><td>bPhiB[0] = -1 in ap_ufixed&lt;15,1&gt;</td><td>+1.0</td><td>Overwritten at step 1, none seen</td></tr>
+<tr><td>KMTFCore.cc:570</td><td>the 16-bit product of the wrapped constant and K</td><td>wraps for |K| above 19820</td><td>vertex phi of 1 low-pT track per sample</td></tr>
+</table>
+<p style="margin-top:40px">All other configured KMTF constants are in range and only quantised. bPhiB[0] = -1 goes into an unsigned type, a sign or type error with no effect today.</p>
+<p>With the correct 5.653 the 16-bit product would overflow for |K| above 5796, pT below about 4.5 GeV, so a fix must widen the product too.</p>
+<p class="source">Same reruns as the previous slide. Gain lookup tables in packedGainLUTs.root not checked.</p>
+<p class="pg">5</p>
+<aside>Compiled test and rerun, checked by an independent recomputation. These matter once aPhi[0] is fixed.</aside>
+</section>

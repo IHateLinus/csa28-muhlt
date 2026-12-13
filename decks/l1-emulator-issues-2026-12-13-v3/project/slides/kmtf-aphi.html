@@ -1,0 +1,29 @@
+<section id="kmtf-aphi">
+<h2>The barrel Kalman track finder propagates phi to the vertex with a wrapped constant</h2>
+<div class="cols">
+<div class="col">
+<h3>What happens</h3>
+<ul>
+<li>The step from station 1 to the vertex multiplies the curvature by aPhi[0] = 5.653.</li>
+<li>The code holds it in ap_fixed&lt;15,2&gt;, range -2 to 2. Compiled with the release HLS headers it becomes 1.653.</li>
+<li>Only the vertex phi of the KMTF tracks changes. Every other track field and every SA muon is bit for bit identical after the fix.</li>
+<li>A search of the release finds no reader of the vertex phi apart from printouts.</li>
+</ul>
+<p class="code">KMTFCore.cc:570<br>ap_fixed&lt;BITSPARAM+1,2&gt;(aPhi_[step-1]) * K</p>
+</div>
+<div class="col">
+<h3>q times (vertex phi minus true phi), median in rad</h3>
+<table>
+<tr><th>Sample</th><th>released</th><th>fixed</th></tr>
+<tr><td>SingleMuPt10, 64 tracks</td><td>-0.229</td><td>+0.067</td></tr>
+<tr><td>ZMM, 54 tracks</td><td>-0.065</td><td>+0.014</td></tr>
+</table>
+<p>The fixed value is closer to the true phi for 52 of 64 and 41 of 54 tracks.</p>
+<p>A bias of about +0.07 rad remains at 10 GeV, not understood. In ZMM the 95% point of |vertex phi minus true phi| grows from 0.136 to 0.230 rad.</p>
+<p>KMTF displaced tracks do not clearly improve, closer for 39 of 72 and 33 of 56, and get large tails.</p>
+</div>
+</div>
+<p class="source">One SingleMuPt10 file, 100 events, and one ZMM file, 84 events. KMTF prompt tracks matched to a generator muon. The fix gives the constant two more integer bits and the product 18 bits.</p>
+<p class="pg">4</p>
+<aside>Measured on released and fixed reruns. Checked by an independent recomputation. The L1 SA muons use phi at station 1 and are not affected. The fix removes the wrap but leaves a bias, so the vertex constraint may need retuning.</aside>
+</section>

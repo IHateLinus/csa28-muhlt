@@ -86,7 +86,7 @@ Muons lost here are missing from everything downstream that uses the L1 SA muons
 
 ### Suggested fix
 
-Lower the required relevance score, or replace the equality with a threshold chosen with the EMTF++ developers. Section "Measured effect of loosening the cuts" gives the gain and the cost for a threshold of 120.
+Replace the equality with a lower threshold. Section "Measured effect of loosening the cuts" gives the gain and the cost for a threshold of 120.
 We do not know why the cut is set at 127. If it is meant to stand in for a not yet tuned network output, the threshold should be revisited together with the relevance table. [I]
 
 ## Issue 2. Barrel stubs carry z in the eta field, so OMTF candidates get no DT stubs
