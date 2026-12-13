@@ -1,0 +1,41 @@
+TTbar pre5 PU200 D128, 200 ev: 200 events, 164 truth muons pT>2.0 GeV (signal TP), 151 with a hit-matched general track
+
+All truth muons pT>2, |eta| any
+pT bin | N | with L1 tk | missing L1 tk | of missing: any muon hit, >=1 st, >=2 st, >=3 st | of missing: L1 track, L1 SA dR<0.5, truth L2 | of with-L1tk: >=2 st
+[2,5) | 38 | 11 | 27 | 14, 13, 9, 6 | 13, 2, 2 | 10
+[5,10) | 34 | 19 | 15 | 15, 13, 12, 11 | 12, 7, 0 | 19
+[10,20) | 23 | 9 | 14 | 14, 14, 14, 13 | 11, 14, 2 | 8
+[20,50) | 45 | 23 | 22 | 22, 21, 21, 20 | 20, 21, 2 | 23
+[50,inf) | 24 | 17 | 7 | 7, 7, 7, 6 | 5, 5, 0 | 17
+
+|eta| in [0,0.8)
+pT bin | N | with L1 tk | missing L1 tk | of missing: any muon hit, >=1 st, >=2 st, >=3 st | of missing: L1 track, L1 SA dR<0.5, truth L2 | of with-L1tk: >=2 st
+[2,5) | 22 | 2 | 20 | 9, 9, 6, 3 | 11, 1, 0 | 2
+[5,10) | 16 | 5 | 11 | 11, 11, 10, 9 | 10, 7, 0 | 5
+[10,20) | 11 | 1 | 10 | 10, 10, 10, 10 | 8, 10, 1 | 1
+[20,50) | 25 | 6 | 19 | 19, 19, 19, 18 | 19, 19, 1 | 6
+[50,inf) | 10 | 5 | 5 | 5, 5, 5, 4 | 4, 4, 0 | 5
+
+|eta| in [0.8,1.2)
+pT bin | N | with L1 tk | missing L1 tk | of missing: any muon hit, >=1 st, >=2 st, >=3 st | of missing: L1 track, L1 SA dR<0.5, truth L2 | of with-L1tk: >=2 st
+[2,5) | 6 | 5 | 1 | 1, 1, 0, 0 | 1, 1, 0 | 4
+[5,10) | 9 | 7 | 2 | 2, 2, 2, 2 | 2, 0, 0 | 7
+[10,20) | 4 | 2 | 2 | 2, 2, 2, 1 | 2, 2, 0 | 1
+[20,50) | 5 | 5 | 0 | 0, 0, 0, 0 | 0, 0, 0 | 5
+[50,inf) | 5 | 4 | 1 | 1, 1, 1, 1 | 1, 0, 0 | 4
+
+|eta| in [1.2,2.4)
+pT bin | N | with L1 tk | missing L1 tk | of missing: any muon hit, >=1 st, >=2 st, >=3 st | of missing: L1 track, L1 SA dR<0.5, truth L2 | of with-L1tk: >=2 st
+[2,5) | 6 | 4 | 2 | 2, 2, 2, 2 | 1, 0, 1 | 4
+[5,10) | 7 | 7 | 0 | 0, 0, 0, 0 | 0, 0, 0 | 7
+[10,20) | 8 | 6 | 2 | 2, 2, 2, 2 | 1, 2, 1 | 6
+[20,50) | 14 | 12 | 2 | 2, 2, 2, 2 | 1, 2, 1 | 12
+[50,inf) | 9 | 8 | 1 | 1, 1, 1, 1 | 0, 1, 0 | 8
+
+|eta| in [2.4,9)
+pT bin | N | with L1 tk | missing L1 tk | of missing: any muon hit, >=1 st, >=2 st, >=3 st | of missing: L1 track, L1 SA dR<0.5, truth L2 | of with-L1tk: >=2 st
+[2,5) | 4 | 0 | 4 | 2, 1, 1, 1 | 0, 0, 1 | 0
+[5,10) | 2 | 0 | 2 | 2, 0, 0, 0 | 0, 0, 0 | 0
+[10,20) | 0 | 0 | 0 | 0, 0, 0, 0 | 0, 0, 0 | 0
+[20,50) | 1 | 0 | 1 | 1, 0, 0, 0 | 0, 0, 0 | 0
+[50,inf) | 0 | 0 | 0 | 0, 0, 0, 0 | 0, 0, 0 | 0

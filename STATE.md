@@ -61,9 +61,14 @@ Questions put to him on 12 Dec, still open.
 
 - 12 Dec 17:0x PT, his words: "rebin truth matched plot and set upper bound at 0.1 indicate counts of overflow bin" (done). "for oy=utside in, I would take the L1 muon and match it to the outer tracker at the origin, rather than swim a poorly measured object out. or, I would use L2 muons, and compare these to the track at the outer tracker radius. all truth matched". Two outside-in options: (1) L1 muon vs track at the origin, (2) L2 vs track at the outer tracker surface. All objects truth-matched. L1 tk via L1 track truth, L2 via muon hits (MuonAssociatorByHits). Open: L1 standalone truth rule (proposed dR(SA, truth at vertex) < 0.5); whether outside-in option (1) also requires muon hits.
 - Open candidate (not checked): only 78 of 151 truth muons (TTbar 200 ev) have a truth-matched L1 tracker muon, loss mostly in the central barrel, where L1 standalone muons often exist.
+- 12 Dec, message read 19:47 PT, his words: "OK with larger DR, but also open plot x-axis range / obsolutely require muon hits and standalone quality cut(s) / check missing muons as a function of pT truth. Confirm if these have hits..".
+  - [D] L1 standalone truth rule: dR(SA, truth muon at the vertex) < 0.5 (read as his answer to the 17:33 proposal; "OK with larger DR").
+  - [D] Outside-in option (1) (L1 muon at the origin) requires muon hits and standalone quality cut(s). Which cuts: open, to be proposed.
+  - Done: dR plots with right panel 0 to 1.0 (studies/dr-probe/2026-12-12-v5). Missing L1 tk muons vs truth pT with muon sim hits (same place).
+  - Candidate (not checked), TTbar 200 ev: barrel |eta|<0.8 pT>10, 34 of 46 truth muons have no L1 tk muon. All 34 have DT sim hits in >=2 stations, 31 have a truth L1 track, 33 an L1 SA within 0.5, none any L1 tk muon or Path A HLT muon within 0.1, 2 a truth L2. 0.8<|eta|<2.4 pT>10: 8 of 45 missing.
 
 ## Where files are
-- dR probe, latest 2026-12-12-v4 (studies/dr-probe/2026-12-12-v4, ntuples /ceph/users/yagil/muhlt/probe-v5/). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
+- dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
 - muhlt release area: /ceph/users/yagil/muhlt/CMSSW_20_1_0_pre5
 - Record repo: ~/csa28/exchange/muhlt (IHateLinus/csa28-muhlt)
 - Work area: ~/csa28/muhlt

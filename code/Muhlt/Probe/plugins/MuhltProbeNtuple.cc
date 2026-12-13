@@ -5,7 +5,9 @@
 // No Path B reconstruction here: this is the input for the DeltaR study.
 
 #include <cmath>
+#include <map>
 #include <memory>
+#include <set>
 #include <string>
 #include <vector>
 
@@ -29,6 +31,11 @@
 #include "DataFormats/GeometrySurface/interface/Cylinder.h"
 #include "DataFormats/GeometrySurface/interface/Plane.h"
 #include "SimDataFormats/TrackingAnalysis/interface/TrackingParticle.h"
+#include "SimDataFormats/TrackingHit/interface/PSimHitContainer.h"
+#include "DataFormats/MuonDetId/interface/DTChamberId.h"
+#include "DataFormats/MuonDetId/interface/CSCDetId.h"
+#include "DataFormats/MuonDetId/interface/RPCDetId.h"
+#include "DataFormats/MuonDetId/interface/GEMDetId.h"
 #include "SimDataFormats/Associations/interface/TrackToTrackingParticleAssociator.h"
 #include "SimDataFormats/Associations/interface/TTTrackAssociationMap.h"
 #include "DataFormats/L1TrackTrigger/interface/TTTypes.h"
@@ -65,6 +72,9 @@ private:
   edm::EDGetTokenT<TrackingParticleCollection> tpTok_;
   edm::EDGetTokenT<reco::TrackToTrackingParticleAssociator> assocTok_;
   edm::EDGetTokenT<TTTrackAssociationMap<Ref_Phase2TrackerDigi_>> l1TrkAssocTok_;
+  edm::EDGetTokenT<std::vector<TTTrack<Ref_Phase2TrackerDigi_>>> l1TrkTok_;
+  // muon PSimHits of the signal interaction: DT, CSC, RPC, GEM, ME0 (in this order)
+  std::vector<edm::EDGetTokenT<edm::PSimHitContainer>> muSimHitToks_;
   edm::ESGetToken<MagneticField, IdealMagneticFieldRecord> fieldTok_;
   // along momentum: from the origin and from a track's outer state outwards. opposite: L2 inwards.
   edm::ESGetToken<Propagator, TrackingComponentsRecord> propAlongTok_, propOppTok_;
@@ -83,6 +93,11 @@ private:
   std::vector<float> tpPt_, tpEta_, tpPhi_, tpVx_, tpVy_, tpVz_, tpOtsEta_, tpOtsPhi_, tpOtsR_, tpOtsZ_;
   std::vector<int> tpQ_, tpMotherId_, tpTrk_;
   std::vector<float> tpTrkQual_;
+  // muon PSimHits of the muon itself (|particleType| 13, trackId of its SimTrack): hits per system, distinct stations
+  std::vector<int> tpNDT_, tpNCSC_, tpNRPC_, tpNGEM_, tpNME0_, tpNStDT_, tpNStCSC_, tpNStRPC_, tpNStGEM_;
+  // L1 tracks (GMT tkMuon input) whose principal TP is this muon: count and highest pT
+  std::vector<int> tpNL1Trk_;
+  std::vector<float> tpL1TrkPt_;
   // HLT general tracks
   std::vector<float> trkPt_, trkEta_, trkPhi_, trkDxy_, trkDz_, trkOtsEta_, trkOtsPhi_, trkOtsR_, trkOtsZ_;
   std::vector<int> trkQ_, trkNHits_, trkTp_;
@@ -115,6 +130,7 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
       tpTok_(consumes(p.getParameter<edm::InputTag>("trackingParticles"))),
       assocTok_(consumes(p.getParameter<edm::InputTag>("trackAssociator"))),
       l1TrkAssocTok_(consumes(p.getParameter<edm::InputTag>("l1TrackAssociator"))),
+      l1TrkTok_(consumes(p.getParameter<edm::InputTag>("l1Tracks"))),
       fieldTok_(esConsumes()),
       propAlongTok_(esConsumes(edm::ESInputTag("", p.getParameter<std::string>("propagatorAlong")))),
       propOppTok_(esConsumes(edm::ESInputTag("", p.getParameter<std::string>("propagatorOpposite")))),
@@ -123,6 +139,8 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
       trkPtMinOTS_(p.getParameter<double>("trkPtMinOTS")),
       tpPtMin_(p.getParameter<double>("tpPtMin")) {
   usesResource("TFileService");
+  for (const auto& tag : p.getParameter<std::vector<edm::InputTag>>("muonSimHits"))
+    muSimHitToks_.push_back(consumes<edm::PSimHitContainer>(tag));
   Surface::RotationType rot;
   cyl_ = Cylinder::build(otsR_, GlobalPoint(0, 0, 0), rot);
   planePos_ = Plane::build(GlobalPoint(0, 0, otsZ_), rot);
@@ -140,6 +158,9 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
   B("tp_vx", tpVx_); B("tp_vy", tpVy_); B("tp_vz", tpVz_); B("tp_motherId", tpMotherId_);
   B("tp_ots_eta", tpOtsEta_); B("tp_ots_phi", tpOtsPhi_); B("tp_ots_r", tpOtsR_); B("tp_ots_z", tpOtsZ_);
   B("tp_trk", tpTrk_); B("tp_trk_qual", tpTrkQual_);
+  B("tp_ndt", tpNDT_); B("tp_ncsc", tpNCSC_); B("tp_nrpc", tpNRPC_); B("tp_ngem", tpNGEM_); B("tp_nme0", tpNME0_);
+  B("tp_nst_dt", tpNStDT_); B("tp_nst_csc", tpNStCSC_); B("tp_nst_rpc", tpNStRPC_); B("tp_nst_gem", tpNStGEM_);
+  B("tp_nl1trk", tpNL1Trk_); B("tp_l1trk_pt", tpL1TrkPt_);
   B("trk_pt", trkPt_); B("trk_eta", trkEta_); B("trk_phi", trkPhi_); B("trk_q", trkQ_);
   B("trk_dxy", trkDxy_); B("trk_dz", trkDz_); B("trk_nhits", trkNHits_); B("trk_tp", trkTp_);
   B("trk_ots_eta", trkOtsEta_); B("trk_ots_phi", trkOtsPhi_); B("trk_ots_r", trkOtsR_); B("trk_ots_z", trkOtsZ_);
@@ -185,12 +206,13 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
   lumi_ = ev.id().luminosityBlock();
   evt_ = ev.id().event();
   for (auto* v : {&tpPt_, &tpEta_, &tpPhi_, &tpVx_, &tpVy_, &tpVz_, &tpOtsEta_, &tpOtsPhi_, &tpOtsR_, &tpOtsZ_,
-                  &tpTrkQual_, &trkPt_, &trkEta_, &trkPhi_, &trkDxy_, &trkDz_, &trkOtsEta_, &trkOtsPhi_, &trkOtsR_,
+                  &tpTrkQual_, &tpL1TrkPt_, &trkPt_, &trkEta_, &trkPhi_, &trkDxy_, &trkDz_, &trkOtsEta_, &trkOtsPhi_, &trkOtsR_,
                   &trkOtsZ_, &l1tkPt_, &l1tkEta_, &l1tkPhi_, &l1tkZ0_, &l1tkD0_, &l1tkOtsEta_, &l1tkOtsPhi_, &l1saPt_,
                   &l1saEta_, &l1saPhi_, &l1saZ0_, &l1saD0_, &l1saOtsEta_, &l1saOtsPhi_, &l2Pt_, &l2Eta_, &l2Phi_,
                   &l2OtsEta_, &l2OtsPhi_, &l2OtsR_, &l2OtsZ_, &l2TpQual_, &l3Pt_, &l3Eta_, &l3Phi_})
     v->clear();
-  for (auto* v : {&tpQ_, &tpMotherId_, &tpTrk_, &trkQ_, &trkNHits_, &trkTp_, &l1tkQ_, &l1tkQual_, &l1tkNSt_, &l1tkTp_, &l1tkTpPdg_, &l1saQ_,
+  for (auto* v : {&tpQ_, &tpMotherId_, &tpTrk_, &tpNDT_, &tpNCSC_, &tpNRPC_, &tpNGEM_, &tpNME0_, &tpNStDT_,
+                  &tpNStCSC_, &tpNStRPC_, &tpNStGEM_, &tpNL1Trk_, &trkQ_, &trkNHits_, &trkTp_, &l1tkQ_, &l1tkQual_, &l1tkNSt_, &l1tkTp_, &l1tkTpPdg_, &l1saQ_,
                   &l1saQual_, &l1saKind_, &l2Q_, &l2NHits_, &l2Tp_, &l2TpPdg_, &l3Q_, &l3Type_})
     v->clear();
   gtName_.clear();
@@ -216,6 +238,35 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
   const auto& assoc = ev.get(assocTok_);
   reco::RecoToSimCollection r2s = assoc.associateRecoToSim(trkH, tpH);
   reco::SimToRecoCollection s2r = assoc.associateSimToReco(trkH, tpH);
+
+  // muon PSimHits of muons, keyed by (event, trackId): hit counts and stations per system
+  // sys 0 DT, 1 CSC, 2 RPC, 3 GEM, 4 ME0 (ME0 has one station, counted as station 1)
+  struct MuHits {
+    int n[5] = {0, 0, 0, 0, 0};
+    std::set<int> st[5];
+  };
+  std::map<std::pair<uint32_t, unsigned>, MuHits> muHits;
+  for (size_t sys = 0; sys < muSimHitToks_.size() && sys < 5; ++sys) {
+    for (const auto& h : ev.get(muSimHitToks_[sys])) {
+      if (std::abs(h.particleType()) != 13)
+        continue;
+      auto& mh = muHits[{h.eventId().rawId(), h.trackId()}];
+      mh.n[sys]++;
+      int st = 1;
+      if (sys == 0)
+        st = DTChamberId(h.detUnitId()).station();
+      else if (sys == 1)
+        st = CSCDetId(h.detUnitId()).station();
+      else if (sys == 2)
+        st = RPCDetId(h.detUnitId()).station();
+      else if (sys == 3)
+        st = GEMDetId(h.detUnitId()).station();
+      mh.st[sys].insert(st);
+    }
+  }
+  const auto& l1TrkAssoc = ev.get(l1TrkAssocTok_);
+  edm::Handle<std::vector<TTTrack<Ref_Phase2TrackerDigi_>>> l1TrkH;
+  ev.getByToken(l1TrkTok_, l1TrkH);
 
   // signal muon TPs; map TP key -> index in tp_ arrays
   std::vector<int> tpIndexOfKey(tpH->size(), -1);
@@ -260,6 +311,37 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
     }
     tpTrk_.push_back(best);
     tpTrkQual_.push_back(bestQ);
+    MuHits sum;
+    for (const auto& g4 : tp.g4Tracks()) {
+      auto hit = muHits.find({g4.eventId().rawId(), g4.trackId()});
+      if (hit == muHits.end())
+        continue;
+      for (int s = 0; s < 5; ++s) {
+        sum.n[s] += hit->second.n[s];
+        sum.st[s].insert(hit->second.st[s].begin(), hit->second.st[s].end());
+      }
+    }
+    tpNDT_.push_back(sum.n[0]);
+    tpNCSC_.push_back(sum.n[1]);
+    tpNRPC_.push_back(sum.n[2]);
+    tpNGEM_.push_back(sum.n[3]);
+    tpNME0_.push_back(sum.n[4]);
+    tpNStDT_.push_back(sum.st[0].size());
+    tpNStCSC_.push_back(sum.st[1].size());
+    tpNStRPC_.push_back(sum.st[2].size());
+    tpNStGEM_.push_back(sum.st[3].size());
+    int nl1 = 0;
+    float l1pt = -1;
+    for (size_t j = 0; j < l1TrkH->size(); ++j) {
+      TTTrackPtr tp1(l1TrkH, j);
+      const TrackingParticlePtr& tpp = l1TrkAssoc.findTrackingParticlePtr(tp1);
+      if (tpp.isNonnull() && tpp.id() == tpH.id() && tpp.key() == k) {
+        ++nl1;
+        l1pt = std::max(l1pt, float(tp1->momentum().perp()));
+      }
+    }
+    tpNL1Trk_.push_back(nl1);
+    tpL1TrkPt_.push_back(l1pt);
   }
 
   for (size_t i = 0; i < trkH->size(); ++i) {
@@ -289,7 +371,6 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
   }
 
   // L1 tracker muons: helix from (0,0,z0) with the L1 kinematics
-  const auto& l1TrkAssoc = ev.get(l1TrkAssocTok_);
   for (const auto& m : ev.get(l1TkTok_)) {
     int l1tp = -1, l1pdg = 0;
     if (m.trkPtr().isNonnull()) {

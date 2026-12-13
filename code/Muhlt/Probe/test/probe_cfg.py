@@ -59,6 +59,8 @@ process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
     trackingParticles=cms.InputTag('mix', 'MergedTrackTruth'),
     trackAssociator=cms.InputTag('hltTrackAssociatorByHits'),
     l1TrackAssociator=cms.InputTag('TTTrackAssociatorFromPixelDigis', 'Level1TTTracks'),  # truth of l1tTTTracksFromTrackletEmulation, the GMT input
+    l1Tracks=cms.InputTag('l1tTTTracksFromTrackletEmulation', 'Level1TTTracks'),
+    muonSimHits=cms.VInputTag(*[cms.InputTag('g4SimHits', c) for c in ('MuonDTHits', 'MuonCSCHits', 'MuonRPCHits', 'MuonGEMHits')]),  # order DT CSC RPC GEM used by the analyzer. FIXME: MuonME0Hits branch listed in the file but product absent (12 Dec), so tp_nme0 is always 0
     propagatorAlong=cms.string('SteppingHelixPropagatorAlong'),
     propagatorOpposite=cms.string('SteppingHelixPropagatorOpposite'),
     # outer tracker surface: cylinder r = 110 cm closed by planes at |z| = 270 cm (choice, to be checked vs D128)

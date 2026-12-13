@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>muhlt dR probe 2026-12-12-v1</title>
+<meta name="claude:search" content="Physics study page on truth muons missing a Level-1 tracker muon and on angular distance between trigger muon objects and tracks, with tables by transverse momentum and pseudorapidity. White scientific-plate style.">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e6e8ee);--mute:light-dark(#4a5060,#a4abb8);--acc:light-dark(#c1121f,#ff6b6b);--rule:light-dark(#d8dbe2,#2a2f3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Literata,Georgia,serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:36px;line-height:1.05;font-weight:600;margin:8px 0 6px}
+h2{font-size:22px;font-weight:600;margin:32px 0 8px}
+p,li{max-width:70ch}
+.meta{color:var(--mute);font-size:14px}
+.warn{color:var(--acc);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:24px}
+figure{margin:12px 0}
+img{width:100%;height:auto;background:#fff;border:1px solid var(--rule)}
+table{border-collapse:collapse;font-size:14px;margin:8px 0}
+th,td{border-bottom:1px solid var(--rule);padding:4px 10px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+.scroll{overflow-x:auto}
+</style>
+
+</head>
+<body>
+<main>
+<h1>Missing L1 tracker muons, and ΔR with open range</h1>
+<p class="meta">muhlt, 12 Dec 2026, version 2026-12-12-v5 (ntuple probe-v6). RelValTTbar_14TeV CMSSW_20_1_0_pre5, PU200, D128, 200 events (2 files). Stored objects of the RelVal (Path A as released). Truth muons are signal TrackingParticles with pT &gt; 2 GeV: 164 muons, 151 of them with a hit-associated HLT general track.</p>
+<p class="warn">Not checked. Not yet recomputed independently. 200 events only, counts are small.</p>
+
+<h2>1. Truth muons with no truth-matched L1 tracker muon</h2>
+<ul>
+<li>Missing means no L1 tracker muon whose L1 track has this muon as principal truth particle.</li>
+<li>Muon hits are the muon's own simulated hits (g4SimHits, |pdgId| 13, its SimTrack ids) in DT, CSC, RPC and GEM. ME0 hits are absent from the file.</li>
+<li>Stations count distinct DT stations plus distinct CSC stations.</li>
+<li>L1 track is an L1 track (l1tTTTracksFromTrackletEmulation, the tracker muon input) with this muon as principal truth particle.</li>
+<li>L1 SA is a prompt L1 standalone muon within ΔR &lt; 0.5 of the truth muon, both at the vertex.</li>
+</ul>
+<div class="grid">
+<figure><img src="missing_l1tk_vs_pt.png" alt="fraction with L1 tk muon vs pT"></figure>
+<figure><img src="missing_l1tk_nst.png" alt="stations with hits"></figure>
+</div>
+<p><b>Barrel, |η| &lt; 0.8, pT &gt; 10 GeV.</b> 34 of 46 truth muons have no L1 tracker muon.</p>
+<ul>
+<li>All 34 have DT hits in at least 2 stations, and 32 in at least 3.</li>
+<li>31 of 34 have a truth-matched L1 track with a pT close to the true one.</li>
+<li>33 of 34 have an L1 standalone muon within 0.5. The nearest is at a median ΔR of 0.10, and 33 of 34 are below 0.25.</li>
+<li>None has any L1 tracker muon within 0.1, truth-matched or not. The nearest is at 0.12 to 3.0.</li>
+<li>None has a Path A HLT muon within 0.1, and only 2 have a truth-matched L2.</li>
+</ul>
+<p><b>0.8 &lt; |η| &lt; 2.4, pT &gt; 10 GeV.</b> 8 of 45 have no L1 tracker muon.</p>
+<p>The loss is in the central barrel. These muons have hits, an L1 track and an L1 standalone muon, but the tracker muon is not formed. Path A loses them too. This is a candidate, not checked.</p>
+<p>Below 5 GeV many muons have few or no muon hits, as expected.</p>
+<h3>All truth muons pT>2, |eta| any</h3><div class="scroll"><table><tr><th>truth pT [GeV]</th><th>N</th><th>with L1 tk</th><th>missing</th><th>missing, any muon hit</th><th>missing, ≥2 DT/CSC st</th><th>missing, L1 track exists</th><th>missing, L1 SA ΔR&lt;0.5</th><th>missing, truth L2</th></tr><tr><td>[2,5)</td><td>38</td><td>11</td><td>27</td><td>14</td><td>9</td><td>13</td><td>2</td><td>2</td></tr><tr><td>[5,10)</td><td>34</td><td>19</td><td>15</td><td>15</td><td>12</td><td>12</td><td>7</td><td>0</td></tr><tr><td>[10,20)</td><td>23</td><td>9</td><td>14</td><td>14</td><td>14</td><td>11</td><td>14</td><td>2</td></tr><tr><td>[20,50)</td><td>45</td><td>23</td><td>22</td><td>22</td><td>21</td><td>20</td><td>21</td><td>2</td></tr><tr><td>[50,inf)</td><td>24</td><td>17</td><td>7</td><td>7</td><td>7</td><td>5</td><td>5</td><td>0</td></tr></table></div><h3>|eta| in [0,0.8)</h3><div class="scroll"><table><tr><th>truth pT [GeV]</th><th>N</th><th>with L1 tk</th><th>missing</th><th>missing, any muon hit</th><th>missing, ≥2 DT/CSC st</th><th>missing, L1 track exists</th><th>missing, L1 SA ΔR&lt;0.5</th><th>missing, truth L2</th></tr><tr><td>[2,5)</td><td>22</td><td>2</td><td>20</td><td>9</td><td>6</td><td>11</td><td>1</td><td>0</td></tr><tr><td>[5,10)</td><td>16</td><td>5</td><td>11</td><td>11</td><td>10</td><td>10</td><td>7</td><td>0</td></tr><tr><td>[10,20)</td><td>11</td><td>1</td><td>10</td><td>10</td><td>10</td><td>8</td><td>10</td><td>1</td></tr><tr><td>[20,50)</td><td>25</td><td>6</td><td>19</td><td>19</td><td>19</td><td>19</td><td>19</td><td>1</td></tr><tr><td>[50,inf)</td><td>10</td><td>5</td><td>5</td><td>5</td><td>5</td><td>4</td><td>4</td><td>0</td></tr></table></div><h3>|eta| in [0.8,1.2)</h3><div class="scroll"><table><tr><th>truth pT [GeV]</th><th>N</th><th>with L1 tk</th><th>missing</th><th>missing, any muon hit</th><th>missing, ≥2 DT/CSC st</th><th>missing, L1 track exists</th><th>missing, L1 SA ΔR&lt;0.5</th><th>missing, truth L2</th></tr><tr><td>[2,5)</td><td>6</td><td>5</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>[5,10)</td><td>9</td><td>7</td><td>2</td><td>2</td><td>2</td><td>2</td><td>0</td><td>0</td></tr><tr><td>[10,20)</td><td>4</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>0</td></tr><tr><td>[20,50)</td><td>5</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>[50,inf)</td><td>5</td><td>4</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr></table></div><h3>|eta| in [1.2,2.4)</h3><div class="scroll"><table><tr><th>truth pT [GeV]</th><th>N</th><th>with L1 tk</th><th>missing</th><th>missing, any muon hit</th><th>missing, ≥2 DT/CSC st</th><th>missing, L1 track exists</th><th>missing, L1 SA ΔR&lt;0.5</th><th>missing, truth L2</th></tr><tr><td>[2,5)</td><td>6</td><td>4</td><td>2</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td></tr><tr><td>[5,10)</td><td>7</td><td>7</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>[10,20)</td><td>8</td><td>6</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>1</td></tr><tr><td>[20,50)</td><td>14</td><td>12</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>1</td></tr><tr><td>[50,inf)</td><td>9</td><td>8</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr></table></div><h3>|eta| in [2.4,9)</h3><div class="scroll"><table><tr><th>truth pT [GeV]</th><th>N</th><th>with L1 tk</th><th>missing</th><th>missing, any muon hit</th><th>missing, ≥2 DT/CSC st</th><th>missing, L1 track exists</th><th>missing, L1 SA ΔR&lt;0.5</th><th>missing, truth L2</th></tr><tr><td>[2,5)</td><td>4</td><td>0</td><td>4</td><td>2</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>[5,10)</td><td>2</td><td>0</td><td>2</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>[10,20)</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>[20,50)</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>[50,inf)</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table></div>
+
+<h2>2. ΔR plots with the x-axis range opened to 1.0</h2>
+<p>The left panels repeat the 0 to 0.1 view. The right panels run from 0 to 1.0, with the dashed line at 0.1. The numbers are the same as in version v4, from a fresh ntuple.</p>
+<div class="grid">
+<figure><img src="plot1_l1tk_origin.png" alt="Plot 1"></figure>
+<figure><img src="plot2_l2_ots.png" alt="Plot 2"></figure>
+</div>
+<ul>
+<li>Plot 1, L1 tracker muon vs track at the origin. 78 muons, all below 0.017. The median is 0.0021.</li>
+<li>Plot 2, L2 vs track at the outer tracker surface. 72 muons, 60 below 0.1, 12 between 0.1 and 0.81. The median is 0.026.</li>
+</ul>
+<p class="meta">Files: studies/dr-probe/2026-12-12-v5 in IHateLinus/csa28-muhlt (per_muon_missing.csv, per_muon_dr.csv, summary_*.txt). Code: code/Muhlt/Probe (ntuple), code/analysis/missing_l1.py and dr_probe.py.</p>
+</main>
+</body>
+</html>

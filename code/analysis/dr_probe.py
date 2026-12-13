@@ -146,28 +146,34 @@ def main(fn, outdir, label):
     summary.append(f'truth-matched L1 tracker muon exists for {n_truth} of {nsel} truth muons with a matched track')
     # Truth-matched plots: fine bins up to 0.1, overflow counted (A. Yagil, 12 Dec 2026)
     P_MAX, P_BIN = 0.1, 0.002
+    W_MAX, W_BIN = 1.0, 0.01
 
     def truth_plot(fname, key, nkey, objname, where, title):
         v = R[key][sel]
         v = v[~np.isnan(v)]
         n_ovf = int((v >= P_MAX).sum())
         n_none = int((sel & (R[nkey] == 0)).sum())
-        fig, ax = plt.subplots(figsize=(7.5, 4.8))
-        ax.hist(v[v < P_MAX], bins=np.arange(0, P_MAX + 1e-9, P_BIN), histtype='step', lw=1.5,
-                label=f'truth-matched {objname}: N={len(v)}\nin range: {len(v) - n_ovf}, overflow (dR >= {P_MAX}): {n_ovf}\n'
-                      f'truth muons with no truth-matched {objname}: {n_none}')
-        ax.set_xlim(0, P_MAX)
-        ax.set_xlabel(f'$\\Delta R$({objname}, truth-matched general track), {where}')
-        ax.set_ylabel(f'truth muons / {P_BIN}')
-        ax.legend(fontsize=8)
-        ax.set_title(f'{title}\n{label}, truth muons pT>{TP_PT_MIN} GeV with a hit-matched track', fontsize=9)
+        # left: fine bins up to 0.1. right: open range up to W_MAX (A. Yagil, 12 Dec 2026, "open plot x-axis range")
+        fig, axs = plt.subplots(1, 2, figsize=(14, 4.8))
+        n_ovf_w = int((v >= W_MAX).sum())
+        for ax, xmax, bw, novf in [(axs[0], P_MAX, P_BIN, n_ovf), (axs[1], W_MAX, W_BIN, n_ovf_w)]:
+            ax.hist(v[v < xmax], bins=np.arange(0, xmax + 1e-9, bw), histtype='step', lw=1.5,
+                    label=f'truth-matched {objname}: N={len(v)}\nin range: {len(v) - novf}, overflow (dR >= {xmax}): {novf}\n'
+                          f'truth muons with no truth-matched {objname}: {n_none}\nmax dR: {v.max() if len(v) else float("nan"):.3f}')
+            ax.set_xlim(0, xmax)
+            if xmax > P_MAX:
+                ax.axvline(P_MAX, color='k', ls='--', lw=1)
+            ax.set_xlabel(f'$\\Delta R$({objname}, truth-matched general track), {where}')
+            ax.set_ylabel(f'truth muons / {bw}')
+            ax.legend(fontsize=8)
+        fig.suptitle(f'{title}\n{label}, truth muons pT>{TP_PT_MIN} GeV with a hit-matched track', fontsize=9)
         fig.tight_layout()
         fig.savefig(os.path.join(outdir, fname + '.png'), dpi=110)
         plt.close(fig)
         med = f'{np.median(v):.4f}' if len(v) else '-'
         q90 = f'{np.quantile(v, 0.9):.4f}' if len(v) else '-'
         summary.append(f'{fname} truth-matched {objname}: N={len(v)}, in [0,{P_MAX}): {len(v) - n_ovf}, '
-                       f'overflow: {n_ovf}, no truth-matched object: {n_none}, median {med}, 90% quantile {q90}')
+                       f'overflow: {n_ovf}, at dR >= {W_MAX}: {n_ovf_w}, max {v.max() if len(v) else float("nan"):.3f}, no truth-matched object: {n_none}, median {med}, 90% quantile {q90}')
 
     truth_plot('plot1_l1tk_origin', 'dr_l1tk_truth', 'n_l1tk_truth', 'L1 tk muon', 'at the origin',
                "Plot 1. L1 tracker muon truth-matched via its L1 track, vs the muon's general track")
