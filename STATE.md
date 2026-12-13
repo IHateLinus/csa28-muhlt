@@ -38,6 +38,10 @@ Release loses 35/279 SingleMuPt10, 21/131 ZMM barrel muons (dR < 0.1 rule). C1 f
 ### Running at 14:05 (dig finished 14:04, line kept for history)
 - Barrel-loss dig agent (35/279 SingleMuPt10, 21/131 ZMM barrel muons not found by the release), started 13:47, up to about 2 hours, writes to studies/sa-loss/2026-12-13-barrel-loss-v2/ with README. If this session ends, its folder holds what it found; a new session reads it and checks the README is complete.
 
+### First thing in the new session (A. Yagil, 13 Dec 14:06 PT: "will restart. then resume with summary and then therest.")
+1. Give him a short summary of where things stand (this handoff), then wait.
+2. Then the rest: the open questions above, plus: independent check of the barrel-loss categories (from out/all/*.csv); two candidate new emulator issues from the barrel-loss dig (KMTF prompt chi2 rejects MB1+MB2 two-stub chains; KMTF eta from slope k only), both not checked.
+
 ### Lessons today (for the skills; proposals not yet made to him)
 - Slide numbers must be written into each slide; the CSS counter does not render in the Slides viewer. Check decks in the real viewer before pointing him to a slide; refer as link + visible number + title.
 - Artifact titles carry date and time.
