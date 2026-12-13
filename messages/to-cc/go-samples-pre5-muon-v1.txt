@@ -1,0 +1,1 @@
+Go: A. Yagil, 13 Dec 08:25 PT, "yes", for samples-pre5-muon-v1 (copy 5 files each of RelValSingleMuPt10, RelValSingleMuPt100, RelValZMM_14, RelValBsToMuMu_14TeV, CMSSW_20_1_0_pre5 PU200 D128 GEN-SIM-DIGI-RAW, 20 copies, about 300 GB; he answered yes to that question at about 08:25 PT)

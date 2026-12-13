@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 13 Dec 2026 07:54 PT (session on cgpu-1)
+Last updated: 13 Dec 2026 08:27 PT (session on cgpu-1)
 
 ## What muhlt is about
 An alternative path for muon reconstruction at HLT, in A. Yagil's words (12 Dec 2026, about 13:29 PT):
@@ -73,6 +73,10 @@ Questions put to him on 12 Dec, still open.
   - Consequence: our ntuple (probe-v6 and earlier) swam the SA muon from the vertex with a station-1 phi. l1sa_ots and dr_l1sa_ots are wrong. The SA truth rule (dR < 0.5 to truth at the vertex) compares a station-1 phi with a vertex phi.
   - 13 Dec, read 07:54 PT, his words "yes. both places" (answer to the 07:49 proposal of dR plots at the origin and at the outer tracker surface, sent before he saw the station-1 finding). Where "both places" are, given the finding, put back to him 07:55.
   - Open, proposed 07:54: match at muon station 1 by swimming the general track out from its outer state (the well-measured object is swum). Option: read KMTF phiAtVertex from l1tKMTFMuonsGmt if stored in the file. SA truth rule to be redone at station 1.
+- 13 Dec, read 08:12 PT, his words "redo" (answer to the 07:53 proposal: match L1 SA at muon station 1 with the track swum out, and at the origin with the KMTF vertex phi, SA truth rule redone at station 1, rerun 200 TTbar events).
+  - Found 08:12 [M, edmDumpEventContent]: KMTF tracks are not stored in the pre5 RelVal RAW; l1tStubsGmt:kmtf stubs are. Plan: rerun KMTF from the stored stubs in our job, check it reproduces the stored barrel SA muons exactly, read phiAtVertex from it.
+- 13 Dec 08:13 PT his question "dont we have by now the single muon files?" Answer: none copied, only found in DAS. Proposed SingleMuPt10 (2 files) beside TTbar for the redo.
+- 13 Dec, read 08:25 PT, his words "fetch the other samples", then "yes" to "copy 5 files each of SingleMuPt10, SingleMuPt100, ZMM and BsToMuMu (about 300 GB), with MinBias left for later". Go file messages/to-cc/go-samples-pre5-muon-v1.txt. File list code/samples/samples-pre5-muon-v1.txt. Copies to /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/<dataset>/, logs in .../logs/. Pilot (1 file) started 08:26 PT. Read as also yes to SingleMuPt10 in the redo (to be confirmed in the reply).
 
 ## Where files are
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
