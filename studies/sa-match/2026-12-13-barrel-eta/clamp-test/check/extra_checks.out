@@ -1,0 +1,71 @@
+A: sa_prompt_KTHETA vs sa_prompt_HLT, exact match on ['pt', 'eta', 'phi', 'hwPt', 'hwEta', 'hwPhi', 'tf', 'q', 'hwQual', 'nstub', 'stub_layers']: {'both': 829, 'left_only': 0, 'right_only': 0}
+A: sa_displaced_KTHETA vs sa_displaced_HLT, exact match on ['pt', 'eta', 'phi', 'hwPt', 'hwEta', 'hwPhi', 'tf', 'q', 'hwQual', 'nstub', 'stub_layers']: {'both': 729, 'left_only': 0, 'right_only': 0}
+A: stub_kmtf_KTHETA vs stub_kmtf_HLT exact match: {'both': 1570, 'left_only': 0, 'right_only': 0}
+A: stub_tps_KTHETA vs stub_tps_HLT exact match: {'both': 8202, 'left_only': 0, 'right_only': 0}
+B: sa_prompt_KTHETA vs sa_prompt_HLT, exact match on ['pt', 'eta', 'phi', 'hwPt', 'hwEta', 'hwPhi', 'tf', 'q', 'hwQual', 'nstub', 'stub_layers']: {'both': 792, 'right_only': 37, 'left_only': 17}
+B: sa_displaced_KTHETA vs sa_displaced_HLT, exact match on ['pt', 'eta', 'phi', 'hwPt', 'hwEta', 'hwPhi', 'tf', 'q', 'hwQual', 'nstub', 'stub_layers']: {'both': 702, 'right_only': 27, 'left_only': 17}
+B: stub_kmtf_KTHETA vs stub_kmtf_HLT exact match: {'both': 1397, 'left_only': 173, 'right_only': 173}
+B: stub_tps_KTHETA vs stub_tps_HLT exact match: {'both': 8029, 'left_only': 173, 'right_only': 173}
+
+both-associated with differing SA:
+ run  lumi  evt  j      teta  sa_eta_A  sa_eta_B  sa_pt_A  sa_pt_B   dphi_A   dphi_B
+   1    11 1016  0 -0.115012  -0.73324   0.77006  6.84375  6.84375 0.004315 0.004315
+   1    42 4141  1  0.804221   0.06980   0.87744 11.87500 11.87500 0.002329 0.002329
+   1    80 7963  0  0.832880  -0.68799   0.89508 11.96875 11.96875 0.003003 0.003003
+   1    40 3941  1  0.842964  -0.42108   0.50238 11.68750 11.68750 0.003000 0.003000
+   1    80 7926  1 -0.844607   0.51695  -0.89891  7.25000  7.25000 0.000439 0.000439
+   1    83 8283  0 -0.851686   0.16337  -0.18715  7.84375  7.84375 0.001202 0.001202
+   1    40 3963  0  0.856811  -0.58521   0.90275 10.21875 10.21875 0.000755 0.000755
+   1    40 3949  0 -0.862529  -0.73784  -0.88127 12.18750 12.18750 0.001329 0.001329
+   1    80 7967  1 -0.864665   0.86900  -0.89354  7.18750  7.28125 0.002962 0.000108
+   1    80 7928  1 -0.879307   0.24083  -0.89278  8.71875  8.71875 0.002198 0.002198
+   1    80 7904  1  0.887599  -0.50315   0.90428  6.84375  6.84375 0.003067 0.003067
+   1    40 3962  1  0.894187   0.49011   0.90275  8.09375  8.09375 0.001034 0.001034
+   1    40 3942  0 -0.898113  -0.23547  -0.43028  5.06250  5.06250 0.004482 0.004482
+   1    83 8252  0 -0.912730   0.84676  -0.90045 14.93750  6.90625 0.000444 0.000444
+   1    11 1035  0  0.945776  -0.39884   0.89891  8.06250  8.06250 0.000209 0.000209
+   1    42 4144  0 -0.954378   0.72020  -0.77773  6.71875  6.71875 0.001916 0.001916
+   1    40 3918  0 -0.990796   0.42261  -0.87744  7.78125  7.78125 0.000448 0.000448
+
+0.8-0.9 per truth muon:
+ run  lumi  evt  j      teta  matched_A  sa_eta_A  matched_B  sa_eta_B
+   1    42 4118  1 -0.803171      False       NaN      False       NaN
+   1    42 4118  0  0.803171      False       NaN      False       NaN
+   1    42 4141  1  0.804221       True   0.06980       True   0.87744
+   1    42 4141  0 -0.804221      False       NaN      False       NaN
+   1    42 4103  0 -0.804399       True  -0.62050       True  -0.62050
+   1    42 4103  1  0.804399       True   0.84676       True   0.84676
+   1    80 7973  1  0.808133       True   0.62893       True   0.62893
+   1    80 7973  0 -0.808133      False       NaN      False       NaN
+   1    11 1045  0  0.808293      False       NaN      False       NaN
+   1    11 1045  1 -0.808293      False       NaN      False       NaN
+   1    80 7998  0 -0.820952       True  -0.85519       True  -0.85519
+   1    80 7998  1  0.820952       True   0.84369       True   0.84369
+   1    80 7963  0  0.832880       True  -0.68799       True   0.89508
+   1    80 7963  1 -0.832880       True  -0.79920       True  -0.79920
+   1    11 1064  0 -0.837888       True  -0.84139       True  -0.84139
+   1    11 1064  1  0.837888       True   0.87514       True   0.87514
+   1    40 3941  0 -0.842964       True  -0.88127       True  -0.88127
+   1    40 3941  1  0.842964       True  -0.42108       True   0.50238
+   1    80 7926  0  0.844607       True   0.81915       True   0.81915
+   1    80 7926  1 -0.844607       True   0.51695       True  -0.89891
+   1    40 3935  1 -0.847252       True  -0.82835       True  -0.82835
+   1    40 3935  0  0.847252       True   0.85059       True   0.85059
+   1    83 8283  1  0.851686       True  -0.75088      False       NaN
+   1    83 8283  0 -0.851686       True   0.16337       True  -0.18715
+   1    40 3963  1 -0.856811       True  -0.84522       True  -0.84522
+   1    40 3963  0  0.856811       True  -0.58521       True   0.90275
+   1    40 3949  0 -0.862529       True  -0.73784       True  -0.88127
+   1    40 3949  1  0.862529      False       NaN      False       NaN
+   1    80 7967  0  0.864665       True   0.87974       True   0.87974
+   1    80 7967  1 -0.864665       True   0.86900       True  -0.89354
+   1    80 7928  1 -0.879307       True   0.24083       True  -0.89278
+   1    80 7928  0  0.879307      False       NaN      False       NaN
+   1    80 7904  1  0.887599       True  -0.50315       True   0.90428
+   1    80 7904  0 -0.887599      False       NaN      False       NaN
+   1    42 4102  0 -0.888710       True  -0.89431       True  -0.89431
+   1    42 4102  1  0.888710      False       NaN      False       NaN
+   1    40 3962  1  0.894187       True   0.49011       True   0.90275
+   1    40 3962  0 -0.894187      False       NaN      False       NaN
+   1    40 3942  1  0.898113      False       NaN      False       NaN
+   1    40 3942  0 -0.898113       True  -0.23547       True  -0.43028
