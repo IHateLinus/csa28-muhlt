@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>muhlt dR probe 2026-12-12-v1</title>
+<meta name="claude:search" content="Physics study page with two plots of angular distance between trigger muon objects and reconstructed tracks, with counts by transverse momentum. White scientific-plate style page with figures and short notes. Also called a DeltaR study or muon trigger matching plots.">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e6e8ee);--mute:light-dark(#4a5060,#a4abb8);--acc:light-dark(#c1121f,#ff6b6b);--rule:light-dark(#d8dbe2,#2a2f3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Literata,Georgia,serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:36px;line-height:1.05;font-weight:600;margin:8px 0 6px}
+h2{font-size:22px;font-weight:600;margin:32px 0 8px}
+p,li{max-width:70ch}
+.meta{color:var(--mute);font-size:14px}
+.warn{color:var(--acc);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:24px}
+figure{margin:12px 0}
+img{width:100%;height:auto;background:#fff;border:1px solid var(--rule)}
+table{border-collapse:collapse;font-size:14px;margin:8px 0}
+th,td{border-bottom:1px solid var(--rule);padding:4px 10px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+.scroll{overflow-x:auto}
+</style>
+</head>
+<body>
+<main>
+<h1>Truth-matched L1 and L2 muons vs HLT general tracks, ΔR</h1>
+<p class="meta">muhlt, 12 Dec 2026, version 2026-12-12-v4 (ntuple probe-v5). RelValTTbar_14TeV CMSSW_20_1_0_pre5, PU200, D128, 200 events (2 files). Stored HLT objects of the RelVal (Path A as released). Truth muons are signal TrackingParticles with pT &gt; 2 GeV and a hit-associated HLT general track: 151 muons.</p>
+<p class="warn">Not checked. Not yet recomputed independently.</p>
+<div class="grid">
+<section>
+<h2>Plot 1. L1 tracker muon vs track, at the origin</h2>
+<figure><img src="plot1_l1tk_origin.png" alt="Plot 1"></figure>
+<ul>
+<li>Used by inside-out, and by outside-in from the L1 muon at the origin.</li>
+<li>L1 tracker muon truth-matched through its L1 track (stored L1 track truth association).</li>
+<li>78 of 151 muons have one. All 78 below 0.1. Median 0.0021, 90% below 0.0046.</li>
+</ul>
+</section>
+<section>
+<h2>Plot 2. L2 muon vs track, at the outer tracker surface</h2>
+<figure><img src="plot2_l2_ots.png" alt="Plot 2"></figure>
+<ul>
+<li>Used by outside-in from the L2 muon.</li>
+<li>L2 muon truth-matched by its muon hits (MuonAssociatorByHits, HLT validation settings, purity 0.75).</li>
+<li>72 of 151 muons have one with a point on the surface (1 more has an L2 that does not reach it). 60 below 0.1, 12 in overflow. Median 0.026, 90% below 0.148.</li>
+<li>Surface: cylinder r = 110 cm closed at |z| = 270 cm. The L2 fit is carried inwards from the first muon station, the track from its last hit.</li>
+</ul>
+</section>
+</div>
+
+<h2>By truth muon pT</h2>
+<div class="scroll">
+<table>
+<thead><tr><th>Object</th><th>pT bin (GeV)</th><th>N</th><th>ΔR &lt; 0.1</th><th>median ΔR</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+</div>
+
+<h2>Open points</h2>
+<ul>
+<li>Only about half of the truth muons have a truth-matched L1 tracker muon (78 of 151) or L2 muon (73 of 151). The loss is mostly in the central barrel. Candidate only, under investigation.</li>
+<li>L1 standalone muons are not truth-matched yet. Proposed rule ΔR(L1 standalone, truth muon at vertex) &lt; 0.5 waits for a decision.</li>
+<li>Earlier versions of this page had two bugs in the propagation to the surface (fixed in ntuple v2 and v5). Versions are kept in the record.</li>
+</ul>
+<p class="meta">Files beside this page: per_muon.csv (one row per truth muon), summary.txt. Code: muhlt repo, code/Muhlt/Probe (ntuple) and code/analysis/dr_probe.py (plots).</p>
+</main>
+<script>
+{
+const d=[
+["L1 tk, truth-matched","2–5",10,10,"0.003"],["L1 tk, truth-matched","5–10",19,19,"0.003"],["L1 tk, truth-matched","10–20",9,9,"0.002"],["L1 tk, truth-matched","20–50",23,23,"0.002"],["L1 tk, truth-matched","> 50",17,17,"0.002"],
+["L2, truth-matched","2–5",4,1,"0.215"],["L2, truth-matched","5–10",17,11,"0.065"],["L2, truth-matched","10–20",10,9,"0.023"],["L2, truth-matched","20–50",25,24,"0.016"],["L2, truth-matched","> 50",16,15,"0.008"]];
+const tb=document.getElementById('rows');
+for(const r of d){const tr=document.createElement('tr');for(const c of r){const td=document.createElement('td');td.textContent=c;tr.appendChild(td)}tb.appendChild(tr)}
+}
+</script>
+</body>
+</html>

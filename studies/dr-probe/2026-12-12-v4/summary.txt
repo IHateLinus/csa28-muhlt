@@ -1,0 +1,29 @@
+TTbar CMSSW_20_1_0_pre5 PU200 D128, 200 ev: 200 events (55 with an L1 muon accept), 164 truth muons pT>2.0, 151 with a matched general track (84 in L1-muon-accepted events)
+truth-matched L1 tracker muon exists for 78 of 151 truth muons with a matched track
+plot1_l1tk_origin truth-matched L1 tk muon: N=78, in [0,0.1): 78, overflow: 0, no truth-matched object: 73, median 0.0021, 90% quantile 0.0046
+plot2_l2_ots truth-matched L2 muon: N=72, in [0,0.1): 60, overflow: 12, no truth-matched object: 78, median 0.0255, 90% quantile 0.1476
+  l1tk_truth pT [2,5): N=10, dR<0.1: 10, median 0.003
+  l1tk_truth pT [5,10): N=19, dR<0.1: 19, median 0.003
+  l1tk_truth pT [10,20): N=9, dR<0.1: 9, median 0.002
+  l1tk_truth pT [20,50): N=23, dR<0.1: 23, median 0.002
+  l1tk_truth pT [50,inf): N=17, dR<0.1: 17, median 0.002
+  l2_truth_ots pT [2,5): N=4, dR<0.1: 1, median 0.215
+  l2_truth_ots pT [5,10): N=17, dR<0.1: 11, median 0.065
+  l2_truth_ots pT [10,20): N=10, dR<0.1: 9, median 0.023
+  l2_truth_ots pT [20,50): N=25, dR<0.1: 24, median 0.016
+  l2_truth_ots pT [50,inf): N=16, dR<0.1: 15, median 0.008
+  l1tk pT [2,5): N=24, dR<0.1: 11, median 0.215
+  l1tk pT [5,10): N=34, dR<0.1: 20, median 0.006
+  l1tk pT [10,20): N=22, dR<0.1: 10, median 0.642
+  l1tk pT [20,50): N=45, dR<0.1: 23, median 0.005
+  l1tk pT [50,inf): N=24, dR<0.1: 17, median 0.002
+  l1sa_ots pT [2,5): N=14, dR<0.1: 0, median 1.389
+  l1sa_ots pT [5,10): N=26, dR<0.1: 0, median 0.416
+  l1sa_ots pT [10,20): N=21, dR<0.1: 5, median 0.184
+  l1sa_ots pT [20,50): N=44, dR<0.1: 29, median 0.073
+  l1sa_ots pT [50,inf): N=23, dR<0.1: 17, median 0.054
+  l2_ots pT [2,5): N=13, dR<0.1: 1, median 1.853
+  l2_ots pT [5,10): N=26, dR<0.1: 11, median 0.117
+  l2_ots pT [10,20): N=17, dR<0.1: 9, median 0.052
+  l2_ots pT [20,50): N=28, dR<0.1: 24, median 0.019
+  l2_ots pT [50,inf): N=20, dR<0.1: 15, median 0.010

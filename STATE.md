@@ -59,8 +59,11 @@ Questions put to him on 12 Dec, still open.
 
 - 12 Dec, answered 16:53 PT, "lets do both. we start by looking at a web page and if need to save, will copy". Output area: each study gets a private claude.ai web page for viewing (plots, counts, notes), and the files also go to the record repo under studies/<study>/<version>/ (pushed once GitHub credentials exist on cgpu-1).
 
+- 12 Dec 17:0x PT, his words: "rebin truth matched plot and set upper bound at 0.1 indicate counts of overflow bin" (done). "for oy=utside in, I would take the L1 muon and match it to the outer tracker at the origin, rather than swim a poorly measured object out. or, I would use L2 muons, and compare these to the track at the outer tracker radius. all truth matched". Two outside-in options: (1) L1 muon vs track at the origin, (2) L2 vs track at the outer tracker surface. All objects truth-matched. L1 tk via L1 track truth, L2 via muon hits (MuonAssociatorByHits). Open: L1 standalone truth rule (proposed dR(SA, truth at vertex) < 0.5); whether outside-in option (1) also requires muon hits.
+- Open candidate (not checked): only 78 of 151 truth muons (TTbar 200 ev) have a truth-matched L1 tracker muon, loss mostly in the central barrel, where L1 standalone muons often exist.
+
 ## Where files are
-- dR probe 2026-12-12-v1: page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
+- dR probe, latest 2026-12-12-v4 (studies/dr-probe/2026-12-12-v4, ntuples /ceph/users/yagil/muhlt/probe-v5/). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
 - muhlt release area: /ceph/users/yagil/muhlt/CMSSW_20_1_0_pre5
 - Record repo: ~/csa28/exchange/muhlt (IHateLinus/csa28-muhlt)
 - Work area: ~/csa28/muhlt
