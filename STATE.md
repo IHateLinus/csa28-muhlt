@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 13 Dec 2026 07:49 PT (session on cgpu-1)
+Last updated: 13 Dec 2026 07:54 PT (session on cgpu-1)
 
 ## What muhlt is about
 An alternative path for muon reconstruction at HLT, in A. Yagil's words (12 Dec 2026, about 13:29 PT):
@@ -68,7 +68,10 @@ Questions put to him on 12 Dec, still open.
   - Candidate (not checked), TTbar 200 ev: barrel |eta|<0.8 pT>10, 34 of 46 truth muons have no L1 tk muon. All 34 have DT sim hits in >=2 stations, 31 have a truth L1 track, 33 an L1 SA within 0.5, none any L1 tk muon or Path A HLT muon within 0.1, 2 a truth L2. 0.8<|eta|<2.4 pT>10: 8 of 45 missing.
 - 13 Dec, message read 07:48 PT, his words: "lets add SA muons to our out-in path. we compare/match tracks in outer tracker to SA muons".
   - [D] The outside-in path of Path B also starts from SA muons, matched to general tracks in the outer tracker.
-  - Open, asked 07:49: SA means L1 standalone muons (l1tSAMuonsGmt) or the L2 standalone muons. Also whether to match at the outer tracker surface (needs the SA swum from where its eta, phi are defined, which is not checked yet) or at the origin. Proposal: plot dR(truth SA, truth track) at both places first.
+  - 13 Dec, read 07:53 PT, his words "i meant a". [D] SA muons are the L1 standalone muons (l1tSAMuonsGmt).
+  - 13 Dec 07:51 PT his question "can you confirm the sa muons are at vertex? if so, we try to pick them up". Answer from the release code (CMSSW_20_1_0_pre5) [M, code]: no for the barrel. KMTF SA muons take phi from phiAtMuon, set at muon station 1 (L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTKMTFProducer.cc:108, src/KMTFCore.cc:196 and 1278). OMTF and EMTF++ SA muons: phi from the track finder (Phase2L1TGMTFwdMuonTranslator.cc:173, 248), reference surface not checked. Eta has no bending in r-z.
+  - Consequence: our ntuple (probe-v6 and earlier) swam the SA muon from the vertex with a station-1 phi. l1sa_ots and dr_l1sa_ots are wrong. The SA truth rule (dR < 0.5 to truth at the vertex) compares a station-1 phi with a vertex phi.
+  - Open, proposed 07:54: match at muon station 1 by swimming the general track out from its outer state (the well-measured object is swum). Option: read KMTF phiAtVertex from l1tKMTFMuonsGmt if stored in the file. SA truth rule to be redone at station 1.
 
 ## Where files are
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
