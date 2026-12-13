@@ -1,0 +1,3 @@
+singlemu-500 SA pt min 0.0 | SA per coll vs unmatched: {'rel': (789, 78), 'r0': (1330, 406), 'om0': (1009, 161)} | truth pt<2.5: 0
+zmm-300 SA pt min 0.9688 | SA per coll vs unmatched: {'rel': (427, 46), 'r0': (655, 248), 'om0': (552, 85)} | truth pt<2.5: 1
+ttbar-200 SA pt min 1.75 | SA per coll vs unmatched: {'rel': (130, 18), 'r0': (315, 184), 'om0': (193, 54)} | truth pt<2.5: 2
