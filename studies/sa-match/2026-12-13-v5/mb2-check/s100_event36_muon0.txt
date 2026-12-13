@@ -1,0 +1,8 @@
+SingleMuPt100 f1to3, probe-v8, entry 36, truth muon 0 (13 Dec 12:04 PT). The one barrel muon missed at any eta window.
+Truth: pT 100.0, eta 0.270, phi -0.939, q +1, prompt. No DT st1 hits. DT st2 mean sim hit: phi -1.109, r 522.7, z 153.2.
+Its track (tp_trk 1162): pT 102.2, eta 0.270, phi -0.939, at MB1 phi -0.962, at MB2 phi -0.964. So the track follows the muon.
+The DT st2 hits attached to this muon lie 0.145 rad (about 75 cm at r 523) away from the muon's own path at MB2.
+SA muons in the event: barrel pT 86.8 eta -0.255 phi 2.224 (the other muon), and barrel pT 7.2 eta 0.249 phi -1.078.
+Reading [I]: at eta 0.27 the muon crosses MB1 at z about 118 cm, near the wheel 0 to wheel 1 gap, and leaves no DT st1 hits.
+The DT st2 hits credited to it are off its path, likely from a secondary particle credited to the muon in the simulation, and the
+7.2 GeV SA muon was built from them. The track match is right; the truth-to-SA association through those hits is what fails.
