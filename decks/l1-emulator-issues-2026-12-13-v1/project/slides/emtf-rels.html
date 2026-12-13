@@ -1,0 +1,31 @@
+<section id="emtf-rels">
+<h2>Endcap muons lose their L1 standalone muon at a relevance cut in the GMT</h2>
+<p class="status">Measured on a rerun of the emulator. Not yet checked independently.</p>
+<div class="cols">
+<div class="col">
+<h3>What happens</h3>
+<ul>
+<li>The GMT keeps an EMTF++ track only if its relevance score is exactly 127, the maximum.</li>
+<li>Only the top 30 of 1024 network addresses get 127.</li>
+<li>168 of 169 lost endcap muons had a good EMTF++ track on the muon. 166 are within dR 0.1, with quality 14 or 15 for 165.</li>
+<li>Their scores were 126 for 63 tracks, 120 to 125 for 74, 98 to 119 for 18 and below 90 for 13.</li>
+</ul>
+<p class="code">Phase2L1TGMTFwdMuonTranslator.cc:131<br>if (track.emtfRels() != 127) skip</p>
+</div>
+<div class="col">
+<h3>Lost endcap muons by |eta|</h3>
+<table>
+<tr><th>|eta|</th><th>lost</th></tr>
+<tr><td>1.24 to 1.4</td><td>0 of 44</td></tr>
+<tr><td>1.4 to 1.6</td><td>19 of 86</td></tr>
+<tr><td>1.6 to 1.8</td><td>17 of 94</td></tr>
+<tr><td>1.8 to 2.0</td><td>19 of 70</td></tr>
+<tr><td>2.0 to 2.2</td><td>40 of 70</td></tr>
+<tr><td>2.2 to 2.4</td><td>74 of 80</td></tr>
+</table>
+</div>
+</div>
+<p class="source">RelValSingleMuPt10, 500 events, prompt muons of 10 GeV. Emulator rerun reproduces the stored endcap SA muons, 284 of 284.</p>
+<p class="pg">2</p>
+<aside>The loss grows with eta and is almost total at 2.2 to 2.4. The trigger primitives and the EMTF++ tracks are there. Only the GMT cut removes them.</aside>
+</section>

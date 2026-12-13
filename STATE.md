@@ -98,6 +98,8 @@ Questions put to him on 12 Dec, still open.
 - 13 Dec 11:49 PT: KMTF aPhi[0] wrap study done by agent (studies/kmtf-aphi-wrap/2026-12-13-v1): only phiAtVertex changes, SA muons bit-identical; bug report drafted, not sent, needs his word; not independently checked.
 - 13 Dec 11:48 PT, his words "go w all three, create fresh artifact w date/time in name". MB1 vs MB2 check done (MB1 stays, also without DT st1 hits; studies/sa-match/2026-12-13-v5/mb2-check). Page https://claude.ai/artifact/UbBb7qmzRbYBPUdLYGrGxZ (title "muhlt L1 SA to track windows 2026-12-13 11:48 PT"). v5 checked independently, all numbers agree (11:46 PT). Open: the one SingleMuPt100 barrel miss (truth DT st2 phi vs track MB1 phi differ 0.15 at 100 GeV).
 
+- 13 Dec 12:04 PT: his words "record all issues found and put on one slide each. we will repeort all results together. try to see if can bypass GMT offending cuts." ISSUES.md and deck https://claude.ai/artifact/NFkcNcrtQvasGL4u9dcz5F made. SA-loss agent asked to build a bypass of the two GMT cuts and measure gain and fakes.
+
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/

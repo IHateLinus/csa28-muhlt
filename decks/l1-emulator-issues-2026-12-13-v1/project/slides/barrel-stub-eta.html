@@ -1,0 +1,26 @@
+<section id="barrel-stub-eta">
+<h2>Overlap muons lose their L1 standalone muon because barrel stubs carry z in the eta field</h2>
+<p class="status">Measured on a rerun of the emulator. Not yet checked independently.</p>
+<div class="cols">
+<div class="col">
+<h3>What happens</h3>
+<ul>
+<li>The GMT attaches muon stubs to an OMTF candidate when |deta| &lt; 0.3.</li>
+<li>For barrel DT stubs the eta field holds z in cm, from -650 to 650. No DT stub passes in the whole sample.</li>
+<li>OMTF candidates then carry one endcap stub or none. The cleaner keeps only candidates with more than one stub.</li>
+<li>33 of 35 lost overlap muons had an OMTF candidate on the muon, removed this way, 18 with one stub and 15 with none.</li>
+</ul>
+</div>
+<div class="col">
+<h3>Where</h3>
+<p class="code">L1TPhase2GMTBarrelStubProcessor.cc:179<br>setOfflineQuantities(globalPhi, ..., zPhys, kPhys)</p>
+<p class="code">Phase2L1TGMTFwdMuonTranslator.cc:233-235<br>fabs(stub-&gt;offline_eta1() - mu.p4().eta()) &lt; 0.3</p>
+<p class="code">SAMuonCleaner.cc:48<br>if (source.stubs().size() &gt; 1)</p>
+<h3>Where it hurts</h3>
+<p>32 of 54 muons lost at |eta| below 1.0, 3 of 80 at 1.0 to 1.24.</p>
+</div>
+</div>
+<p class="source">RelValSingleMuPt10, 500 events, prompt muons of 10 GeV, 134 in the overlap. Emulator rerun reproduces the stored overlap SA muons, 163 of 163.</p>
+<p class="pg">3</p>
+<aside>The OMTF candidates are on the muon. The stub association compares a z in cm with an eta, so the barrel stubs never attach.</aside>
+</section>

@@ -1,0 +1,29 @@
+<section id="kmtf-aphi">
+<h2>The barrel Kalman track finder propagates phi to the vertex with a wrapped constant</h2>
+<p class="status">Measured on released and fixed reruns. Not yet checked independently.</p>
+<div class="cols">
+<div class="col">
+<h3>What happens</h3>
+<ul>
+<li>The step from station 1 to the vertex multiplies the curvature by aPhi[0] = 5.653.</li>
+<li>The code holds it in ap_fixed&lt;15,2&gt;, range -2 to 2. Compiled with the release HLS headers it becomes 1.653.</li>
+<li>Only the vertex phi of the KMTF tracks changes. Every other track field and every SA muon is bit for bit identical after the fix.</li>
+<li>No code in the release reads the vertex phi apart from printouts.</li>
+</ul>
+<p class="code">KMTFCore.cc:570<br>ap_fixed&lt;BITSPARAM+1,2&gt;(aPhi_[step-1]) * K</p>
+</div>
+<div class="col">
+<h3>Vertex phi minus true phi, charge signed</h3>
+<table>
+<tr><th>Sample</th><th>released</th><th>fixed</th></tr>
+<tr><td>SingleMuPt10, 64 tracks</td><td>-0.229</td><td>+0.067</td></tr>
+<tr><td>ZMM, 54 tracks</td><td>-0.065</td><td>+0.014</td></tr>
+</table>
+<p>Medians in rad. The fixed value is closer for 52 of 64 and 41 of 54 tracks.</p>
+<p>About +0.07 rad remains at 10 GeV. In ZMM the 95% point grows from 0.136 to 0.230 rad.</p>
+</div>
+</div>
+<p class="source">One SingleMuPt10 file of 100 events and one ZMM file of 84 events. Fix keeps 13 fractional bits with two more integer bits.</p>
+<p class="pg">4</p>
+<aside>The L1 SA muons use phi at station 1 and are not affected. Analyses that read phiAtVertex from the saved KMTF tracks get the wrong value.</aside>
+</section>
