@@ -1,0 +1,95 @@
+== singlemupt10-pre5-pu200-d128-f2to5 barrel SA phi-associated, N 218
+  with DT st1 hits, N 194, |dphi(SA, track at MB1)|: 68% 0.0098 95% 0.0192 max 0.0404; > 0.08: 0
+  with DT st1 hits, N 194, |dphi(SA, track at MB2)|: 68% 0.0260 95% 0.0374 max 0.0469; > 0.08: 0
+  without DT st1 hits, N 24, |dphi(SA, track at MB1)|: 68% 0.0096 95% 0.0178 max 0.0186; > 0.08: 0
+  without DT st1 hits, N 24, |dphi(SA, track at MB2)|: 68% 0.0319 95% 0.0398 max 0.0406; > 0.08: 0
+    pT 10.0 MB1 0.0006 MB2 0.0236
+    pT 10.0 MB1 0.0108 MB2 0.0330
+    pT 10.0 MB1 0.0081 MB2 0.0304
+    pT 10.0 MB1 0.0084 MB2 0.0140
+    pT 10.0 MB1 0.0015 MB2 0.0205
+    pT 10.0 MB1 0.0020 MB2 0.0242
+    pT 10.0 MB1 0.0136 MB2 0.0363
+    pT 10.0 MB1 0.0186 MB2 0.0384
+    pT 10.0 MB1 0.0039 MB2 0.0240
+    pT 10.0 MB1 0.0179 MB2 0.0406
+    pT 10.0 MB1 0.0038 MB2 0.0189
+    pT 10.0 MB1 0.0133 MB2 0.0363
+    pT 10.0 MB1 0.0093 MB2 0.0294
+    pT 10.0 MB1 0.0026 MB2 0.0226
+    pT 10.0 MB1 0.0098 MB2 0.0298
+    pT 10.0 MB1 0.0041 MB2 0.0243
+    pT 10.0 MB1 0.0176 MB2 0.0401
+    pT 10.0 MB1 0.0068 MB2 0.0293
+    pT 10.0 MB1 0.0047 MB2 0.0275
+    pT 10.0 MB1 0.0072 MB2 0.0319
+    pT 10.0 MB1 0.0041 MB2 0.0267
+    pT 10.0 MB1 0.0029 MB2 0.0254
+    pT 10.0 MB1 0.0090 MB2 0.0318
+    pT 10.0 MB1 0.0103 MB2 0.0331
+== singlemupt100-pre5-pu200-d128-f1to3 barrel SA phi-associated, N 202
+  with DT st1 hits, N 178, |dphi(SA, track at MB1)|: 68% 0.0016 95% 0.0030 max 0.0069; > 0.08: 0
+  with DT st1 hits, N 178, |dphi(SA, track at MB2)|: 68% 0.0028 95% 0.0045 max 0.0069; > 0.08: 0
+  without DT st1 hits, N 24, |dphi(SA, track at MB1)|: 68% 0.0017 95% 0.0033 max 0.1165; > 0.08: 1
+  without DT st1 hits, N 24, |dphi(SA, track at MB2)|: 68% 0.0032 95% 0.0053 max 0.1145; > 0.08: 1
+    pT 100.0 MB1 0.1165 MB2 0.1145
+    pT 100.0 MB1 0.0001 MB2 0.0022
+    pT 100.0 MB1 0.0026 MB2 0.0006
+    pT 100.0 MB1 0.0012 MB2 0.0033
+    pT 100.0 MB1 0.0009 MB2 0.0012
+    pT 100.0 MB1 0.0010 MB2 0.0030
+    pT 100.0 MB1 0.0027 MB2 0.0047
+    pT 100.0 MB1 0.0034 MB2 0.0054
+    pT 100.0 MB1 0.0021 MB2 0.0001
+    pT 100.0 MB1 0.0016 MB2 0.0036
+    pT 100.0 MB1 0.0010 MB2 0.0032
+    pT 100.0 MB1 0.0013 MB2 0.0033
+    pT 100.0 MB1 0.0002 MB2 0.0018
+    pT 100.0 MB1 0.0018 MB2 0.0039
+    pT 100.0 MB1 0.0007 MB2 0.0028
+    pT 100.0 MB1 0.0000 MB2 0.0020
+    pT 100.0 MB1 0.0018 MB2 0.0003
+    pT 100.0 MB1 0.0010 MB2 0.0029
+    pT 100.0 MB1 0.0010 MB2 0.0009
+    pT 100.0 MB1 0.0014 MB2 0.0007
+    pT 100.0 MB1 0.0011 MB2 0.0009
+    pT 100.0 MB1 0.0030 MB2 0.0008
+    pT 100.0 MB1 0.0009 MB2 0.0031
+    pT 100.0 MB1 0.0006 MB2 0.0028
+== zmm-pre5-pu200-d128-f4to5 barrel SA phi-associated, N 234
+  with DT st1 hits, N 208, |dphi(SA, track at MB1)|: 68% 0.0036 95% 0.0093 max 0.0594; > 0.08: 0
+  with DT st1 hits, N 208, |dphi(SA, track at MB2)|: 68% 0.0073 95% 0.0177 max 0.0560; > 0.08: 0
+  without DT st1 hits, N 26, |dphi(SA, track at MB1)|: 68% 0.0030 95% 0.0057 max 0.0403; > 0.08: 0
+  without DT st1 hits, N 26, |dphi(SA, track at MB2)|: 68% 0.0079 95% 0.0108 max 0.0286; > 0.08: 0
+    pT 32.3 MB1 0.0012 MB2 0.0054
+    pT 18.0 MB1 0.0403 MB2 0.0286
+    pT 23.5 MB1 0.0026 MB2 0.0107
+    pT 39.1 MB1 0.0001 MB2 0.0054
+    pT 54.7 MB1 0.0047 MB2 0.0010
+    pT 37.8 MB1 0.0035 MB2 0.0095
+    pT 29.7 MB1 0.0030 MB2 0.0100
+    pT 38.0 MB1 0.0019 MB2 0.0074
+    pT 39.0 MB1 0.0020 MB2 0.0032
+    pT 33.3 MB1 0.0018 MB2 0.0079
+    pT 41.6 MB1 0.0020 MB2 0.0070
+    pT 24.1 MB1 0.0019 MB2 0.0069
+    pT 41.7 MB1 0.0011 MB2 0.0041
+    pT 37.4 MB1 0.0021 MB2 0.0074
+    pT 33.3 MB1 0.0021 MB2 0.0077
+    pT 35.8 MB1 0.0015 MB2 0.0073
+    pT 95.7 MB1 0.0061 MB2 0.0039
+    pT 41.9 MB1 0.0038 MB2 0.0087
+    pT 65.6 MB1 0.0006 MB2 0.0037
+    pT 41.0 MB1 0.0027 MB2 0.0079
+    pT 30.2 MB1 0.0017 MB2 0.0087
+    pT 31.3 MB1 0.0003 MB2 0.0063
+    pT 47.2 MB1 0.0039 MB2 0.0005
+    pT 48.5 MB1 0.0038 MB2 0.0080
+    pT 33.3 MB1 0.0046 MB2 0.0109
+    pT 50.1 MB1 0.0014 MB2 0.0026
+== bstomumu-pre5-pu200-d128-f1 barrel SA phi-associated, N 26
+  with DT st1 hits, N 25, |dphi(SA, track at MB1)|: 68% 0.0140 95% 0.0294 max 0.0608; > 0.08: 0
+  with DT st1 hits, N 25, |dphi(SA, track at MB2)|: 68% 0.0331 95% 0.0653 max 0.0764; > 0.08: 0
+  without DT st1 hits, N 1, |dphi(SA, track at MB1)|: 68% 0.0272 95% 0.0272 max 0.0272; > 0.08: 0
+  without DT st1 hits, N 1, |dphi(SA, track at MB2)|: 68% 0.0640 95% 0.0640 max 0.0640; > 0.08: 0
+    pT 5.8 MB1 0.0272 MB2 0.0640
