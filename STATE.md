@@ -54,6 +54,9 @@ Questions put to him on 12 Dec, still open.
 
 - 12 Dec, answered 15:55 PT, "go for the pre5 and the analyzer". Read pre5 RelValTTbar_14TeV PU200 D128 GEN-SIM-DIGI-RAW over xrootd, use its stored HLT products as Path A (no HLT rerun), write an analyzer for the ntuple and ΔR plots. Local pre4 TTbar only for debugging.
 
+- 12 Dec, answered 16:14 PT, "go for the 200 etvs". Two jobs started 16:14 (probe-v2, one per pre5 TTbar file).
+- Found 16:15 (10 events, [M]). Path A HLT muons exist in events with no L1 muon seed fired. All of them point to an L1 tracker muon (dR < 0.03). Reason from the menu: muon reco (HLTMuonsSequence) also runs inside PF-based paths (jets, taus, MET, scouting, MC paths) without an L1 muon filter, and is seeded by all L1 tracker muons. So the L1 muon accept must be applied by us, to both paths alike.
+
 ## Where files are
 - muhlt release area: /ceph/users/yagil/muhlt/CMSSW_20_1_0_pre5
 - Record repo: ~/csa28/exchange/muhlt (IHateLinus/csa28-muhlt)
