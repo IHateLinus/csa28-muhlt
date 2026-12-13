@@ -1,0 +1,83 @@
+diff -u /tmp/claude-31008/s/599367624097/scratchpad/gmt-dedup/orig/BypassSAMuonCleaner.cc ./BypassSAMuonCleaner.cc
+--- /tmp/claude-31008/s/599367624097/scratchpad/gmt-dedup/orig/BypassSAMuonCleaner.cc	2026-12-13 12:04:02.044826773 -0800
++++ ./BypassSAMuonCleaner.cc	2026-12-13 12:27:26.646173747 -0800
+@@ -1,4 +1,5 @@
+ #include "BypassSAMuonCleaner.h"
++#include <cmath>
+ 
+ void BypassSAMuonCleaner::overlapCleanTrack(l1t::SAMuon& source, const l1t::SAMuon& other, bool eq) {
+   int rank1 = source.hwQual();
+@@ -20,13 +21,36 @@
+   source.setStubs(stubs);
+ }
+ 
++bool BypassSAMuonCleaner::sameStubInter(const l1t::MuonStub& a, const l1t::MuonStub& b) const {
++  if (a == b)
++    return true;
++  if (interStubDPhiMax_ < 0)  // release behaviour: exact equality only
++    return false;
++  if (a.type() != b.type() || a.etaRegion() != b.etaRegion() || a.phiRegion() != b.phiRegion() ||
++      a.depthRegion() != b.depthRegion() || a.bxNum() != b.bxNum())
++    return false;
++  float dphi = a.offline_coord1() - b.offline_coord1();
++  if (dphi > M_PI)
++    dphi -= 2 * M_PI;
++  if (dphi < -M_PI)
++    dphi += 2 * M_PI;
++  if (std::fabs(dphi) > interStubDPhiMax_)
++    return false;
++  const float deta1 = std::fabs(a.offline_eta1() - b.offline_eta1());  // barrel: z (cm), endcap: eta
++  if (a.isBarrel() && interStubDZMax_ >= 0 && deta1 > interStubDZMax_)
++    return false;
++  if (a.isEndcap() && interStubDEtaMax_ >= 0 && deta1 > interStubDEtaMax_)
++    return false;
++  return true;
++}
++
+ void BypassSAMuonCleaner::overlapCleanTrackInter(l1t::SAMuon& source, const l1t::SAMuon& other) {
+   bool keep = false;
+   l1t::MuonStubRefVector stubs;
+   for (const auto& s1 : source.stubs()) {
+     bool ok = true;
+     for (const auto& s2 : other.stubs()) {
+-      if ((*s1) == (*s2) && (!keep))
++      if (sameStubInter(*s1, *s2) && (!keep))
+         ok = false;
+     }
+     if (ok) {
+diff -u /tmp/claude-31008/s/599367624097/scratchpad/gmt-dedup/orig/BypassSAMuonCleaner.h ./BypassSAMuonCleaner.h
+--- /tmp/claude-31008/s/599367624097/scratchpad/gmt-dedup/orig/BypassSAMuonCleaner.h	2026-12-13 12:04:02.042826779 -0800
++++ ./BypassSAMuonCleaner.h	2026-12-13 12:27:26.643173756 -0800
+@@ -10,6 +10,15 @@
+   BypassSAMuonCleaner() = default;
+   ~BypassSAMuonCleaner() = default;
+   unsigned int omtfMinStubs_ = 2;
++  // muhlt gmt-dedup (13 Dec 2026): stub comparison in the inter-track-finder cleaning (interTFClean only).
++  // interStubDPhiMax_ < 0 (default): stubs are the same only if MuonStub::operator== says so (release behaviour).
++  // interStubDPhiMax_ >= 0: two stubs are also the same if they are in the same chamber (type, etaRegion, phiRegion,
++  //   depthRegion, bxNum equal) and |dphi(offline_coord1)| <= interStubDPhiMax_ (rad), and, if the cut is >= 0,
++  //   |d offline_eta1| <= interStubDEtaMax_ for endcap stubs (eta) or <= interStubDZMax_ for barrel stubs (z in cm).
++  double interStubDPhiMax_ = -1.;
++  double interStubDEtaMax_ = -1.;
++  double interStubDZMax_ = -1.;
++  bool sameStubInter(const l1t::MuonStub& a, const l1t::MuonStub& b) const;
+ 
+   std::vector<l1t::SAMuon> cleanTFMuons(const std::vector<l1t::SAMuon>& muons);
+ 
+diff -u /tmp/claude-31008/s/599367624097/scratchpad/gmt-dedup/orig/BypassSAMuonGhostCleaner.cc ./BypassSAMuonGhostCleaner.cc
+--- /tmp/claude-31008/s/599367624097/scratchpad/gmt-dedup/orig/BypassSAMuonGhostCleaner.cc	2026-12-13 12:04:13.064793103 -0800
++++ ./BypassSAMuonGhostCleaner.cc	2026-12-13 12:27:26.649173736 -0800
+@@ -59,6 +59,13 @@
+       fwdTokenPrompt_(consumes<std::vector<l1t::SAMuon> >(iConfig.getParameter<edm::InputTag>("forwardPrompt"))),
+       fwdTokenDisp_(consumes<std::vector<l1t::SAMuon> >(iConfig.getParameter<edm::InputTag>("forwardDisp"))) {
+   ghostCleaner.omtfMinStubs_ = iConfig.getParameter<unsigned int>("omtfMinStubs");  // release behaviour: 2
++  // muhlt gmt-dedup: optional, absent = -1 = release behaviour (exact stub equality), so existing configs are unchanged.
++  if (iConfig.existsAs<double>("interStubDPhiMax"))
++    ghostCleaner.interStubDPhiMax_ = iConfig.getParameter<double>("interStubDPhiMax");
++  if (iConfig.existsAs<double>("interStubDEtaMax"))
++    ghostCleaner.interStubDEtaMax_ = iConfig.getParameter<double>("interStubDEtaMax");
++  if (iConfig.existsAs<double>("interStubDZMax"))
++    ghostCleaner.interStubDZMax_ = iConfig.getParameter<double>("interStubDZMax");
+   produces<std::vector<l1t::SAMuon> >("prompt");
+   produces<std::vector<l1t::SAMuon> >("displaced");
+ }

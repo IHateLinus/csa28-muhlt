@@ -1,0 +1,29 @@
+SingleMuPt10: r120bzd1 vs r120bzd30 identical rows: True (977 vs 977)
+SingleMuPt10: r120bzd1 vs r120bzd30e identical rows: True (977 vs 977)
+SingleMuPt10 r120bz: duplicate SA pairs (same truth muon) by TF pair and quality tie: {'EMTF-EMTF same hwQual': 69, 'EMTF-OMTF diff hwQual': 1, 'KMTF-KMTF same hwQual': 17, 'KMTF-OMTF diff hwQual': 21, 'OMTF-OMTF same hwQual': 20}
+SingleMuPt10 r120bzd1: duplicate SA pairs (same truth muon) by TF pair and quality tie: {'EMTF-EMTF same hwQual': 69, 'EMTF-OMTF diff hwQual': 1, 'KMTF-KMTF same hwQual': 17, 'OMTF-OMTF same hwQual': 20}
+SingleMuPt10 r120bzd30: duplicate SA pairs (same truth muon) by TF pair and quality tie: {'EMTF-EMTF same hwQual': 69, 'EMTF-OMTF diff hwQual': 1, 'KMTF-KMTF same hwQual': 17, 'OMTF-OMTF same hwQual': 20}
+SingleMuPt10 r120bzd30e: duplicate SA pairs (same truth muon) by TF pair and quality tie: {'EMTF-EMTF same hwQual': 69, 'EMTF-OMTF diff hwQual': 1, 'KMTF-KMTF same hwQual': 17, 'OMTF-OMTF same hwQual': 20}
+ZMM: r120bzd1 vs r120bzd30 identical rows: True (449 vs 449)
+ZMM: r120bzd1 vs r120bzd30e identical rows: True (449 vs 449)
+LOST ZMM (1, 114, 11356) truth pt 17.12 eta 0.764 phi -0.119 refs [(0.758, 0.02)]
+  matched in r120bz:
+     run  lumi    evt    coll     pt     eta     phi  tf  q  hwQual  nstub stub_layers  nbarrelstub
+493    1   114  11356  r120bz  15.75  0.7409  0.0092   0  0       0      3         310            3
+  all SA of the event in r120bz and r120bzd1:
+     run  lumi    evt      coll     pt     eta     phi  tf  q  hwQual  nstub stub_layers  nbarrelstub
+492    1   114  11356    r120bz  18.00  0.8590  0.0184   2  0      12      4        0123            4
+493    1   114  11356    r120bz  15.75  0.7409  0.0092   0  0       0      3         310            3
+494    1   114  11356    r120bz   4.00 -1.0799 -0.2922   1  0      12      3         024            1
+498    1   114  11356  r120bzd1  18.00  0.8590  0.0184   2  0      12      4        0123            4
+499    1   114  11356  r120bzd1   4.00 -1.0799 -0.2922   1  0      12      3         024            1
+ZMM r120bz: duplicate SA pairs (same truth muon) by TF pair and quality tie: {'EMTF-EMTF same hwQual': 34, 'KMTF-KMTF same hwQual': 3, 'KMTF-OMTF diff hwQual': 17, 'OMTF-OMTF same hwQual': 8}
+ZMM r120bzd1: duplicate SA pairs (same truth muon) by TF pair and quality tie: {'EMTF-EMTF same hwQual': 34, 'KMTF-KMTF same hwQual': 1, 'OMTF-OMTF same hwQual': 8}
+ZMM r120bzd30: duplicate SA pairs (same truth muon) by TF pair and quality tie: {'EMTF-EMTF same hwQual': 34, 'KMTF-KMTF same hwQual': 1, 'OMTF-OMTF same hwQual': 8}
+ZMM r120bzd30e: duplicate SA pairs (same truth muon) by TF pair and quality tie: {'EMTF-EMTF same hwQual': 34, 'KMTF-KMTF same hwQual': 1, 'OMTF-OMTF same hwQual': 8}
+TTbar: r120bzd1 vs r120bzd30 identical rows: True (145 vs 145)
+TTbar: r120bzd1 vs r120bzd30e identical rows: True (145 vs 145)
+TTbar r120bz: duplicate SA pairs (same truth muon) by TF pair and quality tie: {'EMTF-EMTF same hwQual': 4, 'KMTF-KMTF same hwQual': 2, 'KMTF-OMTF diff hwQual': 4, 'OMTF-OMTF same hwQual': 1}
+TTbar r120bzd1: duplicate SA pairs (same truth muon) by TF pair and quality tie: {'EMTF-EMTF same hwQual': 4, 'KMTF-KMTF same hwQual': 2, 'OMTF-OMTF same hwQual': 1}
+TTbar r120bzd30: duplicate SA pairs (same truth muon) by TF pair and quality tie: {'EMTF-EMTF same hwQual': 4, 'KMTF-KMTF same hwQual': 2, 'OMTF-OMTF same hwQual': 1}
+TTbar r120bzd30e: duplicate SA pairs (same truth muon) by TF pair and quality tie: {'EMTF-EMTF same hwQual': 4, 'KMTF-KMTF same hwQual': 2, 'OMTF-OMTF same hwQual': 1}

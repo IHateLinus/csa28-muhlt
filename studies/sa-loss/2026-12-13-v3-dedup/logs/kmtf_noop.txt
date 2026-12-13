@@ -1,0 +1,3 @@
+singlemu: KMTF prompt muons before cleaning 342, with >1 stub 342; found after release cleaning 342, of which with fewer stubs 0; BMTF-type muons after cleaning 342
+zmm: KMTF prompt muons before cleaning 167, with >1 stub 167; found after release cleaning 167, of which with fewer stubs 0; BMTF-type muons after cleaning 167
+ttbar: KMTF prompt muons before cleaning 74, with >1 stub 74; found after release cleaning 74, of which with fewer stubs 0; BMTF-type muons after cleaning 74

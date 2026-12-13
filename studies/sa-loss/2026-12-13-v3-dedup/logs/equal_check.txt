@@ -1,0 +1,18 @@
+events dumped 500
+events dumped 260
+events dumped 200
+== singlemu-500
+events old 500 new 500 same event list and order: True
+existing r120bz vs new r120bz: rows 1037 vs 1037, differing rows 0, identical: True
+existing r120bz vs new r120bzoff: rows 1037 vs 1037, differing rows 0, identical: True
+== zmm-260
+events old 260 new 260 same event list and order: True
+existing r120bz vs new r120bz: rows 498 vs 498, differing rows 0, identical: True
+existing r120bz vs new r120bzoff: rows 498 vs 498, differing rows 0, identical: True
+== ttbar-200
+events old 200 new 200 same event list and order: True
+existing r120bz vs new r120bz: rows 157 vs 157, differing rows 0, identical: True
+existing r120bz vs new r120bzoff: rows 157 vs 157, differing rows 0, identical: True
+singlemu stub-level rows existing 3854 new off 3854 identical incl. stub keys and all stub fields: True
+zmm stub-level rows existing 1902 new off 1902 identical incl. stub keys and all stub fields: True
+ttbar stub-level rows existing 671 new off 671 identical incl. stub keys and all stub fields: True

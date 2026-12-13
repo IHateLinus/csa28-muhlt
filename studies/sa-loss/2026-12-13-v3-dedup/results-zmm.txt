@@ -1,0 +1,41 @@
+##### sample ZMM: events 260, prompt truth muons (pT>2) 385, without any station position 1
+--- barrel: efficiency found/N (dR<0.1 at ME2/MB2), duplicates
+      coll             all     [0.0, 0.83) dup (found w/ >=2 SA)
+    r120bz 114/131 (87.0%) 114/131 (87.0%)                13/114
+ r120bzoff 114/131 (87.0%) 114/131 (87.0%)                13/114
+  r120bzd1 113/131 (86.3%) 113/131 (86.3%)                 3/113
+ r120bzd30 113/131 (86.3%) 113/131 (86.3%)                 3/113
+r120bzd30e 113/131 (86.3%) 113/131 (86.3%)                 3/113
+--- overlap: efficiency found/N (dR<0.1 at ME2/MB2), duplicates
+      coll            all  [0.83, 0.9)     [0.9, 1.0)     [1.0, 1.1)    [1.1, 1.24) dup (found w/ >=2 SA)
+    r120bz 78/78 (100.0%) 7/7 (100.0%) 18/18 (100.0%) 27/27 (100.0%) 26/26 (100.0%)                  7/78
+ r120bzoff 78/78 (100.0%) 7/7 (100.0%) 18/18 (100.0%) 27/27 (100.0%) 26/26 (100.0%)                  7/78
+  r120bzd1 78/78 (100.0%) 7/7 (100.0%) 18/18 (100.0%) 27/27 (100.0%) 26/26 (100.0%)                  6/78
+ r120bzd30 78/78 (100.0%) 7/7 (100.0%) 18/18 (100.0%) 27/27 (100.0%) 26/26 (100.0%)                  6/78
+r120bzd30e 78/78 (100.0%) 7/7 (100.0%) 18/18 (100.0%) 27/27 (100.0%) 26/26 (100.0%)                  6/78
+--- endcap: efficiency found/N (dR<0.1 at ME2/MB2), duplicates
+      coll             all   [1.24, 1.6)    [1.6, 2.0)    [2.0, 2.2)    [2.2, 2.4) dup (found w/ >=2 SA)
+    r120bz 170/175 (97.1%) 48/49 (98.0%) 65/66 (98.5%) 29/31 (93.5%) 28/29 (96.6%)                34/170
+ r120bzoff 170/175 (97.1%) 48/49 (98.0%) 65/66 (98.5%) 29/31 (93.5%) 28/29 (96.6%)                34/170
+  r120bzd1 170/175 (97.1%) 48/49 (98.0%) 65/66 (98.5%) 29/31 (93.5%) 28/29 (96.6%)                34/170
+ r120bzd30 170/175 (97.1%) 48/49 (98.0%) 65/66 (98.5%) 29/31 (93.5%) 28/29 (96.6%)                34/170
+r120bzd30e 170/175 (97.1%) 48/49 (98.0%) 65/66 (98.5%) 29/31 (93.5%) 28/29 (96.6%)                34/170
+--- unmatched SA muons (no signal muon TP station position within dR<0.3), total and per event (events 260), by SA track finder
+      coll  SA total  unmatched per event  unm BMTF  all BMTF  unm OMTF  all OMTF  unm EMTF  all EMTF
+    r120bz       498         58     0.223        38       167        16       115         4       216
+ r120bzoff       498         58     0.223        38       167        16       115         4       216
+  r120bzd1       449         27     0.104         7       118        16       115         4       216
+ r120bzd30       449         27     0.104         7       118        16       115         4       216
+r120bzd30e       449         27     0.104         7       118        16       115         4       216
+--- found muons lost by the new cleaning (found by r120bz, not found by the variant), and gained; per region
+      coll  barrel lost  barrel gained  overlap lost  overlap gained  endcap lost  endcap gained
+ r120bzoff            0              0             0               0            0              0
+  r120bzd1            1              0             0               0            0              0
+ r120bzd30            1              0             0               0            0              0
+r120bzd30e            1              0             0               0            0              0
+--- SA muons removed by the variant relative to r120bz, by track finder (counts over all events)
+      coll BMTF r120bz->var OMTF r120bz->var EMTF r120bz->var
+ r120bzoff         167->167         115->115         216->216
+  r120bzd1         167->118         115->115         216->216
+ r120bzd30         167->118         115->115         216->216
+r120bzd30e         167->118         115->115         216->216

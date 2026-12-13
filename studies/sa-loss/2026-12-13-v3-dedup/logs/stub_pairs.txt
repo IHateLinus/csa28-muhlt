@@ -1,0 +1,37 @@
+##### SingleMuPt10: duplicate SA pairs in final r120bz (same truth muon matched by >=2 SA): 128
+            n  with_exact_equal_stub  with_same_chamber_stub  with_same_offline_phi
+pair                                                                               
+EMTF-EMTF  69                     69                      69                     69
+EMTF-OMTF   1                      0                       0                      0
+KMTF-KMTF  17                      0                       0                      0
+KMTF-OMTF  21                      0                      21                     21
+OMTF-OMTF  20                     20                      20                     20
+--- same-chamber stub pairs between pre-clean candidates of different TFs: 755
+EMTF-OMTF  other     n=   17 exact=  17 |dphi| min/med/90%/max = 0.00000 0.00000 0.00000 0.00000   n(|dphi|<1e-6)=17 n(<0.01)=17 n(<0.02)=17 n(<0.05)=17
+EMTF-OMTF  same      n=  581 exact= 578 |dphi| min/med/90%/max = 0.00000 0.00000 0.00000 0.02095   n(|dphi|<1e-6)=578 n(<0.01)=578 n(<0.02)=580 n(<0.05)=581
+KMTF-OMTF  other     n=  110 exact=   0 |dphi| min/med/90%/max = 0.00000 0.00000 0.00000 0.00000   n(|dphi|<1e-6)=110 n(<0.01)=110 n(<0.02)=110 n(<0.05)=110
+KMTF-OMTF  same      n=   47 exact=   0 |dphi| min/med/90%/max = 0.00000 0.00000 0.00000 0.01690   n(|dphi|<1e-6)=46 n(<0.01)=46 n(<0.02)=47 n(<0.05)=47
+##### ZMM: duplicate SA pairs in final r120bz (same truth muon matched by >=2 SA): 62
+            n  with_exact_equal_stub  with_same_chamber_stub  with_same_offline_phi
+pair                                                                               
+EMTF-EMTF  34                     34                      34                     34
+KMTF-KMTF   3                      0                       0                      0
+KMTF-OMTF  17                      0                      17                     17
+OMTF-OMTF   8                      8                       8                      8
+--- same-chamber stub pairs between pre-clean candidates of different TFs: 364
+EMTF-OMTF  other     n=    3 exact=   0 |dphi| min/med/90%/max = 0.05380 0.05380 0.08488 0.09265   n(|dphi|<1e-6)=0 n(<0.01)=0 n(<0.02)=0 n(<0.05)=0
+EMTF-OMTF  same      n=  236 exact= 230 |dphi| min/med/90%/max = 0.00000 0.00000 0.00000 0.01745   n(|dphi|<1e-6)=230 n(<0.01)=230 n(<0.02)=236 n(<0.05)=236
+KMTF-OMTF  other     n=   81 exact=   0 |dphi| min/med/90%/max = 0.00000 0.00000 0.00000 0.00000   n(|dphi|<1e-6)=81 n(<0.01)=81 n(<0.02)=81 n(<0.05)=81
+KMTF-OMTF  same      n=   44 exact=   0 |dphi| min/med/90%/max = 0.00000 0.00000 0.00000 0.00369   n(|dphi|<1e-6)=43 n(<0.01)=44 n(<0.02)=44 n(<0.05)=44
+##### TTbar: duplicate SA pairs in final r120bz (same truth muon matched by >=2 SA): 11
+           n  with_exact_equal_stub  with_same_chamber_stub  with_same_offline_phi
+pair                                                                              
+EMTF-EMTF  4                      4                       4                      4
+KMTF-KMTF  2                      1                       1                      1
+KMTF-OMTF  4                      0                       4                      4
+OMTF-OMTF  1                      1                       1                      1
+--- same-chamber stub pairs between pre-clean candidates of different TFs: 100
+EMTF-OMTF  other     n=   20 exact=  20 |dphi| min/med/90%/max = 0.00000 0.00000 0.00000 0.00000   n(|dphi|<1e-6)=20 n(<0.01)=20 n(<0.02)=20 n(<0.05)=20
+EMTF-OMTF  same      n=   47 exact=  46 |dphi| min/med/90%/max = 0.00000 0.00000 0.00000 0.01280   n(|dphi|<1e-6)=46 n(<0.01)=46 n(<0.02)=47 n(<0.05)=47
+KMTF-OMTF  other     n=   24 exact=   0 |dphi| min/med/90%/max = 0.00000 0.00000 0.00000 0.00000   n(|dphi|<1e-6)=24 n(<0.01)=24 n(<0.02)=24 n(<0.05)=24
+KMTF-OMTF  same      n=    9 exact=   0 |dphi| min/med/90%/max = 0.00000 0.00000 0.00000 0.00000   n(|dphi|<1e-6)=9 n(<0.01)=9 n(<0.02)=9 n(<0.05)=9

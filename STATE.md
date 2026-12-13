@@ -110,6 +110,8 @@ Questions put to him on 12 Dec, still open.
 
 - 13 Dec 12:25 PT, his words "yes to both. agents. prepare a simple set of slides with one for each issue as part of a presentation of the muHLT overall. launch the real bypass test. agent. yes to both proposals. agent(s)". Read as: joint report draft, BsToMuMu with the last file, probe-v9 window check when ready, muHLT overview deck with one slide per issue, real bypass recomputation from the EDM outputs and truth ntuples. Agents started 12:26 for the bypass test, the report draft (reports/), the overview deck; the probe-v9 agent was told to add the last BsToMuMu file.
 
+- 13 Dec 12:33 PT: duplicate-cleaning study done (agent, not checked, studies/sa-loss/2026-12-13-v3-dedup): cause confirmed (KMTF stubs vs their hybrid copies never equal); new option interStubDPhiMax removes all KMTF-OMTF duplicates, unmatched SA per event 0.188->0.118 SingleMu, 0.223->0.104 ZMM, 0.130->0.095 TTbar, 1 found muon lost in ZMM. Tolerance (0.001 rad recommended) and use in probe-v9 need his word.
+
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
