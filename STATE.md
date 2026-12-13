@@ -128,6 +128,8 @@ Questions put to him on 12 Dec, still open.
 
 - 13 Dec 13:20 PT, his words "barrel 0.5 is ok": barrel |deta| window stays 0.5 (answering keep 0.5 or no eta cut given the slope wrap). Also "I see no slide #s": CSS-counter page numbers do not show in the Slides viewer, being fixed.
 
+- 13 Dec 13:24 PT: the barrel slope wrap is confirmed by an independent check (studies/sa-match/2026-12-13-barrel-eta/check): 63/66 opposite-sign SA eta at truth |eta| 0.9-1.0, 90 of 97 on the predicted wrap line.
+
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/
