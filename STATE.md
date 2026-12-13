@@ -71,6 +71,7 @@ Questions put to him on 12 Dec, still open.
   - 13 Dec, read 07:53 PT, his words "i meant a". [D] SA muons are the L1 standalone muons (l1tSAMuonsGmt).
   - 13 Dec 07:51 PT his question "can you confirm the sa muons are at vertex? if so, we try to pick them up". Answer from the release code (CMSSW_20_1_0_pre5) [M, code]: no for the barrel. KMTF SA muons take phi from phiAtMuon, set at muon station 1 (L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTKMTFProducer.cc:108, src/KMTFCore.cc:196 and 1278). OMTF and EMTF++ SA muons: phi from the track finder (Phase2L1TGMTFwdMuonTranslator.cc:173, 248), reference surface not checked. Eta has no bending in r-z.
   - Consequence: our ntuple (probe-v6 and earlier) swam the SA muon from the vertex with a station-1 phi. l1sa_ots and dr_l1sa_ots are wrong. The SA truth rule (dR < 0.5 to truth at the vertex) compares a station-1 phi with a vertex phi.
+  - 13 Dec, read 07:54 PT, his words "yes. both places" (answer to the 07:49 proposal of dR plots at the origin and at the outer tracker surface, sent before he saw the station-1 finding). Where "both places" are, given the finding, put back to him 07:55.
   - Open, proposed 07:54: match at muon station 1 by swimming the general track out from its outer state (the well-measured object is swum). Option: read KMTF phiAtVertex from l1tKMTFMuonsGmt if stored in the file. SA truth rule to be redone at station 1.
 
 ## Where files are
