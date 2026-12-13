@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 13 Dec 2026 10:00 PT (session on cgpu-1)
+Last updated: 13 Dec 2026 11:01 PT (session on cgpu-1)
 
 ## What muhlt is about
 An alternative path for muon reconstruction at HLT, in A. Yagil's words (12 Dec 2026, about 13:29 PT):
@@ -90,6 +90,7 @@ Questions put to him on 12 Dec, still open.
 - 13 Dec 09:56 PT: sa-match 2026-12-13-v3 done and checked (independent agent agrees on every number, studies/sa-match/2026-12-13-v3/check/). Changes: barrel SA reference DT st2 when the muon has no DT st1 hits (wheel gaps, measured); prompt split (production r < 1 cm). Findings: TTbar f3 missing tracks are decays in flight (30 of 164 TTbar truth muons not prompt); cross-region matches correct; part of "no SA" is no hits or no SA in event. Open [P]: barrel |deta| < 0.2 (phi-only association shows barrel eta tail, 7/51 TTbar above 0.1), 0.1 elsewhere. Open [P]: truth muons = prompt only by default. Push still blocked (no GitHub credentials).
 - 13 Dec, read about 09:58 PT, his words "1. widen deta cut 2. yes. copy the samples" (answers to the 09:56 proposals). [D] Matching windows: barrel |deta| < 0.2, overlap and endcap |deta| < 0.1, |dphi| < 0.08 all regions. [D] Truth muons are prompt only by default (production radius < 1 cm); decays in flight shown separately. [D] Copy the 19 remaining sample files (go file messages/to-cc/go-samples-pre5-muon-v1-rest.txt).
 - 13 Dec 09:59 PT: 19 copies started, two workers (list lines 2-10 and 11-20), logs /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/logs/copy-2-10.log, copy-11-20.log. Expected about 75 min.
+- 13 Dec 11:01 PT: push to GitHub works. A. Yagil set up a fine-grained token (credential.helper store) and pushed all commits up to 2f13368. From now on the session pushes after each commit.
 
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
