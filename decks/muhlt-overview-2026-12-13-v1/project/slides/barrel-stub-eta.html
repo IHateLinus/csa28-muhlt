@@ -1,0 +1,22 @@
+<section id="barrel-stub-eta">
+<h2>35 of 134 overlap muons lose their L1 SA muon because barrel stubs carry z in the eta field</h2>
+<p class="status">Measured on a rerun of the emulator. Checked by an independent recomputation.</p>
+<div class="cols">
+<div class="col">
+<ul>
+<li>The GMT attaches a stub to an OMTF candidate only when |deta| &lt; 0.3, among other conditions.</li>
+<li>For barrel DT stubs the eta field holds z in cm, up to about 650. No DT stub passes.</li>
+<li>The cleaner keeps only candidates with more than one stub, so these OMTF candidates are removed.</li>
+<li>This explains 33 of the 35 lost muons. The loss is 32 of 54 at |eta| 0.83 to 1.0.</li>
+</ul>
+</div>
+<div class="col">
+<p class="code">L1TPhase2GMTBarrelStubProcessor.cc:179 and 182<br>setOfflineQuantities(globalPhi, ..., zPhys, kPhys)</p>
+<p class="code">Phase2L1TGMTFwdMuonTranslator.cc:233-235<br>deltaPhi &lt; 0.3 &amp;&amp; deltaEta &lt; 0.3</p>
+<p class="code">SAMuonCleaner.cc:48<br>if (source.stubs().size() &gt; 1)</p>
+</div>
+</div>
+<p class="source">RelValSingleMuPt10, 500 events, prompt 10 GeV muons at |eta| 0.83 to 1.24.</p>
+<p class="pg">7</p>
+<aside>The stub association compares a z in cm with an eta. Of the other two lost muons, one has an EMTF++ track with relevance 124 and one has no muon hits.</aside>
+</section>

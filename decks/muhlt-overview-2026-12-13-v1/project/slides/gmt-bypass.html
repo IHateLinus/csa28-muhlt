@@ -1,0 +1,18 @@
+<section id="gmt-bypass">
+<h2>Relevance at least 120 and the barrel stub eta fix recover nearly all lost muons</h2>
+<p class="status">Measured with a copy of the GMT translator and cleaner with the cuts as parameters. Not checked yet. An independent check confirmed only the bookkeeping.</p>
+<table>
+<tr><th>Variant</th><th>Endcap, SingleMu</th><th>Overlap, SingleMu</th><th>Overlap, ZMM</th><th>Unmatched SA per event, SingleMu / ZMM / TTbar</th></tr>
+<tr><td>Released</td><td>275/444</td><td>99/133</td><td>57/78</td><td>0.16 / 0.18 / 0.09</td></tr>
+<tr><td>Relevance at least 120 and stub eta fix</td><td>411/444</td><td>131/133</td><td>78/78</td><td>0.19 / 0.22 / 0.13</td></tr>
+<tr><td>No relevance cut</td><td>439/444</td><td>100/133</td><td>57/78</td><td>0.81 / 0.95 / 0.92</td></tr>
+</table>
+<ul style="margin-top:32px">
+<li>The two repairs together recover most lost muons with few extra unmatched SA muons.</li>
+<li>Dropping the relevance cut entirely recovers a few more endcap muons but adds many unmatched SA muons.</li>
+<li>Duplicates grow, because OMTF and KMTF SA muons of the same muon are not cleaned against each other.</li>
+</ul>
+<p class="source">RelValSingleMuPt10 500 events, RelValZMM_14 260 events, RelValTTbar 200 events. Unmatched means no signal muon within dR 0.3, which counts pileup muons too.</p>
+<p class="pg">10</p>
+<aside>A recomputation of the matching from the bypass outputs is running. Trigger rates were not measured.</aside>
+</section>
