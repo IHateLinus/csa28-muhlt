@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 13 Dec 2026 11:41 PT (session on cgpu-1)
+Last updated: 13 Dec 2026 11:48 PT (session on cgpu-1)
 
 ## What muhlt is about
 An alternative path for muon reconstruction at HLT, in A. Yagil's words (12 Dec 2026, about 13:29 PT):
@@ -94,6 +94,7 @@ Questions put to him on 12 Dec, still open.
 - 13 Dec, read about 11:05 PT, his words "we can use what we have now" (copies still running). 11:08 PT: 5 probe-v7 ntuple jobs started on the copied files: SingleMuPt10 f2-5 (400 ev), SingleMuPt100 f1-3 (300), ZMM f1-3 (300) and f4-5 (200), BsToMuMu f1 (100). /ceph/users/yagil/muhlt/probe-v7/<sample>/ with inputs.txt. sa_match.py v4: windows and prompt default (step 5, 5b).
 - 13 Dec 11:28 PT: sa-match v4 run on all 5 samples (studies/sa-match/2026-12-13-v4), independent check agrees on every number (check/). Open for his word: barrel deta window (0.2 misses about 4-5% of phi-associated barrel SA, all from SA eta error 0.2-0.45; 0.5 recovers them, more tracks inside). KMTF aPhi[0] ap_fixed wrap found (code-reading/). 11:28 PT: 5 probe-v8 jobs (MB2 surface) started, /ceph/users/yagil/muhlt/probe-v8/.
 - 13 Dec 11:37 PT, his words: "get rid of the eta match for the barrel or make it consistent with the chamber's resolution/length. Bsmumu is challenging at low pT and will likely benefit mostly from in-out. do the two pending items as well (parallel)". Done: barrel |deta| window = 0.5 (about one DT wheel length seen from MB1), no-eta as sensitivity (studies/sa-match/2026-12-13-v5). BsToMuMu low pT: left to inside-out. Agents started 11:37 for (1) KMTF aPhi wrap: consumers, measured effect with a fixed build in /ceph/users/yagil/muhlt/CMSSW_20_1_0_pre5-kmtffix, draft bug report (not posted); (2) why endcap and overlap muons lack an L1 SA.
+- 13 Dec 11:48 PT, his words "go w all three, create fresh artifact w date/time in name". MB1 vs MB2 check done (MB1 stays, also without DT st1 hits; studies/sa-match/2026-12-13-v5/mb2-check). Page https://claude.ai/artifact/UbBb7qmzRbYBPUdLYGrGxZ (title "muhlt L1 SA to track windows 2026-12-13 11:48 PT"). Checker recomputing v5 (barrel 0.5 and no-eta).
 
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
