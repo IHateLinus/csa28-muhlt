@@ -1,0 +1,310 @@
+== lost 1:11:1016 mu0 pt=10.0 eta=-0.115 phi=2.009  dr_found=0.621  sim chambers: W+0S3MB1 W+0S3MB2 W+0S3MB3 W+0S3MB4
+   W+0 S3 MB1 simSL=123 | phiTP all bx [20, 20], bx0 q=[8, 3] gphi=[1.7658, 1.7552] | thetaTP bx=[20] q=[3] z=[-2309] | pairs bx0 thq=[3, 3] | stubs bx0 etaQ=[3, 3] gphi=[1.7646, 1.7541]
+   W+0 S3 MB2 simSL=123 | phiTP all bx [17, 20], bx0 q=[7] gphi=[1.7444] | thetaTP bx=[15] q=[1] z=[-2571] | pairs bx0 thq=[1] | stubs bx0 etaQ=[3] gphi=[1.7434]
+   W+0 S3 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[1.728] | thetaTP bx=[15] q=[1] z=[-2921] | pairs bx0 thq=[1] | stubs bx0 etaQ=[3] gphi=[1.727]
+   W+0 S3 MB4 simSL=13 | phiTP all bx [17, 19, 20], bx0 q=[6] gphi=[1.7197] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[1.7188]
+   kmtf_prompt            n=1 pt=6.8 eta=-0.733 phi=1.769 stubs=[0/3/3/q8/eq3/k-24234;0/3/2/q7/eq3/k-27146]
+   kmtf_displaced         n=1 pt=8.0 eta=-0.690 phi=1.766 stubs=[0/3/4/q6/eq0/k22;0/3/2/q7/eq3/k-27146]
+   sa_prompt              n=1 pt=6.8 eta=-0.733 phi=1.769 stubs=[0/3/3/q8/eq3/k-24234;0/3/2/q7/eq3/k-27146]
+   sa_prompt_stored       n=1 pt=6.8 eta=-0.733 phi=1.769 stubs=[0/3/3/q8/eq3/k-24234;0/3/2/q7/eq3/k-27146]
+   sa_displaced           n=1 pt=8.0 eta=-0.690 phi=1.766 stubs=[0/3/4/q6/eq0/k22;0/3/2/q7/eq3/k-27146]
+== lost 1:11:1023 mu1 pt=10.0 eta=0.149 phi=0.975  dr_found=0.154  sim chambers: W+0S2MB1 W+0S2MB2 W+0S2MB3 W+0S3MB4
+   W+0 S2 MB1 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[1.2278] | thetaTP bx=[20] q=[1] z=[3095] | pairs bx0 thq=[1] | stubs bx0 etaQ=[3] gphi=[1.2267]
+   W+0 S2 MB2 simSL=1 | phiTP all bx [20], bx0 q=[3] gphi=[1.2532] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[1.2519]
+   W+0 S2 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[1.2708] | thetaTP bx=[20] q=[3] z=[4100] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[1.2695]
+   W+0 S3 MB4 simSL=13 | phiTP all bx [20], bx0 q=[8] gphi=[1.2791] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[1.2809]
+   kmtf_prompt            n=2 pt=9.4 eta=0.002 phi=1.223 stubs=[0/3/4/q8/eq0/k22;0/2/2/q3/eq0/k31]; pt=7.6 eta=-0.348 phi=1.226 stubs=[0/2/3/q8/eq3/k4144;0/2/1/q8/eq3/k-13220]
+   kmtf_displaced         n=1 pt=7.1 eta=0.021 phi=1.220 stubs=[0/2/3/q8/eq3/k4144;0/2/2/q3/eq0/k31]
+   sa_prompt              n=2 pt=9.4 eta=0.002 phi=1.223 stubs=[0/3/4/q8/eq0/k22;0/2/2/q3/eq0/k31]; pt=7.6 eta=-0.348 phi=1.226 stubs=[0/2/3/q8/eq3/k4144;0/2/1/q8/eq3/k-13220]
+   sa_prompt_stored       n=2 pt=9.4 eta=0.002 phi=1.223 stubs=[0/3/4/q8/eq0/k22;0/2/2/q3/eq0/k31]; pt=7.6 eta=-0.348 phi=1.226 stubs=[0/2/3/q8/eq3/k4144;0/2/1/q8/eq3/k-13220]
+   sa_displaced           n=1 pt=7.1 eta=0.021 phi=1.220 stubs=[0/2/3/q8/eq3/k4144;0/2/2/q3/eq0/k31]
+== lost 1:11:1061 mu1 pt=10.0 eta=-0.054 phi=-0.565  dr_found=0.111  sim chambers: W+0S0MB4 W+0S11MB1 W+0S11MB3
+   W+0 S0 MB4 simSL=13 | phiTP all bx [20], bx0 q=[8] gphi=[-0.2945] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-0.2928]
+   W+0 S11 MB1 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-0.3217] | thetaTP bx=[20] q=[3] z=[-1130] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-0.323]
+   W+0 S11 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-0.2923] | thetaTP bx=[19] q=[1] z=[-1785] | pairs bx0 thq=[1] | stubs bx0 etaQ=[3] gphi=[-0.2937]
+   kmtf_prompt            n=1 pt=7.6 eta=-0.166 phi=-0.319 stubs=[0/0/4/q8/eq0/k22;0/11/3/q8/eq3/k-6577]
+   kmtf_displaced         n=1 pt=3.7 eta=-0.106 phi=-0.323 stubs=[0/11/3/q8/eq3/k-6577;0/11/1/q8/eq3/k-2660]
+   sa_prompt              n=1 pt=7.6 eta=-0.166 phi=-0.319 stubs=[0/0/4/q8/eq0/k22;0/11/3/q8/eq3/k-6577]
+   sa_prompt_stored       n=1 pt=7.6 eta=-0.166 phi=-0.319 stubs=[0/0/4/q8/eq0/k22;0/11/3/q8/eq3/k-6577]
+   sa_displaced           n=1 pt=3.7 eta=-0.106 phi=-0.323 stubs=[0/11/3/q8/eq3/k-6577;0/11/1/q8/eq3/k-2660]
+== lost 1:11:1067 mu0 pt=10.0 eta=0.189 phi=1.551  dr_found=2.669  sim chambers: W+0S2MB1
+   W+0 S2 MB1 simSL=123 | phiTP all bx [20], bx0 q=[7] gphi=[1.3062] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[1.3046]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=0 
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=0 
+== lost 1:11:1068 mu0 pt=10.0 eta=0.306 phi=0.862  dr_found=2.077  sim chambers: W+1S0MB1
+   W+1 S0 MB1 simSL=123 | phiTP all bx [], bx0 q=[] gphi=[] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=0 
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=0 
+== lost 1:11:1070 mu1 pt=10.0 eta=0.252 phi=0.213  dr_found=0.22  sim chambers: W+0S1MB1 W+1S1MB3 W+1S1MB4
+   W+0 S1 MB1 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[0.4633] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[0.4636]
+   W+1 S1 MB3 simSL=23 | phiTP all bx [20], bx0 q=[3] gphi=[0.4998] | thetaTP bx=[20] q=[3] z=[6620] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[0.4999]
+   W+1 S1 MB4 simSL=13 | phiTP all bx [20], bx0 q=[8] gphi=[0.5056] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[0.5057]
+   kmtf_prompt            n=1 pt=8.2 eta=0.018 phi=0.463 stubs=[1/1/4/q8/eq0/k12051;0/1/1/q8/eq0/k37]
+   kmtf_displaced         n=1 pt=3.2 eta=0.015 phi=0.463 stubs=[1/1/3/q3/eq3/k7780;0/1/1/q8/eq0/k37]
+   sa_prompt              n=1 pt=8.2 eta=0.018 phi=0.463 stubs=[1/1/4/q8/eq0/k12051;0/1/1/q8/eq0/k37]
+   sa_prompt_stored       n=1 pt=8.2 eta=0.018 phi=0.463 stubs=[1/1/4/q8/eq0/k12051;0/1/1/q8/eq0/k37]
+   sa_displaced           n=1 pt=3.2 eta=0.015 phi=0.463 stubs=[1/1/3/q3/eq3/k7780;0/1/1/q8/eq0/k37]
+== lost 1:11:1094 mu0 pt=10.0 eta=-0.195 phi=-1.246  dr_found=inf  sim chambers: W+0S9MB1 W+0S9MB2
+   W+0 S9 MB1 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-1.4815] | thetaTP bx=[20] q=[3] z=[-3851] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-1.4821]
+   W+0 S9 MB2 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-1.5031] | thetaTP bx=[20] q=[3] z=[-4507] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-1.5035]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=0 
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=0 
+== lost 1:11:1094 mu1 pt=10.0 eta=0.195 phi=1.896  dr_found=inf  sim chambers: W+0S4MB1 W+0S4MB2
+   W+0 S4 MB1 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[2.1468] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[2.1465]
+   W+0 S4 MB2 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[2.1694] | thetaTP bx=[20] q=[3] z=[4550] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[2.169]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=0 
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=0 
+== lost 1:42:4103 mu0 pt=10.0 eta=-0.804 phi=-1.372  dr_found=0.176  sim chambers: W-2S9MB2 W-2S9MB3 W-2S9MB4 W-1S9MB1
+   W-2 S9 MB2 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-1.6392] | thetaTP bx=[19] q=[3] z=[-19972] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-1.6387]
+   W-2 S9 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-1.6537] | thetaTP bx=[19] q=[1] z=[-24117] | pairs bx0 thq=[1] | stubs bx0 etaQ=[3] gphi=[-1.6532]
+   W-2 S9 MB4 simSL=13 | phiTP all bx [20], bx0 q=[7] gphi=[-1.6586] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-1.6581]
+   W-1 S9 MB1 simSL=12 | phiTP all bx [20], bx0 q=[3] gphi=[-1.6173] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-1.617]
+   kmtf_prompt            n=1 pt=8.1 eta=-0.621 phi=-1.617 stubs=[-2/9/4/q7/eq0/k-23928;-2/9/3/q8/eq3/k-29407;-2/9/2/q8/eq3/k-28979;-1/9/1/q3/eq0/k-19714]
+   kmtf_displaced         n=1 pt=4.1 eta=-0.788 phi=-1.611 stubs=[-2/9/4/q7/eq0/k-23928;-2/9/2/q8/eq3/k-28979]
+   sa_prompt              n=1 pt=8.1 eta=-0.621 phi=-1.617 stubs=[-2/9/4/q7/eq0/k-23928;-2/9/3/q8/eq3/k-29407;-2/9/2/q8/eq3/k-28979;-1/9/1/q3/eq0/k-19714]
+   sa_prompt_stored       n=1 pt=8.1 eta=-0.621 phi=-1.617 stubs=[-2/9/4/q7/eq0/k-23928;-2/9/3/q8/eq3/k-29407;-2/9/2/q8/eq3/k-28979;-1/9/1/q3/eq0/k-19714]
+   sa_displaced           n=1 pt=4.1 eta=-0.788 phi=-1.611 stubs=[-2/9/4/q7/eq0/k-23928;-2/9/2/q8/eq3/k-28979]
+== lost 1:42:4118 mu0 pt=10.0 eta=0.803 phi=1.510  dr_found=inf  sim chambers: W+2S2MB1 W+2S2MB2 W+2S2MB3
+   W+2 S2 MB1 simSL=3 | phiTP all bx [22], bx0 q=[] gphi=[] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   W+2 S2 MB2 simSL=1 | phiTP all bx [], bx0 q=[] gphi=[] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   W+2 S2 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[1.2463] | thetaTP bx=[19] q=[1] z=[25824] | pairs bx0 thq=[1] | stubs bx0 etaQ=[3] gphi=[1.2451]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=0 
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=0 
+== lost 1:42:4118 mu1 pt=10.0 eta=-0.803 phi=-1.632  dr_found=inf  sim chambers: W-2S9MB2 W-2S9MB3 W-1S9MB1
+   W-2 S9 MB2 simSL=1 | phiTP all bx [], bx0 q=[] gphi=[] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   W-2 S9 MB3 simSL=123 | phiTP all bx [20], bx0 q=[7] gphi=[-1.3576] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-1.3589]
+   W-1 S9 MB1 simSL=1 | phiTP all bx [], bx0 q=[] gphi=[] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=0 
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=0 
+== lost 1:42:4126 mu0 pt=10.0 eta=-0.670 phi=2.562  dr_found=0.182  sim chambers: W-2S4MB3 W-2S4MB4 W-1S4MB1 W-1S4MB2
+   W-2 S4 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[2.273] | thetaTP bx=[20] q=[3] z=[-20357] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[2.272]
+   W-2 S4 MB4 simSL=13 | phiTP all bx [20], bx0 q=[8] gphi=[2.2641] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[2.2631]
+   W-1 S4 MB1 simSL=123 | phiTP all bx [20], bx0 q=[7] gphi=[2.3147] | thetaTP bx=[20] q=[1] z=[-14220] | pairs bx0 thq=[1] | stubs bx0 etaQ=[3] gphi=[2.3134]
+   W-1 S4 MB2 simSL=1 | phiTP all bx [20], bx0 q=[1] gphi=[2.2919] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[2.2907]
+   kmtf_prompt            n=1 pt=6.9 eta=-0.495 phi=2.323 stubs=[-2/4/3/q8/eq3/k-25076;-1/4/2/q1/eq0/k-16678]
+   kmtf_displaced         n=1 pt=12.2 eta=-0.673 phi=2.313 stubs=[-2/4/4/q8/eq0/k-23928;-2/4/3/q8/eq3/k-25076;-1/4/2/q1/eq0/k-16678;-1/4/1/q7/eq3/k-23847]
+   sa_prompt              n=1 pt=6.9 eta=-0.495 phi=2.323 stubs=[-2/4/3/q8/eq3/k-25076;-1/4/2/q1/eq0/k-16678]
+   sa_prompt_stored       n=1 pt=6.9 eta=-0.495 phi=2.323 stubs=[-2/4/3/q8/eq3/k-25076;-1/4/2/q1/eq0/k-16678]
+   sa_displaced           n=1 pt=12.2 eta=-0.673 phi=2.313 stubs=[-2/4/4/q8/eq0/k-23928;-2/4/3/q8/eq3/k-25076;-1/4/2/q1/eq0/k-16678;-1/4/1/q7/eq3/k-23847]
+== lost 1:42:4138 mu1 pt=10.0 eta=-0.177 phi=0.522  dr_found=2.641  sim chambers: W+0S1MB1 W+0S2MB2
+   W+0 S1 MB1 simSL=123 | phiTP all bx [20], bx0 q=[4] gphi=[0.7795] | thetaTP bx=[20] q=[3] z=[-3065] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[0.7779]
+   W+0 S2 MB2 simSL=123 | phiTP all bx [19], bx0 q=[] gphi=[] | thetaTP bx=[17] q=[1] z=[-3633] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=0 
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=0 
+== lost 1:42:4141 mu0 pt=10.0 eta=-0.804 phi=2.148  dr_found=2.755  sim chambers: W-2S3MB4 W-2S4MB2
+   W-2 S3 MB4 simSL=1 | phiTP all bx [], bx0 q=[] gphi=[] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   W-2 S4 MB2 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[1.8747] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[1.876]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=0 
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=0 
+== lost 1:42:4141 mu1 pt=10.0 eta=0.804 phi=-0.994  dr_found=0.759  sim chambers: W+2S10MB1 W+2S11MB2 W+2S11MB3
+   W+2 S10 MB1 simSL=23 | phiTP all bx [20, 20], bx0 q=[1, 1] gphi=[-0.7451, -0.7423] | thetaTP bx=[19] q=[3] z=[18567] | pairs bx0 thq=[3, 3] | stubs bx0 etaQ=[3, 3] gphi=[-0.7469, -0.7441]
+   W+2 S11 MB2 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-0.7281] | thetaTP bx=[19] q=[3] z=[21536] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-0.7269]
+   W+2 S11 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-0.7169] | thetaTP bx=[19] q=[3] z=[25821] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-0.7158]
+   kmtf_prompt            n=1 pt=11.9 eta=0.070 phi=-0.744 stubs=[2/11/3/q8/eq3/k30530;2/11/2/q8/eq3/k31279;2/10/1/q1/eq3/k-32623]
+   kmtf_displaced         n=1 pt=22.1 eta=-0.673 phi=-0.744 stubs=[2/11/3/q8/eq3/k30530;2/10/1/q1/eq3/k-32623]
+   sa_prompt              n=1 pt=11.9 eta=0.070 phi=-0.744 stubs=[2/11/3/q8/eq3/k30530;2/11/2/q8/eq3/k31279;2/10/1/q1/eq3/k-32623]
+   sa_prompt_stored       n=1 pt=11.9 eta=0.070 phi=-0.744 stubs=[2/11/3/q8/eq3/k30530;2/11/2/q8/eq3/k31279;2/10/1/q1/eq3/k-32623]
+   sa_displaced           n=1 pt=22.1 eta=-0.673 phi=-0.744 stubs=[2/11/3/q8/eq3/k30530;2/10/1/q1/eq3/k-32623]
+== lost 1:42:4160 mu0 pt=10.0 eta=0.284 phi=-2.229  dr_found=0.253  sim chambers: W+0S7MB1 W+1S7MB3 W+1S7MB4
+   W+0 S7 MB1 simSL=12 | phiTP all bx [20], bx0 q=[3] gphi=[-2.4688] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-2.4697]
+   W+1 S7 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-2.5086] | thetaTP bx=[20] q=[3] z=[7494] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-2.5093]
+   W+1 S7 MB4 simSL=13 | phiTP all bx [20, 20], bx0 q=[8, 8] gphi=[-2.5228, -2.5169] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1, -1] | stubs bx0 etaQ=[0, 0] gphi=[-2.5234, -2.5175]
+   kmtf_prompt            n=1 pt=7.7 eta=0.017 phi=-2.469 stubs=[1/7/3/q8/eq3/k8568;0/7/1/q3/eq0/k37]
+   kmtf_displaced         n=1 pt=3.2 eta=0.016 phi=-2.469 stubs=[1/7/4/q8/eq0/k12051;1/7/3/q8/eq3/k8568;0/7/1/q3/eq0/k37]
+   sa_prompt              n=1 pt=7.7 eta=0.017 phi=-2.469 stubs=[1/7/3/q8/eq3/k8568;0/7/1/q3/eq0/k37]
+   sa_prompt_stored       n=1 pt=7.7 eta=0.017 phi=-2.469 stubs=[1/7/3/q8/eq3/k8568;0/7/1/q3/eq0/k37]
+   sa_displaced           n=1 pt=3.2 eta=0.016 phi=-2.469 stubs=[1/7/4/q8/eq0/k12051;1/7/3/q8/eq3/k8568;0/7/1/q3/eq0/k37]
+== lost 1:42:4198 mu0 pt=10.0 eta=0.519 phi=2.968  dr_found=0.488  sim chambers: W+1S5MB1 W+1S5MB2 W+1S5MB3
+   W+1 S5 MB1 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[2.7121] | thetaTP bx=[19] q=[3] z=[10068] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[2.7116]
+   W+1 S5 MB2 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[2.6874] | thetaTP bx=[20] q=[3] z=[12602] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[2.687]
+   W+1 S5 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[2.6723] | thetaTP bx=[20] q=[3] z=[15266] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[2.6719]
+   kmtf_prompt            n=1 pt=8.6 eta=0.037 phi=2.711 stubs=[1/5/3/q8/eq3/k18607;1/5/2/q8/eq3/k18780;1/5/1/q8/eq3/k-20291]
+   kmtf_displaced         n=1 pt=5.2 eta=0.518 phi=2.720 stubs=[1/5/3/q8/eq3/k18607;1/5/2/q8/eq3/k18780]
+   sa_prompt              n=1 pt=8.6 eta=0.037 phi=2.711 stubs=[1/5/3/q8/eq3/k18607;1/5/2/q8/eq3/k18780;1/5/1/q8/eq3/k-20291]
+   sa_prompt_stored       n=1 pt=8.6 eta=0.037 phi=2.711 stubs=[1/5/3/q8/eq3/k18607;1/5/2/q8/eq3/k18780;1/5/1/q8/eq3/k-20291]
+   sa_displaced           n=1 pt=5.2 eta=0.518 phi=2.720 stubs=[1/5/3/q8/eq3/k18607;1/5/2/q8/eq3/k18780]
+== lost 1:80:7903 mu0 pt=10.0 eta=-0.004 phi=-3.072  dr_found=2.606  sim chambers: W+0S5MB1 W+0S5MB4 W+0S6MB2
+   W+0 S5 MB1 simSL=1 | phiTP all bx [], bx0 q=[] gphi=[] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   W+0 S5 MB4 simSL=13 | phiTP all bx [20], bx0 q=[8] gphi=[2.9269] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[2.925]
+   W+0 S6 MB2 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[2.9213] | thetaTP bx=[20] q=[3] z=[37] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[2.9226]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=1 pt=3.2 eta=0.006 phi=2.959 stubs=[0/5/4/q8/eq0/k22;0/6/2/q8/eq3/k214]
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=1 pt=3.2 eta=0.006 phi=2.959 stubs=[0/5/4/q8/eq0/k22;0/6/2/q8/eq3/k214]
+== lost 1:80:7918 mu1 pt=10.0 eta=-0.261 phi=1.201  dr_found=2.654  sim chambers: W-1S3MB2 W-1S3MB3 W-1S3MB4
+   W-1 S3 MB2 simSL=2 | phiTP all bx [], bx0 q=[] gphi=[] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   W-1 S3 MB3 simSL=123 | phiTP all bx [24], bx0 q=[] gphi=[] | thetaTP bx=[18] q=[3] z=[-7755] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   W-1 S3 MB4 simSL=13 | phiTP all bx [20], bx0 q=[7] gphi=[1.5223] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[1.5226]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=0 
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=0 
+== lost 1:80:7970 mu0 pt=10.0 eta=0.354 phi=1.857  dr_found=2.72  sim chambers: W+1S3MB2 W+1S3MB3
+   W+1 S3 MB2 simSL=23 | phiTP all bx [], bx0 q=[] gphi=[] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   W+1 S3 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[1.5675] | thetaTP bx=[20] q=[3] z=[9874] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[1.5675]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=0 
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=0 
+== lost 1:80:7973 mu0 pt=10.0 eta=-0.808 phi=2.557  dr_found=1.524  sim chambers: W-2S4MB1 W-2S4MB2 W-2S4MB3
+   W-2 S4 MB1 simSL=3 | phiTP all bx [17], bx0 q=[] gphi=[] | thetaTP bx=[17] q=[3] z=[-24380] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   W-2 S4 MB2 simSL=13 | phiTP all bx [20], bx0 q=[3] gphi=[2.2918] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[2.2907]
+   W-2 S4 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[2.2794] | thetaTP bx=[19] q=[3] z=[-25425] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[2.2783]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=1 pt=3.2 eta=-0.809 phi=2.325 stubs=[-2/4/3/q8/eq3/k-30583;-2/4/2/q3/eq0/k-32768]
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=1 pt=3.2 eta=-0.809 phi=2.325 stubs=[-2/4/3/q8/eq3/k-30583;-2/4/2/q3/eq0/k-32768]
+== lost 1:80:7973 mu1 pt=10.0 eta=0.808 phi=-0.585  dr_found=0.173  sim chambers: W+1S11MB1 W+2S11MB2 W+2S11MB3
+   W+1 S11 MB1 simSL=1 | phiTP all bx [20], bx0 q=[3] gphi=[-0.3573] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-0.3583]
+   W+2 S11 MB2 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-0.3384] | thetaTP bx=[19] q=[3] z=[20618] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-0.3395]
+   W+2 S11 MB3 simSL=123 | phiTP all bx [20], bx0 q=[7] gphi=[-0.3268] | thetaTP bx=[20] q=[3] z=[24729] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-0.328]
+   kmtf_prompt            n=1 pt=9.0 eta=0.629 phi=-0.358 stubs=[2/11/3/q7/eq3/k29461;2/11/2/q8/eq3/k29354;1/11/1/q3/eq0/k19769]
+   kmtf_displaced         n=1 pt=4.4 eta=0.808 phi=-0.364 stubs=[2/11/3/q7/eq3/k29461;2/11/2/q8/eq3/k29354]
+   sa_prompt              n=1 pt=9.0 eta=0.629 phi=-0.358 stubs=[2/11/3/q7/eq3/k29461;2/11/2/q8/eq3/k29354;1/11/1/q3/eq0/k19769]
+   sa_prompt_stored       n=1 pt=9.0 eta=0.629 phi=-0.358 stubs=[2/11/3/q7/eq3/k29461;2/11/2/q8/eq3/k29354;1/11/1/q3/eq0/k19769]
+   sa_displaced           n=1 pt=4.4 eta=0.808 phi=-0.364 stubs=[2/11/3/q7/eq3/k29461;2/11/2/q8/eq3/k29354]
+== lost 1:80:7997 mu0 pt=10.0 eta=-0.306 phi=-0.058  dr_found=0.138  sim chambers: W-1S0MB4 W-1S11MB2 W-1S11MB3
+   W-1 S0 MB4 simSL=13 | phiTP all bx [20], bx0 q=[8] gphi=[-0.3673] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-0.3651]
+   W-1 S11 MB2 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-0.3388] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-0.3399]
+   W-1 S11 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-0.3571] | thetaTP bx=[20] q=[3] z=[-8932] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-0.3581]
+   kmtf_prompt            n=1 pt=9.2 eta=-0.450 phi=-0.308 stubs=[-1/0/4/q8/eq0/k-12017;-1/11/2/q8/eq0/k-16678]
+   kmtf_displaced         n=1 pt=7.5 eta=-0.450 phi=-0.308 stubs=[-1/0/4/q8/eq0/k-12017;-1/11/2/q8/eq0/k-16678]
+   sa_prompt              n=1 pt=9.2 eta=-0.450 phi=-0.308 stubs=[-1/0/4/q8/eq0/k-12017;-1/11/2/q8/eq0/k-16678]
+   sa_prompt_stored       n=1 pt=9.2 eta=-0.450 phi=-0.308 stubs=[-1/0/4/q8/eq0/k-12017;-1/11/2/q8/eq0/k-16678]
+   sa_displaced           n=1 pt=7.5 eta=-0.450 phi=-0.308 stubs=[-1/0/4/q8/eq0/k-12017;-1/11/2/q8/eq0/k-16678]
+== lost 1:80:7997 mu1 pt=10.0 eta=0.306 phi=3.084  dr_found=0.132  sim chambers: W+1S6MB2 W+1S6MB3 W+1S6MB4
+   W+1 S6 MB2 simSL=1 | phiTP all bx [20], bx0 q=[3] gphi=[-2.9357] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-2.9369]
+   W+1 S6 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-2.9171] | thetaTP bx=[20] q=[3] z=[8801] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-2.9184]
+   W+1 S6 MB4 simSL=13 | phiTP all bx [20], bx0 q=[8] gphi=[-2.9073] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-2.9087]
+   kmtf_prompt            n=1 pt=11.5 eta=0.438 phi=-2.964 stubs=[1/6/3/q8/eq3/k11843;1/6/2/q3/eq0/k16725]
+   kmtf_displaced         n=1 pt=19.0 eta=0.438 phi=-2.964 stubs=[1/6/3/q8/eq3/k11843;1/6/2/q3/eq0/k16725]
+   sa_prompt              n=1 pt=11.5 eta=0.438 phi=-2.964 stubs=[1/6/3/q8/eq3/k11843;1/6/2/q3/eq0/k16725]
+   sa_prompt_stored       n=1 pt=11.5 eta=0.438 phi=-2.964 stubs=[1/6/3/q8/eq3/k11843;1/6/2/q3/eq0/k16725]
+   sa_displaced           n=1 pt=19.0 eta=0.438 phi=-2.964 stubs=[1/6/3/q8/eq3/k11843;1/6/2/q3/eq0/k16725]
+== lost 1:40:3901 mu0 pt=10.0 eta=-0.201 phi=-1.826  dr_found=inf  sim chambers: W+0S8MB1 W+0S8MB2 W+0S8MB3
+   W+0 S8 MB1 simSL=123 | phiTP all bx [20, 20], bx0 q=[8, 2] gphi=[-2.0999, -2.1208] | thetaTP bx=[20] q=[3] z=[-2964] | pairs bx0 thq=[3, 3] | stubs bx0 etaQ=[3, 3] gphi=[-2.0999, -2.1207]
+   W+0 S8 MB2 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-2.1274] | thetaTP bx=[20] q=[3] z=[-4275] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-2.1272]
+   W+0 S8 MB3 simSL=12 | phiTP all bx [20], bx0 q=[3] gphi=[-2.1452] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-2.1449]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=1 pt=3.2 eta=-0.160 phi=-2.079 stubs=[0/8/3/q3/eq0/k25;0/8/2/q8/eq3/k-6149]
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=1 pt=3.2 eta=-0.160 phi=-2.079 stubs=[0/8/3/q3/eq0/k25;0/8/2/q8/eq3/k-6149]
+== lost 1:40:3901 mu1 pt=10.0 eta=0.201 phi=1.315  dr_found=inf  sim chambers: W+0S3MB1 W+0S3MB2
+   W+0 S3 MB1 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[1.5411] | thetaTP bx=[20] q=[3] z=[4070] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[1.5413]
+   W+0 S3 MB2 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[1.5632] | thetaTP bx=[20] q=[1] z=[4900] | pairs bx0 thq=[1] | stubs bx0 etaQ=[3] gphi=[1.5632]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=1 pt=5.8 eta=0.202 phi=1.541 stubs=[0/3/2/q8/eq3/k7432;0/3/1/q8/eq3/k7272]
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=1 pt=5.8 eta=0.202 phi=1.541 stubs=[0/3/2/q8/eq3/k7432;0/3/1/q8/eq3/k7272]
+== lost 1:40:3946 mu1 pt=10.0 eta=0.264 phi=0.021  dr_found=0.246  sim chambers: W+0S0MB1 W+1S1MB4
+   W+0 S0 MB1 simSL=12 | phiTP all bx [20], bx0 q=[3] gphi=[0.2765] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[0.2748]
+   W+1 S1 MB4 simSL=13 | phiTP all bx [20], bx0 q=[8] gphi=[0.311] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[0.3122]
+   kmtf_prompt            n=1 pt=8.8 eta=0.018 phi=0.275 stubs=[1/1/4/q8/eq0/k12051;0/0/1/q3/eq0/k37]
+   kmtf_displaced         n=1 pt=6.7 eta=0.018 phi=0.275 stubs=[1/1/4/q8/eq0/k12051;0/0/1/q3/eq0/k37]
+   sa_prompt              n=1 pt=8.8 eta=0.018 phi=0.275 stubs=[1/1/4/q8/eq0/k12051;0/0/1/q3/eq0/k37]
+   sa_prompt_stored       n=1 pt=8.8 eta=0.018 phi=0.275 stubs=[1/1/4/q8/eq0/k12051;0/0/1/q3/eq0/k37]
+   sa_displaced           n=1 pt=6.7 eta=0.018 phi=0.275 stubs=[1/1/4/q8/eq0/k12051;0/0/1/q3/eq0/k37]
+== lost 1:40:3961 mu1 pt=10.0 eta=-0.717 phi=1.622  dr_found=0.976  sim chambers: W-2S3MB4 W-2S4MB3 W-1S3MB1
+   W-2 S3 MB4 simSL=13 | phiTP all bx [20], bx0 q=[7] gphi=[1.9215] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[1.9194]
+   W-2 S4 MB3 simSL=123 | phiTP all bx [19, 20], bx0 q=[7] gphi=[1.9204] | thetaTP bx=[20] q=[3] z=[-21450] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[1.9214]
+   W-1 S3 MB1 simSL=1 | phiTP all bx [20, 20], bx0 q=[1, 3] gphi=[1.8887, 1.7816] | thetaTP bx=[20] q=[3] z=[-14004] | pairs bx0 thq=[3, 3] | stubs bx0 etaQ=[3, 3] gphi=[1.7803, 1.8868]
+   kmtf_prompt            n=1 pt=7.6 eta=0.262 phi=1.887 stubs=[-2/4/3/q7/eq3/k-25771;-1/3/1/q1/eq3/k13688]
+   kmtf_displaced         n=1 pt=4.7 eta=-0.063 phi=1.887 stubs=[-2/3/4/q7/eq0/k-23928;-2/4/3/q7/eq3/k-25771;-1/3/1/q1/eq3/k13688]
+   sa_prompt              n=1 pt=7.6 eta=0.262 phi=1.887 stubs=[-2/4/3/q7/eq3/k-25771;-1/3/1/q1/eq3/k13688]
+   sa_prompt_stored       n=1 pt=7.6 eta=0.262 phi=1.887 stubs=[-2/4/3/q7/eq3/k-25771;-1/3/1/q1/eq3/k13688]
+   sa_displaced           n=1 pt=4.7 eta=-0.063 phi=1.887 stubs=[-2/3/4/q7/eq0/k-23928;-2/4/3/q7/eq3/k-25771;-1/3/1/q1/eq3/k13688]
+== lost 1:40:3971 mu0 pt=10.0 eta=-0.586 phi=-0.201  dr_found=0.121  sim chambers: W-2S11MB4 W-1S11MB1 W-1S11MB2 W-1S11MB3
+   W-2 S11 MB4 simSL=13 | phiTP all bx [20], bx0 q=[8] gphi=[-0.5] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-0.5001]
+   W-1 S11 MB1 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-0.4476] | thetaTP bx=[20] q=[3] z=[-12081] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-0.448]
+   W-1 S11 MB2 simSL=123 | phiTP all bx [20], bx0 q=[7] gphi=[-0.4724] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-0.4727]
+   W-1 S11 MB3 simSL=1 | phiTP all bx [20], bx0 q=[3] gphi=[-0.4916] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-0.4918]
+   kmtf_prompt            n=1 pt=7.8 eta=-0.478 phi=-0.439 stubs=[-2/11/4/q8/eq0/k-23928;-1/11/2/q7/eq0/k-16678]
+   kmtf_displaced         n=2 pt=5.8 eta=-0.478 phi=-0.439 stubs=[-2/11/4/q8/eq0/k-23928;-1/11/2/q7/eq0/k-16678]; pt=3.2 eta=-0.584 phi=-0.448 stubs=[-1/11/3/q3/eq0/k-13815;-1/11/1/q8/eq3/k-21467]
+   sa_prompt              n=1 pt=7.8 eta=-0.478 phi=-0.439 stubs=[-2/11/4/q8/eq0/k-23928;-1/11/2/q7/eq0/k-16678]
+   sa_prompt_stored       n=1 pt=7.8 eta=-0.478 phi=-0.439 stubs=[-2/11/4/q8/eq0/k-23928;-1/11/2/q7/eq0/k-16678]
+   sa_displaced           n=2 pt=5.8 eta=-0.478 phi=-0.439 stubs=[-2/11/4/q8/eq0/k-23928;-1/11/2/q7/eq0/k-16678]; pt=3.2 eta=-0.584 phi=-0.448 stubs=[-1/11/3/q3/eq0/k-13815;-1/11/1/q8/eq3/k-21467]
+== lost 1:40:3983 mu0 pt=10.0 eta=-0.163 phi=2.933  dr_found=2.646  sim chambers: W+0S5MB1 W+0S5MB2 W+0S5MB3
+   W+0 S5 MB1 simSL=123 | phiTP all bx [19, 21], bx0 q=[] gphi=[] | thetaTP bx=[20] q=[3] z=[-3327] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   W+0 S5 MB2 simSL=123 | phiTP all bx [18, 20], bx0 q=[7] gphi=[2.6794] | thetaTP bx=[19] q=[1] z=[-3808] | pairs bx0 thq=[1] | stubs bx0 etaQ=[3] gphi=[2.6791]
+   W+0 S5 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[2.6674] | thetaTP bx=[20] q=[3] z=[-4725] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[2.6671]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=1 pt=3.2 eta=-0.087 phi=2.715 stubs=[0/5/3/q8/eq3/k-6015;0/5/2/q7/eq3/k267]
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=1 pt=3.2 eta=-0.087 phi=2.715 stubs=[0/5/3/q8/eq3/k-6015;0/5/2/q7/eq3/k267]
+== lost 1:83:8216 mu1 pt=10.0 eta=0.205 phi=1.223  dr_found=2.668  sim chambers: W+0S3MB1 W+0S3MB2
+   W+0 S3 MB1 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[1.4673] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[1.4679]
+   W+0 S3 MB2 simSL=12 | phiTP all bx [], bx0 q=[] gphi=[] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=0 
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=0 
+== lost 1:83:8255 mu0 pt=10.0 eta=0.215 phi=1.520  dr_found=2.663  sim chambers: W+0S2MB1 W+0S2MB2 W+0S2MB3
+   W+0 S2 MB1 simSL=123 | phiTP all bx [20], bx0 q=[7] gphi=[1.2689] | thetaTP bx=[20] q=[3] z=[3751] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[1.2676]
+   W+0 S2 MB2 simSL=1 | phiTP all bx [20], bx0 q=[1] gphi=[1.2475] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[1.2463]
+   W+0 S2 MB3 simSL=12 | phiTP all bx [], bx0 q=[] gphi=[] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[] | stubs bx0 etaQ=[] gphi=[]
+   kmtf_prompt            n=0 
+   kmtf_displaced         n=0 
+   sa_prompt              n=0 
+   sa_prompt_stored       n=0 
+   sa_displaced           n=0 
+== lost 1:83:8260 mu1 pt=10.0 eta=-0.763 phi=-2.154  dr_found=0.109  sim chambers: W-2S8MB2 W-2S8MB3 W-1S8MB1
+   W-2 S8 MB2 simSL=123 | phiTP all bx [20], bx0 q=[7] gphi=[-1.9052] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-1.9063]
+   W-2 S8 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-1.8932] | thetaTP bx=[19] q=[3] z=[-24951] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-1.8944]
+   W-1 S8 MB1 simSL=1 | phiTP all bx [20], bx0 q=[1] gphi=[-1.9248] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-1.9258]
+   kmtf_prompt            n=1 pt=11.8 eta=-0.694 phi=-1.925 stubs=[-2/8/3/q8/eq3/k-30904;-2/8/2/q7/eq0/k-32768;-1/8/1/q1/eq0/k-19714]
+   kmtf_displaced         n=1 pt=8.6 eta=-0.878 phi=-1.932 stubs=[-2/8/3/q8/eq3/k-30904;-2/8/2/q7/eq0/k-32768]
+   sa_prompt              n=1 pt=11.8 eta=-0.694 phi=-1.925 stubs=[-2/8/3/q8/eq3/k-30904;-2/8/2/q7/eq0/k-32768;-1/8/1/q1/eq0/k-19714]
+   sa_prompt_stored       n=1 pt=11.8 eta=-0.694 phi=-1.925 stubs=[-2/8/3/q8/eq3/k-30904;-2/8/2/q7/eq0/k-32768;-1/8/1/q1/eq0/k-19714]
+   sa_displaced           n=1 pt=8.6 eta=-0.878 phi=-1.932 stubs=[-2/8/3/q8/eq3/k-30904;-2/8/2/q7/eq0/k-32768]
+== lost 1:83:8278 mu0 pt=10.0 eta=0.796 phi=-0.341  dr_found=0.134  sim chambers: W+1S11MB1 W+2S11MB2 W+2S11MB3 W+2S11MB4
+   W+1 S11 MB1 simSL=12 | phiTP all bx [20], bx0 q=[3] gphi=[-0.579] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-0.5786]
+   W+2 S11 MB2 simSL=123 | phiTP all bx [20, 23], bx0 q=[8] gphi=[-0.6003] | thetaTP bx=[19] q=[3] z=[20138] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-0.5998]
+   W+2 S11 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[-0.6121] | thetaTP bx=[19] q=[3] z=[23986] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[-0.6116]
+   W+2 S11 MB4 simSL=13 | phiTP all bx [20], bx0 q=[8] gphi=[-0.6145] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[-0.614]
+   kmtf_prompt            n=1 pt=9.1 eta=0.663 phi=-0.578 stubs=[2/11/3/q8/eq3/k28177;2/11/2/q8/eq3/k28819;1/11/1/q3/eq0/k19769]
+   kmtf_displaced         n=2 pt=5.9 eta=0.622 phi=-0.578 stubs=[2/11/4/q8/eq0/k23966;1/11/1/q3/eq0/k19769]; pt=4.8 eta=0.786 phi=-0.571 stubs=[2/11/3/q8/eq3/k28177;2/11/2/q8/eq3/k28819]
+   sa_prompt              n=1 pt=9.1 eta=0.663 phi=-0.578 stubs=[2/11/3/q8/eq3/k28177;2/11/2/q8/eq3/k28819;1/11/1/q3/eq0/k19769]
+   sa_prompt_stored       n=1 pt=9.1 eta=0.663 phi=-0.578 stubs=[2/11/3/q8/eq3/k28177;2/11/2/q8/eq3/k28819;1/11/1/q3/eq0/k19769]
+   sa_displaced           n=2 pt=5.9 eta=0.622 phi=-0.578 stubs=[2/11/4/q8/eq0/k23966;1/11/1/q3/eq0/k19769]; pt=4.8 eta=0.786 phi=-0.571 stubs=[2/11/3/q8/eq3/k28177;2/11/2/q8/eq3/k28819]
+== lost 1:83:8278 mu1 pt=10.0 eta=-0.796 phi=2.801  dr_found=0.207  sim chambers: W-2S6MB2 W-2S6MB3 W-2S6MB4 W-1S6MB1
+   W-2 S6 MB2 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[3.0456] | thetaTP bx=[19] q=[3] z=[-20268] | pairs bx0 thq=[3] | stubs bx0 etaQ=[3] gphi=[3.0462]
+   W-2 S6 MB3 simSL=123 | phiTP all bx [20], bx0 q=[8] gphi=[3.055] | thetaTP bx=[19] q=[1] z=[-24601] | pairs bx0 thq=[1] | stubs bx0 etaQ=[3] gphi=[3.0556]
+   W-2 S6 MB4 simSL=1 | phiTP all bx [20], bx0 q=[3] gphi=[3.0567] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[3.0572]
+   W-1 S6 MB1 simSL=1 | phiTP all bx [20], bx0 q=[3] gphi=[3.0275] | thetaTP bx=[] q=[] z=[] | pairs bx0 thq=[-1] | stubs bx0 etaQ=[0] gphi=[3.0282]
+   kmtf_prompt            n=1 pt=9.3 eta=-0.597 phi=3.028 stubs=[-2/6/2/q8/eq3/k-29140;-1/6/1/q3/eq0/k-19714]
+   kmtf_displaced         n=2 pt=3.7 eta=-0.550 phi=3.028 stubs=[-2/6/4/q3/eq0/k-23928;-1/6/1/q3/eq0/k-19714]; pt=3.2 eta=-0.827 phi=3.017 stubs=[-2/6/3/q8/eq3/k-30904;-2/6/2/q8/eq3/k-29140]
+   sa_prompt              n=1 pt=9.3 eta=-0.597 phi=3.028 stubs=[-2/6/2/q8/eq3/k-29140;-1/6/1/q3/eq0/k-19714]
+   sa_prompt_stored       n=1 pt=9.3 eta=-0.597 phi=3.028 stubs=[-2/6/2/q8/eq3/k-29140;-1/6/1/q3/eq0/k-19714]
+   sa_displaced           n=2 pt=3.7 eta=-0.550 phi=3.028 stubs=[-2/6/4/q3/eq0/k-23928;-1/6/1/q3/eq0/k-19714]; pt=3.2 eta=-0.827 phi=3.017 stubs=[-2/6/3/q8/eq3/k-30904;-2/6/2/q8/eq3/k-29140]

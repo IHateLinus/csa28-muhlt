@@ -1,0 +1,44 @@
+Sun Dec 13 13:54:48 PST 2026
+CMSSW_BASE /ceph/users/yagil/muhlt/CMSSW_20_1_0_pre5
+RUN END rc=0
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:58:06 PST  Run: 1 Event: 11700
+Prompt pretracks 2=0 3=0 4=0
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:58:06 PST  Run: 1 Event: 11700
+Cleaned Tracks Prompt=0 Displaced=0
+%MSG
+%MSG-i CondDBESSource:  PostProcessPath 13-Dec-2026 13:58:06 PST  PostProcessEvent
+Getting data for record "DTKeyedConfigContainerRcd" to be consumed on Run: 1 - Lumiblock:4294967295 - Timestamp: 500000001; from CondDBESSource::setIntervalFor
+%MSG
+%MSG-i CondDBESSource:  PostProcessPath 13-Dec-2026 13:58:06 PST  PostProcessEvent
+Processing record "DTKeyedConfigContainerRcd" and label "" for run: 1 lumi: 4294967295 event: 18446744073709551615, timestamp: 500000001; from CondDBESSource::setIntervalFor
+%MSG
+13-Dec-2026 13:58:06 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValZMM_14/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/026f9992-2b32-4ad9-ab1e-b60f9570cfe1.root
+%MSG-i DDCompactViewImpl:  AfterModEndJob 13-Dec-2026 13:58:06 PST EndJob
+DDD transient representation has been destructed.
+%MSG
+	Command being timed: "cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/sa-loss/2026-12-13-barrel-loss-v2/code/rerun_l1mu_verbose_cfg.py inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValZMM_14/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/005e14a0-d8bf-49dc-9609-3d1c8983653d.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValZMM_14/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/0120e5aa-f334-4ee1-a074-e9819002b2be.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValZMM_14/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/026f9992-2b32-4ad9-ab1e-b60f9570cfe1.root maxEvents=-1 outputFile=/ceph/users/yagil/muhlt/barrel-loss-v2/zmm-all.root"
+	User time (seconds): 82.89
+	System time (seconds): 12.72
+	Percent of CPU this job got: 48%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:18.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1936440
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 130237
+	Voluntary context switches: 180686
+	Involuntary context switches: 1205
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 329800
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sun Dec 13 13:58:06 PST 2026

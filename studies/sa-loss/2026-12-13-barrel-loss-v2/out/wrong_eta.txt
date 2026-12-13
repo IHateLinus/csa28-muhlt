@@ -1,0 +1,48 @@
+out/singlemu lost with own SA: 18
+      evt  truth_eta  sa_eta   deta          cls                                                                                                                                                 stubs
+1:83:8278     -0.796  -0.597  0.200 innerNoTheta                                                                             MB2 W-2 eq3 eta_z=-0.80 eta_k=-0.80 | MB1 W-1 eq0 eta_z=-0.57 eta_k=-0.54
+1:83:8260     -0.763  -0.694  0.069 innerNoTheta                                       MB3 W-2 eq3 eta_z=-0.81 eta_k=-0.85 | MB2 W-2 eq0 eta_z=-0.89 eta_k=-0.91 | MB1 W-1 eq0 eta_z=-0.57 eta_k=-0.54
+1:80:7997      0.306   0.438  0.132 innerNoTheta                                                                             MB3 W+1 eq3 eta_z=+0.31 eta_k=+0.33 | MB2 W+1 eq0 eta_z=+0.49 eta_k=+0.46
+1:42:4103     -0.804  -0.621  0.184 innerNoTheta MB4 W-2 eq0 eta_z=-0.68 eta_k=-0.66 | MB3 W-2 eq3 eta_z=-0.79 eta_k=-0.81 | MB2 W-2 eq3 eta_z=-0.79 eta_k=-0.80 | MB1 W-1 eq0 eta_z=-0.57 eta_k=-0.54
+1:42:4126     -0.670  -0.495  0.176 innerNoTheta                                                                             MB3 W-2 eq3 eta_z=-0.68 eta_k=-0.69 | MB2 W-1 eq0 eta_z=-0.49 eta_k=-0.46
+1:80:7973      0.808   0.629 -0.179 innerNoTheta                                       MB3 W+2 eq3 eta_z=+0.80 eta_k=+0.81 | MB2 W+2 eq3 eta_z=+0.81 eta_k=+0.81 | MB1 W+1 eq0 eta_z=+0.57 eta_k=+0.55
+1:42:4160      0.284   0.017 -0.267 innerNoTheta                                                                             MB3 W+1 eq3 eta_z=+0.27 eta_k=+0.24 | MB1 W+0 eq0 eta_z=+0.00 eta_k=+0.00
+1:83:8278      0.796   0.663 -0.134 innerNoTheta                                       MB3 W+2 eq3 eta_z=+0.78 eta_k=+0.78 | MB2 W+2 eq3 eta_z=+0.79 eta_k=+0.80 | MB1 W+1 eq0 eta_z=+0.57 eta_k=+0.55
+1:40:3961     -0.717   0.262  0.979         kBad                                                                             MB3 W-2 eq3 eta_z=-0.71 eta_k=-0.71 | MB1 W-1 eq3 eta_z=-0.67 eta_k=+0.38
+1:11:1016     -0.115  -0.733 -0.618         kBad                                                                             MB3 W+0 eq3 eta_z=-0.11 eta_k=-0.67 | MB2 W+0 eq3 eta_z=-0.11 eta_k=-0.75
+1:11:1061     -0.054  -0.166 -0.111         kBad                                                                             MB4 W+0 eq0 eta_z=+0.00 eta_k=+0.00 | MB3 W+0 eq3 eta_z=-0.06 eta_k=-0.18
+1:42:4141      0.804   0.070 -0.734         kBad                                       MB3 W+2 eq3 eta_z=+0.83 eta_k=+0.84 | MB2 W+2 eq3 eta_z=+0.84 eta_k=+0.86 | MB1 W+2 eq3 eta_z=+0.85 eta_k=-0.90
+1:42:4198      0.519   0.037 -0.482         kBad                                       MB3 W+1 eq3 eta_z=+0.53 eta_k=+0.51 | MB2 W+1 eq3 eta_z=+0.52 eta_k=+0.52 | MB1 W+1 eq3 eta_z=+0.50 eta_k=-0.56
+1:80:7997     -0.306  -0.450 -0.143      noTheta                                                                             MB4 W-1 eq0 eta_z=-0.36 eta_k=-0.33 | MB2 W-1 eq0 eta_z=-0.49 eta_k=-0.46
+1:11:1070      0.252   0.018 -0.235      noTheta                                                                             MB4 W+1 eq0 eta_z=+0.36 eta_k=+0.33 | MB1 W+0 eq0 eta_z=+0.00 eta_k=+0.00
+1:40:3946      0.264   0.018 -0.246      noTheta                                                                             MB4 W+1 eq0 eta_z=+0.36 eta_k=+0.33 | MB1 W+0 eq0 eta_z=+0.00 eta_k=+0.00
+1:40:3971     -0.586  -0.478  0.108      noTheta                                                                             MB4 W-2 eq0 eta_z=-0.68 eta_k=-0.66 | MB2 W-1 eq0 eta_z=-0.49 eta_k=-0.46
+1:11:1023      0.149   0.002 -0.147      noTheta                                                                             MB4 W+0 eq0 eta_z=+0.00 eta_k=+0.00 | MB2 W+0 eq0 eta_z=+0.00 eta_k=+0.00
+cls
+innerNoTheta    8
+kBad            5
+noTheta         5
+out/zmm lost with own SA: 18
+        evt  truth_eta  sa_eta   deta          cls                                                                                                                                                 stubs
+1:114:11310     -0.267  -0.112  0.155 innerNoTheta                                       MB4 W-1 eq0 eta_z=-0.36 eta_k=-0.33 | MB3 W-1 eq3 eta_z=-0.27 eta_k=-0.25 | MB1 W+0 eq0 eta_z=+0.00 eta_k=+0.00
+1:114:11312     -0.801  -0.641  0.159 innerNoTheta                                       MB3 W-2 eq3 eta_z=-0.80 eta_k=-0.80 | MB2 W-2 eq0 eta_z=-0.89 eta_k=-0.91 | MB1 W-1 eq0 eta_z=-0.57 eta_k=-0.54
+1:114:11337     -0.782  -0.661  0.121 innerNoTheta                                       MB4 W-2 eq0 eta_z=-0.68 eta_k=-0.66 | MB3 W-2 eq3 eta_z=-0.80 eta_k=-0.84 | MB1 W-1 eq0 eta_z=-0.57 eta_k=-0.54
+1:114:11388      0.375   0.472  0.097 innerNoTheta                                       MB4 W+1 eq0 eta_z=+0.36 eta_k=+0.33 | MB2 W+1 eq3 eta_z=+0.37 eta_k=+0.38 | MB1 W+1 eq0 eta_z=+0.57 eta_k=+0.55
+1:114:11398      0.815   0.468 -0.347 innerNoTheta                                       MB3 W+2 eq3 eta_z=+0.80 eta_k=+0.80 | MB2 W+2 eq3 eta_z=+0.77 eta_k=+0.09 | MB1 W+1 eq0 eta_z=+0.57 eta_k=+0.55
+1:117:11650     -0.491  -0.328  0.163         kBad MB4 W-1 eq0 eta_z=-0.36 eta_k=-0.33 | MB3 W-1 eq3 eta_z=-0.49 eta_k=-0.48 | MB2 W-1 eq3 eta_z=-0.47 eta_k=+0.16 | MB1 W-1 eq3 eta_z=-0.49 eta_k=-0.46
+1:117:11644     -0.813  -0.158  0.655         kBad                                                                             MB3 W-2 eq3 eta_z=-0.83 eta_k=+0.90 | MB2 W-2 eq3 eta_z=-0.83 eta_k=-0.84
+1:117:11632      0.171   0.021 -0.149         kBad                                                                             MB3 W+0 eq3 eta_z=+0.06 eta_k=-0.04 | MB1 W+0 eq3 eta_z=+0.09 eta_k=+0.05
+1:117:11605     -0.663  -0.408  0.256         kBad MB4 W-2 eq0 eta_z=-0.68 eta_k=-0.66 | MB3 W-2 eq0 eta_z=-0.76 eta_k=-0.76 | MB2 W-1 eq3 eta_z=-0.66 eta_k=-0.65 | MB1 W-1 eq3 eta_z=-0.67 eta_k=-0.18
+1:116:11586     -0.646  -0.325  0.321         kBad MB4 W-2 eq0 eta_z=-0.68 eta_k=-0.66 | MB3 W-2 eq3 eta_z=-0.65 eta_k=+0.85 | MB2 W-1 eq3 eta_z=-0.64 eta_k=-0.62 | MB1 W-1 eq3 eta_z=-0.64 eta_k=-0.61
+1:117:11697      0.536   0.436 -0.100         kBad                                       MB4 W+2 eq0 eta_z=+0.68 eta_k=+0.66 | MB2 W+1 eq3 eta_z=+0.55 eta_k=+0.25 | MB1 W+1 eq3 eta_z=+0.55 eta_k=+0.52
+1:116:11525      0.540   0.140 -0.400         kBad                                       MB4 W+2 eq0 eta_z=+0.68 eta_k=+0.66 | MB2 W+1 eq3 eta_z=+0.53 eta_k=-0.65 | MB1 W+1 eq3 eta_z=+0.54 eta_k=+0.52
+1:117:11668     -0.032  -0.153 -0.120         kBad                                       MB4 W+0 eq0 eta_z=+0.00 eta_k=+0.00 | MB2 W+0 eq3 eta_z=-0.03 eta_k=-0.35 | MB1 W+0 eq3 eta_z=-0.05 eta_k=-0.07
+1:114:11329     -0.645  -0.800 -0.155         kBad                                       MB4 W-2 eq0 eta_z=-0.68 eta_k=-0.66 | MB3 W-2 eq3 eta_z=-0.66 eta_k=-0.66 | MB1 W-1 eq3 eta_z=-0.66 eta_k=-0.86
+1:114:11321     -0.091  -0.203 -0.111         kBad                                       MB4 W+0 eq0 eta_z=+0.00 eta_k=+0.00 | MB3 W+0 eq3 eta_z=-0.11 eta_k=-0.42 | MB1 W+0 eq3 eta_z=-0.09 eta_k=-0.08
+1:114:11314      0.492   0.610  0.118         kBad                                       MB3 W+1 eq3 eta_z=+0.51 eta_k=+0.78 | MB2 W+1 eq3 eta_z=+0.50 eta_k=+0.79 | MB1 W+1 eq3 eta_z=+0.50 eta_k=+0.47
+1:116:11582      0.629   0.384 -0.245         kBad                                                                             MB4 W+2 eq0 eta_z=+0.68 eta_k=+0.66 | MB1 W+1 eq3 eta_z=+0.64 eta_k=+0.37
+1:116:11514      0.779   0.670 -0.108        other                                       MB4 W+2 eq0 eta_z=+0.68 eta_k=+0.66 | MB3 W+2 eq3 eta_z=+0.80 eta_k=+0.79 | MB1 W+1 eq3 eta_z=+0.65 eta_k=+0.61
+cls
+kBad            12
+innerNoTheta     5
+other            1

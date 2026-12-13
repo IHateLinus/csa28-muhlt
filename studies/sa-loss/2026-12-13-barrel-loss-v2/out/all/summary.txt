@@ -1,0 +1,36 @@
+===== out/all/singlemu muons 279 found 244 lost 35
+found             False  True  All
+cat                               
+C1_lt2stubs           9     0    9
+C2_noPromptTrack      8     0    8
+C3_ownSA             18   244  262
+All                  35   244  279
+own KMTF prompt but no own final SA (rerun): 0  stored: 0
+                n  lost  C1  C2  C3lost  no_MB3_MB4_simhits
+ebin                                                       
+(0.0, 0.15]    70     4   0   1       3                   0
+(0.15, 0.22]   28     9   3   6       0                   8
+(0.22, 0.4]    55     8   3   0       5                   1
+(0.4, 0.7]    102     3   0   0       3                   0
+(0.7, 0.83]    24    11   3   1       7                   0
+muons with exactly 2 stub chambers: 23  with own KMTF prompt: 16  with own KMTF displaced: 18
+  of them stations from sim set "12" only: 5  with own prompt: 2
+rerun SA prompt 294 stored 294 identical (pt, eta, phi): True
+===== out/all/zmm muons 131 found 110 lost 21
+found             False  True  All
+cat                               
+C1_lt2stubs           2     0    2
+C2_noPromptTrack      1     0    1
+C3_ownSA             18   110  128
+All                  21   110  131
+own KMTF prompt but no own final SA (rerun): 0  stored: 0
+               n  lost  C1  C2  C3lost  no_MB3_MB4_simhits
+ebin                                                      
+(0.0, 0.15]   29     2   0   0       2                   0
+(0.15, 0.22]   6     1   0   0       1                   0
+(0.22, 0.4]   25     4   1   1       2                   1
+(0.4, 0.7]    42     8   0   0       8                   0
+(0.7, 0.83]   29     6   1   0       5                   0
+muons with exactly 2 stub chambers: 15  with own KMTF prompt: 14  with own KMTF displaced: 14
+  of them stations from sim set "12" only: 1  with own prompt: 0
+rerun SA prompt 218 stored 218 identical (pt, eta, phi): True

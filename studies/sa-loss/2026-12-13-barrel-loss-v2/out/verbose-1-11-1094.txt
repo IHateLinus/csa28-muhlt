@@ -1,0 +1,3190 @@
+Begin processing the 7th record. Run 1, Event 1094, LumiSection 11 on stream 0 at 13-Dec-2026 13:50:32.293 PST
+[GEMSegmentBuilder::build] Total number of rechits in this event: 3286
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+[MuonSegFit::fit] - cannot fit just 1 hit!!
+%MSG-i BarrelStub:  Phase2L1TGMTStubProducer:l1tStubsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Barrel Stubs
+%MSG
+%MSG-i BarrelStub:  Phase2L1TGMTStubProducer:l1tStubsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Barrel Stub bx=0 TF=0 etaRegion=0 phiRegion=4 depthRegion=1  coord1=2.14652,89556 coord2=0.15533,317 eta1=0.50354,22 eta2=0.00113155,37 quality=8 etaQuality=0
+%MSG
+%MSG-i BarrelStub:  Phase2L1TGMTStubProducer:l1tStubsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Barrel Stub bx=0 TF=1 etaRegion=0 phiRegion=4 depthRegion=2  coord1=2.16898,90493 coord2=0.10192,208 eta1=104.141,4550 eta2=0.193359,6336 quality=8 etaQuality=3
+%MSG
+%MSG-i BarrelStub:  Phase2L1TGMTStubProducer:l1tStubsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Barrel Stub bx=0 TF=0 etaRegion=0 phiRegion=9 depthRegion=1  coord1=-1.48207,-61834 coord2=-0.15288,-312 eta1=-88.1424,-3851 eta2=-0.187653,-6149 quality=8 etaQuality=3
+%MSG
+%MSG-i BarrelStub:  Phase2L1TGMTStubProducer:l1tStubsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Barrel Stub bx=0 TF=1 etaRegion=0 phiRegion=9 depthRegion=2  coord1=-1.50354,-62730 coord2=-0.09849,-201 eta1=-103.157,-4507 eta2=-0.207214,-6790 quality=8 etaQuality=3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Initial state: phiB=5932 addr=5932 K=-8748 z=4550 kSlope=6336
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+New Kalman fit staring at step=2, phi=90493, phiB=5932, z=4550,kSlope =  6336, with curvature=-8748
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+BITMASK:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+stubs:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+station=1 phi=89556 phiB=9041 qual=8 tag=0 sector=4 wheel=0 z= 22 kSlope = 37
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+station=1 phi=-61834 phiB=-8898 qual=8 tag=0 sector=9 wheel=0 z= -3851 kSlope = -6149
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+phi prop = -8748 * 0.034668 = -304, 5932 * -0.182495 = -1083
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+phiB prop = -8748 * -0.299438 = 2619, 5932 * 1.18243 = 7014
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Covariance term for phiB = 1.35935e+08
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Multiple scattering term for phiB = 1.34841e+06
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Multiple scattering term for z = 8118.8
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Multiple scattering term for kSlope = 2.45202e+06
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+propagated Coordinates step:1phi=89106phiB=9633K=-8748, z=3866, kSlope=6336
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Found match =1 index=0 number of all stubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+residual 89556 - 89106 = 450 9041 - 9633 = -592
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Looking up LUTs for mask=3 with hit pattern=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Gains (fp): 16.832 1.384 0.015 0.997
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Addr=273   16.8281 -1.38281 0.0117188 0.996826
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+K = -357 = -8748 + 7572 + -819
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+phiupdate 0 -591 5
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Stub station =1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Updated Hit Pattern =3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+updated Coordinates step:1 phi=89556 phiB=9037 K=-357, z=3750, kSlope=936
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_CHI2DBG] begin displaced chi2 fit: hitPattern=3 thetaPattern=2 nStubs=2 innerDepth=1 curvMuon=-357 curvVtx=0 phiMuon=89556 phiVtx=0 z=3750 kSlope=936
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Error propagation coefficients A=21 B=0.54 BK = 0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_CHI2DBG] per-stub displaced innerDepth=1 stubDepth=2 diffPhi=58 diffPhiB=-195 propC=0.234375 Kshifted=-23 AK=5 deltaSigned=-132 deltaAbs=132 posErrA=21 errBTerm=12 errTotal=33 chiRunning=132 chiErrRunning=33
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_CHI2DBG] final displaced chi=132 chiErr=33 pass=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Rank Calculated for vertex=0  = 14
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Calculated Chi2 for displaced track =132  Passed Cut=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Mask  = 5
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Coarse Eta mask=5 set = 206
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Unconstrained PT  in Muon System: pt=73.4062
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Mask  = 5
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Coarse Eta mask=5 set = 206
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+propagate to vertex Kint=-357 ek=0.0219727 Knew=-350
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+phi prop = -357 * 1.65332 = -591, 9037 * 1 = 9037
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+phiB prop = -357 * 1.97998 = 7, 9037 * 1 = 9037
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Vertex phiB prop = 715(=725 +-9) - 9037 = -8322
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Covariance term for phiB = 7.59331e+08
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Multiple scattering term for phiB = 6662.55
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Multiple scattering term for z = 3903.13
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Multiple scattering term for kSlope = 10644.7
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+propagated Coordinates step:0phi=98002phiB=-8322K=-350, z=3194, kSlope=936
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+ Coordinates before vertex constraint step:0 phi=98002 dxy=-8322 K=-350, z=3194, kSlope=936
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+VERTEX GAIN(87)= -0.505859 * 8322 = -4210
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_CHI2DBG] begin prompt chi2 fit: hitPattern=3 thetaPattern=2 nStubs=2 innerDepth=1 curvMuon=-357 curvVtx=-4560 phiMuon=89556 phiVtx=75202 z=3194 kSlope=936
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Error propagation coefficients A=21 B=0.045 BK = 0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_CHI2DBG] per-stub prompt innerDepth=1 stubDepth=2 diffPhi=58 diffPhiB=0 propC=-0.328125 Kshifted=-285 AK=-94 deltaSigned=-36 deltaAbs=36 posErrA=21 errBTerm=8 errTotal=29 chiRunning=36 chiErrRunning=29
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_CHI2DBG] final prompt chi=36 chiErr=29 pass=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Rank Calculated for vertex=1  = 105
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Calculated Chi2 for prompt track =36  Passed Cut=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+ Coordinates after vertex constraint step:0 phi=75202 dxy=-8322 K=-4560  maximum local chi2=36
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_VALIDDBG] setIDFlag transition seed(st=2,sec=4,wh=0,bx=0,id=0) mask=3 hitPattern=3 thetaPattern=2 passPrompt=0 passDisp=0 promptChi2=36 dispChi2=132 rankPrompt=105 rankDisp=14 oldID=0 newID=0 phiMuon=89556 phiVertex=75202 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_VALIDDBG_STA2] final-id-decision seed(st=2,sec=4,wh=0,bx=0,id=0) mask=3 passPrompt=0 passDisp=0 oldID=0 newID=0 rankPrompt=105 rankDisp=14 promptChi2=36 dispChi2=132 phiMuon=89556 phiVertex=75202 z=3194 kSlope=936 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Floating point coordinates at vertex: pt=5.71875, eta=0.0260777 phi=2.14604
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+-----Kalman Algo at station 2 (uncleaned)-----
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Kalman Track charge=-1 pt=5.71875 hit pattern = 3 eta=0.0260777 phi=2.14604 curvature=-4560 curvature STA =-357 stubs=2 chi2=36,132 rank=105,14 pts=5.71875 73.4062   ID=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Chain Reconstructed 1 pretracks, now cleaning them separately
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_VALIDDBG] clean(prompt) dropping pretrack due to prompt ID bit=0 seedStep=2 id=0 hitPattern=3 rankPrompt=105 rankDisp=14 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_VALIDDBG] clean(displaced) dropping pretrack due to displaced ID bit=0 seedStep=2 id=0 hitPattern=3 rankPrompt=105 rankDisp=14 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Cleaned Chain tracks prompt=0 displaced=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Initial state: phiB=-5732 addr=-5732 K=8094 z=-4507 kSlope=-6790
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+New Kalman fit staring at step=2, phi=-62730, phiB=-5732, z=-4507,kSlope =  -6790, with curvature=8094
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+BITMASK:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+stubs:
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+station=1 phi=-61834 phiB=-8898 qual=8 tag=0 sector=9 wheel=0 z= -3851 kSlope = -6149
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+station=1 phi=89556 phiB=9041 qual=8 tag=0 sector=4 wheel=0 z= 22 kSlope = 37
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+phi prop = 8094 * 0.034668 = 280, -5732 * -0.182495 = 1046
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+phiB prop = 8094 * -0.299438 = -2424, -5732 * 1.18243 = -6778
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Covariance term for phiB = 1.16373e+08
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Multiple scattering term for phiB = 1.15434e+06
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Multiple scattering term for z = 6950.26
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Multiple scattering term for kSlope = 2.0991e+06
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+propagated Coordinates step:1phi=-61404phiB=-9202K=8094, z=-3775, kSlope=-6790
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+testing stub on depth=1 for step=1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Passed
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Found match =1 index=0 number of all stubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+residual -61834 - -61404 = -430 -8898 - -9202 = 304
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Looking up LUTs for mask=3 with hit pattern=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Gains (fp): 16.832 1.384 0.015 0.997
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Addr=252   16.8281 -1.38281 0.0117188 0.996826
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+K = 437 = 8094 + -7237 + 420
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+phiupdate 0 303 -6
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Stub station =1
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Updated Hit Pattern =3
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+updated Coordinates step:1 phi=-61834 phiB=-8893 K=437, z=-3797, kSlope=-6239
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_CHI2DBG] begin displaced chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=437 curvVtx=0 phiMuon=-61834 phiVtx=0 z=-3797 kSlope=-6239
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Error propagation coefficients A=21 B=0.54 BK = 0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_CHI2DBG] per-stub displaced innerDepth=1 stubDepth=2 diffPhi=-56 diffPhiB=197 propC=0.234375 Kshifted=27 AK=-7 deltaSigned=134 deltaAbs=134 posErrA=21 errBTerm=14 errTotal=35 chiRunning=134 chiErrRunning=35
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_CHI2DBG] final displaced chi=134 chiErr=35 pass=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Rank Calculated for vertex=0  = 14
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Calculated Chi2 for displaced track =134  Passed Cut=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Mask  = 5
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Coarse Eta mask=5 set = 206
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Unconstrained PT  in Muon System: pt=59.9688
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Mask  = 5
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Coarse Eta mask=5 set = 206
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+propagate to vertex Kint=437 ek=0.0263672 Knew=425
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+phi prop = 437 * 1.65332 = 722, -8893 * 1 = -8893
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+phiB prop = 437 * 1.97998 = -9, -8893 * 1 = -8893
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Vertex phiB prop = -874(=-888 +14) - -8893 = 8019
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Covariance term for phiB = 6.50048e+08
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Multiple scattering term for phiB = 9983.13
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Multiple scattering term for z = 5848.43
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Multiple scattering term for kSlope = 15949.9
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+propagated Coordinates step:0phi=-70005phiB=8019K=425, z=-96, kSlope=-6239
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+ Coordinates before vertex constraint step:0 phi=-70005 dxy=8019 K=425, z=-96, kSlope=-6239
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+VERTEX GAIN(106)= -0.505859 * -8019 = 4056
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_CHI2DBG] begin prompt chi2 fit: hitPattern=3 thetaPattern=3 nStubs=2 innerDepth=1 curvMuon=437 curvVtx=4481 phiMuon=-61834 phiVtx=-48217 z=-96 kSlope=-6239
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Error propagation coefficients A=21 B=0.045 BK = 0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_CHI2DBG] per-stub prompt innerDepth=1 stubDepth=2 diffPhi=-56 diffPhiB=0 propC=-0.328125 Kshifted=280 AK=91 deltaSigned=35 deltaAbs=35 posErrA=21 errBTerm=8 errTotal=29 chiRunning=35 chiErrRunning=29
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_CHI2DBG] final prompt chi=35 chiErr=29 pass=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Rank Calculated for vertex=1  = 106
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Calculated Chi2 for prompt track =35  Passed Cut=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+ Coordinates after vertex constraint step:0 phi=-48217 dxy=8019 K=4481  maximum local chi2=35
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+------------------------------------------------------
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_VALIDDBG] setIDFlag transition seed(st=2,sec=9,wh=0,bx=0,id=0) mask=3 hitPattern=3 thetaPattern=3 passPrompt=0 passDisp=0 promptChi2=35 dispChi2=134 rankPrompt=106 rankDisp=14 oldID=0 newID=0 phiMuon=-61834 phiVertex=-48217 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_VALIDDBG_STA2] final-id-decision seed(st=2,sec=9,wh=0,bx=0,id=0) mask=3 passPrompt=0 passDisp=0 oldID=0 newID=0 rankPrompt=106 rankDisp=14 promptChi2=35 dispChi2=134 phiMuon=-61834 phiVertex=-48217 z=-96 kSlope=-6239 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Floating point coordinates at vertex: pt=5.84375, eta=-0.171806 phi=-1.48183
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+-----Kalman Algo at station 2 (uncleaned)-----
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Kalman Track charge=1 pt=5.84375 hit pattern = 3 eta=-0.171806 phi=-1.48183 curvature=4481 curvature STA =437 stubs=2 chi2=35,134 rank=106,14 pts=5.84375 59.9688   ID=0
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Chain Reconstructed 1 pretracks, now cleaning them separately
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_VALIDDBG] clean(prompt) dropping pretrack due to prompt ID bit=0 seedStep=2 id=0 hitPattern=3 rankPrompt=106 rankDisp=14 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+[KMTF_VALIDDBG] clean(displaced) dropping pretrack due to displaced ID bit=0 seedStep=2 id=0 hitPattern=3 rankPrompt=106 rankDisp=14 nStubs=2
+%MSG
+%MSG-i KMTFCore:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt  13-Dec-2026 13:50:32 PST Run: 1 Event: 1094
+Cleaned Chain tracks prompt=0 displaced=0
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:32 PST  Run: 1 Event: 1094
+Prompt pretracks 2=0 3=0 4=0
+%MSG
+%MSG-i KMTF:  Phase2L1TGMTKMTFProducer:l1tKMTFMuonsGmt 13-Dec-2026 13:50:32 PST  Run: 1 Event: 1094
+Cleaned Tracks Prompt=0 Displaced=0
+%MSG
+13-Dec-2026 13:50:32 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/006d5f7d-ed8e-4f89-b868-55aed026d67c.root
+%MSG-i StatisticsSenderService:  file_open 13-Dec-2026 13:50:32 PST  PostProcessEvent
+openingFile: opening file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01b6f87e-307c-4130-b090-f9aa94e5a445.root
+
+%MSG
+13-Dec-2026 13:50:32 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01b6f87e-307c-4130-b090-f9aa94e5a445.root
+13-Dec-2026 13:50:32 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01b6f87e-307c-4130-b090-f9aa94e5a445.root
+%MSG-i FastCloningDisabled:  AfterFile 13-Dec-2026 13:50:33 PST PostProcessEvent
+Fast copying of file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt10/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01b6f87e-307c-4130-b090-f9aa94e5a445.root to file /ceph/users/yagil/muhlt/barrel-loss-v2/singlemu-lost.root is disabled because:
+events or lumis were selected or skipped by ID.
+
+%MSG
+%MSG-i CondDBESSource:  AfterSource 13-Dec-2026 13:50:33 PST PostProcessEvent
+Getting data for record "DTKeyedConfigContainerRcd" to be consumed on Run: 1 - Lumiblock:42 - Timestamp: 1; from CondDBESSource::setIntervalFor
+%MSG
+%MSG-i CondDBESSource:  AfterSource 13-Dec-2026 13:50:33 PST PostProcessEvent
+Processing record "DTKeyedConfigContainerRcd" and label "" for run: 1 lumi: 42 event: 0, timestamp: 1; from CondDBESSource::setIntervalFor
+%MSG

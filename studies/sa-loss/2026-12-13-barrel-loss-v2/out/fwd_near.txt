@@ -1,0 +1,17 @@
+1:42:4103 eta=-0.804 phi=-1.372 | fwd tf=1 eta=-0.86 phi=-1.64; sa tf=0 eta=-0.62 phi=-1.62
+1:42:4118 eta=+0.803 phi=+1.510 | fwd tf=2 eta=+0.88 phi=+1.87; fwd tf=2 eta=+0.90 phi=+1.25
+1:42:4118 eta=-0.803 phi=-1.632 | fwd tf=1 eta=-0.81 phi=-1.36
+1:42:4141 eta=-0.804 phi=+2.148 | 
+1:42:4141 eta=+0.804 phi=-0.994 | fwd tf=2 eta=+0.86 phi=-0.73; sa tf=0 eta=+0.07 phi=-0.74
+1:80:7973 eta=-0.808 phi=+2.557 | fwd tf=1 eta=-1.00 phi=+0.78; fwd tf=1 eta=-0.81 phi=+2.30; fwd tf=1 eta=-0.90 phi=+2.30; sa tf=1 eta=-1.00 phi=+0.78
+1:80:7973 eta=+0.808 phi=-0.585 | fwd tf=2 eta=+0.81 phi=-0.34; sa tf=0 eta=+0.63 phi=-0.36
+1:40:3961 eta=-0.717 phi=+1.622 | 
+1:83:8260 eta=-0.763 phi=-2.154 | fwd tf=1 eta=-0.86 phi=-1.91; fwd tf=1 eta=-0.86 phi=-1.91; sa tf=0 eta=-0.69 phi=-1.93; sa tf=0 eta=-0.30 phi=+1.79
+1:83:8278 eta=+0.796 phi=-0.341 | fwd tf=2 eta=+0.97 phi=-1.52; fwd tf=2 eta=+0.86 phi=-0.60; sa tf=0 eta=+0.66 phi=-0.58
+1:83:8278 eta=-0.796 phi=+2.801 | fwd tf=1 eta=-0.86 phi=+3.04; sa tf=0 eta=-0.60 phi=+3.03
+1:114:11311 eta=+0.820 phi=+1.293 | fwd tf=2 eta=+0.85 phi=+1.36
+1:114:11312 eta=-0.801 phi=+0.260 | fwd tf=3 eta=-1.62 phi=-2.28; sa tf=3 eta=-1.62 phi=-2.28; sa tf=0 eta=-0.64 phi=+0.21
+1:114:11337 eta=-0.782 phi=+2.900 | fwd tf=1 eta=-0.91 phi=+2.25; fwd tf=1 eta=-0.78 phi=+2.88; fwd tf=1 eta=-0.91 phi=+2.25; sa tf=0 eta=-0.66 phi=+2.88
+1:114:11398 eta=+0.815 phi=+2.499 | fwd tf=2 eta=+0.81 phi=+2.65; fwd tf=2 eta=+0.97 phi=-1.52; sa tf=0 eta=+0.47 phi=+2.64
+1:116:11514 eta=+0.779 phi=+2.946 | fwd tf=2 eta=+1.18 phi=+0.24; fwd tf=2 eta=+0.81 phi=+2.85; fwd tf=2 eta=+1.18 phi=+0.24; sa tf=0 eta=+0.67 phi=+2.86; sa tf=2 eta=+1.18 phi=+0.24; sa tf=2 eta=+1.18 phi=+0.24
+1:117:11644 eta=-0.813 phi=+0.788 | fwd tf=1 eta=-0.97 phi=+2.26; fwd tf=1 eta=-0.86 phi=+0.89; fwd tf=1 eta=-0.91 phi=+2.26; sa tf=0 eta=-0.16 phi=+0.89

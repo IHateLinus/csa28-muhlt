@@ -1,0 +1,2 @@
+out/singlemu wrong-eta lost 18  with a theta stub 13  |eta_z - truth| < 0.05: 13  < 0.1: 13  max 0.047  | SA |deta| < 0.1: 1
+out/zmm wrong-eta lost 18  with a theta stub 18  |eta_z - truth| < 0.05: 16  < 0.1: 17  max 0.129  | SA |deta| < 0.1: 2

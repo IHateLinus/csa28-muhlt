@@ -1,0 +1,10 @@
+out/singlemu KMTF prompt SA 43  |eta - eta(inner k)| < 0.01: 17  < 0.05: 33
+        n  within_0p01  within_0p05
+eq_in                              
+eq0    16            1            9
+eq3    27           16           24
+out/zmm KMTF prompt SA 24  |eta - eta(inner k)| < 0.01: 3  < 0.05: 8
+        n  within_0p01  within_0p05
+eq_in                              
+eq0     5            0            0
+eq3    19            3            8

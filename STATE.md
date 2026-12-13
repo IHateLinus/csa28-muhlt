@@ -32,7 +32,10 @@ Read this first. The "Open (needs his word)" list further down is from 12 Dec an
 7. Dedup adoption given the barrel-edge losses.
 8. Held-out test of the windows (chosen and tested on the same events).
 
-### Running at 14:05
+### Barrel-loss dig, finished 14:04 (NOT CHECKED; studies/sa-loss/2026-12-13-barrel-loss-v2/README.md)
+Release loses 35/279 SingleMuPt10, 21/131 ZMM barrel muons (dR < 0.1 rule). C1 fewer than 2 in-time stubs, KMTF cannot build (9, 2): DT TP level, 3 full crossings unexplained. C2 2+ stubs but no KMTF prompt track (8, 1): prompt chi2 cut at KMTFCore.cc ~1402 fails for MB1+MB2 two-stub chains (67/234 vs 9/217 for MB2+MB4 in SingleMu); 6 of 8 have a displaced track; |eta| 0.15-0.22 cluster is MB3/MB4 in the wheel gap. C3 KMTF SA at right phi, eta off (18, 18): SA eta from kSlope only; missing theta or theta k inconsistent with z; eta from stub z within 0.1 of truth for 13/13 and 17/18 [I recovery]. 15/35 and 17/21 lost muons are inside the Path-B windows: lost only by the dR 0.1 rule. At |eta| 0.7-0.83 an OMTF SA near the muon exists for 9/11 and 5/6 but the release keeps the KMTF one. GMT cleaner removes none. 6 empty misnamed files in out/ left in place (a quoting slip).
+
+### Running at 14:05 (dig finished 14:04, line kept for history)
 - Barrel-loss dig agent (35/279 SingleMuPt10, 21/131 ZMM barrel muons not found by the release), started 13:47, up to about 2 hours, writes to studies/sa-loss/2026-12-13-barrel-loss-v2/ with README. If this session ends, its folder holds what it found; a new session reads it and checks the README is complete.
 
 ### Lessons today (for the skills; proposals not yet made to him)
