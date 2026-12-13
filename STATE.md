@@ -100,6 +100,8 @@ Questions put to him on 12 Dec, still open.
 
 - 13 Dec 12:04 PT: his words "record all issues found and put on one slide each. we will repeort all results together. try to see if can bypass GMT offending cuts." ISSUES.md and deck https://claude.ai/artifact/NFkcNcrtQvasGL4u9dcz5F made. SA-loss agent asked to build a bypass of the two GMT cuts and measure gain and fakes.
 
+- 13 Dec 12:07 PT: his "go" (12:05) to the independent recomputations of the SA-loss study and the KMTF study: two fresh agents running. Issues deck v2 after fresh-reader objections.
+
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/

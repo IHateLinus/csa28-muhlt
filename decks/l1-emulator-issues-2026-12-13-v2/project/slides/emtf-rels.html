@@ -1,0 +1,31 @@
+<section id="emtf-rels">
+<h2>169 of 444 endcap muons lose their L1 standalone muon, nearly all at a relevance cut in the GMT</h2>
+<p class="status">Measured on a rerun of the emulator. Not yet checked independently.</p>
+<div class="cols">
+<div class="col">
+<h3>What happens</h3>
+<ul>
+<li>The GMT keeps an EMTF++ track only if its relevance score is exactly 127, the maximum.</li>
+<li>For 168 of the 169 lost muons an in-time EMTF++ track with quality above 3 lies within 0.3 in eta and phi of the muon. 166 are within dR 0.1, and 165 have quality 14 or 15.</li>
+<li>Their scores were 126 for 63 tracks, 120 to 125 for 74, 98 to 119 for 18 and below 98 for 13.</li>
+<li>The one other muon has a trigger primitive in station 4 only.</li>
+</ul>
+<p class="code">Phase2L1TGMTFwdMuonTranslator.cc:131<br>if (track.emtfRels() != 127) { continue; }</p>
+</div>
+<div class="col">
+<h3>Lost endcap muons by |eta|</h3>
+<table>
+<tr><th>|eta|</th><th>lost</th></tr>
+<tr><td>1.24 to 1.4</td><td>0 of 44</td></tr>
+<tr><td>1.4 to 1.6</td><td>19 of 86</td></tr>
+<tr><td>1.6 to 1.8</td><td>17 of 94</td></tr>
+<tr><td>1.8 to 2.0</td><td>19 of 70</td></tr>
+<tr><td>2.0 to 2.2</td><td>40 of 70</td></tr>
+<tr><td>2.2 to 2.4</td><td>74 of 80</td></tr>
+</table>
+</div>
+</div>
+<p class="source">RelValSingleMuPt10, 500 events, prompt muons of 10 GeV at |eta| 1.24 to 2.4. Lost means no stored SA muon within dR 0.1 at CSC station 2. The rerun gives the same 284 stored endcap SA muons, event by event.</p>
+<p class="pg">2</p>
+<aside>The loss is largest above |eta| 2.0. The relevance score comes from a network lookup table in the EMTF++ emulator (ActivationLut.cc), where only 30 of 1024 addresses give 127.</aside>
+</section>
