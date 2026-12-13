@@ -1,0 +1,5 @@
+1. median k / sinh(eta truth), theta stubs with |k - sinh(eta)| < 0.3 (N)
+  MB1: |eta| 0.2-0.5: 1.035 (59) |eta| 0.5-0.7: 1.021 (67) |eta| 0.7-0.8: 1.011 (10) |eta| 0.8-0.88: 1.010 (5)
+  MB2: |eta| 0.2-0.5: 1.022 (63) |eta| 0.5-0.7: 1.022 (67) |eta| 0.7-0.8: 1.037 (8) |eta| 0.8-0.88: 0.993 (15)
+  MB3: |eta| 0.2-0.5: 1.047 (75) |eta| 0.5-0.7: 1.021 (55) |eta| 0.7-0.8: 1.032 (11) |eta| 0.8-0.88: 0.980 (18)
+2. PX barrel SA with |deta| >= 0.5: 126; with another truth muon within 0.1 in phi and 0.3 in eta of the SA: 0

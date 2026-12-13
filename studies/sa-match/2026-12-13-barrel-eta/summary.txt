@@ -1,0 +1,70 @@
+A. Theta stubs (etaQuality 3) of SingleMuPt10 near a truth muon: k against the truth slope sinh(eta)
+   truth |eta| bin: N, |k - sinh(eta)| > 0.3, k of opposite sign (|sinh(eta)| > 0.1), k within 0.15 of the 16-bit wrapped value
+   0-0.3: 289, 8, 6, 275
+   0.3-0.6: 267, 7, 4, 256
+   0.6-0.8: 107, 6, 5, 101
+   0.8-0.88: 68, 30, 26, 37
+   0.88-1.0: 59, 55, 53, 51
+   1.0-1.3: 56, 56, 52, 47
+
+B. Barrel SA, PX association (nearest in phi within 0.05 at MB1, no eta bound), |deta| = |eta(SA) - eta(true track)|
+   per sample and truth |eta| < 0.8 / >= 0.8: N, |deta| < 0.2, 0.2-0.5, 0.5-1.0, >= 1.0
+   SingleMuPt10 |eta|<0.8: 254, 247, 5, 2, 0
+   SingleMuPt10 |eta|>=0.8: 47, 16, 1, 2, 28
+   SingleMuPt100 |eta|<0.8: 329, 311, 11, 6, 1
+   SingleMuPt100 |eta|>=0.8: 57, 13, 3, 10, 31
+   ZMM |eta|<0.8: 217, 208, 8, 1, 0
+   ZMM |eta|>=0.8: 56, 16, 2, 8, 30
+   TTbar |eta|<0.8: 51, 50, 1, 0, 0
+   TTbar |eta|>=0.8: 6, 2, 0, 1, 3
+   BsToMuMu |eta|<0.8: 47, 43, 3, 1, 0
+   BsToMuMu |eta|>=0.8: 7, 5, 0, 0, 2
+   all |eta|<0.8: 898, 859, 28, 10, 1
+   all |eta|>=0.8: 173, 52, 6, 21, 94
+   truth |eta| 0.9-1.1: SA eta of opposite sign 70/74
+   |dphi(SA, track at MB1)| of the |deta| >= 0.5 SA: max 0.069
+
+C. SingleMuPt10 barrel SA (PX): theta stubs near the truth with a bad slope, per |deta| class
+   class: N, with a theta stub of flipped k sign, with a theta stub |k - sinh(eta)| > 0.3 (not flipped), neither
+   <0.2: 263, 11, 5, 247
+   0.2-0.5: 6, 3, 0, 3
+   0.5-1.0: 4, 3, 1, 0
+   >=1.0: 28, 28, 0, 0
+   found by the 0.5 window association P: 269; with a flipped theta stub 14, with a stub off by > 0.3 (not flipped) 5
+
+D. The 31 (PW, |dphi| < 0.08, 0.5 <= |deta| < 1.0)
+   N 31; truth |eta| >= 0.78: 24 (Counter({'SingleMuPt100': 13, 'ZMM': 8, 'SingleMuPt10': 2, 'TTbar': 1})); < 0.78: 7
+   SA |eta| below truth |eta| or of opposite sign, among |eta| >= 0.78: 24
+   KMTF rerun number of stubs: Counter({'2': 18, '3': 11, '4': 2}); SA quality: Counter({'0': 31})
+   other barrel SA within 0.05 in phi: Counter({'0': 31})
+   SingleMuPt10 evt 1016 truth eta -0.12 pt 10 wheel MB1/MB2 0/0 SA eta -0.733 hwEta -956 kSlope(from hwEta) -26561 nstub 2 flipped 0 off 2 MB1w+0T(z-53,k-0.08) MB1w+0T(z-53,k-0.08) MB2w+0T(z-59,k-0.83) MB3w+0T(z-67,k-0.74) MB4w+0n(z1,k0.00)
+   SingleMuPt10 evt 4141 truth eta +0.80 pt 10 wheel MB1/MB2 2/2 SA eta +0.070 hwEta 91 kSlope(from hwEta) 2508 nstub 3 flipped 2 off 2 MB1w+2T(z425,k-1.00) MB1w+2T(z425,k-1.00) MB2w+2T(z493,k0.95) MB3w+2T(z591,k0.93)
+   SingleMuPt10 evt 3942 truth eta -0.90 pt 10 wheel MB1/MB2 -2/-2 SA eta -0.235 hwEta -307 kSlope(from hwEta) -8542 nstub 2 flipped 1 off 2 MB1w-2T(z-519,k-0.41) MB2w-2T(z-565,k0.90)
+   SingleMuPt10 evt 3961 truth eta -0.72 pt 10 wheel MB1/MB2 -1/-9 SA eta +0.262 hwEta 341 kSlope(from hwEta) 9449 nstub 2 flipped 2 off 2 MB1w-1T(z-321,k0.42) MB1w-1T(z-321,k0.42) MB3w-2T(z-491,k-0.79) MB4w-2n(z-533,k-0.73)
+   SingleMuPt100 evt 2802 truth eta -0.93 pt 100 wheel MB1/MB2 -2/-2 SA eta -0.305 hwEta -398 kSlope(from hwEta) -11068 nstub 2 flipped -1 off -1 
+   SingleMuPt100 evt 2826 truth eta +0.88 pt 100 wheel MB1/MB2 2/2 SA eta +0.160 hwEta 208 kSlope(from hwEta) 5756 nstub 3 flipped -1 off -1 
+   SingleMuPt100 evt 2857 truth eta -0.34 pt 100 wheel MB1/MB2 -1/-1 SA eta +0.213 hwEta 278 kSlope(from hwEta) 7700 nstub 2 flipped -1 off -1 
+   SingleMuPt100 evt 2885 truth eta +0.80 pt 100 wheel MB1/MB2 1/2 SA eta +0.051 hwEta 66 kSlope(from hwEta) 1814 nstub 3 flipped -1 off -1 
+   SingleMuPt100 evt 8831 truth eta -0.78 pt 100 wheel MB1/MB2 -1/-2 SA eta -0.086 hwEta -112 kSlope(from hwEta) -3128 nstub 4 flipped -1 off -1 
+   SingleMuPt100 evt 8837 truth eta -0.65 pt 100 wheel MB1/MB2 -1/-1 SA eta +0.186 hwEta 243 kSlope(from hwEta) 6728 nstub 2 flipped -1 off -1 
+   SingleMuPt100 evt 8843 truth eta -0.50 pt 100 wheel MB1/MB2 -1/-1 SA eta +0.041 hwEta 54 kSlope(from hwEta) 1481 nstub 2 flipped -1 off -1 
+   SingleMuPt100 evt 8845 truth eta +0.84 pt 100 wheel MB1/MB2 2/2 SA eta +0.197 hwEta 257 kSlope(from hwEta) 7117 nstub 2 flipped -1 off -1 
+   SingleMuPt100 evt 8850 truth eta +0.89 pt 100 wheel MB1/MB2 2/2 SA eta +0.090 hwEta 117 kSlope(from hwEta) 3230 nstub 3 flipped -1 off -1 
+   SingleMuPt100 evt 8869 truth eta -0.97 pt 100 wheel MB1/MB2 -2/-2 SA eta -0.314 hwEta -410 kSlope(from hwEta) -11402 nstub 2 flipped -1 off -1 
+   SingleMuPt100 evt 8895 truth eta +0.83 pt 100 wheel MB1/MB2 2/2 SA eta +0.314 hwEta 409 kSlope(from hwEta) 11337 nstub 2 flipped -1 off -1 
+   SingleMuPt100 evt 6708 truth eta +0.88 pt 100 wheel MB1/MB2 2/2 SA eta +0.110 hwEta 143 kSlope(from hwEta) 3952 nstub 3 flipped -1 off -1 
+   SingleMuPt100 evt 6713 truth eta +0.92 pt 100 wheel MB1/MB2 2/2 SA eta -0.033 hwEta -43 kSlope(from hwEta) -1212 nstub 2 flipped -1 off -1 
+   SingleMuPt100 evt 2729 truth eta +0.85 pt 100 wheel MB1/MB2 2/2 SA eta +0.041 hwEta 53 kSlope(from hwEta) 1453 nstub 3 flipped -1 off -1 
+   SingleMuPt100 evt 2663 truth eta -0.79 pt 100 wheel MB1/MB2 -1/-2 SA eta -0.143 hwEta -186 kSlope(from hwEta) -5183 nstub 4 flipped -1 off -1 
+   SingleMuPt100 evt 2678 truth eta -0.82 pt 100 wheel MB1/MB2 -2/-2 SA eta -0.304 hwEta -396 kSlope(from hwEta) -11013 nstub 2 flipped -1 off -1 
+   ZMM evt 11334 truth eta -0.89 pt 37 wheel MB1/MB2 -2/-2 SA eta -0.151 hwEta -197 kSlope(from hwEta) -5488 nstub 3 flipped -1 off -1 
+   ZMM evt 11360 truth eta +0.89 pt 40 wheel MB1/MB2 2/2 SA eta -0.110 hwEta -144 kSlope(from hwEta) -4017 nstub 2 flipped -1 off -1 
+   ZMM evt 11644 truth eta -0.81 pt 21 wheel MB1/MB2 -9/-2 SA eta -0.158 hwEta -206 kSlope(from hwEta) -5738 nstub 2 flipped -1 off -1 
+   ZMM evt 411 truth eta -0.80 pt 13 wheel MB1/MB2 -1/-2 SA eta -0.202 hwEta -263 kSlope(from hwEta) -7320 nstub 3 flipped -1 off -1 
+   ZMM evt 442 truth eta +0.96 pt 46 wheel MB1/MB2 2/2 SA eta +0.325 hwEta 424 kSlope(from hwEta) 11753 nstub 2 flipped -1 off -1 
+   ZMM evt 490 truth eta -0.87 pt 47 wheel MB1/MB2 -2/-2 SA eta -0.285 hwEta -372 kSlope(from hwEta) -10347 nstub 2 flipped -1 off -1 
+   ZMM evt 4802 truth eta +0.85 pt 44 wheel MB1/MB2 2/2 SA eta -0.065 hwEta -85 kSlope(from hwEta) -2378 nstub 3 flipped -1 off -1 
+   ZMM evt 4856 truth eta -0.89 pt 38 wheel MB1/MB2 -2/-2 SA eta -0.095 hwEta -124 kSlope(from hwEta) -3461 nstub 3 flipped -1 off -1 
+   ZMM evt 4900 truth eta -0.26 pt 40 wheel MB1/MB2 0/-9 SA eta +0.373 hwEta 486 kSlope(from hwEta) 13475 nstub 2 flipped -1 off -1 
+   TTbar evt 7592 truth eta +0.85 pt 60 wheel MB1/MB2 2/2 SA eta +0.008 hwEta 11 kSlope(from hwEta) 287 nstub 3 flipped -1 off -1 
+   BsToMuMu evt 267188 truth eta +0.34 pt 18 wheel MB1/MB2 -9/1 SA eta -0.240 hwEta -313 kSlope(from hwEta) -8709 nstub 2 flipped -1 off -1 
