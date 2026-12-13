@@ -142,6 +142,22 @@ def main(fn, outdir, label):
             q = np.quantile(x, [0.5, 0.68, 0.95]) if len(x) else [np.nan] * 3
             out.append(f'  {name}, pT ({lo},{hi:g}]: N {int(m.sum())}, with value {len(x)}, median {q[0]:.3f}, '
                        f'68% {q[1]:.3f}, 95% {q[2]:.3f}')
+    # step 2b: dR(SA, truth muon at the SA reference station), deta against the truth eta at the vertex
+    # (basis of a proposed SA truth rule; reference per track finder: bmtf DT st1, emtf CSC st2, omtf all shown)
+    T = {}
+    det = R['sa_eta'] - R['tp_eta']
+    T['bmtf vs truth DT st1'] = (tfn == 'bmtf', dr(det, R['dphi_sa_dt1']))
+    for st in ('dt1', 'dt2', 'csc1', 'csc2'):
+        T[f'omtf vs truth {st}'] = (tfn == 'omtf', dr(det, R[f'dphi_sa_{st}']))
+    T['emtf vs truth CSC st2'] = (tfn == 'emtf', dr(det, R['dphi_sa_csc2']))
+    out.append('Step 2b, dR(SA, truth at station): N, median, 68%, 95%, max, by truth pT')
+    for name, (m0, v) in T.items():
+        for lo, hi in [(2, 1e9)] + list(zip(PT_BINS[:-1], PT_BINS[1:])):
+            m = m0 & (R['sa'] >= 0) & (R['tp_pt'] > lo) & (R['tp_pt'] <= hi)
+            x = v[m]; x = x[~np.isnan(x)]
+            q = np.quantile(x, [0.5, 0.68, 0.95, 1.0]) if len(x) else [np.nan] * 4
+            out.append(f'  {name}, pT ({lo},{hi:g}]: N {len(x)}, median {q[0]:.3f}, 68% {q[1]:.3f}, 95% {q[2]:.3f}, '
+                       f'max {q[3]:.3f}')
     # plots: one panel per case, full range 0 to 1.0 with overflow counted, truth pT bins as curves
     cases = list(D.items())
     fig, axs = plt.subplots(3, 3, figsize=(15, 12))
