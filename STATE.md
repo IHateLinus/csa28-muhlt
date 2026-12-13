@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 13 Dec 2026 09:47 PT (session on cgpu-1)
+Last updated: 13 Dec 2026 09:50 PT (session on cgpu-1)
 
 ## What muhlt is about
 An alternative path for muon reconstruction at HLT, in A. Yagil's words (12 Dec 2026, about 13:29 PT):
@@ -85,6 +85,7 @@ Questions put to him on 12 Dec, still open.
 - Found 13 Dec 09:35 PT, sa-match 2026-12-13-v1 [M, not checked; SingleMuPt10 100 ev 200 truth mu, TTbar 200 ev 164 truth mu]: KMTF rerun reproduces stored barrel SA 69/69 and 74/74. SA phi at DT st1 (barrel), CSC st2 (EMTF), OMTF unclear. Median dR(SA, truth-matched track at SA station) 0.018 to 0.029 in all regions. TTbar barrel tail: 3 of 62 above 1.0, not understood. KMTF phiAtVertex close to station-1 phi (TTbar median dR at origin 0.124 vs 0.133 stored phi).
 - 13 Dec, read 09:38 PT, his words "do all your suggestions. check and then push if ok." (answer to the 09:36 reply). [D] SA truth rule: dR(SA, truth muon at the SA's own station) < 0.1 (deta against truth eta at the vertex). [D] Measure deta and dphi separately and set separate matching windows (values to be shown). To do: barrel tail cause, OMTF reference station, independent recomputation by a fresh agent, then push if it agrees.
 - 13 Dec 09:46 PT: sa-match 2026-12-13-v2 done (truth rule dR<0.1 at the SA station, deta and dphi separately, v1 barrel tail explained as wrong loose association). Page updated. [P] matching windows |deta| < 0.1 and |dphi| < 0.08 in all regions to start, not decided. Independent recomputation by a fresh agent started 09:47 PT (from the probe-v7 ntuples and written definitions only). Push after it agrees.
+- 13 Dec 09:49 PT: independent recomputation of sa-match v2 agrees on every number (studies/sa-match/2026-12-13-v2/check/). Push tried 09:49 PT and failed: no GitHub credentials on cgpu-1. All commits are local.
 
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v2 (latest; v1 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
