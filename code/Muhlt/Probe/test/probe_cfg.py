@@ -30,9 +30,27 @@ from Validation.RecoTrack.associators_cff import hltTPClusterProducer, hltTrackA
 process.hltTPClusterProducer = hltTPClusterProducer.clone()
 process.hltTrackAssociatorByHits = hltTrackAssociatorByHits.clone()
 
+# muon-hit truth association for L2 muons, as in Validation/RecoMuon associators_cff (Phase2tpToL2MuonAssociation),
+# against the full TP collection. DT 1D rechits are not stored in the RAW: remade from the stored HLT DT digis
+# with the HLT menu's own module.
+from HLTrigger.Configuration.HLT_75e33.modules.hltDt1DRecHits_cfi import hltDt1DRecHits
+process.hltDt1DRecHits = hltDt1DRecHits.clone()
+from Validation.RecoMuon.associators_cff import MABHhlt
+process.l2MuonAssociatorByHits = MABHhlt.clone(
+    tracksTag='hltL2MuonsFromL1TkMuon',
+    UseTracker=False,
+    UseMuon=True,
+    tpTag='mix:MergedTrackTruth',
+    tpRefVector=False,
+    DTrechitTag='hltDt1DRecHits',
+    inputDTRecSegment4DCollection='hltDt4DSegments',
+    inputCSCSegmentCollection='hltCscSegments',
+)
+
 process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
     generalTracks=cms.InputTag('hltGeneralTracks'),
     l2Muons=cms.InputTag('hltL2MuonsFromL1TkMuon'),
+    l2Associator=cms.InputTag('l2MuonAssociatorByHits'),
     hltMuons=cms.InputTag('hltPhase2L3Muons'),
     l1TkMuons=cms.InputTag('l1tTkMuonsGmt'),
     l1SaMuonsPrompt=cms.InputTag('l1tSAMuonsGmt', 'prompt'),
@@ -49,4 +67,5 @@ process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
     trkPtMinOTS=cms.double(2.0),  # general tracks below this pT are not propagated (cost)
     tpPtMin=cms.double(0.5),
 )
-process.p = cms.Path(process.hltTPClusterProducer + process.hltTrackAssociatorByHits + process.probe)
+process.p = cms.Path(process.hltTPClusterProducer + process.hltTrackAssociatorByHits
+                     + process.hltDt1DRecHits + process.l2MuonAssociatorByHits + process.probe)

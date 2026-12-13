@@ -55,7 +55,8 @@ private:
                                         const MagneticField* field) const;
 
   edm::EDGetTokenT<edm::View<reco::Track>> genTrkTok_;
-  edm::EDGetTokenT<reco::TrackCollection> l2Tok_;
+  edm::EDGetTokenT<edm::View<reco::Track>> l2Tok_;
+  edm::EDGetTokenT<reco::RecoToSimCollection> l2AssocTok_;  // muon hits association (MuonAssociatorByHits)
   edm::EDGetTokenT<reco::MuonCollection> l3Tok_;
   edm::EDGetTokenT<l1t::TrackerMuonCollection> l1TkTok_;
   edm::EDGetTokenT<l1t::SAMuonCollection> l1SaPromptTok_;
@@ -95,7 +96,8 @@ private:
   std::vector<int> l1saQ_, l1saQual_, l1saKind_;
   // L2 muons, innermost state propagated back to the OTS
   std::vector<float> l2Pt_, l2Eta_, l2Phi_, l2OtsEta_, l2OtsPhi_, l2OtsR_, l2OtsZ_;
-  std::vector<int> l2Q_, l2NHits_;
+  std::vector<int> l2Q_, l2NHits_, l2Tp_, l2TpPdg_;
+  std::vector<float> l2TpQual_;
   // Path A HLT muons
   std::vector<float> l3Pt_, l3Eta_, l3Phi_;
   std::vector<int> l3Q_, l3Type_;
@@ -104,6 +106,7 @@ private:
 MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
     : genTrkTok_(consumes(p.getParameter<edm::InputTag>("generalTracks"))),
       l2Tok_(consumes(p.getParameter<edm::InputTag>("l2Muons"))),
+      l2AssocTok_(consumes(p.getParameter<edm::InputTag>("l2Associator"))),
       l3Tok_(consumes(p.getParameter<edm::InputTag>("hltMuons"))),
       l1TkTok_(consumes(p.getParameter<edm::InputTag>("l1TkMuons"))),
       l1SaPromptTok_(consumes(p.getParameter<edm::InputTag>("l1SaMuonsPrompt"))),
@@ -147,6 +150,7 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
   B("l1sa_z0", l1saZ0_); B("l1sa_d0", l1saD0_); B("l1sa_qual", l1saQual_); B("l1sa_kind", l1saKind_);
   B("l1sa_ots_eta", l1saOtsEta_); B("l1sa_ots_phi", l1saOtsPhi_);
   B("l2_pt", l2Pt_); B("l2_eta", l2Eta_); B("l2_phi", l2Phi_); B("l2_q", l2Q_); B("l2_nhits", l2NHits_);
+  B("l2_tp", l2Tp_); B("l2_tp_pdg", l2TpPdg_); B("l2_tp_qual", l2TpQual_);
   B("l2_ots_eta", l2OtsEta_); B("l2_ots_phi", l2OtsPhi_); B("l2_ots_r", l2OtsR_); B("l2_ots_z", l2OtsZ_);
   B("l3_pt", l3Pt_); B("l3_eta", l3Eta_); B("l3_phi", l3Phi_); B("l3_q", l3Q_); B("l3_type", l3Type_);
 #undef B
@@ -184,10 +188,10 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
                   &tpTrkQual_, &trkPt_, &trkEta_, &trkPhi_, &trkDxy_, &trkDz_, &trkOtsEta_, &trkOtsPhi_, &trkOtsR_,
                   &trkOtsZ_, &l1tkPt_, &l1tkEta_, &l1tkPhi_, &l1tkZ0_, &l1tkD0_, &l1tkOtsEta_, &l1tkOtsPhi_, &l1saPt_,
                   &l1saEta_, &l1saPhi_, &l1saZ0_, &l1saD0_, &l1saOtsEta_, &l1saOtsPhi_, &l2Pt_, &l2Eta_, &l2Phi_,
-                  &l2OtsEta_, &l2OtsPhi_, &l2OtsR_, &l2OtsZ_, &l3Pt_, &l3Eta_, &l3Phi_})
+                  &l2OtsEta_, &l2OtsPhi_, &l2OtsR_, &l2OtsZ_, &l2TpQual_, &l3Pt_, &l3Eta_, &l3Phi_})
     v->clear();
   for (auto* v : {&tpQ_, &tpMotherId_, &tpTrk_, &trkQ_, &trkNHits_, &trkTp_, &l1tkQ_, &l1tkQual_, &l1tkNSt_, &l1tkTp_, &l1tkTpPdg_, &l1saQ_,
-                  &l1saQual_, &l1saKind_, &l2Q_, &l2NHits_, &l3Q_, &l3Type_})
+                  &l1saQual_, &l1saKind_, &l2Q_, &l2NHits_, &l2Tp_, &l2TpPdg_, &l3Q_, &l3Type_})
     v->clear();
   gtName_.clear();
   gtPass_.clear();
@@ -333,7 +337,26 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
   }
 
   // L2 muons: innermost state, propagated inwards to the OTS
-  for (const auto& t : ev.get(l2Tok_)) {
+  edm::Handle<edm::View<reco::Track>> l2H;
+  ev.getByToken(l2Tok_, l2H);
+  const auto& l2r2s = ev.get(l2AssocTok_);
+  for (size_t i = 0; i < l2H->size(); ++i) {
+    const reco::Track& t = (*l2H)[i];
+    int l2tp = -1, l2pdg = 0;
+    float l2q = -1;
+    auto ait = l2r2s.find(l2H->refAt(i));
+    if (ait != l2r2s.end() && !ait->val.empty()) {
+      const auto& [tpRef, q] = ait->val.front();
+      l2pdg = tpRef->pdgId();
+      l2q = q;
+      if (tpRef.id() == tpH.id())
+        l2tp = tpIndexOfKey[tpRef.key()];
+      else
+        edm::LogWarning("MuhltProbe") << "L2 truth points to another TP collection; l2_tp left -1";  // FIXME if seen
+    }
+    l2Tp_.push_back(l2tp);
+    l2TpPdg_.push_back(l2pdg);
+    l2TpQual_.push_back(l2q);
     l2Pt_.push_back(t.pt());
     l2Eta_.push_back(t.eta());
     l2Phi_.push_back(t.phi());
