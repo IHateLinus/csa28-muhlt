@@ -1,0 +1,2 @@
+ttbar: 200 events, probe-v9 ['/ceph/users/yagil/muhlt/probe-v9/ttbar-pre5-pu200-d128-f2/probe.root', '/ceph/users/yagil/muhlt/probe-v9/ttbar-pre5-pu200-d128-f3/probe.root'], probe-v10 ['/ceph/users/yagil/muhlt/probe-v10/ttbar-pre5-pu200-d128-f2/probe.root', '/ceph/users/yagil/muhlt/probe-v10/ttbar-pre5-pu200-d128-f3/probe.root']
+ttbar: wrote 9184 muon rows, 8186 SA rows, 200 events, 12 pairs

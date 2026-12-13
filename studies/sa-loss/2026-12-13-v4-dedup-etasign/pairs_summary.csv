@@ -1,0 +1,5 @@
+category,n,same_sign,absdeta_q10,absdeta_med,absdeta_q90,absdeta_min,absdeta_max,k_trk_in_fb,o_trk_in_fb,k_trk_in_me2,o_trk_in_me2
+duplicate,107,107,0.0089,0.0430,0.1098,0.0000,0.1879,107,106,107,106
+lost,9,9,0.0267,0.0890,0.1344,0.0230,0.1381,9,1,9,0
+other_neither,14,8,0.0419,0.4648,1.8182,0.0092,1.8385,0,0,0,0
+other_o_only,194,61,0.2007,1.6625,1.7717,0.0422,1.8262,37,194,37,194

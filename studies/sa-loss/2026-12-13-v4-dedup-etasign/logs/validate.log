@@ -1,0 +1,121 @@
+singlemupt10 byp me2only r1_found: 1000 muons, 0 differences
+singlemupt10 byp me2only r2_found: 1000 muons, 0 differences
+singlemupt10 byp me2only r1_ntf: 1000 muons, 0 differences
+singlemupt10 byp me2only r2_ntf: 1000 muons, 0 differences
+singlemupt10 byp me2only r1_tf: 1000 muons, 0 differences
+singlemupt10 byp me2only SA sums per event: 437 events, 0 with differences; n SA 1037 vs 1037
+singlemupt10 byp fallback r1_found: 1000 muons, 0 differences
+singlemupt10 byp fallback r2_found: 1000 muons, 0 differences
+singlemupt10 byp fallback r1_ntf: 1000 muons, 0 differences
+singlemupt10 byp fallback r2_ntf: 1000 muons, 0 differences
+singlemupt10 byp fallback r1_tf: 1000 muons, 0 differences
+singlemupt10 byp fallback SA sums per event: 437 events, 0 with differences; n SA 1037 vs 1037
+singlemupt10 dedup me2only r1_found: 1000 muons, 0 differences
+singlemupt10 dedup me2only r2_found: 1000 muons, 0 differences
+singlemupt10 dedup me2only r1_ntf: 1000 muons, 0 differences
+singlemupt10 dedup me2only r2_ntf: 1000 muons, 0 differences
+singlemupt10 dedup me2only r1_tf: 1000 muons, 0 differences
+singlemupt10 dedup me2only SA sums per event: 437 events, 0 with differences; n SA 977 vs 977
+singlemupt10 dedup fallback r1_found: 1000 muons, 0 differences
+singlemupt10 dedup fallback r2_found: 1000 muons, 0 differences
+singlemupt10 dedup fallback r1_ntf: 1000 muons, 0 differences
+singlemupt10 dedup fallback r2_ntf: 1000 muons, 0 differences
+singlemupt10 dedup fallback r1_tf: 1000 muons, 0 differences
+singlemupt10 dedup fallback SA sums per event: 437 events, 0 with differences; n SA 977 vs 977
+singlemupt100 byp me2only r1_found: 1000 muons, 0 differences
+singlemupt100 byp me2only r2_found: 1000 muons, 0 differences
+singlemupt100 byp me2only r1_ntf: 1000 muons, 0 differences
+singlemupt100 byp me2only r2_ntf: 1000 muons, 0 differences
+singlemupt100 byp me2only r1_tf: 1000 muons, 0 differences
+singlemupt100 byp me2only SA sums per event: 424 events, 0 with differences; n SA 1061 vs 1061
+singlemupt100 byp fallback r1_found: 1000 muons, 0 differences
+singlemupt100 byp fallback r2_found: 1000 muons, 0 differences
+singlemupt100 byp fallback r1_ntf: 1000 muons, 0 differences
+singlemupt100 byp fallback r2_ntf: 1000 muons, 0 differences
+singlemupt100 byp fallback r1_tf: 1000 muons, 0 differences
+singlemupt100 byp fallback SA sums per event: 424 events, 0 with differences; n SA 1061 vs 1061
+singlemupt100 dedup me2only r1_found: 1000 muons, 0 differences
+singlemupt100 dedup me2only r2_found: 1000 muons, 0 differences
+singlemupt100 dedup me2only r1_ntf: 1000 muons, 0 differences
+singlemupt100 dedup me2only r2_ntf: 1000 muons, 0 differences
+singlemupt100 dedup me2only r1_tf: 1000 muons, 0 differences
+singlemupt100 dedup me2only SA sums per event: 424 events, 0 with differences; n SA 939 vs 939
+singlemupt100 dedup fallback r1_found: 1000 muons, 0 differences
+singlemupt100 dedup fallback r2_found: 1000 muons, 0 differences
+singlemupt100 dedup fallback r1_ntf: 1000 muons, 0 differences
+singlemupt100 dedup fallback r2_ntf: 1000 muons, 0 differences
+singlemupt100 dedup fallback r1_tf: 1000 muons, 0 differences
+singlemupt100 dedup fallback SA sums per event: 424 events, 0 with differences; n SA 939 vs 939
+zmm byp me2only r1_found: 884 muons, 0 differences
+zmm byp me2only r2_found: 884 muons, 0 differences
+zmm byp me2only r1_ntf: 884 muons, 0 differences
+zmm byp me2only r2_ntf: 884 muons, 0 differences
+zmm byp me2only r1_tf: 884 muons, 0 differences
+zmm byp me2only SA sums per event: 391 events, 0 with differences; n SA 832 vs 832
+zmm byp fallback r1_found: 884 muons, 0 differences
+zmm byp fallback r2_found: 884 muons, 0 differences
+zmm byp fallback r1_ntf: 884 muons, 0 differences
+zmm byp fallback r2_ntf: 884 muons, 0 differences
+zmm byp fallback r1_tf: 884 muons, 0 differences
+zmm byp fallback SA sums per event: 391 events, 0 with differences; n SA 832 vs 832
+zmm dedup me2only r1_found: 884 muons, 0 differences
+zmm dedup me2only r2_found: 884 muons, 0 differences
+zmm dedup me2only r1_ntf: 884 muons, 0 differences
+zmm dedup me2only r2_ntf: 884 muons, 0 differences
+zmm dedup me2only r1_tf: 884 muons, 0 differences
+zmm dedup me2only SA sums per event: 391 events, 0 with differences; n SA 750 vs 750
+zmm dedup fallback r1_found: 884 muons, 0 differences
+zmm dedup fallback r2_found: 884 muons, 0 differences
+zmm dedup fallback r1_ntf: 884 muons, 0 differences
+zmm dedup fallback r2_ntf: 884 muons, 0 differences
+zmm dedup fallback r1_tf: 884 muons, 0 differences
+zmm dedup fallback SA sums per event: 391 events, 0 with differences; n SA 750 vs 750
+ttbar byp me2only r1_found: 164 muons, 0 differences
+ttbar byp me2only r2_found: 164 muons, 0 differences
+ttbar byp me2only r1_ntf: 164 muons, 0 differences
+ttbar byp me2only r2_ntf: 164 muons, 0 differences
+ttbar byp me2only r1_tf: 164 muons, 0 differences
+ttbar byp me2only SA sums per event: 97 events, 0 with differences; n SA 157 vs 157
+ttbar byp fallback r1_found: 164 muons, 0 differences
+ttbar byp fallback r2_found: 164 muons, 0 differences
+ttbar byp fallback r1_ntf: 164 muons, 0 differences
+ttbar byp fallback r2_ntf: 164 muons, 0 differences
+ttbar byp fallback r1_tf: 164 muons, 0 differences
+ttbar byp fallback SA sums per event: 97 events, 0 with differences; n SA 157 vs 157
+ttbar dedup me2only r1_found: 164 muons, 0 differences
+ttbar dedup me2only r2_found: 164 muons, 0 differences
+ttbar dedup me2only r1_ntf: 164 muons, 0 differences
+ttbar dedup me2only r2_ntf: 164 muons, 0 differences
+ttbar dedup me2only r1_tf: 164 muons, 0 differences
+ttbar dedup me2only SA sums per event: 97 events, 0 with differences; n SA 145 vs 145
+ttbar dedup fallback r1_found: 164 muons, 0 differences
+ttbar dedup fallback r2_found: 164 muons, 0 differences
+ttbar dedup fallback r1_ntf: 164 muons, 0 differences
+ttbar dedup fallback r2_ntf: 164 muons, 0 differences
+ttbar dedup fallback r1_tf: 164 muons, 0 differences
+ttbar dedup fallback SA sums per event: 97 events, 0 with differences; n SA 145 vs 145
+bstomumu byp me2only r1_found: 1223 muons, 0 differences
+bstomumu byp me2only r2_found: 1223 muons, 0 differences
+bstomumu byp me2only r1_ntf: 1223 muons, 0 differences
+bstomumu byp me2only r2_ntf: 1223 muons, 0 differences
+bstomumu byp me2only r1_tf: 1223 muons, 0 differences
+bstomumu byp me2only SA sums per event: 377 events, 0 with differences; n SA 627 vs 627
+bstomumu byp fallback r1_found: 1223 muons, 0 differences
+bstomumu byp fallback r2_found: 1223 muons, 0 differences
+bstomumu byp fallback r1_ntf: 1223 muons, 0 differences
+bstomumu byp fallback r2_ntf: 1223 muons, 0 differences
+bstomumu byp fallback r1_tf: 1223 muons, 0 differences
+bstomumu byp fallback SA sums per event: 377 events, 0 with differences; n SA 627 vs 627
+bstomumu dedup me2only r1_found: 1223 muons, 0 differences
+bstomumu dedup me2only r2_found: 1223 muons, 0 differences
+bstomumu dedup me2only r1_ntf: 1223 muons, 0 differences
+bstomumu dedup me2only r2_ntf: 1223 muons, 0 differences
+bstomumu dedup me2only r1_tf: 1223 muons, 0 differences
+bstomumu dedup me2only SA sums per event: 377 events, 0 with differences; n SA 579 vs 579
+bstomumu dedup fallback r1_found: 1223 muons, 0 differences
+bstomumu dedup fallback r2_found: 1223 muons, 0 differences
+bstomumu dedup fallback r1_ntf: 1223 muons, 0 differences
+bstomumu dedup fallback r2_ntf: 1223 muons, 0 differences
+bstomumu dedup fallback r1_tf: 1223 muons, 0 differences
+bstomumu dedup fallback SA sums per event: 377 events, 0 with differences; n SA 579 vs 579
+TOTAL differences 0
