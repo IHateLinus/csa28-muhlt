@@ -199,6 +199,7 @@ Questions put to him on 12 Dec, still open.
   4. Held-out test of the windows (chosen on part of the events, tested on the rest), results summarized.
   5. Truth rule for the barrel: report both, dR < 0.1 and "true track inside the windows".
   14:38 PT: two agents started. Check agent (blind, lists as A/B/C) writes studies/sa-match/2026-12-13-check-lists/. Work agent (key plots, OMTF MB1 fallback, held-out test, both truth rules) writes studies/sa-match/2026-12-13-v8-choice/.
+- 13 Dec 14:50 PT: blind check of the SA lists done (studies/sa-match/2026-12-13-check-lists, prompt-only run: run-prompt.log, table-prompt.csv). First run counted displaced SA too (my brief omitted kind == 0), kept as run.log. Prompt-only run agrees with v6-bypass and v7-bypass-dedup on every count compared (truth muons with an R1 SA, found R1, per sample, region, list), including dedup losses SingleMuPt100 1, ZMM 2, BsToMuMu barrel 4 + overlap 2 (the handoff line "3 barrel" was wrong; the v7 table says 120->116). CHECKED for R1. R2 numbers are new (checker only) until the v8 worker gives them.
 
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.

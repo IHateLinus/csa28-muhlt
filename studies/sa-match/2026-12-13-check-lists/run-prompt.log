@@ -1,0 +1,161 @@
+PROMPT_ONLY=True
+== singlemupt10: v9 files ['/ceph/users/yagil/muhlt/probe-v9/singlemupt10-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v9/singlemupt10-pre5-pu200-d128-f4to5/probe.root']
+   v10 files ['/ceph/users/yagil/muhlt/probe-v10/singlemupt10-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/singlemupt10-pre5-pu200-d128-f4to5/probe.root']
+   events v9 500 v10 500 unique v9 500 unique v10 500 same set True same order True
+   events used 500 (truth mismatch v9/v10: 0)
+== singlemupt100: v9 files ['/ceph/users/yagil/muhlt/probe-v9/singlemupt100-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v9/singlemupt100-pre5-pu200-d128-f4to5/probe.root']
+   v10 files ['/ceph/users/yagil/muhlt/probe-v10/singlemupt100-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/singlemupt100-pre5-pu200-d128-f4to5/probe.root']
+   events v9 500 v10 500 unique v9 500 unique v10 500 same set True same order True
+   events used 500 (truth mismatch v9/v10: 0)
+== zmm: v9 files ['/ceph/users/yagil/muhlt/probe-v9/zmm-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v9/zmm-pre5-pu200-d128-f4to5/probe.root']
+   v10 files ['/ceph/users/yagil/muhlt/probe-v10/zmm-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/zmm-pre5-pu200-d128-f4to5/probe.root']
+   events v9 435 v10 435 unique v9 435 unique v10 435 same set True same order True
+   events used 435 (truth mismatch v9/v10: 0)
+== ttbar: v9 files ['/ceph/users/yagil/muhlt/probe-v9/ttbar-pre5-pu200-d128-f2/probe.root', '/ceph/users/yagil/muhlt/probe-v9/ttbar-pre5-pu200-d128-f3/probe.root']
+   v10 files ['/ceph/users/yagil/muhlt/probe-v10/ttbar-pre5-pu200-d128-f2/probe.root', '/ceph/users/yagil/muhlt/probe-v10/ttbar-pre5-pu200-d128-f3/probe.root']
+   events v9 200 v10 200 unique v9 200 unique v10 200 same set True same order True
+   events used 200 (truth mismatch v9/v10: 0)
+== bstomumu: v9 files ['/ceph/users/yagil/muhlt/probe-v9/bstomumu-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v9/bstomumu-pre5-pu200-d128-f4to5/probe.root']
+   v10 files ['/ceph/users/yagil/muhlt/probe-v10/bstomumu-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/bstomumu-pre5-pu200-d128-f4to5/probe.root']
+   events v9 586 v10 586 unique v9 586 unique v10 586 same set True same order True
+   events used 586 (truth mismatch v9/v10: 0)
+
+sample,list,region,n_truth,n_with_trk,n_r1sa,found_r1,eff_r1[lo,hi],found_r2,eff_r2[lo,hi],n_dup,unmatched/ev
+singlemupt10,A,barrel,284,282,243,241,0.8546[0.8306,0.8759],259,0.9184[0.8988,0.9348],0,0.2160 (108/500)
+singlemupt10,A,overlap,134,134,99,99,0.7388[0.6955,0.7782],101,0.7537[0.7111,0.7923],0,0.2160 (108/500)
+singlemupt10,A,endcap,444,443,268,267,0.6027[0.5782,0.6267],274,0.6185[0.5942,0.6423],0,0.2160 (108/500)
+singlemupt10,B,barrel,284,282,249,247,0.8759[0.8532,0.8957],261,0.9255[0.9065,0.9412],9,0.2760 (138/500)
+singlemupt10,B,overlap,134,134,130,130,0.9701[0.9473,0.9843],130,0.9701[0.9473,0.9843],11,0.2760 (138/500)
+singlemupt10,B,endcap,444,443,392,391,0.8826[0.8654,0.8980],410,0.9255[0.9109,0.9380],0,0.2760 (138/500)
+singlemupt10,C,barrel,284,282,249,247,0.8759[0.8532,0.8957],261,0.9255[0.9065,0.9412],0,0.1940 (97/500)
+singlemupt10,C,overlap,134,134,130,130,0.9701[0.9473,0.9843],130,0.9701[0.9473,0.9843],1,0.1940 (97/500)
+singlemupt10,C,endcap,444,443,392,391,0.8826[0.8654,0.8980],410,0.9255[0.9109,0.9380],0,0.1940 (97/500)
+singlemupt100,A,barrel,346,346,290,289,0.8353[0.8130,0.8555],332,0.9595[0.9460,0.9701],0,0.3280 (164/500)
+singlemupt100,A,overlap,144,144,95,95,0.6597[0.6159,0.7011],98,0.6806[0.6372,0.7212],0,0.3280 (164/500)
+singlemupt100,A,endcap,340,339,305,304,0.8968[0.8776,0.9134],315,0.9292[0.9125,0.9432],1,0.3280 (164/500)
+singlemupt100,B,barrel,346,346,303,302,0.8728[0.8524,0.8909],336,0.9711[0.9591,0.9800],36,0.3920 (196/500)
+singlemupt100,B,overlap,144,144,143,143,0.9931[0.9773,0.9988],143,0.9931[0.9773,0.9988],6,0.3920 (196/500)
+singlemupt100,B,endcap,340,339,314,313,0.9233[0.9061,0.9378],324,0.9558[0.9416,0.9669],1,0.3920 (196/500)
+singlemupt100,C,barrel,346,346,302,301,0.8699[0.8494,0.8882],335,0.9682[0.9558,0.9775],1,0.2340 (117/500)
+singlemupt100,C,overlap,144,144,143,143,0.9931[0.9773,0.9988],143,0.9931[0.9773,0.9988],0,0.2340 (117/500)
+singlemupt100,C,endcap,340,339,314,313,0.9233[0.9061,0.9378],324,0.9558[0.9416,0.9669],1,0.2340 (117/500)
+zmm,A,barrel,238,238,198,198,0.8319[0.8043,0.8566],226,0.9496[0.9312,0.9637],0,0.2851 (124/435)
+zmm,A,overlap,129,129,96,96,0.7442[0.7002,0.7841],97,0.7519[0.7083,0.7914],0,0.2851 (124/435)
+zmm,A,endcap,278,277,242,241,0.8700[0.8467,0.8905],256,0.9242[0.9049,0.9401],0,0.2851 (124/435)
+zmm,B,barrel,238,238,207,207,0.8697[0.8443,0.8918],228,0.9580[0.9407,0.9709],17,0.3494 (152/435)
+zmm,B,overlap,129,129,128,128,0.9922[0.9747,0.9986],128,0.9922[0.9747,0.9986],7,0.3494 (152/435)
+zmm,B,endcap,278,277,254,253,0.9134[0.8931,0.9303],270,0.9747[0.9615,0.9840],0,0.3494 (152/435)
+zmm,C,barrel,238,238,205,205,0.8613[0.8353,0.8841],226,0.9496[0.9312,0.9637],0,0.2253 (98/435)
+zmm,C,overlap,129,129,128,128,0.9922[0.9747,0.9986],128,0.9922[0.9747,0.9986],0,0.2253 (98/435)
+zmm,C,endcap,278,277,254,253,0.9134[0.8931,0.9303],270,0.9747[0.9615,0.9840],0,0.2253 (98/435)
+ttbar,A,barrel,66,66,43,43,0.6515[0.5836,0.7143],53,0.8030[0.7419,0.8537],0,0.1400 (28/200)
+ttbar,A,overlap,25,25,12,12,0.4800[0.3643,0.5975],12,0.4800[0.3643,0.5975],0,0.1400 (28/200)
+ttbar,A,endcap,34,34,25,25,0.7353[0.6387,0.8158],26,0.7647[0.6698,0.8414],0,0.1400 (28/200)
+ttbar,B,barrel,66,66,44,44,0.6667[0.5991,0.7286],54,0.8182[0.7582,0.8672],2,0.2000 (40/200)
+ttbar,B,overlap,25,25,19,19,0.7600[0.6448,0.8504],19,0.7600[0.6448,0.8504],2,0.2000 (40/200)
+ttbar,B,endcap,34,34,28,28,0.8235[0.7335,0.8909],30,0.8824[0.7995,0.9376],0,0.2000 (40/200)
+ttbar,C,barrel,66,66,44,44,0.6667[0.5991,0.7286],54,0.8182[0.7582,0.8672],0,0.1650 (33/200)
+ttbar,C,overlap,25,25,19,19,0.7600[0.6448,0.8504],19,0.7600[0.6448,0.8504],0,0.1650 (33/200)
+ttbar,C,endcap,34,34,28,28,0.8235[0.7335,0.8909],30,0.8824[0.7995,0.9376],0,0.1650 (33/200)
+bstomumu,A,barrel,404,403,115,114,0.2829[0.2599,0.3070],141,0.3499[0.3254,0.3751],0,0.1980 (116/586)
+bstomumu,A,overlap,203,202,85,80,0.3960[0.3600,0.4332],82,0.4059[0.3697,0.4432],0,0.1980 (116/586)
+bstomumu,A,endcap,479,477,96,94,0.1971[0.1786,0.2169],96,0.2013[0.1826,0.2212],1,0.1980 (116/586)
+bstomumu,B,barrel,404,403,129,120,0.2978[0.2744,0.3222],143,0.3548[0.3303,0.3801],13,0.3157 (185/586)
+bstomumu,B,overlap,203,202,106,96,0.4752[0.4381,0.5127],96,0.4752[0.4381,0.5127],3,0.3157 (185/586)
+bstomumu,B,endcap,479,477,152,150,0.3145[0.2927,0.3370],155,0.3249[0.3030,0.3477],2,0.3157 (185/586)
+bstomumu,C,barrel,404,403,126,116,0.2878[0.2647,0.3120],137,0.3400[0.3157,0.3650],0,0.2713 (159/586)
+bstomumu,C,overlap,203,202,104,94,0.4653[0.4283,0.5028],94,0.4653[0.4283,0.5028],0,0.2713 (159/586)
+bstomumu,C,endcap,479,477,152,150,0.3145[0.2927,0.3370],155,0.3249[0.3030,0.3477],2,0.2713 (159/586)
+
+paired: sample,pair,rule,region,first_not_second,second_not_first
+singlemupt10,AvsB,r1,barrel,0,6
+singlemupt10,AvsB,r1,overlap,0,31
+singlemupt10,AvsB,r1,endcap,0,124
+singlemupt10,AvsB,r2,barrel,0,2
+singlemupt10,AvsB,r2,overlap,0,29
+singlemupt10,AvsB,r2,endcap,0,136
+singlemupt10,BvsC,r1,barrel,0,0
+singlemupt10,BvsC,r1,overlap,0,0
+singlemupt10,BvsC,r1,endcap,0,0
+singlemupt10,BvsC,r2,barrel,0,0
+singlemupt10,BvsC,r2,overlap,0,0
+singlemupt10,BvsC,r2,endcap,0,0
+singlemupt100,AvsB,r1,barrel,0,13
+singlemupt100,AvsB,r1,overlap,0,48
+singlemupt100,AvsB,r1,endcap,0,9
+singlemupt100,AvsB,r2,barrel,0,4
+singlemupt100,AvsB,r2,overlap,0,45
+singlemupt100,AvsB,r2,endcap,0,9
+singlemupt100,BvsC,r1,barrel,1,0
+singlemupt100,BvsC,r1,overlap,0,0
+singlemupt100,BvsC,r1,endcap,0,0
+singlemupt100,BvsC,r2,barrel,1,0
+singlemupt100,BvsC,r2,overlap,0,0
+singlemupt100,BvsC,r2,endcap,0,0
+zmm,AvsB,r1,barrel,0,9
+zmm,AvsB,r1,overlap,0,32
+zmm,AvsB,r1,endcap,0,12
+zmm,AvsB,r2,barrel,0,2
+zmm,AvsB,r2,overlap,0,31
+zmm,AvsB,r2,endcap,0,14
+zmm,BvsC,r1,barrel,2,0
+zmm,BvsC,r1,overlap,0,0
+zmm,BvsC,r1,endcap,0,0
+zmm,BvsC,r2,barrel,2,0
+zmm,BvsC,r2,overlap,0,0
+zmm,BvsC,r2,endcap,0,0
+ttbar,AvsB,r1,barrel,0,1
+ttbar,AvsB,r1,overlap,0,7
+ttbar,AvsB,r1,endcap,0,3
+ttbar,AvsB,r2,barrel,0,1
+ttbar,AvsB,r2,overlap,0,7
+ttbar,AvsB,r2,endcap,0,4
+ttbar,BvsC,r1,barrel,0,0
+ttbar,BvsC,r1,overlap,0,0
+ttbar,BvsC,r1,endcap,0,0
+ttbar,BvsC,r2,barrel,0,0
+ttbar,BvsC,r2,overlap,0,0
+ttbar,BvsC,r2,endcap,0,0
+bstomumu,AvsB,r1,barrel,1,7
+bstomumu,AvsB,r1,overlap,0,16
+bstomumu,AvsB,r1,endcap,1,57
+bstomumu,AvsB,r2,barrel,0,2
+bstomumu,AvsB,r2,overlap,1,15
+bstomumu,AvsB,r2,endcap,1,60
+bstomumu,BvsC,r1,barrel,4,0
+bstomumu,BvsC,r1,overlap,2,0
+bstomumu,BvsC,r1,endcap,0,0
+bstomumu,BvsC,r2,barrel,6,0
+bstomumu,BvsC,r2,overlap,2,0
+bstomumu,BvsC,r2,endcap,0,0
+
+removed (C vs B):
+{'sample': 'singlemupt10', 'list': 'CvsB_removed', 'region': 'all', 'n_removed': 60, 'n_added': 0, 'removed_r1any': 19, 'removed_r1sel': 19, 'removed_dup': 19, 'removed_tfs': 'bmtf:60', 'tp_mismatch': 0}
+{'sample': 'singlemupt100', 'list': 'CvsB_removed', 'region': 'all', 'n_removed': 122, 'n_added': 0, 'removed_r1any': 43, 'removed_r1sel': 43, 'removed_dup': 42, 'removed_tfs': 'bmtf:122', 'tp_mismatch': 0}
+{'sample': 'zmm', 'list': 'CvsB_removed', 'region': 'all', 'n_removed': 82, 'n_added': 0, 'removed_r1any': 28, 'removed_r1sel': 28, 'removed_dup': 26, 'removed_tfs': 'bmtf:82', 'tp_mismatch': 0}
+{'sample': 'ttbar', 'list': 'CvsB_removed', 'region': 'all', 'n_removed': 12, 'n_added': 0, 'removed_r1any': 5, 'removed_r1sel': 4, 'removed_dup': 4, 'removed_tfs': 'bmtf:12', 'tp_mismatch': 0}
+{'sample': 'bstomumu', 'list': 'CvsB_removed', 'region': 'all', 'n_removed': 48, 'n_added': 0, 'removed_r1any': 22, 'removed_r1sel': 22, 'removed_dup': 17, 'removed_tfs': 'bmtf:48', 'tp_mismatch': 0}
+
+per-muon B vs C differences:
+singlemupt100 run 1 lumi 89 evt 8872 R1 found by B not C: truth eta -0.7410 pT 99.992 region barrel B R1 SA tf bmtf dR 0.0155, C R1 SA tf none
+singlemupt100 run 1 lumi 89 evt 8872 R2 found by B not C: truth eta -0.7410 pT 99.992 region barrel B R1 SA tf bmtf dR 0.0155, C R1 SA tf none
+zmm run 1 lumi 116 evt 11553 R1 found by B not C: truth eta -0.7525 pT 46.219 region barrel B R1 SA tf bmtf dR 0.0114, C R1 SA tf none
+zmm run 1 lumi 116 evt 11553 R2 found by B not C: truth eta -0.7525 pT 46.219 region barrel B R1 SA tf bmtf dR 0.0114, C R1 SA tf none
+zmm run 1 lumi 117 evt 11638 R1 found by B not C: truth eta -0.7561 pT 32.599 region barrel B R1 SA tf bmtf dR 0.0140, C R1 SA tf none
+zmm run 1 lumi 117 evt 11638 R2 found by B not C: truth eta -0.7561 pT 32.599 region barrel B R1 SA tf bmtf dR 0.0140, C R1 SA tf none
+bstomumu run 1 lumi 58 evt 179623 R1 found by B not C: truth eta -0.8726 pT 12.338 region overlap B R1 SA tf bmtf dR 0.0146, C R1 SA tf none
+bstomumu run 1 lumi 58 evt 179623 R2 found by B not C: truth eta -0.8726 pT 12.338 region overlap B R1 SA tf bmtf dR 0.0146, C R1 SA tf none
+bstomumu run 1 lumi 58 evt 179623 R2 found by B not C: truth eta -0.7897 pT 4.739 region barrel B R1 SA tf omtf dR 0.0694, C R1 SA tf omtf
+bstomumu run 1 lumi 58 evt 180430 R1 found by B not C: truth eta -0.7560 pT 7.343 region barrel B R1 SA tf bmtf dR 0.0801, C R1 SA tf none
+bstomumu run 1 lumi 58 evt 180430 R2 found by B not C: truth eta -0.7560 pT 7.343 region barrel B R1 SA tf bmtf dR 0.0801, C R1 SA tf none
+bstomumu run 1 lumi 58 evt 180940 R1 found by B not C: truth eta -0.8682 pT 7.869 region overlap B R1 SA tf bmtf dR 0.0164, C R1 SA tf none
+bstomumu run 1 lumi 58 evt 180940 R2 found by B not C: truth eta -0.8682 pT 7.869 region overlap B R1 SA tf bmtf dR 0.0164, C R1 SA tf none
+bstomumu run 1 lumi 54 evt 166529 R2 found by B not C: truth eta -0.8208 pT 4.461 region barrel B R1 SA tf omtf dR 0.0904, C R1 SA tf omtf
+bstomumu run 1 lumi 56 evt 174801 R1 found by B not C: truth eta -0.7269 pT 5.661 region barrel B R1 SA tf bmtf dR 0.0756, C R1 SA tf omtf
+bstomumu run 1 lumi 56 evt 174801 R2 found by B not C: truth eta -0.7269 pT 5.661 region barrel B R1 SA tf bmtf dR 0.0756, C R1 SA tf omtf
+bstomumu run 1 lumi 99 evt 306729 R1 found by B not C: truth eta -0.6880 pT 4.523 region barrel B R1 SA tf bmtf dR 0.0346, C R1 SA tf none
+bstomumu run 1 lumi 99 evt 306729 R2 found by B not C: truth eta -0.6880 pT 4.523 region barrel B R1 SA tf bmtf dR 0.0346, C R1 SA tf none
+bstomumu run 1 lumi 99 evt 309039 R1 found by B not C: truth eta -0.7629 pT 4.103 region barrel B R1 SA tf bmtf dR 0.0882, C R1 SA tf none
+bstomumu run 1 lumi 99 evt 309039 R2 found by B not C: truth eta -0.7629 pT 4.103 region barrel B R1 SA tf bmtf dR 0.0882, C R1 SA tf none
+
+truth muons (list A rows) 3548; with >1 truth-matched track 0; tp_trk disagrees with trk_tp choice 0
