@@ -1,0 +1,133 @@
+== SingleMuPt10: events 500, prompt muons 862, without station position {'barrel': 5, 'endcap': 0, 'overlap': 1}
+== ZMM: events 260, prompt muons 385, without station position {'barrel': 1, 'endcap': 0, 'overlap': 0}
+== TTbar: events 200, prompt muons 125, without station position {'barrel': 6, 'endcap': 0, 'overlap': 0}
+== plot2: endcap muons 444, found 275, lost 169 (lost list from check: 169)
+   lost list of the check equals our not-found list: True
+   lost (dR<0.3): {'n': 169, 'r127': 0, 'r126': 63, 'r120_125': 73, 'r98_119': 18, 'rlt98': 15, 'qle3': 4}  found (dR<0.3): {'n': 275, 'r127': 224, 'r126': 30, 'r120_125': 9, 'r98_119': 5, 'rlt98': 7, 'qle3': 3}  found without a track within 0.3: 0
+   paired with overlap muons (|eta| >= 0.83): 236, field passes 0, asinh(z/R) passes 198; field values of the passing stubs [0.5035]
+== plot4: DT stubs bx0 1570 (all bx 1570), eta1 range -650.1389 to 652.3361; with a prompt muon within dphi 0.3: 1166; |field - mu eta| < 0.3: 5; |asinh(z/R) - mu eta| < 0.3: 1112
+== plot5 SingleMuPt10: prompt tracks 64, matched 64; median rel -0.229 fix +0.066; |.| q95 rel 0.288 fix 0.265; fix closer 52/64
+== plot5 ZMM: prompt tracks 56, matched 54; median rel -0.065 fix +0.014; |.| q95 rel 0.136 fix 0.230; fix closer 41/54
+
+== region totals found/N (compare check2 results-*.txt)
+  SingleMuPt10  barrel   rel=244/279  r120=244/279  r0=244/279  bz=251/279  om0=253/279  r120bz=251/279   dup: rel=17 r120=17 r0=17 bz=27 om0=27 r120bz=27
+  SingleMuPt10  overlap  rel=99/133  r120=100/133  r0=100/133  bz=130/133  om0=132/133  r120bz=131/133   dup: rel=11 r120=14 r0=14 bz=26 om0=35 r120bz=29
+  SingleMuPt10  endcap   rel=275/444  r120=411/444  r0=440/444  bz=275/444  om0=275/444  r120bz=411/444   dup: rel=45 r120=66 r0=74 bz=45 om0=91 r120bz=66
+  SingleMuPt10  unmatched rel     total 78 (0.156/ev) by tf {'barrel': 51, 'overlap': 24, 'endcap': 3} all SA {'barrel': 342, 'overlap': 163, 'endcap': 284}
+  SingleMuPt10  unmatched r120    total 86 (0.172/ev) by tf {'barrel': 51, 'overlap': 23, 'endcap': 12} all SA {'barrel': 342, 'overlap': 103, 'endcap': 518}
+  SingleMuPt10  unmatched r0      total 406 (0.812/ev) by tf {'barrel': 51, 'overlap': 8, 'endcap': 347} all SA {'barrel': 342, 'overlap': 81, 'endcap': 907}
+  SingleMuPt10  unmatched bz      total 86 (0.172/ev) by tf {'barrel': 51, 'overlap': 32, 'endcap': 3} all SA {'barrel': 342, 'overlap': 237, 'endcap': 284}
+  SingleMuPt10  unmatched om0     total 161 (0.322/ev) by tf {'barrel': 51, 'overlap': 107, 'endcap': 3} all SA {'barrel': 342, 'overlap': 383, 'endcap': 284}
+  SingleMuPt10  unmatched r120bz  total 94 (0.188/ev) by tf {'barrel': 51, 'overlap': 31, 'endcap': 12} all SA {'barrel': 342, 'overlap': 177, 'endcap': 518}
+  ZMM           barrel   rel=110/131  r120=110/131  r0=110/131  bz=114/131  om0=115/131  r120bz=114/131   dup: rel=3 r120=3 r0=3 bz=13 om0=13 r120bz=13
+  ZMM           overlap  rel=57/78  r120=57/78  r0=57/78  bz=78/78  om0=78/78  r120bz=78/78   dup: rel=4 r120=4 r0=4 bz=7 om0=10 r120bz=7
+  ZMM           endcap   rel=159/175  r120=170/175  r0=175/175  bz=159/175  om0=159/175  r120bz=170/175   dup: rel=32 r120=34 r0=36 bz=32 om0=57 r120bz=34
+  ZMM           unmatched rel     total 46 (0.177/ev) by tf {'barrel': 38, 'overlap': 8, 'endcap': 0} all SA {'barrel': 167, 'overlap': 68, 'endcap': 192}
+  ZMM           unmatched r120    total 50 (0.192/ev) by tf {'barrel': 38, 'overlap': 8, 'endcap': 4} all SA {'barrel': 167, 'overlap': 63, 'endcap': 216}
+  ZMM           unmatched r0      total 248 (0.954/ev) by tf {'barrel': 38, 'overlap': 2, 'endcap': 208} all SA {'barrel': 167, 'overlap': 53, 'endcap': 435}
+  ZMM           unmatched bz      total 54 (0.208/ev) by tf {'barrel': 38, 'overlap': 16, 'endcap': 0} all SA {'barrel': 167, 'overlap': 120, 'endcap': 192}
+  ZMM           unmatched om0     total 85 (0.327/ev) by tf {'barrel': 38, 'overlap': 47, 'endcap': 0} all SA {'barrel': 167, 'overlap': 193, 'endcap': 192}
+  ZMM           unmatched r120bz  total 58 (0.223/ev) by tf {'barrel': 38, 'overlap': 16, 'endcap': 4} all SA {'barrel': 167, 'overlap': 115, 'endcap': 216}
+  TTbar         barrel   rel=44/60  r120=44/60  r0=44/60  bz=45/60  om0=45/60  r120bz=45/60   dup: rel=2 r120=2 r0=2 bz=4 om0=5 r120bz=4
+  TTbar         overlap  rel=13/25  r120=13/25  r0=15/25  bz=21/25  om0=21/25  r120bz=21/25   dup: rel=2 r120=2 r0=3 bz=4 om0=7 r120bz=4
+  TTbar         endcap   rel=26/34  r120=30/34  r0=34/34  bz=26/34  om0=26/34  r120bz=30/34   dup: rel=3 r120=3 r0=3 bz=3 om0=9 r120bz=3
+  TTbar         unmatched rel     total 18 (0.090/ev) by tf {'barrel': 12, 'overlap': 5, 'endcap': 1} all SA {'barrel': 74, 'overlap': 22, 'endcap': 34}
+  TTbar         unmatched r120    total 22 (0.110/ev) by tf {'barrel': 12, 'overlap': 3, 'endcap': 7} all SA {'barrel': 74, 'overlap': 17, 'endcap': 47}
+  TTbar         unmatched r0      total 184 (0.920/ev) by tf {'barrel': 12, 'overlap': 1, 'endcap': 171} all SA {'barrel': 74, 'overlap': 13, 'endcap': 228}
+  TTbar         unmatched bz      total 22 (0.110/ev) by tf {'barrel': 12, 'overlap': 9, 'endcap': 1} all SA {'barrel': 74, 'overlap': 41, 'endcap': 34}
+  TTbar         unmatched om0     total 54 (0.270/ev) by tf {'barrel': 12, 'overlap': 41, 'endcap': 1} all SA {'barrel': 74, 'overlap': 85, 'endcap': 34}
+  TTbar         unmatched r120bz  total 26 (0.130/ev) by tf {'barrel': 12, 'overlap': 7, 'endcap': 7} all SA {'barrel': 74, 'overlap': 36, 'endcap': 47}
+
+== check2 bins (endcap 1.24-1.6, 1.6-2.0, 2.0-2.2, 2.2-2.4; overlap bins as plot 3)
+      sample   lo  hi variant  found   N
+SingleMuPt10 1.24 1.6     rel    111 130
+SingleMuPt10 1.24 1.6    r120    125 130
+SingleMuPt10 1.24 1.6      r0    129 130
+SingleMuPt10 1.60 2.0     rel    128 164
+SingleMuPt10 1.60 2.0    r120    158 164
+SingleMuPt10 1.60 2.0      r0    164 164
+SingleMuPt10 2.00 2.2     rel     30  70
+SingleMuPt10 2.00 2.2    r120     61  70
+SingleMuPt10 2.00 2.2      r0     67  70
+SingleMuPt10 2.20 2.4     rel      6  80
+SingleMuPt10 2.20 2.4    r120     67  80
+SingleMuPt10 2.20 2.4      r0     80  80
+sample   lo  hi variant  found  N
+   ZMM 1.24 1.6     rel     47 49
+   ZMM 1.24 1.6    r120     48 49
+   ZMM 1.24 1.6      r0     49 49
+   ZMM 1.60 2.0     rel     61 66
+   ZMM 1.60 2.0    r120     65 66
+   ZMM 1.60 2.0      r0     66 66
+   ZMM 2.00 2.2     rel     27 31
+   ZMM 2.00 2.2    r120     29 31
+   ZMM 2.00 2.2      r0     31 31
+   ZMM 2.20 2.4     rel     24 29
+   ZMM 2.20 2.4    r120     28 29
+   ZMM 2.20 2.4      r0     29 29
+
+== plot 1 table
+      sample   lo  hi variant  found  N
+SingleMuPt10 1.24 1.4     rel     44 44
+SingleMuPt10 1.24 1.4    r120     44 44
+SingleMuPt10 1.24 1.4      r0     44 44
+SingleMuPt10 1.40 1.6     rel     67 86
+SingleMuPt10 1.40 1.6    r120     81 86
+SingleMuPt10 1.40 1.6      r0     85 86
+SingleMuPt10 1.60 1.8     rel     77 94
+SingleMuPt10 1.60 1.8    r120     90 94
+SingleMuPt10 1.60 1.8      r0     94 94
+SingleMuPt10 1.80 2.0     rel     51 70
+SingleMuPt10 1.80 2.0    r120     68 70
+SingleMuPt10 1.80 2.0      r0     70 70
+SingleMuPt10 2.00 2.2     rel     30 70
+SingleMuPt10 2.00 2.2    r120     61 70
+SingleMuPt10 2.00 2.2      r0     67 70
+SingleMuPt10 2.20 2.4     rel      6 80
+SingleMuPt10 2.20 2.4    r120     67 80
+SingleMuPt10 2.20 2.4      r0     80 80
+         ZMM 1.24 1.4     rel     14 15
+         ZMM 1.24 1.4    r120     14 15
+         ZMM 1.24 1.4      r0     15 15
+         ZMM 1.40 1.6     rel     33 34
+         ZMM 1.40 1.6    r120     34 34
+         ZMM 1.40 1.6      r0     34 34
+         ZMM 1.60 1.8     rel     26 30
+         ZMM 1.60 1.8    r120     30 30
+         ZMM 1.60 1.8      r0     30 30
+         ZMM 1.80 2.0     rel     35 36
+         ZMM 1.80 2.0    r120     35 36
+         ZMM 1.80 2.0      r0     36 36
+         ZMM 2.00 2.2     rel     27 31
+         ZMM 2.00 2.2    r120     29 31
+         ZMM 2.00 2.2      r0     31 31
+         ZMM 2.20 2.4     rel     24 29
+         ZMM 2.20 2.4    r120     28 29
+         ZMM 2.20 2.4      r0     29 29
+
+== plot 3 table
+      sample   lo   hi variant  found  N
+SingleMuPt10 0.83 0.90     rel     10 28
+SingleMuPt10 0.83 0.90      bz     26 28
+SingleMuPt10 0.83 0.90     om0     28 28
+SingleMuPt10 0.90 1.00     rel     12 25
+SingleMuPt10 0.90 1.00      bz     25 25
+SingleMuPt10 0.90 1.00     om0     25 25
+SingleMuPt10 1.00 1.10     rel     20 20
+SingleMuPt10 1.00 1.10      bz     20 20
+SingleMuPt10 1.00 1.10     om0     20 20
+SingleMuPt10 1.10 1.24     rel     57 60
+SingleMuPt10 1.10 1.24      bz     59 60
+SingleMuPt10 1.10 1.24     om0     59 60
+         ZMM 0.83 0.90     rel      1  7
+         ZMM 0.83 0.90      bz      7  7
+         ZMM 0.83 0.90     om0      7  7
+         ZMM 0.90 1.00     rel      4 18
+         ZMM 0.90 1.00      bz     18 18
+         ZMM 0.90 1.00     om0     18 18
+         ZMM 1.00 1.10     rel     26 27
+         ZMM 1.00 1.10      bz     27 27
+         ZMM 1.00 1.10     om0     27 27
+         ZMM 1.10 1.24     rel     26 26
+         ZMM 1.10 1.24      bz     26 26
+         ZMM 1.10 1.24     om0     26 26
