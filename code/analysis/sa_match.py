@@ -45,7 +45,10 @@ TP_PT_MIN = 2.0
 SA_DETA = 0.3          # diagnostic association, step 2 (choice, to be shown to A. Yagil)
 SA_DPHI_LOOSE = 1.0    # diagnostic association, step 2 (choice, to be shown to A. Yagil)
 SA_TRUTH_DR = float(os.environ.get("SA_TRUTH_DR", "0.1"))  # truth rule, step 4 (A. Yagil 13 Dec 09:38 PT, "do all your suggestions"); env only for a sensitivity check
-WIN_DETA = {0: float(os.environ.get("WIN_DETA_BARREL", "0.2")), 1: 0.1, 2: 0.1, 3: 0.1, 4: 0.1}   # A. Yagil 13 Dec 09:58 PT, "widen deta cut"; env only for a sensitivity check
+# A. Yagil 13 Dec 11:37 PT, "get rid of the eta match for the barrel or make it consistent with the chamber's
+# resolution/length": barrel window = one DT wheel length seen from MB1 (approximate eta extent of wheel 0, 1, 2 at r = 433 cm: 0.58, 0.49, 0.38, from nominal wheel z edges, not read from the geometry),
+# taken as 0.5. WIN_DETA_BARREL=99 gives no barrel eta match (sensitivity, studies/sa-match/2026-12-13-v5/sensitivity-no-barrel-eta).
+WIN_DETA = {0: float(os.environ.get("WIN_DETA_BARREL", "0.5")), 1: 0.1, 2: 0.1, 3: 0.1, 4: 0.1}
 WIN_DPHI = 0.08                                         # A. Yagil 13 Dec 09:52 PT
 SURF_OF_TF = {0: 'mb1', 1: 'me2', 2: 'me2', 3: 'me2', 4: 'me2'}
 TRK_PT_MIN = 2.0  # tracks below are not propagated to the muon surfaces in the ntuple
@@ -237,7 +240,7 @@ def main(fn, outdir, label):
                        f'max {q[3]:.3f}')
     # step 5
     prm = R['tp_r'] < 1.0
-    out.append(f'Step 5, windows (|deta| < 0.2 barrel, 0.1 elsewhere; |dphi| < {WIN_DPHI}), prompt truth muons with a '
+    out.append(f'Step 5, windows (|deta| < {WIN_DETA[0]:g} barrel, 0.1 elsewhere; |dphi| < {WIN_DPHI}), prompt truth muons with a '
                f'truth-matched SA and a truth-matched track, by SA track finder and truth pT: true track inside k/N; '
                f'tracks (pT > {TRK_PT_MIN}) inside: mean, max, N with more than 1; true track nearest k/(true inside)')
     tfn5 = np.array([TF_NAME.get(int(x), 'none') if not np.isnan(x) else 'none' for x in R['t_sa_tf']])
