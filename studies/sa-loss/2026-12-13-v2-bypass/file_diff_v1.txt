@@ -1,0 +1,22 @@
+      size  sum      frac
+lumi                     
+11      94   24  0.255319
+40      96   49  0.510417
+42      82   28  0.341463
+80      92   39  0.423913
+83      80   29  0.362500
+chi2 over 5 lumis: chi2 14.5 dof 4 p 0.00587
+|eta| 1.24-1.6: per lumi lost/N {11: '3/34', 40: '6/22', 42: '5/22', 80: '1/28', 83: '4/24'}  f1 vs f2to5 Fisher p 0.398
+|eta| 1.6-2.0: per lumi lost/N {11: '4/32', 40: '5/28', 42: '8/42', 80: '12/30', 83: '7/32'}  f1 vs f2to5 Fisher p 0.233
+|eta| 2.0-2.2: per lumi lost/N {11: '1/10', 40: '14/20', 42: '6/8', 80: '9/16', 83: '10/16'}  f1 vs f2to5 Fisher p 0.00152
+|eta| 2.2-2.4: per lumi lost/N {11: '16/18', 40: '24/26', 42: '9/10', 80: '17/18', 83: '8/8'}  f1 vs f2to5 Fisher p 0.612
+EMTF non-neighbour hits per event (PU proxy), mean by lumi: {11: 100.6, 40: 98.6, 42: 101.7, 80: 102.0, 83: 103.6}
+nhits lost vs found: median 102 vs 99, MWU p 0.124
+best-track rels median by lumi {11: 127.0, 40: 126.0, 42: 127.0, 80: 126.0, 83: 127.0}
+mean |eta| of endcap truth by lumi {11: 1.779, 40: 1.921, 42: 1.8, 80: 1.823, 83: 1.804}
+lost by endcap side {'size': {-1.0: 222, 1.0: 222}, 'sum': {-1.0: 76, 1.0: 93}}
+lost by charge {'size': {-1: 222, 1: 222}, 'sum': {-1: 85, 1: 84}}
+CMH f1 vs f2to5 stratified in |eta| bins of 0.1: Mantel-Haenszel odds ratio (lost, f1 vs f2to5) 0.30, chi2 9.84, p 0.0017
+events with 2 endcap truth muons: 222  both lost 56  one lost 57  none lost 109
+if independent with p=0.38 expect both 32.2 one 104.7 none 85.2
+per-event CMH (event has a lost endcap muon), f1 vs f2to5: OR 0.19 chi2 9.95 p 0.00161, events f1 47 f2to5 175

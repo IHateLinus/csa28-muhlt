@@ -1,0 +1,30 @@
+Sun Dec 13 12:12:49 PST 2026
+13-Dec-2026 12:12:50 PST  Initiating request to open file file:/tmp/claude-31008/s/599367624097/scratchpad/sa-loss/out/rerun-T-ttbar-f3-v2_numEvent100.root
+13-Dec-2026 12:12:53 PST  Successfully opened file file:/tmp/claude-31008/s/599367624097/scratchpad/sa-loss/out/rerun-T-ttbar-f3-v2_numEvent100.root
+Begin processing the 1st record. Run 1, Event 5101, LumiSection 52 on stream 0 at 13-Dec-2026 12:12:55.481 PST
+13-Dec-2026 12:12:55 PST  Closed file file:/tmp/claude-31008/s/599367624097/scratchpad/sa-loss/out/rerun-T-ttbar-f3-v2_numEvent100.root
+	Command being timed: "cmsRun /tmp/claude-31008/s/599367624097/scratchpad/sa-loss/code/bypass_cfg.py inputFiles=file:/tmp/claude-31008/s/599367624097/scratchpad/sa-loss/out/rerun-T-ttbar-f3-v2_numEvent100.root outputFile=/tmp/claude-31008/s/599367624097/scratchpad/sa-loss/out-bypass/bypass-ttbar-f3-v2.root"
+	User time (seconds): 5.16
+	System time (seconds): 0.74
+	Percent of CPU this job got: 87%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1061600
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 139075
+	Voluntary context switches: 13065
+	Involuntary context switches: 22
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1904
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+RUN END rc=0
+Sun Dec 13 12:12:55 PST 2026

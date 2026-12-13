@@ -104,6 +104,8 @@ Questions put to him on 12 Dec, still open.
 
 - 13 Dec 12:10 PT: both recomputations agree (sa-loss/2026-12-13-v1/check, kmtf-aphi-wrap/2026-12-13-v1/check). Lost-track breakdown differs by 1-2 muons from the "near" definition; deck uses the check numbers. New: fix does not help KMTF displaced tracks. Deck v2 marked checked.
 
+- 13 Dec 12:15 PT: GMT bypass study done by agent (studies/sa-loss/2026-12-13-v2-bypass, not checked); slide 6 of the issues deck. His rule 12:15 "whenever idle, report and state what is the status and what are the things you could be doing yourself or with agents". 12:12 PT: probe-v8 jobs singlemupt100 f4to5 and bstomumu f2 started.
+
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
 - dR probe and missing L1, latest 2026-12-12-v5 (studies/dr-probe/2026-12-12-v5, ntuples /ceph/users/yagil/muhlt/probe-v6/, adds muon sim hits and L1 track truth per truth muon). Earlier 2026-12-12-v4 (ntuples probe-v5). Page https://claude.ai/artifact/MCEt1zyAmArM5Z7MiHM5ma ; files studies/dr-probe/2026-12-12-v1/ ; ntuples /ceph/users/yagil/muhlt/probe-v3/

@@ -1,0 +1,32 @@
+Sun Dec 13 12:08:58 PST 2026
+13-Dec-2026 12:08:59 PST  Initiating request to open file file:/tmp/claude-31008/s/599367624097/scratchpad/sa-loss/out/rerun-Z-zmm-f1to3_numEvent300.root
+13-Dec-2026 12:09:02 PST  Successfully opened file file:/tmp/claude-31008/s/599367624097/scratchpad/sa-loss/out/rerun-Z-zmm-f1to3_numEvent300.root
+Begin processing the 1st record. Run 1, Event 11301, LumiSection 114 on stream 0 at 13-Dec-2026 12:09:04.218 PST
+Begin processing the 101st record. Run 1, Event 11520, LumiSection 116 on stream 0 at 13-Dec-2026 12:09:04.318 PST
+Begin processing the 201st record. Run 1, Event 11633, LumiSection 117 on stream 0 at 13-Dec-2026 12:09:04.409 PST
+13-Dec-2026 12:09:04 PST  Closed file file:/tmp/claude-31008/s/599367624097/scratchpad/sa-loss/out/rerun-Z-zmm-f1to3_numEvent300.root
+	Command being timed: "cmsRun /tmp/claude-31008/s/599367624097/scratchpad/sa-loss/code/bypass_cfg.py inputFiles=file:/tmp/claude-31008/s/599367624097/scratchpad/sa-loss/out/rerun-Z-zmm-f1to3_numEvent300.root outputFile=/tmp/claude-31008/s/599367624097/scratchpad/sa-loss/out-bypass/bypass-zmm-300-v2.root"
+	User time (seconds): 5.39
+	System time (seconds): 0.50
+	Percent of CPU this job got: 91%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1073004
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 39347
+	Voluntary context switches: 6331
+	Involuntary context switches: 38
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+RUN END rc=0
+Sun Dec 13 12:09:04 PST 2026

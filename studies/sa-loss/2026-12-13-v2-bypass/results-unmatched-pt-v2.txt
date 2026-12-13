@@ -1,0 +1,27 @@
+--- SingleMuPt10 (500 events): unmatched SA counts above SA pT threshold, EMTF/OMTF/BMTF
+  coll pT>0 (EMTF/OMTF/BMTF) pT>10 (EMTF/OMTF/BMTF) pT>20 (EMTF/OMTF/BMTF)
+   rel               3/24/51                 3/0/10                  0/0/0
+    r0              347/8/51                27/0/10                 18/0/0
+  r120              12/23/51                11/0/10                  6/0/0
+    bz               3/32/51                 3/0/10                  0/0/0
+   om0              3/107/51                3/17/10                 0/12/0
+r120bz              12/31/51                11/0/10                  6/0/0
+  r0bz             347/16/51                27/0/10                 18/0/0
+--- ZMM (260 events): unmatched SA counts above SA pT threshold, EMTF/OMTF/BMTF
+  coll pT>0 (EMTF/OMTF/BMTF) pT>10 (EMTF/OMTF/BMTF) pT>20 (EMTF/OMTF/BMTF)
+   rel                0/8/38                 0/1/33                 0/1/20
+    r0              208/2/38                19/1/33                15/1/20
+  r120                4/8/38                 4/1/33                 4/1/20
+    bz               0/16/38                 0/1/33                 0/1/20
+   om0               0/47/38                 0/7/33                 0/5/20
+r120bz               4/16/38                 4/1/33                 4/1/20
+  r0bz             208/10/38                19/1/33                15/1/20
+--- TTbar (200 events): unmatched SA counts above SA pT threshold, EMTF/OMTF/BMTF
+  coll pT>0 (EMTF/OMTF/BMTF) pT>10 (EMTF/OMTF/BMTF) pT>20 (EMTF/OMTF/BMTF)
+   rel                1/5/12                  1/0/5                  1/0/2
+    r0              171/1/12                 16/0/5                 13/0/2
+  r120                7/3/12                  5/0/5                  5/0/2
+    bz                1/9/12                  1/0/5                  1/0/2
+   om0               1/41/12                  1/8/5                  1/6/2
+r120bz                7/7/12                  5/0/5                  5/0/2
+  r0bz              171/5/12                 16/0/5                 13/0/2
