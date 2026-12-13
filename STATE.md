@@ -192,6 +192,13 @@ Questions put to him on 12 Dec, still open.
 
 - 13 Dec 13:53 PT: clamp test CHECKED by independent recomputation (clamp-test/check/): rows above 0.9, 307 vs 287 truth muons, 20 lost (truth |eta| 0.852-1.063, 19 of 20 wrong-sign in the release), 173 stubs differ only in eta2, forward SA identical. Study per-bin table counted SA muons (331), check counts truth muons (307); per-truth table added (per_truth_table.txt) and equals the check. Verbose KMTF (not checked): all 8 lost muons in 4 events rejected at KMTFCore.cc 1108-1111 ("kSlope has saturated"). Clamp alone trades wrong-sign SA for lost SA. To review with him before it goes into decks/report.
 - 13 Dec, read 14:32 PT, his words "lets resolve and finalize in-out" then "then we swich to out-in. dont mix" (answer to my 14:32 question, outside-in or inside-out). I first read this as inside-out first (wrong). Corrected by his next words, 14:33 PT, "ok. so out-in first". [D] Finalize Path B outside-in first, then switch to inside-out. The two are kept apart (separate studies, notes and slides).
+- 13 Dec, read 14:36 PT, his words "do 1 and list criteria for this. check also dup removel. for both of the above, show the key plot that defines the choivce. 3. agree. 4. yes for the proposed test. summarize results. 5. agree. both" (answer to my 14:33 outside-in issue list). [D]
+  1. Independent check of the SA-list window results (release l1sa, bypass l1sb in probe-v9, bypass + dedup l1sb in probe-v10), with criteria for the choice listed to him, and a key plot that defines the choice.
+  2. Same for duplicate removal: independent check and a key plot.
+  3. OMTF window surface: ME2, with MB1 when the track has no ME2 position (my proposal, agreed), measured.
+  4. Held-out test of the windows (chosen on part of the events, tested on the rest), results summarized.
+  5. Truth rule for the barrel: report both, dR < 0.1 and "true track inside the windows".
+  14:38 PT: two agents started. Check agent (blind, lists as A/B/C) writes studies/sa-match/2026-12-13-check-lists/. Work agent (key plots, OMTF MB1 fallback, held-out test, both truth rules) writes studies/sa-match/2026-12-13-v8-choice/.
 
 ## Where files are
 - L1 SA matching: studies/sa-match/2026-12-13-v3 (latest; v1, v2 earlier) (per_muon.csv per sample), page https://claude.ai/artifact/3QvHyMxZdwa8BUmRHxB3KE , ntuples /ceph/users/yagil/muhlt/probe-v7/, code commit f886e65. Page files copied to ~/csa28/muhlt/pages/ for publishing.
