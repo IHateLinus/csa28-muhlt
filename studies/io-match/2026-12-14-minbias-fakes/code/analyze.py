@@ -9,6 +9,7 @@ import matplotlib.pyplot as plt
 STEPS = ['B', 'IOa', 'IOb', 'IOab']
 PTB = [('2-5', 2, 5), ('5-10', 5, 10), ('10-20', 10, 20), ('>20', 20, np.inf)]
 REG = [('barrel', 0, 0.83), ('overlap', 0.83, 1.24), ('endcap', 1.24, 2.4), ('|eta|>2.4', 2.4, np.inf)]
+NAME = {'B': 'outside-in', 'IOa': 'inside-out\nL1 tracker muon seed', 'IOb': 'outside-in\n+ 2 segment stations', 'IOab': 'either inside-out'}
 COL = {'B': '#1f77b4', 'IOa': '#d62728', 'IOb': '#2ca02c', 'IOab': '#9467bd'}
 RNG = np.random.default_rng(1)
 
@@ -119,7 +120,7 @@ def plots(Tm, Em, tab, out):
     fig, ax = plt.subplots(figsize=(8, 5))
     for i, st in enumerate(STEPS):
         n = per_event_counts(Tm, Em, np.ones(len(Tm), bool), st)
-        hist_uo(ax, n, np.arange(0, 6), f'{st} mean {n.mean():.3f}', COL[st], '--' if st == 'IOab' else '-')
+        hist_uo(ax, n, np.arange(0, 6), f'{NAME[st]} mean'.replace(chr(10),' ')+f' {n.mean():.3f}', COL[st], '--' if st == 'IOab' else '-')
     ax.set_xlabel('objects per event (bins 0..5; first bin underflow < 0, last bin overflow >= 5)'); ax.set_ylabel('events')
     ax.set_yscale('log'); ax.set_title(sel, fontsize=9); ax.legend(fontsize=8)
     fig.tight_layout(); fig.savefig(f'{out}/objects_per_event_minbias.png', dpi=120); plt.close(fig)
@@ -127,8 +128,8 @@ def plots(Tm, Em, tab, out):
     fig, axs = plt.subplots(1, 2, figsize=(13, 5))
     for st in STEPS:
         t = Tm[Tm[st] == 1]
-        hist_uo(axs[0], t.pt, np.arange(2, 32, 2), st, COL[st], '--' if st == 'IOab' else '-')
-        hist_uo(axs[1], t.eta.abs(), np.arange(0, 2.6, 0.1), st, COL[st], '--' if st == 'IOab' else '-')
+        hist_uo(axs[0], t.pt, np.arange(2, 32, 2), NAME[st].replace(chr(10),' '), COL[st], '--' if st == 'IOab' else '-')
+        hist_uo(axs[1], t.eta.abs(), np.arange(0, 2.6, 0.1), NAME[st].replace(chr(10),' '), COL[st], '--' if st == 'IOab' else '-')
     for x in (0.83, 1.24, 2.4):
         axs[1].axvline(x, color='#ff7f0e', ls=':', lw=1)
     axs[0].set_xlabel('track pT [GeV] (underflow < 2, overflow >= 30)'); axs[1].set_xlabel('track |eta| (overflow >= 2.5; dotted 0.83, 1.24, 2.4)')
@@ -145,7 +146,7 @@ def plots(Tm, Em, tab, out):
         x = np.arange(4) + (i - 2.5) * 0.1
         ax.errorbar(x, r['mean'], yerr=[r['mean'] - r.lo68, r.hi68 - r['mean']], fmt='o', color=col,
                     label=f'{smp} {tr} tracks ({int(r.events.iloc[0])} ev)')
-    ax.set_xticks(range(4)); ax.set_xticklabels(STEPS); ax.set_ylabel('objects per event (68% bootstrap)')
+    ax.set_xticks(range(4)); ax.set_xticklabels([NAME[x] for x in STEPS], fontsize=8); ax.set_ylabel('objects per event (68% bootstrap)')
     ax.set_title('PU200 D128 pre5, tracks pT > 2 GeV. other = not linked to a signal-interaction muon', fontsize=9)
     ax.legend(fontsize=8); fig.tight_layout(); fig.savefig(f'{out}/minbias_vs_signal.png', dpi=120); plt.close(fig)
 
