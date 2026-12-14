@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 11:48 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 11:58 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -237,3 +237,5 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 09:08 PT: cut-options agent done (NOT CHECKED, studies/io-match/2026-12-14-cut-options, README, results/). At equal muon efficiency (>= 2 stations, odd events) option 1 (per-station 95% cut: DT 15-21, CSC 8-14 cm) passes fewest other tracks in SingleMuPt10/100 and ZMM; option 2 (k/p, a -> 0) worst; combined between; BsToMuMu option 1 = combined. Option 1 also beats the 3 cm cut at the 3 cm efficiency. Counts include no-y-cut fakes. Spot-checked equal_eff_odd.csv. Live page updated. Open for him: y treatment (a/b/c), operating point f, independent recomputations of both agent studies.
 - 14 Dec, read about 11:2x PT, his words "add loose dy cut. require to be in chanber in y and report failures and by how much" (answer to a/b/c y question of 09:07). Done 11:29 PT, NOT CHECKED, studies/io-match/2026-12-14-y-conditions. dy 99% per station: other tracks >=2 st -60%, muons same except BsToMuMu 303->292. In-chamber y: 84/10038 muon stations fail, 0-5 cm (capped by 5 cm preselection), muons -1 ZMM -2 Bs, other tracks -6..8%. Session choices to confirm: 99%, edgey<0 no margin. Live page updated.
 - 14 Dec, read about 11:4x PT, his words "try 1 with 99.5 and 2 w chamber only and compare / dx as a function of pT. 99.5 eff based / GE1/2 need plot(s)". Done 11:48 PT, NOT CHECKED, studies/io-match/2026-12-14-y-conditions-v2. 99.5%: dy beats in-chamber-only (same muons within 2, ~700 fewer other tracks per sample); dx binned in pT worse than flat. GE1/1, GE2/1: no segments built (enableGE12 default False, not set in HLT_75e33). Open: enable GE12 in our rerun? (deviates from release, his choice). Live page updated.
+- 14 Dec, read about 11:48 PT, his words "good catch. remove GE1/2": [D] GE1/1, GE2/1 dropped from the io study (GEM only via GE0; station counts DT/CSC). Matcher config unchanged (that needs a rerun, on his word).
+- 14 Dec, read about 11:5x PT, his words "we define the dx operating point for muons w pT>10 (or maybe 15)GeV. here we need max eff. the lower pT we will do with tighter (additional) cut(s) against fakes". Done 11:58 PT, NOT CHECKED, studies/io-match/2026-12-14-dx-highpt. pT>15 99.5%: dx 4-11 cm, muons above 15 at no-cut ceiling; pT>10 99.5% loses 12/216 SingleMuPt10 above 10. Other tracks above 10 GeV rare (fakes are low pT). Open: 10 or 15, q (99.5% or max), how low-pT tracks are cut (his 'tighter (additional)' reading).

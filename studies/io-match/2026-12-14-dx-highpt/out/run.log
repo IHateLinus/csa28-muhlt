@@ -1,0 +1,59 @@
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-dx-highpt
+SingleMuPt10: 500 events, 859 muons with track pT>2, 54840 DT/CSC segment rows
+SingleMuPt100: 500 events, 829 muons with track pT>2, 53852 DT/CSC segment rows
+ZMM: 435 events, 644 muons with track pT>2, 47852 DT/CSC segment rows
+BsToMuMu: 500 events, 924 muons with track pT>2, 55576 DT/CSC segment rows
+Muon tracks (best own segment rows) with track pT in [9,11] by sample, even events (SingleMuPt10 sits at the 10 GeV edge):
+  BsToMuMu 90, SingleMuPt10 1472, SingleMuPt100 0, ZMM 17
+
+pT>10 q=0.995: dx cuts DT1 7.30, DT2 11.57, DT3 12.94, DT4 18.34, CSC1 10.67, CSC2 10.81, CSC3 12.24, CSC4 13.61 cm
+               dy cuts DT1 78.6, DT2 21.4, DT3 51.1, CSC1 25.8, CSC2 14.8, CSC3 15.5, CSC4 16.2 cm (DT4 none)
+               even-event muons per station DT1 446, DT2 416, DT3 337, DT4 316, CSC1 526, CSC2 517, CSC3 460, CSC4 432
+
+pT>10 q=1: dx cuts DT1 7.73, DT2 23.45, DT3 15.24, DT4 39.20, CSC1 16.18, CSC2 16.07, CSC3 14.89, CSC4 16.65 cm
+           dy cuts DT1 78.1, DT2 23.7, DT3 50.8, CSC1 25.8, CSC2 14.8, CSC3 15.5, CSC4 16.2 cm (DT4 none)
+           even-event muons per station DT1 446, DT2 416, DT3 337, DT4 316, CSC1 526, CSC2 517, CSC3 460, CSC4 432
+
+pT>15 q=0.995: dx cuts DT1 4.17, DT2 5.74, DT3 8.70, DT4 10.55, CSC1 4.27, CSC2 5.66, CSC3 4.10, CSC4 4.96 cm
+               dy cuts DT1 68.1, DT2 22.1, DT3 63.2, CSC1 19.9, CSC2 12.1, CSC3 6.9, CSC4 9.4 cm (DT4 none)
+               even-event muons per station DT1 336, DT2 316, DT3 260, DT4 252, CSC1 382, CSC2 376, CSC3 332, CSC4 308
+
+pT>15 q=1: dx cuts DT1 5.20, DT2 6.72, DT3 10.47, DT4 13.67, CSC1 5.73, CSC2 7.41, CSC3 10.71, CSC4 10.57 cm
+           dy cuts DT1 67.9, DT2 21.9, DT3 62.9, CSC1 19.7, CSC2 12.0, CSC3 9.2, CSC4 12.1 cm (DT4 none)
+           even-event muons per station DT1 336, DT2 316, DT3 260, DT4 252, CSC1 382, CSC2 376, CSC3 332, CSC4 308
+
+Odd events, >= 2 DT/CSC stations
+            variant        sample  muons  mu_pass  muons_pt_gt  mu_pass_pt_gt  other_tracks  oth_pass
+   pT>10 q=0.995 dx      BsToMuMu    455      274           43             42         65473       840
+   pT>10 q=0.995 dx  SingleMuPt10    437      415          218            204         63287       807
+   pT>10 q=0.995 dx SingleMuPt100    416      414          416            414         64214       810
+   pT>10 q=0.995 dx           ZMM    317      311          308            304         55932       725
+pT>10 q=0.995 dx+dy      BsToMuMu    455      256           43             42         65473       231
+pT>10 q=0.995 dx+dy  SingleMuPt10    437      413          218            203         63287       216
+pT>10 q=0.995 dx+dy SingleMuPt100    416      413          416            413         64214       226
+pT>10 q=0.995 dx+dy           ZMM    317      311          308            304         55932       196
+       pT>10 q=1 dx      BsToMuMu    455      306           43             43         65473      1214
+       pT>10 q=1 dx  SingleMuPt10    437      423          218            210         63287      1176
+       pT>10 q=1 dx SingleMuPt100    416      414          416            414         64214      1164
+       pT>10 q=1 dx           ZMM    317      311          308            304         55932      1033
+    pT>10 q=1 dx+dy      BsToMuMu    455      284           43             43         65473       329
+    pT>10 q=1 dx+dy  SingleMuPt10    437      421          218            209         63287       307
+    pT>10 q=1 dx+dy SingleMuPt100    416      413          416            413         64214       319
+    pT>10 q=1 dx+dy           ZMM    317      311          308            304         55932       278
+   pT>15 q=0.995 dx      BsToMuMu    455      211           14             14         65473       288
+   pT>15 q=0.995 dx  SingleMuPt10    437      355            0              0         63287       290
+   pT>15 q=0.995 dx SingleMuPt100    416      414          416            414         64214       298
+   pT>15 q=0.995 dx           ZMM    317      309          299            295         55932       252
+pT>15 q=0.995 dx+dy      BsToMuMu    455      186           14             14         65473        78
+pT>15 q=0.995 dx+dy  SingleMuPt10    437      353            0              0         63287        73
+pT>15 q=0.995 dx+dy SingleMuPt100    416      413          416            413         64214        77
+pT>15 q=0.995 dx+dy           ZMM    317      309          299            295         55932        61
+       pT>15 q=1 dx      BsToMuMu    455      244           14             14         65473       537
+       pT>15 q=1 dx  SingleMuPt10    437      383            0              0         63287       520
+       pT>15 q=1 dx SingleMuPt100    416      414          416            414         64214       534
+       pT>15 q=1 dx           ZMM    317      311          299            295         55932       452
+    pT>15 q=1 dx+dy      BsToMuMu    455      212           14             14         65473       139
+    pT>15 q=1 dx+dy  SingleMuPt10    437      381            0              0         63287       110
+    pT>15 q=1 dx+dy SingleMuPt100    416      413          416            413         64214       133
+    pT>15 q=1 dx+dy           ZMM    317      311          299            295         55932       104
+RUN END rc=0

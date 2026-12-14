@@ -1,0 +1,41 @@
+ptmin,variant,sample,muons,mu_pass,other_tracks,oth_pass
+10,no dx cut (50 cm window),BsToMuMu,43,43,16,6
+10,no dx cut (50 cm window),SingleMuPt10,218,216,25,7
+10,no dx cut (50 cm window),SingleMuPt100,416,414,14,6
+10,no dx cut (50 cm window),ZMM,308,305,24,13
+10,pT>10 q=0.995 dx,BsToMuMu,43,42,16,4
+10,pT>10 q=0.995 dx,SingleMuPt10,218,204,25,1
+10,pT>10 q=0.995 dx,SingleMuPt100,416,414,14,2
+10,pT>10 q=0.995 dx,ZMM,308,304,24,6
+10,pT>10 q=0.995 dx+dy,BsToMuMu,43,42,16,1
+10,pT>10 q=0.995 dx+dy,SingleMuPt10,218,203,25,0
+10,pT>10 q=0.995 dx+dy,SingleMuPt100,416,413,14,1
+10,pT>10 q=0.995 dx+dy,ZMM,308,304,24,5
+10,pT>10 q=1 dx,BsToMuMu,43,43,16,4
+10,pT>10 q=1 dx,SingleMuPt10,218,210,25,2
+10,pT>10 q=1 dx,SingleMuPt100,416,414,14,2
+10,pT>10 q=1 dx,ZMM,308,304,24,7
+10,pT>10 q=1 dx+dy,BsToMuMu,43,43,16,1
+10,pT>10 q=1 dx+dy,SingleMuPt10,218,209,25,0
+10,pT>10 q=1 dx+dy,SingleMuPt100,416,413,14,1
+10,pT>10 q=1 dx+dy,ZMM,308,304,24,5
+15,no dx cut (50 cm window),BsToMuMu,14,14,4,1
+15,no dx cut (50 cm window),SingleMuPt10,0,0,9,4
+15,no dx cut (50 cm window),SingleMuPt100,416,414,5,4
+15,no dx cut (50 cm window),ZMM,299,296,12,8
+15,pT>15 q=0.995 dx,BsToMuMu,14,14,4,0
+15,pT>15 q=0.995 dx,SingleMuPt10,0,0,9,0
+15,pT>15 q=0.995 dx,SingleMuPt100,416,414,5,0
+15,pT>15 q=0.995 dx,ZMM,299,295,12,1
+15,pT>15 q=0.995 dx+dy,BsToMuMu,14,14,4,0
+15,pT>15 q=0.995 dx+dy,SingleMuPt10,0,0,9,0
+15,pT>15 q=0.995 dx+dy,SingleMuPt100,416,413,5,0
+15,pT>15 q=0.995 dx+dy,ZMM,299,295,12,1
+15,pT>15 q=1 dx,BsToMuMu,14,14,4,0
+15,pT>15 q=1 dx,SingleMuPt10,0,0,9,1
+15,pT>15 q=1 dx,SingleMuPt100,416,414,5,1
+15,pT>15 q=1 dx,ZMM,299,295,12,1
+15,pT>15 q=1 dx+dy,BsToMuMu,14,14,4,0
+15,pT>15 q=1 dx+dy,SingleMuPt10,0,0,9,0
+15,pT>15 q=1 dx+dy,SingleMuPt100,416,413,5,0
+15,pT>15 q=1 dx+dy,ZMM,299,295,12,1
