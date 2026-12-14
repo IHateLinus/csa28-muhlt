@@ -1,0 +1,10 @@
+Tracks with >= 1 DT/CSC station in the 50 cm window, by pT bin: muon tracks / other tracks (all 4 samples, all events)
+  [2,5) GeV: muons 379, other 59167
+     muon: nst distribution 1:49 2:61 3:99 4:170 | nst with |pullx|<3 0:1 1:49 2:62 3:98 4:169
+     other: nst distribution 1:39987 2:11163 3:4227 4:3790 | nst with |pullx|<3 0:10114 1:34677 2:8343 3:3384 4:2649
+  [5,10) GeV: muons 733, other 1994
+     muon: nst distribution 1:13 2:61 3:210 4:448 5:1 | nst with |pullx|<3 1:13 2:63 3:212 4:444 5:1
+     other: nst distribution 1:1323 2:362 3:152 4:157 | nst with |pullx|<3 0:928 1:800 2:124 3:85 4:57
+  [10,15) GeV: muons 512, other 119
+     muon: nst distribution 1:3 2:36 3:170 4:303 | nst with |pullx|<3 0:1 1:4 2:37 3:169 4:301
+     other: nst distribution 1:74 2:25 3:9 4:11 | nst with |pullx|<3 0:80 1:25 2:3 3:6 4:5
