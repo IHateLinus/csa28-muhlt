@@ -37,8 +37,10 @@ def hist_uo(ax, v, nb, lo, hi, label, density=False, **kw):
     vv = np.where(v < lo, lo - w / 2, np.where(v > hi, hi + w / 2, v))
     ax.hist(vv, bins=nb + 2, range=(lo - w, hi + w), histtype='step', density=density and len(v) > 0,
             label=f'{label} N={len(v)}, under {nu}, over {no}', **kw)
-    for x0 in (lo - w, hi):
-        ax.axvspan(x0, x0 + w, color='0.85', zorder=0)
+    # mark the two outer bins by thin dotted lines at lo and hi, no shading: each series keeps its own colour
+    # in its under and overflow bins (A. Yagil 14 Dec 2026, "keep original colors")
+    for x0 in (lo, hi):
+        ax.axvline(x0, color='0.5', linestyle=':', linewidth=0.8)
     return nu, no
 
 
@@ -88,7 +90,7 @@ def main():
                 v = sg[m, col]
                 v = v[v > -998]
                 hist_uo(ax, v, 64, rng[0], rng[1], lab, density=True, linestyle=sty)
-            ax.set_title(f'{DET[d]} segments (grey: under and overflow bins)'); ax.set_xlabel(name); ax.set_ylabel('fraction per bin')
+            ax.set_title(f'{DET[d]} segments (outside the dotted lines: under and overflow bins)', fontsize=10); ax.set_xlabel(name); ax.set_ylabel('fraction per bin')
             ax.legend(fontsize=8)
         fig.suptitle(sel, fontsize=9); fig.tight_layout()
         fn = {'dx [cm]': 'seg_dx', 'pull x': 'seg_pullx', 'dy [cm]': 'seg_dy'}[name]
@@ -117,7 +119,7 @@ def main():
             m = (ch[:, 3] == d) & (ch[:, 2] == c)
             v = ch[m, 5]
             hist_uo(ax, v, 8, -0.5, 7.5, f'{lab} chambers', density=True, linestyle=sty)
-        ax.set_title(f'{DET[d]}: matched segments per crossed chamber (grey: overflow, 8 or more)', fontsize=10); ax.set_xlabel('segments')
+        ax.set_title(f'{DET[d]}: matched segments per crossed chamber (right of the dotted line: overflow, 8 or more)', fontsize=10); ax.set_xlabel('segments')
         ax.legend(fontsize=8)
     fig.suptitle(sel, fontsize=9); fig.tight_layout(); fig.savefig(f'{out}/ch_nseg.png', dpi=110); plt.close(fig)
 
