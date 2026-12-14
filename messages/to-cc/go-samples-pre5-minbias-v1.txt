@@ -1,0 +1,1 @@
+Go: A. Yagil, 13 Dec 17:17 PT, "yes to copy.", for samples-pre5-minbias-v1 (copy 5 files of RelValMinBias_14TeV CMSSW_20_1_0_pre5 PU200 D128 GEN-SIM-DIGI-RAW, about 75 GB; answer to "Do you want me to copy 5 MinBias files (about 75 GB) to the ceph sample area and then run 5 probe ntuple jobs on them?", the ntuple jobs not yet answered)
