@@ -1,0 +1,38 @@
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-duplicates-pureuse
+SingleMuPt10: 500 events, 859 muons with track pT>2, 54840 DT/CSC segment rows
+SingleMuPt10: 500 events, 859 muons with track pT>2, 54840 DT/CSC segment rows
+SingleMuPt10: 500 events, 862 prompt muons, cross-check with seeded_io.one OK
+SingleMuPt100: 500 events, 829 muons with track pT>2, 53852 DT/CSC segment rows
+SingleMuPt100: 500 events, 829 muons with track pT>2, 53852 DT/CSC segment rows
+SingleMuPt100: 500 events, 830 prompt muons, cross-check with seeded_io.one OK
+ZMM: 435 events, 644 muons with track pT>2, 47852 DT/CSC segment rows
+ZMM: 435 events, 644 muons with track pT>2, 47852 DT/CSC segment rows
+ZMM: 435 events, 645 prompt muons, cross-check with seeded_io.one OK
+BsToMuMu: 500 events, 924 muons with track pT>2, 55576 DT/CSC segment rows
+BsToMuMu: 500 events, 924 muons with track pT>2, 55576 DT/CSC segment rows
+BsToMuMu: 500 events, 927 prompt muons, cross-check with seeded_io.one OK
+RUN END ok
+	Command being timed: "python3 code/dup_near_muons.py out/dup_near_muons SingleMuPt10=/ceph/users/yagil/muhlt/probe-v11b-pilot/singlemupt10_numEvent500.root SingleMuPt100=/ceph/users/yagil/muhlt/probe-v11b-pilot/singlemupt100_numEvent500.root ZMM=/ceph/users/yagil/muhlt/probe-v11b-pilot/zmm_numEvent500.root BsToMuMu=/ceph/users/yagil/muhlt/probe-v11b-pilot/bstomumu_numEvent500.root"
+	User time (seconds): 18.94
+	System time (seconds): 1.91
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 314164
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 190389
+	Voluntary context switches: 19047
+	Involuntary context switches: 142
+	Swaps: 0
+	File system inputs: 16
+	File system outputs: 1024
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+RUN END rc=0

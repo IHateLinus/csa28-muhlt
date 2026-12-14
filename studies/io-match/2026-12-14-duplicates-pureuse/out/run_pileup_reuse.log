@@ -1,0 +1,95 @@
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-duplicates-pureuse
+MinBias 001505d3-c952-49ad-821a-d7f30aced04c.root: 100 events
+MinBias 0076f946-f89a-49c7-97e8-5e750152f450.root: 100 events
+MinBias 00b88287-5624-4bfb-aa96-132a5b783fb8.root: 100 events
+MinBias 00cea687-4097-4b75-807f-d15f58deee6f.root: 100 events
+MinBias 00d6030b-6372-4749-a8b1-cecb2211c2e9.root: 100 events
+SingleMuPt10 singlemupt10_numEvent500.root: 500 events
+SingleMuPt100 singlemupt100_numEvent500.root: 500 events
+ZMM zmm_numEvent500.root: 435 events
+BsToMuMu bstomumu_numEvent500.root: 500 events
+tracks pT>2: 632929, events: 2435
+events 2435; events whose (run, lumi, evt) appears twice: 0
+
+[nominal] track pairs within (eta, phi, pT) tolerance, by kind: all / same charge / same charge and |ddz| < 0.01 cm
+                                        pairs  same_q  identical
+samples         kind                                            
+MinBias-MinBias same_file                 451     451        444
+                same_sample_other_file   4383    4381       4285
+MinBias-signal  other_sample            39401   39390      38532
+signal-signal   other_sample            56544   56533      55242
+                same_file               22309   22306      21779
+
+[control_phi_shift] track pairs within (eta, phi, pT) tolerance, by kind: all / same charge / same charge and |ddz| < 0.01 cm
+                                        pairs  same_q  identical
+samples         kind                                            
+MinBias-MinBias same_file                   2       0          0
+                same_sample_other_file      7       0          0
+MinBias-signal  other_sample               46      22          0
+signal-signal   other_sample               64      24          0
+                same_file                  18       5          0
+
+Same-charge cross-event pairs: |ddz| quantiles (cm):
+0.10    0.00000
+0.25    0.00009
+0.50    0.00084
+0.75    0.00247
+0.90    0.00478
+0.95    0.00673
+0.99    0.01574
+  |ddz| < 0.001: 65522 of 123061
+  |ddz| < 0.005: 111778 of 123061
+  |ddz| < 0.01: 120282 of 123061
+  |ddz| < 0.05: 122902 of 123061
+  |ddz| < 0.1: 123017 of 123061
+  |ddz| < 1.0: 123046 of 123061
+Control (phi shifted 0.5): same-charge cross-event pairs 51, of them |ddz| < 0.01: 0
+
+Events per sample:
+sample
+BsToMuMu         500
+MinBias          500
+SingleMuPt10     500
+SingleMuPt100    500
+ZMM              435
+
+Event pairs sharing >= N identical tracks (pT > 2, same charge, |ddz| < 0.01 cm)
+        samples           files  event_pairs  ge1  ge2  ge3  ge5  ge10  ge20  ge1_frac  mean_shared_vertices_if_ge1  max_shared
+MinBias-MinBias       same file        24750    7    7    7    7     6     6  0.000283                    21.571429         100
+MinBias-MinBias different files       100000   55   53   53   53    50    48  0.000550                    24.654545         201
+  signal-signal       same file       468645  251  249  246  242   235   221  0.000536                    26.828685         272
+  signal-signal different files      1402500  622  616  611  603   585   543  0.000443                    26.705788         262
+ MinBias-signal different files       967500  451  450  447  441   422   401  0.000466                    26.206208         225
+
+Fraction of tracks (pT > 2) with an identical track in at least one other event
+       sample  events  tracks  dup_in_MinBias_event  dup_in_signal_event  dup_anywhere  frac_anywhere  same_event_twins
+     BsToMuMu     500  133679                  6203                27271         32465       0.242858                 0
+      MinBias     500  128312                  8411                33105         38356       0.298928                 0
+ SingleMuPt10     500  128102                  6379                33769         38873       0.303453                 0
+SingleMuPt100     500  128266                 10826                35715         42608       0.332185                 0
+          ZMM     435  114570                 13288                27744         36888       0.321969                 0
+RUN END ok
+	Command being timed: "python3 code/pileup_reuse.py out/pileup_reuse MinBias=/ceph/users/yagil/muhlt/probe-v11b-minbias-v1/RelValMinBias_14TeV/001505d3-c952-49ad-821a-d7f30aced04c.root MinBias=/ceph/users/yagil/muhlt/probe-v11b-minbias-v1/RelValMinBias_14TeV/0076f946-f89a-49c7-97e8-5e750152f450.root MinBias=/ceph/users/yagil/muhlt/probe-v11b-minbias-v1/RelValMinBias_14TeV/00b88287-5624-4bfb-aa96-132a5b783fb8.root MinBias=/ceph/users/yagil/muhlt/probe-v11b-minbias-v1/RelValMinBias_14TeV/00cea687-4097-4b75-807f-d15f58deee6f.root MinBias=/ceph/users/yagil/muhlt/probe-v11b-minbias-v1/RelValMinBias_14TeV/00d6030b-6372-4749-a8b1-cecb2211c2e9.root SingleMuPt10=/ceph/users/yagil/muhlt/probe-v11b-pilot/singlemupt10_numEvent500.root SingleMuPt100=/ceph/users/yagil/muhlt/probe-v11b-pilot/singlemupt100_numEvent500.root ZMM=/ceph/users/yagil/muhlt/probe-v11b-pilot/zmm_numEvent500.root BsToMuMu=/ceph/users/yagil/muhlt/probe-v11b-pilot/bstomumu_numEvent500.root"
+	User time (seconds): 12.12
+	System time (seconds): 1.13
+	Percent of CPU this job got: 50%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 429860
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 52
+	Minor (reclaiming a frame) page faults: 164366
+	Voluntary context switches: 15085
+	Involuntary context switches: 153
+	Swaps: 0
+	File system inputs: 24
+	File system outputs: 153200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+RUN END rc=0
