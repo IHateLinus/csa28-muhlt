@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 09:06 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 09:08 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -234,3 +234,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec, read 08:49 PT, his words "I approve the rule and it should be applied to hgcal as a test. if OK we apply it to all NEW ones." (answer to my 08:45 proposal of a general per-project live page "<project> live"). [D] Rule approved; test in hgcal first; if OK, all new projects. This session may not touch hgcal (CLAUDE.md), so the hgcal session must apply it; text given to him at 08:49. Overflow line for the plots skill and moving make_live.py to a shared place: not answered (read as not yet approved).
 - 14 Dec, read about 08:53 PT, his words "yes and yes" (to: has the hgcal message gone to the hgcal session; may the generator go to a shared place). [D] General generator at ~/csa28/exchange/tools/make_live.py (spec key "project" sets the title "<project> live"), with README.md there. Not committed to the csa28-exchange repo (a shared repo; commit only on his word).
 - 14 Dec 09:06 PT: CSC1 tail agent done (NOT CHECKED, studies/io-match/2026-12-14-csc1-tail, README). Tail = segments owned by no signal muon (0 muon hits), in the ME1/1 half (ring 1 vs 4 rows at the same track position) the muon does not cross, and in neighbour chambers within the 5 cm preselection; y not cut. Own-segment tail only ME1/3 SingleMuPt10, 8/42 rows, scattering [I]. Side finding: wrong-half fakes inside 3 cm, 32/29/14 rows. Spot-checked against checks.txt. Live page updated. Open for him: a dy cut or track-inside-chamber requirement (choice); independent recomputation (agent recommends).
+- 14 Dec 09:08 PT: cut-options agent done (NOT CHECKED, studies/io-match/2026-12-14-cut-options, README, results/). At equal muon efficiency (>= 2 stations, odd events) option 1 (per-station 95% cut: DT 15-21, CSC 8-14 cm) passes fewest other tracks in SingleMuPt10/100 and ZMM; option 2 (k/p, a -> 0) worst; combined between; BsToMuMu option 1 = combined. Option 1 also beats the 3 cm cut at the 3 cm efficiency. Counts include no-y-cut fakes. Spot-checked equal_eff_odd.csv. Live page updated. Open for him: y treatment (a/b/c), operating point f, independent recomputations of both agent studies.
