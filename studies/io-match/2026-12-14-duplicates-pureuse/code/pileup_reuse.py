@@ -19,7 +19,7 @@ import numpy as np, uproot, pandas as pd
 from scipy.spatial import cKDTree
 
 TOL = 0.001
-DZ_TOL = 0.01
+DZ_TOL = 0.02  # A. Yagil 14 Dec ~15:30 PT: "6. 0.02"
 SHIFT = 0.5
 
 
