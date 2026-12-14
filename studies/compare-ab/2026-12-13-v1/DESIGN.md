@@ -39,5 +39,15 @@ CMSSW_20_1_0_pre5, PU200, geometry D128, ntuples /ceph/users/yagil/muhlt/probe-v
 - If Path B with the chosen setup is close to Path A in efficiency at similar extra-object rates, Path B is worth building out.
 - If Path B loses a region (for example low pT endcap in BsToMuMu), that region sets the next work.
 
-## Known before running (inferred, from a quick look at the ntuples at 16:58 PT)
-- hltPhase2L3Muons is empty in about 25 to 30% of SingleMu and ZMM events. In those events the leading L1 tracker muon has pT of 2 to 5 GeV, so the true muon has no L1 tracker muon. In events with HLT muons the leading L1 tracker muon pT follows the true muon pT. So an empty collection reads as no seed, as expected from L1 tracker muon seeding. Whether muon reconstruction ran in every event is not shown by the ntuples.
+## Known before running (corrected 17:05 PT after the design checker, not checked)
+- hltPhase2L3Muons is empty in 24% of SingleMuPt10, 27% of SingleMuPt100 and 20% of ZMM events. About half of those events have no truth muon in the denominator.
+- In the rest, the true muon has no truth-linked L1 tracker muon, and those muons are in the barrel. Barrel L1 tracker muon efficiency is 25 to 35%, against 96 to 97% in the endcap. This is an anomaly of the release barrel L1 tracker muon, to be dug into. The first version of this note called it expected, which was wrong.
+- HLT muon reconstruction runs without an L1 accept (HLT muons appear in events with no muon L1 algorithm passing).
+- Both paths effectively start at pT 2 GeV. Truth muons and the track truth link cover only the signal interaction (pT > 0.5), so pileup muons count as "the rest" for both paths.
+
+## Open before the run (his decisions)
+- Prompt definition. Radius < 1 cm keeps b and c hadron muons, about half of the TTbar denominator. Radius, mother id, or both.
+- One found rule for both paths (dR < 0.05 at the vertex to the HLT muon or the Path B track), with the track truth link shown as well.
+- The main like-for-like comparison is Path A against Path B with the release L1 list. The chosen setup also carries the barrel L1 fix.
+- Path B counts a track once however many L1 standalone muons it matches, and uses prompt L1 standalone muons only.
+- A second HLT muon on the same truth muon counts as a duplicate, separately from extras.
