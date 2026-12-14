@@ -1,0 +1,25 @@
+variant,sample,muons,mu_pass,other_tracks,oth_pass,events,dmu,dmu_sig,doth,doth_sig
+dx flat,BsToMuMu,455,356,65473,2136,246,4,2,888,29.8
+dx flat,SingleMuPt10,437,432,63287,2068,250,0,0,895,29.92
+dx flat,SingleMuPt100,416,414,64214,2082,250,0,0,842,29.02
+dx flat,ZMM,317,312,55932,1789,217,0,0,778,27.89
+dx flat + dy,BsToMuMu,455,352,65473,1248,246,0,0,0,0
+dx flat + dy,SingleMuPt10,437,432,63287,1173,250,0,0,0,0
+dx flat + dy,SingleMuPt100,416,414,64214,1240,250,0,0,0,0
+dx flat + dy,ZMM,317,312,55932,1011,217,0,0,0,0
+dx flat + in chamber y,BsToMuMu,455,354,65473,2004,246,2,2.449,756,30.2
+dx flat + in chamber y,SingleMuPt10,437,432,63287,1955,250,0,0,782,29.8
+dx flat + in chamber y,SingleMuPt100,416,414,64214,1960,250,0,0,720,29.19
+dx flat + in chamber y,ZMM,317,311,55932,1675,217,-1,1,664,27.24
+dx pT,BsToMuMu,455,356,65473,2359,246,4,2.449,1111,33.39
+dx pT,SingleMuPt10,437,427,63287,2271,250,-5,2.236,1098,33.23
+dx pT,SingleMuPt100,416,413,64214,2261,250,-1,1,1021,32.02
+dx pT,ZMM,317,312,55932,1940,217,0,1.414,929,30.55
+dx pT + dy,BsToMuMu,455,353,65473,1392,246,1,1.732,144,12.17
+dx pT + dy,SingleMuPt10,437,427,63287,1299,250,-5,2.236,126,11.49
+dx pT + dy,SingleMuPt100,416,413,64214,1363,250,-1,1,123,11.27
+dx pT + dy,ZMM,317,311,55932,1127,217,-1,1,116,10.95
+dx pT + in chamber y,BsToMuMu,455,354,65473,2217,246,2,2.828,969,33.51
+dx pT + in chamber y,SingleMuPt10,437,427,63287,2154,250,-5,2.236,981,33.03
+dx pT + in chamber y,SingleMuPt100,416,413,64214,2126,250,-1,1,886,31.91
+dx pT + in chamber y,ZMM,317,311,55932,1814,217,-1,1.732,803,29.72

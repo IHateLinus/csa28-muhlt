@@ -1,0 +1,55 @@
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-y-conditions-v2
+SingleMuPt10: 500 events, 859 muons with track pT>2, 54840 DT/CSC segment rows
+SingleMuPt100: 500 events, 829 muons with track pT>2, 53852 DT/CSC segment rows
+ZMM: 435 events, 644 muons with track pT>2, 47852 DT/CSC segment rows
+BsToMuMu: 500 events, 924 muons with track pT>2, 55576 DT/CSC segment rows
+dx cuts at 99.5%, even events, best own segment per muon track and station
+  DT1: N=642 flat 47.13 cm; vs pT: [3.2,10.0) n=214 48.07, [10.0,46.2) n=214 7.52, [46.2,104.7) n=214 1.93
+  DT2: N=581 flat 38.41 cm; vs pT: [3.4,23.9) n=290 39.43, [23.9,104.7) n=291 3.90
+  DT3: N=458 flat 36.61 cm; vs pT: [3.9,29.4) n=229 39.08, [29.4,103.9) n=229 4.85
+  DT4: N=416 flat 39.20 cm; vs pT: [4.6,33.3) n=208 42.25, [33.3,103.9) n=208 5.53
+  CSC1: N=854 flat 30.67 cm; vs pT: [2.1,9.6) n=214 39.34, [9.6,10.2) n=213 16.15, [10.2,95.2) n=213 7.55, [95.2,122.9) n=214 1.58
+  CSC2: N=834 flat 33.36 cm; vs pT: [2.5,9.7) n=209 39.75, [9.7,10.2) n=208 16.57, [10.2,95.0) n=208 7.38, [95.0,122.9) n=209 2.07
+  CSC3: N=743 flat 28.26 cm; vs pT: [2.1,9.9) n=248 34.60, [9.9,41.0) n=247 12.51, [41.0,122.9) n=248 3.33
+  CSC4: N=692 flat 38.18 cm; vs pT: [2.5,9.9) n=231 39.75, [9.9,40.0) n=230 14.57, [40.0,122.9) n=231 2.36
+dy cut 99.5% with dx flat: DT1 70.8, DT2 32.8, DT3 56.0, CSC1 38.2, CSC2 59.1, CSC3 38.3, CSC4 43.8 cm (DT4: none)
+dy cut 99.5% with dx pT: DT1 70.9, DT2 32.8, DT3 56.0, CSC1 40.9, CSC2 59.1, CSC3 38.3, CSC4 43.9 cm (DT4: none)
+
+Odd events, >= 2 DT/CSC stations. dmu/doth = difference to "dx flat + dy", paired sigma = sqrt(only-one counts)
+               variant        sample  muons  mu_pass  other_tracks  oth_pass  events  dmu  dmu_sig   doth  doth_sig
+               dx flat      BsToMuMu    455      356         65473      2136     246  4.0 2.000000  888.0 29.799329
+               dx flat  SingleMuPt10    437      432         63287      2068     250  0.0 0.000000  895.0 29.916551
+               dx flat SingleMuPt100    416      414         64214      2082     250  0.0 0.000000  842.0 29.017236
+               dx flat           ZMM    317      312         55932      1789     217  0.0 0.000000  778.0 27.892651
+          dx flat + dy      BsToMuMu    455      352         65473      1248     246  0.0 0.000000    0.0  0.000000
+          dx flat + dy  SingleMuPt10    437      432         63287      1173     250  0.0 0.000000    0.0  0.000000
+          dx flat + dy SingleMuPt100    416      414         64214      1240     250  0.0 0.000000    0.0  0.000000
+          dx flat + dy           ZMM    317      312         55932      1011     217  0.0 0.000000    0.0  0.000000
+dx flat + in chamber y      BsToMuMu    455      354         65473      2004     246  2.0 2.449490  756.0 30.199338
+dx flat + in chamber y  SingleMuPt10    437      432         63287      1955     250  0.0 0.000000  782.0 29.799329
+dx flat + in chamber y SingleMuPt100    416      414         64214      1960     250  0.0 0.000000  720.0 29.189039
+dx flat + in chamber y           ZMM    317      311         55932      1675     217 -1.0 1.000000  664.0 27.239677
+                 dx pT      BsToMuMu    455      356         65473      2359     246  4.0 2.449490 1111.0 33.391616
+                 dx pT  SingleMuPt10    437      427         63287      2271     250 -5.0 2.236068 1098.0 33.226495
+                 dx pT SingleMuPt100    416      413         64214      2261     250 -1.0 1.000000 1021.0 32.015621
+                 dx pT           ZMM    317      312         55932      1940     217  0.0 1.414214  929.0 30.545049
+            dx pT + dy      BsToMuMu    455      353         65473      1392     246  1.0 1.732051  144.0 12.165525
+            dx pT + dy  SingleMuPt10    437      427         63287      1299     250 -5.0 2.236068  126.0 11.489125
+            dx pT + dy SingleMuPt100    416      413         64214      1363     250 -1.0 1.000000  123.0 11.269428
+            dx pT + dy           ZMM    317      311         55932      1127     217 -1.0 1.000000  116.0 10.954451
+  dx pT + in chamber y      BsToMuMu    455      354         65473      2217     246  2.0 2.828427  969.0 33.511192
+  dx pT + in chamber y  SingleMuPt10    437      427         63287      2154     250 -5.0 2.236068  981.0 33.030289
+  dx pT + in chamber y SingleMuPt100    416      413         64214      2126     250 -1.0 1.000000  886.0 31.906112
+  dx pT + in chamber y           ZMM    317      311         55932      1814     217 -1.0 1.732051  803.0 29.715316
+
+In chamber y with dx flat 99.5%: muon-track stations 10503, failures 93, edgey cm <1: 36, 1-2: 16, 2-5: 41, max 4.90
+
+GEM chamber rows from the matcher (all 4 samples). st 0 = GE0, 1 = GE1/1, 2 = GE2/1; muon = track of a prompt muon
+ st  muon   rows  rows_with_seg  segs
+  0 False  69126          40981 58052
+  0  True    708            609   979
+  1 False 137425              0     0
+  1  True   2703              0     0
+  2 False 160019              0     0
+  2  True   2601              0     0
+RUN END rc=0
