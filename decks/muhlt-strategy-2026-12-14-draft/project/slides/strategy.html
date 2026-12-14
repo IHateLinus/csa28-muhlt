@@ -19,20 +19,19 @@
 <text x="980" y="244" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">matched to DT and CSC segments</text>
 <text x="980" y="274" text-anchor="middle" font-family="Inter, Arial" font-size="22" fill="#4A5568">cuts on track-to-segment dx and dy, pull stored</text>
 <rect x="1320" y="10" width="344" height="280" fill="#E8F0FB" stroke="#9EC2F0"/>
-<text x="1340" y="50" font-family="Space Grotesk, Arial" font-size="26" font-weight="600" fill="#14213D">Merge order</text>
+<text x="1340" y="50" font-family="Space Grotesk, Arial" font-size="26" font-weight="600" fill="#14213D">Merge, union</text>
 <text x="1340" y="80" font-family="Inter, Arial" font-size="22" fill="#C2410C">tentative</text>
-<text x="1340" y="122" font-family="Inter, Arial" font-size="23" fill="#14213D">1 Outside-in, fewest</text>
-<text x="1364" y="152" font-family="Inter, Arial" font-size="23" fill="#14213D">other tracks</text>
-<text x="1340" y="190" font-family="Inter, Arial" font-size="23" fill="#14213D">2 Seeded inside-out,</text>
-<text x="1364" y="220" font-family="Inter, Arial" font-size="23" fill="#14213D">mostly low pT</text>
-<text x="1340" y="258" font-family="Inter, Arial" font-size="23" fill="#14213D">3 Tight low-pT selection,</text>
-<text x="1364" y="284" font-family="Inter, Arial" font-size="23" fill="#14213D">if needed</text>
+<text x="1340" y="122" font-family="Inter, Arial" font-size="23" fill="#14213D">A muon found by one</text>
+<text x="1340" y="152" font-family="Inter, Arial" font-size="23" fill="#14213D">path is kept.</text>
+<text x="1340" y="196" font-family="Inter, Arial" font-size="23" fill="#14213D">A muon found by both</text>
+<text x="1340" y="226" font-family="Inter, Arial" font-size="23" fill="#14213D">keeps the best candidate.</text>
+<text x="1340" y="270" font-family="Inter, Arial" font-size="22" fill="#C2410C">best not defined yet</text>
 <line x1="640" y1="70" x2="716" y2="70" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
 <line x1="640" y1="230" x2="716" y2="230" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
 <line x1="1240" y1="70" x2="1316" y2="70" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
 <line x1="1240" y1="230" x2="1316" y2="230" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
 </svg>
-<p style="font-size:28px;margin-top:20px">The two paths are built on their own and merged after. Both use only the HLT general tracks, with no new tracks and no global fits. Later steps only add muons the earlier ones missed.</p>
+<p style="font-size:28px;margin-top:20px">The two paths are complementary. Each is built on its own and both outputs are merged. Both use only the HLT general tracks, with no new tracks and no global fits.</p>
 <div style="display:flex;gap:32px;margin-top:28px">
 <div style="flex:1;background:#F1F2F5;border:1px solid #D9DCE3;padding:20px 24px">
 <p style="font-family:'Space Grotesk',Arial;font-size:30px;font-weight:600;color:#14213D;margin-bottom:10px">Low pT, below 10 GeV</p>
@@ -55,5 +54,5 @@
 </div>
 <p class="cond" style="margin-top:20px">14 Dec 2026. pT edges are rough. dx and dy are in cm in the chamber plane. CMSSW_20_1_0_pre5, menu HLT_75e33, PU200, D128.</p>
 <p class="pg">1</p>
-<aside>Outside-in and inside-out are built separately and merged in a tentative order, outside-in first because it passes the fewest other tracks. Every inside-out step starts from an L1 tracker muon and looks only in a cone around it. Each pT region gets its own cuts, and all of it is tentative.</aside>
+<aside>Outside-in and inside-out are complementary. Both run and their outputs are merged, keeping the best candidate when both find the same muon. Every inside-out step starts from an L1 tracker muon and looks only in a cone around it. Each pT region gets its own cuts, and all of it is tentative.</aside>
 </section>

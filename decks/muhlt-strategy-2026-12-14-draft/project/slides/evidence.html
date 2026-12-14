@@ -1,27 +1,27 @@
 <section id="evidence">
 <style>#evidence th,#evidence td{font-size:26px;padding:8px 24px}</style>
-<h2>Why outside-in goes first</h2>
+<h2>The two paths complement each other</h2>
 <table style="margin-top:0;width:100%">
-<tr><th rowspan="2" style="vertical-align:bottom">Sample</th><th colspan="4" style="text-align:center;border-bottom:none">Prompt muons found by</th><th colspan="3" style="text-align:center;border-bottom:none">Other tracks accepted per event</th></tr>
-<tr><th>all</th><th>outside-in</th><th>outside-in or<br>seeded inside-out</th><th>outside-in or<br>unseeded inside-out</th><th>outside-in</th><th>seeded<br>inside-out</th><th>unseeded<br>inside-out</th></tr>
-<tr><td>BsToMuMu</td><td>927</td><td>346</td><td>631</td><td>699</td><td>0.18</td><td>0.71</td><td>5.0</td></tr>
-<tr><td>SingleMuPt10</td><td>862</td><td>801</td><td>834</td><td>849</td><td>0.29</td><td>0.76</td><td>4.9</td></tr>
-<tr><td>SingleMuPt100</td><td>830</td><td>802</td><td>818</td><td>824</td><td>0.33</td><td>0.77</td><td>4.6</td></tr>
-<tr><td>ZMM</td><td>645</td><td>624</td><td>631</td><td>640</td><td>0.27</td><td>0.73</td><td>4.8</td></tr>
+<tr><th rowspan="2" style="vertical-align:bottom">Sample</th><th colspan="5" style="text-align:center;border-bottom:none">Prompt muons found by</th></tr>
+<tr><th>all</th><th>outside-in</th><th>seeded<br>inside-out</th><th>either</th><th>both</th></tr>
+<tr><td>BsToMuMu</td><td>927</td><td>346</td><td>515</td><td>631</td><td>230</td></tr>
+<tr><td>SingleMuPt10</td><td>862</td><td>801</td><td>618</td><td>834</td><td>585</td></tr>
+<tr><td>SingleMuPt100</td><td>830</td><td>802</td><td>572</td><td>818</td><td>556</td></tr>
+<tr><td>ZMM</td><td>645</td><td>624</td><td>433</td><td>631</td><td>426</td></tr>
 </table>
 <div class="row" style="margin-top:20px;gap:56px">
 <ul style="flex:1.35">
-<li style="font-size:24px">Outside-in accepts the fewest other tracks, so it goes first.</li>
-<li style="font-size:24px">Seeded inside-out adds 285 BsToMuMu muons, 282 of them below 10 GeV.</li>
-<li style="font-size:24px">The seed cuts inside-out other tracks from about 5 to under 1 per event. It costs 68 BsToMuMu muons.</li>
-<li style="font-size:24px">296 of 927 BsToMuMu muons are still not found, 274 of them below 5 GeV.</li>
+<li style="font-size:24px">Outside-in finds most muons above 10 GeV. Its background is 0.06 objects per MinBias event.</li>
+<li style="font-size:24px">Seeded inside-out adds 285 BsToMuMu muons, 282 of them below 10 GeV. Its background is 0.68 per MinBias event, nearly all endcap tracks of 2 to 5 GeV.</li>
+<li style="font-size:24px">Without the seed, inside-out accepts about 5 other tracks per signal event, with it 0.7.</li>
+<li style="font-size:24px">296 of 927 BsToMuMu muons are found by neither, 274 of them below 5 GeV.</li>
 <li style="font-size:24px">In the barrel, |η| &lt; 0.83, seeded inside-out finds only 59 of 333 BsToMuMu muons. The L1 tracker muon is often missing there.</li>
 </ul>
 <div style="flex:1">
 <p style="font-family:'Space Grotesk',Arial;font-size:28px;font-weight:600;color:#14213D;margin-bottom:6px">Open</p>
 <ul>
 <li style="font-size:24px">Low-pT cuts against fakes.</li>
-<li style="font-size:24px">Fake rates in MinBias, being measured.</li>
+<li style="font-size:24px">Which candidate is best when both paths find a muon.</li>
 <li style="font-size:24px">Medium-pT edge at 10 or 15 GeV, and the dx quantile.</li>
 <li style="font-size:24px">Muons above 200 GeV.</li>
 <li style="font-size:24px">Timing of each step.</li>
@@ -29,7 +29,7 @@
 </ul>
 </div>
 </div>
-<p class="cond" style="font-size:22px">Not checked. Pilot samples of 500 events, ZMM 435, PU200, D128. Prompt muons are muons of the generated event made within 1 cm of the beam line, above 2 GeV, |η| &lt; 2.4. Other tracks are general tracks above 2 GeV not from such a muon, pileup muons included, about 260 per event. Seeded means only tracks in the L1 tracker muon cone. Inside-out needs two DT or CSC stations, with provisional cuts, loose below 15 GeV. Uncertainty on other tracks per event 0.02 to 0.04, 0.1 unseeded.</p>
+<p class="cond" style="font-size:22px">Not checked. Pilot samples of 500 events, ZMM 435, PU200, D128. Prompt muons are muons of the generated event made within 1 cm of the beam line, above 2 GeV, |η| &lt; 2.4. Background is every accepted track not from such a muon, real muons from pileup or decays in flight included. MinBias 500 events. Seeded means only tracks in the L1 tracker muon cone. Inside-out needs two DT or CSC stations, with provisional cuts, loose below 15 GeV. Uncertainty on MinBias background 0.01 to 0.04 per event.</p>
 <p class="pg">2</p>
-<aside>Outside-in accepts the fewest other tracks, and inside-out seeded by L1 tracker muons recovers about half the BsToMuMu muons it misses, 285 of 581. The numbers come from studies/io-match/2026-12-14-seeded-io and 2026-12-14-overlap-outin and are not checked. In SingleMuPt10 only 79 of 284 barrel muons have an L1 tracker muon.</aside>
+<aside>The two paths are complementary. Seeded inside-out recovers about half the BsToMuMu muons outside-in misses, 285 of 581, at about 12 times its MinBias background. The numbers come from studies/io-match/2026-12-14-seeded-io, 2026-12-14-overlap-outin and 2026-12-14-minbias-fakes and are not checked. In SingleMuPt10 only 79 of 284 barrel muons have an L1 tracker muon.</aside>
 </section>
