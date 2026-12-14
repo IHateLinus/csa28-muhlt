@@ -1,0 +1,1 @@
+Go: A. Yagil, 14 Dec 14:51 PT, "do all  in parallel / finish the shower mesaure / copy more data", for io-match low-pT selection and BDT statistics: copy 20 RelValBsToMuMu_14TeV and 20 RelValMinBias_14TeV files (pre5 PU200 D128, about 600 GB, code/samples/samples-pre5-lowpt-v1.txt), as proposed 14:11 PT
