@@ -1,0 +1,39 @@
+
+Per ['sample']: B = outside-in Path B found, IO = inside-out >= 2 stations (provisional cuts); IO_not_B_seed_a = of those, with an L1 tracker muon
+       sample  muons  with_track   B  IO  B_or_IO  IO_not_B  B_not_IO  IO_not_B_seed_a
+     BsToMuMu    927         924 346 679      699       353        20              287
+ SingleMuPt10    862         859 801 849      849        48         0               33
+SingleMuPt100    830         829 802 822      824        22         2               16
+          ZMM    645         644 624 635      640        16         5                7
+
+Per ['sample', 'region']: B = outside-in Path B found, IO = inside-out >= 2 stations (provisional cuts); IO_not_B_seed_a = of those, with an L1 tracker muon
+       sample  region  muons  with_track   B  IO  B_or_IO  IO_not_B  B_not_IO  IO_not_B_seed_a
+     BsToMuMu  barrel    333         332 123 172      179        56         7               20
+     BsToMuMu  endcap    420         419 141 406      407       266         1              241
+     BsToMuMu overlap    174         173  82 101      113        31        12               26
+ SingleMuPt10  barrel    284         282 261 274      274        13         0                4
+ SingleMuPt10  endcap    444         443 410 443      443        33         0               29
+ SingleMuPt10 overlap    134         134 130 132      132         2         0                0
+SingleMuPt100  barrel    346         346 335 342      342         7         0                2
+SingleMuPt100  endcap    340         339 324 338      338        14         0               13
+SingleMuPt100 overlap    144         144 143 142      144         1         2                1
+          ZMM  barrel    238         238 226 232      234         8         2                0
+          ZMM  endcap    278         277 270 277      277         7         0                7
+          ZMM overlap    129         129 128 126      129         1         3                0
+
+Per ['sample', 'ptbin']: B = outside-in Path B found, IO = inside-out >= 2 stations (provisional cuts); IO_not_B_seed_a = of those, with an L1 tracker muon
+       sample           ptbin  muons  with_track   B  IO  B_or_IO  IO_not_B  B_not_IO  IO_not_B_seed_a
+     BsToMuMu    [10.0, 15.0)     51          51  46  50       51         5         1                2
+     BsToMuMu    [15.0, 30.0)     27          27  26  26       27         1         1                0
+     BsToMuMu      [2.0, 5.0)    548         546  52 312      324       272        12              224
+     BsToMuMu    [30.0, 80.0)      5           5   4   5        5         1         0                1
+     BsToMuMu     [5.0, 10.0)    296         295 218 286      292        74         6               60
+ SingleMuPt10    [10.0, 15.0)    416         414 383 408      408        25         0               17
+ SingleMuPt10     [5.0, 10.0)    446         445 418 441      441        23         0               16
+SingleMuPt100 [80.0, 10000.0)    830         829 802 822      824        22         2               16
+          ZMM    [10.0, 15.0)     25          25  25  25       25         0         0                0
+          ZMM    [15.0, 30.0)    137         137 135 134      137         2         3                1
+          ZMM      [2.0, 5.0)      1           1   0   0        0         0         0                0
+          ZMM    [30.0, 80.0)    458         457 444 453      454        10         1                4
+          ZMM     [5.0, 10.0)     16          16  12  15       16         4         1                2
+          ZMM [80.0, 10000.0)      8           8   8   8        8         0         0                0

@@ -1,0 +1,13 @@
+sample,region,muons,with_track,B,IO,B_or_IO,IO_not_B,B_not_IO,IO_not_B_seed_a
+BsToMuMu,barrel,333,332,123,172,179,56,7,20
+BsToMuMu,endcap,420,419,141,406,407,266,1,241
+BsToMuMu,overlap,174,173,82,101,113,31,12,26
+SingleMuPt10,barrel,284,282,261,274,274,13,0,4
+SingleMuPt10,endcap,444,443,410,443,443,33,0,29
+SingleMuPt10,overlap,134,134,130,132,132,2,0,0
+SingleMuPt100,barrel,346,346,335,342,342,7,0,2
+SingleMuPt100,endcap,340,339,324,338,338,14,0,13
+SingleMuPt100,overlap,144,144,143,142,144,1,2,1
+ZMM,barrel,238,238,226,232,234,8,2,0
+ZMM,endcap,278,277,270,277,277,7,0,7
+ZMM,overlap,129,129,128,126,129,1,3,0
