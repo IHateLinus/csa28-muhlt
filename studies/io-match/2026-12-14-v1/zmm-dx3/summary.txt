@@ -1,4 +1,4 @@
-io match plots v1: ZMM, 84 events, CMSSW_20_1_0_pre5 PU200 D128, tracks pT > 2 GeV, |dx| < 3 cm
+io match plots v1: ZMM 84 events
 files: ['/ceph/users/yagil/muhlt/probe-v11-pilot/zmm-100ev_numEvent100.root']
 chamber rows 19488, segment rows 2445
 prompt truth muons pT>2 |eta|<2.4: 131; with a general track pT>2: 131; with >=1 matched DT/CSC segment: 127

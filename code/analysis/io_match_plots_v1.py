@@ -28,6 +28,20 @@ BR = ['trk_pt', 'trk_eta', 'trk_tp', 'tp_pt', 'tp_eta', 'tp_vx', 'tp_vy', 'tp_tr
       'io_seg_ch', 'io_seg_dx', 'io_seg_pullx', 'io_seg_dy', 'io_seg_pully', 'io_seg_haszed', 'io_seg_mask']
 
 
+def hist_uo(ax, v, nb, lo, hi, label, density=False, **kw):
+    """Histogram with an explicit underflow bin left of lo and overflow bin right of hi (one bin width each, shaded),
+    their counts written in the label (A. Yagil 14 Dec 2026: "always include in plots over/underflow bin/counts")."""
+    v = np.asarray(v, float)
+    w = (hi - lo) / nb
+    nu, no = int(np.sum(v < lo)), int(np.sum(v > hi))
+    vv = np.where(v < lo, lo - w / 2, np.where(v > hi, hi + w / 2, v))
+    ax.hist(vv, bins=nb + 2, range=(lo - w, hi + w), histtype='step', density=density and len(v) > 0,
+            label=f'{label} N={len(v)}, under {nu}, over {no}', **kw)
+    for x0 in (lo - w, hi):
+        ax.axvspan(x0, x0 + w, color='0.85', zorder=0)
+    return nu, no
+
+
 def load(files):
     arrs = [uproot.open(f)['probe/t'].arrays(BR) for f in files]
     return ak.concatenate(arrs)
@@ -38,8 +52,8 @@ def main():
     os.makedirs(out, exist_ok=True)
     a = load(files)
     nev = len(a)
-    sel = f'{label}, {nev} events, CMSSW_20_1_0_pre5 PU200 D128, tracks pT > 2 GeV, |dx| < 3 cm'
-    lines = [f'io match plots v1: {sel}', f'files: {files}']
+    sel = f'{label}, {nev} events, CMSSW_20_1_0_pre5 PU200 D128, tracks pT > 2 GeV'  # dx window added below
+    lines = [f'io match plots v1: {label} {nev} events', f'files: {files}']
 
     # per chamber and per segment rows, flattened with event-local track index -> class
     rows_ch, rows_seg = [], []
@@ -60,6 +74,7 @@ def main():
     ch = np.array(rows_ch, dtype=float).reshape(-1, 7)
     sg = np.array(rows_seg, dtype=float).reshape(-1, 9)
     lines.append(f'chamber rows {len(ch)}, segment rows {len(sg)}')
+    sel += ', segment window |dx| < 3 cm' if len(sg) == 0 or np.max(np.abs(sg[:, 5])) <= 3.01 else ', segment window |dx| < 50 cm'
 
     DXR = 3.2 if len(sg) == 0 or np.max(np.abs(sg[:, 5])) <= 3.01 else 50.0  # job dx window 3 cm or wider
     # 1-3: dx, pull_x, dy per segment, by detector and track class
@@ -72,10 +87,8 @@ def main():
                     m &= (sg[:, 8] == 1) | (d != 1)  # DT: only segments with z information have a y
                 v = sg[m, col]
                 v = v[v > -998]
-                n_in = np.sum((v >= rng[0]) & (v <= rng[1]))
-                ax.hist(np.clip(v, rng[0], rng[1]), bins=64, range=rng, histtype='step', linestyle=sty, density=len(v) > 0,
-                        label=f'{lab} N={len(v)} (in range {n_in}, rest in edge bins)')
-            ax.set_title(f'{DET[d]} segments'); ax.set_xlabel(name); ax.set_ylabel('fraction per bin')
+                hist_uo(ax, v, 64, rng[0], rng[1], lab, density=True, linestyle=sty)
+            ax.set_title(f'{DET[d]} segments (grey: under and overflow bins)'); ax.set_xlabel(name); ax.set_ylabel('fraction per bin')
             ax.legend(fontsize=8)
         fig.suptitle(sel, fontsize=9); fig.tight_layout()
         fn = {'dx [cm]': 'seg_dx', 'pull x': 'seg_pullx', 'dy [cm]': 'seg_dy'}[name]
@@ -90,7 +103,8 @@ def main():
             m = (sg[:, 3] == d) & (sg[:, 4] == s) & (sg[:, 2] == 1)
             v = sg[m, 5]
             q = np.percentile(np.abs(v), [68, 95]) if len(v) else [np.nan, np.nan]
-            ax.hist(v, bins=50, range=(-dxmax, dxmax), histtype='step')
+            hist_uo(ax, v, 50, -dxmax, dxmax, 'muon tracks')
+            ax.legend(fontsize=8)
             ax.set_title(f'{DET[d]} station {s}, muon tracks N={len(v)}, |dx| 68% {q[0]:.2f} 95% {q[1]:.2f} cm', fontsize=9)
             ax.set_xlabel('dx [cm]')
     fig.suptitle(sel + ', segments of muon tracks by station', fontsize=9); fig.tight_layout()
@@ -102,9 +116,8 @@ def main():
         for c, lab, sty in ((1, 'muon track', '-'), (0, 'other track', '--')):
             m = (ch[:, 3] == d) & (ch[:, 2] == c)
             v = ch[m, 5]
-            ax.hist(np.clip(v, 0, 8), bins=9, range=(-0.5, 8.5), histtype='step', linestyle=sty, density=len(v) > 0,
-                    label=f'{lab} chambers={len(v)}')
-        ax.set_title(f'{DET[d]}: matched segments per crossed chamber (8 = 8 or more)'); ax.set_xlabel('segments')
+            hist_uo(ax, v, 8, -0.5, 7.5, f'{lab} chambers', density=True, linestyle=sty)
+        ax.set_title(f'{DET[d]}: matched segments per crossed chamber (grey: overflow, 8 or more)', fontsize=10); ax.set_xlabel('segments')
         ax.legend(fontsize=8)
     fig.suptitle(sel, fontsize=9); fig.tight_layout(); fig.savefig(f'{out}/ch_nseg.png', dpi=110); plt.close(fig)
 
@@ -154,11 +167,12 @@ def main():
             sel_ch = (ch[:, 0] == e) & ((ch[:, 3] == 1) | (ch[:, 3] == 2)) & (ch[:, 5] > 0)
             has[ch[sel_ch, 1].astype(int)] = True
             den += np.histogram(pt[m], edges)[0]; num += np.histogram(pt[m & has], edges)[0]
+        nover = sum(int(np.sum((trk_cls[e] == c) & (np.asarray(a.trk_pt[e]) > edges[-1]))) for e in range(nev))
         x = np.sqrt(edges[:-1] * edges[1:])
         ok = den > 0
         f = np.where(ok, num / np.maximum(den, 1), np.nan)
         err = np.where(ok, np.sqrt(np.maximum(f * (1 - f), 0) / np.maximum(den, 1)), np.nan)
-        ax.errorbar(x[ok], f[ok], yerr=err[ok], fmt=mk, label=f'{lab} (tracks {int(den.sum())}, matched {int(num.sum())})')
+        ax.errorbar(x[ok], f[ok], yerr=err[ok], fmt=mk, label=f'{lab} (tracks {int(den.sum())}, matched {int(num.sum())}, over {edges[-1]} GeV {nover})')
         lines.append(f'{lab}: per pT bin {list(zip(edges[:-1].tolist(), num.astype(int).tolist(), den.astype(int).tolist()))}')
     ax.set_xscale('log'); ax.set_ylim(-0.02, 1.05); ax.set_xlabel('track pT [GeV]')
     ax.set_ylabel('fraction with >= 1 matched DT/CSC segment'); ax.legend(fontsize=8)
