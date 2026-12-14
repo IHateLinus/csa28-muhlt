@@ -264,3 +264,7 @@ Questions put to him on 12 Dec, still open.
   4. Muons above 200 GeV (SingleMuPt1000, ZpToMM_m6000 being copied).
   5. Timing of each step (GPU/CPU timing only on his request).
   6. Independent recomputation of all numbers (after the low-pT step).
+- 14 Dec ~14:15 PT, his words: "on 3, from your table 10 seemed reasonable if not lower. It also seems a pT dependense below that is not silly as the spectrum drops exp and the bending is hard.." [D] medium-pT edge 10 GeV (possibly lower); pT-dependent cuts below are fine.
+  "on 4. in case we have a track of >200GeV and consistent muon hits, we pass it. These should be rare (need to check.." [D] high pT: track > 200 GeV with consistent muon hits passes; to check: how rare (MinBias, signal).
+  "Timing will be fast as we dont do anything fancy and our choices have it oin mind. I'd wait till we are done." [D] timing after the design is done.
+  Asked: small BDT or light NN to decide best candidate, and to guide cuts? Answered in chat. Shower-measure ntuple proposal (14:08) not yet answered.
