@@ -1,0 +1,9 @@
+kind,region,events,seeds,matched_denom,matched_other,fake,fake_per_event,fake_events_ge1,fake_l1trk_tp_muon,fake_l1trk_tp_other,fake_l1trk_no_tp
+a,barrel,500,332,79,0,253,0.506,177,4,248,1
+a,overlap,500,259,111,0,148,0.296,126,10,133,5
+a,endcap,500,1868,429,5,1434,2.868,459,92,1310,32
+a,all,500,2459,619,5,1835,3.67,473,106,1691,38
+b,barrel,500,291,258,0,33,0.066,27,,,
+b,overlap,500,155,138,0,17,0.034,16,,,
+b,endcap,500,531,480,4,47,0.094,34,,,
+b,all,500,977,876,4,97,0.194,73,,,

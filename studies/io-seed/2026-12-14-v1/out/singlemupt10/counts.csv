@@ -1,0 +1,9 @@
+kind,region,N,seed_trk,seed_notrk,noseed_trk,noseed_notrk,multi
+a,barrel,284,79,0,203,2,0
+a,overlap,134,112,0,22,0,0
+a,endcap,444,427,1,16,0,0
+a,all,862,618,1,241,2,0
+b,barrel,284,247,2,35,0,19
+b,overlap,134,130,0,4,0,22
+b,endcap,444,391,1,52,0,64
+b,all,862,768,3,91,0,105

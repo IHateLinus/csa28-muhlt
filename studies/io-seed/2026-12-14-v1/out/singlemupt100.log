@@ -1,0 +1,61 @@
+SingleMuPt100 (probe-v11b-pilot): 500 events, 830 prompt truth muons (pT > 2, |eta| < 2.4, r < 1 cm)
+1. Seed truth-matched to the muon, with the muon's own track existing or not (counts [M]).
+   kind region     N  seed&trk seed&notrk noseed&trk noseed&notrk  >1seed
+   a    barrel     346      120          0        226            0       0
+   a    overlap    144      127          0         17            0       0
+   a    endcap     340      330          1          9            0       1
+   a    all        830      577          1        252            0       1
+   b    barrel     346      302          0         44            0       6
+   b    overlap    144      143          0          1            0      19
+   b    endcap     340      313          1         26            0      36
+   b    all        830      758          1         71            0      61
+2. |deta|, |dphi|, dR between the seed and the own track: N, then 68/95/99 % quantiles and max of dR, by region and track pT [M].
+  a origin: seed and track 577, with a value 577
+    barrel   pT >50    N  120  dR q68 0.0027 q95 0.0050 q99 0.0159 max 0.0222  |deta| q95 0.0049 |dphi| q95 0.0019
+    overlap  pT >50    N  127  dR q68 0.0028 q95 0.0045 q99 0.0072 max 0.0254  |deta| q95 0.0043 |dphi| q95 0.0019
+    endcap   pT >50    N  330  dR q68 0.0024 q95 0.0041 q99 0.0060 max 0.0110  |deta| q95 0.0039 |dphi| q95 0.0017
+    all      pT >50    N  577  dR q68 0.0025 q95 0.0045 q99 0.0072 max 0.0254  |deta| q95 0.0043 |dphi| q95 0.0018
+  b OTS (SA as stored vs track at OTS): seed and track 758, with a value 758
+    barrel   pT >50    N  302  dR q68 0.0539 q95 0.0970 q99 0.1208 max 0.1762  |deta| q95 0.0956 |dphi| q95 0.0206
+    overlap  pT >50    N  143  dR q68 0.0401 q95 0.0880 q99 0.0945 max 0.0952  |deta| q95 0.0857 |dphi| q95 0.0207
+    endcap   pT >50    N  313  dR q68 0.0226 q95 0.0457 q99 0.0683 max 0.0841  |deta| q95 0.0447 |dphi| q95 0.0204
+    all      pT >50    N  758  dR q68 0.0374 q95 0.0838 q99 0.1059 max 0.1762  |deta| q95 0.0823 |dphi| q95 0.0206
+  b muon surface (SA vs track at MB1/ME2): seed and track 758, with a value 758
+    barrel   pT >50    N  302  dR q68 0.0288 q95 0.0764 q99 0.0920 max 0.1183  |deta| q95 0.0761 |dphi| q95 0.0046
+    overlap  pT >50    N  143  dR q68 0.0323 q95 0.0668 q99 0.0867 max 0.0907  |deta| q95 0.0668 |dphi| q95 0.0048
+    endcap   pT >50    N  313  dR q68 0.0158 q95 0.0317 q99 0.0546 max 0.0704  |deta| q95 0.0313 |dphi| q95 0.0090
+    all      pT >50    N  758  dR q68 0.0227 q95 0.0659 q99 0.0877 max 0.1183  |deta| q95 0.0655 |dphi| q95 0.0079
+3. Window scan dR < w: fraction of muons with seed and own track whose track is inside (k/N), mean number of tracks pT > 2 inside per seed: truth-matched seeds of denominator muons, and all seeds [M].
+  a origin barrel: w: k/N own inside, mean ntrk matched, mean ntrk all seeds (N all 376)
+    0.002: 64/120 0.53 0.38; 0.005: 114/120 0.95 0.88; 0.01: 118/120 0.98 0.98; 0.02: 119/120 0.99 0.99; 0.03: 120/120 1.01 1.00; 0.05: 120/120 1.02 1.02; 0.07: 120/120 1.05 1.06; 0.1: 120/120 1.10 1.15; 0.15: 120/120 1.26 1.38; 0.2: 120/120 1.57 1.72; 0.3: 120/120 2.44 2.65; 0.4: 120/120 3.69 3.86; 0.5: 120/120 5.06 5.34; 0.7: 120/120 8.86 9.12; 1: 120/120 16.30 17.30
+  a origin overlap: w: k/N own inside, mean ntrk matched, mean ntrk all seeds (N all 285)
+    0.002: 58/127 0.46 0.34; 0.005: 123/127 0.97 0.86; 0.01: 126/127 0.99 0.95; 0.02: 126/127 0.99 0.98; 0.03: 127/127 1.02 1.00; 0.05: 127/127 1.07 1.04; 0.07: 127/127 1.10 1.07; 0.1: 127/127 1.20 1.17; 0.15: 127/127 1.41 1.44; 0.2: 127/127 1.72 1.76; 0.3: 127/127 2.65 2.73; 0.4: 127/127 3.83 3.93; 0.5: 127/127 5.24 5.40; 0.7: 127/127 9.40 9.52; 1: 127/127 17.59 18.01
+  a origin endcap: w: k/N own inside, mean ntrk matched, mean ntrk all seeds (N all 1850)
+    0.002: 171/330 0.52 0.25; 0.005: 322/330 0.98 0.67; 0.01: 329/330 1.00 0.88; 0.02: 330/330 1.00 0.93; 0.03: 330/330 1.01 0.95; 0.05: 330/330 1.02 0.99; 0.07: 330/330 1.07 1.04; 0.1: 330/330 1.13 1.13; 0.15: 330/330 1.32 1.36; 0.2: 330/330 1.57 1.68; 0.3: 330/330 2.32 2.59; 0.4: 330/330 3.49 3.81; 0.5: 330/330 4.93 5.34; 0.7: 330/330 8.58 9.24; 1: 330/330 16.66 17.63
+  a origin all: w: k/N own inside, mean ntrk matched, mean ntrk all seeds (N all 2511)
+    0.002: 293/577 0.51 0.28; 0.005: 559/577 0.97 0.72; 0.01: 573/577 0.99 0.90; 0.02: 575/577 1.00 0.94; 0.03: 577/577 1.01 0.96; 0.05: 577/577 1.03 1.00; 0.07: 577/577 1.07 1.05; 0.1: 577/577 1.14 1.14; 0.15: 577/577 1.33 1.37; 0.2: 577/577 1.60 1.70; 0.3: 577/577 2.42 2.62; 0.4: 577/577 3.61 3.83; 0.5: 577/577 5.02 5.35; 0.7: 577/577 8.82 9.26; 1: 577/577 16.79 17.63
+  b OTS barrel: w: k/N own inside, mean ntrk matched, mean ntrk all seeds (N all 334)
+    0.002: 0/302 0.00 0.00; 0.005: 0/302 0.00 0.00; 0.01: 0/302 0.00 0.00; 0.02: 40/302 0.14 0.13; 0.03: 100/302 0.33 0.31; 0.05: 190/302 0.66 0.61; 0.07: 259/302 0.95 0.87; 0.1: 288/302 1.13 1.02; 0.15: 301/302 1.37 1.26; 0.2: 302/302 1.69 1.61; 0.3: 302/302 2.43 2.37; 0.4: 302/302 3.57 3.53; 0.5: 302/302 5.04 5.04; 0.7: 302/302 9.05 9.06; 1: 302/302 17.24 17.30
+  b OTS overlap: w: k/N own inside, mean ntrk matched, mean ntrk all seeds (N all 203)
+    0.002: 0/143 0.00 0.00; 0.005: 0/143 0.00 0.00; 0.01: 1/143 0.01 0.00; 0.02: 33/143 0.23 0.17; 0.03: 74/143 0.52 0.40; 0.05: 110/143 0.80 0.63; 0.07: 128/143 0.95 0.77; 0.1: 143/143 1.21 1.05; 0.15: 143/143 1.41 1.29; 0.2: 143/143 1.76 1.59; 0.3: 143/143 2.64 2.47; 0.4: 143/143 3.72 3.55; 0.5: 143/143 5.36 5.11; 0.7: 143/143 9.26 8.97; 1: 143/143 17.55 17.17
+  b OTS endcap: w: k/N own inside, mean ntrk matched, mean ntrk all seeds (N all 402)
+    0.002: 1/313 0.00 0.00; 0.005: 21/313 0.07 0.06; 0.01: 74/313 0.24 0.22; 0.02: 189/313 0.61 0.55; 0.03: 265/313 0.87 0.78; 0.05: 300/313 1.00 0.93; 0.07: 310/313 1.05 0.99; 0.1: 313/313 1.16 1.11; 0.15: 313/313 1.35 1.31; 0.2: 313/313 1.61 1.58; 0.3: 313/313 2.42 2.42; 0.4: 313/313 3.58 3.65; 0.5: 313/313 4.95 5.05; 0.7: 313/313 8.81 9.02; 1: 313/313 16.85 17.15
+  b OTS all: w: k/N own inside, mean ntrk matched, mean ntrk all seeds (N all 939)
+    0.002: 1/758 0.00 0.00; 0.005: 21/758 0.03 0.03; 0.01: 75/758 0.10 0.09; 0.02: 262/758 0.35 0.32; 0.03: 439/758 0.59 0.53; 0.05: 600/758 0.83 0.75; 0.07: 697/758 0.99 0.90; 0.1: 744/758 1.16 1.06; 0.15: 757/758 1.37 1.29; 0.2: 758/758 1.67 1.59; 0.3: 758/758 2.46 2.41; 0.4: 758/758 3.60 3.58; 0.5: 758/758 5.06 5.06; 0.7: 758/758 8.99 9.02; 1: 758/758 17.13 17.21
+  b muonsurf barrel: w: k/N own inside, mean ntrk matched, mean ntrk all seeds (N all 334)
+    0.002: 11/302 0.04 0.03; 0.005: 32/302 0.11 0.10; 0.01: 68/302 0.23 0.21; 0.02: 141/302 0.47 0.44; 0.03: 211/302 0.70 0.66; 0.05: 254/302 0.85 0.80; 0.07: 277/302 0.95 0.86; 0.1: 301/302 1.04 0.93; 0.15: 302/302 1.07 1.02; 0.2: 302/302 1.13 1.10; 0.3: 302/302 1.31 1.29; 0.4: 302/302 1.50 1.49; 0.5: 302/302 1.80 1.81; 0.7: 302/302 2.56 2.55; 1: 302/302 3.63 3.63
+  b muonsurf overlap: w: k/N own inside, mean ntrk matched, mean ntrk all seeds (N all 203)
+    0.002: 6/143 0.04 0.04; 0.005: 13/143 0.09 0.07; 0.01: 34/143 0.24 0.20; 0.02: 74/143 0.52 0.40; 0.03: 93/143 0.65 0.49; 0.05: 120/143 0.85 0.67; 0.07: 137/143 0.97 0.84; 0.1: 143/143 1.06 0.95; 0.15: 143/143 1.10 1.02; 0.2: 143/143 1.20 1.13; 0.3: 143/143 1.48 1.34; 0.4: 143/143 1.82 1.73; 0.5: 143/143 2.43 2.24; 0.7: 143/143 3.51 3.20; 1: 143/143 5.20 4.90
+  b muonsurf endcap: w: k/N own inside, mean ntrk matched, mean ntrk all seeds (N all 402)
+    0.002: 3/313 0.01 0.01; 0.005: 26/313 0.08 0.08; 0.01: 107/313 0.34 0.32; 0.02: 251/313 0.81 0.73; 0.03: 295/313 0.96 0.88; 0.05: 309/313 1.01 0.96; 0.07: 312/313 1.06 1.02; 0.1: 313/313 1.16 1.13; 0.15: 313/313 1.31 1.29; 0.2: 313/313 1.62 1.60; 0.3: 313/313 2.28 2.30; 0.4: 313/313 3.28 3.31; 0.5: 313/313 4.48 4.52; 0.7: 313/313 6.77 6.86; 1: 313/313 9.97 10.17
+  b muonsurf all: w: k/N own inside, mean ntrk matched, mean ntrk all seeds (N all 939)
+    0.002: 20/758 0.03 0.02; 0.005: 71/758 0.09 0.08; 0.01: 209/758 0.28 0.26; 0.02: 466/758 0.62 0.56; 0.03: 599/758 0.80 0.72; 0.05: 683/758 0.92 0.84; 0.07: 726/758 1.00 0.92; 0.1: 757/758 1.09 1.02; 0.15: 758/758 1.18 1.14; 0.2: 758/758 1.34 1.32; 0.3: 758/758 1.74 1.73; 0.4: 758/758 2.30 2.32; 0.5: 758/758 3.03 3.07; 0.7: 758/758 4.48 4.54; 1: 758/758 6.54 6.70
+4. Seeds per event: all, truth-matched to a denominator muon, to another stored truth muon, to none (fake) [M].
+   kind a region barrel events 500 seeds 376 matched_denom 120 matched_other 0 fake 256 fake_per_event 0.512 fake_events_ge1 189 fake_l1trk_tp_muon 9 fake_l1trk_tp_other 246 fake_l1trk_no_tp 1
+   kind a region overlap events 500 seeds 285 matched_denom 125 matched_other 0 fake 160 fake_per_event 0.320 fake_events_ge1 127 fake_l1trk_tp_muon 9 fake_l1trk_tp_other 150 fake_l1trk_no_tp 1
+   kind a region endcap events 500 seeds 1850 matched_denom 334 matched_other 4 fake 1512 fake_per_event 3.024 fake_events_ge1 468 fake_l1trk_tp_muon 101 fake_l1trk_tp_other 1378 fake_l1trk_no_tp 33
+   kind a region all events 500 seeds 2511 matched_denom 579 matched_other 4 fake 1928 fake_per_event 3.856 fake_events_ge1 484 fake_l1trk_tp_muon 119 fake_l1trk_tp_other 1774 fake_l1trk_no_tp 35
+   kind b region barrel events 500 seeds 334 matched_denom 284 matched_other 0 fake 50 fake_per_event 0.100 fake_events_ge1 44
+   kind b region overlap events 500 seeds 203 matched_denom 175 matched_other 0 fake 28 fake_per_event 0.056 fake_events_ge1 24
+   kind b region endcap events 500 seeds 402 matched_denom 361 matched_other 2 fake 39 fake_per_event 0.078 fake_events_ge1 33
+   kind b region all events 500 seeds 939 matched_denom 820 matched_other 2 fake 117 fake_per_event 0.234 fake_events_ge1 97

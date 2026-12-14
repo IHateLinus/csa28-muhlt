@@ -1,0 +1,73 @@
+case,region,trk_pt,N,abs_deta_q68,abs_deta_q95,abs_deta_q99,abs_deta_max,abs_dphi_q68,abs_dphi_q95,abs_dphi_q99,abs_dphi_max,dr_q68,dr_q95,dr_q99,dr_max
+a origin,barrel,<2,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,barrel,2-5,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,barrel,5-10,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,barrel,10-20,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,barrel,20-50,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,barrel,>50,120,0.0023981380462646485,0.004917725920677184,0.015889380872249628,0.022143959999084473,0.0012408733367919923,0.0018592357635498046,0.0019601345062255863,0.002225637435913086,0.0026796922227768937,0.004969007438213349,0.015907203801028884,0.022160111161230043
+a origin,overlap,<2,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,overlap,2-5,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,overlap,5-10,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,overlap,10-20,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,overlap,20-50,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,overlap,>50,127,0.0025076961517333986,0.004311758279800414,0.007184224128723139,0.025356173515319824,0.001201944351196289,0.0019045591354370115,0.0020561218261718746,0.002135753631591797,0.0027519270300617785,0.004472692061853155,0.0072447238773992555,0.02544091177790079
+a origin,endcap,<2,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,endcap,2-5,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,endcap,5-10,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,endcap,10-20,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,endcap,20-50,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,endcap,>50,330,0.0021891021728515634,0.003923481702804566,0.0059348034858703515,0.010947227478027344,0.0011658287048339844,0.0017274379730224609,0.0020873236656188954,0.002329587936401367,0.0023715712117175288,0.0041282217195274,0.005962342433187085,0.010978985442048906
+a origin,all,<2,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,all,2-5,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,all,5-10,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,all,10-20,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,all,20-50,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+a origin,all,>50,577,0.00225691556930542,0.004330825805664062,0.0071788501739501985,0.025356173515319824,0.0012005996704101563,0.0018397808074951168,0.0020810127258300785,0.002329587936401367,0.002506881596191803,0.004461520315958996,0.007191563607994621,0.02544091177790079
+b OTS (SA as stored vs track at OTS),barrel,<2,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),barrel,2-5,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),barrel,5-10,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),barrel,10-20,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),barrel,20-50,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),barrel,>50,302,0.051032605171203616,0.09559580385684965,0.11560104332864285,0.1469036340713501,0.018099918365478515,0.02059265375137329,0.02266044139862061,0.13320064544677734,0.0539172357312956,0.09701908246086341,0.12082760712129795,0.17615756846357508
+b OTS (SA as stored vs track at OTS),overlap,<2,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),overlap,2-5,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),overlap,5-10,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),overlap,10-20,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),overlap,20-50,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),overlap,>50,143,0.03597572326660156,0.08571726679801943,0.09260540485382081,0.09320765733718872,0.01876544952392578,0.02070777416229248,0.022386846542358407,0.02306389808654785,0.04014758396184489,0.08801734903227693,0.09448331220937457,0.09517042696028141
+b OTS (SA as stored vs track at OTS),endcap,<2,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),endcap,2-5,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),endcap,5-10,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),endcap,10-20,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),endcap,20-50,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),endcap,>50,313,0.019091491699218754,0.044656801223754886,0.06716185092926025,0.08400654792785645,0.011191606521606445,0.02042455673217772,0.022923641204833985,0.02570366859436035,0.022638210511109823,0.04568531954190743,0.06834668855371522,0.08405303888836464
+b OTS (SA as stored vs track at OTS),all,<2,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),all,2-5,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),all,5-10,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),all,10-20,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),all,20-50,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b OTS (SA as stored vs track at OTS),all,>50,758,0.033191700279712674,0.08232792466878891,0.10479601323604575,0.1469036340713501,0.017744436264038085,0.02064450979232788,0.022816996574401845,0.13320064544677734,0.03740424170468935,0.08381153609124928,0.10592973806066325,0.17615756846357508
+b muon surface (SA vs track at MB1/ME2),barrel,<2,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),barrel,2-5,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),barrel,5-10,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),barrel,10-20,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),barrel,20-50,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),barrel,>50,302,0.028709614276885988,0.0761355310678482,0.09194106221199037,0.09835362434387207,0.0019078254699707033,0.004596030712127684,0.005872490406036378,0.11645984649658203,0.028784633830603545,0.0763627033738565,0.09200695511276577,0.1182655250450085
+b muon surface (SA vs track at MB1/ME2),overlap,<2,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),overlap,2-5,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),overlap,5-10,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),overlap,10-20,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),overlap,20-50,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),overlap,>50,143,0.03225281238555908,0.06682629585266114,0.08670672774314882,0.09066575765609741,0.0021122837066650394,0.004796576499938965,0.00860798835754397,0.010073423385620117,0.03228705299732465,0.06682639717577857,0.08673312227127297,0.09068258513220631
+b muon surface (SA vs track at MB1/ME2),endcap,<2,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),endcap,2-5,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),endcap,5-10,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),endcap,10-20,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),endcap,20-50,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),endcap,>50,313,0.01469476699829102,0.03125128746032715,0.053999514579772895,0.07014167308807373,0.005820188522338867,0.009027624130249021,0.010614757537841796,0.01129007339477539,0.015826007705281968,0.03170190183932281,0.05458512186930829,0.07041663485158817
+b muon surface (SA vs track at MB1/ME2),all,<2,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),all,2-5,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),all,5-10,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),all,10-20,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),all,20-50,0,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+b muon surface (SA vs track at MB1/ME2),all,>50,758,0.02219099998474121,0.06547971963882446,0.08701828777790067,0.09835362434387207,0.0034891796112060548,0.00788067579269409,0.010156934261322019,0.11645984649658203,0.02269205890311975,0.06593451785939965,0.08772990095988012,0.1182655250450085
