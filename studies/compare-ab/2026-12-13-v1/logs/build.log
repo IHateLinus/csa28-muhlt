@@ -1,0 +1,11 @@
+singlemupt10: 500 events from ['/ceph/users/yagil/muhlt/probe-v10/singlemupt10-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/singlemupt10-pre5-pu200-d128-f4to5/probe.root']
+singlemupt10: 862 denominator truth muons
+singlemupt100: 500 events from ['/ceph/users/yagil/muhlt/probe-v10/singlemupt100-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/singlemupt100-pre5-pu200-d128-f4to5/probe.root']
+singlemupt100: 830 denominator truth muons
+zmm: 435 events from ['/ceph/users/yagil/muhlt/probe-v10/zmm-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/zmm-pre5-pu200-d128-f4to5/probe.root']
+zmm: 645 denominator truth muons
+ttbar: 200 events from ['/ceph/users/yagil/muhlt/probe-v10/ttbar-pre5-pu200-d128-f2/probe.root', '/ceph/users/yagil/muhlt/probe-v10/ttbar-pre5-pu200-d128-f3/probe.root']
+ttbar: 125 denominator truth muons
+bstomumu: 586 events from ['/ceph/users/yagil/muhlt/probe-v10/bstomumu-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/bstomumu-pre5-pu200-d128-f4to5/probe.root']
+bstomumu: 1086 denominator truth muons
+per_object.csv: 13407 rows

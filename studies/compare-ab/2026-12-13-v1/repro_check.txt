@@ -1,0 +1,8 @@
+Reproduction of sa_choice_v8 R1, l1sb probe-v10, fallback surfaces, SingleMuPt10 (500 events, ['/ceph/users/yagil/muhlt/probe-v10/singlemupt10-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/singlemupt10-pre5-pu200-d128-f4to5/probe.root'])
+Expected (studies/sa-match/2026-12-13-v8-choice/item3_omtf_fallback.csv, list dedup, rule r1, found_fallback): overlap 130/134, endcap 391/443 (denominator there: with a truth-matched general track)
+  region barrel, denominator all: found 247 of 284
+  region barrel, denominator with_trk: found 247 of 282
+  region endcap, denominator all: found 391 of 444
+  region endcap, denominator with_trk: found 391 of 443
+  region overlap, denominator all: found 130 of 134
+  region overlap, denominator with_trk: found 130 of 134
