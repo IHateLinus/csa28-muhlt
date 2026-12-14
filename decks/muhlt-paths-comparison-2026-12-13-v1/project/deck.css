@@ -13,3 +13,8 @@ p{font-size:32px;line-height:1.35;margin:0;color:#2B3445}
 .cover .sub{color:#C9D3E3}
 .cover .names{color:#9EC2F0}
 .bottom{margin-top:32px}
+.row{display:flex;gap:40px;align-items:flex-start}
+.row img{width:1220px;height:686px;object-fit:contain;background:#FFFFFF}
+.side{width:404px}
+.side li{font-size:28px}
+.backup{background:#EEF1F5}
