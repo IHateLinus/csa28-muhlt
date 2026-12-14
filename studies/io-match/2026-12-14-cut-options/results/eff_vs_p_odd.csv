@@ -1,0 +1,385 @@
+nst,sample,option,f,p_lo,p_hi,muons,passing
+2,SingleMuPt10,option 1,1.0,2.0,3.0,0,0
+2,SingleMuPt10,option 1,1.0,3.0,5.0,0,0
+2,SingleMuPt10,option 1,1.0,5.0,7.0,0,0
+2,SingleMuPt10,option 1,1.0,7.0,10.0,15,15
+2,SingleMuPt10,option 1,1.0,10.0,15.0,141,134
+2,SingleMuPt10,option 1,1.0,15.0,20.0,39,34
+2,SingleMuPt10,option 1,1.0,20.0,30.0,114,114
+2,SingleMuPt10,option 1,1.0,30.0,50.0,103,103
+2,SingleMuPt10,option 1,1.0,50.0,100.0,25,25
+2,SingleMuPt10,option 1,1.0,100.0,200.0,0,0
+2,SingleMuPt10,option 1,1.0,200.0,500.0,0,0
+2,SingleMuPt10,option 1,1.0,500.0,1000.0,0,0
+2,SingleMuPt10,option 2,1.419669454947491,2.0,3.0,0,0
+2,SingleMuPt10,option 2,1.419669454947491,3.0,5.0,0,0
+2,SingleMuPt10,option 2,1.419669454947491,5.0,7.0,0,0
+2,SingleMuPt10,option 2,1.419669454947491,7.0,10.0,15,15
+2,SingleMuPt10,option 2,1.419669454947491,10.0,15.0,141,135
+2,SingleMuPt10,option 2,1.419669454947491,15.0,20.0,39,34
+2,SingleMuPt10,option 2,1.419669454947491,20.0,30.0,114,113
+2,SingleMuPt10,option 2,1.419669454947491,30.0,50.0,103,103
+2,SingleMuPt10,option 2,1.419669454947491,50.0,100.0,25,25
+2,SingleMuPt10,option 2,1.419669454947491,100.0,200.0,0,0
+2,SingleMuPt10,option 2,1.419669454947491,200.0,500.0,0,0
+2,SingleMuPt10,option 2,1.419669454947491,500.0,1000.0,0,0
+2,SingleMuPt10,combined,1.419669454947491,2.0,3.0,0,0
+2,SingleMuPt10,combined,1.419669454947491,3.0,5.0,0,0
+2,SingleMuPt10,combined,1.419669454947491,5.0,7.0,0,0
+2,SingleMuPt10,combined,1.419669454947491,7.0,10.0,15,15
+2,SingleMuPt10,combined,1.419669454947491,10.0,15.0,141,135
+2,SingleMuPt10,combined,1.419669454947491,15.0,20.0,39,34
+2,SingleMuPt10,combined,1.419669454947491,20.0,30.0,114,113
+2,SingleMuPt10,combined,1.419669454947491,30.0,50.0,103,103
+2,SingleMuPt10,combined,1.419669454947491,50.0,100.0,25,25
+2,SingleMuPt10,combined,1.419669454947491,100.0,200.0,0,0
+2,SingleMuPt10,combined,1.419669454947491,200.0,500.0,0,0
+2,SingleMuPt10,combined,1.419669454947491,500.0,1000.0,0,0
+2,SingleMuPt10,release 3 cm,1.0,2.0,3.0,0,0
+2,SingleMuPt10,release 3 cm,1.0,3.0,5.0,0,0
+2,SingleMuPt10,release 3 cm,1.0,5.0,7.0,0,0
+2,SingleMuPt10,release 3 cm,1.0,7.0,10.0,15,6
+2,SingleMuPt10,release 3 cm,1.0,10.0,15.0,141,42
+2,SingleMuPt10,release 3 cm,1.0,15.0,20.0,39,11
+2,SingleMuPt10,release 3 cm,1.0,20.0,30.0,114,84
+2,SingleMuPt10,release 3 cm,1.0,30.0,50.0,103,92
+2,SingleMuPt10,release 3 cm,1.0,50.0,100.0,25,25
+2,SingleMuPt10,release 3 cm,1.0,100.0,200.0,0,0
+2,SingleMuPt10,release 3 cm,1.0,200.0,500.0,0,0
+2,SingleMuPt10,release 3 cm,1.0,500.0,1000.0,0,0
+2,SingleMuPt100,option 1,1.0,2.0,3.0,0,0
+2,SingleMuPt100,option 1,1.0,3.0,5.0,0,0
+2,SingleMuPt100,option 1,1.0,5.0,7.0,0,0
+2,SingleMuPt100,option 1,1.0,7.0,10.0,0,0
+2,SingleMuPt100,option 1,1.0,10.0,15.0,0,0
+2,SingleMuPt100,option 1,1.0,15.0,20.0,0,0
+2,SingleMuPt100,option 1,1.0,20.0,30.0,0,0
+2,SingleMuPt100,option 1,1.0,30.0,50.0,0,0
+2,SingleMuPt100,option 1,1.0,50.0,100.0,13,13
+2,SingleMuPt100,option 1,1.0,100.0,200.0,253,251
+2,SingleMuPt100,option 1,1.0,200.0,500.0,133,133
+2,SingleMuPt100,option 1,1.0,500.0,1000.0,17,17
+2,SingleMuPt100,option 2,3.8916213956054264,2.0,3.0,0,0
+2,SingleMuPt100,option 2,3.8916213956054264,3.0,5.0,0,0
+2,SingleMuPt100,option 2,3.8916213956054264,5.0,7.0,0,0
+2,SingleMuPt100,option 2,3.8916213956054264,7.0,10.0,0,0
+2,SingleMuPt100,option 2,3.8916213956054264,10.0,15.0,0,0
+2,SingleMuPt100,option 2,3.8916213956054264,15.0,20.0,0,0
+2,SingleMuPt100,option 2,3.8916213956054264,20.0,30.0,0,0
+2,SingleMuPt100,option 2,3.8916213956054264,30.0,50.0,0,0
+2,SingleMuPt100,option 2,3.8916213956054264,50.0,100.0,13,13
+2,SingleMuPt100,option 2,3.8916213956054264,100.0,200.0,253,251
+2,SingleMuPt100,option 2,3.8916213956054264,200.0,500.0,133,133
+2,SingleMuPt100,option 2,3.8916213956054264,500.0,1000.0,17,17
+2,SingleMuPt100,combined,3.8916213956054264,2.0,3.0,0,0
+2,SingleMuPt100,combined,3.8916213956054264,3.0,5.0,0,0
+2,SingleMuPt100,combined,3.8916213956054264,5.0,7.0,0,0
+2,SingleMuPt100,combined,3.8916213956054264,7.0,10.0,0,0
+2,SingleMuPt100,combined,3.8916213956054264,10.0,15.0,0,0
+2,SingleMuPt100,combined,3.8916213956054264,15.0,20.0,0,0
+2,SingleMuPt100,combined,3.8916213956054264,20.0,30.0,0,0
+2,SingleMuPt100,combined,3.8916213956054264,30.0,50.0,0,0
+2,SingleMuPt100,combined,3.8916213956054264,50.0,100.0,13,13
+2,SingleMuPt100,combined,3.8916213956054264,100.0,200.0,253,251
+2,SingleMuPt100,combined,3.8916213956054264,200.0,500.0,133,133
+2,SingleMuPt100,combined,3.8916213956054264,500.0,1000.0,17,17
+2,SingleMuPt100,release 3 cm,1.0,2.0,3.0,0,0
+2,SingleMuPt100,release 3 cm,1.0,3.0,5.0,0,0
+2,SingleMuPt100,release 3 cm,1.0,5.0,7.0,0,0
+2,SingleMuPt100,release 3 cm,1.0,7.0,10.0,0,0
+2,SingleMuPt100,release 3 cm,1.0,10.0,15.0,0,0
+2,SingleMuPt100,release 3 cm,1.0,15.0,20.0,0,0
+2,SingleMuPt100,release 3 cm,1.0,20.0,30.0,0,0
+2,SingleMuPt100,release 3 cm,1.0,30.0,50.0,0,0
+2,SingleMuPt100,release 3 cm,1.0,50.0,100.0,13,13
+2,SingleMuPt100,release 3 cm,1.0,100.0,200.0,253,251
+2,SingleMuPt100,release 3 cm,1.0,200.0,500.0,133,132
+2,SingleMuPt100,release 3 cm,1.0,500.0,1000.0,17,17
+2,ZMM,option 1,1.0,2.0,3.0,1,0
+2,ZMM,option 1,1.0,3.0,5.0,0,0
+2,ZMM,option 1,1.0,5.0,7.0,0,0
+2,ZMM,option 1,1.0,7.0,10.0,3,2
+2,ZMM,option 1,1.0,10.0,15.0,5,5
+2,ZMM,option 1,1.0,15.0,20.0,9,9
+2,ZMM,option 1,1.0,20.0,30.0,19,19
+2,ZMM,option 1,1.0,30.0,50.0,85,82
+2,ZMM,option 1,1.0,50.0,100.0,104,103
+2,ZMM,option 1,1.0,100.0,200.0,75,75
+2,ZMM,option 1,1.0,200.0,500.0,15,15
+2,ZMM,option 1,1.0,500.0,1000.0,1,1
+2,ZMM,option 2,1.4622552239666091,2.0,3.0,1,0
+2,ZMM,option 2,1.4622552239666091,3.0,5.0,0,0
+2,ZMM,option 2,1.4622552239666091,5.0,7.0,0,0
+2,ZMM,option 2,1.4622552239666091,7.0,10.0,3,2
+2,ZMM,option 2,1.4622552239666091,10.0,15.0,5,5
+2,ZMM,option 2,1.4622552239666091,15.0,20.0,9,9
+2,ZMM,option 2,1.4622552239666091,20.0,30.0,19,19
+2,ZMM,option 2,1.4622552239666091,30.0,50.0,85,82
+2,ZMM,option 2,1.4622552239666091,50.0,100.0,104,103
+2,ZMM,option 2,1.4622552239666091,100.0,200.0,75,75
+2,ZMM,option 2,1.4622552239666091,200.0,500.0,15,15
+2,ZMM,option 2,1.4622552239666091,500.0,1000.0,1,1
+2,ZMM,combined,1.4622552239666091,2.0,3.0,1,0
+2,ZMM,combined,1.4622552239666091,3.0,5.0,0,0
+2,ZMM,combined,1.4622552239666091,5.0,7.0,0,0
+2,ZMM,combined,1.4622552239666091,7.0,10.0,3,2
+2,ZMM,combined,1.4622552239666091,10.0,15.0,5,5
+2,ZMM,combined,1.4622552239666091,15.0,20.0,9,9
+2,ZMM,combined,1.4622552239666091,20.0,30.0,19,19
+2,ZMM,combined,1.4622552239666091,30.0,50.0,85,82
+2,ZMM,combined,1.4622552239666091,50.0,100.0,104,103
+2,ZMM,combined,1.4622552239666091,100.0,200.0,75,75
+2,ZMM,combined,1.4622552239666091,200.0,500.0,15,15
+2,ZMM,combined,1.4622552239666091,500.0,1000.0,1,1
+2,ZMM,release 3 cm,1.0,2.0,3.0,1,0
+2,ZMM,release 3 cm,1.0,3.0,5.0,0,0
+2,ZMM,release 3 cm,1.0,5.0,7.0,0,0
+2,ZMM,release 3 cm,1.0,7.0,10.0,3,1
+2,ZMM,release 3 cm,1.0,10.0,15.0,5,2
+2,ZMM,release 3 cm,1.0,15.0,20.0,9,6
+2,ZMM,release 3 cm,1.0,20.0,30.0,19,10
+2,ZMM,release 3 cm,1.0,30.0,50.0,85,73
+2,ZMM,release 3 cm,1.0,50.0,100.0,104,102
+2,ZMM,release 3 cm,1.0,100.0,200.0,75,75
+2,ZMM,release 3 cm,1.0,200.0,500.0,15,15
+2,ZMM,release 3 cm,1.0,500.0,1000.0,1,1
+2,BsToMuMu,option 1,1.0,2.0,3.0,13,0
+2,BsToMuMu,option 1,1.0,3.0,5.0,83,11
+2,BsToMuMu,option 1,1.0,5.0,7.0,72,38
+2,BsToMuMu,option 1,1.0,7.0,10.0,83,63
+2,BsToMuMu,option 1,1.0,10.0,15.0,87,77
+2,BsToMuMu,option 1,1.0,15.0,20.0,50,48
+2,BsToMuMu,option 1,1.0,20.0,30.0,44,43
+2,BsToMuMu,option 1,1.0,30.0,50.0,17,17
+2,BsToMuMu,option 1,1.0,50.0,100.0,6,6
+2,BsToMuMu,option 1,1.0,100.0,200.0,0,0
+2,BsToMuMu,option 1,1.0,200.0,500.0,0,0
+2,BsToMuMu,option 1,1.0,500.0,1000.0,0,0
+2,BsToMuMu,option 2,0.7901717038351688,2.0,3.0,13,0
+2,BsToMuMu,option 2,0.7901717038351688,3.0,5.0,83,14
+2,BsToMuMu,option 2,0.7901717038351688,5.0,7.0,72,48
+2,BsToMuMu,option 2,0.7901717038351688,7.0,10.0,83,65
+2,BsToMuMu,option 2,0.7901717038351688,10.0,15.0,87,71
+2,BsToMuMu,option 2,0.7901717038351688,15.0,20.0,50,45
+2,BsToMuMu,option 2,0.7901717038351688,20.0,30.0,44,38
+2,BsToMuMu,option 2,0.7901717038351688,30.0,50.0,17,16
+2,BsToMuMu,option 2,0.7901717038351688,50.0,100.0,6,6
+2,BsToMuMu,option 2,0.7901717038351688,100.0,200.0,0,0
+2,BsToMuMu,option 2,0.7901717038351688,200.0,500.0,0,0
+2,BsToMuMu,option 2,0.7901717038351688,500.0,1000.0,0,0
+2,BsToMuMu,combined,1.031683900777892,2.0,3.0,13,0
+2,BsToMuMu,combined,1.031683900777892,3.0,5.0,83,11
+2,BsToMuMu,combined,1.031683900777892,5.0,7.0,72,39
+2,BsToMuMu,combined,1.031683900777892,7.0,10.0,83,65
+2,BsToMuMu,combined,1.031683900777892,10.0,15.0,87,74
+2,BsToMuMu,combined,1.031683900777892,15.0,20.0,50,48
+2,BsToMuMu,combined,1.031683900777892,20.0,30.0,44,43
+2,BsToMuMu,combined,1.031683900777892,30.0,50.0,17,17
+2,BsToMuMu,combined,1.031683900777892,50.0,100.0,6,6
+2,BsToMuMu,combined,1.031683900777892,100.0,200.0,0,0
+2,BsToMuMu,combined,1.031683900777892,200.0,500.0,0,0
+2,BsToMuMu,combined,1.031683900777892,500.0,1000.0,0,0
+2,BsToMuMu,release 3 cm,1.0,2.0,3.0,13,0
+2,BsToMuMu,release 3 cm,1.0,3.0,5.0,83,1
+2,BsToMuMu,release 3 cm,1.0,5.0,7.0,72,7
+2,BsToMuMu,release 3 cm,1.0,7.0,10.0,83,22
+2,BsToMuMu,release 3 cm,1.0,10.0,15.0,87,38
+2,BsToMuMu,release 3 cm,1.0,15.0,20.0,50,24
+2,BsToMuMu,release 3 cm,1.0,20.0,30.0,44,32
+2,BsToMuMu,release 3 cm,1.0,30.0,50.0,17,14
+2,BsToMuMu,release 3 cm,1.0,50.0,100.0,6,6
+2,BsToMuMu,release 3 cm,1.0,100.0,200.0,0,0
+2,BsToMuMu,release 3 cm,1.0,200.0,500.0,0,0
+2,BsToMuMu,release 3 cm,1.0,500.0,1000.0,0,0
+1,SingleMuPt10,option 1,1.0,2.0,3.0,0,0
+1,SingleMuPt10,option 1,1.0,3.0,5.0,0,0
+1,SingleMuPt10,option 1,1.0,5.0,7.0,0,0
+1,SingleMuPt10,option 1,1.0,7.0,10.0,15,15
+1,SingleMuPt10,option 1,1.0,10.0,15.0,141,139
+1,SingleMuPt10,option 1,1.0,15.0,20.0,39,38
+1,SingleMuPt10,option 1,1.0,20.0,30.0,114,114
+1,SingleMuPt10,option 1,1.0,30.0,50.0,103,103
+1,SingleMuPt10,option 1,1.0,50.0,100.0,25,25
+1,SingleMuPt10,option 1,1.0,100.0,200.0,0,0
+1,SingleMuPt10,option 1,1.0,200.0,500.0,0,0
+1,SingleMuPt10,option 1,1.0,500.0,1000.0,0,0
+1,SingleMuPt10,option 2,1.3803806172498725,2.0,3.0,0,0
+1,SingleMuPt10,option 2,1.3803806172498725,3.0,5.0,0,0
+1,SingleMuPt10,option 2,1.3803806172498725,5.0,7.0,0,0
+1,SingleMuPt10,option 2,1.3803806172498725,7.0,10.0,15,15
+1,SingleMuPt10,option 2,1.3803806172498725,10.0,15.0,141,140
+1,SingleMuPt10,option 2,1.3803806172498725,15.0,20.0,39,37
+1,SingleMuPt10,option 2,1.3803806172498725,20.0,30.0,114,114
+1,SingleMuPt10,option 2,1.3803806172498725,30.0,50.0,103,103
+1,SingleMuPt10,option 2,1.3803806172498725,50.0,100.0,25,25
+1,SingleMuPt10,option 2,1.3803806172498725,100.0,200.0,0,0
+1,SingleMuPt10,option 2,1.3803806172498725,200.0,500.0,0,0
+1,SingleMuPt10,option 2,1.3803806172498725,500.0,1000.0,0,0
+1,SingleMuPt10,combined,1.3803806172498725,2.0,3.0,0,0
+1,SingleMuPt10,combined,1.3803806172498725,3.0,5.0,0,0
+1,SingleMuPt10,combined,1.3803806172498725,5.0,7.0,0,0
+1,SingleMuPt10,combined,1.3803806172498725,7.0,10.0,15,15
+1,SingleMuPt10,combined,1.3803806172498725,10.0,15.0,141,140
+1,SingleMuPt10,combined,1.3803806172498725,15.0,20.0,39,37
+1,SingleMuPt10,combined,1.3803806172498725,20.0,30.0,114,114
+1,SingleMuPt10,combined,1.3803806172498725,30.0,50.0,103,103
+1,SingleMuPt10,combined,1.3803806172498725,50.0,100.0,25,25
+1,SingleMuPt10,combined,1.3803806172498725,100.0,200.0,0,0
+1,SingleMuPt10,combined,1.3803806172498725,200.0,500.0,0,0
+1,SingleMuPt10,combined,1.3803806172498725,500.0,1000.0,0,0
+1,SingleMuPt10,release 3 cm,1.0,2.0,3.0,0,0
+1,SingleMuPt10,release 3 cm,1.0,3.0,5.0,0,0
+1,SingleMuPt10,release 3 cm,1.0,5.0,7.0,0,0
+1,SingleMuPt10,release 3 cm,1.0,7.0,10.0,15,11
+1,SingleMuPt10,release 3 cm,1.0,10.0,15.0,141,59
+1,SingleMuPt10,release 3 cm,1.0,15.0,20.0,39,19
+1,SingleMuPt10,release 3 cm,1.0,20.0,30.0,114,102
+1,SingleMuPt10,release 3 cm,1.0,30.0,50.0,103,103
+1,SingleMuPt10,release 3 cm,1.0,50.0,100.0,25,25
+1,SingleMuPt10,release 3 cm,1.0,100.0,200.0,0,0
+1,SingleMuPt10,release 3 cm,1.0,200.0,500.0,0,0
+1,SingleMuPt10,release 3 cm,1.0,500.0,1000.0,0,0
+1,SingleMuPt100,option 1,1.0,2.0,3.0,0,0
+1,SingleMuPt100,option 1,1.0,3.0,5.0,0,0
+1,SingleMuPt100,option 1,1.0,5.0,7.0,0,0
+1,SingleMuPt100,option 1,1.0,7.0,10.0,0,0
+1,SingleMuPt100,option 1,1.0,10.0,15.0,0,0
+1,SingleMuPt100,option 1,1.0,15.0,20.0,0,0
+1,SingleMuPt100,option 1,1.0,20.0,30.0,0,0
+1,SingleMuPt100,option 1,1.0,30.0,50.0,0,0
+1,SingleMuPt100,option 1,1.0,50.0,100.0,13,13
+1,SingleMuPt100,option 1,1.0,100.0,200.0,253,252
+1,SingleMuPt100,option 1,1.0,200.0,500.0,133,133
+1,SingleMuPt100,option 1,1.0,500.0,1000.0,17,17
+1,SingleMuPt100,option 2,2.833387647554608,2.0,3.0,0,0
+1,SingleMuPt100,option 2,2.833387647554608,3.0,5.0,0,0
+1,SingleMuPt100,option 2,2.833387647554608,5.0,7.0,0,0
+1,SingleMuPt100,option 2,2.833387647554608,7.0,10.0,0,0
+1,SingleMuPt100,option 2,2.833387647554608,10.0,15.0,0,0
+1,SingleMuPt100,option 2,2.833387647554608,15.0,20.0,0,0
+1,SingleMuPt100,option 2,2.833387647554608,20.0,30.0,0,0
+1,SingleMuPt100,option 2,2.833387647554608,30.0,50.0,0,0
+1,SingleMuPt100,option 2,2.833387647554608,50.0,100.0,13,13
+1,SingleMuPt100,option 2,2.833387647554608,100.0,200.0,253,252
+1,SingleMuPt100,option 2,2.833387647554608,200.0,500.0,133,133
+1,SingleMuPt100,option 2,2.833387647554608,500.0,1000.0,17,17
+1,SingleMuPt100,combined,2.833387647554608,2.0,3.0,0,0
+1,SingleMuPt100,combined,2.833387647554608,3.0,5.0,0,0
+1,SingleMuPt100,combined,2.833387647554608,5.0,7.0,0,0
+1,SingleMuPt100,combined,2.833387647554608,7.0,10.0,0,0
+1,SingleMuPt100,combined,2.833387647554608,10.0,15.0,0,0
+1,SingleMuPt100,combined,2.833387647554608,15.0,20.0,0,0
+1,SingleMuPt100,combined,2.833387647554608,20.0,30.0,0,0
+1,SingleMuPt100,combined,2.833387647554608,30.0,50.0,0,0
+1,SingleMuPt100,combined,2.833387647554608,50.0,100.0,13,13
+1,SingleMuPt100,combined,2.833387647554608,100.0,200.0,253,252
+1,SingleMuPt100,combined,2.833387647554608,200.0,500.0,133,133
+1,SingleMuPt100,combined,2.833387647554608,500.0,1000.0,17,17
+1,SingleMuPt100,release 3 cm,1.0,2.0,3.0,0,0
+1,SingleMuPt100,release 3 cm,1.0,3.0,5.0,0,0
+1,SingleMuPt100,release 3 cm,1.0,5.0,7.0,0,0
+1,SingleMuPt100,release 3 cm,1.0,7.0,10.0,0,0
+1,SingleMuPt100,release 3 cm,1.0,10.0,15.0,0,0
+1,SingleMuPt100,release 3 cm,1.0,15.0,20.0,0,0
+1,SingleMuPt100,release 3 cm,1.0,20.0,30.0,0,0
+1,SingleMuPt100,release 3 cm,1.0,30.0,50.0,0,0
+1,SingleMuPt100,release 3 cm,1.0,50.0,100.0,13,13
+1,SingleMuPt100,release 3 cm,1.0,100.0,200.0,253,252
+1,SingleMuPt100,release 3 cm,1.0,200.0,500.0,133,133
+1,SingleMuPt100,release 3 cm,1.0,500.0,1000.0,17,17
+1,ZMM,option 1,1.0,2.0,3.0,1,0
+1,ZMM,option 1,1.0,3.0,5.0,0,0
+1,ZMM,option 1,1.0,5.0,7.0,0,0
+1,ZMM,option 1,1.0,7.0,10.0,3,2
+1,ZMM,option 1,1.0,10.0,15.0,5,5
+1,ZMM,option 1,1.0,15.0,20.0,9,9
+1,ZMM,option 1,1.0,20.0,30.0,19,19
+1,ZMM,option 1,1.0,30.0,50.0,85,85
+1,ZMM,option 1,1.0,50.0,100.0,104,104
+1,ZMM,option 1,1.0,100.0,200.0,75,75
+1,ZMM,option 1,1.0,200.0,500.0,15,15
+1,ZMM,option 1,1.0,500.0,1000.0,1,1
+1,ZMM,option 2,1.4199709476247822,2.0,3.0,1,0
+1,ZMM,option 2,1.4199709476247822,3.0,5.0,0,0
+1,ZMM,option 2,1.4199709476247822,5.0,7.0,0,0
+1,ZMM,option 2,1.4199709476247822,7.0,10.0,3,3
+1,ZMM,option 2,1.4199709476247822,10.0,15.0,5,5
+1,ZMM,option 2,1.4199709476247822,15.0,20.0,9,9
+1,ZMM,option 2,1.4199709476247822,20.0,30.0,19,19
+1,ZMM,option 2,1.4199709476247822,30.0,50.0,85,85
+1,ZMM,option 2,1.4199709476247822,50.0,100.0,104,103
+1,ZMM,option 2,1.4199709476247822,100.0,200.0,75,75
+1,ZMM,option 2,1.4199709476247822,200.0,500.0,15,15
+1,ZMM,option 2,1.4199709476247822,500.0,1000.0,1,1
+1,ZMM,combined,2.1317710349561607,2.0,3.0,1,0
+1,ZMM,combined,2.1317710349561607,3.0,5.0,0,0
+1,ZMM,combined,2.1317710349561607,5.0,7.0,0,0
+1,ZMM,combined,2.1317710349561607,7.0,10.0,3,3
+1,ZMM,combined,2.1317710349561607,10.0,15.0,5,5
+1,ZMM,combined,2.1317710349561607,15.0,20.0,9,9
+1,ZMM,combined,2.1317710349561607,20.0,30.0,19,19
+1,ZMM,combined,2.1317710349561607,30.0,50.0,85,85
+1,ZMM,combined,2.1317710349561607,50.0,100.0,104,103
+1,ZMM,combined,2.1317710349561607,100.0,200.0,75,75
+1,ZMM,combined,2.1317710349561607,200.0,500.0,15,15
+1,ZMM,combined,2.1317710349561607,500.0,1000.0,1,1
+1,ZMM,release 3 cm,1.0,2.0,3.0,1,0
+1,ZMM,release 3 cm,1.0,3.0,5.0,0,0
+1,ZMM,release 3 cm,1.0,5.0,7.0,0,0
+1,ZMM,release 3 cm,1.0,7.0,10.0,3,1
+1,ZMM,release 3 cm,1.0,10.0,15.0,5,3
+1,ZMM,release 3 cm,1.0,15.0,20.0,9,7
+1,ZMM,release 3 cm,1.0,20.0,30.0,19,17
+1,ZMM,release 3 cm,1.0,30.0,50.0,85,83
+1,ZMM,release 3 cm,1.0,50.0,100.0,104,103
+1,ZMM,release 3 cm,1.0,100.0,200.0,75,75
+1,ZMM,release 3 cm,1.0,200.0,500.0,15,15
+1,ZMM,release 3 cm,1.0,500.0,1000.0,1,1
+1,BsToMuMu,option 1,1.0,2.0,3.0,13,0
+1,BsToMuMu,option 1,1.0,3.0,5.0,83,17
+1,BsToMuMu,option 1,1.0,5.0,7.0,72,50
+1,BsToMuMu,option 1,1.0,7.0,10.0,83,71
+1,BsToMuMu,option 1,1.0,10.0,15.0,87,82
+1,BsToMuMu,option 1,1.0,15.0,20.0,50,49
+1,BsToMuMu,option 1,1.0,20.0,30.0,44,43
+1,BsToMuMu,option 1,1.0,30.0,50.0,17,17
+1,BsToMuMu,option 1,1.0,50.0,100.0,6,6
+1,BsToMuMu,option 1,1.0,100.0,200.0,0,0
+1,BsToMuMu,option 1,1.0,200.0,500.0,0,0
+1,BsToMuMu,option 1,1.0,500.0,1000.0,0,0
+1,BsToMuMu,option 2,0.7941068852753259,2.0,3.0,13,0
+1,BsToMuMu,option 2,0.7941068852753259,3.0,5.0,83,21
+1,BsToMuMu,option 2,0.7941068852753259,5.0,7.0,72,56
+1,BsToMuMu,option 2,0.7941068852753259,7.0,10.0,83,70
+1,BsToMuMu,option 2,0.7941068852753259,10.0,15.0,87,77
+1,BsToMuMu,option 2,0.7941068852753259,15.0,20.0,50,49
+1,BsToMuMu,option 2,0.7941068852753259,20.0,30.0,44,40
+1,BsToMuMu,option 2,0.7941068852753259,30.0,50.0,17,16
+1,BsToMuMu,option 2,0.7941068852753259,50.0,100.0,6,6
+1,BsToMuMu,option 2,0.7941068852753259,100.0,200.0,0,0
+1,BsToMuMu,option 2,0.7941068852753259,200.0,500.0,0,0
+1,BsToMuMu,option 2,0.7941068852753259,500.0,1000.0,0,0
+1,BsToMuMu,combined,1.0200118417559223,2.0,3.0,13,0
+1,BsToMuMu,combined,1.0200118417559223,3.0,5.0,83,17
+1,BsToMuMu,combined,1.0200118417559223,5.0,7.0,72,50
+1,BsToMuMu,combined,1.0200118417559223,7.0,10.0,83,72
+1,BsToMuMu,combined,1.0200118417559223,10.0,15.0,87,81
+1,BsToMuMu,combined,1.0200118417559223,15.0,20.0,50,49
+1,BsToMuMu,combined,1.0200118417559223,20.0,30.0,44,43
+1,BsToMuMu,combined,1.0200118417559223,30.0,50.0,17,17
+1,BsToMuMu,combined,1.0200118417559223,50.0,100.0,6,6
+1,BsToMuMu,combined,1.0200118417559223,100.0,200.0,0,0
+1,BsToMuMu,combined,1.0200118417559223,200.0,500.0,0,0
+1,BsToMuMu,combined,1.0200118417559223,500.0,1000.0,0,0
+1,BsToMuMu,release 3 cm,1.0,2.0,3.0,13,0
+1,BsToMuMu,release 3 cm,1.0,3.0,5.0,83,3
+1,BsToMuMu,release 3 cm,1.0,5.0,7.0,72,23
+1,BsToMuMu,release 3 cm,1.0,7.0,10.0,83,42
+1,BsToMuMu,release 3 cm,1.0,10.0,15.0,87,55
+1,BsToMuMu,release 3 cm,1.0,15.0,20.0,50,41
+1,BsToMuMu,release 3 cm,1.0,20.0,30.0,44,40
+1,BsToMuMu,release 3 cm,1.0,30.0,50.0,17,17
+1,BsToMuMu,release 3 cm,1.0,50.0,100.0,6,6
+1,BsToMuMu,release 3 cm,1.0,100.0,200.0,0,0
+1,BsToMuMu,release 3 cm,1.0,200.0,500.0,0,0
+1,BsToMuMu,release 3 cm,1.0,500.0,1000.0,0,0

@@ -1,0 +1,9 @@
+sample,parity,events,other_tracks
+SingleMuPt10,0,250,63819
+SingleMuPt10,1,250,63287
+SingleMuPt100,0,250,63056
+SingleMuPt100,1,250,64214
+ZMM,0,218,57766
+ZMM,1,217,55932
+BsToMuMu,0,254,67180
+BsToMuMu,1,246,65473

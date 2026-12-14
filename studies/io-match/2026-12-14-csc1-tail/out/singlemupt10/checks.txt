@@ -1,0 +1,106 @@
+sample singlemupt10: checks on 1247 selected CSC station-1 chamber rows (chambers.csv)
+
+1. ME1/1 rows 982; distance in track local (x,y) to the nearest row of the other ring of the same track: <0.01 cm 14, 0.01-0.1 776, 0.1-1 190, 1-10 0, >=10 2, no row of the other ring 0
+   paired (distance < 1.0 cm, my choice): 980
+   own best segments: ring1 |eta| max 2.127 (N=199), ring4 |eta| min 2.087 (N=123); boundary used 2.14
+   tail |dx|>10  : N=113, track |eta| in this row's half 31, in the other half 82; of the latter outside the chamber (edgex>0 or edgey>0) 34
+   core |dx|<=10 : N=433, track |eta| in this row's half 356, in the other half 77; of the latter outside the chamber (edgex>0 or edgey>0) 11
+   noseg         : N=436, track |eta| in this row's half 105, in the other half 331; of the latter outside the chamber (edgex>0 or edgey>0) 90
+   rows in the other half with a segment: 159; best class own 10, other 0, none 149; none with |dx|<=10 67, none with |dx|<3 (release cut) 32
+   rows in the right half with a segment: 387; best class own 312, other 0, none 75; none with |dx|<3 23
+   tail rows in the right half: 31, of which track outside the chamber 25; inside: ev 1009 ring 1 eta -1.825 edgex -0.14 edgey -65.30 dx +13.68 own seg in any ME1 row of track True; ev 4145 ring 1 eta -1.761 edgex -0.60 edgey -47.71 dx +19.58 own seg in any ME1 row of track True; ev 4187 ring 4 eta +2.170 edgex -0.33 edgey -27.72 dx -20.40 own seg in any ME1 row of track True; ev 7922 ring 4 eta -2.198 edgex -0.55 edgey -32.57 dx -16.98 own seg in any ME1 row of track True; ev 3984 ring 1 eta -2.131 edgex -5.20 edgey -42.72 dx -13.89 own seg in any ME1 row of track True; ev 3996 ring 1 eta -2.135 edgex -9.20 edgey -33.37 dx +10.04 own seg in any ME1 row of track True
+   of these, with equal edgex and edgey in both rows: 20
+
+2. ME1/1 tail rows 113 (ring1 36, ring4 77); best-segment class: own 0, other 0, none 113
+   own segment (|dx|<10) in the partner row of the other ME1/1 half: 46
+   remaining 67:
+     ev 1006 trk 1284 ring 4 eta +1.914 edgex +1.23 edgey -73.22 best none dx +17.77; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 1009 trk 648 ring 1 eta -1.825 edgex -0.14 edgey -65.30 best none dx +13.68; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 1010 trk 561 ring 1 eta -1.957 edgex +1.95 edgey -63.79 best none dx -28.69; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 1011 trk 576 ring 4 eta -1.606 edgex -18.69 edgey -0.15 best none dx +16.89; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 1011 trk 1296 ring 4 eta +1.606 edgex +0.44 edgey -0.50 best none dx -29.12; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 1018 trk 1366 ring 4 eta +2.015 edgex -1.11 edgey -54.21 best none dx -13.11; partner best none dx +6.95 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 1029 trk 615 ring 1 eta -1.757 edgex +1.07 edgey -49.07 best none dx -28.70; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 1040 trk 552 ring 4 eta -1.586 edgex +4.02 edgey -8.38 best none dx -36.12; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 1049 trk 1197 ring 1 eta +1.697 edgex +2.42 edgey -37.01 best none dx +28.95; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 1051 trk 533 ring 4 eta -1.628 edgex +4.54 edgey -9.15 best none dx +25.73; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 1087 trk 420 ring 1 eta -2.039 edgex +4.22 edgey -48.89 best none dx +23.16; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 1088 trk 473 ring 4 eta -1.706 edgex +2.06 edgey -37.49 best none dx -30.79; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 4116 trk 1223 ring 4 eta +1.769 edgex +5.00 edgey -52.31 best none dx +27.65; partner best none dx +12.63 nseg 3; own seg anywhere in ME1 rows of this track: True
+     ev 4116 trk 1223 ring 1 eta +1.769 edgex +4.96 edgey -52.25 best none dx +12.63; partner best none dx +27.65 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 4145 trk 479 ring 4 eta -1.761 edgex -0.67 edgey -47.78 best none dx +20.86; partner best none dx +19.58 nseg 4; own seg anywhere in ME1 rows of this track: True
+     ev 4145 trk 479 ring 1 eta -1.761 edgex -0.60 edgey -47.71 best none dx +19.58; partner best none dx +20.86 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 4166 trk 497 ring 4 eta -1.704 edgex +0.84 edgey -36.59 best none dx +31.08; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 4177 trk 420 ring 4 eta -1.705 edgex +3.84 edgey -36.86 best none dx +14.68; partner best none dx +36.12 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 4177 trk 420 ring 1 eta -1.705 edgex +3.80 edgey -36.81 best none dx +36.12; partner best none dx +14.68 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 4178 trk 418 ring 1 eta -2.378 edgex +3.57 edgey -8.07 best none dx -11.47; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 4187 trk 1002 ring 4 eta +2.170 edgex -0.33 edgey -27.72 best none dx -20.40; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 4190 trk 1126 ring 4 eta +1.900 edgex +4.80 edgey -70.04 best none dx -21.61; partner best none dx -36.95 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 4190 trk 1126 ring 1 eta +1.900 edgex +4.92 edgey -69.91 best none dx -36.95; partner best none dx -21.61 nseg 4; own seg anywhere in ME1 rows of this track: True
+     ev 7908 trk 1462 ring 4 eta +1.818 edgex -0.28 edgey -52.42 best none dx +13.68; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7914 trk 1576 ring 4 eta +2.454 edgex -4.27 edgey +4.60 best none dx -17.50; partner best none dx -21.39 nseg 1; own seg anywhere in ME1 rows of this track: False
+     ev 7914 trk 1576 ring 1 eta +2.454 edgex -4.36 edgey +4.60 best none dx -21.39; partner best none dx -17.50 nseg 1; own seg anywhere in ME1 rows of this track: False
+     ev 7916 trk 339 ring 4 eta -2.222 edgex +4.61 edgey -22.85 best none dx -18.22; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7922 trk 384 ring 4 eta -2.198 edgex -0.55 edgey -32.57 best none dx -16.98; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7922 trk 1343 ring 1 eta +2.198 edgex +3.31 edgey -23.91 best none dx +21.40; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7923 trk 494 ring 4 eta -2.357 edgex +0.14 edgey -11.54 best none dx -19.37; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7923 trk 1850 ring 4 eta +2.358 edgex +3.88 edgey -9.67 best none dx -15.09; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7935 trk 1549 ring 4 eta +1.985 edgex +0.40 edgey -65.04 best none dx +16.34; partner best none dx +17.90 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 7935 trk 1549 ring 1 eta +1.985 edgex +0.37 edgey -65.01 best none dx +17.90; partner best none dx +16.34 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 7941 trk 484 ring 1 eta -2.335 edgex +3.43 edgey -7.53 best none dx +28.75; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7943 trk 452 ring 4 eta -1.979 edgex +3.76 edgey -64.17 best none dx -30.46; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7946 trk 1206 ring 4 eta +1.744 edgex +2.21 edgey -35.19 best none dx -23.73; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7950 trk 1337 ring 1 eta +2.271 edgex +0.69 edgey -13.52 best none dx +26.73; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7955 trk 311 ring 4 eta -2.178 edgex +0.45 edgey -33.71 best none dx +21.34; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7966 trk 489 ring 4 eta -1.990 edgex +2.83 edgey -58.67 best none dx -25.58; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7975 trk 532 ring 4 eta -1.827 edgex +2.87 edgey -52.98 best none dx -18.16; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 7985 trk 1157 ring 4 eta +1.792 edgex +0.46 edgey -45.65 best none dx +15.17; partner best none dx +37.01 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 7985 trk 1157 ring 1 eta +1.792 edgex +0.56 edgey -45.59 best none dx +37.01; partner best none dx +15.17 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 3902 trk 414 ring 4 eta -1.630 edgex +1.44 edgey -16.06 best none dx +29.48; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 3923 trk 1408 ring 4 eta +1.750 edgex +3.11 edgey -48.85 best none dx +17.17; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: False
+     ev 3929 trk 1342 ring 4 eta +1.990 edgex +0.17 edgey -55.20 best none dx +10.31; partner best none dx +9.01 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 3937 trk 1334 ring 4 eta +1.928 edgex +3.41 edgey -69.21 best none dx -13.92; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 3953 trk 384 ring 4 eta -2.286 edgex +4.08 edgey -13.24 best none dx +16.53; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 3954 trk 524 ring 4 eta -1.884 edgex +2.20 edgey -73.85 best none dx +10.85; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 3964 trk 562 ring 1 eta -1.762 edgex +3.02 edgey -53.09 best none dx -35.92; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 3973 trk 358 ring 4 eta -2.355 edgex +3.19 edgey -11.49 best none dx +11.83; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 3973 trk 1312 ring 4 eta +2.355 edgex +1.53 edgey -10.69 best none dx +18.03; partner best none dx -2.50 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 3976 trk 1701 ring 4 eta +2.342 edgex +3.04 edgey -5.89 best none dx -14.96; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 3980 trk 1546 ring 1 eta +2.273 edgex +4.64 edgey -20.59 best none dx -28.75; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 8202 trk 1310 ring 4 eta +1.711 edgex +1.89 edgey -36.26 best none dx +22.67; partner best none dx +8.04 nseg 3; own seg anywhere in ME1 rows of this track: True
+     ev 8209 trk 380 ring 4 eta -2.493 edgex +3.90 edgey +4.14 best none dx -12.39; partner best none dx -31.73 nseg 1; own seg anywhere in ME1 rows of this track: False
+     ev 8209 trk 380 ring 1 eta -2.493 edgex +3.89 edgey +4.15 best none dx -31.73; partner best none dx -12.39 nseg 4; own seg anywhere in ME1 rows of this track: False
+     ev 8209 trk 1537 ring 1 eta +2.494 edgex +1.63 edgey +4.59 best none dx -18.10; partner best none dx -4.12 nseg 1; own seg anywhere in ME1 rows of this track: False
+     ev 8210 trk 477 ring 4 eta -1.959 edgex +2.19 edgey -61.88 best none dx -14.95; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 8225 trk 1410 ring 4 eta +1.727 edgex +3.96 edgey -32.67 best none dx -30.41; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 8231 trk 326 ring 4 eta -2.467 edgex +3.05 edgey +1.21 best none dx -12.21; partner best none dx +0.72 nseg 1; own seg anywhere in ME1 rows of this track: False
+     ev 8235 trk 1513 ring 4 eta +2.251 edgex +3.85 edgey -18.20 best none dx +25.41; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 8238 trk 247 ring 4 eta -2.439 edgex -0.68 edgey +3.36 best none dx +10.45; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 8262 trk 362 ring 4 eta -2.034 edgex +3.27 edgey -47.44 best none dx +19.69; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+     ev 8262 trk 1114 ring 4 eta +2.033 edgex +4.15 edgey -58.33 best none dx -18.23; partner best none dx -19.14 nseg 4; own seg anywhere in ME1 rows of this track: True
+     ev 8262 trk 1114 ring 1 eta +2.033 edgex +4.02 edgey -58.39 best none dx -19.14; partner best none dx -18.23 nseg 1; own seg anywhere in ME1 rows of this track: True
+     ev 8286 trk 377 ring 1 eta -2.413 edgex -2.01 edgey +0.04 best none dx +12.23; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: False
+     ev 8290 trk 486 ring 1 eta -1.740 edgex +0.13 edgey -36.23 best none dx -19.45; partner best noseg dx +nan nseg 0; own seg anywhere in ME1 rows of this track: True
+   rows whose best segment is own, |trk_eta| quantiles: ring1 N=199 q10 1.64 q50 1.82 q90 2.04 max 2.13 | ring4 N=123 q10 2.15 q50 2.27 q90 2.39 max 2.46
+
+3. |dy| of best segment [cm]
+   core (|dx|<=10): N=640 q10 0.22 q50 1.61 q90 33.44 max 143.12
+   tail (|dx|>10):  N=122 q10 9.27 q50 53.24 q90 113.79 max 137.83
+   tail ME1/1 none: N=113 q10 12.05 q50 54.42 q90 115.84 max 137.83
+   tail own:        N=8 q10 0.27 q50 10.29 q90 22.00 max 22.22
+   best-segment nown (hits owned by the best signal muon) in tail none rows: [114] (index = nown)
+
+4. tail rows with the track outside the chamber (edgex>0 or edgey>0): 60; with an own segment |dx|<10 in another station-1 row of the same track: 52
+
+5. ME1/3 rows with own best segment: 42
+   p 0-20: q*dx N=42 q10 -6.75 q50 -0.16 q90 12.72 max 21.33; n(q*dx<0) 21, n(|dx|>10) 8, nown/nhit of tail rows ['6/6', '6/6', '5/5', '6/6', '5/5', '6/6', '6/6', '6/6']
+   ME1/3 own tail rows (|dx|>10): ev 1008 q -1 p 15.2 eta +0.998 dx -15.58 pullx -1.8(dx/track xerr) track xerr 8.88; ev 1030 q -1 p 15.7 eta -1.027 dx -21.33 pullx -2.6(dx/track xerr) track xerr 8.22; ev 1083 q -1 p 14.9 eta +0.937 dx -10.66 pullx -1.1(dx/track xerr) track xerr 9.60; ev 4165 q -1 p 15.8 eta -1.026 dx +20.14 pullx +2.5(dx/track xerr) track xerr 8.14; ev 3918 q -1 p 15.4 eta +0.991 dx -16.18 pullx -1.8(dx/track xerr) track xerr 8.98; ev 3942 q +1 p 14.0 eta -0.898 dx +12.95 pullx +1.2(dx/track xerr) track xerr 10.87; ev 8232 q -1 p 15.7 eta -1.018 dx -14.25 pullx -1.7(dx/track xerr) track xerr 8.28; ev 8244 q +1 p 15.1 eta +0.947 dx -12.77 pullx -1.3(dx/track xerr) track xerr 9.49
+
+6. paired ME1/1 rows: |edgex(ring1)-edgex(ring4)| N=980 q10 0.00 q50 0.03 q90 0.08 max 0.14; |edgey diff| N=980 q10 0.01 q50 0.05 q90 0.10 max 0.19
+
+7. all tail rows, exclusive classes (first that applies)
+   A own segment of the muon, far from the track: 8; own segment |dx|<10 in another station-1 row of the same track 0
+   B ME1/1 half the track does not cross (by |eta|), track inside chamber bounds: 48; own segment |dx|<10 in another station-1 row of the same track 48
+   C ME1/1 half the track does not cross (by |eta|), track outside chamber bounds: 34; own segment |dx|<10 in another station-1 row of the same track 29
+   D track outside chamber bounds (within the 5 cm preselection): 26; own segment |dx|<10 in another station-1 row of the same track 23
+   E other: right half, track inside: 6; own segment |dx|<10 in another station-1 row of the same track 6

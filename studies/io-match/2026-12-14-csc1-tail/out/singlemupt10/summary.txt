@@ -1,0 +1,399 @@
+sample singlemupt10, events read 500, probe-v11b-pilot, ioMaxAbsDx 50 cm
+selection: trk_tp>=0, prompt tp (rxy<1 cm), trk_pt>2, CSC station 1 chamber rows; best = min |dx|
+chamber rows selected 1247, distinct tracks 556
+
+|dx| of best segment [cm], by ring and ownership (all track p)
+group                                  N    q50    q90    q95    q99    max  n>10
+ME1/1b(ring1) own                    199   0.83   1.83   2.19   3.12   3.33     0
+ME1/1b(ring1) other                    0    nan    nan    nan    nan    nan     0
+ME1/1b(ring1) none                    79   8.56  28.71  32.15  36.96  37.01    36
+ME1/1b(ring1) noseg                  212
+ME1/1b(ring1) any                    490   1.03  13.55  23.19  35.97  37.01    36
+ME1/2 own                            167   1.54   4.18   5.09   7.98   9.41     0
+ME1/2 other                            0    nan    nan    nan    nan    nan     0
+ME1/2 none                             6   2.60  23.78  34.17  42.49  44.57     1
+ME1/2 noseg                           40
+ME1/2 any                            213   1.56   4.21   5.16   8.50  44.57     1
+ME1/3 own                             42   5.34  14.12  16.15  20.84  21.33     8
+ME1/3 other                            0    nan    nan    nan    nan    nan     0
+ME1/3 none                             1   0.15   0.15   0.15   0.15   0.15     0
+ME1/3 noseg                            9
+ME1/3 any                             52   4.98  13.99  16.12  20.83  21.33     8
+ME1/1a(ring4) own                    123   0.32   0.98   1.30   1.75   2.10     0
+ME1/1a(ring4) other                    0    nan    nan    nan    nan    nan     0
+ME1/1a(ring4) none                   145  10.55  22.69  28.04  30.95  36.12    77
+ME1/1a(ring4) noseg                  224
+ME1/1a(ring4) any                    492   1.19  18.22  22.92  30.57  36.12    77
+all rings own                        531   0.88   3.61   5.48  12.89  21.33     8
+all rings other                        0    nan    nan    nan    nan    nan     0
+all rings none                       231   9.66  25.58  29.30  36.70  44.57   114
+all rings noseg                      485
+all rings any                       1247   1.30  15.57  20.84  30.90  44.57   122
+
+|dx| of best segment [cm] vs track p [GeV], by ring (all ownership classes; own/other/none counts)
+ring                  p bin     N   own   oth  none    q50    q90    q99  n>10 n>10 own n>10 oth n>10 none
+ME1/1b(ring1)         20-30    98    82     0    16   1.00   3.39  35.93     7        0        0         7
+ME1/1b(ring1)         30-40   127   110     0    17   0.84   2.25  34.80     7        0        0         7
+ME1/1b(ring1)         40-60    50     7     0    43   7.85  23.53  28.75    20        0        0        20
+ME1/1b(ring1)        60-100     3     0     0     3  18.10  29.00  31.45     2        0        0         2
+ME1/2                  0-20    32    29     0     3   2.81   6.23   8.07     0        0        0         0
+ME1/2                 20-30   141   138     0     3   1.50   3.81   8.71     1        0        0         1
+ME1/3                  0-20    43    42     0     1   4.98  13.99  20.83     8        8        0         0
+ME1/1a(ring4)         20-30    48     0     0    48  13.87  29.23  33.75    32        0        0        32
+ME1/1a(ring4)         30-40    56     0     0    56  10.33  20.05  27.78    29        0        0        29
+ME1/1a(ring4)         40-60   161   122     0    39   0.39   9.44  20.78    15        0        0        15
+ME1/1a(ring4)        60-100     3     1     0     2   4.12  10.74  12.22     1        0        0         1
+
+TAIL |dx|>10: 122 chamber rows
+    39  none | ME1/1a(ring4) | track inside chamber | own seg in other ME1 row | own seg in this row: 0
+    34  none | ME1/1a(ring4) | track outside chamber | own seg in other ME1 row | own seg in this row: 0
+    17  none | ME1/1b(ring1) | track outside chamber | own seg in other ME1 row | own seg in this row: 0
+    15  none | ME1/1b(ring1) | track inside chamber | own seg in other ME1 row | own seg in this row: 0
+     8  own | ME1/3 | track inside chamber | no own seg in other ME1 row | own seg in this row: 1
+     4  none | ME1/1a(ring4) | track outside chamber | no own seg in other ME1 row | own seg in this row: 0
+     4  none | ME1/1b(ring1) | track outside chamber | no own seg in other ME1 row | own seg in this row: 0
+     1  none | ME1/2 | track outside chamber | own seg in other ME1 row | own seg in this row: 0
+
+TAIL rows in detail (track; this row; the other station-1 CSC rows of the same track)
+- ev 1003 trk 405 pt 9.8 eta -2.334 phi +2.494 p 50.8 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row  57 ME1/1b(ring1)  x   +7.11 y  -67.20 edgex   -3.72 edgey   -8.05 nseg 1   <- tail row
+        seg dx  -16.04 dy  +67.07 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 35135232
+    row  54 ME1/1a(ring4)  x  -13.74 y  -62.14 edgex   +2.43 edgey  -13.11 nseg 0
+    row  55 ME1/1a(ring4)  x   +7.08 y  -67.23 edgex   -3.75 edgey   -8.02 nseg 6
+        seg dx   -0.12 dy   +0.10 own   seg_tp  1 nhit 6 nown 5 phi/zed 11 mask 236873472
+        seg dx   -0.30 dy   -0.04 none  seg_tp -1 nhit 4 nown 1 phi/zed 11 mask 134611200
+        seg dx   +0.97 dy  +10.86 own   seg_tp  1 nhit 4 nown 2 phi/zed 11 mask 135921920
+        seg dx   +1.28 dy  +23.01 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 135921920
+        seg dx  -14.41 dy   +8.07 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 1677568
+        seg dx  -15.87 dy  +32.50 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 1573120
+    row  56 ME1/1b(ring1)  x  -13.86 y  -62.06 edgex   +2.54 edgey  -13.19 nseg 1
+        seg dx   +7.62 dy  +43.27 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 169484032
+- ev 1006 trk 1284 pt 9.9 eta +1.914 phi -0.550 p 34.5 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row 295 ME1/1a(ring4)  x  +12.23 y   -6.17 edgex   -4.40 edgey  -69.08 nseg 2   <- tail row
+        seg dx  -19.60 dy  -50.21 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 169745152
+        seg dx  -20.55 dy  -33.99 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 136185088
+    row 296 ME1/1a(ring4)  x  -18.63 y   +2.03 edgex   +1.23 edgey  -73.22 nseg 2
+        seg dx  +17.77 dy  -65.39 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 33558272
+        seg dx  +17.89 dy  -66.34 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 4352
+    row 297 ME1/1b(ring1)  x  +12.17 y   -6.19 edgex   -4.45 edgey  -69.06 nseg 1
+        seg dx   -1.44 dy   -0.78 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+    row 298 ME1/1b(ring1)  x  -18.62 y   +2.12 edgex   +1.20 edgey  -73.13 nseg 0
+- ev 1006 trk 1284 pt 9.9 eta +1.914 phi -0.550 p 34.5 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row 296 ME1/1a(ring4)  x  -18.63 y   +2.03 edgex   +1.23 edgey  -73.22 nseg 2   <- tail row
+        seg dx  +17.77 dy  -65.39 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 33558272
+        seg dx  +17.89 dy  -66.34 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 4352
+    row 295 ME1/1a(ring4)  x  +12.23 y   -6.17 edgex   -4.40 edgey  -69.08 nseg 2
+        seg dx  -19.60 dy  -50.21 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 169745152
+        seg dx  -20.55 dy  -33.99 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 136185088
+    row 297 ME1/1b(ring1)  x  +12.17 y   -6.19 edgex   -4.45 edgey  -69.06 nseg 1
+        seg dx   -1.44 dy   -0.78 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+    row 298 ME1/1b(ring1)  x  -18.62 y   +2.12 edgex   +1.20 edgey  -73.13 nseg 0
+- ev 1008 trk 1234 pt 9.9 eta +0.998 phi +0.637 p 15.2 q -1 tp 1 (ntp 2, tp_nst_csc 1)
+    row 317 ME1/3          x  +17.64 y   -6.87 edgex  -20.73 edgey  -76.44 nseg 1   <- tail row
+        seg dx  -15.58 dy   +7.61 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 1009 trk 648 pt 9.9 eta -1.825 phi -2.071 p 31.4 q +1 tp 0 (ntp 2, tp_nst_csc 3)
+    row 240 ME1/1a(ring4)  x  +17.19 y  +19.66 edgex   -1.89 edgey  -55.59 nseg 1   <- tail row
+        seg dx  -23.04 dy  -71.76 none  seg_tp -1 nhit 5 nown 0 phi/zed 11 mask 33562368
+    row 239 ME1/1a(ring4)  x  -18.07 y   +9.89 edgex   -0.08 edgey  -65.36 nseg 0
+    row 241 ME1/1b(ring1)  x  -18.02 y   +9.95 edgex   -0.14 edgey  -65.30 nseg 1
+        seg dx  +13.68 dy  -13.97 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 34873088
+    row 242 ME1/1b(ring1)  x  +17.17 y  +19.68 edgex   -1.91 edgey  -55.57 nseg 1
+        seg dx   +0.04 dy   +1.97 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 1009 trk 648 pt 9.9 eta -1.825 phi -2.071 p 31.4 q +1 tp 0 (ntp 2, tp_nst_csc 3)
+    row 241 ME1/1b(ring1)  x  -18.02 y   +9.95 edgex   -0.14 edgey  -65.30 nseg 1   <- tail row
+        seg dx  +13.68 dy  -13.97 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 34873088
+    row 239 ME1/1a(ring4)  x  -18.07 y   +9.89 edgex   -0.08 edgey  -65.36 nseg 0
+    row 240 ME1/1a(ring4)  x  +17.19 y  +19.66 edgex   -1.89 edgey  -55.59 nseg 1
+        seg dx  -23.04 dy  -71.76 none  seg_tp -1 nhit 5 nown 0 phi/zed 11 mask 33562368
+    row 242 ME1/1b(ring1)  x  +17.17 y  +19.68 edgex   -1.91 edgey  -55.57 nseg 1
+        seg dx   +0.04 dy   +1.97 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 1010 trk 561 pt 9.7 eta -1.957 phi -0.884 p 35.1 q +1 tp 0 (ntp 2, tp_nst_csc 4)
+    row 149 ME1/1a(ring4)  x  -11.67 y   -2.58 edgex   -5.29 edgey  -72.67 nseg 1   <- tail row
+        seg dx  +20.41 dy  -43.10 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 34610944
+    row 150 ME1/1a(ring4)  x  +18.14 y  -11.56 edgex   +2.02 edgey  -63.69 nseg 0
+    row 151 ME1/1b(ring1)  x  -11.69 y   -2.53 edgex   -5.28 edgey  -72.72 nseg 1
+        seg dx   -1.32 dy   -1.08 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 235863808
+    row 152 ME1/1b(ring1)  x  +18.07 y  -11.46 edgex   +1.95 edgey  -63.79 nseg 1
+        seg dx  -28.69 dy   -5.47 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 34676480
+- ev 1010 trk 561 pt 9.7 eta -1.957 phi -0.884 p 35.1 q +1 tp 0 (ntp 2, tp_nst_csc 4)
+    row 152 ME1/1b(ring1)  x  +18.07 y  -11.46 edgex   +1.95 edgey  -63.79 nseg 1   <- tail row
+        seg dx  -28.69 dy   -5.47 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 34676480
+    row 149 ME1/1a(ring4)  x  -11.67 y   -2.58 edgex   -5.29 edgey  -72.67 nseg 1
+        seg dx  +20.41 dy  -43.10 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 34610944
+    row 150 ME1/1a(ring4)  x  +18.14 y  -11.56 edgex   +2.02 edgey  -63.69 nseg 0
+    row 151 ME1/1b(ring1)  x  -11.69 y   -2.53 edgex   -5.28 edgey  -72.72 nseg 1
+        seg dx   -1.32 dy   -1.08 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 235863808
+- ev 1011 trk 576 pt 10.1 eta -1.606 phi -0.463 p 26.1 q -1 tp 1 (ntp 2, tp_nst_csc 3)
+    row 202 ME1/1a(ring4)  x   -5.65 y  +75.10 edgex  -18.69 edgey   -0.15 nseg 1   <- tail row
+        seg dx  +16.89 dy -127.09 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 168435456
+    row 203 ME1/1b(ring1)  x   -5.71 y  +75.13 edgex  -18.63 edgey   -0.12 nseg 0
+    row 204 ME1/2          x  -11.46 y  -73.54 edgex  -15.43 edgey  -14.82 nseg 3
+        seg dx   -2.86 dy   +1.47 own   seg_tp  1 nhit 4 nown 4 phi/zed 11 mask 236873472
+        seg dx   -2.98 dy   +1.40 own   seg_tp  1 nhit 5 nown 5 phi/zed 11 mask 136253696
+        seg dx   -5.11 dy   +3.11 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 136218880
+- ev 1011 trk 1296 pt 10.0 eta +1.606 phi +2.678 p 26.0 q +1 tp 0 (ntp 2, tp_nst_csc 3)
+    row 247 ME1/1a(ring4)  x  +24.75 y  +74.75 edgex   +0.44 edgey   -0.50 nseg 1   <- tail row
+        seg dx  -29.12 dy -107.92 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 35135232
+    row 248 ME1/1a(ring4)  x  -17.70 y  +63.04 edgex   -5.49 edgey  -12.21 nseg 0
+    row 249 ME1/1b(ring1)  x  +24.79 y  +74.74 edgex   +0.48 edgey   -0.51 nseg 0
+    row 250 ME1/1b(ring1)  x  -17.71 y  +63.23 edgex   -5.50 edgey  -12.02 nseg 3
+        seg dx   +1.84 dy   +1.04 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236877568
+        seg dx   +7.30 dy  -83.01 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 135956736
+        seg dx  +32.71 dy  -68.52 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 524544
+    row 251 ME1/2          x  +23.87 y  -73.68 edgex   -3.00 edgey  -14.68 nseg 0
+    row 252 ME1/2          x  -25.70 y  -85.31 edgex   -0.09 edgey   -3.05 nseg 1
+        seg dx   +2.91 dy   +2.25 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 169811712
+- ev 1012 trk 1142 pt 10.1 eta +1.701 phi +0.985 p 28.6 q -1 tp 1 (ntp 2, tp_nst_csc 3)
+    row 246 ME1/1a(ring4)  x  +14.20 y  +50.52 edgex   -7.81 edgey  -24.73 nseg 1   <- tail row
+        seg dx  -11.65 dy -113.90 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 34086656
+    row 247 ME1/1b(ring1)  x  +14.21 y  +50.56 edgex   -7.80 edgey  -24.69 nseg 1
+        seg dx   +1.06 dy   +1.16 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 1018 trk 462 pt 10.3 eta -2.015 phi -2.965 p 39.1 q +1 tp 0 (ntp 2, tp_nst_csc 4)
+    row  95 ME1/1a(ring4)  x  +12.66 y  -24.32 edgex   -2.24 edgey  -50.93 nseg 2   <- tail row
+        seg dx  -22.70 dy  -31.72 none  seg_tp -1 nhit 5 nown 0 phi/zed 11 mask 169745152
+        seg dx  -24.28 dy  -11.96 none  seg_tp -1 nhit 5 nown 0 phi/zed 11 mask 136185088
+    row  94 ME1/1a(ring4)  x  -15.00 y  -16.59 edgex   -0.64 edgey  -58.66 nseg 0
+    row  96 ME1/1b(ring1)  x  -14.97 y  -16.58 edgex   -0.66 edgey  -58.67 nseg 0
+    row  97 ME1/1b(ring1)  x  +12.67 y  -24.30 edgex   -2.23 edgey  -50.95 nseg 1
+        seg dx   -0.07 dy   -1.37 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 1018 trk 1366 pt 10.2 eta +2.015 phi +0.177 p 38.8 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row 337 ME1/1a(ring4)  x  +14.11 y  -21.04 edgex   -1.11 edgey  -54.21 nseg 4   <- tail row
+        seg dx  -13.11 dy  -26.42 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 33556224
+        seg dx  -13.12 dy  -31.60 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 256
+        seg dx  -20.02 dy  -35.47 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 6400
+        seg dx  -20.28 dy  -30.02 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 256
+    row 338 ME1/1a(ring4)  x  -14.09 y  -13.13 edgex   -1.88 edgey  -62.12 nseg 1
+        seg dx  +15.47 dy  -50.77 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 169746176
+    row 339 ME1/1b(ring1)  x  +14.12 y  -21.02 edgex   -1.10 edgey  -54.23 nseg 1
+        seg dx   +6.95 dy  +87.39 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 167911168
+    row 340 ME1/1b(ring1)  x  -14.05 y  -13.14 edgex   -1.91 edgey  -62.11 nseg 1
+        seg dx   +2.08 dy   +0.22 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 1018 trk 1366 pt 10.2 eta +2.015 phi +0.177 p 38.8 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row 338 ME1/1a(ring4)  x  -14.09 y  -13.13 edgex   -1.88 edgey  -62.12 nseg 1   <- tail row
+        seg dx  +15.47 dy  -50.77 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 169746176
+    row 337 ME1/1a(ring4)  x  +14.11 y  -21.04 edgex   -1.11 edgey  -54.21 nseg 4
+        seg dx  -13.11 dy  -26.42 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 33556224
+        seg dx  -13.12 dy  -31.60 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 256
+        seg dx  -20.02 dy  -35.47 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 6400
+        seg dx  -20.28 dy  -30.02 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 256
+    row 339 ME1/1b(ring1)  x  +14.12 y  -21.02 edgex   -1.10 edgey  -54.23 nseg 1
+        seg dx   +6.95 dy  +87.39 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 167911168
+    row 340 ME1/1b(ring1)  x  -14.05 y  -13.14 edgex   -1.91 edgey  -62.11 nseg 1
+        seg dx   +2.08 dy   +0.22 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 1027 trk 343 pt 10.4 eta -2.393 phi -2.692 p 57.5 q -1 tp 1 (ntp 2, tp_nst_csc 3)
+    row  27 ME1/1b(ring1)  x   +1.92 y  -73.16 edgex   -8.34 edgey   -2.09 nseg 1   <- tail row
+        seg dx  -13.49 dy  +99.60 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 35135232
+    row  26 ME1/1a(ring4)  x   +2.00 y  -73.20 edgex   -8.26 edgey   -2.05 nseg 6
+        seg dx   -0.29 dy   +3.35 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 235842304
+        seg dx   -0.30 dy   +3.31 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 136201472
+        seg dx   -3.90 dy   +3.63 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 134611200
+        seg dx   -3.95 dy   +6.01 none  seg_tp -1 nhit 5 nown 0 phi/zed 11 mask 135659776
+        seg dx   +4.95 dy   +0.22 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 136184064
+        seg dx   +5.01 dy   +1.21 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 135205120
+- ev 1029 trk 615 pt 9.9 eta -1.757 phi -0.736 p 29.6 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row 179 ME1/1a(ring4)  x  -17.47 y  +36.87 edgex   -3.25 edgey  -38.38 nseg 2   <- tail row
+        seg dx  +15.65 dy  -78.93 none  seg_tp -1 nhit 5 nown 0 phi/zed 11 mask 33556224
+        seg dx  +15.77 dy  -87.82 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 1054976
+    row 180 ME1/1a(ring4)  x  +20.78 y  +26.19 edgex   +1.08 edgey  -49.06 nseg 0
+    row 181 ME1/1b(ring1)  x  -17.51 y  +36.95 edgex   -3.21 edgey  -38.30 nseg 2
+        seg dx   +0.52 dy   +0.55 own   seg_tp  1 nhit 4 nown 4 phi/zed 11 mask 235859712
+        seg dx   +1.46 dy   -0.60 none  seg_tp -1 nhit 6 nown 1 phi/zed 11 mask 135205120
+    row 182 ME1/1b(ring1)  x  +20.77 y  +26.18 edgex   +1.07 edgey  -49.07 nseg 1
+        seg dx  -28.70 dy  -25.22 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 169746176
+- ev 1029 trk 615 pt 9.9 eta -1.757 phi -0.736 p 29.6 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row 182 ME1/1b(ring1)  x  +20.77 y  +26.18 edgex   +1.07 edgey  -49.07 nseg 1   <- tail row
+        seg dx  -28.70 dy  -25.22 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 169746176
+    row 179 ME1/1a(ring4)  x  -17.47 y  +36.87 edgex   -3.25 edgey  -38.38 nseg 2
+        seg dx  +15.65 dy  -78.93 none  seg_tp -1 nhit 5 nown 0 phi/zed 11 mask 33556224
+        seg dx  +15.77 dy  -87.82 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 1054976
+    row 180 ME1/1a(ring4)  x  +20.78 y  +26.19 edgex   +1.08 edgey  -49.06 nseg 0
+    row 181 ME1/1b(ring1)  x  -17.51 y  +36.95 edgex   -3.21 edgey  -38.30 nseg 2
+        seg dx   +0.52 dy   +0.55 own   seg_tp  1 nhit 4 nown 4 phi/zed 11 mask 235859712
+        seg dx   +1.46 dy   -0.60 none  seg_tp -1 nhit 6 nown 1 phi/zed 11 mask 135205120
+- ev 1030 trk 556 pt 10.0 eta -1.027 phi +0.801 p 15.7 q -1 tp 1 (ntp 2, tp_nst_csc 2)
+    row 264 ME1/3          x   -7.09 y  -29.80 edgex  -29.28 edgey  -53.51 nseg 1   <- tail row
+        seg dx  -21.33 dy   -0.36 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 1036 trk 652 pt 10.2 eta -1.610 phi -3.135 p 26.5 q +1 tp 0 (ntp 2, tp_nst_csc 3)
+    row 273 ME1/1a(ring4)  x  -12.54 y  +62.81 edgex  -10.63 edgey  -12.44 nseg 1   <- tail row
+        seg dx  +10.61 dy -107.62 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 33562368
+    row 274 ME1/1b(ring1)  x  -12.56 y  +62.88 edgex  -10.63 edgey  -12.37 nseg 1
+        seg dx   +0.64 dy   +2.17 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236388096
+    row 275 ME1/2          x   -9.61 y  -84.91 edgex  -16.21 edgey   -3.45 nseg 1
+        seg dx   +1.54 dy   +4.06 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 169811712
+- ev 1040 trk 552 pt 10.1 eta -1.586 phi -2.594 p 25.6 q +1 tp 0 (ntp 2, tp_nst_csc 4)
+    row 151 ME1/1a(ring4)  x  +27.58 y  +66.87 edgex   +4.02 edgey   -8.38 nseg 1   <- tail row
+        seg dx  -36.12 dy -116.32 none  seg_tp -1 nhit 5 nown 0 phi/zed 11 mask 35135232
+    row 152 ME1/1b(ring1)  x  +27.49 y  +66.95 edgex   +3.92 edgey   -8.30 nseg 0
+    row 153 ME1/2          x  -12.64 y  -67.12 edgex  -14.85 edgey  -21.24 nseg 1
+        seg dx   -3.81 dy   +3.42 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 1043 trk 368 pt 9.9 eta -2.217 phi -0.589 p 46.1 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row  40 ME1/1b(ring1)  x   -0.60 y  -52.02 edgex  -11.67 edgey  -23.23 nseg 1   <- tail row
+        seg dx  -23.40 dy +126.20 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 169746176
+    row  39 ME1/1a(ring4)  x   -0.60 y  -52.00 edgex  -11.68 edgey  -23.25 nseg 2
+        seg dx   -0.03 dy   -1.80 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+        seg dx  +11.63 dy   -6.05 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 136184064
+- ev 1049 trk 1197 pt 10.2 eta +1.697 phi +2.396 p 28.7 q -1 tp 1 (ntp 2, tp_nst_csc 3)
+    row 230 ME1/1b(ring1)  x  -23.27 y  +38.24 edgex   +2.42 edgey  -37.01 nseg 1   <- tail row
+        seg dx  +28.95 dy  -37.05 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 169746176
+    row 227 ME1/1a(ring4)  x  +17.09 y  +49.81 edgex   -4.85 edgey  -25.44 nseg 0
+    row 228 ME1/1a(ring4)  x  -23.27 y  +38.07 edgex   +2.44 edgey  -37.18 nseg 0
+    row 229 ME1/1b(ring1)  x  +17.15 y  +49.78 edgex   -4.79 edgey  -25.47 nseg 1
+        seg dx   +1.83 dy   -0.52 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 1051 trk 533 pt 9.8 eta -1.628 phi +2.420 p 26.0 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row 168 ME1/1a(ring4)  x  -28.03 y  +66.10 edgex   +4.54 edgey   -9.15 nseg 1   <- tail row
+        seg dx  +25.73 dy -137.53 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 169746176
+    row 169 ME1/1a(ring4)  x  +15.87 y  +55.35 edgex   -6.59 edgey  -19.90 nseg 0
+    row 170 ME1/1b(ring1)  x  -28.14 y  +66.19 edgex   +4.65 edgey   -9.06 nseg 0
+    row 171 ME1/1b(ring1)  x  +15.91 y  +55.44 edgex   -6.56 edgey  -19.81 nseg 1
+        seg dx   +1.53 dy   +0.64 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+    row 172 ME1/2          x  +13.52 y  -93.15 edgex  -11.53 edgey   +4.79 nseg 0
+- ev 1051 trk 1288 pt 10.0 eta +1.629 phi -0.721 p 26.3 q +1 tp 0 (ntp 2, tp_nst_csc 4)
+    row 208 ME1/1a(ring4)  x   +4.92 y  +58.68 edgex  -17.86 edgey  -16.57 nseg 1   <- tail row
+        seg dx  -10.55 dy -120.52 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 169746176
+    row 209 ME1/1b(ring1)  x   +4.92 y  +58.80 edgex  -17.87 edgey  -16.45 nseg 1
+        seg dx   -0.60 dy   -1.64 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+    row 210 ME1/2          x   +0.75 y  -90.07 edgex  -24.59 edgey   +1.71 nseg 0
+- ev 1055 trk 601 pt 10.0 eta -1.936 phi -0.477 p 35.4 q +1 tp 0 (ntp 2, tp_nst_csc 4)
+    row 138 ME1/1a(ring4)  x   +7.89 y   -9.96 edgex   -8.38 edgey  -65.29 nseg 2   <- tail row
+        seg dx  -11.33 dy  -49.75 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 35396352
+        seg dx  -11.45 dy  -46.60 none  seg_tp -1 nhit 5 nown 0 phi/zed 11 mask 1836288
+    row 139 ME1/1b(ring1)  x   +7.88 y   -9.97 edgex   -8.38 edgey  -65.28 nseg 1
+        seg dx   +0.17 dy   -0.76 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 1078 trk 1361 pt 9.8 eta +1.858 phi -0.724 p 32.1 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row 281 ME1/1a(ring4)  x  +16.05 y  +15.39 edgex   -2.63 edgey  -59.86 nseg 1   <- tail row
+        seg dx  -17.39 dy  -87.34 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 169746176
+    row 282 ME1/1a(ring4)  x  -18.21 y   +5.94 edgex   +0.44 edgey  -69.31 nseg 0
+    row 283 ME1/1b(ring1)  x  +16.18 y  +15.52 edgex   -2.51 edgey  -59.73 nseg 1
+        seg dx   -0.08 dy   +0.19 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+    row 284 ME1/1b(ring1)  x  -18.27 y   +5.90 edgex   +0.50 edgey  -69.35 nseg 0
+- ev 1083 trk 1279 pt 10.1 eta +0.937 phi -2.376 p 14.9 q -1 tp 1 (ntp 2, tp_nst_csc 1)
+    row 305 ME1/3          x  -10.53 y  +37.52 edgex  -31.71 edgey  -43.64 nseg 4   <- tail row
+        seg dx  -10.66 dy  -15.02 own   seg_tp  1 nhit 5 nown 5 phi/zed 11 mask 236856064
+        seg dx  -11.58 dy  +11.93 none  seg_tp -1 nhit 5 nown 0 phi/zed 11 mask 136201472
+        seg dx  +19.24 dy  -14.53 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 136288512
+        seg dx  +19.62 dy  +12.42 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 136184064
+- ev 1087 trk 420 pt 10.0 eta -2.039 phi -2.064 p 39.2 q +1 tp 0 (ntp 2, tp_nst_csc 4)
+    row  60 ME1/1b(ring1)  x  -18.92 y  -26.36 edgex   +4.22 edgey  -48.89 nseg 1   <- tail row
+        seg dx  +23.16 dy  +40.99 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 169484032
+    row  58 ME1/1a(ring4)  x  -18.97 y  -26.40 edgex   +4.27 edgey  -48.85 nseg 0
+    row  59 ME1/1a(ring4)  x   +9.27 y  -17.77 edgex   -6.26 edgey  -57.48 nseg 0
+    row  61 ME1/1b(ring1)  x   +9.24 y  -17.76 edgex   -6.29 edgey  -57.49 nseg 3
+        seg dx   -0.42 dy   -0.29 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+        seg dx   -0.92 dy   +1.33 none  seg_tp -1 nhit 4 nown 1 phi/zed 11 mask 136184064
+        seg dx   -2.81 dy   +1.82 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 134611200
+- ev 1088 trk 473 pt 10.0 eta -1.706 phi +0.190 p 28.5 q +1 tp 0 (ntp 2, tp_nst_csc 3)
+    row 212 ME1/1a(ring4)  x  -15.21 y  +49.42 edgex   -6.69 edgey  -25.83 nseg 1   <- tail row
+        seg dx  +18.93 dy -108.96 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 34610944
+    row 213 ME1/1a(ring4)  x  +22.85 y  +37.76 edgex   +2.06 edgey  -37.49 nseg 1
+        seg dx  -30.79 dy -107.44 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 33562368
+    row 214 ME1/1b(ring1)  x  -15.23 y  +49.43 edgex   -6.68 edgey  -25.82 nseg 1
+        seg dx   -1.42 dy   -2.24 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+    row 215 ME1/1b(ring1)  x  +22.86 y  +37.78 edgex   +2.06 edgey  -37.47 nseg 0
+- ev 1088 trk 473 pt 10.0 eta -1.706 phi +0.190 p 28.5 q +1 tp 0 (ntp 2, tp_nst_csc 3)
+    row 213 ME1/1a(ring4)  x  +22.85 y  +37.76 edgex   +2.06 edgey  -37.49 nseg 1   <- tail row
+        seg dx  -30.79 dy -107.44 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 33562368
+    row 212 ME1/1a(ring4)  x  -15.21 y  +49.42 edgex   -6.69 edgey  -25.83 nseg 1
+        seg dx  +18.93 dy -108.96 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 34610944
+    row 214 ME1/1b(ring1)  x  -15.23 y  +49.43 edgex   -6.68 edgey  -25.82 nseg 1
+        seg dx   -1.42 dy   -2.24 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+    row 215 ME1/1b(ring1)  x  +22.86 y  +37.78 edgex   +2.06 edgey  -37.47 nseg 0
+- ev 4116 trk 1223 pt 9.9 eta +1.769 phi +1.340 p 29.8 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row 367 ME1/1a(ring4)  x  -24.38 y  +22.94 edgex   +5.00 edgey  -52.31 nseg 1   <- tail row
+        seg dx  +27.65 dy  -54.32 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 34086656
+    row 366 ME1/1a(ring4)  x  +13.14 y  +34.17 edgex   -7.31 edgey  -41.08 nseg 3
+        seg dx   -4.71 dy -104.07 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 168467200
+        seg dx   -6.42 dy  -99.54 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 134350080
+        seg dx   -8.23 dy -104.05 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 134349056
+    row 368 ME1/1b(ring1)  x  +13.15 y  +34.22 edgex   -7.31 edgey  -41.03 nseg 1
+        seg dx   +0.99 dy   +0.72 own   seg_tp  1 nhit 5 nown 5 phi/zed 11 mask 101547776
+    row 369 ME1/1b(ring1)  x  -24.35 y  +23.00 edgex   +4.96 edgey  -52.25 nseg 3
+        seg dx  +12.63 dy  -31.43 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 34080512
+        seg dx  +27.63 dy  -54.59 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 526592
+        seg dx  +28.34 dy  -22.78 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 528640
+- ev 4116 trk 1223 pt 9.9 eta +1.769 phi +1.340 p 29.8 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row 369 ME1/1b(ring1)  x  -24.35 y  +23.00 edgex   +4.96 edgey  -52.25 nseg 3   <- tail row
+        seg dx  +12.63 dy  -31.43 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 34080512
+        seg dx  +27.63 dy  -54.59 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 526592
+        seg dx  +28.34 dy  -22.78 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 528640
+    row 366 ME1/1a(ring4)  x  +13.14 y  +34.17 edgex   -7.31 edgey  -41.08 nseg 3
+        seg dx   -4.71 dy -104.07 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 168467200
+        seg dx   -6.42 dy  -99.54 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 134350080
+        seg dx   -8.23 dy -104.05 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 134349056
+    row 367 ME1/1a(ring4)  x  -24.38 y  +22.94 edgex   +5.00 edgey  -52.31 nseg 1
+        seg dx  +27.65 dy  -54.32 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 34086656
+    row 368 ME1/1b(ring1)  x  +13.15 y  +34.22 edgex   -7.31 edgey  -41.03 nseg 1
+        seg dx   +0.99 dy   +0.72 own   seg_tp  1 nhit 5 nown 5 phi/zed 11 mask 101547776
+- ev 4132 trk 1449 pt 10.4 eta +2.350 phi -2.179 p 54.8 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row 429 ME1/1b(ring1)  x   -2.96 y  -62.72 edgex   -8.30 edgey  -12.53 nseg 1   <- tail row
+        seg dx  +16.11 dy  +54.42 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 168959744
+    row 428 ME1/1a(ring4)  x   -2.88 y  -62.59 edgex   -8.39 edgey  -12.66 nseg 3
+        seg dx   +0.57 dy   +0.00 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 235859712
+        seg dx   +1.37 dy   -0.64 none  seg_tp -1 nhit 3 nown 1 phi/zed 11 mask 134680832
+        seg dx   +1.64 dy   +0.59 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 135135488
+- ev 4140 trk 561 pt 10.1 eta -1.679 phi +1.626 p 28.0 q +1 tp 0 (ntp 2, tp_nst_csc 3)
+    row 305 ME1/1a(ring4)  x  +14.99 y  +43.94 edgex   -6.39 edgey  -31.31 nseg 2   <- tail row
+        seg dx  -22.28 dy -103.18 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 33557248
+        seg dx  -24.28 dy  -72.32 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 5376
+    row 304 ME1/1a(ring4)  x  -24.43 y  +54.45 edgex   +2.05 edgey  -20.80 nseg 0
+    row 306 ME1/1b(ring1)  x  -24.41 y  +54.38 edgex   +2.04 edgey  -20.87 nseg 0
+    row 307 ME1/1b(ring1)  x  +14.97 y  +43.97 edgex   -6.42 edgey  -31.28 nseg 1
+        seg dx   +0.41 dy   +0.67 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 4145 trk 479 pt 10.0 eta -1.761 phi -0.667 p 29.8 q +1 tp 0 (ntp 2, tp_nst_csc 4)
+    row 220 ME1/1a(ring4)  x  -19.15 y  +27.47 edgex   -0.67 edgey  -47.78 nseg 1   <- tail row
+        seg dx  +20.86 dy  -96.34 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 35397376
+    row 221 ME1/1a(ring4)  x  +19.25 y  +37.82 edgex   -1.55 edgey  -37.43 nseg 1
+        seg dx  -16.11 dy -101.01 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 33562368
+    row 222 ME1/1b(ring1)  x  -19.22 y  +27.54 edgex   -0.60 edgey  -47.71 nseg 4
+        seg dx  +19.58 dy  -14.95 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 35390208
+        seg dx  +19.64 dy  +14.46 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 1840384
+        seg dx  +34.14 dy  -23.42 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 1835264
+        seg dx  +36.42 dy   +5.07 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 788736
+    row 223 ME1/1b(ring1)  x  +19.21 y  +37.87 edgex   -1.59 edgey  -37.38 nseg 2
+        seg dx   -1.24 dy   -0.40 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+        seg dx   -4.53 dy  -40.48 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 134349056
+- ev 4145 trk 479 pt 10.0 eta -1.761 phi -0.667 p 29.8 q +1 tp 0 (ntp 2, tp_nst_csc 4)
+    row 221 ME1/1a(ring4)  x  +19.25 y  +37.82 edgex   -1.55 edgey  -37.43 nseg 1   <- tail row
+        seg dx  -16.11 dy -101.01 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 33562368
+    row 220 ME1/1a(ring4)  x  -19.15 y  +27.47 edgex   -0.67 edgey  -47.78 nseg 1
+        seg dx  +20.86 dy  -96.34 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 35397376
+    row 222 ME1/1b(ring1)  x  -19.22 y  +27.54 edgex   -0.60 edgey  -47.71 nseg 4
+        seg dx  +19.58 dy  -14.95 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 35390208
+        seg dx  +19.64 dy  +14.46 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 1840384
+        seg dx  +34.14 dy  -23.42 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 1835264
+        seg dx  +36.42 dy   +5.07 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 788736
+    row 223 ME1/1b(ring1)  x  +19.21 y  +37.87 edgex   -1.59 edgey  -37.38 nseg 2
+        seg dx   -1.24 dy   -0.40 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+        seg dx   -4.53 dy  -40.48 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 134349056
+- ev 4145 trk 479 pt 10.0 eta -1.761 phi -0.667 p 29.8 q +1 tp 0 (ntp 2, tp_nst_csc 4)
+    row 222 ME1/1b(ring1)  x  -19.22 y  +27.54 edgex   -0.60 edgey  -47.71 nseg 4   <- tail row
+        seg dx  +19.58 dy  -14.95 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 35390208
+        seg dx  +19.64 dy  +14.46 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 1840384
+        seg dx  +34.14 dy  -23.42 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 1835264
+        seg dx  +36.42 dy   +5.07 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 788736
+    row 220 ME1/1a(ring4)  x  -19.15 y  +27.47 edgex   -0.67 edgey  -47.78 nseg 1
+        seg dx  +20.86 dy  -96.34 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 35397376
+    row 221 ME1/1a(ring4)  x  +19.25 y  +37.82 edgex   -1.55 edgey  -37.43 nseg 1
+        seg dx  -16.11 dy -101.01 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 33562368
+    row 223 ME1/1b(ring1)  x  +19.21 y  +37.87 edgex   -1.59 edgey  -37.38 nseg 2
+        seg dx   -1.24 dy   -0.40 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 236977920
+        seg dx   -4.53 dy  -40.48 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 134349056
+- ev 4145 trk 1218 pt 9.9 eta +1.761 phi +2.474 p 29.7 q -1 tp 1 (ntp 2, tp_nst_csc 4)
+    row 280 ME1/1a(ring4)  x   -6.60 y  +23.87 edgex  -12.87 edgey  -51.38 nseg 1   <- tail row
+        seg dx  +14.19 dy  -93.81 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 34086656
+    row 281 ME1/1b(ring1)  x   -6.60 y  +24.01 edgex  -12.89 edgey  -51.24 nseg 1
+        seg dx   -1.34 dy   +2.26 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 4147 trk 589 pt 10.1 eta -1.672 phi -0.264 p 27.8 q -1 tp 1 (ntp 2, tp_nst_csc 3)
+    row 203 ME1/1a(ring4)  x   -7.20 y  +45.63 edgex  -14.35 edgey  -29.62 nseg 1   <- tail row
+        seg dx  +13.55 dy  -91.47 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 169746176
+    row 204 ME1/1b(ring1)  x   -7.20 y  +45.57 edgex  -14.34 edgey  -29.68 nseg 1
+        seg dx   -1.50 dy   -0.66 own   seg_tp  1 nhit 6 nown 6 phi/zed 11 mask 236977920
+- ev 4147 trk 1430 pt 9.9 eta +1.672 phi +2.877 p 27.4 q +1 tp 0 (ntp 2, tp_nst_csc 3)
+    row 274 ME1/1a(ring4)  x  -11.02 y  +58.86 edgex  -11.78 edgey  -16.39 nseg 2   <- tail row
+        seg dx  +11.93 dy -104.34 none  seg_tp -1 nhit 3 nown 0 phi/zed 11 mask 33562368
+        seg dx  +19.63 dy -106.28 none  seg_tp -1 nhit 4 nown 0 phi/zed 11 mask 256
+    row 275 ME1/1b(ring1)  x  -10.99 y  +58.98 edgex  -11.82 edgey  -16.27 nseg 4
+        seg dx   +1.83 dy   -1.48 own   seg_tp  0 nhit 6 nown 6 phi/zed 11 mask 101545728
+        seg dx   +4.82 dy  -79.61 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 1607936
+        seg dx  +19.80 dy  -71.34 none  seg_tp -1 nhit 6 nown 0 phi/zed 11 mask 256
+        seg dx  +24.23 dy  +11.24 none  seg_tp -1 nhit 5 nown 0 phi/zed 11 mask 262400
+    row 276 ME1/2          x  -17.23 y  -92.68 edgex   -7.86 edgey   +4.32 nseg 0
