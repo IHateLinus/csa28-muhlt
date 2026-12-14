@@ -1,0 +1,12 @@
+io match plots v1: SingleMuPt10, 100 events, CMSSW_20_1_0_pre5 PU200 D128, tracks pT > 2 GeV, |dx| < 3 cm
+files: ['/ceph/users/yagil/muhlt/probe-v11-pilot/singlemupt10-100ev_numEvent100.root']
+chamber rows 23645, segment rows 2690
+prompt truth muons pT>2 |eta|<2.4: 174; with a general track pT>2: 173; with >=1 matched DT/CSC segment: 119
+matched DT+CSC stations (rows 0..4+) vs stations with sim hits DT+CSC (cols 0..4+):
+      0     4     4    18    28
+      0     0     0    12    12
+      0     0     3     6    16
+      0     0     0    13    12
+      0     0     0     0    45
+muon track: per pT bin [(2, 0, 0), (3, 0, 0), (4, 0, 0), (5, 0, 0), (7, 61, 109), (10, 61, 90), (15, 0, 0), (20, 0, 0), (30, 0, 0), (50, 0, 0), (100, 0, 0)]
+other track: per pT bin [(2, 788, 19089), (3, 169, 4419), (4, 39, 1226), (5, 24, 690), (7, 5, 197), (10, 1, 64), (15, 0, 20), (20, 1, 4), (30, 0, 5), (50, 1, 1), (100, 0, 0)]

@@ -11,6 +11,11 @@
 // The SA swim to the OTS (l1sa_ots_*, v1-v6) is removed. Instead: tracks are propagated out to muon
 // surfaces (MB1 cylinder, ME1 and ME2 planes, radii and z from the muon geometry), the truth muon's own
 // sim hits give its position per station, and KMTF is rerun from the stored stubs to read phi at the vertex.
+// v11 14 Dec 2026: inside-out muon matching. A copy of the release HLT tracker-muon builder (MuonIdProducer,
+// hltPhase2L3MuonsNoID) is run on hltGeneralTracks alone with the stored DT, CSC and GEM segments (no L1 input, no
+// outside-in input). Segment match on local x by |dx| < maxAbsDx only (A. Yagil 14 Dec: "use only dx cut and store
+// pull value"). Stored per chamber crossed and per matched segment (io_ch_*, io_seg_*), keyed by the general-track
+// index (trk_* arrays). Tracks with no matched DT/CSC segment are not in the builder output, so they have no io_ entry.
 
 #include <cmath>
 #include <map>
@@ -49,6 +54,7 @@
 #include "DataFormats/MuonDetId/interface/CSCDetId.h"
 #include "DataFormats/MuonDetId/interface/RPCDetId.h"
 #include "DataFormats/MuonDetId/interface/GEMDetId.h"
+#include "DataFormats/MuonDetId/interface/MuonSubdetId.h"
 #include "SimDataFormats/Associations/interface/TrackToTrackingParticleAssociator.h"
 #include "SimDataFormats/Associations/interface/TTTrackAssociationMap.h"
 #include "DataFormats/L1TrackTrigger/interface/TTTypes.h"
@@ -161,6 +167,17 @@ private:
   // Path A HLT muons
   std::vector<float> l3Pt_, l3Eta_, l3Phi_;
   std::vector<int> l3Q_, l3Type_;
+  // v11: inside-out matching (tracker muons built from hltGeneralTracks); not read when the tag is empty
+  bool useIo_ = false;
+  edm::EDGetTokenT<reco::MuonCollection> ioTok_;
+  // per chamber crossed: track index, det (1 DT, 2 CSC, 3 GEM, 4 ME0), station, wheel or ring, track local x, y and
+  // their errors, edge distances (negative inside), number of matched segments
+  std::vector<int> ioChTrk_, ioChDet_, ioChSt_, ioChRing_, ioChNSeg_;
+  std::vector<float> ioChX_, ioChY_, ioChXErr_, ioChYErr_, ioChEdgeX_, ioChEdgeY_;
+  // per matched segment: chamber row (io_ch_ index), dx = segment x - track x, pull_x = dx / sqrt(errors added in
+  // quadrature, -999 when an error is 0), dy, pull_y, arbitration mask (reco::MuonSegmentMatch), hasPhi, hasZed
+  std::vector<int> ioSegCh_, ioSegMask_, ioSegHasPhi_, ioSegHasZed_;
+  std::vector<float> ioSegDx_, ioSegPullX_, ioSegDy_, ioSegPullY_;
 };
 
 MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
@@ -194,6 +211,11 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
     l1SbDisplTok_ = consumes<l1t::SAMuonCollection>(p.getParameter<edm::InputTag>("l1SbMuonsDisplaced"));
   } else
     edm::LogWarning("MuhltProbe") << "l1SbMuonsPrompt empty: l1sb_* branches stay empty";
+  useIo_ = !p.getParameter<edm::InputTag>("ioMuons").label().empty();
+  if (useIo_)
+    ioTok_ = consumes<reco::MuonCollection>(p.getParameter<edm::InputTag>("ioMuons"));
+  else
+    edm::LogWarning("MuhltProbe") << "ioMuons empty: io_* branches stay empty";  // FIXME none: switch for v10 reproduction
   usesResource("TFileService");
   for (const auto& tag : p.getParameter<std::vector<edm::InputTag>>("muonSimHits"))
     muSimHitToks_.push_back(consumes<edm::PSimHitContainer>(tag));
@@ -246,6 +268,11 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
   B("l2_tp", l2Tp_); B("l2_tp_pdg", l2TpPdg_); B("l2_tp_qual", l2TpQual_);
   B("l2_ots_eta", l2OtsEta_); B("l2_ots_phi", l2OtsPhi_); B("l2_ots_r", l2OtsR_); B("l2_ots_z", l2OtsZ_);
   B("l3_pt", l3Pt_); B("l3_eta", l3Eta_); B("l3_phi", l3Phi_); B("l3_q", l3Q_); B("l3_type", l3Type_);
+  B("io_ch_trk", ioChTrk_); B("io_ch_det", ioChDet_); B("io_ch_st", ioChSt_); B("io_ch_ring", ioChRing_);
+  B("io_ch_nseg", ioChNSeg_); B("io_ch_x", ioChX_); B("io_ch_y", ioChY_); B("io_ch_xerr", ioChXErr_);
+  B("io_ch_yerr", ioChYErr_); B("io_ch_edgex", ioChEdgeX_); B("io_ch_edgey", ioChEdgeY_);
+  B("io_seg_ch", ioSegCh_); B("io_seg_mask", ioSegMask_); B("io_seg_hasphi", ioSegHasPhi_); B("io_seg_haszed", ioSegHasZed_);
+  B("io_seg_dx", ioSegDx_); B("io_seg_pullx", ioSegPullX_); B("io_seg_dy", ioSegDy_); B("io_seg_pully", ioSegPullY_);
 #undef B
 }
 
@@ -344,6 +371,10 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
     v->clear();
   gtName_.clear();
   gtPass_.clear();
+  for (auto* v : {&ioChTrk_, &ioChDet_, &ioChSt_, &ioChRing_, &ioChNSeg_, &ioSegCh_, &ioSegMask_, &ioSegHasPhi_, &ioSegHasZed_})
+    v->clear();
+  for (auto* v : {&ioChX_, &ioChY_, &ioChXErr_, &ioChYErr_, &ioChEdgeX_, &ioChEdgeY_, &ioSegDx_, &ioSegPullX_, &ioSegDy_, &ioSegPullY_})
+    v->clear();
   for (auto& a : tpSt_)
     for (auto& v : a)
       v.clear();
@@ -706,6 +737,63 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
     l3Phi_.push_back(m.phi());
     l3Q_.push_back(m.charge());
     l3Type_.push_back(m.type());
+  }
+
+  // v11: inside-out matching from the tracker-muon builder run on the general tracks
+  if (useIo_) {
+    for (const auto& m : ev.get(ioTok_)) {
+      if (m.innerTrack().isNull())
+        continue;
+      // the builder input is the same hltGeneralTracks product as trk_*: the ref key is the trk_ index
+      if (trkH->empty() || m.innerTrack().id() != trkH->refAt(0).id()) {
+        edm::LogWarning("MuhltProbe") << "io muon track is not from the general tracks; skipped";  // should not happen
+        continue;
+      }
+      const int ti = m.innerTrack().key();
+      for (const auto& ch : m.matches()) {
+        const int det = ch.detector() == MuonSubdetId::DT    ? 1
+                        : ch.detector() == MuonSubdetId::CSC ? 2
+                        : ch.detector() == MuonSubdetId::GEM ? 3
+                        : ch.detector() == MuonSubdetId::ME0 ? 4
+                        : ch.detector() == MuonSubdetId::RPC ? 5
+                                                             : 0;
+        const int row = ioChTrk_.size();
+        ioChTrk_.push_back(ti);
+        ioChDet_.push_back(det);
+        ioChSt_.push_back(ch.station());
+        int ring = -99;
+        if (det == 1)
+          ring = DTChamberId(ch.id).wheel();
+        else if (det == 2)
+          ring = CSCDetId(ch.id).ring();
+        else if (det == 3)
+          ring = GEMDetId(ch.id).ring();
+        ioChRing_.push_back(ring);
+        ioChX_.push_back(ch.x);
+        ioChY_.push_back(ch.y);
+        ioChXErr_.push_back(ch.xErr);
+        ioChYErr_.push_back(ch.yErr);
+        ioChEdgeX_.push_back(ch.edgeX);
+        ioChEdgeY_.push_back(ch.edgeY);
+        int nseg = 0;
+        for (const auto* segs : {&ch.segmentMatches, &ch.gemMatches, &ch.me0Matches}) {
+          for (const auto& sg : *segs) {
+            ++nseg;
+            ioSegCh_.push_back(row);
+            ioSegMask_.push_back(sg.mask);
+            ioSegHasPhi_.push_back(sg.hasPhi() ? 1 : 0);
+            ioSegHasZed_.push_back(sg.hasZed() ? 1 : 0);
+            const float dx = sg.x - ch.x, dy = sg.y - ch.y;
+            ioSegDx_.push_back(dx);
+            ioSegDy_.push_back(dy);
+            const float ex = std::hypot(sg.xErr, ch.xErr), ey = std::hypot(sg.yErr, ch.yErr);
+            ioSegPullX_.push_back(sg.xErr > 0 && ch.xErr > 0 ? dx / ex : -999.f);
+            ioSegPullY_.push_back(sg.yErr > 0 && ch.yErr > 0 ? dy / ey : -999.f);
+          }
+        }
+        ioChNSeg_.push_back(nseg);
+      }
+    }
   }
 
   tree_->Fill();

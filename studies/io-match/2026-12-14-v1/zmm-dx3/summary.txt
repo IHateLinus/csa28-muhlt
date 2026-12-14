@@ -1,0 +1,12 @@
+io match plots v1: ZMM, 84 events, CMSSW_20_1_0_pre5 PU200 D128, tracks pT > 2 GeV, |dx| < 3 cm
+files: ['/ceph/users/yagil/muhlt/probe-v11-pilot/zmm-100ev_numEvent100.root']
+chamber rows 19488, segment rows 2445
+prompt truth muons pT>2 |eta|<2.4: 131; with a general track pT>2: 131; with >=1 matched DT/CSC segment: 127
+matched DT+CSC stations (rows 0..4+) vs stations with sim hits DT+CSC (cols 0..4+):
+      0     0     0     2     2
+      0     0     0     2     6
+      0     0     5     5     3
+      0     0     0    34     7
+      0     0     0     0    65
+muon track: per pT bin [(2, 0, 0), (3, 0, 0), (4, 0, 0), (5, 1, 4), (7, 3, 4), (10, 4, 6), (15, 7, 13), (20, 19, 27), (30, 76, 94), (50, 16, 19), (100, 1, 1)]
+other track: per pT bin [(2, 650, 16043), (3, 141, 3729), (4, 37, 1160), (5, 23, 591), (7, 12, 185), (10, 3, 49), (15, 0, 10), (20, 0, 9), (30, 0, 4), (50, 0, 2), (100, 0, 0)]

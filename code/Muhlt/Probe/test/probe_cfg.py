@@ -6,6 +6,10 @@
 # v10 (13 Dec 2026): the bypass cleaner also treats two stubs of different track finders as the same stub if they are in
 #   the same chamber and |dphi| <= bypassInterStubDPhiMax (default 0.001 rad, A. Yagil 13 Dec 13:07 PT, "try it but I want
 #   to see the plot justifying it"); -1 = release behaviour (exact stub equality), which gives probe-v9.
+# v11 (14 Dec 2026): inside-out muon matching. A copy of the release HLT tracker-muon builder (hltPhase2L3MuonsNoID)
+#   run on hltGeneralTracks alone with the stored segments, switch ioMatch=1 (default on). Segment match on local x
+#   by |dx| < 3 cm only, pull not used as a cut and stored (A. Yagil 14 Dec, "use only dx cut and store pull value").
+#   No L1 and no outside-in input (A. Yagil 14 Dec, "be careful not to intertwine the two paths"). ioMatch=0 gives v10.
 import FWCore.ParameterSet.Config as cms
 from FWCore.ParameterSet.VarParsing import VarParsing
 from Configuration.Eras.Era_Phase2C26I13M9_cff import Phase2C26I13M9
@@ -17,6 +21,8 @@ opts.register('bypassRelsMin', 120, VarParsing.multiplicity.singleton, VarParsin
 opts.register('bypassEtaFromZ', 1, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'v9: barrel stub eta from z (release 0)')
 opts.register('bypassOmtfMinStubs', 2, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'v9: OMTF min stubs in the cleaner (release 2)')
 opts.register('bypassInterStubDPhiMax', 0.001, VarParsing.multiplicity.singleton, VarParsing.varType.float, 'v10: inter-TF stub dphi tolerance (rad) in the cleaner, -1 = release')
+opts.register('ioMaxAbsDx', 3.0, VarParsing.multiplicity.singleton, VarParsing.varType.float, 'v11: segment |dx| cut in cm (release 3)')
+opts.register('ioMatch', 1, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'v11: 1 = inside-out matching, write io_*')
 opts.parseArguments()
 
 process = cms.Process('MUHLTPROBE', Phase2C26I13M9)
@@ -106,7 +112,35 @@ if opts.saBypass == 1:
 else:
     print('muhlt v9 GMT bypass off: l1sb_* empty')
 
+# v11: inside-out matching. Release settings kept except: input hltGeneralTracks as 'inner tracks' only; pull cut off
+# (maxAbsPullX 0: in MuonIdProducer.cc a segment matches in x if |dx| < maxAbsDx, else if |pull| < maxAbsPullX, so 0
+# leaves |dx| < 3 cm alone); GEM segments and rechits from this job's rerun (gemSegments, gemRecHits, stored ones have
+# no hlt prefix). Inherited from the release: track pT > 2, |eta| < 3, chamber preselection 5 cm outside the chamber
+# edge (muonMaxDistanceX/Y), y not cut (maxAbsDy 9999), at least 1 matched DT/CSC segment (minNumberOfMatches),
+# arbitration on (stored as the mask, counts can be made without it).
+ioTask = cms.Task()
+if opts.ioMatch == 1:
+    from HLTrigger.Configuration.HLT_75e33.modules.hltPhase2L3MuonsNoID_cfi import hltPhase2L3MuonsNoID
+    process.muhltIoMuons = hltPhase2L3MuonsNoID.clone(
+        inputCollectionLabels=cms.VInputTag('hltGeneralTracks'),
+        inputCollectionTypes=cms.vstring('inner tracks'),
+        maxAbsPullX=cms.double(0.0),
+        maxAbsDx=cms.double(opts.ioMaxAbsDx),
+        gemHitInputTag=cms.InputTag('gemRecHits'),
+    )
+    process.muhltIoMuons.TrackAssociatorParameters.GEMSegmentCollectionLabel = cms.InputTag('gemSegments')
+    process.muhltIoMuons.TrackExtractorPSet.inputTrackCollection = cms.InputTag('hltGeneralTracks')  # not used, fillIsolation False
+    process.load('TrackPropagation.SteppingHelixPropagator.SteppingHelixPropagatorAny_cfi')  # the builder's track associator propagator
+    process.load('TrackingTools.TrackAssociator.DetIdAssociatorESProducer_cff')  # the builder's chamber look-up
+    ioTask.add(process.muhltIoMuons)
+    if opts.saBypass != 1:
+        print('FIXME: ioMatch needs gemSegments/gemRecHits from the bypass task; GEM matches will be missing')
+    print('muhlt v11 inside-out matching on: hltGeneralTracks, |dx| <', opts.ioMaxAbsDx, 'cm only')
+else:
+    print('muhlt v11 inside-out matching off: io_* empty')
+
 process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
+    ioMuons=cms.InputTag('muhltIoMuons') if opts.ioMatch == 1 else cms.InputTag(''),  # v11
     generalTracks=cms.InputTag('hltGeneralTracks'),
     l2Muons=cms.InputTag('hltL2MuonsFromL1TkMuon'),
     l2Associator=cms.InputTag('l2MuonAssociatorByHits'),
@@ -134,4 +168,4 @@ process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
     tpPtMin=cms.double(0.5),
 )
 process.p = cms.Path(process.hltTPClusterProducer + process.hltTrackAssociatorByHits
-                     + process.hltDt1DRecHits + process.l2MuonAssociatorByHits + process.muhltKMTF + process.probe, bypassTask)
+                     + process.hltDt1DRecHits + process.l2MuonAssociatorByHits + process.muhltKMTF + process.probe, bypassTask, ioTask)
