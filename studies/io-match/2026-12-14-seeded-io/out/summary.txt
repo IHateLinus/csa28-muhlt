@@ -1,0 +1,46 @@
+
+Prompt muons found, per ['sample']
+       sample  muons  with_track   B  IOa  IOb  IOab  IO_unseeded  B_or_IOa
+     BsToMuMu    927         924 346  515  326   611          679       631
+ SingleMuPt10    862         859 801  618  801   834          849       834
+SingleMuPt100    830         829 802  572  800   816          822       818
+          ZMM    645         644 624  433  619   626          635       631
+
+Prompt muons found, per ['sample', 'region']
+       sample  region  muons  with_track   B  IOa  IOb  IOab  IO_unseeded  B_or_IOa
+     BsToMuMu  barrel    333         332 123   59  116   135          172       142
+     BsToMuMu  endcap    420         419 141  371  140   380          406       381
+     BsToMuMu overlap    174         173  82   85   70    96          101       108
+ SingleMuPt10  barrel    284         282 261   79  261   265          274       265
+ SingleMuPt10  endcap    444         443 410  427  410   439          443       439
+ SingleMuPt10 overlap    134         134 130  112  130   130          132       130
+SingleMuPt100  barrel    346         346 335  118  335   337          342       337
+SingleMuPt100  endcap    340         339 324  329  324   337          338       337
+SingleMuPt100 overlap    144         144 143  125  141   142          142       144
+          ZMM  barrel    238         238 226   60  224   224          232       226
+          ZMM  endcap    278         277 270  267  270   277          277       277
+          ZMM overlap    129         129 128  106  125   125          126       128
+
+Prompt muons found, per ['sample', 'ptbin']
+       sample           ptbin  muons  with_track   B  IOa  IOb  IOab  IO_unseeded  B_or_IOa
+     BsToMuMu    [10.0, 15.0)     51          51  46   33   45    47           50        48
+     BsToMuMu    [15.0, 30.0)     27          27  26   17   25    25           26        26
+     BsToMuMu      [2.0, 5.0)    548         546  52  249   40   262          312       274
+     BsToMuMu    [30.0, 80.0)      5           5   4    3    4     5            5         5
+     BsToMuMu     [5.0, 10.0)    296         295 218  213  212   272          286       278
+ SingleMuPt10    [10.0, 15.0)    416         414 383  297  383   400          408       400
+ SingleMuPt10     [5.0, 10.0)    446         445 418  321  418   434          441       434
+SingleMuPt100 [80.0, 10000.0)    830         829 802  572  800   816          822       818
+          ZMM    [10.0, 15.0)     25          25  25   14   25    25           25        25
+          ZMM    [15.0, 30.0)    137         137 135   89  132   133          134       136
+          ZMM      [2.0, 5.0)      1           1   0    0    0     0            0         0
+          ZMM    [30.0, 80.0)    458         457 444  317  443   447          453       448
+          ZMM     [5.0, 10.0)     16          16  12    8   11    13           15        14
+          ZMM [80.0, 10000.0)      8           8   8    5    8     8            8         8
+
+Other tracks (trk_tp < 0, pT > 2) passing, mean per event; cands_* = tracks inside the seed cones; tracks = all tracks pT > 2
+       sample  events     B   IOa   IOb  IOab  IO_unseeded  cands_a  cands_b  tracks
+     BsToMuMu     500 0.182 0.710 0.082 0.742        5.030    4.384    0.876 267.358
+ SingleMuPt10     500 0.292 0.762 0.106 0.824        4.852    4.654    1.902 256.204
+SingleMuPt100     500 0.330 0.770 0.126 0.842        4.602    4.730    1.940 256.532
+          ZMM     435 0.271 0.733 0.126 0.798        4.800    4.276    1.710 263.379
