@@ -3,12 +3,12 @@
 <ul>
 <li>The endcap track finder keeps only muons of top relevance. Many endcap muons are lost.</li>
 <li>Barrel muon η is computed from the wrong stub quantity. Many overlap muons are lost.</li>
-<li>Barrel muon η has the wrong sign at |η| 0.9 to 1.3, from an overflow in the DT θ slope.</li>
-<li>Clamping that slope removes the wrong sign but loses 20 muons at |η| 0.85 to 1.06. Clamping alone is no fix.</li>
+<li>Barrel muon η often has the wrong sign at |η| 0.8 to 1.3, from an overflow in the DT θ slope.</li>
+<li>Clamping that slope removes the wrong sign there, but 20 of 307 true barrel muons lose their L1 muon, at |η| 0.85 to 1.06. Clamping alone is no fix.</li>
 <li>The barrel track finder has smaller overflows, in φ and elsewhere.</li>
 <li>Barrel and overlap duplicates are never removed, because their stubs never compare equal.</li>
 </ul>
 <p class="cond">Not reported outside yet. The chosen setup emulates fixes for the first two. CMSSW_20_1_0_pre5, PU200, D128.</p>
 <p class="pg">12</p>
-<aside>Wrong-sign η for 63 of 66 L1 muons at true |η| 0.9 to 1.0 and 34 of 42 at 1.0 to 1.3. The clamp test used 500 SingleMuPt10 events and was recomputed independently. Details are in the L1 issues deck.</aside>
+<aside>Barrel η study, wrong sign for 63 of 66 L1 muons at true |η| 0.9 to 1.0 and 34 of 42 at 1.0 to 1.3. Clamp test, 500 SingleMuPt10 events, wrong sign 9 of 29 at 0.8 to 0.9 before the clamp. Both recomputed independently.</aside>
 </section>
