@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 13:19 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 13:28 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -249,3 +249,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec, read about 13:02 PT, his words "1. go / 2. launch recview after we are done with this step / 3. seems reasonable your justification?" (to my 13:02 open list: 1 ntuple jobs on the new files, 2 independent recomputation, 3 L1 tracker muon cone dR < 0.02). [D] 1: production probe-v11b-prod-v1 (30 jobs, one per copied file), go file messages/to-cc/go-probe-v11b-prod-v1.txt, runner code/jobs/probe_v11b_prod_v1.sh (starts a job when its file is copied, at most 10 at once, within 120 GB total for user yagil counting 6 GB per running job). Output /ceph/users/yagil/muhlt/probe-v11b-prod-v1/<dataset>/. First 3 W jobs started 13:03. A first runner version waited on files in list order and was stopped by me before it started anything (runner-try1-listorder.log). [D] 2: independent recomputation ("recview" read as the fresh-agent recomputation and review) is launched after the low-pT seeded-inside-out step is done. [D] 3: dR < 0.02 accepted pending my justification (given 13:05).
 - 14 Dec, read about 13:18 PT, his words "launch  agents as said" (agents 1 fake L1 tracker muon seeds, 2 MinBias fake rate of the path steps; 3 barrel L1TkMu later). 13:18: MinBias ntuple runner started, 5 jobs (code/jobs/probe_v11b_minbias_v1.sh, out /ceph/users/yagil/muhlt/probe-v11b-minbias-v1). Agents started: studies/io-seed/2026-12-14-fakeseeds, studies/io-match/2026-12-14-minbias-fakes.
 - 14 Dec, read about 13:19 PT, his words "I think we have a rough sketch of our strategy. maybe capture it in a slide or two? (agent)". Agent drafting 1-2 strategy slides (decks/muhlt-strategy-2026-12-14-draft), shown to him as a draft before going into any deck.
+- 14 Dec 13:28 PT: draft strategy slides done by agent (decks/muhlt-strategy-2026-12-14-draft, render/01-strategy.png, 02-evidence.png), fresh reader run, most points fixed; derived numbers (285/282, 296/274, 59/333, 142/333) recomputed by me from seeded-io per_muon.csv, agree. On live page as DRAFT. Open for him: wording; what the merge order buys (union vs time/duplicates); step 3 meaning; Open box on slide.

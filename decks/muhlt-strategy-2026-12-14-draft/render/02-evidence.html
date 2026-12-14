@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+section{padding:128px 128px 160px;background:#FBFBF8;color:#14213D;font-family:'Inter',Arial,sans-serif;display:flex;flex-direction:column}
+h1{font-family:'Space Grotesk',Arial,sans-serif;font-size:72px;line-height:1.1;font-weight:700;margin:0 0 32px;color:#14213D}
+h2{font-family:'Space Grotesk',Arial,sans-serif;font-size:52px;line-height:1.1;font-weight:700;margin:0 0 40px;color:#14213D}
+ul{margin:0;padding-left:40px}
+li{font-size:32px;line-height:1.3;margin:0 0 10px;color:#2B3445}
+p{font-size:32px;line-height:1.35;margin:0;color:#2B3445}
+.sub{font-size:32px;color:#4A5568}
+.names{font-size:32px;color:#1F5FAF;margin-top:48px}
+.cond{font-size:24px;color:#4A5568;margin-top:auto}
+.pg{position:absolute;right:128px;bottom:64px;width:200px;text-align:right;font-size:24px;color:#4A5568}
+.cover{background:#14213D;justify-content:center}
+.cover h1{color:#FBFBF8}
+.cover .sub{color:#C9D3E3}
+.cover .names{color:#9EC2F0}
+.bottom{margin-top:32px}
+.row{display:flex;gap:40px;align-items:flex-start}
+.row img{width:1220px;height:686px;object-fit:contain;background:#FFFFFF}
+.side{width:404px}
+.side li{font-size:28px}
+.backup{background:#EEF1F5}
+table{border-collapse:collapse;margin-top:8px}
+th,td{font-size:28px;padding:12px 28px;border-bottom:1px solid #D9DCE3;text-align:right;color:#2B3445}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:#14213D}
+</style></head><body><section id="evidence">
+<style>#evidence th,#evidence td{font-size:26px;padding:8px 24px}</style>
+<h2>Why outside-in goes first</h2>
+<table style="margin-top:0;width:100%">
+<tr><th rowspan="2" style="vertical-align:bottom">Sample</th><th colspan="4" style="text-align:center;border-bottom:none">Prompt muons found by</th><th colspan="3" style="text-align:center;border-bottom:none">Other tracks accepted per event</th></tr>
+<tr><th>all</th><th>outside-in</th><th>outside-in or<br>seeded inside-out</th><th>outside-in or<br>unseeded inside-out</th><th>outside-in</th><th>seeded<br>inside-out</th><th>unseeded<br>inside-out</th></tr>
+<tr><td>BsToMuMu</td><td>927</td><td>346</td><td>631</td><td>699</td><td>0.18</td><td>0.71</td><td>5.0</td></tr>
+<tr><td>SingleMuPt10</td><td>862</td><td>801</td><td>834</td><td>849</td><td>0.29</td><td>0.76</td><td>4.9</td></tr>
+<tr><td>SingleMuPt100</td><td>830</td><td>802</td><td>818</td><td>824</td><td>0.33</td><td>0.77</td><td>4.6</td></tr>
+<tr><td>ZMM</td><td>645</td><td>624</td><td>631</td><td>640</td><td>0.27</td><td>0.73</td><td>4.8</td></tr>
+</table>
+<div class="row" style="margin-top:20px;gap:56px">
+<ul style="flex:1.35">
+<li style="font-size:24px">Outside-in accepts the fewest other tracks, so it goes first.</li>
+<li style="font-size:24px">Seeded inside-out adds 285 BsToMuMu muons, 282 of them below 10 GeV.</li>
+<li style="font-size:24px">The seed cuts inside-out other tracks from about 5 to under 1 per event. It costs 68 BsToMuMu muons.</li>
+<li style="font-size:24px">296 of 927 BsToMuMu muons are still not found, 274 of them below 5 GeV.</li>
+<li style="font-size:24px">In the barrel, |η| &lt; 0.83, seeded inside-out finds only 59 of 333 BsToMuMu muons. The L1 tracker muon is often missing there.</li>
+</ul>
+<div style="flex:1">
+<p style="font-family:'Space Grotesk',Arial;font-size:28px;font-weight:600;color:#14213D;margin-bottom:6px">Open</p>
+<ul>
+<li style="font-size:24px">Low-pT cuts against fakes.</li>
+<li style="font-size:24px">Fake rates in MinBias, being measured.</li>
+<li style="font-size:24px">Medium-pT edge at 10 or 15 GeV, and the dx quantile.</li>
+<li style="font-size:24px">Muons above 200 GeV.</li>
+<li style="font-size:24px">Timing of each step.</li>
+<li style="font-size:24px">Independent recomputation of all numbers here.</li>
+</ul>
+</div>
+</div>
+<p class="cond" style="font-size:22px">Not checked. Pilot samples of 500 events, ZMM 435, PU200, D128. Prompt muons are muons of the generated event made within 1 cm of the beam line, above 2 GeV, |η| &lt; 2.4. Other tracks are general tracks above 2 GeV not from such a muon, pileup muons included, about 260 per event. Seeded means only tracks in the L1 tracker muon cone. Inside-out needs two DT or CSC stations, with provisional cuts, loose below 15 GeV. Uncertainty on other tracks per event 0.02 to 0.04, 0.1 unseeded.</p>
+<p class="pg">2</p>
+<aside>Outside-in accepts the fewest other tracks, and inside-out seeded by L1 tracker muons recovers about half the BsToMuMu muons it misses, 285 of 581. The numbers come from studies/io-match/2026-12-14-seeded-io and 2026-12-14-overlap-outin and are not checked. In SingleMuPt10 only 79 of 284 barrel muons have an L1 tracker muon.</aside>
+</section>
+</body></html>
