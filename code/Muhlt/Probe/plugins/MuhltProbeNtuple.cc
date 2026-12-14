@@ -16,6 +16,10 @@
 // outside-in input). Segment match on local x by |dx| < maxAbsDx only (A. Yagil 14 Dec: "use only dx cut and store
 // pull value"). Stored per chamber crossed and per matched segment (io_ch_*, io_seg_*), keyed by the general-track
 // index (trk_* arrays). Tracks with no matched DT/CSC segment are not in the builder output, so they have no io_ entry.
+// v11b 14 Dec 2026: segment truth link io_seg_tp: the signal muon (tp_ index) that owns at least half of the segment's
+// hits, else -1. A hit is owned when the muon has a sim hit in the same DT wire, or in the same CSC layer or GEM eta
+// partition within |local x| < 0.5 cm (my choice). io_seg_nhit, io_seg_nown: hits of the segment and hits owned by
+// that muon (by the best muon when io_seg_tp is -1).
 
 #include <cmath>
 #include <map>
@@ -55,6 +59,9 @@
 #include "DataFormats/MuonDetId/interface/RPCDetId.h"
 #include "DataFormats/MuonDetId/interface/GEMDetId.h"
 #include "DataFormats/MuonDetId/interface/MuonSubdetId.h"
+#include "DataFormats/DTRecHit/interface/DTRecSegment4D.h"
+#include "DataFormats/CSCRecHit/interface/CSCSegment.h"
+#include "DataFormats/GEMRecHit/interface/GEMSegment.h"
 #include "SimDataFormats/Associations/interface/TrackToTrackingParticleAssociator.h"
 #include "SimDataFormats/Associations/interface/TTTrackAssociationMap.h"
 #include "DataFormats/L1TrackTrigger/interface/TTTypes.h"
@@ -178,6 +185,7 @@ private:
   // quadrature, -999 when an error is 0), dy, pull_y, arbitration mask (reco::MuonSegmentMatch), hasPhi, hasZed
   std::vector<int> ioSegCh_, ioSegMask_, ioSegHasPhi_, ioSegHasZed_;
   std::vector<float> ioSegDx_, ioSegPullX_, ioSegDy_, ioSegPullY_;
+  std::vector<int> ioSegTp_, ioSegNHit_, ioSegNOwn_;  // v11b truth link
 };
 
 MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
@@ -273,6 +281,7 @@ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
   B("io_ch_yerr", ioChYErr_); B("io_ch_edgex", ioChEdgeX_); B("io_ch_edgey", ioChEdgeY_);
   B("io_seg_ch", ioSegCh_); B("io_seg_mask", ioSegMask_); B("io_seg_hasphi", ioSegHasPhi_); B("io_seg_haszed", ioSegHasZed_);
   B("io_seg_dx", ioSegDx_); B("io_seg_pullx", ioSegPullX_); B("io_seg_dy", ioSegDy_); B("io_seg_pully", ioSegPullY_);
+  B("io_seg_tp", ioSegTp_); B("io_seg_nhit", ioSegNHit_); B("io_seg_nown", ioSegNOwn_);
 #undef B
 }
 
@@ -371,7 +380,7 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
     v->clear();
   gtName_.clear();
   gtPass_.clear();
-  for (auto* v : {&ioChTrk_, &ioChDet_, &ioChSt_, &ioChRing_, &ioChNSeg_, &ioSegCh_, &ioSegMask_, &ioSegHasPhi_, &ioSegHasZed_})
+  for (auto* v : {&ioChTrk_, &ioChDet_, &ioChSt_, &ioChRing_, &ioChNSeg_, &ioSegCh_, &ioSegMask_, &ioSegHasPhi_, &ioSegHasZed_, &ioSegTp_, &ioSegNHit_, &ioSegNOwn_})
     v->clear();
   for (auto* v : {&ioChX_, &ioChY_, &ioChXErr_, &ioChYErr_, &ioChEdgeX_, &ioChEdgeY_, &ioSegDx_, &ioSegPullX_, &ioSegDy_, &ioSegPullY_})
     v->clear();
@@ -414,6 +423,7 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
     std::set<int> st[5];
     double pos[4][3] = {};  // v7: sum of global x, y, z of hits in DT st1, DT st2, CSC st1, CSC st2
     int npos[4] = {0, 0, 0, 0};
+    std::vector<std::pair<uint32_t, float>> hits;  // v11b: detUnitId raw and local x, DT, CSC and GEM
   };
   std::map<std::pair<uint32_t, unsigned>, MuHits> muHits;
   for (size_t sys = 0; sys < muSimHitToks_.size() && sys < 5; ++sys) {
@@ -445,6 +455,8 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
       else if (sys == 3)
         st = GEMDetId(h.detUnitId()).station();
       mh.st[sys].insert(st);
+      if (sys == 0 || sys == 1 || sys == 3)
+        mh.hits.emplace_back(h.detUnitId(), h.localPosition().x());
       if (ipos >= 0) {
         mh.pos[ipos][0] += gp.x();
         mh.pos[ipos][1] += gp.y();
@@ -459,6 +471,7 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
 
   // signal muon TPs; map TP key -> index in tp_ arrays
   std::vector<int> tpIndexOfKey(tpH->size(), -1);
+  std::vector<std::vector<std::pair<uint32_t, float>>> tpSimHits;  // v11b: per tp_ index
   for (size_t k = 0; k < tpH->size(); ++k) {
     const TrackingParticle& tp = (*tpH)[k];
     if (std::abs(tp.pdgId()) != 13)
@@ -501,10 +514,12 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
     tpTrk_.push_back(best);
     tpTrkQual_.push_back(bestQ);
     MuHits sum;
+    tpSimHits.emplace_back();
     for (const auto& g4 : tp.g4Tracks()) {
       auto hit = muHits.find({g4.eventId().rawId(), g4.trackId()});
       if (hit == muHits.end())
         continue;
+      tpSimHits.back().insert(tpSimHits.back().end(), hit->second.hits.begin(), hit->second.hits.end());
       for (int s = 0; s < 5; ++s) {
         sum.n[s] += hit->second.n[s];
         sum.st[s].insert(hit->second.st[s].begin(), hit->second.st[s].end());
@@ -789,6 +804,43 @@ void MuhltProbeNtuple::analyze(const edm::Event& ev, const edm::EventSetup& es) 
             const float ex = std::hypot(sg.xErr, ch.xErr), ey = std::hypot(sg.yErr, ch.yErr);
             ioSegPullX_.push_back(sg.xErr > 0 && ch.xErr > 0 ? dx / ex : -999.f);
             ioSegPullY_.push_back(sg.yErr > 0 && ch.yErr > 0 ? dy / ey : -999.f);
+            // v11b truth link: the segment's hits (detUnitId raw, local x, DT wire id raw or 0)
+            std::vector<std::tuple<uint32_t, float, uint32_t>> rh;
+            if (sg.dtSegmentRef.isNonnull()) {
+              const auto& s4 = *sg.dtSegmentRef;
+              if (s4.hasPhi())
+                for (const auto& h : s4.phiSegment()->specificRecHits())
+                  rh.emplace_back(h.wireId().layerId().rawId(), h.localPosition().x(), h.wireId().rawId());
+              if (s4.hasZed())
+                for (const auto& h : s4.zSegment()->specificRecHits())
+                  rh.emplace_back(h.wireId().layerId().rawId(), h.localPosition().x(), h.wireId().rawId());
+            } else if (sg.cscSegmentRef.isNonnull()) {
+              for (const auto& h : sg.cscSegmentRef->specificRecHits())
+                rh.emplace_back(h.cscDetId().rawId(), h.localPosition().x(), 0u);
+            } else if (sg.gemSegmentRef.isNonnull()) {
+              for (const auto& h : sg.gemSegmentRef->specificRecHits())
+                rh.emplace_back(h.gemId().rawId(), h.localPosition().x(), 0u);
+            }
+            int bestTp = -1, bestOwn = 0;
+            for (size_t ti2 = 0; ti2 < tpSimHits.size(); ++ti2) {
+              int own = 0;
+              for (const auto& [id, x, wire] : rh) {
+                for (const auto& [sid, sx] : tpSimHits[ti2]) {
+                  const bool hitOwned = wire != 0 ? sid == wire : (sid == id && std::abs(sx - x) < 0.5f);
+                  if (hitOwned) {
+                    ++own;
+                    break;
+                  }
+                }
+              }
+              if (own > bestOwn) {
+                bestOwn = own;
+                bestTp = ti2;
+              }
+            }
+            ioSegNHit_.push_back(rh.size());
+            ioSegNOwn_.push_back(bestOwn);
+            ioSegTp_.push_back(!rh.empty() && 2 * bestOwn >= (int)rh.size() ? bestTp : -1);
           }
         }
         ioChNSeg_.push_back(nseg);

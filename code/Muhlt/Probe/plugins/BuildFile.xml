@@ -14,6 +14,9 @@
 <use name="SimDataFormats/Associations"/>
 <use name="SimDataFormats/TrackingHit"/>
 <use name="DataFormats/MuonDetId"/>
+<use name="DataFormats/DTRecHit"/>
+<use name="DataFormats/CSCRecHit"/>
+<use name="DataFormats/GEMRecHit"/>
 <use name="DataFormats/L1TrackTrigger"/>
 <use name="MagneticField/Engine"/>
 <use name="MagneticField/Records"/>
