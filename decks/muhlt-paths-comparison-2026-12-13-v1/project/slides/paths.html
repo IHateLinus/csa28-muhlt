@@ -1,0 +1,13 @@
+<section id="paths">
+<h2>The two paths</h2>
+<ul>
+<li>Release path. The Phase-2 HLT muon reconstruction as released, read from the stored HLT muons with no rerun.</li>
+<li>It builds its own tracks and fits, starting from each L1 tracker muon.</li>
+<li>Track-based path. An HLT general track with pT above 2 GeV becomes a muon when it falls inside the windows of an L1 standalone muon.</li>
+<li>The windows are |Δφ| &lt; 0.08 at the muon station, and |Δη| &lt; 0.5 in the barrel and 0.1 elsewhere.</li>
+<li>No L1 accept is applied to either path.</li>
+</ul>
+<p class="cond">CMSSW_20_1_0_pre5, menu HLT_75e33, PU200, D128.</p>
+<p class="pg">3</p>
+<aside>The inside-out part of the track-based path is not included. It is not final yet.</aside>
+</section>
