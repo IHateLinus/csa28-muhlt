@@ -1,0 +1,129 @@
+Joined 6644 candidates of 6644 [M]; trk_pt from the ntuple equals pt of the table in every row. NOT CHECKED
+dxy, dz w.r.t. (0,0,0): reco::TrackBase::dxy()/dz() (MuhltProbeNtuple.cc:577-578). Units cm.
+
+== Beam spot [M] ==
+Truth production point of prompt signal TPs (r < 1 cm), per sample: median and mean vx, vy (cm), N
+  SingleMuPt10: N=1000 median vx -0.9 um, vy -0.2 um; mean vx -0.5, vy -0.3 um; std vx 11.1, vy 5.6 um
+  ZMM: N=906 median vx 0.5 um, vy 0.5 um; mean vx 22.3, vy -12.3 um; std vx 384.2, vy 473.2 um
+  BsToMuMu: N=1126 median vx 0.5 um, vy -0.8 um; mean vx -28.7, vy -31.7 um; std vx 1029.0, vy 1107.6 um
+Fit dxy = -x0 sin(phi) + y0 cos(phi) on real candidates with |dxy| < 0.05 cm (least squares, unweighted):
+  SingleMuPt10: N=287 (of 288), x0 = -1.1 +- 1.5 um, y0 = -1.9 +- 1.5 um
+  ZMM: N=10 (of 10), x0 = -7.6 +- 6.3 um, y0 = 7.1 +- 8.9 um
+  BsToMuMu: N=403 (of 499), x0 = 0.9 +- 14.3 um, y0 = 9.9 +- 15.6 um
+
+== |dxy| per group [M], all events (even + odd). Fractions with 68% Clopper-Pearson ==
+
+endcap, pT 2-5 GeV
+  group                      N  med um    q68    q90   frac |dxy| > 100 um        > 200 um          > 500 um
+  BsToMuMu real            211     184    360    825    136 0.64 [0.61,0.68]    101 0.48 [0.44,0.52]     47 0.22 [0.19,0.26]
+  SingleMuPt10 real          0     nan    nan    nan      0 nan [nan,nan]      0 nan [nan,nan]      0 nan [nan,nan]
+  ZMM real                   0     nan    nan    nan      0 nan [nan,nan]      0 nan [nan,nan]      0 nan [nan,nan]
+  MinBias outer<=2         808      35     54    186    125 0.15 [0.14,0.17]     77 0.10 [0.08,0.11]     51 0.06 [0.05,0.07]
+  MinBias outer>=3         202      40     57    253     41 0.20 [0.17,0.24]     21 0.10 [0.08,0.13]     18 0.09 [0.07,0.11]
+  MinBias seed mu           80      86    159   1297     38 0.47 [0.41,0.54]     20 0.25 [0.20,0.31]     14 0.17 [0.13,0.23]
+  MinBias seed hadron      904      33     50    137    124 0.14 [0.13,0.15]     74 0.08 [0.07,0.09]     51 0.06 [0.05,0.07]
+  BsToMuMu other          1240      36     57    165    199 0.16 [0.15,0.17]    109 0.09 [0.08,0.10]     73 0.06 [0.05,0.07]
+
+endcap, pT 5-10 GeV
+  group                      N  med um    q68    q90   frac |dxy| > 100 um        > 200 um          > 500 um
+  BsToMuMu real            136     162    313    632     80 0.59 [0.54,0.63]     62 0.46 [0.41,0.50]     26 0.19 [0.16,0.23]
+  SingleMuPt10 real        203      11     15     27      1 0.00 [0.00,0.02]      1 0.00 [0.00,0.02]      1 0.00 [0.00,0.02]
+  ZMM real                   6      17     21     30      0 0.00 [0.00,0.26]      0 0.00 [0.00,0.26]      0 0.00 [0.00,0.26]
+  MinBias outer<=2          22      26     39    499      3 0.14 [0.06,0.25]      3 0.14 [0.06,0.25]      3 0.14 [0.06,0.25]
+  MinBias outer>=3           4      74     80     82      0 0.00 [0.00,0.37]      0 0.00 [0.00,0.37]      0 0.00 [0.00,0.37]
+  MinBias seed mu            3      80     81     82      0 0.00 [0.00,0.46]      0 0.00 [0.00,0.46]      0 0.00 [0.00,0.46]
+  MinBias seed hadron       23      27     39    450      3 0.13 [0.06,0.24]      3 0.13 [0.06,0.24]      3 0.13 [0.06,0.24]
+  BsToMuMu other            32      21     25     89      3 0.09 [0.04,0.18]      2 0.06 [0.02,0.14]      1 0.03 [0.01,0.10]
+
+barrel+overlap, pT 2-5 GeV
+  group                      N  med um    q68    q90   frac |dxy| > 100 um        > 200 um          > 500 um
+  BsToMuMu real             68     196    359    563     46 0.68 [0.61,0.74]     33 0.49 [0.42,0.55]     11 0.16 [0.12,0.22]
+  SingleMuPt10 real          0     nan    nan    nan      0 nan [nan,nan]      0 nan [nan,nan]      0 nan [nan,nan]
+  ZMM real                   0     nan    nan    nan      0 nan [nan,nan]      0 nan [nan,nan]      0 nan [nan,nan]
+  MinBias outer<=2          96      17     30     79      8 0.08 [0.06,0.12]      6 0.06 [0.04,0.10]      4 0.04 [0.02,0.07]
+  MinBias outer>=3           5      27     31    115      1 0.20 [0.03,0.52]      0 0.00 [0.00,0.31]      0 0.00 [0.00,0.31]
+  MinBias seed mu           11      58     73    171      3 0.27 [0.13,0.47]      1 0.09 [0.02,0.27]      0 0.00 [0.00,0.15]
+  MinBias seed hadron       88      15     25     71      6 0.07 [0.04,0.11]      5 0.06 [0.03,0.09]      4 0.05 [0.02,0.08]
+  BsToMuMu other           318      20     30     66     25 0.08 [0.06,0.10]     14 0.04 [0.03,0.06]      5 0.02 [0.01,0.03]
+
+barrel+overlap, pT 5-10 GeV
+  group                      N  med um    q68    q90   frac |dxy| > 100 um        > 200 um          > 500 um
+  BsToMuMu real             84     162    261    621     49 0.58 [0.52,0.64]     33 0.39 [0.34,0.45]     12 0.14 [0.10,0.19]
+  SingleMuPt10 real         85      10     15     24      0 0.00 [0.00,0.02]      0 0.00 [0.00,0.02]      0 0.00 [0.00,0.02]
+  ZMM real                   4       9     12     14      0 0.00 [0.00,0.37]      0 0.00 [0.00,0.37]      0 0.00 [0.00,0.37]
+  MinBias outer<=2           5      21     21    109      1 0.20 [0.03,0.52]      0 0.00 [0.00,0.31]      0 0.00 [0.00,0.31]
+  MinBias outer>=3           7     102    109    168      4 0.57 [0.32,0.79]      0 0.00 [0.00,0.23]      0 0.00 [0.00,0.23]
+  MinBias seed mu            9     102    124    174      5 0.56 [0.34,0.75]      0 0.00 [0.00,0.18]      0 0.00 [0.00,0.18]
+  MinBias seed hadron        3      12     15     19      0 0.00 [0.00,0.46]      0 0.00 [0.00,0.46]      0 0.00 [0.00,0.46]
+  BsToMuMu other            22      30     56    148      3 0.14 [0.06,0.25]      2 0.09 [0.03,0.20]      0 0.00 [0.00,0.08]
+
+MinBias seed truth pdg counts (all bins): {211: 654, 321: 216, 2212: 148, 13: 103, 0: 25, 11: 3}
+
+== Truth diagnostics (truth, not available online) ==
+  BsToMuMu real: N=499, own TP production radius r median 475 um, q90 1963 um; straight-line truth |dxy| median 171 um; reco-truth dxy std (|dxy|<0.1) 36 um; mothers {531: 488, 511: 3, 421: 2, 521: 2, 15: 1, 431: 1}
+  SingleMuPt10 real: N=288, own TP production radius r median 10 um, q90 20 um; straight-line truth |dxy| median 6 um; reco-truth dxy std (|dxy|<0.1) 38 um; mothers {990: 288}
+  ZMM real: N=10, own TP production radius r median 10 um, q90 19 um; straight-line truth |dxy| median 8 um; reco-truth dxy std (|dxy|<0.1) 19 um; mothers {13: 6, 23: 4}
+  MinBias candidates whose track is matched to a MinBias signal-event muon TP: 0 of 1149
+  dz - z_sig (z_sig = median vz of the prompt signal TPs of the event), |.| median and fraction > 0.1 cm:
+    endcap 2-5 BsToMuMu real        N= 211 (of 211) median 0.080 cm, > 0.1 cm 91/211 = 0.43 [0.40,0.47]
+    endcap 2-5 BsToMuMu other       N=1240 (of 1240) median 4.017 cm, > 0.1 cm 1214/1240 = 0.98 [0.97,0.98]
+    endcap 2-5 MinBias outer>=3     N=   1 (of 202) median 6.269 cm, > 0.1 cm 1/1 = 1.00 [0.16,1.00]
+    endcap 5-10 BsToMuMu real        N= 136 (of 136) median 0.168 cm, > 0.1 cm 86/136 = 0.63 [0.59,0.68]
+    endcap 5-10 SingleMuPt10 real    N= 203 (of 203) median 0.003 cm, > 0.1 cm 1/203 = 0.00 [0.00,0.02]
+    endcap 5-10 ZMM real             N=   6 (of 6) median 0.004 cm, > 0.1 cm 0/6 = 0.00 [0.00,0.26]
+    endcap 5-10 BsToMuMu other       N=  32 (of 32) median 2.676 cm, > 0.1 cm 29/32 = 0.91 [0.82,0.96]
+    barrel+overlap 2-5 BsToMuMu real        N=  68 (of 68) median 0.028 cm, > 0.1 cm 13/68 = 0.19 [0.14,0.25]
+    barrel+overlap 2-5 BsToMuMu other       N= 318 (of 318) median 3.933 cm, > 0.1 cm 306/318 = 0.96 [0.95,0.97]
+    barrel+overlap 5-10 BsToMuMu real        N=  84 (of 84) median 0.036 cm, > 0.1 cm 17/84 = 0.20 [0.16,0.26]
+    barrel+overlap 5-10 SingleMuPt10 real    N=  85 (of 85) median 0.001 cm, > 0.1 cm 0/85 = 0.00 [0.00,0.02]
+    barrel+overlap 5-10 ZMM real             N=   4 (of 4) median 0.001 cm, > 0.1 cm 0/4 = 0.00 [0.00,0.37]
+    barrel+overlap 5-10 BsToMuMu other       N=  22 (of 22) median 3.365 cm, > 0.1 cm 21/22 = 0.95 [0.86,0.99]
+
+== |dxy| < c, alone and on top of >= 2 passing stations. c set on even BsToMuMu real, shown on odd [M] ==
+eff = passing / all real candidates of the bin (odd). bkg = MinBias candidates passing per odd MinBias event (68% bootstrap).
+  events even: {'BsToMuMu': 254, 'MinBias': 250, 'SingleMuPt10': 250, 'ZMM': 218}
+  events odd: {'BsToMuMu': 246, 'MinBias': 250, 'SingleMuPt10': 250, 'ZMM': 217}
+
+endcap, pT 2-5 GeV, odd events
+  base none    |dxy|<none     [reference (no dxy cut)]  BsToMuMu 104/104 = 1.00 [0.98,1.00]  bkg 1.960 [1.872,2.048] (490)  bkg outer>=3 0.360 (90)  bkg seed mu 39  SingleMuPt10 0/0  ZMM 0/0
+  base none    |dxy|<2500 um  [even BsToMuMu eff >= 0.99 (107/107)]  BsToMuMu 104/104 = 1.00 [0.98,1.00]  bkg 1.932 [1.844,2.016] (483)  bkg outer>=3 0.356 (89)  bkg seed mu 38  SingleMuPt10 0/0  ZMM 0/0
+  base none    |dxy|<1500 um  [even BsToMuMu eff >= 0.95 (104/107)]  BsToMuMu 103/104 = 0.99 [0.97,1.00]  bkg 1.904 [1.816,1.988] (476)  bkg outer>=3 0.336 (84)  bkg seed mu 35  SingleMuPt10 0/0  ZMM 0/0
+  base none    |dxy|<850 um   [even BsToMuMu eff >= 0.9 (97/107)]  BsToMuMu 94/104 = 0.90 [0.87,0.93]  bkg 1.860 [1.772,1.944] (465)  bkg outer>=3 0.320 (80)  bkg seed mu 31  SingleMuPt10 0/0  ZMM 0/0
+  base none    |dxy|<600 um   [even BsToMuMu eff >= 0.8 (87/107)]  BsToMuMu 88/104 = 0.85 [0.80,0.88]  bkg 1.848 [1.760,1.928] (462)  bkg outer>=3 0.320 (80)  bkg seed mu 31  SingleMuPt10 0/0  ZMM 0/0
+  base >=2 st  |dxy|<none     [reference (no dxy cut)]  BsToMuMu 99/104 = 0.95 [0.92,0.97]  bkg 0.560 [0.516,0.604] (140)  bkg outer>=3 0.348 (87)  bkg seed mu 32  SingleMuPt10 0/0  ZMM 0/0
+  base >=2 st  |dxy|<2500 um  [even BsToMuMu eff >= 0.95 (103/107)]  BsToMuMu 99/104 = 0.95 [0.92,0.97]  bkg 0.552 [0.508,0.596] (138)  bkg outer>=3 0.344 (86)  bkg seed mu 31  SingleMuPt10 0/0  ZMM 0/0
+  base >=2 st  |dxy|<1500 um  [even BsToMuMu eff >= 0.9 (100/107)]  BsToMuMu 98/104 = 0.94 [0.91,0.96]  bkg 0.532 [0.488,0.576] (133)  bkg outer>=3 0.324 (81)  bkg seed mu 28  SingleMuPt10 0/0  ZMM 0/0
+  base >=2 st  |dxy|<650 um   [even BsToMuMu eff >= 0.8 (87/107)]  BsToMuMu 86/104 = 0.83 [0.78,0.87]  bkg 0.512 [0.472,0.556] (128)  bkg outer>=3 0.308 (77)  bkg seed mu 25  SingleMuPt10 0/0  ZMM 0/0
+
+endcap, pT 5-10 GeV, odd events
+  base none    |dxy|<none     [reference (no dxy cut)]  BsToMuMu 74/74 = 1.00 [0.98,1.00]  bkg 0.056 [0.040,0.072] (14)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 115/115  ZMM 3/3
+  base none    |dxy|<1500 um  [even BsToMuMu eff >= 0.99 (62/62)]  BsToMuMu 73/74 = 0.99 [0.96,1.00]  bkg 0.056 [0.040,0.072] (14)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 115/115  ZMM 3/3
+  base none    |dxy|<700 um   [even BsToMuMu eff >= 0.95 (59/62)]  BsToMuMu 66/74 = 0.89 [0.84,0.93]  bkg 0.056 [0.040,0.072] (14)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 115/115  ZMM 3/3
+  base none    |dxy|<650 um   [even BsToMuMu eff >= 0.9 (58/62)]  BsToMuMu 66/74 = 0.89 [0.84,0.93]  bkg 0.052 [0.036,0.068] (13)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 115/115  ZMM 3/3
+  base none    |dxy|<550 um   [even BsToMuMu eff >= 0.8 (52/62)]  BsToMuMu 66/74 = 0.89 [0.84,0.93]  bkg 0.052 [0.036,0.068] (13)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 114/115  ZMM 3/3
+  base >=2 st  |dxy|<none     [reference (no dxy cut)]  BsToMuMu 74/74 = 1.00 [0.98,1.00]  bkg 0.012 [0.004,0.020] (3)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 115/115  ZMM 3/3
+  base >=2 st  |dxy|<1500 um  [even BsToMuMu eff >= 0.99 (62/62)]  BsToMuMu 73/74 = 0.99 [0.96,1.00]  bkg 0.012 [0.004,0.020] (3)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 115/115  ZMM 3/3
+  base >=2 st  |dxy|<700 um   [even BsToMuMu eff >= 0.95 (59/62)]  BsToMuMu 66/74 = 0.89 [0.84,0.93]  bkg 0.012 [0.004,0.020] (3)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 115/115  ZMM 3/3
+  base >=2 st  |dxy|<650 um   [even BsToMuMu eff >= 0.9 (58/62)]  BsToMuMu 66/74 = 0.89 [0.84,0.93]  bkg 0.012 [0.004,0.020] (3)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 115/115  ZMM 3/3
+  base >=2 st  |dxy|<550 um   [even BsToMuMu eff >= 0.8 (52/62)]  BsToMuMu 66/74 = 0.89 [0.84,0.93]  bkg 0.012 [0.004,0.020] (3)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 114/115  ZMM 3/3
+
+barrel+overlap, pT 2-5 GeV, odd events
+  base none    |dxy|<none     [reference (no dxy cut)]  BsToMuMu 29/29 = 1.00 [0.94,1.00]  bkg 0.216 [0.184,0.248] (54)  bkg outer>=3 0.012 (3)  bkg seed mu 8  SingleMuPt10 0/0  ZMM 0/0
+  base none    |dxy|<1500 um  [even BsToMuMu eff >= 0.99 (39/39)]  BsToMuMu 29/29 = 1.00 [0.94,1.00]  bkg 0.204 [0.172,0.232] (51)  bkg outer>=3 0.012 (3)  bkg seed mu 8  SingleMuPt10 0/0  ZMM 0/0
+  base none    |dxy|<850 um   [even BsToMuMu eff >= 0.95 (38/39)]  BsToMuMu 26/29 = 0.90 [0.81,0.95]  bkg 0.204 [0.172,0.232] (51)  bkg outer>=3 0.012 (3)  bkg seed mu 8  SingleMuPt10 0/0  ZMM 0/0
+  base none    |dxy|<550 um   [even BsToMuMu eff >= 0.9 (36/39)]  BsToMuMu 24/29 = 0.83 [0.73,0.90]  bkg 0.204 [0.172,0.232] (51)  bkg outer>=3 0.012 (3)  bkg seed mu 8  SingleMuPt10 0/0  ZMM 0/0
+  base none    |dxy|<400 um   [even BsToMuMu eff >= 0.8 (32/39)]  BsToMuMu 18/29 = 0.62 [0.51,0.72]  bkg 0.204 [0.172,0.232] (51)  bkg outer>=3 0.012 (3)  bkg seed mu 8  SingleMuPt10 0/0  ZMM 0/0
+  base >=2 st  |dxy|<none     [reference (no dxy cut)]  BsToMuMu 20/29 = 0.69 [0.58,0.78]  bkg 0.016 [0.008,0.024] (4)  bkg outer>=3 0.012 (3)  bkg seed mu 4  SingleMuPt10 0/0  ZMM 0/0
+
+barrel+overlap, pT 5-10 GeV, odd events
+  base none    |dxy|<none     [reference (no dxy cut)]  BsToMuMu 42/42 = 1.00 [0.96,1.00]  bkg 0.008 [0.004,0.012] (2)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 33/33  ZMM 1/1
+  base none    |dxy|<800 um   [even BsToMuMu eff >= 0.99 (42/42)]  BsToMuMu 40/42 = 0.95 [0.89,0.98]  bkg 0.008 [0.004,0.012] (2)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 33/33  ZMM 1/1
+  base none    |dxy|<700 um   [even BsToMuMu eff >= 0.95 (40/42)]  BsToMuMu 39/42 = 0.93 [0.86,0.97]  bkg 0.008 [0.004,0.012] (2)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 33/33  ZMM 1/1
+  base none    |dxy|<650 um   [even BsToMuMu eff >= 0.9 (39/42)]  BsToMuMu 38/42 = 0.90 [0.84,0.95]  bkg 0.008 [0.004,0.012] (2)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 33/33  ZMM 1/1
+  base none    |dxy|<500 um   [even BsToMuMu eff >= 0.8 (35/42)]  BsToMuMu 37/42 = 0.88 [0.81,0.93]  bkg 0.008 [0.004,0.012] (2)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 33/33  ZMM 1/1
+  base >=2 st  |dxy|<none     [reference (no dxy cut)]  BsToMuMu 40/42 = 0.95 [0.89,0.98]  bkg 0.008 [0.004,0.012] (2)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 33/33  ZMM 0/1
+  base >=2 st  |dxy|<700 um   [even BsToMuMu eff >= 0.9 (38/42)]  BsToMuMu 37/42 = 0.88 [0.81,0.93]  bkg 0.008 [0.004,0.012] (2)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 33/33  ZMM 0/1
+  base >=2 st  |dxy|<500 um   [even BsToMuMu eff >= 0.8 (34/42)]  BsToMuMu 35/42 = 0.83 [0.76,0.89]  bkg 0.008 [0.004,0.012] (2)  bkg outer>=3 0.008 (2)  bkg seed mu 2  SingleMuPt10 33/33  ZMM 0/1
+
+DONE
+RUN END rc=0

@@ -1,0 +1,87 @@
+Joined 6644 candidates of 6644 [M]; trk_pt from the ntuple equals pt of the table in every row. NOT CHECKED
+dxy, dz w.r.t. (0,0,0): reco::TrackBase::dxy()/dz() (MuhltProbeNtuple.cc:577-578). Units cm.
+
+== Beam spot [M] ==
+Truth production point of prompt signal TPs (r < 1 cm), per sample: median and mean vx, vy (cm), N
+  SingleMuPt10: N=1000 median vx -0.9 um, vy -0.2 um; mean vx -0.5, vy -0.3 um; std vx 11.1, vy 5.6 um
+  ZMM: N=906 median vx 0.5 um, vy 0.5 um; mean vx 22.3, vy -12.3 um; std vx 384.2, vy 473.2 um
+  BsToMuMu: N=1126 median vx 0.5 um, vy -0.8 um; mean vx -28.7, vy -31.7 um; std vx 1029.0, vy 1107.6 um
+Fit dxy = -x0 sin(phi) + y0 cos(phi) on real candidates with |dxy| < 0.05 cm (least squares, unweighted):
+  SingleMuPt10: N=287 (of 288), x0 = -1.1 +- 1.5 um, y0 = -1.9 +- 1.5 um
+  ZMM: N=10 (of 10), x0 = -7.6 +- 6.3 um, y0 = 7.1 +- 8.9 um
+  BsToMuMu: N=403 (of 499), x0 = 0.9 +- 14.3 um, y0 = 9.9 +- 15.6 um
+
+== |dxy| per group [M], all events (even + odd). Fractions with 68% Clopper-Pearson ==
+
+endcap, pT 2-5 GeV
+  group                      N  med um    q68    q90   frac |dxy| > 100 um        > 200 um          > 500 um
+  BsToMuMu real            211     184    360    825    136 0.64 [0.61,0.68]    101 0.48 [0.44,0.52]     47 0.22 [0.19,0.26]
+  SingleMuPt10 real          0     nan    nan    nan      0 nan [nan,nan]      0 nan [nan,nan]      0 nan [nan,nan]
+  ZMM real                   0     nan    nan    nan      0 nan [nan,nan]      0 nan [nan,nan]      0 nan [nan,nan]
+  MinBias outer<=2         808      35     54    186    125 0.15 [0.14,0.17]     77 0.10 [0.08,0.11]     51 0.06 [0.05,0.07]
+  MinBias outer>=3         202      40     57    253     41 0.20 [0.17,0.24]     21 0.10 [0.08,0.13]     18 0.09 [0.07,0.11]
+  MinBias seed mu           80      86    159   1297     38 0.47 [0.41,0.54]     20 0.25 [0.20,0.31]     14 0.17 [0.13,0.23]
+  MinBias seed hadron      904      33     50    137    124 0.14 [0.13,0.15]     74 0.08 [0.07,0.09]     51 0.06 [0.05,0.07]
+  BsToMuMu other          1240      36     57    165    199 0.16 [0.15,0.17]    109 0.09 [0.08,0.10]     73 0.06 [0.05,0.07]
+
+endcap, pT 5-10 GeV
+  group                      N  med um    q68    q90   frac |dxy| > 100 um        > 200 um          > 500 um
+  BsToMuMu real            136     162    313    632     80 0.59 [0.54,0.63]     62 0.46 [0.41,0.50]     26 0.19 [0.16,0.23]
+  SingleMuPt10 real        203      11     15     27      1 0.00 [0.00,0.02]      1 0.00 [0.00,0.02]      1 0.00 [0.00,0.02]
+  ZMM real                   6      17     21     30      0 0.00 [0.00,0.26]      0 0.00 [0.00,0.26]      0 0.00 [0.00,0.26]
+  MinBias outer<=2          22      26     39    499      3 0.14 [0.06,0.25]      3 0.14 [0.06,0.25]      3 0.14 [0.06,0.25]
+  MinBias outer>=3           4      74     80     82      0 0.00 [0.00,0.37]      0 0.00 [0.00,0.37]      0 0.00 [0.00,0.37]
+  MinBias seed mu            3      80     81     82      0 0.00 [0.00,0.46]      0 0.00 [0.00,0.46]      0 0.00 [0.00,0.46]
+  MinBias seed hadron       23      27     39    450      3 0.13 [0.06,0.24]      3 0.13 [0.06,0.24]      3 0.13 [0.06,0.24]
+  BsToMuMu other            32      21     25     89      3 0.09 [0.04,0.18]      2 0.06 [0.02,0.14]      1 0.03 [0.01,0.10]
+
+barrel+overlap, pT 2-5 GeV
+  group                      N  med um    q68    q90   frac |dxy| > 100 um        > 200 um          > 500 um
+  BsToMuMu real             68     196    359    563     46 0.68 [0.61,0.74]     33 0.49 [0.42,0.55]     11 0.16 [0.12,0.22]
+  SingleMuPt10 real          0     nan    nan    nan      0 nan [nan,nan]      0 nan [nan,nan]      0 nan [nan,nan]
+  ZMM real                   0     nan    nan    nan      0 nan [nan,nan]      0 nan [nan,nan]      0 nan [nan,nan]
+  MinBias outer<=2          96      17     30     79      8 0.08 [0.06,0.12]      6 0.06 [0.04,0.10]      4 0.04 [0.02,0.07]
+  MinBias outer>=3           5      27     31    115      1 0.20 [0.03,0.52]      0 0.00 [0.00,0.31]      0 0.00 [0.00,0.31]
+  MinBias seed mu           11      58     73    171      3 0.27 [0.13,0.47]      1 0.09 [0.02,0.27]      0 0.00 [0.00,0.15]
+  MinBias seed hadron       88      15     25     71      6 0.07 [0.04,0.11]      5 0.06 [0.03,0.09]      4 0.05 [0.02,0.08]
+  BsToMuMu other           318      20     30     66     25 0.08 [0.06,0.10]     14 0.04 [0.03,0.06]      5 0.02 [0.01,0.03]
+
+barrel+overlap, pT 5-10 GeV
+  group                      N  med um    q68    q90   frac |dxy| > 100 um        > 200 um          > 500 um
+  BsToMuMu real             84     162    261    621     49 0.58 [0.52,0.64]     33 0.39 [0.34,0.45]     12 0.14 [0.10,0.19]
+  SingleMuPt10 real         85      10     15     24      0 0.00 [0.00,0.02]      0 0.00 [0.00,0.02]      0 0.00 [0.00,0.02]
+  ZMM real                   4       9     12     14      0 0.00 [0.00,0.37]      0 0.00 [0.00,0.37]      0 0.00 [0.00,0.37]
+  MinBias outer<=2           5      21     21    109      1 0.20 [0.03,0.52]      0 0.00 [0.00,0.31]      0 0.00 [0.00,0.31]
+  MinBias outer>=3           7     102    109    168      4 0.57 [0.32,0.79]      0 0.00 [0.00,0.23]      0 0.00 [0.00,0.23]
+  MinBias seed mu            9     102    124    174      5 0.56 [0.34,0.75]      0 0.00 [0.00,0.18]      0 0.00 [0.00,0.18]
+  MinBias seed hadron        3      12     15     19      0 0.00 [0.00,0.46]      0 0.00 [0.00,0.46]      0 0.00 [0.00,0.46]
+  BsToMuMu other            22      30     56    148      3 0.14 [0.06,0.25]      2 0.09 [0.03,0.20]      0 0.00 [0.00,0.08]
+
+MinBias seed truth pdg counts (all bins): {211: 654, 321: 216, 2212: 148, 13: 103, 0: 25, 11: 3}
+
+== Truth diagnostics (truth, not available online) ==
+  BsToMuMu real: N=499, own TP production radius r median 475 um, q90 1963 um; straight-line truth |dxy| median 171 um; reco-truth dxy std (|dxy|<0.1) 36 um; mothers {531: 488, 511: 3, 421: 2, 521: 2, 15: 1, 431: 1}
+  SingleMuPt10 real: N=288, own TP production radius r median 10 um, q90 20 um; straight-line truth |dxy| median 6 um; reco-truth dxy std (|dxy|<0.1) 38 um; mothers {990: 288}
+  ZMM real: N=10, own TP production radius r median 10 um, q90 19 um; straight-line truth |dxy| median 8 um; reco-truth dxy std (|dxy|<0.1) 19 um; mothers {13: 6, 23: 4}
+  MinBias candidates whose track is matched to a MinBias signal-event muon TP: 0 of 1149
+  dz - z_sig (z_sig = median vz of the prompt signal TPs of the event), |.| median and fraction > 0.1 cm:
+    endcap 2-5 BsToMuMu real        N= 211 (of 211) median 0.080 cm, > 0.1 cm 91/211 = 0.43 [0.40,0.47]
+    endcap 2-5 BsToMuMu other       N=1240 (of 1240) median 4.017 cm, > 0.1 cm 1214/1240 = 0.98 [0.97,0.98]
+    endcap 2-5 MinBias outer>=3     N=   1 (of 202) median 6.269 cm, > 0.1 cm 1/1 = 1.00 [0.16,1.00]
+    endcap 5-10 BsToMuMu real        N= 136 (of 136) median 0.168 cm, > 0.1 cm 86/136 = 0.63 [0.59,0.68]
+    endcap 5-10 SingleMuPt10 real    N= 203 (of 203) median 0.003 cm, > 0.1 cm 1/203 = 0.00 [0.00,0.02]
+    endcap 5-10 ZMM real             N=   6 (of 6) median 0.004 cm, > 0.1 cm 0/6 = 0.00 [0.00,0.26]
+    endcap 5-10 BsToMuMu other       N=  32 (of 32) median 2.676 cm, > 0.1 cm 29/32 = 0.91 [0.82,0.96]
+    barrel+overlap 2-5 BsToMuMu real        N=  68 (of 68) median 0.028 cm, > 0.1 cm 13/68 = 0.19 [0.14,0.25]
+    barrel+overlap 2-5 BsToMuMu other       N= 318 (of 318) median 3.933 cm, > 0.1 cm 306/318 = 0.96 [0.95,0.97]
+    barrel+overlap 5-10 BsToMuMu real        N=  84 (of 84) median 0.036 cm, > 0.1 cm 17/84 = 0.20 [0.16,0.26]
+    barrel+overlap 5-10 SingleMuPt10 real    N=  85 (of 85) median 0.001 cm, > 0.1 cm 0/85 = 0.00 [0.00,0.02]
+    barrel+overlap 5-10 ZMM real             N=   4 (of 4) median 0.001 cm, > 0.1 cm 0/4 = 0.00 [0.00,0.37]
+    barrel+overlap 5-10 BsToMuMu other       N=  22 (of 22) median 3.365 cm, > 0.1 cm 21/22 = 0.95 [0.86,0.99]
+Traceback (most recent call last):
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-lowpt-dxy/code/dxy.py", line 327, in <module>
+    main()
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-lowpt-dxy/code/dxy.py", line 238, in main
+    dist_plot(J, 'dxy', reals + ['MinBias outer<=2', 'MinBias outer>=3'], 'dxy_log_outer.png', 'log10(|dxy| / cm), dxy w.r.t. (0,0,0)',
+TypeError: dist_plot() missing 1 required positional argument: 'out'
+RUN END rc=1
