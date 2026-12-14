@@ -1,0 +1,1 @@
+Go: A. Yagil, 14 Dec 15:24 PT, "start these. Will respond to 1-8 next", for io-match low-pT: copy 10 files each of RelValUpsilon1SToMuMu_14, RelValEtaBToJpsiJpsi_14TeV, RelValSinglePiFlatPt0p7To10 (pre5 PU200 D128, about 225 GB, code/samples/samples-pre5-lowpt-v2.txt), as proposed 15:21 PT
