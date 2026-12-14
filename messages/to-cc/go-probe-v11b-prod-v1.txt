@@ -1,0 +1,1 @@
+Go: A. Yagil, 14 Dec 13:02 PT, "1. go" (to: ntuple jobs on the new files as each sample completes), for io-match: probe-v11b production v1, 30 single-thread jobs, one per copied file (10 ZMM, 10 WToMuNu, 5 SingleMuPt1000, 5 ZpToMM_m6000), runner code/jobs/probe_v11b_prod_v1.sh, at most 10 at once and within the 120 GB total
