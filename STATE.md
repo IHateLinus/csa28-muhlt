@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 15:12 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 15:20 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -274,3 +274,4 @@ Questions put to him on 12 Dec, still open.
   Started 15:10: agents for 2 (studies/io-match/2026-12-14-lowpt-dxy), 3 (studies/io-seed/2026-12-14-barrel-seeding), 4+5 (studies/io-match/2026-12-14-duplicates-pureuse). Shower v12 agent still running.
 - 14 Dec 15:12 PT: probe v12 (shower measure) agent done, NOT CHECKED: code code/probe-v12/Muhlt, area /ceph/users/yagil/muhlt/v12/CMSSW_20_1_0_pre5, pilots /ceph/users/yagil/muhlt/probe-v12-pilot, study studies/io-match/2026-12-14-shower-v12. New branches io_ch_nrh, nrh5/10/20, nrhz10. 156/156 old branches identical to v11b on 100 MinBias events (I read compare files). Same time and memory (about 2.65 GB peak, not 1.5). ME1/1a and ME1/1b are separate rows: sum them in analysis (agent's recommendation). Asking him: go for v12 ntuples on the 40 new files (+ redo 5 MinBias, BsToMuMu pilot), and whether remaining production switches to v12.
 - 14 Dec 15:18 PT: dxy agent done, NOT CHECKED (studies/io-match/2026-12-14-lowpt-dxy). BsToMuMu low-pT 'real' muons are from Bs decays, displaced (median |dxy| 184 um vs MinBias 40 um, I recomputed): a dxy cut cannot be tested with them; no prompt 2-5 GeV muon sample in hand. Beam spot at (0,0) within 2 um. Proposed to him: copy prompt low-pT signal (RelValUpsilon1SToMuMu_14 and/or EtaBToJpsiJpsi, Psi2SToJPsiPiPi) and a punch-through sample (RelValSinglePiFlatPt0p7To10), all pre5 PU200 D128 on DAS.
+- 14 Dec 15:20 PT: barrel seeding agent done, NOT CHECKED (studies/io-seed/2026-12-14-barrel-seeding); I recounted 0/80 reach at 2-3 GeV, 19/122 in cone at 3-5, SingleMuPt100 barrel 119/346. Causes: <3 GeV barrel muons range out before MB1; >=3.5 GeV ~70% of barrel muons lack an L1 tracker muon at all pT despite L1 track and 2+ stations; candidate mechanism (untested): barrel GMT stub eta1/eta2 carry z and k, compared with track eta in TPSAlgorithm::match. Cone not the cause. Agent recommends fresh recomputation before reporting to L1.

@@ -1,0 +1,22 @@
+BsToMuMu bstomumu_numEvent500.root: 500 events, 927 prompt muons
+SingleMuPt10 singlemupt10_numEvent500.root: 500 events, 862 prompt muons
+SingleMuPt100 singlemupt100_numEvent500.root: 500 events, 830 prompt muons
+ZMM zmm_numEvent500.root: 435 events, 645 prompt muons
+WToMuNu 001bbdcc-f9b0-4162-b1ea-49727501feec.root: 100 events, 64 prompt muons
+WToMuNu 00f6a180-9ed8-44c6-be3f-6e14dd35e366.root: 100 events, 78 prompt muons
+WToMuNu 0acdf065-a1b6-4dab-9a94-5143b6930427.root: 100 events, 66 prompt muons
+WToMuNu 0aeec214-c783-4abb-ab02-d3488656fc2d.root: 100 events, 63 prompt muons
+WToMuNu 0af372c2-511a-4532-bbf0-92d9435f1776.root: 100 events, 59 prompt muons
+WToMuNu 0eae47ba-ca26-4a0d-8657-c494cd04f617.root: 100 events, 61 prompt muons
+WToMuNu 0ffb82af-64a8-4c3e-853c-e1407623b756.root: 100 events, 64 prompt muons
+ZMM 040171cf-52cb-4f99-9b27-bb6bc15ba501.root: 82 events, 107 prompt muons
+ZMM 04966f16-ed41-4d97-8473-2d57892cbf9b.root: 89 events, 128 prompt muons
+ZMM 06dce689-1f51-4bcf-9805-4222efa76219.root: 91 events, 136 prompt muons
+ZMM 0a6e824d-afbd-4870-9e1e-e04cc0a539b4.root: 89 events, 131 prompt muons
+ZMM 0bbe00be-71de-4f24-986d-8f5993e317ac.root: 83 events, 130 prompt muons
+SingleMuPt1000 032d000a-1ee9-4d6b-b79a-8c9341c8af7e.root: 100 events, 168 prompt muons
+SingleMuPt1000 0647229a-71ad-4ee3-b739-7d21f6329289.root: 100 events, 174 prompt muons
+SingleMuPt1000 0730a861-ddfc-49d5-96ca-97a69a13a24f.root: 100 events, 168 prompt muons
+SingleMuPt1000 0ac62bbb-82a5-4d93-85cf-67c780c27ea0.root: 100 events, 170 prompt muons
+BUILD END 5031 muons 3469 events
+RUN END rc=0

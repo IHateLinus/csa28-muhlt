@@ -1,0 +1,476 @@
+{
+ "updated": "14 Dec 2026 15:19 PT",
+ "items": [
+  {
+   "title": "Impact parameter at low pT",
+   "when": "14 Dec 15:19 PT",
+   "status": "Not checked, agent result. I recomputed the medians",
+   "bullets": [
+    "The BsToMuMu low-pT muons come from Bs decays and are displaced. Median |dxy| 184 um, against 40 um for the MinBias background reaching ME3/ME4.",
+    "So a dxy cut cannot be tested with BsToMuMu. We have no prompt muon sample at 2-5 GeV.",
+    "Muon-seeded MinBias candidates are more displaced (median 86 um) than hadron-seeded ones (33 um), as heavy-flavour muons would be.",
+    "The beam spot sits at (0,0) within 2 um."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-lowpt-dxy/out/plots/dxy_log_outer.png",
+     "caption": "|dxy| of real BsToMuMu muons and MinBias candidates by outermost station."
+    }
+   ]
+  },
+  {
+   "title": "Why the barrel L1 tracker muon is missing",
+   "when": "14 Dec 15:19 PT",
+   "status": "Not checked, agent result. I recounted the key counts from its per-muon table",
+   "bullets": [
+    "Two causes. A looser cone gains nothing: when the muon's own L1 tracker muon exists, it is within 0.009 of the track for 99%.",
+    "Barrel muons below about 3 GeV never reach the muon stations: 0 of 80 BsToMuMu muons at 2-3 GeV have a DT hit. No muon-system seed can exist for them.",
+    "From about 3.5 GeV up to 1 TeV, about 70% of barrel muons have no L1 tracker muon, although 98% have an L1 track and 96% reach 2 stations. SingleMuPt100 barrel: 119 of 346 seeded. Endcap 95-98%.",
+    "Seeded fraction rises with |eta|: 0.1-0.3 below 0.5, about 1 above 0.9. Candidate mechanism from the release code, untested: the barrel stub stores z and slope where the tracker-muon matching expects eta.",
+    "This looks like an L1 issue. Confirming it needs a rerun of the L1 tracker-muon producer."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-barrel-seeding/out/incone_vs_eta.png",
+     "caption": "Fraction of muons with an L1 tracker muon in the cone, against |eta|, all samples."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-barrel-seeding/out/causes_BsToMuMu.png",
+     "caption": "BsToMuMu, causes for missing seeds by region and pT."
+    }
+   ]
+  },
+  {
+   "title": "First cut-based low-pT selection, inside-out seeded by L1 tracker muons",
+   "when": "14 Dec 15:08 PT",
+   "status": "Not checked, agent result. I recounted the endcap 2-5 GeV numbers from its table",
+   "bullets": [
+    "Cuts set on even events, shown on odd events. Real = BsToMuMu prompt muons, background = MinBias per event.",
+    "Endcap 2-5 GeV is the only bin with real background. No cut 1.96 per event. 2 stations keep 95% at 0.56. Adding L1 stations and pull x gives 94% at 0.33, and 80% at 0.19.",
+    "All other bins are at or below about 0.01 per event at nearly full efficiency (0 to 3 MinBias candidates).",
+    "Barrel low pT loses at the seed. Only 19 of 202 BsToMuMu barrel muons of 2-5 GeV have an L1 tracker muon in the cone (9%).",
+    "Tracks above 200 GeV. None of 41 non-muon tracks has even one matched muon station. 512 of 592 SingleMuPt1000 muon tracks have 2."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-lowpt-cuts-v1/out/plots/eff_vs_bkg_odd.png",
+     "caption": "Real-muon efficiency against MinBias background per event, by region and pT. Odd events."
+    }
+   ]
+  },
+  {
+   "title": "DRAFT strategy slides v2, union merge",
+   "when": "14 Dec 13:50 PT",
+   "status": "Draft. Numbers not checked. v1 kept in the folder project-v0-before-union",
+   "bullets": [
+    "Your 13:38 words applied. The paths are complementary. A muon found by one is kept, and a muon found by both keeps the best candidate.",
+    "Slide 2 now shows found by each path, by either and by both. I recounted these from the per-muon table.",
+    "Background is now the MinBias numbers, and it includes decays in flight and pileup muons, as you decided.",
+    "Not yet re-read by a fresh reader."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-strategy-2026-12-14-draft/render/01-strategy.png",
+     "caption": "Draft slide 1 v2."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-strategy-2026-12-14-draft/render/02-evidence.png",
+     "caption": "Draft slide 2 v2."
+    }
+   ]
+  },
+  {
+   "title": "Background per step in MinBias",
+   "when": "14 Dec 13:30 PT",
+   "status": "Not checked, agent result, spot-checked against its tables. Outside-in count matches the 13 Dec MinBias study track by track",
+   "bullets": [
+    "500 MinBias PU200 events, no signal muon. Objects per event for each step.",
+    "Outside-in 0.058 per event (29 objects). Signal samples overstated it 3 to 6 times, because their extras ride on the real muon's own L1 seed.",
+    "Outside-in with segment matching 0.042 per event (21).",
+    "Inside-out seeded by L1 tracker muons 0.68 per event (341), the same as in signal samples within errors. It is almost all endcap tracks of 2-5 GeV (320 of 341).",
+    "So step 2 of the merge order carries about 12 times the background of step 1. The low-pT endcap is where the cuts must work.",
+    "About a quarter of the inside-out objects may be real non-prompt muons (seed truth proxy).",
+    "14:05 PT: plots remade with plain step names on the axes and legends. Numbers unchanged."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-minbias-fakes/out/minbias_vs_signal.png",
+     "caption": "Objects per event for each step, MinBias against the other-track counts in signal samples."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-minbias-fakes/out/passing_tracks_pt_eta_minbias.png",
+     "caption": "MinBias, pT and eta of the passing tracks per step."
+    }
+   ]
+  },
+  {
+   "title": "What the fake L1 tracker muon seeds are",
+   "when": "14 Dec 13:28 PT",
+   "status": "Not checked, agent result, spot-checked against its tables",
+   "bullets": [
+    "3.5 to 3.9 per event in every sample, so pileup. About 97% have L1 pT 2-5 GeV and 77-80% are in the endcap.",
+    "They are real tracks of pions (61%), kaons (18%) and protons (11%). 6% are real muons not in the signal list. Almost all are isolated from real muons, so they are not duplicates.",
+    "The matching general track sits in the cone for 89-99% of them, so the track cone alone cannot reject them. Rejection must come from the muon system.",
+    "BsToMuMu, L1 pT 2-5 GeV. Requiring 2 L1 stations keeps 85% of real seeds and 23% of fakes. Requiring the cone track to have 2 DT/CSC stations keeps 91% of real and 29% of fakes.",
+    "Barrel at low pT is the weak spot. Real seeds there mostly have 1 L1 station (20 real seeds only).",
+    "l1tk_qual follows the number of L1 stations. l1tk_d0 is 0 for every seed. z0 alone does not separate."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-fakeseeds/out/plots/BsToMuMu_cutscan.png",
+     "caption": "BsToMuMu. Real seeds kept against fake seeds kept, for each quantity, by region and L1 pT. Descriptive, no operating point."
+    }
+   ]
+  },
+  {
+   "title": "DRAFT strategy slides, for your review",
+   "when": "14 Dec 13:28 PT",
+   "status": "Draft. Numbers not checked. Fresh reader done, most points fixed",
+   "bullets": [
+    "Two slides, drafted by an agent from STATE.md and today's studies, in the format of the paths comparison deck.",
+    "I recomputed its own derived numbers from the saved per-muon table. 285 added (282 below 10 GeV), 296 not found (274 below 5 GeV), barrel 59 of 333 all agree.",
+    "Not in any deck yet. Your edits or approval first."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-strategy-2026-12-14-draft/render/01-strategy.png",
+     "caption": "Draft slide 1, the strategy."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-strategy-2026-12-14-draft/render/02-evidence.png",
+     "caption": "Draft slide 2, why outside-in goes first."
+    }
+   ]
+  },
+  {
+   "title": "Inside-out seeded by L1 objects, in a cone",
+   "when": "14 Dec 13:01 PT",
+   "status": "Not checked",
+   "bullets": [
+    "Only tracks inside a cone around an L1 object are matched to segments (at least 2 DT/CSC stations, provisional cuts).",
+    "Seed (a) is an L1 tracker muon, dR < 0.02 at the origin. Seed (b) is an L1 SA muon, with the outside-in windows at the station.",
+    "Seeding keeps nearly all inside-out muons. Seeded against unseeded: SingleMuPt10 834 against 849, SingleMuPt100 816 against 822, ZMM 626 against 635, BsToMuMu 611 against 679.",
+    "Other tracks drop about 6 times, from 4.6 to 5.0 per event unseeded to 0.74 to 0.84 seeded.",
+    "Segment matching on the outside-in candidates (b) keeps the muons and removes about two thirds of their extras. SingleMuPt10 keeps 801 of 801, extras 0.29 to 0.11 per event. BsToMuMu keeps 326 of 346, extras 0.18 to 0.08.",
+    "Outside-in plus (a) finds 631 of 927 BsToMuMu muons against 346 for outside-in alone. At 2-5 GeV it finds 274 of 548 against 52.",
+    "(a) carries 0.71 to 0.77 other tracks per event, from 4.3 to 4.7 tracks per event inside L1 tracker muon cones, most of them fake seeds."
+   ]
+  },
+  {
+   "title": "Inside-out against outside-in, per muon",
+   "when": "14 Dec 12:49 PT",
+   "status": "Not checked",
+   "bullets": [
+    "Same 4 pilot samples, prompt truth muons. Outside-in is Path B of the paths comparison (track inside the L1 SA windows at the station). Inside-out is the muon's track with at least 2 DT/CSC stations, with provisional cuts.",
+    "Below 15 GeV the inside-out cuts are loose (dx 28 to 47 cm), so its low-pT efficiency is optimistic and it brings about 5 other tracks per event.",
+    "Above 10 GeV outside-in already finds nearly everything. Inside-out adds 16 to 48 muons per sample, of 645 to 862.",
+    "BsToMuMu is different. Outside-in finds 346 of 927, inside-out 679. 353 muons are found only inside-out, 272 of them at 2-5 GeV and 266 in the endcap.",
+    "224 of the 272 inside-out-only muons at 2-5 GeV have an L1 tracker muon, so the L1-seeded inside-out option (a) reaches them.",
+    "Sparsity. Outside-in extras are 0.17 to 0.33 per event (paths comparison). Inside-out with the loose cuts gives 4.7 to 5.1 other tracks per event, about 250 tracks tested per event."
+   ]
+  },
+  {
+   "title": "L1 seeds for the inside-out path, distributions",
+   "when": "14 Dec 12:23 PT",
+   "status": "Not checked, agent result, spot-checked against its tables",
+   "bullets": [
+    "Prompt truth muons, 4 pilot samples. Seed (a) is the L1 tracker muon, compared with the muon's own track at the origin. Seed (b) is the L1 standalone muon from the bypass list, compared with the track at the outer tracker surface.",
+    "(a) Seed found for 618/862 SingleMuPt10, 577/830 SingleMuPt100, 436/645 ZMM, 554/927 BsToMuMu muons. The losses are mostly barrel, the known L1 tracker muon barrel issue.",
+    "(a) The own track is within dR 0.01 of the seed for 435/436 ZMM and 545/554 BsToMuMu muons, with about 1 track inside per seed.",
+    "(a) 3.5 to 3.9 seeds per event match no signal muon, mostly in the endcap. These are mostly non-muon L1 tracks.",
+    "(b) Seed found for 768/862, 758/830, 586/645 muons, but only 332/927 in BsToMuMu.",
+    "(b) The stored SA phi is at the muon station, so against the track at the outer tracker surface dphi has two peaks at about \u00b10.2 rad for 10 GeV, by charge.",
+    "(b) At dR 0.3 the own track is inside for 583/586 ZMM muons, with 2.4 tracks per seed, but only 224/332 for BsToMuMu.",
+    "Which coordinate to use for (b) and the window shape are open choices."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-v1/out/zmm/dist_a_origin_zoom.png",
+     "caption": "ZMM. (a) L1 tracker muon minus own track at the origin, deta, dphi, dR by region and track pT."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-v1/out/singlemupt10/dist_b_ots.png",
+     "caption": "SingleMuPt10. (b) L1 SA as stored minus own track at the outer tracker surface. The two dphi peaks are the bending between the outer tracker and the muon station."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-v1/out/bstomumu/scan_b_ots.png",
+     "caption": "BsToMuMu. (b) fraction of muons with own track inside, and tracks per seed, against window dR."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-v1/out/zmm/scan_a_origin.png",
+     "caption": "ZMM. (a) same scan at the origin."
+    }
+   ]
+  },
+  {
+   "title": "Low pT, first look at the matching variables",
+   "when": "14 Dec 12:14 PT",
+   "status": "Not checked, measurement only, no cut chosen",
+   "bullets": [
+    "Tracks 2-15 GeV with at least one DT/CSC station in the 50 cm window. Muon tracks against other tracks, 4 samples, all events.",
+    "2-5 GeV is where the fakes are. 379 muon tracks against 59167 other tracks. 5-10 GeV has 733 against 1994, and 10-15 GeV 512 against 119.",
+    "Pull x separates much better than |dx| at low pT. The muon's best segment has |pull x| below about 3, while other tracks spread out to 15.",
+    "At 2-5 GeV pull overlaps more, because the propagated error is large for everything.",
+    "|dy| also separates, with muons mostly below 15 cm and other tracks flat.",
+    "Number of stations is strong. At 2-5 GeV with 3 or more stations: muons 269 of 379, other tracks 8017 of 59167. At 5-10 GeV: muons 659 of 733, other tracks 309 of 1994."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-lowpt-v1/out/vars_CSC.png",
+     "caption": "CSC stations. |dx|, |pull x| and |dy| of the best segment, muon tracks against other tracks, by track pT."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-lowpt-v1/out/vars_DT.png",
+     "caption": "DT stations, same variables."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-lowpt-v1/out/nstations.png",
+     "caption": "Per track, number of DT/CSC stations with a segment (top) and with best |pull x| below 3 (bottom)."
+    }
+   ]
+  },
+  {
+   "title": "dx operating point from muons above 10 or 15 GeV",
+   "when": "14 Dec 11:58 PT",
+   "status": "Not checked",
+   "bullets": [
+    "Cuts per station from even-event muons above the threshold, at 99.5% and at the largest value. DT and CSC only. Test on odd events, at least 2 stations.",
+    "pT > 15 at 99.5%. dx 4.2 to 10.6 cm. Muons above 15 GeV reach the no-cut ceiling: SingleMuPt100 414 of 416 (ceiling 414), ZMM 295 of 299 (296), BsToMuMu 14 of 14.",
+    "pT > 10 at 99.5%. dx 7.3 to 18.3 cm. Muons above 10 GeV in SingleMuPt10 get 204 of 218 against a ceiling of 216. At the largest value 210.",
+    "Other tracks above the threshold are rare, 14 to 25 per sample above 10 GeV. Even with no dx cut only 6 to 13 of them match 2 stations. The fakes are low-pT tracks.",
+    "Below the threshold these cuts are tight. With the pT > 15 cuts, muons at 10 to 15 GeV keep 79% and at 5 to 8 GeV 59%.",
+    "SingleMuPt10 sits at the 10 GeV edge, so pT > 10 cuts are set by 10 GeV muons. Above 15 GeV the 15 to 30 GeV range is thin."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-dx-highpt/out/eff_vs_pt.png",
+     "caption": "Muon efficiency against track pT, cuts set from muons above 10 or 15 GeV. Left dx only, right dx and dy."
+    }
+   ]
+  },
+  {
+   "title": "99.5% cuts, dy against in-chamber y, dx against pT, GE1/1 and GE2/1",
+   "when": "14 Dec 11:48 PT",
+   "status": "Not checked",
+   "bullets": [
+    "All cuts at 99.5% of the muon's own segments, even events, 4 samples pooled. Test on odd events, at least 2 DT/CSC stations.",
+    "Flat dx cuts become 28 to 47 cm. Set by the last 1 to 4 muons and close to the 50 cm window.",
+    "dy cut 33 to 71 cm by station. With flat dx it keeps 432/437 SingleMuPt10, 414/416 SingleMuPt100, 312/317 ZMM and 352/455 BsToMuMu muons.",
+    "In-chamber y alone keeps the same muons within 2 but passes 660 to 780 more other tracks per sample: 1955 against 1173 in SingleMuPt10 (+782 \u00b1 30).",
+    "dx binned in pT is worse than flat. With dy it passes 116 to 144 more other tracks (about 11 sigma) and loses 5 muons in SingleMuPt10.",
+    "The low-pT bin needs 35 to 48 cm, where most other tracks are, and the bins follow the samples' pT (10 and 100 GeV).",
+    "GE1/1 and GE2/1 are never matched because no segments are built there. The release segment builder runs them only with enableGE12 = True, default False, not set in the phase-2 HLT menu."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-y-conditions-v2/out/dx_vs_pt.png",
+     "caption": "|dx| of the muon's best own segment against track pT per station, with the 95, 99 and 99.5% bin quantiles and the flat 99.5% cut."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-y-conditions-v2/out/gem_rows.png",
+     "caption": "GEM chamber rows crossed by prompt-muon tracks, and rows with at least one segment."
+    }
+   ]
+  },
+  {
+   "title": "y conditions added to the per-station dx cut",
+   "when": "14 Dec 11:29 PT",
+   "status": "Not checked",
+   "bullets": [
+    "Same 4 pilot samples. Option-1 dx cuts. Odd events. A muon counts with at least 2 DT/CSC stations matched.",
+    "Loose dy cut at 99% of the muon's own |dy| per station: CSC 19 to 28 cm, DT1 58, DT2 25, DT3 36 cm. DT4 and DT segments without z get no dy cut.",
+    "dy cut. Other tracks with 2 stations drop by 60%: SingleMuPt10 788 to 295, SingleMuPt100 793 to 324, ZMM 682 to 261, BsToMuMu 838 to 318.",
+    "Muons unchanged in SingleMuPt10, SingleMuPt100 and ZMM. BsToMuMu loses 11 of 303 (303 to 292).",
+    "In chamber in y (edgey < 0). 84 of 10038 muon-track stations fail, 0.8%. All are 0 to 5 cm outside, median 0.6 to 2.4 cm by station, mostly within the track's y error.",
+    "Its effect is small. Muons lose 1 in ZMM and 2 in BsToMuMu. Other tracks drop only 6 to 8%, and the ME1/1 wrong-half fakes share the chamber edges, so this test cannot remove them.",
+    "Failures cannot exceed 5 cm, because the release preselection drops chambers further away."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-y-conditions/out/dy_by_station.png",
+     "caption": "|dy| per station, muon's own best segment against segments of other tracks, with the 99% cut."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-y-conditions/out/inchamber_edgey.png",
+     "caption": "Muon-track stations, distance outside the chamber in y (left, cm) and in units of the track y error (right). Right of 0 fails."
+    }
+   ]
+  },
+  {
+   "title": "dx cut options at equal muon efficiency",
+   "when": "14 Dec 09:14 PT",
+   "status": "Not checked, agent result, spot-checked against its tables",
+   "bullets": [
+    "Cuts set on even events from the muon's own segments (truth link), four samples pooled. Tested on odd events. A muon counts when at least 2 DT/CSC stations match.",
+    "Option 1, one cut per station at 95%: DT1 15.2, DT2 18.3, DT3 18.0, DT4 20.7, CSC1 8.3, CSC2 12.5, CSC3 12.3, CSC4 13.9 cm.",
+    "Option 2 fits k/p with no floor (a goes to 0 in DT), so at 100 GeV it is 1 to 2.5 cm and cuts into high-momentum muons.",
+    "At equal muon efficiency option 1 passes the fewest other tracks. SingleMuPt10 at 425 of 437 muons: other tracks 788 (option 1), 1136 (combined), 1645 (option 2). SingleMuPt100 at 414 of 416: 792, 2467, 2505. ZMM at 311 of 317: 682, 1018, 1461.",
+    "BsToMuMu, 303 of 455 muons: 837, 827, 941. Option 1 and combined show no material difference.",
+    "Release 3 cm alone: 260 of 437 SingleMuPt10 muons (option 1 at f = 1 gets 425) with 147 other tracks. At that same efficiency option 1 needs only 121, so option 1 is also better there.",
+    "These counts still include the wrong ME1/1 half and neighbour-chamber matches found in the CSC1 study (no y cut)."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-cut-options/results/eff_vs_other_ge2.png",
+     "caption": "Muon efficiency against other tracks per event, at least 2 stations, each option scanned by a scale factor, odd events."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-cut-options/results/cuts_vs_p.png",
+     "caption": "Cut values against momentum per station, with the fit points."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-cut-options/results/eff_vs_p_ge2.png",
+     "caption": "Muon efficiency against momentum for each option at its chosen point."
+    }
+   ]
+  },
+  {
+   "title": "CSC1 dx tail, what it is",
+   "when": "14 Dec 09:10 PT",
+   "status": "Not checked, agent result, spot-checked against its files",
+   "bullets": [
+    "500 events each of SingleMuPt10, SingleMuPt100 and ZMM. Muon tracks in CSC station 1, for each chamber the segment with the smallest |dx|, 50 cm window.",
+    "The tail is not the muon's own segments. Tail segments hold no hit of any signal muon (114, 83 and 56 rows with zero muon hits).",
+    "Main source, ME1/1. Each ME1/1 crossing gives two chamber rows, ME1/1a and ME1/1b, at the same track position. The half the muon does not cross takes any segment within the dx window, because y is not cut.",
+    "Second source. Neighbouring chambers the track passes within 5 cm of the edge, the release preselection.",
+    "Tail segments sit about 55 cm away in y, against 0.4 to 1.6 cm for the muon's own. A y cut or requiring the track inside the chamber would remove them [inferred, not tested].",
+    "The only own-segment tail is ME1/3 in SingleMuPt10, 8 of 42 rows at p 14 to 16 GeV, 11 to 21 cm, with propagated error 8 to 11 cm. This is scattering, not a segment problem [inferred].",
+    "Side finding. The wrong ME1/1 half also gives fake matches inside the release 3 cm cut, 32, 29 and 14 rows."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-csc1-tail/out/singlemupt10/absdx_by_ring_owner.png",
+     "caption": "SingleMuPt10. |dx| of the best segment per CSC station 1 chamber, by ring, split by owner (own muon, other muon, none)."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-csc1-tail/out/singlemupt10/absdy_me11_core_tail.png",
+     "caption": "SingleMuPt10. |dy| of the best segment in ME1/1, core against tail."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-csc1-tail/out/singlemupt10/absdx_vs_p.png",
+     "caption": "SingleMuPt10. |dx| against track momentum."
+    }
+   ]
+  },
+  {
+   "title": "Inside-out matching cut, options 1 and 2 on the pilot",
+   "when": "14 Dec 08:17 PT",
+   "status": "Not checked",
+   "bullets": [
+    "Per chamber crossed, the segment with the smallest |dx| is the candidate. Cuts set on even events from prompt muon tracks, tested on odd events.",
+    "Option 1, one |dx| cut per station at the 95% point. DT1 6.9, DT2 11.8, DT3 12.3, DT4 17.4, CSC1 20.1, CSC2 7.0, CSC3 7.7, CSC4 8.5 cm.",
+    "Option 2, cut = sqrt(a^2 + (k/p)^2) per station, fitted to the 95% point in momentum bins. The fit failed for DT3 and DT4, too few muons, so those two stations took no cut.",
+    "SingleMuPt10, 87 test muons. At least 1 matched station: release 3 cm 61, option 1 86, option 2 87, no cut 87. At least 2: 50, 82, 83, 84.",
+    "ZMM, 69 test muons. At least 1 matched station: 67, 69, 69, 69. At least 2: 62, 69, 69, 69.",
+    "Other tracks, about 12,800 and 10,900. At least 2 matched stations: SingleMuPt10 29, 111, 299, 476. ZMM 36, 139, 286, 416.",
+    "So both options recover nearly all muons. Option 1 picks up fewer other tracks here, but option 2 is handicapped by the missing DT3 and DT4 fits.",
+    "CSC1 has a tail of large |dx| even at high momentum. To be understood.",
+    "The pilot is too small to settle the choice. Muon efficiency is compared at slightly different points."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/cuts/cuts_vs_p.png",
+     "caption": "Smallest |dx| per chamber against track momentum, prompt muon tracks, even events. Green option 1, red option 2, dotted release 3 cm."
+    }
+   ]
+  },
+  {
+   "title": "Inside-out matching, full dx with a 50 cm window",
+   "when": "14 Dec 08:08 PT",
+   "status": "Not checked",
+   "bullets": [
+    "Same 200 events, segment window opened to |dx| < 50 cm so the whole dx distribution is seen.",
+    "With the wide window 172 of 173 SingleMuPt10 muons and 131 of 131 ZMM muons get a matched segment, against 119 and 127 with 3 cm.",
+    "For SingleMuPt10 muon tracks, 68% of |dx| is 4 to 10 cm by station and 95% is 11 to 29 cm. For ZMM, 68% is 1 to 5 cm.",
+    "The width falls with momentum, as multiple scattering would give [inferred]. A fixed 3 cm cut is too tight for 10 GeV muons.",
+    "The tails also hold segments of other particles in the same chamber. Segments carry no truth link yet.",
+    "The pull of muon tracks has a narrow core within about 3 at 10 GeV, because the propagation error grows at low momentum.",
+    "Every histogram has an underflow and an overflow bin outside the dotted lines, in each series own colour, with counts in the legend."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/singlemupt10-dx50/seg_dx_station.png",
+     "caption": "SingleMuPt10. dx of segments of muon tracks per DT and CSC station, 50 cm window."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/zmm-dx50/seg_dx_station.png",
+     "caption": "ZMM. dx of segments of muon tracks per DT and CSC station, 50 cm window."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/singlemupt10-dx50/seg_pullx.png",
+     "caption": "SingleMuPt10. Pull in x per segment, 50 cm window."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/singlemupt10-dx50/mu_stations.png",
+     "caption": "SingleMuPt10. Matched stations against sim-hit stations, 50 cm window."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/zmm-dx50/mu_stations.png",
+     "caption": "ZMM. Matched stations against sim-hit stations, 50 cm window."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/singlemupt10-dx50/seg_dx.png",
+     "caption": "SingleMuPt10. dx per segment, muon tracks against other tracks, 50 cm window."
+    }
+   ]
+  },
+  {
+   "title": "Inside-out matching, first look with |dx| < 3 cm (plots redrawn with overflow bins)",
+   "when": "14 Dec 08:05 PT",
+   "status": "Not checked",
+   "bullets": [
+    "General tracks matched to DT, CSC and GEM segments with the release tracker-muon builder, |dx| < 3 cm only, pull stored. No L1 and no outside-in input.",
+    "100 events each, SingleMuPt10 and ZMM, PU200.",
+    "ZMM looks sane. 127 of 131 prompt muons with a track get a matched segment. CSC and GEM dx of muon tracks peak at 0 with about 0.5 cm width.",
+    "SingleMuPt10 does not. Only 119 of 173 muons get any matched segment, although most cross 3 or 4 stations.",
+    "Reason seen in the per-station plot. At 10 GeV the dx of muon tracks fills the whole 3 cm window at every station, so the window cuts into the muons. Multiple scattering in the yoke is the likely cause [inferred].",
+    "DT dx of muon tracks is broad even in ZMM. To be understood.",
+    "Running now. The same 200 events with a 50 cm window, to see the full dx per station and pT before choosing a cut."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/singlemupt10-dx3/seg_dx_station.png",
+     "caption": "SingleMuPt10. dx of segments matched to muon tracks, per DT and CSC station. The 3 cm window is filled edge to edge."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/singlemupt10-dx3/mu_stations.png",
+     "caption": "SingleMuPt10. Matched DT+CSC stations against stations with sim hits, per prompt muon with a track."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/zmm-dx3/mu_stations.png",
+     "caption": "ZMM. Matched DT+CSC stations against stations with sim hits, per prompt muon with a track."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/zmm-dx3/seg_dx.png",
+     "caption": "ZMM. dx per matched segment, muon tracks against other tracks."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/zmm-dx3/seg_pullx.png",
+     "caption": "ZMM. Pull in x per matched segment."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/singlemupt10-dx3/frac_vs_pt.png",
+     "caption": "SingleMuPt10. Fraction of tracks with a matched DT or CSC segment against track pT."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-v1/singlemupt10-dx3/ch_nseg.png",
+     "caption": "SingleMuPt10. Matched segments per chamber crossed."
+    }
+   ]
+  },
+  {
+   "title": "Paths comparison deck v2, slides 12 to 15 new today",
+   "when": "14 Dec 07:32 PT",
+   "status": "Slides 12, 13 checked numbers, slide 14 not checked",
+   "bullets": [
+    "L1 emulator issues, choices for the track-based path, why the released L1 list loses barrel muons, open items. Reader fixes applied."
+   ],
+   "links": [
+    {
+     "text": "Open the deck, muHLT paths comparison 2026-12-14-v2",
+     "url": "https://claude.ai/artifact/G5XMaSiQfJd7zPvdpYcAsH"
+    }
+   ]
+  }
+ ]
+}

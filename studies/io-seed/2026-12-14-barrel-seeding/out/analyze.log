@@ -1,0 +1,282 @@
+per_muon rows 5031, with own track 5010; events 3469
+Reproduction of lowpt-cuts-v1 seeding_eff.csv (2-5, 5-10 GeV):
+      sample  region   pb  muons  in_cone
+    BsToMuMu  barrel  2-5    202       19
+    BsToMuMu  barrel 5-10     98       36
+    BsToMuMu  endcap  2-5    240      211
+    BsToMuMu  endcap 5-10    142      136
+    BsToMuMu overlap  2-5    102       49
+    BsToMuMu overlap 5-10     57       48
+SingleMuPt10  barrel 5-10    149       40
+SingleMuPt10  endcap 5-10    213      203
+SingleMuPt10 overlap 5-10     58       45
+     WToMuNu  barrel  2-5      3        2
+     WToMuNu  barrel 5-10      4        3
+     WToMuNu  endcap  2-5      2        1
+     WToMuNu  endcap 5-10      9        8
+     WToMuNu overlap  2-5      3        0
+     WToMuNu overlap 5-10      3        2
+         ZMM  barrel  2-5      3        0
+         ZMM  barrel 5-10     12        2
+         ZMM  endcap  2-5      2        2
+         ZMM  endcap 5-10     13       12
+         ZMM overlap  2-5      1        1
+         ZMM overlap 5-10      3        2
+
+Main table (counts; muons with own track):
+        sample  region ptbin  muons  in_cone_0.02  any_l1tk_0.1  any_l1tk_0.3  own_l1tk_anydR  L1_track  sim_any_station  sim_MB1  sim_MB2  sim_2plus_st  seg_own_MB1  seg_own_MB2  seg_own_2plus_st  l1sb_found  l1sa_found
+      BsToMuMu  barrel   2-3     80             0             0             0               0        78                0        0        0             0            0            0                 0           0           0
+      BsToMuMu  barrel   3-5    122            19            20            23              20       119               91       78       76            72           62           57                54          14           9
+      BsToMuMu  barrel  5-10     98            36            36            36              36        96               98       84       85            98           80           81                94          71          67
+      BsToMuMu  barrel 10-20     25             6             6             7               6        25               25       21       22            25           19           21                25          19          17
+      BsToMuMu  barrel   >20      7             3             3             4               3         7                7        3        6             7            2            6                 7           3           3
+      BsToMuMu overlap   2-3     33             7             7             8               7        32               12        0        0             4            0            0                 2           0           0
+      BsToMuMu overlap   3-5     69            42            42            42              42        68               64       35       19            55           30           14                45          25          18
+      BsToMuMu overlap  5-10     57            48            48            48              48        56               57       47       25            57           43           22                53          51          41
+      BsToMuMu overlap 10-20     12            10            10            10              10        12               12       11        5            12           10            5                12           9           8
+      BsToMuMu overlap   >20      2             2             2             2               2         2                2        2        2             2            2            1                 2           2           2
+      BsToMuMu  endcap   2-3     77            62            62            66              61        73               77        0        0            77            0            0                70           0           0
+      BsToMuMu  endcap   3-5    163           149           150           154             150       156              163        0        0           162            0            0               158          18          15
+      BsToMuMu  endcap  5-10    142           136           136           138             136       141              142        0        0           142            0            0               142          85          48
+      BsToMuMu  endcap 10-20     30            28            28            28              28        29               30        0        0            30            0            0                30          29          20
+      BsToMuMu  endcap   >20      7             5             5             5               5         7                7        0        0             7            0            0                 7           6           4
+  SingleMuPt10  barrel  5-10    149            40            40            40              40       148              149      130      129           146          125          127               145         130         127
+  SingleMuPt10  barrel 10-20    133            39            39            40              39       132              133      119      122           131          113          119               129         117         114
+  SingleMuPt10 overlap  5-10     58            45            45            45              45        58               57       39       27            57           34           26                56          56          45
+  SingleMuPt10 overlap 10-20     75            66            66            66              66        75               75       63       42            75           61           36                75          73          53
+  SingleMuPt10  endcap  5-10    213           203           203           203             203       210              213        0        0           213            0            0               213         192         137
+  SingleMuPt10  endcap 10-20    231           225           225           226             225       230              231        0        0           231            0            0               231         200         131
+ SingleMuPt100  barrel   >20    346           119           120           120             120       343              346      296      314           345          280          299               342         302         290
+ SingleMuPt100 overlap   >20    144           126           127           127             127       144              144      121       79           144          117           72               143         143          95
+ SingleMuPt100  endcap   >20    339           330           330           332             330       332              339        0        0           339            0            0               338         313         304
+SingleMuPt1000  barrel   >20    220            79            80            81              79       219              220      196      193           217          182          187               213         176         163
+SingleMuPt1000 overlap   >20    113            96            96            96              96       111              113       94       59           113           81           56               112         106          82
+SingleMuPt1000  endcap   >20    337           322           322           326             322       331              337        0        0           337            0            0               336         291         269
+       WToMuNu  barrel   3-5      3             2             2             2               2         3                3        3        2             2            3            2                 2           1           0
+       WToMuNu  barrel  5-10      4             3             3             3               3         4                4        3        4             4            2            4                 4           4           4
+       WToMuNu  barrel 10-20     28            10            10            10              10        28               28       26       27            28           24           25                27          24          23
+       WToMuNu  barrel   >20    121            37            37            37              37       120              121      105      108           121          102          104               120         103         102
+       WToMuNu overlap   2-3      3             0             0             0               0         3                0        0        0             0            0            0                 0           0           0
+       WToMuNu overlap  5-10      3             2             2             2               2         3                3        3        2             3            2            1                 3           3           1
+       WToMuNu overlap 10-20     16            13            13            13              13        16               16       13       10            16           11            9                16          16           8
+       WToMuNu overlap   >20     62            50            50            50              50        60               62       53       30            62           47           30                61          60          46
+       WToMuNu  endcap   3-5      2             1             2             2               1         1                2        0        0             2            0            0                 2           0           0
+       WToMuNu  endcap  5-10      9             8             8             8               8         9                9        0        0             9            0            0                 9           9           9
+       WToMuNu  endcap 10-20     30            29            29            29              29        30               30        0        0            30            0            0                30          27          22
+       WToMuNu  endcap   >20    173           166           166           167             166       168              173        0        0           173            0            0               173         160         152
+           ZMM  barrel   2-3      2             0             0             0               0         1                0        0        0             0            0            0                 0           0           0
+           ZMM  barrel   3-5      1             0             0             0               0         1                1        1        1             1            1            1                 1           0           0
+           ZMM  barrel  5-10     12             2             2             2               2        12               12       11       11            12           10           10                12           9           7
+           ZMM  barrel 10-20     51            11            11            11              11        51               51       43       45            49           43           44                48          43          40
+           ZMM  barrel   >20    414           125           125           126             125       408              414      353      370           412          329          351               408         373         364
+           ZMM overlap   3-5      1             1             1             1               1         1                1        0        0             0            0            0                 0           0           0
+           ZMM overlap  5-10      3             2             2             2               2         3                3        3        1             3            2            0                 3           3           3
+           ZMM overlap 10-20     22            19            19            19              19        22               22       18       10            22           17            9                22          22          15
+           ZMM overlap   >20    201           169           170           170             170       198              201      175      109           200          159          102               200         200         142
+           ZMM  endcap   3-5      2             2             2             2               2         2                2        0        0             2            0            0                 2           0           0
+           ZMM  endcap  5-10     13            12            12            12              12        13               13        0        0            13            0            0                13           9           6
+           ZMM  endcap 10-20     44            44            44            44              44        44               44        0        0            44            0            0                44          40          34
+           ZMM  endcap   >20    507           486           486           488             486       493              507        0        0           507            0            0               507         467         450
+
+Exclusive cause classes:
+        sample  region ptbin  muons  cls_in_cone  cls_own_out  cls_other_near  cls_no_l1trk  cls_no_mu_hits  cls_one_station  cls_two_plus
+      BsToMuMu  barrel   2-3     80            0            0               0             2              78                0             0
+      BsToMuMu  barrel   3-5    122           19            1               0             3              30               17            52
+      BsToMuMu  barrel  5-10     98           36            0               0             2               0                0            60
+      BsToMuMu  barrel 10-20     25            6            0               0             0               0                0            19
+      BsToMuMu  barrel   >20      7            3            0               0             0               0                0             4
+      BsToMuMu overlap   2-3     33            7            0               0             1              20                4             1
+      BsToMuMu overlap   3-5     69           42            0               0             1               4                7            15
+      BsToMuMu overlap  5-10     57           48            0               0             1               0                0             8
+      BsToMuMu overlap 10-20     12           10            0               0             0               0                0             2
+      BsToMuMu overlap   >20      2            2            0               0             0               0                0             0
+      BsToMuMu  endcap   2-3     77           62            0               0             4               0                0            11
+      BsToMuMu  endcap   3-5    163          149            1               0             7               0                1             5
+      BsToMuMu  endcap  5-10    142          136            0               0             1               0                0             5
+      BsToMuMu  endcap 10-20     30           28            0               0             1               0                0             1
+      BsToMuMu  endcap   >20      7            5            0               0             0               0                0             2
+  SingleMuPt10  barrel  5-10    149           40            0               0             1               0                3           105
+  SingleMuPt10  barrel 10-20    133           39            0               0             1               0                2            91
+  SingleMuPt10 overlap  5-10     58           45            0               0             0               1                0            12
+  SingleMuPt10 overlap 10-20     75           66            0               0             0               0                0             9
+  SingleMuPt10  endcap  5-10    213          203            0               0             3               0                0             7
+  SingleMuPt10  endcap 10-20    231          225            0               0             1               0                0             5
+ SingleMuPt100  barrel   >20    346          119            1               0             3               0                0           223
+ SingleMuPt100 overlap   >20    144          126            1               0             0               0                0            17
+ SingleMuPt100  endcap   >20    339          330            0               0             7               0                0             2
+SingleMuPt1000  barrel   >20    220           79            0               1             1               0                3           136
+SingleMuPt1000 overlap   >20    113           96            0               0             2               0                0            15
+SingleMuPt1000  endcap   >20    337          322            0               0             6               0                0             9
+       WToMuNu  barrel   3-5      3            2            0               0             0               0                1             0
+       WToMuNu  barrel  5-10      4            3            0               0             0               0                0             1
+       WToMuNu  barrel 10-20     28           10            0               0             0               0                0            18
+       WToMuNu  barrel   >20    121           37            0               0             1               0                0            83
+       WToMuNu overlap   2-3      3            0            0               0             0               3                0             0
+       WToMuNu overlap  5-10      3            2            0               0             0               0                0             1
+       WToMuNu overlap 10-20     16           13            0               0             0               0                0             3
+       WToMuNu overlap   >20     62           50            0               0             2               0                0            10
+       WToMuNu  endcap   3-5      2            1            0               1             0               0                0             0
+       WToMuNu  endcap  5-10      9            8            0               0             0               0                0             1
+       WToMuNu  endcap 10-20     30           29            0               0             0               0                0             1
+       WToMuNu  endcap   >20    173          166            0               0             5               0                0             2
+           ZMM  barrel   2-3      2            0            0               0             1               1                0             0
+           ZMM  barrel   3-5      1            0            0               0             0               0                0             1
+           ZMM  barrel  5-10     12            2            0               0             0               0                0            10
+           ZMM  barrel 10-20     51           11            0               0             0               0                2            38
+           ZMM  barrel   >20    414          125            0               0             6               0                2           281
+           ZMM overlap   3-5      1            1            0               0             0               0                0             0
+           ZMM overlap  5-10      3            2            0               0             0               0                0             1
+           ZMM overlap 10-20     22           19            0               0             0               0                0             3
+           ZMM overlap   >20    201          169            1               0             3               0                0            28
+           ZMM  endcap   3-5      2            2            0               0             0               0                0             0
+           ZMM  endcap  5-10     13           12            0               0             0               0                0             1
+           ZMM  endcap 10-20     44           44            0               0             0               0                0             0
+           ZMM  endcap   >20    507          486            0               0            14               0                0             7
+
+Muons with L1 track but no L1 tracker muon: reco own segments and L1 SA:
+        sample  region ptbin         cls   n  seg_own_any  seg_own_2plus  l1sb_found  own_l1trk_pt_med
+      BsToMuMu  barrel 10-20    two_plus  19           19             19          15          13.11200
+      BsToMuMu  barrel   2-3  no_mu_hits  78            0              0           0           2.70610
+      BsToMuMu  barrel   3-5  no_mu_hits  30            0              0           0           3.17595
+      BsToMuMu  barrel   3-5 one_station  17           10              0           0           3.44480
+      BsToMuMu  barrel   3-5    two_plus  52           44             36           9           4.08390
+      BsToMuMu  barrel  5-10    two_plus  60           60             57          40           6.50570
+      BsToMuMu  barrel   >20    two_plus   4            4              4           1          22.21350
+      BsToMuMu  endcap 10-20    two_plus   1            1              1           1          10.98900
+      BsToMuMu  endcap   2-3    two_plus  11           11             11           0           2.69210
+      BsToMuMu  endcap   3-5 one_station   1            0              0           0           3.82990
+      BsToMuMu  endcap   3-5    two_plus   5            5              4           1           3.89680
+      BsToMuMu  endcap  5-10    two_plus   5            5              5           3           7.70430
+      BsToMuMu  endcap   >20    two_plus   2            2              2           2          32.19600
+      BsToMuMu overlap 10-20    two_plus   2            2              2           0          12.63400
+      BsToMuMu overlap   2-3  no_mu_hits  20            0              0           0           2.72235
+      BsToMuMu overlap   2-3 one_station   4            0              0           0           2.55625
+      BsToMuMu overlap   2-3    two_plus   1            1              1           0           3.05050
+      BsToMuMu overlap   3-5  no_mu_hits   4            0              0           0           3.11665
+      BsToMuMu overlap   3-5 one_station   7            3              0           0           3.21760
+      BsToMuMu overlap   3-5    two_plus  15           14              8           7           3.68890
+      BsToMuMu overlap  5-10    two_plus   8            8              8           7           6.87545
+  SingleMuPt10  barrel 10-20 one_station   2            1              0           0           9.98075
+  SingleMuPt10  barrel 10-20    two_plus  91           91             89          80          10.03100
+  SingleMuPt10  barrel  5-10 one_station   3            3              0           0           9.92150
+  SingleMuPt10  barrel  5-10    two_plus 105          105            104          92           9.93950
+  SingleMuPt10  endcap 10-20    two_plus   5            5              5           4          10.20900
+  SingleMuPt10  endcap  5-10    two_plus   7            7              7           5           9.93950
+  SingleMuPt10 overlap 10-20    two_plus   9            9              9           7          10.09600
+  SingleMuPt10 overlap  5-10  no_mu_hits   1            0              0           0           9.84110
+  SingleMuPt10 overlap  5-10    two_plus  12           12             11          11           9.93950
+ SingleMuPt100  barrel   >20    two_plus 223          222            220         191          99.80400
+ SingleMuPt100  endcap   >20    two_plus   2            2              2           1         103.19750
+ SingleMuPt100 overlap   >20    two_plus  17           17             17          17         100.72000
+SingleMuPt1000  barrel   >20 one_station   3            3              0           0         874.28000
+SingleMuPt1000  barrel   >20    two_plus 136          136            132         108        1040.80000
+SingleMuPt1000  endcap   >20    two_plus   9            9              9           6         874.28000
+SingleMuPt1000 overlap   >20    two_plus  15           15             14          14         950.31000
+       WToMuNu  barrel 10-20    two_plus  18           18             17          15          15.21200
+       WToMuNu  barrel   3-5 one_station   1            1              0           0           3.84200
+       WToMuNu  barrel  5-10    two_plus   1            1              1           1           5.82700
+       WToMuNu  barrel   >20    two_plus  83           83             82          71          33.99200
+       WToMuNu  endcap 10-20    two_plus   1            1              1           0          20.67800
+       WToMuNu  endcap  5-10    two_plus   1            1              1           1           6.74810
+       WToMuNu  endcap    <2    two_plus   1            0              0           0           1.96190
+       WToMuNu  endcap   >20    two_plus   2            2              2           2          27.97550
+       WToMuNu overlap 10-20    two_plus   3            3              3           3          14.35100
+       WToMuNu overlap   2-3  no_mu_hits   3            0              0           0           2.57170
+       WToMuNu overlap  5-10    two_plus   1            1              1           1           6.62940
+       WToMuNu overlap   >20    two_plus  10           10             10           9          31.78400
+           ZMM  barrel 10-20 one_station   2            2              0           0          14.40650
+           ZMM  barrel 10-20    two_plus  38           38             37          33          15.48500
+           ZMM  barrel   2-3  no_mu_hits   1            0              0           0           2.85300
+           ZMM  barrel   3-5    two_plus   1            1              1           0           3.70140
+           ZMM  barrel  5-10    two_plus  10           10             10           7           7.98565
+           ZMM  barrel   >20 one_station   2            2              0           0          36.44100
+           ZMM  barrel   >20    two_plus 281          281            277         252          39.95800
+           ZMM  endcap  5-10    two_plus   1            1              1           1           8.96150
+           ZMM  endcap   >20    two_plus   7            7              7           6          32.76900
+           ZMM overlap 10-20    two_plus   3            3              3           3          13.65200
+           ZMM overlap  5-10    two_plus   1            1              1           1           8.90310
+           ZMM overlap   >20    two_plus  28           28             28          27          37.88000
+
+Barrel: own sim-hit stations (DT+CSC) per muon:
+nst_sim                0   1   2    3    4
+sample         ptbin                      
+BsToMuMu       10-20   0   0   0   11   14
+               2-3    80   0   0    0    0
+               3-5    31  19  37   29    6
+               5-10    0   0  10   32   56
+               >20     0   0   0    5    2
+SingleMuPt10   10-20   0   2  10   42   79
+               5-10    0   3   8   53   85
+SingleMuPt100  >20     0   1  19  111  215
+SingleMuPt1000 >20     0   3  16   67  134
+WToMuNu        10-20   0   0   2    5   21
+               3-5     0   1   0    2    0
+               5-10    0   0   1    2    1
+               >20     0   0   8   33   80
+ZMM            10-20   0   2   4   15   30
+               2-3     2   0   0    0    0
+               3-5     0   0   0    1    0
+               5-10    0   0   1    4    7
+               >20     0   2  23  147  242
+
+Own L1 tracker muon dR to own track (muons that have one): quantiles by region
+          count      mean       std       min       50%       90%       99%       max
+region                                                                               
+barrel    533.0  0.002358  0.002061  0.000078  0.001938  0.004102  0.008990  0.022160
+endcap   2208.0  0.002375  0.002020  0.000037  0.001972  0.004205  0.007535  0.061302
+overlap   700.0  0.002536  0.002371  0.000011  0.002093  0.004466  0.007784  0.045221
+
+Events with n_l1tk == 12 (GMT cap): 31 of 3469; max n_l1tk 12
+n_l1tk per event by sample (mean, max):                     mean  max
+sample                       
+BsToMuMu        4.664000   12
+SingleMuPt10    4.918000   12
+SingleMuPt100   5.022000   12
+SingleMuPt1000  5.155000   12
+WToMuNu         3.641429   11
+ZMM             4.642117   12
+Missed muons in events at the cap: 14
+
+l1tk_nst of the own L1 tracker muon, barrel, by pT bin:
+own_l1tk_nst  1.0  2.0  3.0
+ptbin                      
+10-20          51   15    0
+3-5            21    1    0
+5-10           69   11    1
+>20           302   60    2
+
+l1tk_nst of the own L1 tracker muon, by region (own track pT > 5):
+own_l1tk_nst  1.0  2.0  3.0   4.0  5.0
+region                                
+barrel        422   86    3     0    0
+endcap         31  125  470  1311   57
+overlap       129  320  144    57    0
+
+In-cone fraction vs |track eta| (pT > 5, >= 2 stations with own sim hits):
+sample BsToMuMu SingleMuPt10 SingleMuPt100 SingleMuPt1000 WToMuNu    ZMM
+etabin                                                                  
+0.0        5/17         6/45          8/36           5/26    3/23  15/72
+0.1        4/15         7/43          7/38           6/24    5/18  10/56
+0.2        2/19         7/34          4/26           5/25    1/11   4/51
+0.3        3/10         5/32         10/40           3/14    2/13   6/42
+0.4        3/14         6/28          7/46           1/26    4/18  13/59
+0.5        8/20        24/43         21/48          14/26   10/23  26/68
+0.6       10/14        17/28         26/44          20/34    8/15  23/47
+0.7        8/15         6/14         34/58          20/34   13/24  34/58
+0.8        9/17         8/38          8/33          10/23   10/26  17/57
+0.9       13/15        25/25         34/34          14/19   12/12  43/47
+1.0       14/18        20/20         34/35          40/40   13/15  56/58
+1.1       22/23        42/42         41/41          25/27   24/26  59/61
+1.2       13/13        28/28         25/25          22/22   13/14  51/53
+1.3       17/18        33/34         23/24          19/20   24/24  40/42
+1.4       17/18        60/60         31/32          35/36   22/23  67/70
+1.5       13/17        24/25         30/32          22/22   20/21  50/55
+1.6       24/25        40/44         26/26          28/28   16/17  47/47
+1.7       14/15        47/50         22/22          24/26   17/18  52/54
+1.8       15/15        25/27         24/24          38/40   19/21  53/54
+1.9       12/12        43/43         12/14          27/28   23/23  38/41
+2.0       14/15        34/34         39/40          29/31   12/13  47/47
+2.1       14/14        36/36         40/40          42/42   17/17  48/49
+2.2       10/10        39/40         27/28          23/26   16/17  36/37
+2.3       10/11        36/40         41/42          25/28   14/14  34/37
+RUN END rc=0
