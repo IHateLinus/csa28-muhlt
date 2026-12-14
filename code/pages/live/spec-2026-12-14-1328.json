@@ -2,6 +2,25 @@
  "updated": "14 Dec 2026 13:28 PT",
  "items": [
   {
+   "title": "What the fake L1 tracker muon seeds are",
+   "when": "14 Dec 13:28 PT",
+   "status": "Not checked, agent result, spot-checked against its tables",
+   "bullets": [
+    "3.5 to 3.9 per event in every sample, so pileup. About 97% have L1 pT 2-5 GeV and 77-80% are in the endcap.",
+    "They are real tracks of pions (61%), kaons (18%) and protons (11%). 6% are real muons not in the signal list. Almost all are isolated from real muons, so they are not duplicates.",
+    "The matching general track sits in the cone for 89-99% of them, so the track cone alone cannot reject them. Rejection must come from the muon system.",
+    "BsToMuMu, L1 pT 2-5 GeV. Requiring 2 L1 stations keeps 85% of real seeds and 23% of fakes. Requiring the cone track to have 2 DT/CSC stations keeps 91% of real and 29% of fakes.",
+    "Barrel at low pT is the weak spot. Real seeds there mostly have 1 L1 station (20 real seeds only).",
+    "l1tk_qual follows the number of L1 stations. l1tk_d0 is 0 for every seed. z0 alone does not separate."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-fakeseeds/out/plots/BsToMuMu_cutscan.png",
+     "caption": "BsToMuMu. Real seeds kept against fake seeds kept, for each quantity, by region and L1 pT. Descriptive, no operating point."
+    }
+   ]
+  },
+  {
    "title": "DRAFT strategy slides, for your review",
    "when": "14 Dec 13:28 PT",
    "status": "Draft. Numbers not checked. Fresh reader done, most points fixed",

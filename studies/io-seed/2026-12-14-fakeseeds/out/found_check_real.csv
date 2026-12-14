@@ -1,0 +1,17 @@
+sample,region,real,own_track,own_in_cone,found,found_is_own,found_not_own,own_in_cone_not_found
+SingleMuPt10,barrel,79,79,79,79,79,0,0
+SingleMuPt10,overlap,111,111,111,111,111,0,0
+SingleMuPt10,endcap,429,428,428,428,428,0,0
+SingleMuPt10,all,619,618,618,618,618,0,0
+SingleMuPt100,barrel,120,120,119,118,118,0,1
+SingleMuPt100,overlap,125,125,124,124,124,0,0
+SingleMuPt100,endcap,334,333,333,332,332,0,1
+SingleMuPt100,all,579,578,576,574,574,0,2
+ZMM,barrel,61,61,61,61,61,0,0
+ZMM,overlap,108,108,107,107,107,0,0
+ZMM,endcap,268,267,267,267,267,0,0
+ZMM,all,437,436,435,435,435,0,0
+BsToMuMu,barrel,65,65,64,64,64,0,0
+BsToMuMu,overlap,108,107,107,107,107,0,0
+BsToMuMu,endcap,383,382,381,381,381,0,0
+BsToMuMu,all,556,554,552,552,552,0,0

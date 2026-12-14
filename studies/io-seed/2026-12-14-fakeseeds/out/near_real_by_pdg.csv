@@ -1,0 +1,12 @@
+sample,near_cls,electron,kaon,muon,noTP,other,pion,proton
+BsToMuMu,isolated (dR >= 0.1),22,313,104,30,0,1060,226
+BsToMuMu,"within 0.1 of a prompt muon, no real seed there",0,0,0,0,0,2,0
+BsToMuMu,within 0.1 of a real seed,0,0,0,0,0,4,1
+BsToMuMu,within 0.1 of another signal muon,0,1,0,0,0,5,1
+SingleMuPt10,isolated (dR >= 0.1),21,335,106,38,0,1124,208
+SingleMuPt10,within 0.1 of a real seed,0,1,0,0,0,2,0
+SingleMuPt100,isolated (dR >= 0.1),26,351,119,35,0,1164,230
+SingleMuPt100,within 0.1 of a real seed,0,1,0,0,0,2,0
+ZMM,isolated (dR >= 0.1),19,306,98,37,3,914,187
+ZMM,within 0.1 of a real seed,0,0,0,0,0,2,0
+ZMM,within 0.1 of another signal muon,0,0,0,0,0,3,0
