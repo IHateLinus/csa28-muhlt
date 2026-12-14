@@ -1,0 +1,22 @@
+--- Muhlt/Probe/test/probe_cfg.py	2026-12-14 08:00:19.686823039 -0800
++++ probe-v12/Muhlt/Probe/test/probe_cfg.py	2026-12-14 14:58:13.731759446 -0800
+@@ -10,6 +10,10 @@
+ #   run on hltGeneralTracks alone with the stored segments, switch ioMatch=1 (default on). Segment match on local x
+ #   by |dx| < 3 cm only, pull not used as a cut and stored (A. Yagil 14 Dec, "use only dx cut and store pull value").
+ #   No L1 and no outside-in input (A. Yagil 14 Dec, "be careful not to intertwine the two paths"). ioMatch=0 gives v10.
++# v12 (14 Dec 2026): "shower" measure per io_ch_ row, muon rechits near the track in each crossed DT and CSC chamber
++#   (A. Yagil 14 Dec ~14:04 PT: "these BGs will have a 'shower' of hits not just a segment.. so we may use these.";
++#   14:50 PT: "finish the shower mesaure"). Reads hltDt1DRecHits (remade below, not in the RAW) and hltCsc2DRecHits
++#   (stored in the RAW, edmDumpEventContent 14 Dec). Branches io_ch_nrh, io_ch_nrh5/10/20, io_ch_nrhz10.
+ import FWCore.ParameterSet.Config as cms
+ from FWCore.ParameterSet.VarParsing import VarParsing
+ from Configuration.Eras.Era_Phase2C26I13M9_cff import Phase2C26I13M9
+@@ -141,6 +145,8 @@
+ 
+ process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
+     ioMuons=cms.InputTag('muhltIoMuons') if opts.ioMatch == 1 else cms.InputTag(''),  # v11
++    dtRecHits=cms.InputTag('hltDt1DRecHits'),  # v12 shower measure, remade in this job
++    cscRecHits=cms.InputTag('hltCsc2DRecHits'),  # v12 shower measure, stored in the RAW
+     generalTracks=cms.InputTag('hltGeneralTracks'),
+     l2Muons=cms.InputTag('hltL2MuonsFromL1TkMuon'),
+     l2Associator=cms.InputTag('l2MuonAssociatorByHits'),

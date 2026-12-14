@@ -1,0 +1,14 @@
+sample,region,ptbin,muons,in_cone,frac,lo68,hi68
+BsToMuMu,barrel,2-5,202,19,0.0941,0.0733,0.1193
+BsToMuMu,barrel,5-10,98,36,0.3673,0.3153,0.4223
+BsToMuMu,endcap,2-5,240,211,0.8792,0.8543,0.9005
+BsToMuMu,endcap,5-10,142,136,0.9577,0.9334,0.9744
+BsToMuMu,overlap,2-5,102,49,0.4804,0.4265,0.5347
+BsToMuMu,overlap,5-10,57,48,0.8421,0.7784,0.8918
+SingleMuPt10,barrel,5-10,149,40,0.2685,0.2306,0.3097
+SingleMuPt10,endcap,5-10,213,203,0.9531,0.9337,0.9675
+SingleMuPt10,overlap,5-10,58,45,0.7759,0.7075,0.8333
+ZMM,barrel,2-5,1,0,0.0000,0.0000,0.8414
+ZMM,barrel,5-10,8,2,0.2500,0.0903,0.4896
+ZMM,endcap,5-10,6,6,1.0000,0.7358,1.0000
+ZMM,overlap,5-10,3,2,0.6667,0.2521,0.9440

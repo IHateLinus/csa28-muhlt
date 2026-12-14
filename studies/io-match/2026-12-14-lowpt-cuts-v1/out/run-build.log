@@ -1,0 +1,58 @@
+provisional cuts below 15 GeV (|dx|, |dy| cm): {'MB1': (47.13, 70.81), 'MB2': (38.41, 32.78), 'MB3': (36.61, 55.95), 'MB4': (39.2, inf), 'ME1': (30.67, 38.22), 'ME2': (33.36, 59.07), 'ME3': (28.26, 38.26), 'ME4': (38.18, 43.85)}
+BsToMuMu: 500 events, 924 muons with track pT>2, 55576 DT/CSC segment rows
+BsToMuMu bstomumu_numEvent500.root: 500 events, 2112 candidates, 841 prompt muons with track 2-10 GeV
+SingleMuPt10: 500 events, 859 muons with track pT>2, 54840 DT/CSC segment rows
+SingleMuPt10 singlemupt10_numEvent500.root: 500 events, 1966 candidates, 420 prompt muons with track 2-10 GeV
+ZMM: 435 events, 644 muons with track pT>2, 47852 DT/CSC segment rows
+ZMM zmm_numEvent500.root: 435 events, 1417 candidates, 18 prompt muons with track 2-10 GeV
+MinBias: 100 events, 0 muons with track pT>2, 9713 DT/CSC segment rows
+MinBias 001505d3-c952-49ad-821a-d7f30aced04c.root: 100 events, 222 candidates, 0 prompt muons with track 2-10 GeV
+MinBias: 100 events, 0 muons with track pT>2, 9507 DT/CSC segment rows
+MinBias 0076f946-f89a-49c7-97e8-5e750152f450.root: 100 events, 247 candidates, 0 prompt muons with track 2-10 GeV
+MinBias: 100 events, 0 muons with track pT>2, 9014 DT/CSC segment rows
+MinBias 00b88287-5624-4bfb-aa96-132a5b783fb8.root: 100 events, 219 candidates, 0 prompt muons with track 2-10 GeV
+MinBias: 100 events, 0 muons with track pT>2, 9816 DT/CSC segment rows
+MinBias 00cea687-4097-4b75-807f-d15f58deee6f.root: 100 events, 253 candidates, 0 prompt muons with track 2-10 GeV
+MinBias: 100 events, 0 muons with track pT>2, 9486 DT/CSC segment rows
+MinBias 00d6030b-6372-4749-a8b1-cecb2211c2e9.root: 100 events, 208 candidates, 0 prompt muons with track 2-10 GeV
+sample        cls            region   ptbin
+BsToMuMu      other          barrel   2-5       182
+                                      5-10       11
+                             endcap   2-5      1240
+                                      5-10       32
+                             overlap  2-5       136
+                                      5-10       11
+              real           barrel   2-5        19
+                                      5-10       36
+                             endcap   2-5       211
+                                      5-10      136
+                             overlap  2-5        49
+                                      5-10       48
+              sig_nonprompt  endcap   5-10        1
+MinBias       other          barrel   2-5        58
+                                      5-10        7
+                             endcap   2-5      1010
+                                      5-10       26
+                             overlap  2-5        43
+                                      5-10        5
+SingleMuPt10  other          barrel   2-5       250
+                                      5-10        4
+                             endcap   2-5      1246
+                                      5-10       31
+                             overlap  2-5       140
+                                      5-10        7
+              real           barrel   5-10       40
+                             endcap   5-10      203
+                             overlap  5-10       45
+ZMM           other          barrel   2-5       191
+                                      5-10        7
+                             endcap   2-5      1068
+                                      5-10       17
+                             overlap  2-5       117
+                                      5-10        6
+              real           barrel   5-10        2
+                             endcap   5-10        6
+                             overlap  5-10        2
+              sig_nonprompt  endcap   2-5         1
+BUILD END
+RUN END rc=0

@@ -1,0 +1,188 @@
+--- Muhlt/Probe/plugins/MuhltProbeNtuple.cc	2026-12-14 08:28:36.056523608 -0800
++++ probe-v12/Muhlt/Probe/plugins/MuhltProbeNtuple.cc	2026-12-14 14:58:13.461749311 -0800
+@@ -20,6 +20,15 @@
+ // hits, else -1. A hit is owned when the muon has a sim hit in the same DT wire, or in the same CSC layer or GEM eta
+ // partition within |local x| < 0.5 cm (my choice). io_seg_nhit, io_seg_nown: hits of the segment and hits owned by
+ // that muon (by the best muon when io_seg_tp is -1).
++// v12 14 Dec 2026: "shower" measure per io_ch_ row (A. Yagil 14 Dec ~14:04 PT: "these BGs will have a 'shower' of hits
++// not just a segment.. so we may use these."; 14:50 PT: "finish the shower mesaure"). Muon rechits in the crossed chamber
++// counted around the track position. DT (hltDt1DRecHits, remade in the cfg) and CSC (hltCsc2DRecHits, stored) only,
++// -1 for other detectors. io_ch_nrh: all rechits of the chamber. io_ch_nrh5/10/20: rechits with |x_hit - io_ch_x| < 5,
++// 10, 20 cm, hit position taken to the chamber local frame through the geometry (layer -> global -> chamber). DT: only
++// phi-superlayer hits (SL1, SL3) enter the x counts, at the wire position (DTRecHit1DPair::localPosition, the mean of
++// the left and right hypotheses, my choice); theta-superlayer (SL2) hits measure the chamber y and are counted in
++// io_ch_nrhz10 (|y_hit - io_ch_y| < 10 cm). io_ch_nrhz10 is -1 for CSC. A missing collection or a failed geometry
++// look-up gives a LogWarning and -1 (missing collection) or an uncounted hit (failed look-up).
+ 
+ #include <cmath>
+ #include <map>
+@@ -61,6 +70,8 @@
+ #include "DataFormats/MuonDetId/interface/MuonSubdetId.h"
+ #include "DataFormats/DTRecHit/interface/DTRecSegment4D.h"
+ #include "DataFormats/CSCRecHit/interface/CSCSegment.h"
++#include "DataFormats/DTRecHit/interface/DTRecHitCollection.h"  // v12
++#include "DataFormats/CSCRecHit/interface/CSCRecHit2DCollection.h"  // v12
+ #include "DataFormats/GEMRecHit/interface/GEMSegment.h"
+ #include "SimDataFormats/Associations/interface/TrackToTrackingParticleAssociator.h"
+ #include "SimDataFormats/Associations/interface/TTTrackAssociationMap.h"
+@@ -186,6 +197,11 @@
+   std::vector<int> ioSegCh_, ioSegMask_, ioSegHasPhi_, ioSegHasZed_;
+   std::vector<float> ioSegDx_, ioSegPullX_, ioSegDy_, ioSegPullY_;
+   std::vector<int> ioSegTp_, ioSegNHit_, ioSegNOwn_;  // v11b truth link
++  // v12 shower measure per io_ch_ row (see header); not read when the tags are empty
++  edm::EDGetTokenT<DTRecHitCollection> dtRecHitTok_;
++  edm::EDGetTokenT<CSCRecHit2DCollection> cscRecHitTok_;
++  bool useDtRh_ = false, useCscRh_ = false;
++  std::vector<int> ioChNrh_, ioChNrh5_, ioChNrh10_, ioChNrh20_, ioChNrhz10_;
+ };
+ 
+ MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
+@@ -224,6 +240,17 @@
+     ioTok_ = consumes<reco::MuonCollection>(p.getParameter<edm::InputTag>("ioMuons"));
+   else
+     edm::LogWarning("MuhltProbe") << "ioMuons empty: io_* branches stay empty";  // FIXME none: switch for v10 reproduction
++  // v12
++  useDtRh_ = !p.getParameter<edm::InputTag>("dtRecHits").label().empty();
++  useCscRh_ = !p.getParameter<edm::InputTag>("cscRecHits").label().empty();
++  if (useDtRh_)
++    dtRecHitTok_ = consumes<DTRecHitCollection>(p.getParameter<edm::InputTag>("dtRecHits"));
++  else  // FIXME: DT shower counts not filled (-1) when the tag is empty
++    edm::LogWarning("MuhltProbe") << "dtRecHits empty: DT io_ch_nrh* stay -1";
++  if (useCscRh_)
++    cscRecHitTok_ = consumes<CSCRecHit2DCollection>(p.getParameter<edm::InputTag>("cscRecHits"));
++  else  // FIXME: CSC shower counts not filled (-1) when the tag is empty
++    edm::LogWarning("MuhltProbe") << "cscRecHits empty: CSC io_ch_nrh* stay -1";
+   usesResource("TFileService");
+   for (const auto& tag : p.getParameter<std::vector<edm::InputTag>>("muonSimHits"))
+     muSimHitToks_.push_back(consumes<edm::PSimHitContainer>(tag));
+@@ -282,6 +309,8 @@
+   B("io_seg_ch", ioSegCh_); B("io_seg_mask", ioSegMask_); B("io_seg_hasphi", ioSegHasPhi_); B("io_seg_haszed", ioSegHasZed_);
+   B("io_seg_dx", ioSegDx_); B("io_seg_pullx", ioSegPullX_); B("io_seg_dy", ioSegDy_); B("io_seg_pully", ioSegPullY_);
+   B("io_seg_tp", ioSegTp_); B("io_seg_nhit", ioSegNHit_); B("io_seg_nown", ioSegNOwn_);
++  B("io_ch_nrh", ioChNrh_); B("io_ch_nrh5", ioChNrh5_); B("io_ch_nrh10", ioChNrh10_); B("io_ch_nrh20", ioChNrh20_);  // v12
++  B("io_ch_nrhz10", ioChNrhz10_);  // v12
+ #undef B
+ }
+ 
+@@ -380,7 +409,8 @@
+     v->clear();
+   gtName_.clear();
+   gtPass_.clear();
+-  for (auto* v : {&ioChTrk_, &ioChDet_, &ioChSt_, &ioChRing_, &ioChNSeg_, &ioSegCh_, &ioSegMask_, &ioSegHasPhi_, &ioSegHasZed_, &ioSegTp_, &ioSegNHit_, &ioSegNOwn_})
++  for (auto* v : {&ioChTrk_, &ioChDet_, &ioChSt_, &ioChRing_, &ioChNSeg_, &ioSegCh_, &ioSegMask_, &ioSegHasPhi_, &ioSegHasZed_, &ioSegTp_, &ioSegNHit_, &ioSegNOwn_,
++                  &ioChNrh_, &ioChNrh5_, &ioChNrh10_, &ioChNrh20_, &ioChNrhz10_})
+     v->clear();
+   for (auto* v : {&ioChX_, &ioChY_, &ioChXErr_, &ioChYErr_, &ioChEdgeX_, &ioChEdgeY_, &ioSegDx_, &ioSegPullX_, &ioSegDy_, &ioSegPullY_})
+     v->clear();
+@@ -756,6 +786,7 @@
+ 
+   // v11: inside-out matching from the tracker-muon builder run on the general tracks
+   if (useIo_) {
++    std::vector<DetId> rowId;  // v12: chamber id per io_ch_ row
+     for (const auto& m : ev.get(ioTok_)) {
+       if (m.innerTrack().isNull())
+         continue;
+@@ -773,6 +804,7 @@
+                         : ch.detector() == MuonSubdetId::RPC ? 5
+                                                              : 0;
+         const int row = ioChTrk_.size();
++        rowId.push_back(ch.id);  // v12
+         ioChTrk_.push_back(ti);
+         ioChDet_.push_back(det);
+         ioChSt_.push_back(ch.station());
+@@ -846,6 +878,95 @@
+         ioChNSeg_.push_back(nseg);
+       }
+     }
++
++    // v12 shower measure. Chambers needed by the rows, then their rechits in the chamber local frame:
++    // (kind, x, y), kind 0 = DT phi superlayer (SL1, SL3) or CSC, kind 1 = DT theta superlayer (SL2).
++    std::set<uint32_t> needDt, needCsc;
++    for (size_t r = 0; r < rowId.size(); ++r) {
++      if (ioChDet_[r] == 1)
++        needDt.insert(DTChamberId(rowId[r]).rawId());
++      else if (ioChDet_[r] == 2)
++        needCsc.insert(CSCDetId(rowId[r]).chamberId().rawId());
++    }
++    std::map<uint32_t, std::vector<std::tuple<int, float, float>>> rhByCh;
++    bool dtOk = false, cscOk = false;
++    int nFail = 0;
++    if (useDtRh_ && !needDt.empty()) {
++      auto h = ev.getHandle(dtRecHitTok_);
++      if (!h.isValid())  // FIXME: DT shower counts -1 for this event
++        edm::LogWarning("MuhltProbe") << "v12: DT rechit collection missing, DT io_ch_nrh* left -1 in this event";
++      else {
++        dtOk = true;
++        for (auto it = h->begin(); it != h->end(); ++it) {
++          const DTWireId w = it->wireId();
++          const DTChamberId cid = w.chamberId();
++          if (!needDt.count(cid.rawId()))
++            continue;
++          const auto* lay = dtGeom.layer(w.layerId());
++          const auto* chm = dtGeom.chamber(cid);
++          if (lay == nullptr || chm == nullptr) {  // FIXME: hit not counted
++            ++nFail;
++            continue;
++          }
++          const LocalPoint lp = chm->toLocal(lay->toGlobal(it->localPosition()));
++          rhByCh[cid.rawId()].emplace_back(w.superlayer() == 2 ? 1 : 0, lp.x(), lp.y());
++        }
++      }
++    }
++    if (useCscRh_ && !needCsc.empty()) {
++      auto h = ev.getHandle(cscRecHitTok_);
++      if (!h.isValid())  // FIXME: CSC shower counts -1 for this event
++        edm::LogWarning("MuhltProbe") << "v12: CSC rechit collection missing, CSC io_ch_nrh* left -1 in this event";
++      else {
++        cscOk = true;
++        for (auto it = h->begin(); it != h->end(); ++it) {
++          const CSCDetId lid = it->cscDetId();
++          const CSCDetId cid = lid.chamberId();
++          if (!needCsc.count(cid.rawId()))
++            continue;
++          const auto* lay = cscGeom.layer(lid);
++          const auto* chm = cscGeom.chamber(cid);
++          if (lay == nullptr || chm == nullptr) {  // FIXME: hit not counted
++            ++nFail;
++            continue;
++          }
++          const LocalPoint lp = chm->toLocal(lay->toGlobal(it->localPosition()));
++          rhByCh[cid.rawId()].emplace_back(0, lp.x(), lp.y());
++        }
++      }
++    }
++    if (nFail > 0)
++      edm::LogWarning("MuhltProbe") << "v12 FIXME: " << nFail << " muon rechits not counted (geometry look-up failed)";
++    for (size_t r = 0; r < rowId.size(); ++r) {
++      const int det = ioChDet_[r];
++      int n = -1, n5 = -1, n10 = -1, n20 = -1, nz10 = -1;
++      if ((det == 1 && dtOk) || (det == 2 && cscOk)) {
++        const uint32_t key = det == 1 ? DTChamberId(rowId[r]).rawId() : CSCDetId(rowId[r]).chamberId().rawId();
++        n = n5 = n10 = n20 = 0;
++        if (det == 1)
++          nz10 = 0;
++        auto f = rhByCh.find(key);
++        if (f != rhByCh.end()) {
++          for (const auto& [kind, x, y] : f->second) {
++            ++n;
++            if (kind == 1) {
++              if (std::abs(y - ioChY_[r]) < 10.f)
++                ++nz10;
++            } else {
++              const float adx = std::abs(x - ioChX_[r]);
++              n5 += adx < 5.f;
++              n10 += adx < 10.f;
++              n20 += adx < 20.f;
++            }
++          }
++        }
++      }
++      ioChNrh_.push_back(n);
++      ioChNrh5_.push_back(n5);
++      ioChNrh10_.push_back(n10);
++      ioChNrh20_.push_back(n20);
++      ioChNrhz10_.push_back(nz10);
++    }
+   }
+ 
+   tree_->Fill();

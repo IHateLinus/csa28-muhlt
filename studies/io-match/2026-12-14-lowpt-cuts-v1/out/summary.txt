@@ -1,0 +1,152 @@
+Low-pT cut-based selection, inside-out seeded by L1 tracker muons. CMSSW_20_1_0_pre5, PU200, D128, probe-v11b. NOT CHECKED, candidate.
+
+Events per sample and parity [M] (events.csv)
+parity        even  odd
+sample                 
+BsToMuMu       254  246
+MinBias        250  250
+SingleMuPt10   250  250
+ZMM            218  217
+
+Candidates per sample, class, region, pT bin [M] (candidates.csv.gz), all events
+ptbin                                2-5  5-10
+sample       cls           region             
+BsToMuMu     other         barrel    182    11
+                           endcap   1240    32
+                           overlap   136    11
+             real          barrel     19    36
+                           endcap    211   136
+                           overlap    49    48
+             sig_nonprompt endcap      0     1
+MinBias      other         barrel     58     7
+                           endcap   1010    26
+                           overlap    43     5
+SingleMuPt10 other         barrel    250     4
+                           endcap   1246    31
+                           overlap   140     7
+             real          barrel      0    40
+                           endcap      0   203
+                           overlap     0    45
+ZMM          other         barrel    191     7
+                           endcap   1068    17
+                           overlap   117     6
+             real          barrel      0     2
+                           endcap      0     6
+                           overlap     0     2
+             sig_nonprompt endcap      1     0
+
+Seeding [M]: prompt muons with own track 2-10 GeV, |eta|<2.4, whose track is a candidate (L1 tracker muon cone), all events
+      sample  region ptbin  muons  in_cone  frac  lo68  hi68
+    BsToMuMu  barrel   2-5    202       19 0.094 0.073 0.119
+    BsToMuMu  barrel  5-10     98       36 0.367 0.315 0.422
+    BsToMuMu  endcap   2-5    240      211 0.879 0.854 0.901
+    BsToMuMu  endcap  5-10    142      136 0.958 0.933 0.974
+    BsToMuMu overlap   2-5    102       49 0.480 0.427 0.535
+    BsToMuMu overlap  5-10     57       48 0.842 0.778 0.892
+SingleMuPt10  barrel  5-10    149       40 0.268 0.231 0.310
+SingleMuPt10  endcap  5-10    213      203 0.953 0.934 0.967
+SingleMuPt10 overlap  5-10     58       45 0.776 0.708 0.833
+         ZMM  barrel   2-5      1        0 0.000 0.000 0.841
+         ZMM  barrel  5-10      8        2 0.250 0.090 0.490
+         ZMM  endcap  5-10      6        6 1.000 0.736 1.000
+         ZMM overlap  5-10      3        2 0.667 0.252 0.944
+
+Passing stations with no stored pull x (fail any finite pull cut): {'MB1': 0, 'MB2': 0, 'MB3': 0, 'MB4': 0, 'ME1': 0, 'ME2': 0, 'ME3': 0, 'ME4': 0}
+
+Cut grid: 3600 points P=[inf, 6, 4, 3, 2], k=[0, 1, 2, 3, 4], o=[0, 2, 3, 4], n=[1, 2, 3], D=[inf, 20, 10, 5], h=[0, 5, 6]
+
+Operating points: cuts set on EVEN events, evaluated on ODD events [M]. eff = BsToMuMu real candidates passing / real candidates;
+bkg = MinBias candidates passing per odd MinBias event, 68% bootstrap. Cross-checks: SingleMuPt10, ZMM real passing/total (odd),
+BsToMuMu non-real candidates passing (odd events). Efficiency is relative to candidates (track already in the L1 tracker muon cone).
+
+== barrel, track pT 2-5 GeV. even: real 10, MinBias events 250; odd: real 9, MinBias events 250
+  no cut           no cut                                        even 10/10 bkg 25 | ODD eff 9/9 = 1.000 [0.815,1.000]  bkg/ev 0.1320 [0.1080,0.1560] (33)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 93/246ev
+  >=2 st           >=2 st                                        even 7/10 bkg 3 | ODD eff 8/9 = 0.889 [0.677,0.981]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 1/246ev
+  eff_even>=0.99   >=1 st, hits>=5                               even 10/10 bkg 2 | ODD eff 8/9 = 0.889 [0.677,0.981]  bkg/ev 0.0120 [0.0040,0.0200] (3)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 2/246ev
+  eff_even>=0.95   >=1 st, hits>=5                               even 10/10 bkg 2 | ODD eff 8/9 = 0.889 [0.677,0.981]  bkg/ev 0.0120 [0.0040,0.0200] (3)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 2/246ev
+  eff_even>=0.90   >=1 st, hits>=5                               even 10/10 bkg 2 | ODD eff 8/9 = 0.889 [0.677,0.981]  bkg/ev 0.0120 [0.0040,0.0200] (3)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 2/246ev
+  eff_even>=0.85   >=1 st, hits>=5                               even 10/10 bkg 2 | ODD eff 8/9 = 0.889 [0.677,0.981]  bkg/ev 0.0120 [0.0040,0.0200] (3)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 2/246ev
+  eff_even>=0.80   >=1 st, hits>=5                               even 10/10 bkg 2 | ODD eff 8/9 = 0.889 [0.677,0.981]  bkg/ev 0.0120 [0.0040,0.0200] (3)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 2/246ev
+  eff_even>=0.70   >=1 st, hits>=5                               even 10/10 bkg 2 | ODD eff 8/9 = 0.889 [0.677,0.981]  bkg/ev 0.0120 [0.0040,0.0200] (3)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 2/246ev
+  eff_even>=0.60   >=1 st, hits>=5                               even 10/10 bkg 2 | ODD eff 8/9 = 0.889 [0.677,0.981]  bkg/ev 0.0120 [0.0040,0.0200] (3)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 2/246ev
+
+== barrel, track pT 5-10 GeV. even: real 16, MinBias events 250; odd: real 20, MinBias events 250
+  no cut           no cut                                        even 16/16 bkg 5 | ODD eff 20/20 = 1.000 [0.912,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 16/16 ZMM 0/0 Bs-nonreal 5/246ev
+  >=2 st           >=2 st                                        even 15/16 bkg 2 | ODD eff 20/20 = 1.000 [0.912,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 16/16 ZMM 0/0 Bs-nonreal 1/246ev
+  eff_even>=0.99   outer>=2                                      even 16/16 bkg 2 | ODD eff 20/20 = 1.000 [0.912,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 16/16 ZMM 0/0 Bs-nonreal 1/246ev
+  eff_even>=0.95   outer>=2                                      even 16/16 bkg 2 | ODD eff 20/20 = 1.000 [0.912,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 16/16 ZMM 0/0 Bs-nonreal 1/246ev
+  eff_even>=0.90   outer>=2                                      even 16/16 bkg 2 | ODD eff 20/20 = 1.000 [0.912,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 16/16 ZMM 0/0 Bs-nonreal 1/246ev
+  eff_even>=0.85   outer>=2                                      even 16/16 bkg 2 | ODD eff 20/20 = 1.000 [0.912,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 16/16 ZMM 0/0 Bs-nonreal 1/246ev
+  eff_even>=0.80   outer>=2                                      even 16/16 bkg 2 | ODD eff 20/20 = 1.000 [0.912,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 16/16 ZMM 0/0 Bs-nonreal 1/246ev
+  eff_even>=0.70   outer>=2                                      even 16/16 bkg 2 | ODD eff 20/20 = 1.000 [0.912,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 16/16 ZMM 0/0 Bs-nonreal 1/246ev
+  eff_even>=0.60   outer>=2, hits>=5                             even 10/16 bkg 1 | ODD eff 15/20 = 0.750 [0.616,0.853]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 13/16 ZMM 0/0 Bs-nonreal 1/246ev
+
+== overlap, track pT 2-5 GeV. even: real 29, MinBias events 250; odd: real 20, MinBias events 250
+  no cut           no cut                                        even 29/29 bkg 22 | ODD eff 20/20 = 1.000 [0.912,1.000]  bkg/ev 0.0840 [0.0640,0.1040] (21)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 64/246ev
+  >=2 st           >=2 st                                        even 18/29 bkg 1 | ODD eff 12/20 = 0.600 [0.463,0.725]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 1/246ev
+  eff_even>=0.99   no cut                                        even 29/29 bkg 22 | ODD eff 20/20 = 1.000 [0.912,1.000]  bkg/ev 0.0840 [0.0640,0.1040] (21)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 64/246ev
+  eff_even>=0.95   no cut                                        even 29/29 bkg 22 | ODD eff 20/20 = 1.000 [0.912,1.000]  bkg/ev 0.0840 [0.0640,0.1040] (21)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 64/246ev
+  eff_even>=0.90   no cut                                        even 29/29 bkg 22 | ODD eff 20/20 = 1.000 [0.912,1.000]  bkg/ev 0.0840 [0.0640,0.1040] (21)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 64/246ev
+  eff_even>=0.85   hits>=5                                       even 26/29 bkg 21 | ODD eff 14/20 = 0.700 [0.564,0.812]  bkg/ev 0.0800 [0.0640,0.1000] (20)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 64/246ev
+  eff_even>=0.80   hits>=5                                       even 26/29 bkg 21 | ODD eff 14/20 = 0.700 [0.564,0.812]  bkg/ev 0.0800 [0.0640,0.1000] (20)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 64/246ev
+  eff_even>=0.70   >=1 st                                        even 23/29 bkg 4 | ODD eff 17/20 = 0.850 [0.725,0.930]  bkg/ev 0.0120 [0.0040,0.0200] (3)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 2/246ev
+  eff_even>=0.60   outer>=2                                      even 18/29 bkg 1 | ODD eff 11/20 = 0.550 [0.415,0.679]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 1/246ev
+
+== overlap, track pT 5-10 GeV. even: real 26, MinBias events 250; odd: real 22, MinBias events 250
+  no cut           no cut                                        even 26/26 bkg 5 | ODD eff 22/22 = 1.000 [0.920,1.000]  bkg/ev 0.0000 [0.0000,0.0000] (0)  | SMu10 17/17 ZMM 1/1 Bs-nonreal 6/246ev
+  >=2 st           >=2 st                                        even 24/26 bkg 5 | ODD eff 20/22 = 0.909 [0.802,0.968]  bkg/ev 0.0000 [0.0000,0.0000] (0)  | SMu10 17/17 ZMM 0/1 Bs-nonreal 3/246ev
+  eff_even>=0.99   no cut                                        even 26/26 bkg 5 | ODD eff 22/22 = 1.000 [0.920,1.000]  bkg/ev 0.0000 [0.0000,0.0000] (0)  | SMu10 17/17 ZMM 1/1 Bs-nonreal 6/246ev
+  eff_even>=0.95   no cut                                        even 26/26 bkg 5 | ODD eff 22/22 = 1.000 [0.920,1.000]  bkg/ev 0.0000 [0.0000,0.0000] (0)  | SMu10 17/17 ZMM 1/1 Bs-nonreal 6/246ev
+  eff_even>=0.90   no cut                                        even 26/26 bkg 5 | ODD eff 22/22 = 1.000 [0.920,1.000]  bkg/ev 0.0000 [0.0000,0.0000] (0)  | SMu10 17/17 ZMM 1/1 Bs-nonreal 6/246ev
+  eff_even>=0.85   |dx|<20                                       even 23/26 bkg 4 | ODD eff 15/22 = 0.682 [0.553,0.791]  bkg/ev 0.0000 [0.0000,0.0000] (0)  | SMu10 17/17 ZMM 0/1 Bs-nonreal 6/246ev
+  eff_even>=0.80   |dx|<20                                       even 23/26 bkg 4 | ODD eff 15/22 = 0.682 [0.553,0.791]  bkg/ev 0.0000 [0.0000,0.0000] (0)  | SMu10 17/17 ZMM 0/1 Bs-nonreal 6/246ev
+  eff_even>=0.70   |dx|<20                                       even 23/26 bkg 4 | ODD eff 15/22 = 0.682 [0.553,0.791]  bkg/ev 0.0000 [0.0000,0.0000] (0)  | SMu10 17/17 ZMM 0/1 Bs-nonreal 6/246ev
+  eff_even>=0.60   hits>=6                                       even 17/26 bkg 2 | ODD eff 11/22 = 0.500 [0.374,0.626]  bkg/ev 0.0000 [0.0000,0.0000] (0)  | SMu10 10/17 ZMM 1/1 Bs-nonreal 5/246ev
+
+== endcap, track pT 2-5 GeV. even: real 107, MinBias events 250; odd: real 104, MinBias events 250
+  no cut           no cut                                        even 107/107 bkg 520 | ODD eff 104/104 = 1.000 [0.982,1.000]  bkg/ev 1.9600 [1.8720,2.0480] (490)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 641/246ev
+  >=2 st           >=2 st                                        even 103/107 bkg 170 | ODD eff 99/104 = 0.952 [0.921,0.973]  bkg/ev 0.5600 [0.5160,0.6040] (140)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 174/246ev
+  eff_even>=0.99   >=1 st |pull x|<2                             even 106/107 bkg 292 | ODD eff 102/104 = 0.981 [0.956,0.993]  bkg/ev 1.1360 [1.0720,1.2000] (284)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 348/246ev
+  eff_even>=0.95   >=2 st |pull x|<2, L1 nst>=2                  even 102/107 bkg 101 | ODD eff 98/104 = 0.942 [0.909,0.965]  bkg/ev 0.3320 [0.2960,0.3680] (83)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 101/246ev
+  eff_even>=0.90   >=2 st |pull x|<2, outer>=3, L1 nst>=2        even 97/107 bkg 74 | ODD eff 95/104 = 0.913 [0.876,0.941]  bkg/ev 0.2720 [0.2400,0.3080] (68)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 84/246ev
+  eff_even>=0.85   >=3 st |pull x|<3, L1 nst>=2                  even 91/107 bkg 64 | ODD eff 92/104 = 0.885 [0.844,0.916]  bkg/ev 0.2320 [0.2000,0.2640] (58)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 79/246ev
+  eff_even>=0.80   >=3 st, L1 nst>=3                             even 86/107 bkg 51 | ODD eff 83/104 = 0.798 [0.751,0.839]  bkg/ev 0.1920 [0.1640,0.2200] (48)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 65/246ev
+  eff_even>=0.70   >=3 st |pull x|<2, L1 nst>=3, |dx|<20         even 77/107 bkg 43 | ODD eff 77/104 = 0.740 [0.690,0.785]  bkg/ev 0.1720 [0.1480,0.2000] (43)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 54/246ev
+  eff_even>=0.60   >=3 st |pull x|<2, outer>=4, L1 nst>=2, |dx|<20 even 66/107 bkg 42 | ODD eff 80/104 = 0.769 [0.720,0.812]  bkg/ev 0.1760 [0.1520,0.2040] (44)  | SMu10 0/0 ZMM 0/0 Bs-nonreal 57/246ev
+
+== endcap, track pT 5-10 GeV. even: real 62, MinBias events 250; odd: real 74, MinBias events 250
+  no cut           no cut                                        even 62/62 bkg 12 | ODD eff 74/74 = 1.000 [0.975,1.000]  bkg/ev 0.0560 [0.0400,0.0720] (14)  | SMu10 115/115 ZMM 3/3 Bs-nonreal 15/246ev
+  >=2 st           >=2 st                                        even 62/62 bkg 5 | ODD eff 74/74 = 1.000 [0.975,1.000]  bkg/ev 0.0120 [0.0040,0.0200] (3)  | SMu10 115/115 ZMM 3/3 Bs-nonreal 6/246ev
+  eff_even>=0.99   >=3 st                                        even 62/62 bkg 1 | ODD eff 74/74 = 1.000 [0.975,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 114/115 ZMM 3/3 Bs-nonreal 6/246ev
+  eff_even>=0.95   >=3 st                                        even 62/62 bkg 1 | ODD eff 74/74 = 1.000 [0.975,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 114/115 ZMM 3/3 Bs-nonreal 6/246ev
+  eff_even>=0.90   >=3 st                                        even 62/62 bkg 1 | ODD eff 74/74 = 1.000 [0.975,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 114/115 ZMM 3/3 Bs-nonreal 6/246ev
+  eff_even>=0.85   >=3 st                                        even 62/62 bkg 1 | ODD eff 74/74 = 1.000 [0.975,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 114/115 ZMM 3/3 Bs-nonreal 6/246ev
+  eff_even>=0.80   >=3 st                                        even 62/62 bkg 1 | ODD eff 74/74 = 1.000 [0.975,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 114/115 ZMM 3/3 Bs-nonreal 6/246ev
+  eff_even>=0.70   >=3 st                                        even 62/62 bkg 1 | ODD eff 74/74 = 1.000 [0.975,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 114/115 ZMM 3/3 Bs-nonreal 6/246ev
+  eff_even>=0.60   >=3 st                                        even 62/62 bkg 1 | ODD eff 74/74 = 1.000 [0.975,1.000]  bkg/ev 0.0080 [0.0040,0.0120] (2)  | SMu10 114/115 ZMM 3/3 Bs-nonreal 6/246ev
+
+Barrel real candidates (BsToMuMu, all events): pT bin x l1tk_nst x npass [M]
+ptbin  l1tk_nst  npass
+2-5    1         1         4
+                 2         5
+                 3         7
+                 4         2
+       2         2         1
+5-10   1         1         1
+                 2         3
+                 3         9
+                 4        15
+       2         4         7
+       3         3         1
+Barrel MinBias candidates (all events): 55 real; MinBias 65
+ptbin  l1tk_nst  npass
+2-5    1         0        50
+                 1         1
+                 2         2
+                 3         2
+                 4         1
+       2         0         2
+5-10   1         0         3
+                 2         1
+                 3         2
+                 4         1

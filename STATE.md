@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 14:55 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 15:09 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -269,3 +269,4 @@ Questions put to him on 12 Dec, still open.
   "Timing will be fast as we dont do anything fancy and our choices have it oin mind. I'd wait till we are done." [D] timing after the design is done.
   Asked: small BDT or light NN to decide best candidate, and to guide cuts? Answered in chat. Shower-measure ntuple proposal (14:08) not yet answered.
 - 14 Dec ~14:50 PT, his words "do all  in parallel / finish the shower mesaure / copy more data". Done 14:55: (1) copy of 20 BsToMuMu + 20 MinBias files started 14:52 (code/samples/samples-pre5-lowpt-v1.txt, go file messages/to-cc/go-samples-pre5-lowpt-v1.txt, logs .../logs/copy-lowpt-v1-{bs,mb}-{a,b}.log; a first start with empty line range wrote copy-lowpt-v1-.log, nothing copied); (2) agent: probe v12 shower measure (rechit counts in roads 5/10/20 cm per crossed chamber), built in a SEPARATE area /ceph/users/yagil/muhlt/v12/CMSSW_20_1_0_pre5 with code copy code/probe-v12/Muhlt so the running v11b production is untouched; pilots only; (3) agent: first cut-based low-pT selection (studies/io-match/2026-12-14-lowpt-cuts-v1), even/odd, no operating point chosen. The 40 new files are not in the v11b production lists: they are meant for v12 ntuples.
+- 14 Dec 15:09 PT: cut-based low-pT agent done, NOT CHECKED (studies/io-match/2026-12-14-lowpt-cuts-v1): endcap 2-5 GeV only bin with real background (1.96/ev no cut; >=2 st 0.95 at 0.56; +L1 nst, pull x 0.94 at 0.33; 0.80 at 0.19); others <~0.01/ev. Barrel 2-5 GeV seeding 19/202. No operating point chosen. High-pT rarity (studies/io-match/2026-12-14-highpt-rare): 0 of 41 non-muon tracks >200 GeV have a matched station; SingleMuPt1000 512/592 with >=2.

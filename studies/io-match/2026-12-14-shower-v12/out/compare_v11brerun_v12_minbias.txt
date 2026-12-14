@@ -1,0 +1,7 @@
+v11b /ceph/users/yagil/muhlt/probe-v12-pilot/v11b-mb-001505d3-n100_numEvent100.root: 100 events, 156 branches
+v12  /ceph/users/yagil/muhlt/probe-v12-pilot/v12-mb-001505d3-n100_numEvent100.root: 100 events, 161 branches
+only in v11b: []
+only in v12: ['io_ch_nrh', 'io_ch_nrh10', 'io_ch_nrh20', 'io_ch_nrh5', 'io_ch_nrhz10']
+common events: 100
+identical branches: 156 of 156 common
+differing branches: []

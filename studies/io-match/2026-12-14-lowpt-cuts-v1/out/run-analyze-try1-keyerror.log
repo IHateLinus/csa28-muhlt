@@ -1,0 +1,84 @@
+Low-pT cut-based selection, inside-out seeded by L1 tracker muons. CMSSW_20_1_0_pre5, PU200, D128, probe-v11b. NOT CHECKED, candidate.
+
+Events per sample and parity [M] (events.csv)
+parity        even  odd
+sample                 
+BsToMuMu       254  246
+MinBias        250  250
+SingleMuPt10   250  250
+ZMM            218  217
+
+Candidates per sample, class, region, pT bin [M] (candidates.csv.gz), all events
+ptbin                                2-5  5-10
+sample       cls           region             
+BsToMuMu     other         barrel    182    11
+                           endcap   1240    32
+                           overlap   136    11
+             real          barrel     19    36
+                           endcap    211   136
+                           overlap    49    48
+             sig_nonprompt endcap      0     1
+MinBias      other         barrel     58     7
+                           endcap   1010    26
+                           overlap    43     5
+SingleMuPt10 other         barrel    250     4
+                           endcap   1246    31
+                           overlap   140     7
+             real          barrel      0    40
+                           endcap      0   203
+                           overlap     0    45
+ZMM          other         barrel    191     7
+                           endcap   1068    17
+                           overlap   117     6
+             real          barrel      0     2
+                           endcap      0     6
+                           overlap     0     2
+             sig_nonprompt endcap      1     0
+
+Seeding [M]: prompt muons with own track 2-10 GeV, |eta|<2.4, whose track is a candidate (L1 tracker muon cone), all events
+      sample  region ptbin  muons  in_cone  frac  lo68  hi68
+    BsToMuMu  barrel   2-5    202       19 0.094 0.073 0.119
+    BsToMuMu  barrel  5-10     98       36 0.367 0.315 0.422
+    BsToMuMu  endcap   2-5    240      211 0.879 0.854 0.901
+    BsToMuMu  endcap  5-10    142      136 0.958 0.933 0.974
+    BsToMuMu overlap   2-5    102       49 0.480 0.427 0.535
+    BsToMuMu overlap  5-10     57       48 0.842 0.778 0.892
+SingleMuPt10  barrel  5-10    149       40 0.268 0.231 0.310
+SingleMuPt10  endcap  5-10    213      203 0.953 0.934 0.967
+SingleMuPt10 overlap  5-10     58       45 0.776 0.708 0.833
+         ZMM  barrel   2-5      1        0 0.000 0.000 0.841
+         ZMM  barrel  5-10      8        2 0.250 0.090 0.490
+         ZMM  endcap  5-10      6        6 1.000 0.736 1.000
+         ZMM overlap  5-10      3        2 0.667 0.252 0.944
+
+Passing stations with no stored pull x (fail any finite pull cut): {'MB1': 0, 'MB2': 0, 'MB3': 0, 'MB4': 0, 'ME1': 0, 'ME2': 0, 'ME3': 0, 'ME4': 0}
+
+Cut grid: 3600 points P=[inf, 6, 4, 3, 2], k=[0, 1, 2, 3, 4], o=[0, 2, 3, 4], n=[1, 2, 3], D=[inf, 20, 10, 5], h=[0, 5, 6]
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/py3-pandas/3.0.6-eba73183ce501f0f28780c198698343a/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'nP_2.0'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-lowpt-cuts-v1/code/analyze.py", line 298, in <module>
+    main()
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-lowpt-cuts-v1/code/analyze.py", line 190, in main
+    ko, n_ = int(passmask(ro_, c).sum()) if len(ro_) else 0, len(ro_)
+                 ^^^^^^^^^^^^^^^^
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-lowpt-cuts-v1/code/analyze.py", line 72, in passmask
+    m = (T[f'nP_{P}'].values >= k) & (T.outer.values >= o) & (T.l1tk_nst.values >= n)
+         ~^^^^^^^^^^^
+  File "/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/py3-pandas/3.0.6-eba73183ce501f0f28780c198698343a/lib/python3.12/site-packages/pandas/core/frame.py", line 4378, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/py3-pandas/3.0.6-eba73183ce501f0f28780c198698343a/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'nP_2.0'
+RUN END rc=1
