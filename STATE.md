@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 13 Dec 2026 14:05 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 07:24 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -221,3 +221,4 @@ Questions put to him on 12 Dec, still open.
 - muhlt release area: /ceph/users/yagil/muhlt/CMSSW_20_1_0_pre5
 - Record repo: ~/csa28/exchange/muhlt (IHateLinus/csa28-muhlt)
 - Work area: ~/csa28/muhlt
+- 14 Dec, read 07:24 PT, his words "we looked at the weaker part first. lets leave this for now. capture all results and discussion in the slides and move to the in-out. we do it first independently, and once done, we decide how to best merge the two. we start again w L1 seeds" (answer to my 06:49 status). [D] Outside-in and the A vs B comparison are parked. Capture all results and discussion in the slides (paths comparison deck, new version). Then Path B inside-out, built independently of outside-in. Merge decided after both are done. Inside-out starts by revisiting the L1 seeds. Seed choices put to him 07:24.
