@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 13:28 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 13:30 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -251,3 +251,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec, read about 13:19 PT, his words "I think we have a rough sketch of our strategy. maybe capture it in a slide or two? (agent)". Agent drafting 1-2 strategy slides (decks/muhlt-strategy-2026-12-14-draft), shown to him as a draft before going into any deck.
 - 14 Dec 13:28 PT: draft strategy slides done by agent (decks/muhlt-strategy-2026-12-14-draft, render/01-strategy.png, 02-evidence.png), fresh reader run, most points fixed; derived numbers (285/282, 296/274, 59/333, 142/333) recomputed by me from seeded-io per_muon.csv, agree. On live page as DRAFT. Open for him: wording; what the merge order buys (union vs time/duplicates); step 3 meaning; Open box on slide.
 - 14 Dec 13:28 PT: fake L1TkMu seed agent done, NOT CHECKED (studies/io-seed/2026-12-14-fakeseeds). Fakes = pileup pions/kaons/protons at L1 pT 2-5 GeV, isolated, real general track in cone; rejection must come from muon system (L1 nst, cone track stations). Open for him: whether non-signal real muons count as fakes.
+- 14 Dec 13:30 PT: MinBias agent done, NOT CHECKED (studies/io-match/2026-12-14-minbias-fakes). Objects/event in MinBias: B 0.058, IOb 0.042, IOa 0.68 (320/341 endcap 2-5 GeV), IOab 0.69. Signal-sample 'other' overstates B 3-6x (rides on real seed). B count matches 13 Dec Bfix MinBias track by track. Agent ran two 7 s analysis steps in the foreground (rule: jobs detached) - reported to him.
