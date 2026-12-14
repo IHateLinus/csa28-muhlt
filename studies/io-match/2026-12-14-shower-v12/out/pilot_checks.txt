@@ -16,5 +16,7 @@
   frame check BsToMuMu DT: 34 muon-owned segments with |dx|<2 cm: segment hits (phi+theta) median 11, nrh5 median 8, nrh5 == 0 in 0
   frame check MinBias CSC: no muon-owned segment with |dx| < 2 cm
   frame check MinBias DT: no muon-owned segment with |dx| < 2 cm
-plot series BsToMuMu, track matched to a signal muon (trk_tp >= 0): rows 154, underflow 0, overflow 3, median 0.0
-plot series MinBias, all tracks: rows 9599, underflow 0, overflow 68, median 0.0
+plot [all ME1 rows] BsToMuMu, track matched to a signal muon (trk_tp >= 0): rows 154, underflow 0, overflow 3, median 0.0, fraction >= 6: 54/154, fraction >= 10: 20/154
+plot [all ME1 rows] MinBias, all tracks: rows 9599, underflow 0, overflow 68, median 0.0, fraction >= 6: 1730/9599, fraction >= 10: 699/9599
+plot [track inside the chamber (edgex<0, edgey<0)] BsToMuMu, track matched to a signal muon (trk_tp >= 0): rows 107, underflow 0, overflow 3, median 3.0, fraction >= 6: 49/107, fraction >= 10: 19/107
+plot [track inside the chamber (edgex<0, edgey<0)] MinBias, all tracks: rows 6535, underflow 0, overflow 59, median 0.0, fraction >= 6: 1390/6535, fraction >= 10: 576/6535

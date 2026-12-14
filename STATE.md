@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 15:09 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 15:12 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -272,3 +272,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 15:09 PT: cut-based low-pT agent done, NOT CHECKED (studies/io-match/2026-12-14-lowpt-cuts-v1): endcap 2-5 GeV only bin with real background (1.96/ev no cut; >=2 st 0.95 at 0.56; +L1 nst, pull x 0.94 at 0.33; 0.80 at 0.19); others <~0.01/ev. Barrel 2-5 GeV seeding 19/202. No operating point chosen. High-pT rarity (studies/io-match/2026-12-14-highpt-rare): 0 of 41 non-muon tracks >200 GeV have a matched station; SingleMuPt1000 512/592 with >=2.
 - 14 Dec ~15:08 PT, his words "do all as suggested. you can use agents and review results.." for the 14:57 list: 1 high-pT rarity (done), 2 decays in flight vs impact parameter, 3 barrel L1 tracker muon missing (agent), 4 duplicates next to real muons, 5 pileup reuse in MinBias.
   Started 15:10: agents for 2 (studies/io-match/2026-12-14-lowpt-dxy), 3 (studies/io-seed/2026-12-14-barrel-seeding), 4+5 (studies/io-match/2026-12-14-duplicates-pureuse). Shower v12 agent still running.
+- 14 Dec 15:12 PT: probe v12 (shower measure) agent done, NOT CHECKED: code code/probe-v12/Muhlt, area /ceph/users/yagil/muhlt/v12/CMSSW_20_1_0_pre5, pilots /ceph/users/yagil/muhlt/probe-v12-pilot, study studies/io-match/2026-12-14-shower-v12. New branches io_ch_nrh, nrh5/10/20, nrhz10. 156/156 old branches identical to v11b on 100 MinBias events (I read compare files). Same time and memory (about 2.65 GB peak, not 1.5). ME1/1a and ME1/1b are separate rows: sum them in analysis (agent's recommendation). Asking him: go for v12 ntuples on the 40 new files (+ redo 5 MinBias, BsToMuMu pilot), and whether remaining production switches to v12.

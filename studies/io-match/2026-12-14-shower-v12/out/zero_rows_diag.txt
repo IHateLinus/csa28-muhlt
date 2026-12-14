@@ -1,0 +1,45 @@
+== BsToMuMu
+  ME1/1 inside rows 3444: nrh>0 in 1519, any matched segment in 1308
+  ME1/2 inside rows 223: nrh>0 in 116, any matched segment in 113
+  ME1/3 inside rows 15: nrh>0 in 5, any matched segment in 5
+  ME1/4 inside rows 3439: nrh>0 in 1939, any matched segment in 1619
+  ME2/1 inside rows 3171: nrh>0 in 1215, any matched segment in 980
+  ME2/2 inside rows 115: nrh>0 in 60, any matched segment in 59
+  ME3/1 inside rows 2811: nrh>0 in 631, any matched segment in 527
+  ME3/2 inside rows 165: nrh>0 in 60, any matched segment in 59
+  ME4/1 inside rows 2483: nrh>0 in 411, any matched segment in 345
+  ME4/2 inside rows 261: nrh>0 in 65, any matched segment in 64
+  ME1 inside, 2<pT<5, trk_tp>=0: rows 107, nrh10==0 48, of these nrh==0 33, with a muon-owned segment 9, with any matched segment 15
+    ring 1: rows 41, nrh10==0 17, nrh==0 14
+    ring 2: rows 21, nrh10==0 12, nrh==0 5
+    ring 3: rows 4, nrh10==0 4, nrh==0 2
+    ring 4: rows 41, nrh10==0 15, nrh==0 12
+  per track (best ME1 inside row): tracks 60, best nrh10 == 0 in 16, median 6.0
+  zero rows whose track has a muon-owned segment in some chamber: 48 of 48
+  first zero rows: evt trk ring pt nrh edgex edgey (all rows of that track: det st ring nrh10 inside)
+    1 524 4 2.69 0 -16.3 -71.7 | [(2, 1, 4, 0, True), (2, 1, 1, 7, True), (2, 2, 1, 12, True), (2, 3, 1, 0, True), (2, 4, 1, 0, True)]
+    2 821 2 2.98 5 -21.9 -80.7 | [(2, 1, 2, 0, True), (2, 2, 2, 6, True), (2, 3, 2, 0, True)]
+    4 1231 3 4.83 0 -10.6 -7.0 | [(1, 1, 2, 8, True), (2, 1, 3, 0, True), (2, 2, 2, 3, True), (2, 3, 2, 6, True)]
+    7 1387 4 2.88 0 -9.5 -28.6 | [(2, 1, 4, 0, True), (2, 1, 1, 6, True), (2, 2, 1, 3, True), (2, 3, 1, 0, True)]
+    10 723 2 2.95 6 -13.5 -69.9 | [(2, 1, 2, 0, True), (2, 2, 2, 6, False), (2, 2, 2, 0, True), (2, 3, 2, 6, True), (2, 4, 2, 0, True)]
+    11 1321 1 3.35 0 -1.9 -71.3 | [(2, 1, 4, 1, True), (2, 1, 4, 4, True), (2, 1, 1, 0, True), (2, 1, 1, 6, True), (2, 2, 1, 7, True), (2, 3, 1, 6, True), (2, 4, 1, 17, True)]
+    16 1416 4 4.38 0 -6.4 -55.6 | [(2, 1, 4, 0, False), (2, 1, 4, 0, True), (2, 1, 1, 0, False), (2, 1, 1, 16, True), (2, 2, 1, 7, True), (2, 3, 1, 6, True), (2, 4, 1, 0, False)]
+    17 987 2 4.25 6 -21.0 -85.9 | [(2, 1, 2, 0, True), (2, 2, 2, 0, True), (2, 3, 2, 0, True), (2, 4, 2, 0, True)]
+== MinBias
+  ME1/1 inside rows 3257: nrh>0 in 1374, any matched segment in 1175
+  ME1/2 inside rows 246: nrh>0 in 94, any matched segment in 91
+  ME1/3 inside rows 8: nrh>0 in 0, any matched segment in 0
+  ME1/4 inside rows 3258: nrh>0 in 1827, any matched segment in 1553
+  ME2/1 inside rows 3039: nrh>0 in 1112, any matched segment in 854
+  ME2/2 inside rows 67: nrh>0 in 19, any matched segment in 17
+  ME3/1 inside rows 2634: nrh>0 in 535, any matched segment in 435
+  ME3/2 inside rows 162: nrh>0 in 24, any matched segment in 22
+  ME4/1 inside rows 2354: nrh>0 in 346, any matched segment in 279
+  ME4/2 inside rows 252: nrh>0 in 32, any matched segment in 31
+  ME1 inside, 2<pT<5: rows 6535, nrh10==0 4203, of these nrh==0 3358, with a muon-owned segment 2, with any matched segment 732
+    ring 1: rows 3148, nrh10==0 2220, nrh==0 1826
+    ring 2: rows 231, nrh10==0 197, nrh==0 144
+    ring 3: rows 7, nrh10==0 7, nrh==0 7
+    ring 4: rows 3149, nrh10==0 1779, nrh==0 1381
+  per track (best ME1 inside row): tracks 3016, best nrh10 == 0 in 1106, median 4.0
+DIAG END rc=0

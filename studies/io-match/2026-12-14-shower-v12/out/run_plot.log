@@ -1,0 +1,23 @@
+== BsToMuMu: 100 events, 52126 io_ch_ rows
+  DT: rows 272, order 0<=nrh5<=nrh10<=nrh20<=nrh fails in 0 rows, nrhz10 not as expected (DT >= 0, CSC -1) in 0; mean nrh 8.75, nrh10 2.74
+  CSC: rows 21037, order 0<=nrh5<=nrh10<=nrh20<=nrh fails in 0 rows, nrhz10 not as expected (DT >= 0, CSC -1) in 0; mean nrh 3.92, nrh10 1.63
+  GEM: rows 19926, values other than -1: 0
+  ME0: rows 0, values other than -1: 0
+  RPC: rows 10891, values other than -1: 0
+  other: rows 0, values other than -1: 0
+== MinBias: 100 events, 49008 io_ch_ rows
+  DT: rows 67, order 0<=nrh5<=nrh10<=nrh20<=nrh fails in 0 rows, nrhz10 not as expected (DT >= 0, CSC -1) in 0; mean nrh 6.04, nrh10 0.93
+  CSC: rows 19989, order 0<=nrh5<=nrh10<=nrh20<=nrh fails in 0 rows, nrhz10 not as expected (DT >= 0, CSC -1) in 0; mean nrh 3.68, nrh10 1.49
+  GEM: rows 19028, values other than -1: 0
+  ME0: rows 0, values other than -1: 0
+  RPC: rows 9924, values other than -1: 0
+  other: rows 0, values other than -1: 0
+  frame check BsToMuMu CSC: 143 muon-owned segments with |dx|<2 cm: nrh5 >= segment hits in 143, nrh20 >= segment hits in 143; median nrh5 - segment hits 1
+  frame check BsToMuMu DT: 34 muon-owned segments with |dx|<2 cm: segment hits (phi+theta) median 11, nrh5 median 8, nrh5 == 0 in 0
+  frame check MinBias CSC: no muon-owned segment with |dx| < 2 cm
+  frame check MinBias DT: no muon-owned segment with |dx| < 2 cm
+plot [all ME1 rows] BsToMuMu, track matched to a signal muon (trk_tp >= 0): rows 154, underflow 0, overflow 3, median 0.0, fraction >= 6: 54/154, fraction >= 10: 20/154
+plot [all ME1 rows] MinBias, all tracks: rows 9599, underflow 0, overflow 68, median 0.0, fraction >= 6: 1730/9599, fraction >= 10: 699/9599
+plot [track inside the chamber (edgex<0, edgey<0)] BsToMuMu, track matched to a signal muon (trk_tp >= 0): rows 107, underflow 0, overflow 3, median 3.0, fraction >= 6: 49/107, fraction >= 10: 19/107
+plot [track inside the chamber (edgex<0, edgey<0)] MinBias, all tracks: rows 6535, underflow 0, overflow 59, median 0.0, fraction >= 6: 1390/6535, fraction >= 10: 576/6535
+PLOT END rc=0

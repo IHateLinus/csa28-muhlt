@@ -1,33 +1,65 @@
-value,BsToMuMu signal-muon tracks,MinBias all tracks
-underflow(<0),0,0
-0,88,6591
-1,5,197
-2,2,265
-3,1,287
-4,1,312
-5,3,217
-6,22,578
-7,4,189
-8,3,130
-9,5,134
-10,1,86
-11,1,74
-12,3,97
-13,1,56
-14,1,42
-15,1,36
-16,1,38
-17,1,20
-18,1,32
-19,1,17
-20,2,18
-21,0,14
-22,1,24
-23,0,14
-24,2,20
-25,0,5
-26,0,18
-27,0,3
-28,0,8
-29,0,9
-overflow(>=30),3,68
+panel,value,BsToMuMu signal-muon tracks,MinBias all tracks
+all ME1 rows,underflow(<0),0,0
+all ME1 rows,0,88,6591
+all ME1 rows,1,5,197
+all ME1 rows,2,2,265
+all ME1 rows,3,1,287
+all ME1 rows,4,1,312
+all ME1 rows,5,3,217
+all ME1 rows,6,22,578
+all ME1 rows,7,4,189
+all ME1 rows,8,3,130
+all ME1 rows,9,5,134
+all ME1 rows,10,1,86
+all ME1 rows,11,1,74
+all ME1 rows,12,3,97
+all ME1 rows,13,1,56
+all ME1 rows,14,1,42
+all ME1 rows,15,1,36
+all ME1 rows,16,1,38
+all ME1 rows,17,1,20
+all ME1 rows,18,1,32
+all ME1 rows,19,1,17
+all ME1 rows,20,2,18
+all ME1 rows,21,0,14
+all ME1 rows,22,1,24
+all ME1 rows,23,0,14
+all ME1 rows,24,2,20
+all ME1 rows,25,0,5
+all ME1 rows,26,0,18
+all ME1 rows,27,0,3
+all ME1 rows,28,0,8
+all ME1 rows,29,0,9
+all ME1 rows,overflow(>=30),3,68
+track inside the chamber,underflow(<0),0,0
+track inside the chamber,0,48,4203
+track inside the chamber,1,5,137
+track inside the chamber,2,0,193
+track inside the chamber,3,1,218
+track inside the chamber,4,1,223
+track inside the chamber,5,3,171
+track inside the chamber,6,19,462
+track inside the chamber,7,4,144
+track inside the chamber,8,2,102
+track inside the chamber,9,5,106
+track inside the chamber,10,1,73
+track inside the chamber,11,1,56
+track inside the chamber,12,2,79
+track inside the chamber,13,1,45
+track inside the chamber,14,1,34
+track inside the chamber,15,1,27
+track inside the chamber,16,1,28
+track inside the chamber,17,1,15
+track inside the chamber,18,1,29
+track inside the chamber,19,1,17
+track inside the chamber,20,2,18
+track inside the chamber,21,0,14
+track inside the chamber,22,1,21
+track inside the chamber,23,0,12
+track inside the chamber,24,2,16
+track inside the chamber,25,0,3
+track inside the chamber,26,0,12
+track inside the chamber,27,0,3
+track inside the chamber,28,0,6
+track inside the chamber,29,0,9
+track inside the chamber,overflow(>=30),3,59

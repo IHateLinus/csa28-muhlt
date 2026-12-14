@@ -5,6 +5,8 @@
 #    so DT is shown as medians only.
 # 3. Plot: io_ch_nrh10 in ME1 (CSC station 1, all rings) for general tracks of pT 2-5 GeV, one entry per io_ch_ row:
 #    BsToMuMu tracks matched to a signal muon (trk_tp >= 0) against all MinBias tracks. Unit area, under/overflow bins.
+#    Left panel: all ME1 rows (as asked). Right panel: rows with the track inside the chamber (io_ch_edgex < 0 and
+#    io_ch_edgey < 0), since a row is also made for neighbour chambers within 5 cm of the edge (my addition, a choice).
 # usage: python3 shower_pilot.py <bs v12.root> <minbias v12.root> <outdir>
 import sys, os
 import uproot, awkward as ak, numpy as np
@@ -15,7 +17,7 @@ import matplotlib.pyplot as plt
 bsf, mbf, out = sys.argv[1], sys.argv[2], sys.argv[3]
 os.makedirs(out, exist_ok=True)
 BR = ['io_ch_trk', 'io_ch_det', 'io_ch_st', 'io_ch_ring', 'io_ch_nrh', 'io_ch_nrh5', 'io_ch_nrh10', 'io_ch_nrh20',
-      'io_ch_nrhz10', 'io_seg_ch', 'io_seg_tp', 'io_seg_dx', 'io_seg_nhit', 'trk_pt', 'trk_tp']
+      'io_ch_nrhz10', 'io_ch_edgex', 'io_ch_edgey', 'io_seg_ch', 'io_seg_tp', 'io_seg_dx', 'io_seg_nhit', 'trk_pt', 'trk_tp']
 log = []
 
 
@@ -89,33 +91,38 @@ def hist(v):
 
 
 rbs, rmb = R['BsToMuMu'], R['MinBias']
-selb = (rbs['io_ch_det'] == 2) & (rbs['io_ch_st'] == 1) & (rbs['pt'] > 2) & (rbs['pt'] < 5) & (rbs['tp'] >= 0)
-selm = (rmb['io_ch_det'] == 2) & (rmb['io_ch_st'] == 1) & (rmb['pt'] > 2) & (rmb['pt'] < 5)
-series = [('BsToMuMu, track matched to a signal muon (trk_tp >= 0)', rbs['io_ch_nrh10'][selb], '#1f77b4'),
-          ('MinBias, all tracks', rmb['io_ch_nrh10'][selm], '#d62728')]
-fig, ax = plt.subplots(figsize=(8, 5))
+fig, axes = plt.subplots(1, 2, figsize=(14, 5.5))
 x = np.arange(-1, 31)  # -1 = underflow, 0..29, 30 = overflow
-tab = ['value,BsToMuMu signal-muon tracks,MinBias all tracks']
-cols = []
-for lab, v, c in series:
-    u, h, o = hist(v)
-    n = len(v)
-    cnt = np.concatenate([[u], h, [o]])
-    cols.append(cnt)
-    y = cnt / max(n, 1)
-    ax.step(x, y, where='mid', color=c, label=f'{lab}: {n} rows, underflow {u}, overflow {o}, mean {v.mean() if n else 0:.2f}')
-    ax.plot([-1, 30], [y[0], y[-1]], 'o', color=c, ms=5)
-    p(f'plot series {lab}: rows {n}, underflow {u}, overflow {o}, median {np.median(v) if n else -1}')
-for i, xv in enumerate(x):
-    tab.append(('underflow(<0)' if xv == -1 else 'overflow(>=30)' if xv == 30 else str(xv)) + ',' + ','.join(str(int(cc[i])) for cc in cols))
-ax.set_xticks([-1, 0, 5, 10, 15, 20, 25, 30])
-ax.set_xticklabels(['under', '0', '5', '10', '15', '20', '25', 'over'])
-ax.set_xlabel('io_ch_nrh10: CSC rechits with |x_hit - x_track| < 10 cm in the crossed chamber')
-ax.set_ylabel('fraction of rows')
-ax.set_title('probe-v12 pilot, ME1 (all rings), general tracks 2 < pT < 5 GeV, one entry per chamber crossed\n'
-             'BsToMuMu 1 file 100 ev vs MinBias 1 file 100 ev, PU200 D128 pre5. NOT CHECKED', fontsize=9)
-ax.legend(fontsize=7)
+tab = ['panel,value,BsToMuMu signal-muon tracks,MinBias all tracks']
+for ax, (pname, inside) in zip(axes, (('all ME1 rows', False), ('track inside the chamber (edgex<0, edgey<0)', True))):
+    selb = (rbs['io_ch_det'] == 2) & (rbs['io_ch_st'] == 1) & (rbs['pt'] > 2) & (rbs['pt'] < 5) & (rbs['tp'] >= 0)
+    selm = (rmb['io_ch_det'] == 2) & (rmb['io_ch_st'] == 1) & (rmb['pt'] > 2) & (rmb['pt'] < 5)
+    if inside:
+        selb &= (rbs['io_ch_edgex'] < 0) & (rbs['io_ch_edgey'] < 0)
+        selm &= (rmb['io_ch_edgex'] < 0) & (rmb['io_ch_edgey'] < 0)
+    series = [('BsToMuMu, track matched to a signal muon (trk_tp >= 0)', rbs['io_ch_nrh10'][selb], '#1f77b4'),
+              ('MinBias, all tracks', rmb['io_ch_nrh10'][selm], '#d62728')]
+    cols = []
+    for lab, v, c in series:
+        u, h, o = hist(v)
+        n = len(v)
+        cnt = np.concatenate([[u], h, [o]])
+        cols.append(cnt)
+        y = cnt / max(n, 1)
+        ax.step(x, y, where='mid', color=c, label=f'{lab}: {n} rows, underflow {u}, overflow {o}, mean {v.mean() if n else 0:.2f}')
+        ax.plot([-1, 30], [y[0], y[-1]], 'o', color=c, ms=5)
+        p(f'plot [{pname}] {lab}: rows {n}, underflow {u}, overflow {o}, median {np.median(v) if n else -1}, '
+          f'fraction >= 6: {(v >= 6).sum()}/{n}, fraction >= 10: {(v >= 10).sum()}/{n}')
+    for i, xv in enumerate(x):
+        tab.append(pname.split(' (')[0] + ',' + ('underflow(<0)' if xv == -1 else 'overflow(>=30)' if xv == 30 else str(xv)) + ',' + ','.join(str(int(cc[i])) for cc in cols))
+    ax.set_xticks([-1, 0, 5, 10, 15, 20, 25, 30])
+    ax.set_xticklabels(['under', '0', '5', '10', '15', '20', '25', 'over'])
+    ax.set_xlabel('io_ch_nrh10: CSC rechits with |x_hit - x_track| < 10 cm in the crossed chamber')
+    ax.set_ylabel('fraction of rows')
+    ax.set_title(f'probe-v12 pilot, ME1 (all rings), {pname}\ngeneral tracks 2 < pT < 5 GeV, one entry per chamber row\n'
+                 'BsToMuMu 1 file 100 ev vs MinBias 1 file 100 ev, PU200 D128 pre5. NOT CHECKED', fontsize=8)
+    ax.legend(fontsize=7)
 fig.tight_layout()
-fig.savefig(os.path.join(out, 'nrh10_me1_pt2to5.png'), dpi=120)
+fig.savefig(os.path.join(out, 'nrh10_me1_pt2to5.png'), dpi=110)
 open(os.path.join(out, 'nrh10_me1_pt2to5.csv'), 'w').write('\n'.join(tab) + '\n')
 open(os.path.join(out, 'pilot_checks.txt'), 'w').write('\n'.join(log) + '\n')
