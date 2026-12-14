@@ -1,0 +1,5 @@
+Mon Dec 14 15:37:05 PST 2026
+python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/code/dump.py /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/out/pilot5 pilot5 /ceph/users/yagil/muhlt/l1test/out/pilot5-SingleMuPt100_numEvent5.root
+pilot5 events dumped 5 collections missing in some events: []
+PY END rc=0
+Mon Dec 14 15:37:13 PST 2026

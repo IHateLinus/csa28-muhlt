@@ -1,0 +1,59 @@
+Mon Dec 14 15:40:40 PST 2026
+python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/code/analyze.py /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/out/SingleMuPt10 SingleMuPt10 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/out/SingleMuPt10/ana SingleMuPt10
+sample SingleMuPt10 tag SingleMuPt10 events 100
+VALIDATION tracker muons: stored 524 objects, a 524 objects, events differing 0 of 100 (all columns: pt,eta,phi,charge,hwPt,hwEta,hwPhi,hwQual,hwZ0,hwD0,nMatches,nStations,stub_layers,stub_types)
+VALIDATION tps stubs: stored_tps 1662 objects, a_tps 1662 objects, events differing 0 of 100 (all columns: type,etaRegion,phiRegion,depth,tfLayer,bx,quality,etaQuality,coord1,coord2,eta1,eta2,id,offline_coord1,offline_coord2,offline_eta1,offline_eta2)
+VALIDATION kmtf stubs: stored_kmtf 313 objects, a_kmtf 313 objects, events differing 0 of 100 (all columns: type,etaRegion,phiRegion,depth,tfLayer,bx,quality,etaQuality,coord1,coord2,eta1,eta2,id,offline_coord1,offline_coord2,offline_eta1,offline_eta2)
+VALIDATION kmtf stubs (b): stored_kmtf 313 objects, b_kmtf 313 objects, events differing 0 of 100 (all columns: type,etaRegion,phiRegion,depth,tfLayer,bx,quality,etaQuality,coord1,coord2,eta1,eta2,id,offline_coord1,offline_coord2,offline_eta1,offline_eta2)
+b vs a tps stubs: 313 stubs differ; (stub type, columns) {('1', ('eta1', 'eta2')): 313}
+stub type of tps stubs (a): {'0': 1349, '1': 313}
+EFFICIENCY (truth muon with an L1 tk muon within dR < 0.02), 68% CP
+  barrel   stored  20 /  58 = 0.345 [0.277, 0.418]
+  barrel   a       20 /  58 = 0.345 [0.277, 0.418]
+  barrel   b       57 /  58 = 0.983 [0.944, 0.997]
+  barrel   paired: both 20, only a 0, only b 37, neither 1
+  overlap  stored  20 /  22 = 0.909 [0.802, 0.968]
+  overlap  a       20 /  22 = 0.909 [0.802, 0.968]
+  overlap  b       22 /  22 = 1.000 [0.920, 1.000]
+  overlap  paired: both 20, only a 0, only b 2, neither 0
+  endcap   stored  91 /  94 = 0.968 [0.938, 0.985]
+  endcap   a       91 /  94 = 0.968 [0.938, 0.985]
+  endcap   b       91 /  94 = 0.968 [0.938, 0.985]
+  endcap   paired: both 91, only a 0, only b 0, neither 3
+  outside  stored   2 /  26 = 0.077 [0.027, 0.170]
+  outside  a        2 /  26 = 0.077 [0.027, 0.170]
+  outside  b        2 /  26 = 0.077 [0.027, 0.170]
+  outside  paired: both 2, only a 0, only b 0, neither 24
+matched-tk-muon station count (best match) per region, a vs b:
+  barrel   a {-1: 38, 1: 17, 2: 3}
+  barrel   b {-1: 1, 1: 3, 2: 5, 3: 24, 4: 25}
+  overlap  a {-1: 2, 1: 4, 2: 11, 3: 2, 4: 3}
+  overlap  b {2: 3, 3: 9, 4: 10}
+  endcap   a {-1: 3, 1: 1, 2: 6, 3: 18, 4: 62, 5: 4}
+  endcap   b {-1: 3, 1: 1, 2: 6, 3: 18, 4: 62, 5: 4}
+FAKES (tk muon with no truth muon within dR < 0.02) per event; duplicates separately
+  stored all      all    tk  524  fake  391 (3.91 / event)  duplicates 0
+  stored all      pt>5   tk  143  fake   10 (0.10 / event)  duplicates 0
+  stored all      pt<=5  tk  381  fake  381 (3.81 / event)  duplicates 0
+  stored barrel   all    tk   68  fake   48 (0.48 / event)  duplicates 0
+  stored overlap  all    tk   55  fake   35 (0.35 / event)  duplicates 0
+  stored endcap   all    tk  392  fake  301 (3.01 / event)  duplicates 0
+  stored outside  all    tk    9  fake    7 (0.07 / event)  duplicates 0
+  a      all      all    tk  524  fake  391 (3.91 / event)  duplicates 0
+  a      all      pt>5   tk  143  fake   10 (0.10 / event)  duplicates 0
+  a      all      pt<=5  tk  381  fake  381 (3.81 / event)  duplicates 0
+  a      barrel   all    tk   68  fake   48 (0.48 / event)  duplicates 0
+  a      overlap  all    tk   55  fake   35 (0.35 / event)  duplicates 0
+  a      endcap   all    tk  392  fake  301 (3.01 / event)  duplicates 0
+  a      outside  all    tk    9  fake    7 (0.07 / event)  duplicates 0
+  b      all      all    tk  490  fake  318 (3.18 / event)  duplicates 0
+  b      all      pt>5   tk  183  fake   11 (0.11 / event)  duplicates 0
+  b      all      pt<=5  tk  307  fake  307 (3.07 / event)  duplicates 0
+  b      barrel   all    tk   82  fake   25 (0.25 / event)  duplicates 0
+  b      overlap  all    tk   48  fake   26 (0.26 / event)  duplicates 0
+  b      endcap   all    tk  352  fake  261 (2.61 / event)  duplicates 0
+  b      outside  all    tk    8  fake    6 (0.06 / event)  duplicates 0
+events at the GMT cap of 12 tk muons: {'stored': 0, 'a': 0, 'b': 0}
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/out/SingleMuPt10/ana
+PY END rc=0
+Mon Dec 14 15:40:54 PST 2026

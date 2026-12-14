@@ -1,0 +1,13 @@
+sample,region,coll,n_truth,n_found,eff,cp68_lo,cp68_hi
+SingleMuPt100-pilot5,barrel,stored,4,3,0.7500,0.3816,0.9577
+SingleMuPt100-pilot5,barrel,a,4,3,0.7500,0.3816,0.9577
+SingleMuPt100-pilot5,barrel,b,4,4,1.0000,0.6311,1.0000
+SingleMuPt100-pilot5,overlap,stored,4,4,1.0000,0.6311,1.0000
+SingleMuPt100-pilot5,overlap,a,4,4,1.0000,0.6311,1.0000
+SingleMuPt100-pilot5,overlap,b,4,4,1.0000,0.6311,1.0000
+SingleMuPt100-pilot5,endcap,stored,0,0,nan,nan,nan
+SingleMuPt100-pilot5,endcap,a,0,0,nan,nan,nan
+SingleMuPt100-pilot5,endcap,b,0,0,nan,nan,nan
+SingleMuPt100-pilot5,outside,stored,2,0,0.0000,0.0000,0.6017
+SingleMuPt100-pilot5,outside,a,2,0,0.0000,0.0000,0.6017
+SingleMuPt100-pilot5,outside,b,2,0,0.0000,0.0000,0.6017

@@ -1,0 +1,41 @@
+Mon Dec 14 15:36:33 PST 2026
+CMSSW_BASE /ceph/users/yagil/muhlt/l1test/CMSSW_20_1_0_pre5
+input /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt100/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02de6b58-4f89-4dba-be23-4d23cef1446f.root
+14-Dec-2026 15:36:51 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt100/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02de6b58-4f89-4dba-be23-4d23cef1446f.root
+14-Dec-2026 15:36:55 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt100/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02de6b58-4f89-4dba-be23-4d23cef1446f.root
+Begin processing the 1st record. Run 1, Event 2801, LumiSection 29 on stream 0 at 14-Dec-2026 15:37:08.672 PST
+Begin processing the 11th record. Run 1, Event 2811, LumiSection 29 on stream 0 at 14-Dec-2026 15:37:26.431 PST
+Begin processing the 21st record. Run 1, Event 2821, LumiSection 29 on stream 0 at 14-Dec-2026 15:37:26.507 PST
+Begin processing the 31st record. Run 1, Event 2831, LumiSection 29 on stream 0 at 14-Dec-2026 15:37:26.580 PST
+Begin processing the 41st record. Run 1, Event 2841, LumiSection 29 on stream 0 at 14-Dec-2026 15:37:26.664 PST
+Begin processing the 51st record. Run 1, Event 2851, LumiSection 29 on stream 0 at 14-Dec-2026 15:37:26.740 PST
+Begin processing the 61st record. Run 1, Event 2861, LumiSection 29 on stream 0 at 14-Dec-2026 15:37:26.829 PST
+Begin processing the 71st record. Run 1, Event 2871, LumiSection 29 on stream 0 at 14-Dec-2026 15:37:26.900 PST
+Begin processing the 81st record. Run 1, Event 2881, LumiSection 29 on stream 0 at 14-Dec-2026 15:37:27.004 PST
+Begin processing the 91st record. Run 1, Event 2891, LumiSection 29 on stream 0 at 14-Dec-2026 15:37:27.102 PST
+14-Dec-2026 15:37:27 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt100/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02de6b58-4f89-4dba-be23-4d23cef1446f.root
+	Command being timed: "cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/code/rerun_tkmu_cfg.py inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt100/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02de6b58-4f89-4dba-be23-4d23cef1446f.root maxEvents=-1 outputFile=/ceph/users/yagil/muhlt/l1test/out/SingleMuPt100-f1-100.root"
+	User time (seconds): 14.81
+	System time (seconds): 1.90
+	Percent of CPU this job got: 31%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:53.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1528840
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 571
+	Minor (reclaiming a frame) page faults: 196805
+	Voluntary context switches: 29548
+	Involuntary context switches: 588
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2320
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+RUN END rc=0
+Mon Dec 14 15:37:27 PST 2026

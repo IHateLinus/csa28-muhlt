@@ -1,0 +1,16 @@
+Mon Dec 14 15:36:40 PST 2026
+python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/code/dump.py /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/out/pilot5 pilot5 /ceph/users/yagil/muhlt/l1test/out/pilot5-SingleMuPt100.root
+Error in <TFile::TFile>: file /ceph/users/yagil/muhlt/l1test/out/pilot5-SingleMuPt100.root does not exist
+Traceback (most recent call last):
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/code/dump.py", line 32, in <module>
+    for e in Events(fname):
+             ^^^^^^^^^^^^^
+  File "<string>", line 662, in _next
+  File "<string>", line 654, in _createFWLiteEvent
+cppyy.gbl.cms.Exception: ChainEvent::ChainEvent(const vector<string>& iFileNames) =>
+    Exception: An exception of category 'FileOpenFailed' occurred.
+Exception Message:
+TFile::Open of /ceph/users/yagil/muhlt/l1test/out/pilot5-SingleMuPt100.root failed
+
+PY END rc=1
+Mon Dec 14 15:36:50 PST 2026

@@ -1,0 +1,32 @@
+Mon Dec 14 15:35:05 PST 2026
+CMSSW_BASE /ceph/users/yagil/muhlt/l1test/CMSSW_20_1_0_pre5
+input /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt100/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02de6b58-4f89-4dba-be23-4d23cef1446f.root
+14-Dec-2026 15:35:30 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt100/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02de6b58-4f89-4dba-be23-4d23cef1446f.root
+14-Dec-2026 15:35:34 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt100/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02de6b58-4f89-4dba-be23-4d23cef1446f.root
+Begin processing the 1st record. Run 1, Event 2801, LumiSection 29 on stream 0 at 14-Dec-2026 15:35:46.084 PST
+14-Dec-2026 15:36:22 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt100/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02de6b58-4f89-4dba-be23-4d23cef1446f.root
+	Command being timed: "cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/code/rerun_tkmu_cfg.py inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt100/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02de6b58-4f89-4dba-be23-4d23cef1446f.root maxEvents=5 outputFile=/ceph/users/yagil/muhlt/l1test/out/pilot5-SingleMuPt100.root"
+	User time (seconds): 13.68
+	System time (seconds): 1.77
+	Percent of CPU this job got: 19%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:17.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1552560
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 415
+	Minor (reclaiming a frame) page faults: 138631
+	Voluntary context switches: 31921
+	Involuntary context switches: 1303
+	Swaps: 0
+	File system inputs: 16
+	File system outputs: 1336
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+RUN END rc=0
+Mon Dec 14 15:36:23 PST 2026

@@ -1,0 +1,5 @@
+Mon Dec 14 15:32:21 PST 2026
+python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/code/check_stub_zk.py /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValSingleMuPt100/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/02de6b58-4f89-4dba-be23-4d23cef1446f.root /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/out/check_stub_zk_SingleMuPt100.csv
+events 100
+PY END rc=0
+Mon Dec 14 15:32:51 PST 2026
