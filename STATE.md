@@ -257,3 +257,10 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec, read 13:57 PT, his words "agree w best study." [D] Study of which candidate is 'best' when both paths find a muon, after the low-pT step, on the pairs found by both (fit quality, number of stations).
 - 14 Dec ~14:00 PT, his words "need to define IOa... on slides" and "do not send me as a rule to look for something you can show me here". Done: both paths defined in slide 2 footer; MinBias plots relabelled with plain names (analyze.py NAME map). Lesson: show content in the reply itself.
 - 14 Dec ~14:02 PT, his words "this kinf of list is for the chat here, not the slides". [D] Open box removed from slide 2. Open lists go in the chat reply (and STATE), never on slides.
+- 14 Dec ~14:02 PT, his words "these are all thibgs we need to determine and its good to keep". Open list kept here (off the slides):
+  1. Low-pT cuts against fakes (seeded inside-out, endcap 2-5 GeV first).
+  2. Which candidate is best when both paths find a muon.
+  3. Medium-pT edge at 10 or 15 GeV, and the dx quantile (99.5%).
+  4. Muons above 200 GeV (SingleMuPt1000, ZpToMM_m6000 being copied).
+  5. Timing of each step (GPU/CPU timing only on his request).
+  6. Independent recomputation of all numbers (after the low-pT step).
