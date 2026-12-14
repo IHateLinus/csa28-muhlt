@@ -1,0 +1,14 @@
+io match cuts v1, pilot: SingleMuPt10 100 events, ZMM 84 events
+candidates: smallest |dx| segment per chamber crossed; cuts derived on even events (muon tracks), tested on odd
+option 1 cut [cm] per station: DT1 6.9, DT2 11.8, DT3 12.3, DT4 17.4, CSC1 20.1, CSC2 7.0, CSC3 7.7, CSC4 8.5
+option 2 (a [cm], k [cm GeV]) per station: DT1 (2.43, 88), DT2 (3.62, 133), DT3 (nan, nan), DT4 (nan, nan), CSC1 (16.04, 283), CSC2 (0.00, 236), CSC3 (0.00, 276), CSC4 (0.00, 201)
+test (odd events). per sample: muons = prompt truth muons with a general track pT > 2 (odd events); other = tracks pT > 2 with trk_tp < 0 (odd events)
+sample,option,muons,mu_ge1,mu_ge2,other_tracks,oth_ge1,oth_ge2
+SingleMuPt10,release 3 cm,87,61,50,12805,404,29
+SingleMuPt10,option 1,87,86,82,12805,1246,111
+SingleMuPt10,option 2,87,87,83,12805,1466,299
+SingleMuPt10,no cut (50 cm),87,87,84,12805,1551,476
+ZMM,release 3 cm,69,67,62,10857,359,36
+ZMM,option 1,69,69,69,10857,1085,139
+ZMM,option 2,69,69,69,10857,1263,286
+ZMM,no cut (50 cm),69,69,69,10857,1326,416
