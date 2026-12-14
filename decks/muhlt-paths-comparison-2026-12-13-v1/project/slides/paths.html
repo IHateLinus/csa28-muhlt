@@ -1,13 +1,40 @@
 <section id="paths">
 <h2>The two paths</h2>
-<ul>
-<li>Release path. The Phase-2 HLT muon reconstruction as released, read from the stored HLT muons with no rerun.</li>
-<li>It builds its own tracks and fits, starting from each L1 tracker muon.</li>
-<li>Track-based path. An HLT general track with pT above 2 GeV becomes a muon when it falls inside the windows of an L1 standalone muon.</li>
-<li>The windows are |Δφ| &lt; 0.08 at the muon station, and |Δη| &lt; 0.5 in the barrel and 0.1 elsewhere.</li>
-<li>No L1 accept is applied to either path.</li>
+<svg aria-label="The release path goes from the L1 tracker muon through L2 seeds and inside-out iterations, which build new tracks and fit them, to the HLT muon. The track-based path starts either from the L1 muon direction, going inside-out to a general track at the origin, which is not in this comparison, or from the L1 standalone muon, going outside-in to a general track at the muon station. Both routes use the HLT general tracks with no new tracks and no fits." width="1664" height="420" viewBox="0 0 1664 420">
+<defs><marker id="ar" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#4A5568"/></marker></defs>
+<text x="0" y="34" font-family="Space Grotesk, Arial" font-size="30" font-weight="600" fill="#14213D">Release path</text>
+<rect x="0" y="54" width="360" height="90" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="180" y="108" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">L1 tracker muon</text>
+<rect x="470" y="54" width="660" height="90" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="800" y="94" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">L2 seeds and inside-out iterations</text>
+<text x="800" y="128" text-anchor="middle" font-family="Inter, Arial" font-size="24" fill="#C2410C">builds new tracks and fits them</text>
+<rect x="1240" y="54" width="424" height="90" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="1452" y="108" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">HLT muon</text>
+<line x1="360" y1="99" x2="466" y2="99" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="1130" y1="99" x2="1236" y2="99" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<text x="0" y="214" font-family="Space Grotesk, Arial" font-size="30" font-weight="600" fill="#14213D">Track-based path</text>
+<rect x="0" y="234" width="360" height="80" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="180" y="282" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">L1 muon direction</text>
+<rect x="0" y="334" width="360" height="80" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="180" y="382" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">L1 standalone muon</text>
+<rect x="470" y="234" width="660" height="80" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="800" y="268" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">Inside-out, general track at the origin</text>
+<text x="800" y="300" text-anchor="middle" font-family="Inter, Arial" font-size="24" fill="#C2410C">not in this comparison</text>
+<rect x="470" y="334" width="660" height="80" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="800" y="382" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">Outside-in, general track at the muon station</text>
+<rect x="1240" y="234" width="424" height="180" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="1452" y="312" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">HLT muon</text>
+<text x="1452" y="350" text-anchor="middle" font-family="Inter, Arial" font-size="24" fill="#1F5FAF">no new tracks, no fits</text>
+<line x1="360" y1="274" x2="466" y2="274" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="360" y1="374" x2="466" y2="374" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="1130" y1="274" x2="1236" y2="274" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="1130" y1="374" x2="1236" y2="374" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+</svg>
+<ul class="bottom">
+<li>Outside-in matches a general track with pT above 2 GeV inside |Δφ| &lt; 0.08 at the station, and |Δη| &lt; 0.5 in the barrel, 0.1 elsewhere.</li>
+<li>The release path is read from its stored HLT muons, with no rerun. No L1 accept is applied to either path.</li>
 </ul>
 <p class="cond">CMSSW_20_1_0_pre5, menu HLT_75e33, PU200, D128.</p>
 <p class="pg">3</p>
-<aside>The inside-out part of the track-based path is not included. It is not final yet.</aside>
+<aside>An L2 muon is the HLT standalone muon built from muon hits. The inside-out route is not final yet, so this comparison uses outside-in only.</aside>
 </section>
