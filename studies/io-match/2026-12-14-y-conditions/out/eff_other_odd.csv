@@ -1,0 +1,17 @@
+variant,sample,events,muons,mu_pass_ge2,mu_pass_ge1,other_tracks,oth_pass_ge2,oth_pass_ge1
+dx only,BsToMuMu,246,455,303,335,65473,838,4637
+dx only,SingleMuPt10,250,437,425,434,63287,788,4480
+dx only,SingleMuPt100,250,416,414,415,64214,793,4598
+dx only,ZMM,217,317,311,315,55932,682,3969
+dx + loose dy,BsToMuMu,246,455,292,327,65473,318,2277
+dx + loose dy,SingleMuPt10,250,437,425,434,63287,295,2154
+dx + loose dy,SingleMuPt100,250,416,414,415,64214,324,2227
+dx + loose dy,ZMM,217,317,311,315,55932,261,1873
+dx + in chamber y,BsToMuMu,246,455,301,335,65473,793,4353
+dx + in chamber y,SingleMuPt10,250,437,425,434,63287,740,4241
+dx + in chamber y,SingleMuPt100,250,416,414,415,64214,748,4331
+dx + in chamber y,ZMM,217,317,310,315,55932,629,3710
+dx + dy + in chamber y,BsToMuMu,246,455,290,327,65473,305,2111
+dx + dy + in chamber y,SingleMuPt10,250,437,425,434,63287,280,2055
+dx + dy + in chamber y,SingleMuPt100,250,416,414,415,64214,310,2102
+dx + dy + in chamber y,ZMM,217,317,310,315,55932,254,1751
