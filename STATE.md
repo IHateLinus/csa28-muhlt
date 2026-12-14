@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 11:58 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 12:04 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -239,3 +239,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec, read about 11:4x PT, his words "try 1 with 99.5 and 2 w chamber only and compare / dx as a function of pT. 99.5 eff based / GE1/2 need plot(s)". Done 11:48 PT, NOT CHECKED, studies/io-match/2026-12-14-y-conditions-v2. 99.5%: dy beats in-chamber-only (same muons within 2, ~700 fewer other tracks per sample); dx binned in pT worse than flat. GE1/1, GE2/1: no segments built (enableGE12 default False, not set in HLT_75e33). Open: enable GE12 in our rerun? (deviates from release, his choice). Live page updated.
 - 14 Dec, read about 11:48 PT, his words "good catch. remove GE1/2": [D] GE1/1, GE2/1 dropped from the io study (GEM only via GE0; station counts DT/CSC). Matcher config unchanged (that needs a rerun, on his word).
 - 14 Dec, read about 11:5x PT, his words "we define the dx operating point for muons w pT>10 (or maybe 15)GeV. here we need max eff. the lower pT we will do with tighter (additional) cut(s) against fakes". Done 11:58 PT, NOT CHECKED, studies/io-match/2026-12-14-dx-highpt. pT>15 99.5%: dx 4-11 cm, muons above 15 at no-cut ceiling; pT>10 99.5% loses 12/216 SingleMuPt10 above 10. Other tracks above 10 GeV rare (fakes are low pT). Open: 10 or 15, q (99.5% or max), how low-pT tracks are cut (his 'tighter (additional)' reading).
+- 14 Dec, read about 12:04 PT, his words "agree w caveats. keep as tentative to be refined w more stats/samples. your reading is exactly right. in general I see three regions. lowpT <10, med pT 10-200, high pT >200 (roughly of course) we will need to manage these individually." [D] dx cuts from pT>15 muons at 99.5% (4-11 cm) are TENTATIVE, applied only above threshold; below threshold a separate study (looser dx plus anti-fake cuts). Three pT regions, each handled on its own: low <10, medium 10-200, high >200 GeV (rough edges). Present samples have no muons above ~200 GeV: high-pT region needs a sample.
