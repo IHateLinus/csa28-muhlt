@@ -18,3 +18,7 @@ p{font-size:32px;line-height:1.35;margin:0;color:#2B3445}
 .side{width:404px}
 .side li{font-size:28px}
 .backup{background:#EEF1F5}
+table{border-collapse:collapse;margin-top:8px}
+th,td{font-size:28px;padding:12px 28px;border-bottom:1px solid #D9DCE3;text-align:right;color:#2B3445}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:#14213D}

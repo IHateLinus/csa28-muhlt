@@ -1,0 +1,40 @@
+ttbar files: ['/ceph/users/yagil/muhlt/probe-v10/ttbar-pre5-pu200-d128-f2/probe.root', '/ceph/users/yagil/muhlt/probe-v10/ttbar-pre5-pu200-d128-f3/probe.root']
+ttbar events: 200
+minbias files: ['/ceph/users/yagil/muhlt/probe-v10/minbias-pre5-pu200-d128-f1/probe.root', '/ceph/users/yagil/muhlt/probe-v10/minbias-pre5-pu200-d128-f2/probe.root', '/ceph/users/yagil/muhlt/probe-v10/minbias-pre5-pu200-d128-f3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/minbias-pre5-pu200-d128-f4/probe.root', '/ceph/users/yagil/muhlt/probe-v10/minbias-pre5-pu200-d128-f5/probe.root']
+minbias events: 500
+
+== Table 1: found counts, 68% CP
+ttbar          barrel   N=    66 | A     19 0.2879 [0.2289,0.3540] | B1     53 0.8030 [0.7419,0.8537] | B2     54 0.8182 [0.7582,0.8672] | Aonly 2 B2only 37
+ttbar          overlap  N=    25 | A     15 0.6000 [0.4806,0.7101] | B1     12 0.4800 [0.3643,0.5975] | B2     19 0.7600 [0.6448,0.8504] | Aonly 3 B2only 7
+ttbar          endcap   N=    34 | A     29 0.8529 [0.7661,0.9147] | B1     26 0.7647 [0.6698,0.8414] | B2     30 0.8824 [0.7995,0.9376] | Aonly 2 B2only 3
+ttbar          all      N=   125 | A     63 0.5040 [0.4557,0.5522] | B1     91 0.7280 [0.6826,0.7694] | B2    103 0.8240 [0.7834,0.8589] | Aonly 7 B2only 47
+minbias        barrel   N=     0 | A      0 nan [nan,nan] | B1      0 nan [nan,nan] | B2      0 nan [nan,nan] | Aonly 0 B2only 0
+minbias        overlap  N=     0 | A      0 nan [nan,nan] | B1      0 nan [nan,nan] | B2      0 nan [nan,nan] | Aonly 0 B2only 0
+minbias        endcap   N=     1 | A      0 0.0000 [0.0000,0.8400] | B1      0 0.0000 [0.0000,0.8400] | B2      0 0.0000 [0.0000,0.8400] | Aonly 0 B2only 0
+minbias        all      N=     1 | A      0 0.0000 [0.0000,0.8400] | B1      0 0.0000 [0.0000,0.8400] | B2      0 0.0000 [0.0000,0.8400] | Aonly 0 B2only 0
+
+== Table 2: TTbar by mother class
+WZtau      barrel   N=   20 | A     5 [0.147,0.383] | B1    20 [0.912,1.000] | B2    20 [0.912,1.000]
+WZtau      overlap  N=    6 | A     4 [0.386,0.878] | B1     4 [0.386,0.878] | B2     6 [0.737,1.000]
+WZtau      endcap   N=   11 | A    10 [0.731,0.984] | B1    10 [0.731,0.984] | B2    11 [0.847,1.000]
+WZtau      all      N=   37 | A    19 [0.419,0.607] | B1    34 [0.847,0.963] | B2    37 [0.952,1.000]
+bc_hadron  barrel   N=   35 | A     9 [0.179,0.352] | B1    25 [0.618,0.796] | B2    25 [0.618,0.796]
+bc_hadron  overlap  N=   12 | A     5 [0.251,0.599] | B1     3 [0.118,0.434] | B2     6 [0.324,0.676]
+bc_hadron  endcap   N=   15 | A    12 [0.644,0.906] | B1     9 [0.439,0.745] | B2    11 [0.573,0.856]
+bc_hadron  all      N=   62 | A    26 [0.351,0.491] | B1    37 [0.526,0.664] | B2    42 [0.608,0.741]
+other      barrel   N=   11 | A     5 [0.276,0.643] | B1     8 [0.532,0.871] | B2     9 [0.628,0.934]
+other      overlap  N=    7 | A     6 [0.601,0.975] | B1     5 [0.455,0.896] | B2     7 [0.770,1.000]
+other      endcap   N=    8 | A     7 [0.644,0.978] | B1     7 [0.644,0.978] | B2     8 [0.795,1.000]
+other      all      N=   26 | A    18 [0.577,0.791] | B1    20 [0.657,0.856] | B2    24 [0.831,0.972]
+ttbar 'other' motherIds: [-13, 13]
+
+== Table 3: TTbar extras per event, events = 200
+A: total 152 over 200 events, mean 0.7600 +- 0.0774
+B1: total 44 over 200 events, mean 0.2200 +- 0.0414
+B2: total 47 over 200 events, mean 0.2350 +- 0.0443
+events per sample: {'ttbar': 200, 'minbias': 500}
+
+== MinBias extras per event, events = 500
+A: total 169 over 500 events, mean 0.3380 +- 0.0379
+B1: total 23 over 500 events, mean 0.0460 +- 0.0110
+B2: total 29 over 500 events, mean 0.0580 +- 0.0119

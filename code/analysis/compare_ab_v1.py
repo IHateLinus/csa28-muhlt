@@ -42,9 +42,9 @@ sys.path.insert(0, HERE)
 from sa_choice_v8 import dphi, WIN_DETA, WIN_DPHI, FAM, REF_OF_TF, TRK_PT_MIN, SA_TRUTH_DR  # noqa: E402
 
 P10 = '/ceph/users/yagil/muhlt/probe-v10'
-SAMPLES = ['singlemupt10', 'singlemupt100', 'zmm', 'ttbar', 'bstomumu']
+SAMPLES = os.environ.get('COMPARE_AB_SAMPLES', 'singlemupt10,singlemupt100,zmm,ttbar,bstomumu').split(',')  # minbias run 13 Dec 19:00
 SNAME = {'singlemupt10': 'SingleMuPt10', 'singlemupt100': 'SingleMuPt100', 'zmm': 'ZMM', 'ttbar': 'TTbar',
-         'bstomumu': 'BsToMuMu'}
+         'bstomumu': 'BsToMuMu', 'minbias': 'MinBias'}
 DR_FOUND = 0.05
 TP_PT_MIN, TP_ETA_MAX, TP_R_MAX = 2.0, 2.4, 1.0
 REG = [('barrel', 0.0, 0.83), ('overlap', 0.83, 1.24), ('endcap', 1.24, 2.4)]
