@@ -1,0 +1,318 @@
+
+==================== SingleMuPt100 ====================
+tkmu rows 1441, coll counts {'stored': 494, 'a': 494, 'b': 453}
+gen rows 200, pdgId counts {-13: 100, 13: 100}
+events: gen 100, tkmu (any coll) 97, tkmu-not-in-gen 0, gen-without-any-tkmu 3
+truth muons 200; muons per event distribution {2: 100}
+truth muon pt range 99.990-100.010, |eta| max 2.840
+duplicate (event,idx) rows: gen 0, tkmu 0
+tkmu NaN/empty strings: stub_layers empty 0, stub_types empty 0
+tkmu charge values {0: 1441}
+
+[1] stored vs a: rows 494 vs 494; events with different multiplicity 0; rows matched by (event,idx) 494, only-stored 0, only-a 0; matched rows with any column different 0; events with any difference 0 of 100
+    per-column differing matched rows: pt=0, eta=0, phi=0, charge=0, hwPt=0, hwEta=0, hwPhi=0, hwQual=0, hwZ0=0, hwD0=0, nMatches=0, nStations=0, stub_layers=0, stub_types=0
+
+[1] a vs b: rows 494 vs 453; events with different multiplicity 49; rows matched by (event,idx) 441, only-a 53, only-b 12; matched rows with any column different 198; events with any difference 67 of 100
+    per-column differing matched rows: pt=159, eta=161, phi=161, charge=0, hwPt=153, hwEta=161, hwPhi=161, hwQual=112, hwZ0=160, hwD0=0, nMatches=126, nStations=124, stub_layers=165, stub_types=156
+    first differing matched rows:
+      (1, 29, 2801) idx 0 nMatches: 4.0 -> 6.0; nStations: 2.0 -> 3.0; stub_layers: 12 -> 012; stub_types: 00 -> 100
+      (1, 29, 2802) idx 0 hwQual: 1.0 -> 15.0; nMatches: 1.0 -> 5.0; nStations: 1.0 -> 3.0; stub_layers: 4 -> 014; stub_types: 0 -> 110
+      (1, 29, 2802) idx 1 nMatches: 4.0 -> 6.0; nStations: 2.0 -> 3.0; stub_layers: 14 -> 014; stub_types: 10 -> 110
+      (1, 29, 2802) idx 2 pt: 2.41541 -> 2.91155; eta: 2.27081 -> -0.95468; phi: 2.56883 -> 1.70409; hwPt: 77.0 -> 93.0; hwEta: 2960.0 -> -1245.0; hwPhi: 3348.0 -> 2221.0; hwZ0: 179.0 -> -72.0; stub_types: 0 -> 1
+      (1, 29, 2803) idx 0 pt: 97.1423 -> 99.80373; eta: -0.52873 -> 0.53214; phi: -0.90886 -> 2.23282; hwPt: 3101.0 -> 3200.0; hwEta: -689.0 -> 694.0; hwPhi: -1187.0 -> 2910.0; hwQual: 3.0 -> 15.0; hwZ0: -141.0 -> -138.0; nMatches: 2.0 -> 5.0; nStations: 1.0 -> 3.0; stub_layers: 1 -> 012; stub_types: 1 -> 111
+
+[1] stored vs b: rows 494 vs 453; events with different multiplicity 49; rows matched by (event,idx) 441, only-stored 53, only-b 12; matched rows with any column different 198; events with any difference 67 of 100
+    per-column differing matched rows: pt=159, eta=161, phi=161, charge=0, hwPt=153, hwEta=161, hwPhi=161, hwQual=112, hwZ0=160, hwD0=0, nMatches=126, nStations=124, stub_layers=165, stub_types=156
+    first differing matched rows:
+      (1, 29, 2801) idx 0 nMatches: 4.0 -> 6.0; nStations: 2.0 -> 3.0; stub_layers: 12 -> 012; stub_types: 00 -> 100
+      (1, 29, 2802) idx 0 hwQual: 1.0 -> 15.0; nMatches: 1.0 -> 5.0; nStations: 1.0 -> 3.0; stub_layers: 4 -> 014; stub_types: 0 -> 110
+      (1, 29, 2802) idx 1 nMatches: 4.0 -> 6.0; nStations: 2.0 -> 3.0; stub_layers: 14 -> 014; stub_types: 10 -> 110
+      (1, 29, 2802) idx 2 pt: 2.41541 -> 2.91155; eta: 2.27081 -> -0.95468; phi: 2.56883 -> 1.70409; hwPt: 77.0 -> 93.0; hwEta: 2960.0 -> -1245.0; hwPhi: 3348.0 -> 2221.0; hwZ0: 179.0 -> -72.0; stub_types: 0 -> 1
+      (1, 29, 2803) idx 0 pt: 97.1423 -> 99.80373; eta: -0.52873 -> 0.53214; phi: -0.90886 -> 2.23282; hwPt: 3101.0 -> 3200.0; hwEta: -689.0 -> 694.0; hwPhi: -1187.0 -> 2910.0; hwQual: 3.0 -> 15.0; hwZ0: -141.0 -> -138.0; nMatches: 2.0 -> 5.0; nStations: 1.0 -> 3.0; stub_layers: 1 -> 012; stub_types: 1 -> 111
+
+[2] efficiency, dR<0.02, 68% Clopper-Pearson
+    stored barrel      24/72   = 0.3333 [0.2739, 0.3980]
+    stored overlap     19/20   = 0.9500 [0.8442, 0.9914]
+    stored endcap      69/72   = 0.9583 [0.9195, 0.9809]
+    stored beyond2.4    1/36   = 0.0278 [0.0048, 0.0888]
+    stored all        113/200  = 0.5650 [0.5272, 0.6021]
+    a      barrel      24/72   = 0.3333 [0.2739, 0.3980]
+    a      overlap     19/20   = 0.9500 [0.8442, 0.9914]
+    a      endcap      69/72   = 0.9583 [0.9195, 0.9809]
+    a      beyond2.4    1/36   = 0.0278 [0.0048, 0.0888]
+    a      all        113/200  = 0.5650 [0.5272, 0.6021]
+    b      barrel      69/72   = 0.9583 [0.9195, 0.9809]
+    b      overlap     20/20   = 1.0000 [0.9121, 1.0000]
+    b      endcap      69/72   = 0.9583 [0.9195, 0.9809]
+    b      beyond2.4    1/36   = 0.0278 [0.0048, 0.0888]
+    b      all        159/200  = 0.7950 [0.7624, 0.8244]
+    found only by a / only by b / by both / by neither (per region):
+      {'sample': 'SingleMuPt100', 'region': 'barrel', 'n': 72, 'only_a': 0, 'only_b': 45, 'both': 24, 'neither': 3, 'only_stored_vs_a': 0, 'only_a_vs_stored': 0}
+      {'sample': 'SingleMuPt100', 'region': 'overlap', 'n': 20, 'only_a': 0, 'only_b': 1, 'both': 19, 'neither': 0, 'only_stored_vs_a': 0, 'only_a_vs_stored': 0}
+      {'sample': 'SingleMuPt100', 'region': 'endcap', 'n': 72, 'only_a': 0, 'only_b': 0, 'both': 69, 'neither': 3, 'only_stored_vs_a': 0, 'only_a_vs_stored': 0}
+      {'sample': 'SingleMuPt100', 'region': 'beyond2.4', 'n': 36, 'only_a': 0, 'only_b': 0, 'both': 1, 'neither': 35, 'only_stored_vs_a': 0, 'only_a_vs_stored': 0}
+      {'sample': 'SingleMuPt100', 'region': 'all', 'n': 200, 'only_a': 0, 'only_b': 46, 'both': 113, 'neither': 41, 'only_stored_vs_a': 0, 'only_a_vs_stored': 0}
+    muons found by only one of a/b:
+ run  lumi  evt  idx        pt      eta      phi  region  found_a  found_b        sample
+   1    29 2803    1  99.99412  0.53203  2.23285  barrel    False     True SingleMuPt100
+   1    29 2812    1  99.99834  0.08166 -0.38909  barrel    False     True SingleMuPt100
+   1    29 2812    2  99.99834 -0.08166  2.75250  barrel    False     True SingleMuPt100
+   1    29 2814    1 100.00359  0.34587  2.37397  barrel    False     True SingleMuPt100
+   1    29 2815    1 100.00024 -0.58551 -1.45781  barrel    False     True SingleMuPt100
+   1    29 2816    2 100.00231 -0.70290  1.37255  barrel    False     True SingleMuPt100
+   1    29 2819    1  99.99224 -0.49533 -1.52841  barrel    False     True SingleMuPt100
+   1    29 2821    1  99.99691 -0.23705  1.92395  barrel    False     True SingleMuPt100
+   1    29 2821    2  99.99691  0.23705 -1.21765  barrel    False     True SingleMuPt100
+   1    29 2825    1 100.00631 -0.47156 -0.25263  barrel    False     True SingleMuPt100
+   1    29 2825    2 100.00631  0.47156  2.88896  barrel    False     True SingleMuPt100
+   1    29 2826    2  99.99918 -0.87740 -0.37257 overlap    False     True SingleMuPt100
+   1    29 2835    1 100.00992 -0.18376  2.34945  barrel    False     True SingleMuPt100
+   1    29 2835    2 100.00992  0.18376 -0.79215  barrel    False     True SingleMuPt100
+   1    29 2836    1  99.99501  0.03354 -2.42031  barrel    False     True SingleMuPt100
+   1    29 2836    2  99.99501 -0.03354  0.72128  barrel    False     True SingleMuPt100
+   1    29 2837    2 100.00684 -0.26967  2.20260  barrel    False     True SingleMuPt100
+   1    29 2838    2 100.00105  0.15116  2.05000  barrel    False     True SingleMuPt100
+   1    29 2840    1 100.00231 -0.65215  2.66064  barrel    False     True SingleMuPt100
+   1    29 2841    1  99.99232 -0.06877  0.67234  barrel    False     True SingleMuPt100
+   1    29 2844    1 100.00887  0.45948  0.52254  barrel    False     True SingleMuPt100
+   1    29 2844    2 100.00887 -0.45948 -2.61905  barrel    False     True SingleMuPt100
+   1    29 2853    2  99.99323  0.11544  2.61264  barrel    False     True SingleMuPt100
+   1    29 2855    1 100.00230  0.45981  1.10767  barrel    False     True SingleMuPt100
+   1    29 2855    2 100.00230 -0.45981 -2.03392  barrel    False     True SingleMuPt100
+   1    29 2857    2 100.00160  0.34356 -2.29841  barrel    False     True SingleMuPt100
+   1    29 2863    1 100.00772 -0.79435  0.07069  barrel    False     True SingleMuPt100
+   1    29 2868    2  99.99233 -0.54299 -3.09945  barrel    False     True SingleMuPt100
+   1    29 2869    1 100.00799  0.51367 -0.75186  barrel    False     True SingleMuPt100
+   1    29 2869    2 100.00799 -0.51367  2.38974  barrel    False     True SingleMuPt100
+   1    29 2870    2 100.00601 -0.69715  2.69167  barrel    False     True SingleMuPt100
+   1    29 2875    1  99.99583  0.77126 -2.10280  barrel    False     True SingleMuPt100
+   1    29 2875    2  99.99583 -0.77126  1.03879  barrel    False     True SingleMuPt100
+   1    29 2876    1 100.00829  0.41325  0.22639  barrel    False     True SingleMuPt100
+   1    29 2876    2 100.00829 -0.41325 -2.91520  barrel    False     True SingleMuPt100
+   1    29 2879    1 100.00789 -0.13874 -3.10958  barrel    False     True SingleMuPt100
+   1    29 2880    1 100.00378  0.10440 -2.66950  barrel    False     True SingleMuPt100
+   1    29 2880    2 100.00378 -0.10440  0.47209  barrel    False     True SingleMuPt100
+   1    29 2882    1 100.00790 -0.41992  0.65427  barrel    False     True SingleMuPt100
+   1    29 2882    2 100.00790  0.41992 -2.48733  barrel    False     True SingleMuPt100
+   1    29 2886    1 100.00223 -0.16696  0.54353  barrel    False     True SingleMuPt100
+   1    29 2889    1  99.99888 -0.15109  2.84906  barrel    False     True SingleMuPt100
+   1    29 2889    2  99.99888  0.15109 -0.29253  barrel    False     True SingleMuPt100
+   1    29 2894    1  99.99834 -0.76898 -2.28292  barrel    False     True SingleMuPt100
+   1    29 2897    1  99.99214 -0.50728  3.03645  barrel    False     True SingleMuPt100
+   1    29 2897    2  99.99214  0.50728 -0.10514  barrel    False     True SingleMuPt100
+
+[3] fakes (no truth muon within dR<0.02); events = 100 (gen events); tkmu in events with no gen record: 0
+    stored: total fakes 381 in 100 events = 3.810/event; events with >=1 fake 95/100
+       barrel    pt<=5  n_fake=  50 (0.500/ev)  events_with_fake 36/100
+       barrel    pt>5   n_fake=   5 (0.050/ev)  events_with_fake 5/100
+       barrel    all    n_fake=  55 (0.550/ev)  events_with_fake 40/100
+       overlap   pt<=5  n_fake=  29 (0.290/ev)  events_with_fake 26/100
+       overlap   pt>5   n_fake=   4 (0.040/ev)  events_with_fake 4/100
+       overlap   all    n_fake=  33 (0.330/ev)  events_with_fake 29/100
+       endcap    pt<=5  n_fake= 281 (2.810/ev)  events_with_fake 91/100
+       endcap    pt>5   n_fake=   7 (0.070/ev)  events_with_fake 6/100
+       endcap    all    n_fake= 288 (2.880/ev)  events_with_fake 92/100
+       beyond2.4 pt<=5  n_fake=   5 (0.050/ev)  events_with_fake 5/100
+       beyond2.4 pt>5   n_fake=   0 (0.000/ev)  events_with_fake 0/100
+       beyond2.4 all    n_fake=   5 (0.050/ev)  events_with_fake 5/100
+       all       pt<=5  n_fake= 365 (3.650/ev)  events_with_fake 95/100
+       all       pt>5   n_fake=  16 (0.160/ev)  events_with_fake 13/100
+    a: total fakes 381 in 100 events = 3.810/event; events with >=1 fake 95/100
+       barrel    pt<=5  n_fake=  50 (0.500/ev)  events_with_fake 36/100
+       barrel    pt>5   n_fake=   5 (0.050/ev)  events_with_fake 5/100
+       barrel    all    n_fake=  55 (0.550/ev)  events_with_fake 40/100
+       overlap   pt<=5  n_fake=  29 (0.290/ev)  events_with_fake 26/100
+       overlap   pt>5   n_fake=   4 (0.040/ev)  events_with_fake 4/100
+       overlap   all    n_fake=  33 (0.330/ev)  events_with_fake 29/100
+       endcap    pt<=5  n_fake= 281 (2.810/ev)  events_with_fake 91/100
+       endcap    pt>5   n_fake=   7 (0.070/ev)  events_with_fake 6/100
+       endcap    all    n_fake= 288 (2.880/ev)  events_with_fake 92/100
+       beyond2.4 pt<=5  n_fake=   5 (0.050/ev)  events_with_fake 5/100
+       beyond2.4 pt>5   n_fake=   0 (0.000/ev)  events_with_fake 0/100
+       beyond2.4 all    n_fake=   5 (0.050/ev)  events_with_fake 5/100
+       all       pt<=5  n_fake= 365 (3.650/ev)  events_with_fake 95/100
+       all       pt>5   n_fake=  16 (0.160/ev)  events_with_fake 13/100
+    b: total fakes 294 in 100 events = 2.940/event; events with >=1 fake 94/100
+       barrel    pt<=5  n_fake=  25 (0.250/ev)  events_with_fake 24/100
+       barrel    pt>5   n_fake=   4 (0.040/ev)  events_with_fake 4/100
+       barrel    all    n_fake=  29 (0.290/ev)  events_with_fake 27/100
+       overlap   pt<=5  n_fake=  16 (0.160/ev)  events_with_fake 14/100
+       overlap   pt>5   n_fake=   5 (0.050/ev)  events_with_fake 5/100
+       overlap   all    n_fake=  21 (0.210/ev)  events_with_fake 19/100
+       endcap    pt<=5  n_fake= 235 (2.350/ev)  events_with_fake 88/100
+       endcap    pt>5   n_fake=   4 (0.040/ev)  events_with_fake 4/100
+       endcap    all    n_fake= 239 (2.390/ev)  events_with_fake 89/100
+       beyond2.4 pt<=5  n_fake=   5 (0.050/ev)  events_with_fake 5/100
+       beyond2.4 pt>5   n_fake=   0 (0.000/ev)  events_with_fake 0/100
+       beyond2.4 all    n_fake=   5 (0.050/ev)  events_with_fake 5/100
+       all       pt<=5  n_fake= 281 (2.810/ev)  events_with_fake 93/100
+       all       pt>5   n_fake=  13 (0.130/ev)  events_with_fake 12/100
+    total tkmu per coll: {'stored': 494, 'a': 494, 'b': 453}  with truth match: {'b': 159, 'stored': 113, 'a': 113}
+    stored: truth-matched tkmu 113 vs found truth muons 113
+    a: truth-matched tkmu 113 vs found truth muons 113
+    b: truth-matched tkmu 159 vs found truth muons 159
+
+[4] nStations of closest matched tkmu, found barrel truth muons
+    stored: n=24 nStations=1: 23, nStations=2: 1
+    a: n=24 nStations=1: 23, nStations=2: 1
+    b: n=69 nStations=1: 1, nStations=2: 7, nStations=3: 14, nStations=4: 47
+    stored: found barrel muons with >1 tkmu within dR: 0 of 24
+    a: found barrel muons with >1 tkmu within dR: 0 of 24
+    b: found barrel muons with >1 tkmu within dR: 0 of 69
+
+==================== SingleMuPt10 ====================
+tkmu rows 1538, coll counts {'stored': 524, 'a': 524, 'b': 490}
+gen rows 200, pdgId counts {-13: 100, 13: 100}
+events: gen 100, tkmu (any coll) 100, tkmu-not-in-gen 0, gen-without-any-tkmu 0
+truth muons 200; muons per event distribution {2: 100}
+truth muon pt range 9.990-10.010, |eta| max 2.848
+duplicate (event,idx) rows: gen 0, tkmu 0
+tkmu NaN/empty strings: stub_layers empty 0, stub_types empty 0
+tkmu charge values {0: 1538}
+
+[1] stored vs a: rows 524 vs 524; events with different multiplicity 0; rows matched by (event,idx) 524, only-stored 0, only-a 0; matched rows with any column different 0; events with any difference 0 of 100
+    per-column differing matched rows: pt=0, eta=0, phi=0, charge=0, hwPt=0, hwEta=0, hwPhi=0, hwQual=0, hwZ0=0, hwD0=0, nMatches=0, nStations=0, stub_layers=0, stub_types=0
+
+[1] a vs b: rows 524 vs 490; events with different multiplicity 46; rows matched by (event,idx) 472, only-a 52, only-b 18; matched rows with any column different 210; events with any difference 65 of 100
+    per-column differing matched rows: pt=179, eta=180, phi=180, charge=0, hwPt=175, hwEta=180, hwPhi=180, hwQual=111, hwZ0=178, hwD0=0, nMatches=124, nStations=120, stub_layers=177, stub_types=170
+    first differing matched rows:
+      (1, 11, 1001) idx 0 pt: 9.83222 -> 9.98493; eta: 0.56933 -> -0.5643; phi: -0.7801 -> 2.36128; hwPt: 315.0 -> 320.0; hwEta: 742.0 -> -736.0; hwPhi: -1019.0 -> 3077.0; hwQual: 3.0 -> 15.0; nMatches: 2.0 -> 4.0; nStations: 1.0 -> 3.0; stub_layers: 3 -> 013; stub_types: 1 -> 111
+      (1, 11, 1001) idx 1 pt: 3.27152 -> 9.83222; eta: -1.37382 -> 0.56933; phi: 0.1477 -> -0.7801; hwPt: 104.0 -> 315.0; hwEta: -1791.0 -> 742.0; hwPhi: 192.0 -> -1019.0; hwQual: 1.0 -> 15.0; hwZ0: 10.0 -> -317.0; nMatches: 1.0 -> 6.0; nStations: 1.0 -> 4.0; stub_layers: 1 -> 0123; stub_types: 1 -> 1111
+      (1, 11, 1002) idx 0 pt: 3.43178 -> 10.03076; eta: 0.33639 -> -0.23893; phi: -0.49533 -> -1.72542; hwPt: 109.0 -> 321.0; hwEta: 439.0 -> -312.0; hwPhi: -648.0 -> -2251.0; hwQual: 1.0 -> 15.0; hwZ0: -44.0 -> 170.0; nMatches: 1.0 -> 4.0; nStations: 1.0 -> 3.0; stub_layers: 0 -> 013; stub_types: 1 -> 111
+      (1, 11, 1002) idx 1 pt: 3.34154 -> 9.94857; eta: 2.12712 -> 0.24462; phi: -2.18153 -> 1.41634; hwPt: 107.0 -> 318.0; hwEta: 2773.0 -> 319.0; hwPhi: -2846.0 -> 1846.0; hwQual: 1.0 -> 15.0; hwZ0: 106.0 -> 175.0; nMatches: 1.0 -> 4.0; nStations: 1.0 -> 3.0; stub_layers: 1 -> 023; stub_types: 0 -> 111
+      (1, 11, 1002) idx 2 pt: 3.30316 -> 3.34154; eta: -1.46226 -> 2.12712; phi: -3.06069 -> -2.18153; hwPt: 106.0 -> 107.0; hwEta: -1907.0 -> 2773.0; hwPhi: -3992.0 -> -2846.0; hwQual: 15.0 -> 1.0; hwZ0: 30.0 -> 106.0; nMatches: 5.0 -> 1.0; nStations: 4.0 -> 1.0; stub_layers: 1234 -> 1; stub_types: 0000 -> 0
+
+[1] stored vs b: rows 524 vs 490; events with different multiplicity 46; rows matched by (event,idx) 472, only-stored 52, only-b 18; matched rows with any column different 210; events with any difference 65 of 100
+    per-column differing matched rows: pt=179, eta=180, phi=180, charge=0, hwPt=175, hwEta=180, hwPhi=180, hwQual=111, hwZ0=178, hwD0=0, nMatches=124, nStations=120, stub_layers=177, stub_types=170
+    first differing matched rows:
+      (1, 11, 1001) idx 0 pt: 9.83222 -> 9.98493; eta: 0.56933 -> -0.5643; phi: -0.7801 -> 2.36128; hwPt: 315.0 -> 320.0; hwEta: 742.0 -> -736.0; hwPhi: -1019.0 -> 3077.0; hwQual: 3.0 -> 15.0; nMatches: 2.0 -> 4.0; nStations: 1.0 -> 3.0; stub_layers: 3 -> 013; stub_types: 1 -> 111
+      (1, 11, 1001) idx 1 pt: 3.27152 -> 9.83222; eta: -1.37382 -> 0.56933; phi: 0.1477 -> -0.7801; hwPt: 104.0 -> 315.0; hwEta: -1791.0 -> 742.0; hwPhi: 192.0 -> -1019.0; hwQual: 1.0 -> 15.0; hwZ0: 10.0 -> -317.0; nMatches: 1.0 -> 6.0; nStations: 1.0 -> 4.0; stub_layers: 1 -> 0123; stub_types: 1 -> 1111
+      (1, 11, 1002) idx 0 pt: 3.43178 -> 10.03076; eta: 0.33639 -> -0.23893; phi: -0.49533 -> -1.72542; hwPt: 109.0 -> 321.0; hwEta: 439.0 -> -312.0; hwPhi: -648.0 -> -2251.0; hwQual: 1.0 -> 15.0; hwZ0: -44.0 -> 170.0; nMatches: 1.0 -> 4.0; nStations: 1.0 -> 3.0; stub_layers: 0 -> 013; stub_types: 1 -> 111
+      (1, 11, 1002) idx 1 pt: 3.34154 -> 9.94857; eta: 2.12712 -> 0.24462; phi: -2.18153 -> 1.41634; hwPt: 107.0 -> 318.0; hwEta: 2773.0 -> 319.0; hwPhi: -2846.0 -> 1846.0; hwQual: 1.0 -> 15.0; hwZ0: 106.0 -> 175.0; nMatches: 1.0 -> 4.0; nStations: 1.0 -> 3.0; stub_layers: 1 -> 023; stub_types: 0 -> 111
+      (1, 11, 1002) idx 2 pt: 3.30316 -> 3.34154; eta: -1.46226 -> 2.12712; phi: -3.06069 -> -2.18153; hwPt: 106.0 -> 107.0; hwEta: -1907.0 -> 2773.0; hwPhi: -3992.0 -> -2846.0; hwQual: 15.0 -> 1.0; hwZ0: 30.0 -> 106.0; nMatches: 5.0 -> 1.0; nStations: 4.0 -> 1.0; stub_layers: 1234 -> 1; stub_types: 0000 -> 0
+
+[2] efficiency, dR<0.02, 68% Clopper-Pearson
+    stored barrel      20/58   = 0.3448 [0.2775, 0.4182]
+    stored overlap     20/22   = 0.9091 [0.8015, 0.9676]
+    stored endcap      91/94   = 0.9681 [0.9380, 0.9854]
+    stored beyond2.4    2/26   = 0.0769 [0.0274, 0.1695]
+    stored all        133/200  = 0.6650 [0.6283, 0.6999]
+    a      barrel      20/58   = 0.3448 [0.2775, 0.4182]
+    a      overlap     20/22   = 0.9091 [0.8015, 0.9676]
+    a      endcap      91/94   = 0.9681 [0.9380, 0.9854]
+    a      beyond2.4    2/26   = 0.0769 [0.0274, 0.1695]
+    a      all        133/200  = 0.6650 [0.6283, 0.6999]
+    b      barrel      57/58   = 0.9828 [0.9442, 0.9970]
+    b      overlap     22/22   = 1.0000 [0.9197, 1.0000]
+    b      endcap      91/94   = 0.9681 [0.9380, 0.9854]
+    b      beyond2.4    2/26   = 0.0769 [0.0274, 0.1695]
+    b      all        172/200  = 0.8600 [0.8310, 0.8850]
+    found only by a / only by b / by both / by neither (per region):
+      {'sample': 'SingleMuPt10', 'region': 'barrel', 'n': 58, 'only_a': 0, 'only_b': 37, 'both': 20, 'neither': 1, 'only_stored_vs_a': 0, 'only_a_vs_stored': 0}
+      {'sample': 'SingleMuPt10', 'region': 'overlap', 'n': 22, 'only_a': 0, 'only_b': 2, 'both': 20, 'neither': 0, 'only_stored_vs_a': 0, 'only_a_vs_stored': 0}
+      {'sample': 'SingleMuPt10', 'region': 'endcap', 'n': 94, 'only_a': 0, 'only_b': 0, 'both': 91, 'neither': 3, 'only_stored_vs_a': 0, 'only_a_vs_stored': 0}
+      {'sample': 'SingleMuPt10', 'region': 'beyond2.4', 'n': 26, 'only_a': 0, 'only_b': 0, 'both': 2, 'neither': 24, 'only_stored_vs_a': 0, 'only_a_vs_stored': 0}
+      {'sample': 'SingleMuPt10', 'region': 'all', 'n': 200, 'only_a': 0, 'only_b': 39, 'both': 133, 'neither': 28, 'only_stored_vs_a': 0, 'only_a_vs_stored': 0}
+    muons found by only one of a/b:
+ run  lumi  evt  idx       pt      eta      phi  region  found_a  found_b       sample
+   1    11 1001    1 10.00755 -0.56645  2.36142  barrel    False     True SingleMuPt10
+   1    11 1002    1  9.99568  0.24517  1.41630  barrel    False     True SingleMuPt10
+   1    11 1002    2  9.99568 -0.24517 -1.72529  barrel    False     True SingleMuPt10
+   1    11 1004    1 10.00419  0.10784  2.83001  barrel    False     True SingleMuPt10
+   1    11 1004    2 10.00419 -0.10784 -0.31159  barrel    False     True SingleMuPt10
+   1    11 1016    2  9.99276  0.11501 -1.13236  barrel    False     True SingleMuPt10
+   1    11 1022    1 10.00165 -0.53435  1.72355  barrel    False     True SingleMuPt10
+   1    11 1023    1 10.00757 -0.14878 -2.16647  barrel    False     True SingleMuPt10
+   1    11 1023    2 10.00757  0.14878  0.97513  barrel    False     True SingleMuPt10
+   1    11 1032    1 10.00189 -0.70447  2.85528  barrel    False     True SingleMuPt10
+   1    11 1038    2  9.99744 -0.44443  1.12967  barrel    False     True SingleMuPt10
+   1    11 1039    1  9.99465 -0.50919 -0.19633  barrel    False     True SingleMuPt10
+   1    11 1039    2  9.99465  0.50919  2.94527  barrel    False     True SingleMuPt10
+   1    11 1045    1 10.00951  0.80829  1.52140  barrel    False     True SingleMuPt10
+   1    11 1045    2 10.00951 -0.80829 -1.62019  barrel    False     True SingleMuPt10
+   1    11 1046    1  9.99273 -0.45438  2.28545  barrel    False     True SingleMuPt10
+   1    11 1046    2  9.99273  0.45438 -0.85615  barrel    False     True SingleMuPt10
+   1    11 1057    2  9.99810 -0.53311  2.58969  barrel    False     True SingleMuPt10
+   1    11 1060    1 10.00075 -0.55373  0.45347  barrel    False     True SingleMuPt10
+   1    11 1061    1  9.99300  0.05423  2.57615  barrel    False     True SingleMuPt10
+   1    11 1061    2  9.99300 -0.05423 -0.56545  barrel    False     True SingleMuPt10
+   1    11 1063    1  9.99022  0.11272  0.18708  barrel    False     True SingleMuPt10
+   1    11 1063    2  9.99022 -0.11272 -2.95452  barrel    False     True SingleMuPt10
+   1    11 1064    1  9.99371 -0.83789 -1.81390 overlap    False     True SingleMuPt10
+   1    11 1064    2  9.99371  0.83789  1.32770 overlap    False     True SingleMuPt10
+   1    11 1067    1  9.99516  0.18913  1.55081  barrel    False     True SingleMuPt10
+   1    11 1067    2  9.99516 -0.18913 -1.59078  barrel    False     True SingleMuPt10
+   1    11 1070    1  9.99899 -0.25224 -2.92869  barrel    False     True SingleMuPt10
+   1    11 1070    2  9.99899  0.25224  0.21290  barrel    False     True SingleMuPt10
+   1    11 1073    2 10.00424 -0.52196  2.77523  barrel    False     True SingleMuPt10
+   1    11 1081    1 10.00137  0.19605 -2.79735  barrel    False     True SingleMuPt10
+   1    11 1081    2 10.00137 -0.19605  0.34425  barrel    False     True SingleMuPt10
+   1    11 1085    1 10.00860  0.34912 -0.69287  barrel    False     True SingleMuPt10
+   1    11 1085    2 10.00860 -0.34912  2.44872  barrel    False     True SingleMuPt10
+   1    11 1089    2 10.00562 -0.60116  1.45382  barrel    False     True SingleMuPt10
+   1    11 1091    1  9.99021  0.28359 -1.26056  barrel    False     True SingleMuPt10
+   1    11 1091    2  9.99021 -0.28359  1.88103  barrel    False     True SingleMuPt10
+   1    11 1092    1  9.99539 -0.40118  0.32681  barrel    False     True SingleMuPt10
+   1    11 1094    2 10.00641  0.19488  1.89590  barrel    False     True SingleMuPt10
+
+[3] fakes (no truth muon within dR<0.02); events = 100 (gen events); tkmu in events with no gen record: 0
+    stored: total fakes 391 in 100 events = 3.910/event; events with >=1 fake 97/100
+       barrel    pt<=5  n_fake=  47 (0.470/ev)  events_with_fake 36/100
+       barrel    pt>5   n_fake=   1 (0.010/ev)  events_with_fake 1/100
+       barrel    all    n_fake=  48 (0.480/ev)  events_with_fake 37/100
+       overlap   pt<=5  n_fake=  33 (0.330/ev)  events_with_fake 26/100
+       overlap   pt>5   n_fake=   2 (0.020/ev)  events_with_fake 2/100
+       overlap   all    n_fake=  35 (0.350/ev)  events_with_fake 28/100
+       endcap    pt<=5  n_fake= 294 (2.940/ev)  events_with_fake 91/100
+       endcap    pt>5   n_fake=   7 (0.070/ev)  events_with_fake 7/100
+       endcap    all    n_fake= 301 (3.010/ev)  events_with_fake 92/100
+       beyond2.4 pt<=5  n_fake=   7 (0.070/ev)  events_with_fake 7/100
+       beyond2.4 pt>5   n_fake=   0 (0.000/ev)  events_with_fake 0/100
+       beyond2.4 all    n_fake=   7 (0.070/ev)  events_with_fake 7/100
+       all       pt<=5  n_fake= 381 (3.810/ev)  events_with_fake 96/100
+       all       pt>5   n_fake=  10 (0.100/ev)  events_with_fake 10/100
+    a: total fakes 391 in 100 events = 3.910/event; events with >=1 fake 97/100
+       barrel    pt<=5  n_fake=  47 (0.470/ev)  events_with_fake 36/100
+       barrel    pt>5   n_fake=   1 (0.010/ev)  events_with_fake 1/100
+       barrel    all    n_fake=  48 (0.480/ev)  events_with_fake 37/100
+       overlap   pt<=5  n_fake=  33 (0.330/ev)  events_with_fake 26/100
+       overlap   pt>5   n_fake=   2 (0.020/ev)  events_with_fake 2/100
+       overlap   all    n_fake=  35 (0.350/ev)  events_with_fake 28/100
+       endcap    pt<=5  n_fake= 294 (2.940/ev)  events_with_fake 91/100
+       endcap    pt>5   n_fake=   7 (0.070/ev)  events_with_fake 7/100
+       endcap    all    n_fake= 301 (3.010/ev)  events_with_fake 92/100
+       beyond2.4 pt<=5  n_fake=   7 (0.070/ev)  events_with_fake 7/100
+       beyond2.4 pt>5   n_fake=   0 (0.000/ev)  events_with_fake 0/100
+       beyond2.4 all    n_fake=   7 (0.070/ev)  events_with_fake 7/100
+       all       pt<=5  n_fake= 381 (3.810/ev)  events_with_fake 96/100
+       all       pt>5   n_fake=  10 (0.100/ev)  events_with_fake 10/100
+    b: total fakes 318 in 100 events = 3.180/event; events with >=1 fake 93/100
+       barrel    pt<=5  n_fake=  23 (0.230/ev)  events_with_fake 18/100
+       barrel    pt>5   n_fake=   2 (0.020/ev)  events_with_fake 2/100
+       barrel    all    n_fake=  25 (0.250/ev)  events_with_fake 19/100
+       overlap   pt<=5  n_fake=  24 (0.240/ev)  events_with_fake 21/100
+       overlap   pt>5   n_fake=   2 (0.020/ev)  events_with_fake 2/100
+       overlap   all    n_fake=  26 (0.260/ev)  events_with_fake 23/100
+       endcap    pt<=5  n_fake= 254 (2.540/ev)  events_with_fake 88/100
+       endcap    pt>5   n_fake=   7 (0.070/ev)  events_with_fake 7/100
+       endcap    all    n_fake= 261 (2.610/ev)  events_with_fake 89/100
+       beyond2.4 pt<=5  n_fake=   6 (0.060/ev)  events_with_fake 6/100
+       beyond2.4 pt>5   n_fake=   0 (0.000/ev)  events_with_fake 0/100
+       beyond2.4 all    n_fake=   6 (0.060/ev)  events_with_fake 6/100
+       all       pt<=5  n_fake= 307 (3.070/ev)  events_with_fake 92/100
+       all       pt>5   n_fake=  11 (0.110/ev)  events_with_fake 11/100
+    total tkmu per coll: {'stored': 524, 'a': 524, 'b': 490}  with truth match: {'b': 172, 'stored': 133, 'a': 133}
+    stored: truth-matched tkmu 133 vs found truth muons 133
+    a: truth-matched tkmu 133 vs found truth muons 133
+    b: truth-matched tkmu 172 vs found truth muons 172
+
+[4] nStations of closest matched tkmu, found barrel truth muons
+    stored: n=20 nStations=1: 17, nStations=2: 3
+    a: n=20 nStations=1: 17, nStations=2: 3
+    b: n=57 nStations=1: 3, nStations=2: 5, nStations=3: 24, nStations=4: 25
+    stored: found barrel muons with >1 tkmu within dR: 0 of 20
+    a: found barrel muons with >1 tkmu within dR: 0 of 20
+    b: found barrel muons with >1 tkmu within dR: 0 of 57
+
+wrote tables to /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-recompute/out
+exit 0

@@ -1,0 +1,27 @@
+== SingleMuPt100
+   column run constant in stored: 1
+   column run constant in b: 1
+   column lumi constant in stored: 29
+   column lumi constant in b: 29
+   column charge constant in stored: 0
+   column charge constant in b: 0
+   column hwD0 constant in stored: 0
+   column hwD0 constant in b: 0
+   order-independent: a rows 494, b rows 453, identical (all cols except idx) rows in both 334
+   rows with same (event,hwPt,hwEta,hwPhi) in a and b: 383
+   a: closest-dR counts <0.005 111, 0.005-0.01 2, 0.01-0.02 0, 0.02-0.05 1, 0.05-0.2 0, >=0.2 86
+   b: closest-dR counts <0.005 154, 0.005-0.01 4, 0.01-0.02 1, 0.02-0.05 1, 0.05-0.2 0, >=0.2 40
+== SingleMuPt10
+   column run constant in stored: 1
+   column run constant in b: 1
+   column lumi constant in stored: 11
+   column lumi constant in b: 11
+   column charge constant in stored: 0
+   column charge constant in b: 0
+   column hwD0 constant in stored: 0
+   column hwD0 constant in b: 0
+   order-independent: a rows 524, b rows 490, identical (all cols except idx) rows in both 373
+   rows with same (event,hwPt,hwEta,hwPhi) in a and b: 413
+   a: closest-dR counts <0.005 130, 0.005-0.01 3, 0.01-0.02 0, 0.02-0.05 0, 0.05-0.2 0, >=0.2 67
+   b: closest-dR counts <0.005 167, 0.005-0.01 5, 0.01-0.02 0, 0.02-0.05 0, 0.05-0.2 0, >=0.2 28
+exit 0

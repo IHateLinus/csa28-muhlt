@@ -1,0 +1,11 @@
+sample,region,n,only_a,only_b,both,neither,only_stored_vs_a,only_a_vs_stored
+SingleMuPt100,barrel,72,0,45,24,3,0,0
+SingleMuPt100,overlap,20,0,1,19,0,0,0
+SingleMuPt100,endcap,72,0,0,69,3,0,0
+SingleMuPt100,beyond2.4,36,0,0,1,35,0,0
+SingleMuPt100,all,200,0,46,113,41,0,0
+SingleMuPt10,barrel,58,0,37,20,1,0,0
+SingleMuPt10,overlap,22,0,2,20,0,0,0
+SingleMuPt10,endcap,94,0,0,91,3,0,0
+SingleMuPt10,beyond2.4,26,0,0,2,24,0,0
+SingleMuPt10,all,200,0,39,133,28,0,0
