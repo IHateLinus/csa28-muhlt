@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 15:26 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 15:31 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -278,3 +278,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 15:21 PT: duplicates/pileup-reuse agent done, NOT CHECKED (studies/io-match/2026-12-14-duplicates-pureuse; out/pileup_reuse 75 MB NOT pushed, his call). Duplicates near real muons <=0.5% within dR 0.1. Pileup reused in blocks across events; 500 MinBias form 445 linked groups; group bootstrap gives same intervals; MinBias and signal estimates share pileup (13 of 29 outside-in MinBias objects also in signal events).
 - 14 Dec 15:24 PT, his words "start these. Will respond to 1-8 next" (answer to 15:21: v12 ntuples; copies of Upsilon1S, EtaB->JpsiJpsi, SinglePiFlatPt0p7To10; barrel recomputation + L1 rerun). Done by 15:26: copies of 30 files started 15:24 (code/samples/samples-pre5-lowpt-v2.txt, ~225 GB; Upsilon 30 ev/file, EtaB ~19 ev/file, pions 100 ev/file; logs copy-lowpt-v2-{ups,etab,pi}.log); v11b runner stopped 15:25 by PID (no job of it was running); v12 runner code/jobs/probe_v12_prod_v1.sh started 15:25, outputs /ceph/users/yagil/muhlt/probe-v12-prod-v1, log ../probe-v12-prod-v1.runner.log (reruns of 5 MinBias + 5 BsToMuMu: 50+ files, not 46); fresh blind recomputation agent (studies/io-seed/2026-12-14-barrel-seeding-recompute); L1 stub-eta test agent (separate area /ceph/users/yagil/muhlt/l1test, studies/io-seed/2026-12-14-l1-barrel-stub-test). He will answer choices 1-8 next.
 - 14 Dec ~15:30 PT, his answers to the duplicates/pileup-reuse agent's choices: "1. yes 2. yes 3. yes 4. yes 5. whatever 6. 0.02 / not sure what you need from me RE 7-8". [D] choices 1-4 confirmed; 5 intervals as they are; 6 dz tolerance 0.02 cm (rerun started, the 0.01 cm results kept in out/earlier/dz0p01); 7-8 were information only, nothing needed.
+- 14 Dec 15:31 PT: blind recomputation of barrel seeding (studies/io-seed/2026-12-14-barrel-seeding-recompute) agrees with the original in every compared count (19/202 and the 6 classes 19/1/5/108/17/52; 0/80; 91/122; 72/122; 36/98; SingleMuPt100 119/346; ZMM 125/414; eta pattern). Limit: it recounts the same per_muon table, so it checks the counting, not the table building. Odd: l1sb_pt saturates at 255.97; 174/4004 L1 SA matches have L1 pT > 5x track pT.

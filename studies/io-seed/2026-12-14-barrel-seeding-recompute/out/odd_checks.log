@@ -1,0 +1,14 @@
+l1sb within 0.1: n= 4004  l1sb_pt quantiles: {0.0: 3.0, 0.01: 3.5, 0.5: 41.59, 0.99: 255.97, 1.0: 255.97}
+min l1sb_pt over all finite: 1.0
+ratio l1sb_pt/trk_pt quantiles: {0.0: 0.0, 0.01: 0.03, 0.5: 0.99, 0.99: 8.37, 1.0: 74.78}  ratio>5: 174
+own L1TkMu exists but in_cone=0:
+             sample    trk_pt   trk_eta  dr_l1tk_own  dr_l1tk_any
+115        BsToMuMu    4.4441 -0.043297     0.021077     0.021077
+252        BsToMuMu    3.1269  1.347700     0.061302     0.061302
+1833  SingleMuPt100  100.5100 -0.802370     0.022160     0.022160
+2190  SingleMuPt100  128.9000  1.092900     0.025441     0.025441
+3033            ZMM   31.7350 -1.051000     0.045221     0.045221
+in_cone=1 but no own:
+      sample  trk_pt  trk_eta  dr_l1tk_any  near_l1tk_tp  near_l1tk_pt
+35  BsToMuMu   2.723   1.7015     0.013668          -1.0        2.5312
+has_trk==0 rows: 21
