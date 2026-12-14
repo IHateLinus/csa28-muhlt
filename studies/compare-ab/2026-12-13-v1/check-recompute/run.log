@@ -1,0 +1,53 @@
+singlemupt10 files: ['/ceph/users/yagil/muhlt/probe-v10/singlemupt10-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/singlemupt10-pre5-pu200-d128-f4to5/probe.root']
+singlemupt10 events: 500
+singlemupt100 files: ['/ceph/users/yagil/muhlt/probe-v10/singlemupt100-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/singlemupt100-pre5-pu200-d128-f4to5/probe.root']
+singlemupt100 events: 500
+zmm files: ['/ceph/users/yagil/muhlt/probe-v10/zmm-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/zmm-pre5-pu200-d128-f4to5/probe.root']
+zmm events: 435
+ttbar files: ['/ceph/users/yagil/muhlt/probe-v10/ttbar-pre5-pu200-d128-f2/probe.root', '/ceph/users/yagil/muhlt/probe-v10/ttbar-pre5-pu200-d128-f3/probe.root']
+ttbar events: 200
+bstomumu files: ['/ceph/users/yagil/muhlt/probe-v10/bstomumu-pre5-pu200-d128-f1to3/probe.root', '/ceph/users/yagil/muhlt/probe-v10/bstomumu-pre5-pu200-d128-f4to5/probe.root']
+bstomumu events: 586
+
+== Table 1: found counts, 68% CP
+singlemupt10   barrel   N=   284 | A     78 0.2746 [0.2474,0.3035] | B1    259 0.9120 [0.8919,0.9289] | B2    261 0.9190 [0.8995,0.9353] | Aonly 4 B2only 187
+singlemupt10   overlap  N=   134 | A    109 0.8134 [0.7738,0.8480] | B1    101 0.7537 [0.7111,0.7923] | B2    130 0.9701 [0.9473,0.9843] | Aonly 0 B2only 21
+singlemupt10   endcap   N=   444 | A    425 0.9572 [0.9454,0.9668] | B1    274 0.6171 [0.5928,0.6409] | B2    410 0.9234 [0.9087,0.9361] | Aonly 29 B2only 14
+singlemupt10   all      N=   862 | A    612 0.7100 [0.6938,0.7257] | B1    634 0.7355 [0.7197,0.7507] | B2    801 0.9292 [0.9194,0.9380] | Aonly 33 B2only 222
+singlemupt100  barrel   N=   346 | A    120 0.3468 [0.3204,0.3741] | B1    332 0.9595 [0.9460,0.9701] | B2    335 0.9682 [0.9558,0.9775] | Aonly 3 B2only 218
+singlemupt100  overlap  N=   144 | A    122 0.8472 [0.8113,0.8778] | B1     98 0.6806 [0.6372,0.7212] | B2    143 0.9931 [0.9773,0.9988] | Aonly 1 B2only 22
+singlemupt100  endcap   N=   340 | A    330 0.9706 [0.9584,0.9796] | B1    315 0.9265 [0.9095,0.9407] | B2    324 0.9529 [0.9385,0.9644] | Aonly 14 B2only 8
+singlemupt100  all      N=   830 | A    572 0.6892 [0.6724,0.7055] | B1    745 0.8976 [0.8860,0.9082] | B2    802 0.9663 [0.9588,0.9725] | Aonly 18 B2only 248
+zmm            barrel   N=   238 | A     60 0.2521 [0.2232,0.2832] | B1    226 0.9496 [0.9312,0.9637] | B2    226 0.9496 [0.9312,0.9637] | Aonly 0 B2only 166
+zmm            overlap  N=   129 | A    106 0.8217 [0.7817,0.8562] | B1     97 0.7519 [0.7083,0.7914] | B2    128 0.9922 [0.9747,0.9986] | Aonly 0 B2only 22
+zmm            endcap   N=   278 | A    268 0.9640 [0.9492,0.9751] | B1    256 0.9209 [0.9013,0.9371] | B2    270 0.9712 [0.9574,0.9811] | Aonly 8 B2only 10
+zmm            all      N=   645 | A    434 0.6729 [0.6535,0.6917] | B1    579 0.8977 [0.8844,0.9097] | B2    624 0.9674 [0.9589,0.9744] | Aonly 8 B2only 198
+ttbar          barrel   N=    66 | A     19 0.2879 [0.2289,0.3540] | B1     53 0.8030 [0.7419,0.8537] | B2     54 0.8182 [0.7582,0.8672] | Aonly 2 B2only 37
+ttbar          overlap  N=    25 | A     15 0.6000 [0.4806,0.7101] | B1     12 0.4800 [0.3643,0.5975] | B2     19 0.7600 [0.6448,0.8504] | Aonly 3 B2only 7
+ttbar          endcap   N=    34 | A     29 0.8529 [0.7661,0.9147] | B1     26 0.7647 [0.6698,0.8414] | B2     30 0.8824 [0.7995,0.9376] | Aonly 2 B2only 3
+ttbar          all      N=   125 | A     63 0.5040 [0.4557,0.5522] | B1     91 0.7280 [0.6826,0.7694] | B2    103 0.8240 [0.7834,0.8589] | Aonly 7 B2only 47
+bstomumu       barrel   N=   404 | A     81 0.2005 [0.1802,0.2223] | B1    141 0.3490 [0.3246,0.3742] | B2    144 0.3564 [0.3319,0.3817] | Aonly 32 B2only 95
+bstomumu       overlap  N=   203 | A    102 0.5025 [0.4652,0.5397] | B1     82 0.4039 [0.3678,0.4411] | B2     97 0.4778 [0.4407,0.5152] | Aonly 34 B2only 29
+bstomumu       endcap   N=   479 | A    365 0.7620 [0.7411,0.7818] | B1     96 0.2004 [0.1819,0.2203] | B2    155 0.3236 [0.3017,0.3463] | Aonly 223 B2only 13
+bstomumu       all      N=  1086 | A    548 0.5046 [0.4891,0.5201] | B1    319 0.2937 [0.2797,0.3081] | B2    396 0.3646 [0.3498,0.3797] | Aonly 289 B2only 137
+
+== Table 2: TTbar by mother class
+WZtau      barrel   N=   20 | A     5 [0.147,0.383] | B1    20 [0.912,1.000] | B2    20 [0.912,1.000]
+WZtau      overlap  N=    6 | A     4 [0.386,0.878] | B1     4 [0.386,0.878] | B2     6 [0.737,1.000]
+WZtau      endcap   N=   11 | A    10 [0.731,0.984] | B1    10 [0.731,0.984] | B2    11 [0.847,1.000]
+WZtau      all      N=   37 | A    19 [0.419,0.607] | B1    34 [0.847,0.963] | B2    37 [0.952,1.000]
+bc_hadron  barrel   N=   35 | A     9 [0.179,0.352] | B1    25 [0.618,0.796] | B2    25 [0.618,0.796]
+bc_hadron  overlap  N=   12 | A     5 [0.251,0.599] | B1     3 [0.118,0.434] | B2     6 [0.324,0.676]
+bc_hadron  endcap   N=   15 | A    12 [0.644,0.906] | B1     9 [0.439,0.745] | B2    11 [0.573,0.856]
+bc_hadron  all      N=   62 | A    26 [0.351,0.491] | B1    37 [0.526,0.664] | B2    42 [0.608,0.741]
+other      barrel   N=   11 | A     5 [0.276,0.643] | B1     8 [0.532,0.871] | B2     9 [0.628,0.934]
+other      overlap  N=    7 | A     6 [0.601,0.975] | B1     5 [0.455,0.896] | B2     7 [0.770,1.000]
+other      endcap   N=    8 | A     7 [0.644,0.978] | B1     7 [0.644,0.978] | B2     8 [0.795,1.000]
+other      all      N=   26 | A    18 [0.577,0.791] | B1    20 [0.657,0.856] | B2    24 [0.831,0.972]
+ttbar 'other' motherIds: [-13, 13]
+
+== Table 3: TTbar extras per event, events = 200
+A: total 152 over 200 events, mean 0.7600 +- 0.0774
+B1: total 44 over 200 events, mean 0.2200 +- 0.0414
+B2: total 47 over 200 events, mean 0.2350 +- 0.0443
+events per sample: {'singlemupt10': 500, 'singlemupt100': 500, 'zmm': 435, 'ttbar': 200, 'bstomumu': 586}

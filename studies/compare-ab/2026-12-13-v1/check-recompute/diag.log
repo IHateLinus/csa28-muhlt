@@ -1,0 +1,14 @@
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/py3-numpy/2.5.4-0a88113c96bbf63c2162a21e3713f5bf/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/py3-numpy/2.5.4-0a88113c96bbf63c2162a21e3713f5bf/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+singlemupt100 events 500 prompt SA list1 904 list2 939
+ barrel den 346 with >=1 l3 in event 228
+ nearest dR quantiles 10/25/50/75/90: [0.0000e+00 1.0000e-04 4.0000e-04 2.6412e+00 3.3009e+00]
+ fraction nearest dR<0.05 0.5263157894736842 <0.1 0.5263157894736842 <0.3 0.5263157894736842
+ for 0.05<dR<0.3: median |deta| nan median |dphi| nan
+zmm events 435 prompt SA list1 717 list2 750
+ barrel den 238 with >=1 l3 in event 182
+ nearest dR quantiles 10/25/50/75/90: [1.0000e-04 3.0000e-04 1.8324e+00 2.9894e+00 3.3124e+00]
+ fraction nearest dR<0.05 0.32967032967032966 <0.1 0.32967032967032966 <0.3 0.32967032967032966
+ for 0.05<dR<0.3: median |deta| nan median |dphi| nan
