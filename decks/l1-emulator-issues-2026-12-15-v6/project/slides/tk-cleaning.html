@@ -1,0 +1,23 @@
+<section id="tk-cleaning">
+<h2>Tracker muon cleaning removes both candidates on a tie, and the coord2 window sits at its cap</h2>
+<div class="cols">
+<div class="col">
+<h3>What happens</h3>
+<ul>
+<li>Two tracker muon candidates that share a stub in a layer are compared by quality. The higher one keeps the stub. On equal quality both lose it, so a real muon can vanish.</li>
+<li>With the coord2 fix the bend adds to the match quality. This reorders the candidates that share a stub. It gains 94 muons and loses 14.</li>
+<li>All 14 losses happen in this cleaning. In 11 a candidate of higher quality sharing a stub wins, in 2 a tie removes both, in 1 a chain of ties. Not checked.</li>
+<li>The barrel coord2 window is at its upper limit, 15 units or about 0.09 rad, for every true track looked at. At 3 to 5 GeV some true stubs fall just outside.</li>
+</ul>
+<h3>Where</h3>
+<p class="code">TPSAlgorithm.cc:767<br>(eq &amp;&amp; q &gt;= q_other) || (!eq &amp;&amp; q &gt; q_other)</p>
+</div>
+<div class="col">
+<h3>Tried on top of the coord2 fix</h3>
+<p>TABLE_PENDING</p>
+</div>
+</div>
+<p class="source">Same samples and definitions as slide 18. Gains and losses against the fixed L1 with the coord2 fix.</p>
+<p class="pg">20</p>
+<aside>The loss classes come from one verbose rerun of the 14 events, which reproduces the tracker muons exactly. Studies coord2-losses and l1-patch-test part 4.</aside>
+</section>

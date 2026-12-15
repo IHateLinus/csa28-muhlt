@@ -4,9 +4,9 @@
 <div class="col">
 <h3>What happens</h3>
 <ul>
-<li>The match compares the stub bend, coord2, with the bend propagated from the L1 track, in units of 2π/1024 rad.</li>
-<li>The stub producer divides the DT bend by 256, so the stub value comes out about 20 times smaller than the propagated one. The median ratio is about 23, not checked.</li>
-<li>Our fix writes the bend in the propagated units. It changes coord2 and nothing else.</li>
+<li>The match compares the stub bend, coord2, with the bend propagated from the L1 track, in units of 2π/1024 rad, about 6.1 mrad.</li>
+<li>The DT bend has a unit of about 0.49 mrad, so the right conversion divides it by about 12.5. The stub producer divides by 256, a factor 20 too much.</li>
+<li>Our fix converts the bend to the propagated unit. It changes coord2 and nothing else.</li>
 </ul>
 <h3>Where</h3>
 <p class="code">Phase2L1TGMTStubProducer.cc:85<br>stub.coord2() / 256, //for track matching was 1024</p>
@@ -16,17 +16,17 @@
 <table>
 <tr><th>BsToMuMu prompt muons</th><th>eta fix</th><th>+ coord2</th><th>gained, lost</th></tr>
 <tr><td>all, above 2 GeV</td><td>6917</td><td>6997</td><td>94, 14</td></tr>
-<tr><td>barrel 3 to 4 GeV</td><td>307</td><td>342</td><td>39, 4</td></tr>
-<tr><td>overlap 3 to 5 GeV</td><td>455</td><td>475</td><td>23, 3</td></tr>
-<tr><td>endcap</td><td>3720</td><td>3720</td><td>0, 0</td></tr>
+<tr><td>barrel, 3 to 4 GeV</td><td>307</td><td>342</td><td>39, 4</td></tr>
+<tr><td>overlap, 3 to 5 GeV</td><td>455</td><td>475</td><td>23, 3</td></tr>
+<tr><td>endcap, above 2 GeV</td><td>3720</td><td>3720</td><td>0, 0</td></tr>
 </table>
 <ul style="margin-top:16px">
-<li>Unmatched L1 tracker muons hardly move, 15423 to 15395 in BsToMuMu and 14435 to 14459 in MinBias.</li>
-<li>In the HLT, outside-in or inside-out, the gain is small. BsToMuMu muons above 3 GeV go from 5846 to 5864 of 7396.</li>
+<li>L1 tracker muons with no truth muon within dR 0.025 hardly change, 15423 to 15395 in BsToMuMu and 14435 to 14459 in 5479 MinBias events.</li>
+<li>Muons found at the HLT by outside-in or inside-out reconstruction, BsToMuMu above 3 GeV, go from 5846 to 5864 of 7396.</li>
 </ul>
 </div>
 </div>
-<p class="source">Same samples and definitions as the previous slide. Totals of 9353, 842, 689 and 4109 muons.</p>
+<p class="source">Same sample and definitions as slide 18. Totals 9353, 842, 689 and 4109 muons.</p>
 <p class="pg">19</p>
-<aside>Checked by an independent blind recomputation on 15 Dec, the HLT union included. The 14 losses are on the next slide.</aside>
+<aside>Checked by an independent blind recomputation on 15 Dec, the HLT numbers included. The bend unit of 0.49 mrad is the one our fix uses. The 14 losses are on the next slide.</aside>
 </section>

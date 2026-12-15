@@ -29,21 +29,21 @@ th { font-weight:600; }
 .small { font-size:24px; }
 .cols3 { display:flex; gap:56px; }
 </style></head><body><section id="tk-stub-eta">
-<h2>The L1 tracker muon matching reads barrel stub z and slope as eta, and misses two thirds of barrel muons</h2>
+<h2>Tracker muon matching reads barrel stub z and slope as eta, and finds only a third of the barrel muons it finds once corrected</h2>
 <div class="plotrow">
-<img src="file:///home/users/yagil/csa28/exchange/muhlt/decks/l1-emulator-issues-2026-12-15-v6/assets/tkmu_eff_vs_pt_barrel_overlap.png" alt="Fraction of prompt BsToMuMu truth muons found by an L1 tracker muon against truth pT, barrel and overlap, for released L1, fixed L1 and fixed L1 with the coord2 scale" style="width:1040px;height:416px">
+<img src="file:///home/users/yagil/csa28/exchange/muhlt/decks/l1-emulator-issues-2026-12-15-v6/assets/tkmu_eff_vs_pt_barrel_overlap.png" alt="Fraction of prompt BsToMuMu truth muons found by an L1 tracker muon against truth pT, barrel and overlap, for released L1, fixed L1 and fixed L1 with the coord2 scale" style="width:1000px;height:431px">
 <div class="col">
 <ul class="small">
 <li>The tracker muon builder matches L1 tracks to muon stubs. For barrel stubs it compares the track eta with the two stub eta fields, which hold the DT segment position z in cm and its slope.</li>
 <li>Our fix converts z and slope to eta for this matching only. The standalone muons, which read z and slope on purpose, are untouched.</li>
-<li>Barrel muons found go from 742 to 2083 of 3547, overlap from 983 to 1114 of 1697. The endcap is unchanged, 3723 and 3720 of 4109.</li>
-<li>Unmatched L1 tracker muons fall from 17833 to 15423 in BsToMuMu and rise from 14317 to 14435 in MinBias.</li>
+<li>Barrel muons above 2 GeV found go from 742 to 2083 of 3547, overlap from 983 to 1114 of 1697. The endcap stays at 3723 and 3720 of 4109.</li>
+<li>Below 3 GeV almost no barrel muon is found either way. Most do not reach two muon stations.</li>
 </ul>
 </div>
 </div>
-<p class="code" style="font-size:22px;margin-top:16px">Phase2L1TGMTStubProducer.cc:89-90 stub.eta1(), stub.eta2() into the tracker-muon stubs, filled with z and slope in L1TPhase2GMTBarrelStubProcessor.cc:177-183</p>
-<p class="source">RelValBsToMuMu 5087 events and RelValMinBias 5479 events, PU200, D128. Prompt truth muons above 2 GeV. Found means an L1 tracker muon within dR 0.025.</p>
+<p class="code" style="font-size:22px;margin-top:12px">Phase2L1TGMTStubProducer.cc:89-90 stub.eta1(), stub.eta2()<br>filled with z and slope in L1TPhase2GMTBarrelStubProcessor.cc:177-183</p>
+<p class="source">RelValBsToMuMu, 5087 events, PU200, D128, CMSSW_20_1_0_pre5. Prompt truth muons. Found means an L1 tracker muon within dR 0.025.</p>
 <p class="pg">18</p>
-<aside>Emulator rerun on 45 BsToMuMu and 55 MinBias files. The released rerun reproduces the stored tracker muons. All counts checked by an independent blind recomputation on 15 Dec. The plot also shows the coord2 scale of the next slide.</aside>
+<aside>Emulator rerun on 45 BsToMuMu files. The released rerun reproduces the stored tracker muons. Counts checked by an independent blind recomputation on 15 Dec. Unmatched tracker muons, those with no truth muon within dR 0.025, fall from 17833 to 15423 in BsToMuMu and rise from 14317 to 14435 in 5479 MinBias events. The plot also shows the coord2 fix of the next slide.</aside>
 </section>
 </body></html>
