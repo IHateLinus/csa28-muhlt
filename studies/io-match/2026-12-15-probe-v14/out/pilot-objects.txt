@@ -1,0 +1,13 @@
+BsToMuMu: 100 events. objects pT>3 v14 166, v13 163, in v13 not v14 0. signal muons found v14 124, v13 124 of 141
+    ('in both', 'hadron or other, no decay stored') 20
+    ('in both', 'no particle') 3
+    ('in both', 'pi or K with decay to muon') 5
+    ('in both', 'real muon, r<1 cm') 132
+    ('in both', 'real muon, r>1 cm') 3
+    ('only v14', 'hadron or other, no decay stored') 3
+MinBias: 100 events. objects pT>3 v14 45, v13 45, in v13 not v14 0. signal muons found v14 0, v13 0 of 0
+    ('in both', 'hadron or other, no decay stored') 25
+    ('in both', 'no particle') 4
+    ('in both', 'pi or K with decay to muon') 3
+    ('in both', 'real muon, r<1 cm') 11
+    ('in both', 'real muon, r>1 cm') 2
