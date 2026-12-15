@@ -1,0 +1,1 @@
+Go: A. Yagil, 15 Dec 08:24 PT, "start both 1 & 2", for l1-patch-test part 3b (all six L1 variants on the 50 other signal files of overall-eff run-20261215-0607, ZMM, WToMuNu, Upsilon1S, EtaBToJpsiJpsi, ZpToMM_m6000, SingleMuPt1000) and the overall efficiency with the fixed L1 + coord2 scale (item 2 of the 08:19 reply)

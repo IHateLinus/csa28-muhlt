@@ -1,0 +1,200 @@
+#!/usr/bin/env python3
+"""Overall efficiency with L1 tracker muons read from the l1-patch-test dumps (15 Dec 2026). Copy of
+studies/io-match/2026-12-14-overall-eff/code/extract_overall.py; the only change is the option --dump name=variant, which adds
+collections read from /ceph/users/yagil/muhlt/l1test/out-patch/all/<label>/<file id>_tkmu.csv (coll == variant, phEta, phPhi, phPt),
+used exactly like the ntuple collections (same cones, same flags in_<name>_c020/c025, dr_<name>).
+Request A. Yagil 15 Dec "start both 1 & 2" (2 = union efficiency with fixed L1 + coord2 scale).
+Validation: name l1tkdfix=fix (dump of the fixed L1) must reproduce the ntuple l1tkfix flags row by row.
+
+Original docstring:
+Overall efficiency study (14 Dec 2026): per-muon, per-track and per-event tables from probe v13 ntuples.
+
+Copy of studies/io-match/2026-12-14-seeded-io-postfix/code/extract_postfix.py (unchanged definitions), with extra
+per-muon columns used only to label why a muon is missed (overall-eff README, "Causes"):
+  tp_index, tp_nst_dt, tp_nst_csc, tp_nl1trk, tp_l1trk_pt      truth: sim stations reached, L1 tracks linked to the muon
+  tkfix_linked, tkfix_link_pt, tkfix_link_dr_trk                fixed L1 tracker muon whose L1 track is linked to the muon
+  sa_reach, sa_dr, sa_pt, sa_tf, sa_deta, sa_dphi, sa_surf      nearest l1sb prompt SA by rule R1 (compare_ab_v1.truth_dr,
+                                                                dR < 0.1); deta/dphi of the muon's track to that SA as the
+                                                                window test computes them; sa_surf = track has a surface position
+  sa_win_deta                                                   eta window of that SA's track finder
+Originally copied from studies/io-match/2026-12-14-seeded-io/code/seeded_io.py (function one) and
+studies/io-match/2026-12-14-minbias-fakes/code/minbias_fakes.py (function per_track). Every definition is kept except:
+  - the L1 tracker muon cone (A_DR in analyze_postfix.py, 0.025; here both 0.02 and 0.025 are evaluated),
+  - the track pT threshold (PT_MIN in analyze_postfix.py, 3 GeV; here flags are stored for every track with pT > 2,
+    the threshold is applied in the analysis so the 2-3 GeV loss can be shown),
+  - the L1 tracker muon collection: l1tk_* (released) and l1tkfix_* (barrel stub eta fix), chosen with --l1.
+Kept unchanged (from seeded_io.py):
+  - outside-in (B): track inside the windows of an l1sb prompt SA muon at its station (compare_ab_v1.in_windows, fallback).
+  - inside-out station requirement (io): >= 2 DT/CSC stations with a segment passing the provisional cuts of
+    overlap.cuts() (pT > 15 tentative cuts, below 15 loose flat 99.5% dx and dy).
+  - seeded inside-out with collection c and cone r: track within dR < r of an object of c at the origin, and io.
+  - prompt truth muon: tp_pt > 2, |tp_eta| < 2.4, production radius < 1 cm. Its track: tp_trk.
+The ntuple runs the inside-out builder only on tracks with pT > 2 (release setting) and propagates only tracks with
+pT > 2 to the muon surfaces (trkPtMinOTS), so no method can find a track below 2 GeV.
+Outputs (one row each):
+  per_muon.csv      prompt truth muon, flags of its track (0 when no track)
+  tracks.csv        every track with pT > 2 that is inside a seed (B windows, or any cone 0.025 of either collection)
+                    and passes B or has >= 1 station; flags, trk_tp (truth: < 0 = not a signal-interaction muon)
+  per_event.csv     seeds and tracks per event
+usage: extract_postfix.py [--l1 l1tk,l1tkfix] <outdir> <label>=<file> ...  (several files with one label are one sample)
+"""
+import sys, os, argparse
+import numpy as np, uproot, pandas as pd
+HERE = os.path.dirname(os.path.abspath(__file__))
+R = os.path.abspath(os.path.join(HERE, '../../../..'))
+sys.path.insert(0, os.path.join(R, 'code/analysis'))
+sys.path.insert(0, os.path.join(R, 'studies/io-match/2026-12-14-y-conditions/code'))
+sys.path.insert(0, os.path.join(R, 'studies/io-match/2026-12-14-overlap-outin/code'))
+import compare_ab_v1 as cab     # noqa: E402
+import y_conditions as v1        # noqa: E402
+import overlap as ov             # noqa: E402
+
+CONES = {'c020': 0.02, 'c025': 0.025}   # 0.02 = pre-fix studies; 0.025 = A. Yagil 14 Dec about 16:24 PT "Dr<0.025 cone."
+PT_STORE = 2.0                          # tracks stored from 2 GeV (the old threshold) so the analysis can apply 2 or 3
+
+
+DUMP = '/ceph/users/yagil/muhlt/l1test/out-patch/all'
+
+
+def one(lab, f, hi, lo, colls, dumps):
+    s, m, o = v1.load(lab, f)
+    C = np.array([(hi if p > 15 else lo)[(d, t)] for d, t, p in zip(s.det, s.st, s.trk_pt)])
+    ok = (s.dx < C[:, 0]) & ((~s.measy) | (s.dy < C[:, 1]))
+    nst = s[ok][['ev', 'trk', 'det', 'st']].drop_duplicates().groupby(['ev', 'trk']).size()
+    nst = {k: v for k, v in nst.items()}
+    br = ['evt', 'trk_pt', 'trk_eta', 'trk_phi', 'trk_tp', 'trk_mb1_phi', 'trk_me2_phi', 'tp_pt', 'tp_eta', 'tp_phi',
+          'tp_vx', 'tp_vy', 'tp_trk', 'tp_motherId', 'tp_nst_dt', 'tp_nst_csc', 'tp_nl1trk', 'tp_l1trk_pt']
+    br += [f'tp_{st}_{c}' for st in ('dt1', 'dt2', 'csc1', 'csc2') for c in ('eta', 'phi')]
+    br += [f'l1sb_{c}' for c in cab.SA_COLS] + ['l1tkfix_tp', 'l1tkfix_pt']
+    br += [f'{c}_{x}' for c in colls if c not in dumps for x in ('eta', 'phi', 'pt', 'tp_pdg')]
+    a = uproot.open(f)['probe/t'].arrays(br)
+    fb = os.path.basename(f)
+    inj = {}
+    if dumps:
+        dpath = f"{DUMP}/{lab}/{fb.replace('.root', '')}_tkmu.csv"
+        d = pd.read_csv(dpath, usecols=['evt', 'coll', 'phEta', 'phPhi', 'phPt'])
+        devt = set(pd.read_csv(dpath.replace('_tkmu.csv', '_stubs.csv'), usecols=['evt']).evt) | set(d.evt)
+        nevt = set(int(x) for x in a['evt'])
+        print(f'{lab} {fb}: dump events with any stub or tk muon {len(devt)}, ntuple events {len(nevt)}, dump events not in ntuple {len(devt - nevt)}', flush=True)
+        assert not (devt - nevt), 'dump has events the ntuple lacks'
+        for c, v in dumps.items():
+            g = {k: x for k, x in d[d['coll'] == v].groupby('evt')}
+            inj[c] = {ev: (x.phEta.values, x.phPhi.values) for ev, x in g.items()}
+    E0 = (np.zeros(0), np.zeros(0))
+    mus, trk, evs = [], [], []
+    for ie in range(len(a)):
+        e = a[ie]
+        tpt = np.asarray(e.trk_pt); teta = np.asarray(e.trk_eta); tphi = np.asarray(e.trk_phi); ttp = np.asarray(e.trk_tp)
+        sa = cab.sa_dict(e, 'l1sb')
+        inB = (cab.in_windows(sa, tpt, teta, np.asarray(e.trk_mb1_phi), np.asarray(e.trk_me2_phi), 'fallback').any(axis=0)
+               if len(sa['pt']) else np.zeros(len(tpt), bool))
+        ns = np.array([nst.get((ie, k), 0) for k in range(len(tpt))], int)
+        io = ns >= 2
+        flags = {'inB': inB}
+        ev = {'sample': lab, 'file': fb, 'ev': ie, 'evt': int(e.evt), 'n_l1sb_prompt': len(sa['pt']),
+              'tracks_pt2': int((tpt > 2).sum()), 'tracks_pt3': int((tpt > 3).sum()), 'n_tp': len(e.tp_pt)}
+        for c in colls:
+            le, lp = inj[c].get(int(e.evt), E0) if c in dumps else (np.asarray(e[f'{c}_eta']), np.asarray(e[f'{c}_phi']))
+            ev[f'n_{c}'] = len(le)
+            if len(le):
+                dr = np.hypot(teta[None, :] - le[:, None], cab.dphi(tphi[None, :], lp[:, None]))
+                dmin = dr.min(axis=0)
+            else:
+                dmin = np.full(len(tpt), np.inf)
+            for cn, cv in CONES.items():
+                flags[f'in_{c}_{cn}'] = dmin < cv
+                ev[f'cands_{c}_{cn}'] = int(((dmin < cv) & (tpt > 2)).sum())
+            flags[f'dr_{c}'] = dmin
+        evs.append(ev)
+        anyseed = inB.copy()
+        for c in colls:
+            anyseed |= flags[f'in_{c}_c025']
+        sel = (tpt > PT_STORE) & anyseed & (inB | (ns >= 1))
+        for k in np.flatnonzero(sel):
+            r = {'sample': lab, 'file': fb, 'ev': ie, 'evt': int(e.evt), 'trk': int(k), 'pt': float(tpt[k]),
+                 'eta': float(teta[k]), 'trk_tp': int(ttp[k]), 'nst': int(ns[k]), 'io': int(io[k]), 'B': int(inB[k])}
+            for c in colls:
+                for cn in CONES:
+                    r[f'in_{c}_{cn}'] = int(flags[f'in_{c}_{cn}'][k])
+                r[f'dr_{c}'] = float(flags[f'dr_{c}'][k])
+            trk.append(r)
+        for j in range(len(e.tp_pt)):
+            pt, eta = float(e.tp_pt[j]), float(e.tp_eta[j])
+            if not (pt > 2 and abs(eta) < 2.4 and np.hypot(float(e.tp_vx[j]), float(e.tp_vy[j])) < 1):
+                continue
+            k = int(e.tp_trk[j]); has = k >= 0
+            r = {'sample': lab, 'file': fb, 'ev': ie, 'evt': int(e.evt), 'tp_pt': pt, 'tp_eta': eta,
+                 'tp_phi': float(e.tp_phi[j]), 'motherId': int(e.tp_motherId[j]), 'region': cab.region(abs(eta)),
+                 'trk': k, 'trk_pt': float(tpt[k]) if has else np.nan, 'nst': int(ns[k]) if has else 0,
+                 'io': int(has and io[k]), 'B': int(has and inB[k])}
+            for c in colls:
+                for cn in CONES:
+                    r[f'in_{c}_{cn}'] = int(has and flags[f'in_{c}_{cn}'][k])
+                r[f'dr_{c}'] = float(flags[f'dr_{c}'][k]) if has else np.nan
+            # cause labels (overall-eff): truth reach and the nearest SA by rule R1
+            r.update({'tp_index': j, 'tp_nst_dt': int(e.tp_nst_dt[j]), 'tp_nst_csc': int(e.tp_nst_csc[j]),
+                      'tp_nl1trk': int(e.tp_nl1trk[j]), 'tp_l1trk_pt': float(e.tp_l1trk_pt[j])})
+            lk = np.flatnonzero(np.asarray(e.l1tkfix_tp) == j)
+            r['tkfix_linked'] = len(lk)
+            r['tkfix_link_pt'] = float(np.asarray(e.l1tkfix_pt)[lk].max()) if len(lk) else np.nan
+            if len(lk) and has:
+                le, lp = np.asarray(e.l1tkfix_eta)[lk], np.asarray(e.l1tkfix_phi)[lk]
+                r['tkfix_link_dr_trk'] = float(np.hypot(teta[k] - le, cab.dphi(tphi[k], lp)).min())
+            else:
+                r['tkfix_link_dr_trk'] = np.nan
+            ref = {'vtx': (eta, float(e.tp_phi[j]))}
+            for st in ('dt1', 'dt2', 'csc1', 'csc2'):
+                ref[st] = (float(e[f'tp_{st}_eta'][j]), float(e[f'tp_{st}_phi'][j]))
+            d = [cab.truth_dr(sa, i, ref) for i in range(len(sa['pt']))]
+            jb = int(np.argmin(d)) if d else -1
+            r['sa_dr'] = float(d[jb]) if d else np.nan
+            r['sa_reach'] = int(bool(d) and d[jb] < cab.SA_TRUTH_DR)
+            for c_ in ('sa_pt', 'sa_tf', 'sa_deta', 'sa_dphi', 'sa_surf', 'sa_win_deta'):
+                r[c_] = np.nan
+            if r['sa_reach']:
+                tf = int(sa['tf'][jb]); r['sa_pt'] = float(sa['pt'][jb]); r['sa_tf'] = tf
+                r['sa_win_deta'] = cab.WIN_DETA[tf]
+                if has:
+                    mb1, me2 = float(e.trk_mb1_phi[k]), float(e.trk_me2_phi[k])
+                    # surface choice copied from compare_ab_v1.in_windows, 'fallback'
+                    if cab.FAM[tf] == 'bmtf':
+                        sp = mb1
+                    elif cab.FAM[tf] == 'emtf':
+                        sp = me2
+                    else:
+                        sp = me2 if me2 > -900 else mb1
+                    r['sa_surf'] = int(sp > -900)
+                    r['sa_deta'] = float(abs(sa['eta'][jb] - teta[k]))
+                    r['sa_dphi'] = float(abs(cab.dphi(sa['phi'][jb], sp))) if sp > -900 else np.nan
+            mus.append(r)
+    return pd.DataFrame(mus), pd.DataFrame(trk), pd.DataFrame(evs)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--l1', default='l1tk,l1tkfix', help='L1 tracker muon collections: l1tk (released), l1tkfix (fixed)')
+    ap.add_argument('--dump', default='', help='name=variant,... collections read from the l1-patch-test dumps, e.g. l1tkdfix=fix,l1tkc1=c1')
+    ap.add_argument('out'); ap.add_argument('inputs', nargs='+')
+    A = ap.parse_args()
+    dumps = dict(x.split('=') for x in A.dump.split(',')) if A.dump else {}
+    for v in dumps.values():
+        assert v in ('rel', 'fix', 'c1', 'c2', 'c3', 'c4'), v
+    colls = A.l1.split(',') + list(dumps)
+    for c in A.l1.split(','):
+        assert c == 'l1tk' or c == 'l1tkfix', c
+    os.makedirs(A.out, exist_ok=True)
+    hi, lo = ov.cuts()
+    M, T, E = [], [], []
+    for x in A.inputs:
+        lab, f = x.split('=', 1)
+        m, t, e = one(lab, f, hi, lo, colls, dumps)
+        print(f'{lab} {os.path.basename(f)}: {len(e)} events, {len(m)} prompt muons, {len(t)} track rows', flush=True)
+        M.append(m); T.append(t); E.append(e)
+    pd.concat(M, ignore_index=True).to_csv(f'{A.out}/per_muon.csv', index=False, float_format='%.6g')
+    pd.concat(T, ignore_index=True).to_csv(f'{A.out}/tracks.csv', index=False, float_format='%.6g')
+    pd.concat(E, ignore_index=True).to_csv(f'{A.out}/per_event.csv', index=False)
+    print('EXTRACT END ok', flush=True)
+
+
+if __name__ == '__main__':
+    main()
