@@ -1,0 +1,25 @@
+stubs 364, (event, collection, layer, address) groups 360, groups with two different stubs: 0
+evt 227166 shared stub address 3596: layer 1 wheel/ring -2 sector 3 id 0 coord1 227 (global phi 1.393) coord2 -27
+evt 232814 shared stub address 3856: layer 0 wheel/ring -1 sector 4 id 0 coord1 347 (global phi 2.131) coord2 83
+evt 232814 shared stub address 3856: layer 1 wheel/ring -1 sector 4 id 0 coord1 317 (global phi 1.951) coord2 -24
+evt 239684 shared stub address 544: layer 0 wheel/ring 2 sector 8 id 0 coord1 -297 (global phi -1.827) coord2 -70
+evt 239684 shared stub address 548: layer 1 wheel/ring 2 sector 9 id 0 coord1 -299 (global phi -1.837) coord2 47
+evt 5594 shared stub address 3460: layer 4 wheel/ring -3 sector 33 id 0 coord1 -109 (global phi -0.674) coord2 -109
+evt 5594 shared stub address 3628: layer 1 wheel/ring -2 sector 11 id 0 coord1 -116 (global phi -0.712) coord2 -15
+evt 5594 shared stub address 3628: layer 2 wheel/ring -2 sector 11 id 0 coord1 -118 (global phi -0.724) coord2 -4
+evt 227166 winner    track pt 2.71875 q -1 phi at vertex -0.035 layer 0: propagated coord1 223 stub coord1 217 (|d| 6, sigma 15), propagated coord2 132 stub coord2 0 matched 0, quality 0
+evt 227166 winner    track pt 2.71875 q -1 phi at vertex -0.035 layer 1: propagated coord1 231 stub coord1 227 (|d| 4, sigma 15), propagated coord2 -26 stub coord2 -27 matched 1, quality 63
+evt 227166 lost muon track pt 3.84375 q +1 phi at vertex +2.270 layer 1: propagated coord1 231 stub coord1 227 (|d| 4, sigma 14), propagated coord2 -36 stub coord2 -27 matched 1, quality 61
+evt 232814 winner    track pt 3.875 q -1 phi at vertex +1.389 layer 0: propagated coord1 355 stub coord1 347 (|d| 8, sigma 14), propagated coord2 80 stub coord2 83 matched 1, quality 62
+evt 232814 lost muon track pt 3.84375 q +1 phi at vertex +2.949 layer 0: propagated coord1 349 stub coord1 347 (|d| 2, sigma 14), propagated coord2 -83 stub coord2 83 matched 0, quality 32
+evt 239684 lost muon track pt 3.25 q +1 phi at vertex +1.723 layer 0: propagated coord1 108 stub coord1 108 (|d| 0, sigma 15), propagated coord2 -104 stub coord2 0 matched 0, quality 0
+evt 239684 winner    track pt 2.125 q +1 phi at vertex +2.148 layer 0: propagated coord1 94 stub coord1 108 (|d| 14, sigma 15), propagated coord2 -198 stub coord2 0 matched 0, quality 0
+evt 239684 winner    track pt 2.125 q -1 phi at vertex +2.895 layer 0: propagated coord1 -297 stub coord1 -297 (|d| 0, sigma 15), propagated coord2 198 stub coord2 -70 matched 0, quality 32
+evt 239684 winner    track pt 2.125 q -1 phi at vertex +2.895 layer 1: propagated coord1 -297 stub coord1 -299 (|d| 2, sigma 15), propagated coord2 -148 stub coord2 47 matched 0, quality 32
+evt 239684 lost muon track pt 3.25 q +1 phi at vertex -0.782 layer 0: propagated coord1 -298 stub coord1 -297 (|d| 1, sigma 15), propagated coord2 -103 stub coord2 -70 matched 0, quality 32
+evt 239684 lost muon track pt 3.25 q +1 phi at vertex -0.782 layer 1: propagated coord1 -307 stub coord1 -299 (|d| 8, sigma 15), propagated coord2 -10 stub coord2 47 matched 0, quality 30
+evt 5594 winner    track pt 5.5625 q +1 phi at vertex -0.249 layer 1: propagated coord1 -123 stub coord1 -116 (|d| 7, sigma 10), propagated coord2 -25 stub coord2 -15 matched 1, quality 61
+evt 5594 winner    track pt 5.5625 q +1 phi at vertex -0.249 layer 2: propagated coord1 -126 stub coord1 -118 (|d| 8, sigma 11), propagated coord2 -8 stub coord2 -4 matched 1, quality 61
+evt 5594 lost muon track pt 5.1875 q -1 phi at vertex -1.298 layer 4: propagated coord1 -121 stub coord1 -109 (|d| 12, sigma 13), propagated coord2 -131 stub coord2 -109 matched 0, quality 29
+evt 5594 lost muon track pt 5.1875 q -1 phi at vertex -1.298 layer 1: propagated coord1 -124 stub coord1 -116 (|d| 8, sigma 11), propagated coord2 25 stub coord2 -15 matched 0, quality 30
+evt 5594 lost muon track pt 5.1875 q -1 phi at vertex -1.298 layer 2: propagated coord1 -121 stub coord1 -118 (|d| 3, sigma 12), propagated coord2 7 stub coord2 -4 matched 1, quality 62
