@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 15 Dec 2026 09:19 PT (session on cgpu-1)
+Last updated: 15 Dec 2026 10:48 PT (session on cgpu-1)
 
 
 ## 15 Dec 2026 session (started 06:44 PT). Read this first, then the 14 Dec handoff below
@@ -29,6 +29,12 @@ Last updated: 15 Dec 2026 09:19 PT (session on cgpu-1)
   - Duplicates study pushed; the four large tables (track_dup.csv 62 MB x2, pairs.csv 15 MB x2) pushed gzipped (.csv.gz), the plain .csv stay local only.
   - "do all" = (1) the far-away shared stub addresses in 4 events, (2) wider coord2 window and keep-both ties tested with coord2, (3) the note to the GMT developers, as slides added to the barrel L1 bug-report deck (decks/muhlt-l1-barrel-backup-2026-12-14-v2-draft).
 
+- His words 15 Dec 09:18 PT: "do all.  in the shape of additional slides added to the other bug reports found. your proposal thread count is good. push yesterday duplicate study files." Done:
+  - Far shared stubs (studies/io-seed/2026-12-15-far-shared-stubs): no emulator issue, opposite-charge tracks bending onto one stub. coord2 sign check (studies/io-seed/2026-12-15-coord2-sign): signs agree, no convention problem. Both not checked.
+  - Part 4 of l1-patch-test (window cap x2, keep both on ties, on top of c1): window x2 +8 -6, keep both +89 -0 for +12% unmatched. Not checked. README Part 4, tables-part4/.
+  - Issues deck v6 published 10:47 PT (https://claude.ai/artifact/NFkcNcrtQvasGL4u9dcz5F, "muhlt L1 muon emulator issues 2026-12-15-v6"): slides 18 tk-stub-eta, 19 tk-coord2, 20 tk-cleaning, 21 tk-summary, open-obs now 22. Source decks/l1-emulator-issues-2026-12-15-v6/. Fresh reader twice (reader-*.md there), points fixed.
+- His words 15 Dec 10:40 PT: "20 and 23 is the same number. just say ~20 or whatever. do not nit pick. start each topic/slide with its topic and the bottom line message. all the details small print or packup slide referred to. add plot and or table to show the main point and justify it." Applied to slides 18-21 (.topic line + bottom-line title + plot/table + small print).
+- Open for his word: (a) the slide 20/21 recommendation "no change to cleaning or window" is my reading, he may strike it; (b) blind recompute of part 4 before the deck goes to the GMT developers.
 
 ## Handoff for the restart, 15 Dec 2026 morning (written 14 Dec 18:40 PT)
 A. Yagil, 14 Dec 18:37 PT: "yes run the patch test. summarize all and prepare a restart. will do it first thing in morning."
