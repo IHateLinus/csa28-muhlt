@@ -1,0 +1,10 @@
+BsToMuMu: files 45, collections differing from part 3: 0
+ rows ('stubs', 'c1_tps') 77797
+ rows ('stubs', 'fix_tps') 77797
+ rows ('tkmu', 'c1') 22460
+ rows ('tkmu', 'c1b') 24457
+ rows ('tkmu', 'c1w') 22466
+ rows ('tkmu', 'c1wb') 24449
+ rows ('tkmu', 'fix') 22408
+VALIDATION OK
+rc=0

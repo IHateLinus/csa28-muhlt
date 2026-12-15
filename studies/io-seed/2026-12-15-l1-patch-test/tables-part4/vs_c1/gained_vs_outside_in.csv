@@ -1,0 +1,17 @@
+variant,coll,region,gained,in_overall_eff,found_by_outside_in,new_to_union_upper
+fixed L1,fix,barrel,10,10,1,5
+fixed L1,fix,overlap,4,4,1,2
+fixed L1,fix,endcap,0,0,0,0
+fixed L1,fix,all,14,14,2,7
+c1 + barrel coord2 window cap x2,c1w,barrel,6,6,0,5
+c1 + barrel coord2 window cap x2,c1w,overlap,2,2,0,2
+c1 + barrel coord2 window cap x2,c1w,endcap,0,0,0,0
+c1 + barrel coord2 window cap x2,c1w,all,8,8,0,7
+c1 + keep both on ties,c1b,barrel,20,20,5,14
+c1 + keep both on ties,c1b,overlap,16,16,9,7
+c1 + keep both on ties,c1b,endcap,53,53,5,48
+c1 + keep both on ties,c1b,all,93,89,19,69
+c1 + window x2 + keep both,c1wb,barrel,26,26,6,18
+c1 + window x2 + keep both,c1wb,overlap,18,18,9,9
+c1 + window x2 + keep both,c1wb,endcap,53,53,5,48
+c1 + window x2 + keep both,c1wb,all,101,97,20,75
