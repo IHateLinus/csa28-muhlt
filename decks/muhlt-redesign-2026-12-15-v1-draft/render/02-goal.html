@@ -1,0 +1,90 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+:root { --dark:#14213D; --light:#FBFBF8; --soft:#4A5568; --accent:#C2410C; --line:#D9DCE3; --panel:#F1F2F5; }
+section { padding:128px 128px 160px; background:var(--light); color:var(--dark); font-family:'Inter', Arial, sans-serif; font-size:28px; counter-increment: page; }
+section h1, section h2, section h3 { font-family:'Space Grotesk', Arial, sans-serif; color:var(--dark); margin:0; }
+section h2 { font-size:52px; line-height:1.1; font-weight:600; margin-bottom:40px; }
+section h3 { font-size:28px; font-weight:600; color:var(--accent); margin:0 0 12px 0; }
+section p, section li { font-size:28px; line-height:1.35; color:var(--soft); margin:0 0 12px 0; }
+section ul { margin:0; padding-left:32px; }
+.cols { display:flex; gap:64px; }
+.col { flex:1; display:flex; flex-direction:column; }
+.code { font-family:'Courier New', monospace; font-size:24px; color:var(--dark); background:var(--panel); padding:16px 20px; margin:0 0 16px 0; }
+.source { position:absolute; left:128px; bottom:64px; width:1500px; font-size:24px; color:var(--soft); margin:0; }
+.pg { position:absolute; right:128px; bottom:64px; width:80px; text-align:right; font-size:24px; color:var(--soft); margin:0; }
+.status { font-size:24px; font-weight:600; color:var(--accent); margin:0 0 24px 0; }
+table { border-collapse:collapse; }
+th, td { font-size:24px; padding:8px 18px; border-bottom:1px solid var(--line); text-align:left; color:var(--dark); }
+th { font-weight:600; }
+.cover { background:var(--dark); display:flex; flex-direction:column; justify-content:center; }
+.cover h1 { color:var(--light); font-size:80px; line-height:1.1; font-weight:600; margin-bottom:40px; width:1500px; }
+.cover p { color:#BFC8D9; font-size:32px; width:1500px; }
+.plotrow { display:flex; gap:48px; align-items:flex-start; }
+.plotrow img { flex:none; object-fit:contain; background:#FFFFFF; }
+.plotrow .col li { font-size:26px; }
+.plotcol { display:flex; flex-direction:column; }
+.plotcol img { object-fit:contain; background:#FFFFFF; }
+.plotcol li { font-size:24px; margin-bottom:8px; }
+.plotrow .col .small li { font-size:24px; }
+.small { font-size:24px; }
+.cols3 { display:flex; gap:56px; }
+
+.topic { font-size: 26px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C2410C; margin: 0 0 12px 0; }
+.fine { font-size: 24px; color: #4A5568; }
+
+/* muhlt-redesign additions */
+section { padding:88px 112px 130px; }
+section h2 { font-size:46px; margin-bottom:28px; }
+.source { left:112px; bottom:48px; width:1560px; font-size:22px; }
+.pg { right:112px; bottom:48px; }
+.fine { font-size:23px; line-height:1.35; margin:0 0 8px 0; }
+.status { font-size:23px; margin:0 0 18px 0; }
+.nc { color:#9B2C2C; font-weight:600; }
+.ck { color:#1F7A3F; font-weight:600; }
+.flow { display:flex; gap:26px; align-items:stretch; }
+.stage { flex:1; display:flex; flex-direction:column; gap:18px; }
+.stage > h3 { font-size:23px; margin:0 0 2px 0; text-transform:uppercase; letter-spacing:0.05em; color:var(--soft); }
+.box { background:var(--panel); border-left:6px solid var(--dark); padding:16px 20px; flex:1; }
+.box b { display:block; font-size:26px; color:var(--dark); margin-bottom:6px; }
+.box span { display:block; font-size:22px; line-height:1.3; color:var(--soft); }
+.box .tag { display:inline-block; margin-top:10px; font-size:19px; font-weight:600; padding:3px 10px; background:#FFFFFF; border:1px solid var(--line); color:var(--accent); }
+.box.trig { border-left-color:var(--accent); }
+.arrow { flex:none; width:30px; display:flex; align-items:center; justify-content:center; font-size:40px; color:var(--soft); }
+td.num, th.num { text-align:right; }
+ul.small li { font-size:23px; margin-bottom:6px; }
+</style></head><body><section id="goal">
+<p class="topic">The goal</p>
+<h2>The Run-3 HLT does not scale to Run 4. We rethink it from first principles, and muhlt does the muon slice.</h2>
+<div style="display:flex;gap:56px;margin-top:8px">
+<div style="flex:1;font-size:27px">
+<h3 style="margin:0 0 8px 0">The HLT for Run 4</h3>
+<ul>
+<li>The farm is 4 to 5 times short. Run 3 scaled up does not fit.</li>
+<li>Global objects are built once per event and shared.</li>
+<li>Regional work only where L1 points. L1 is the check.</li>
+<li>A 400 kHz output stream, so the HLT mostly reconstructs.</li>
+<li>Each slice has a time budget in units of tracking time.</li>
+</ul>
+<h3 style="margin:22px 0 8px 0">The muon slice</h3>
+<ul>
+<li>What should muon reconstruction be without a private chain started by L1, and what does it cost?</li>
+<li>Question every Run-3 choice. The L1 seed, L2 and L3, private tracking, inherited cuts.</li>
+<li>Measure each step in ms, in objects per event and in physics gained.</li>
+</ul>
+</div>
+<div style="flex:1.05">
+<h3 style="margin:0 0 10px 0">Where the muon slice stands, 15 Dec 2026</h3>
+<table>
+<tr><th>Piece</th><th>What we know</th><th>Design question</th></tr>
+<tr><td>Local reconstruction</td><td>About 37 ms on one CPU thread, half of it GEM segments</td><td>GPU or vectorized. Does GEM earn its time?</td></tr>
+<tr><td>Standalone muon</td><td>The existing fit takes about 42 ms</td><td>Our own light standalone muon</td></tr>
+<tr><td>All tracks matched to segments</td><td>Windows must scale with momentum</td><td>Is "all muons, all the time" cheap in objects?</td></tr>
+<tr><td>Trigger choice</td><td>Not designed yet</td><td>Where the Run-4 muon rate is set</td></tr>
+</table>
+</div>
+</div>
+<p class="source">Budget from the Phase-2 HLT time budget deck of 15 Nov 2026. Times are CPU per event, one thread of an AMD EPYC 7763, PU200, slides 6 and 13. <span class="nc">Not checked.</span></p>
+<p class="pg">2</p>
+<aside>A. Yagil, 15 Dec 2026, "I try to guide a complete rethinking and redesign of how CMS does things, post run3", "it wont work otherwise in run4".</aside>
+</section>
+</body></html>

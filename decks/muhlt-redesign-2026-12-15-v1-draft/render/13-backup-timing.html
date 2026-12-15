@@ -1,0 +1,80 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+:root { --dark:#14213D; --light:#FBFBF8; --soft:#4A5568; --accent:#C2410C; --line:#D9DCE3; --panel:#F1F2F5; }
+section { padding:128px 128px 160px; background:var(--light); color:var(--dark); font-family:'Inter', Arial, sans-serif; font-size:28px; counter-increment: page; }
+section h1, section h2, section h3 { font-family:'Space Grotesk', Arial, sans-serif; color:var(--dark); margin:0; }
+section h2 { font-size:52px; line-height:1.1; font-weight:600; margin-bottom:40px; }
+section h3 { font-size:28px; font-weight:600; color:var(--accent); margin:0 0 12px 0; }
+section p, section li { font-size:28px; line-height:1.35; color:var(--soft); margin:0 0 12px 0; }
+section ul { margin:0; padding-left:32px; }
+.cols { display:flex; gap:64px; }
+.col { flex:1; display:flex; flex-direction:column; }
+.code { font-family:'Courier New', monospace; font-size:24px; color:var(--dark); background:var(--panel); padding:16px 20px; margin:0 0 16px 0; }
+.source { position:absolute; left:128px; bottom:64px; width:1500px; font-size:24px; color:var(--soft); margin:0; }
+.pg { position:absolute; right:128px; bottom:64px; width:80px; text-align:right; font-size:24px; color:var(--soft); margin:0; }
+.status { font-size:24px; font-weight:600; color:var(--accent); margin:0 0 24px 0; }
+table { border-collapse:collapse; }
+th, td { font-size:24px; padding:8px 18px; border-bottom:1px solid var(--line); text-align:left; color:var(--dark); }
+th { font-weight:600; }
+.cover { background:var(--dark); display:flex; flex-direction:column; justify-content:center; }
+.cover h1 { color:var(--light); font-size:80px; line-height:1.1; font-weight:600; margin-bottom:40px; width:1500px; }
+.cover p { color:#BFC8D9; font-size:32px; width:1500px; }
+.plotrow { display:flex; gap:48px; align-items:flex-start; }
+.plotrow img { flex:none; object-fit:contain; background:#FFFFFF; }
+.plotrow .col li { font-size:26px; }
+.plotcol { display:flex; flex-direction:column; }
+.plotcol img { object-fit:contain; background:#FFFFFF; }
+.plotcol li { font-size:24px; margin-bottom:8px; }
+.plotrow .col .small li { font-size:24px; }
+.small { font-size:24px; }
+.cols3 { display:flex; gap:56px; }
+
+.topic { font-size: 26px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C2410C; margin: 0 0 12px 0; }
+.fine { font-size: 24px; color: #4A5568; }
+
+/* muhlt-redesign additions */
+section { padding:88px 112px 130px; }
+section h2 { font-size:46px; margin-bottom:28px; }
+.source { left:112px; bottom:48px; width:1560px; font-size:22px; }
+.pg { right:112px; bottom:48px; }
+.fine { font-size:23px; line-height:1.35; margin:0 0 8px 0; }
+.status { font-size:23px; margin:0 0 18px 0; }
+.nc { color:#9B2C2C; font-weight:600; }
+.ck { color:#1F7A3F; font-weight:600; }
+.flow { display:flex; gap:26px; align-items:stretch; }
+.stage { flex:1; display:flex; flex-direction:column; gap:18px; }
+.stage > h3 { font-size:23px; margin:0 0 2px 0; text-transform:uppercase; letter-spacing:0.05em; color:var(--soft); }
+.box { background:var(--panel); border-left:6px solid var(--dark); padding:16px 20px; flex:1; }
+.box b { display:block; font-size:26px; color:var(--dark); margin-bottom:6px; }
+.box span { display:block; font-size:22px; line-height:1.3; color:var(--soft); }
+.box .tag { display:inline-block; margin-top:10px; font-size:19px; font-weight:600; padding:3px 10px; background:#FFFFFF; border:1px solid var(--line); color:var(--accent); }
+.box.trig { border-left-color:var(--accent); }
+.arrow { flex:none; width:30px; display:flex; align-items:center; justify-content:center; font-size:40px; color:var(--soft); }
+td.num, th.num { text-align:right; }
+ul.small li { font-size:23px; margin-bottom:6px; }
+</style></head><body><section id="backup-timing">
+<p class="topic">Backup, local reconstruction timing</p>
+<h2>The seven modules give the same times in both samples and in both passes, to about 2 ms on the sum.</h2>
+<table>
+<tr><th>CPU ms per event</th><th class="num">BsToMuMu, pass 1</th><th class="num">BsToMuMu, pass 2</th><th class="num">TTbar, pass 1</th><th class="num">TTbar, pass 2</th></tr>
+<tr><td>GEM segments</td><td class="num">20.3</td><td class="num">19.6</td><td class="num">20.4</td><td class="num">19.4</td></tr>
+<tr><td>CSC segments</td><td class="num">6.4</td><td class="num">6.1</td><td class="num">6.2</td><td class="num">6.0</td></tr>
+<tr><td>CSC rechits</td><td class="num">4.2</td><td class="num">4.0</td><td class="num">4.1</td><td class="num">3.9</td></tr>
+<tr><td>GEM rechits</td><td class="num">4.2</td><td class="num">4.0</td><td class="num">4.2</td><td class="num">4.0</td></tr>
+<tr><td>DT segments</td><td class="num">3.0</td><td class="num">2.9</td><td class="num">3.2</td><td class="num">3.1</td></tr>
+<tr><td>RPC rechits</td><td class="num">0.1</td><td class="num">0.1</td><td class="num">0.1</td><td class="num">0.1</td></tr>
+<tr><td>DT rechits</td><td class="num">0.1</td><td class="num">0.1</td><td class="num">0.1</td><td class="num">0.1</td></tr>
+<tr><td><b>sum</b></td><td class="num"><b>38.3</b></td><td class="num"><b>36.7</b></td><td class="num"><b>38.4</b></td><td class="num"><b>36.6</b></td></tr>
+</table>
+<ul class="small" style="margin-top:20px">
+<li>Modules taken unchanged from the HLT_75e33 menu. Input is simulated digis, as in the menu.</li>
+<li>One job at a time, 1 thread, 300 events, AMD EPYC 7763 at a load of about 17 on 256 cores. The budget numbers are per stream on a loaded node, so the units differ.</li>
+<li>Pass 2 reruns the same events and is about 4% faster in every module. The first event is included. Only mean times per event are saved, so no event-by-event spread is shown.</li>
+<li>BsToMuMu is a pre5 sample. TTbar is a pre4 sample run in the pre5 release, a mixed condition. Both are PU200 and D128.</li>
+<li>The release standalone muon fit, not part of this table, took about 47 ms per event in a 20 event pilot.</li>
+</ul>
+<p class="source">FastTimerService. <span class="nc">Not checked.</span></p>
+<p class="pg">13</p>
+<aside>Source studies/timing/2026-12-15-muon-localreco/out. The GEM segment module includes the GE0 station.</aside>
+</section>
+</body></html>
