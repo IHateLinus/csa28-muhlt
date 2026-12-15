@@ -1,0 +1,6 @@
+sample,events,tracks,dup_in_MinBias_event,dup_in_signal_event,dup_anywhere,frac_anywhere,same_event_twins
+BsToMuMu,500,133679,6309,27661,32932,0.24635,0
+MinBias,500,128312,8537,33590,38905,0.30321,0
+SingleMuPt10,500,128102,6487,34290,39466,0.30808,0
+SingleMuPt100,500,128266,10992,36218,43185,0.33668,0
+ZMM,435,114570,13476,28134,37377,0.32624,0

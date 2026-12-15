@@ -127,16 +127,16 @@ ZMM           either      2/410 = 0.005 [0.002,0.010]  13/410 = 0.032 [0.024,0.0
 QUESTION B. Pileup reuse. NOT CHECKED, candidate.
 events 2435; events whose (run, lumi, evt) appears twice: 0
 
-[nominal] track pairs within (eta, phi, pT) tolerance, by kind: all / same charge / same charge and |ddz| < 0.01 cm
+[nominal] track pairs within (eta, phi, pT) tolerance, by kind: all / same charge / same charge and |ddz| < 0.02 cm
                                         pairs  same_q  identical
 samples         kind                                            
-MinBias-MinBias same_file                 451     451        444
-                same_sample_other_file   4383    4381       4285
-MinBias-signal  other_sample            39401   39390      38532
-signal-signal   other_sample            56544   56533      55242
-                same_file               22309   22306      21779
+MinBias-MinBias same_file                 451     451        450
+                same_sample_other_file   4383    4381       4355
+MinBias-signal  other_sample            39401   39390      39141
+signal-signal   other_sample            56544   56533      56142
+                same_file               22309   22306      22145
 
-[control_phi_shift] track pairs within (eta, phi, pT) tolerance, by kind: all / same charge / same charge and |ddz| < 0.01 cm
+[control_phi_shift] track pairs within (eta, phi, pT) tolerance, by kind: all / same charge / same charge and |ddz| < 0.02 cm
                                         pairs  same_q  identical
 samples         kind                                            
 MinBias-MinBias same_file                   2       0          0
@@ -159,7 +159,7 @@ Same-charge cross-event pairs: |ddz| quantiles (cm):
   |ddz| < 0.05: 122902 of 123061
   |ddz| < 0.1: 123017 of 123061
   |ddz| < 1.0: 123046 of 123061
-Control (phi shifted 0.5): same-charge cross-event pairs 51, of them |ddz| < 0.01: 0
+Control (phi shifted 0.5): same-charge cross-event pairs 51, of them |ddz| < 0.02: 0
 
 Events per sample:
 sample
@@ -169,21 +169,21 @@ SingleMuPt10     500
 SingleMuPt100    500
 ZMM              435
 
-Event pairs sharing >= N identical tracks (pT > 2, same charge, |ddz| < 0.01 cm)
+Event pairs sharing >= N identical tracks (pT > 2, same charge, |ddz| < 0.02 cm)
         samples           files  event_pairs  ge1  ge2  ge3  ge5  ge10  ge20  ge1_frac  mean_shared_vertices_if_ge1  max_shared
-MinBias-MinBias       same file        24750    7    7    7    7     6     6  0.000283                    21.571429         100
-MinBias-MinBias different files       100000   55   53   53   53    50    48  0.000550                    24.654545         201
-  signal-signal       same file       468645  251  249  246  242   235   221  0.000536                    26.828685         272
-  signal-signal different files      1402500  622  616  611  603   585   543  0.000443                    26.705788         262
- MinBias-signal different files       967500  451  450  447  441   422   401  0.000466                    26.206208         225
+MinBias-MinBias       same file        24750    7    7    7    7     6     6  0.000283                    21.285714         100
+MinBias-MinBias different files       100000   55   53   53   53    50    48  0.000550                    24.872727         204
+  signal-signal       same file       468645  251  249  247  242   236   221  0.000536                    27.039841         275
+  signal-signal different files      1402500  622  616  611  603   586   544  0.000443                    26.900322         268
+ MinBias-signal different files       967500  451  450  447  442   423   401  0.000466                    26.310421         225
 
 Fraction of tracks (pT > 2) with an identical track in at least one other event
        sample  events  tracks  dup_in_MinBias_event  dup_in_signal_event  dup_anywhere  frac_anywhere  same_event_twins
-     BsToMuMu     500  133679                  6203                27271         32465       0.242858                 0
-      MinBias     500  128312                  8411                33105         38356       0.298928                 0
- SingleMuPt10     500  128102                  6379                33769         38873       0.303453                 0
-SingleMuPt100     500  128266                 10826                35715         42608       0.332185                 0
-          ZMM     435  114570                 13288                27744         36888       0.321969                 0
+     BsToMuMu     500  133679                  6309                27661         32932       0.246351                 0
+      MinBias     500  128312                  8537                33590         38905       0.303206                 0
+ SingleMuPt10     500  128102                  6487                34290         39466       0.308083                 0
+SingleMuPt100     500  128266                 10992                36218         43185       0.336683                 0
+          ZMM     435  114570                 13476                28134         37377       0.326237                 0
 
 Events that share >= 1 identical track with another event, within the same sample and among all 2435 events
        sample  events  events_sharing_with_same_sample  events_sharing_with_any_of_2435

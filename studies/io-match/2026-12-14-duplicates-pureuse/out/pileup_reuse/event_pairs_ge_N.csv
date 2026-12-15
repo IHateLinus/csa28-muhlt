@@ -1,0 +1,6 @@
+samples,files,event_pairs,ge1,ge2,ge3,ge5,ge10,ge20,ge1_frac,mean_shared_vertices_if_ge1,max_shared
+MinBias-MinBias,same file,24750,7,7,7,7,6,6,0.00028283,21.286,100
+MinBias-MinBias,different files,100000,55,53,53,53,50,48,0.00055,24.873,204
+signal-signal,same file,468645,251,249,247,242,236,221,0.00053559,27.04,275
+signal-signal,different files,1402500,622,616,611,603,586,544,0.00044349,26.9,268
+MinBias-signal,different files,967500,451,450,447,442,423,401,0.00046615,26.31,225

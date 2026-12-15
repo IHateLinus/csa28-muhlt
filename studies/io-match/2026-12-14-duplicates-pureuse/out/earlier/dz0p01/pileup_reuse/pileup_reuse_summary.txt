@@ -1,0 +1,59 @@
+events 2435; events whose (run, lumi, evt) appears twice: 0
+
+[nominal] track pairs within (eta, phi, pT) tolerance, by kind: all / same charge / same charge and |ddz| < 0.01 cm
+                                        pairs  same_q  identical
+samples         kind                                            
+MinBias-MinBias same_file                 451     451        444
+                same_sample_other_file   4383    4381       4285
+MinBias-signal  other_sample            39401   39390      38532
+signal-signal   other_sample            56544   56533      55242
+                same_file               22309   22306      21779
+
+[control_phi_shift] track pairs within (eta, phi, pT) tolerance, by kind: all / same charge / same charge and |ddz| < 0.01 cm
+                                        pairs  same_q  identical
+samples         kind                                            
+MinBias-MinBias same_file                   2       0          0
+                same_sample_other_file      7       0          0
+MinBias-signal  other_sample               46      22          0
+signal-signal   other_sample               64      24          0
+                same_file                  18       5          0
+
+Same-charge cross-event pairs: |ddz| quantiles (cm):
+0.10    0.00000
+0.25    0.00009
+0.50    0.00084
+0.75    0.00247
+0.90    0.00478
+0.95    0.00673
+0.99    0.01574
+  |ddz| < 0.001: 65522 of 123061
+  |ddz| < 0.005: 111778 of 123061
+  |ddz| < 0.01: 120282 of 123061
+  |ddz| < 0.05: 122902 of 123061
+  |ddz| < 0.1: 123017 of 123061
+  |ddz| < 1.0: 123046 of 123061
+Control (phi shifted 0.5): same-charge cross-event pairs 51, of them |ddz| < 0.01: 0
+
+Events per sample:
+sample
+BsToMuMu         500
+MinBias          500
+SingleMuPt10     500
+SingleMuPt100    500
+ZMM              435
+
+Event pairs sharing >= N identical tracks (pT > 2, same charge, |ddz| < 0.01 cm)
+        samples           files  event_pairs  ge1  ge2  ge3  ge5  ge10  ge20  ge1_frac  mean_shared_vertices_if_ge1  max_shared
+MinBias-MinBias       same file        24750    7    7    7    7     6     6  0.000283                    21.571429         100
+MinBias-MinBias different files       100000   55   53   53   53    50    48  0.000550                    24.654545         201
+  signal-signal       same file       468645  251  249  246  242   235   221  0.000536                    26.828685         272
+  signal-signal different files      1402500  622  616  611  603   585   543  0.000443                    26.705788         262
+ MinBias-signal different files       967500  451  450  447  441   422   401  0.000466                    26.206208         225
+
+Fraction of tracks (pT > 2) with an identical track in at least one other event
+       sample  events  tracks  dup_in_MinBias_event  dup_in_signal_event  dup_anywhere  frac_anywhere  same_event_twins
+     BsToMuMu     500  133679                  6203                27271         32465       0.242858                 0
+      MinBias     500  128312                  8411                33105         38356       0.298928                 0
+ SingleMuPt10     500  128102                  6379                33769         38873       0.303453                 0
+SingleMuPt100     500  128266                 10826                35715         42608       0.332185                 0
+          ZMM     435  114570                 13288                27744         36888       0.321969                 0
