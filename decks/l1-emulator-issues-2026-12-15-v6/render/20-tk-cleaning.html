@@ -38,7 +38,7 @@ th { font-weight:600; }
 <div class="col">
 <table>
 <tr><th>BsToMuMu</th><th>found</th><th>gained, lost</th><th>unmatched</th></tr>
-<tr><td>eta and bend fix</td><td>6997</td><td></td><td>15395</td></tr>
+<tr><td>stub eta and bend fixes</td><td>6997</td><td></td><td>15395</td></tr>
 <tr><td>+ window cap 15 to 30</td><td>6999</td><td>8, 6</td><td>15399</td></tr>
 <tr><td>+ keep both on ties</td><td>7086</td><td>89, 0</td><td>17236</td></tr>
 <tr><td>+ both</td><td>7089</td><td>97, 5</td><td>17225</td></tr>
@@ -48,13 +48,13 @@ th { font-weight:600; }
 <div class="col">
 <ul class="small">
 <li>All 14 losses are cleaning contests reordered by the bend term. In 11 another candidate sharing a stub now wins, in 2 a tie removes both, in 1 a chain.</li>
-<li>Doubling the window recovers 1 of the 14 and changes nothing else.</li>
-<li>Keeping both on ties gains 89 muons, 53 of them endcap, for about 1800 more unmatched tracker muons, some 20 per muon gained.</li>
+<li>Doubling the window cap gains 8 and loses 6, recovering 1 of the 14.</li>
+<li>Keeping both on ties finds 1.3% more muons, 53 of the 89 in the endcap, for 12% more unmatched tracker muons, about 20 per muon gained.</li>
 <li>So we propose no change to the cleaning or the window.</li>
 </ul>
 </div>
 </div>
-<p class="fine">Ties lose both candidates at TPSAlgorithm.cc:767. The barrel coord2 window is capped at SIGMAMAX = 15, TPSAlgorithm.h:36. In 4 of the 11 losses the winner starts far away in phi. Those are opposite-charge tracks bending onto the same stub, which is correct.</p>
+<p class="fine" style="margin-top:32px">Unmatched means no truth muon within dR 0.025. Ties lose both candidates at TPSAlgorithm.cc:767. The barrel coord2 window is capped at SIGMAMAX = 15, TPSAlgorithm.h:36. In 4 of the 11 losses the winner starts far away in phi. Those are opposite-charge tracks that really bend onto the same stub.</p>
 <p class="source">Same samples as slide 18, 5087 BsToMuMu and 5479 MinBias events. Not checked.</p>
 <p class="pg">20</p>
 <aside>Keep both applied in cleanAll only. Loss classes from one verbose rerun of the 14 events that reproduces the tracker muons exactly. Studies coord2-losses, far-shared-stubs and l1-patch-test part 4.</aside>

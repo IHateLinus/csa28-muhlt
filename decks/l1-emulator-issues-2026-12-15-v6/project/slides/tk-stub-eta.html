@@ -5,14 +5,14 @@
 <img src="/_blob/7e1e0bc32e19d1c0d58d3a603451581b" alt="Fraction of prompt BsToMuMu truth muons found by an L1 tracker muon against truth pT, barrel and overlap, for released L1, fixed L1 and fixed L1 with the coord2 fix" style="width:1060px;height:457px">
 <div class="col">
 <ul class="small">
-<li>Barrel, 742 to 2083 of 3547 muons above 2 GeV.</li>
+<li>Barrel above 2 GeV, 742 to 2083 of 3547.</li>
 <li>Overlap, 983 to 1114 of 1697.</li>
 <li>Endcap unchanged.</li>
 <li>The standalone muons, which use z and slope on purpose, are untouched.</li>
 </ul>
 </div>
 </div>
-<p class="fine">For barrel stubs the match compares the L1 track eta with the stub fields eta1 and eta2, which hold the DT segment z in cm and its slope. Filled in L1TPhase2GMTBarrelStubProcessor.cc:177-183, read in Phase2L1TGMTStubProducer.cc:89-90. Our fix converts them to eta for the tracker muons only.</p>
+<p class="fine" style="margin-top:24px">For barrel stubs the match compares the L1 track eta with the stub fields eta1 and eta2, which hold the DT segment z in cm and its slope. Filled in L1TPhase2GMTBarrelStubProcessor.cc:177-183, read in Phase2L1TGMTStubProducer.cc:89-90. Our fix converts them to eta for the tracker muons only.</p>
 <p class="source">RelValBsToMuMu, 5087 events, PU200, D128, CMSSW_20_1_0_pre5. Prompt truth muons, found means an L1 tracker muon within dR 0.025.</p>
 <p class="pg">18</p>
 <aside>Checked by an independent blind recomputation on 15 Dec. Unmatched tracker muons fall from 17833 to 15423 in BsToMuMu and rise from 14317 to 14435 in 5479 MinBias events. Below 3 GeV most barrel muons do not reach two stations.</aside>
