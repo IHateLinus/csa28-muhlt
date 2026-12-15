@@ -1,0 +1,27 @@
+<section id="outside-in-misses">
+<style>
+#outside-in-misses{padding:64px 96px 96px}
+#outside-in-misses h2{margin:0 0 6px;font-size:48px}
+#outside-in-misses .postfix{font-size:22px;font-weight:600;color:#1F5FAF;margin:0 0 12px}
+#outside-in-misses .row{gap:28px}
+#outside-in-misses .row img{width:1130px;height:670px;object-fit:contain;background:#FFFFFF}
+#outside-in-misses li{font-size:23px;line-height:1.28;margin:0 0 9px}
+#outside-in-misses .tag{font-size:20px;font-weight:600;color:#9B2C2C}
+#outside-in-misses .cond{font-size:18px;line-height:1.3;padding-right:40px}
+#outside-in-misses .pg{right:96px;bottom:28px}
+</style>
+<h2>Inside-out finds 60 to 79% of what outside-in misses above 3 GeV</h2>
+<p class="postfix">After the barrel L1 stub eta fix, see backup slides 4 to 6.</p>
+<div class="row">
+<img src="assets/outside_in_misses.png" alt="Left, per sample, the fraction of prompt muons found by outside-in, missed by outside-in and found by inside-out, and missed by both. Right, BsToMuMu muons missed by both, per truth pT bin, split by cause.">
+<ul style="flex:1;margin-top:8px">
+<li>Outside-in misses 1303 of 2427 BsToMuMu muons. Inside-out finds 796 of them and 507 are missed by both. At 3 to 4 GeV inside-out finds 299 of the 672 that outside-in misses.</li>
+<li>For nearly every muon outside-in misses there is no L1 standalone muon near it, 1256 of the 1303 in BsToMuMu. <span class="tag">Not checked.</span></li>
+<li>Of the 507 missed by both, 318 have no L1 muon of either kind. 158 have an L1 tracker muon but fewer than 2 stations pass the segment cuts, and 121 of these reach 2 or more stations in simulation. We read this as about 120 muons that looser segment cuts might recover, and about 155 lost at L1 although they reach 2 stations. <span class="tag">Not checked.</span></li>
+<li>In Z, W and the high-pT samples few muons are missed by both, 10 to 24 per sample. 24 of these 68 have no general track. <span class="tag">Not checked.</span></li>
+</ul>
+</div>
+<p class="cond">CMSSW_20_1_0_pre5, PU200, D128. Samples, muons and the two paths as on slide 2. Muons above 3 GeV in all bars on the left and in the bullets, the 2 to 3 GeV muons only in the underflow bin on the right. The counts found and missed were recomputed independently on 57 of the 76 files and agree exactly. The cause labels were not recomputed. Near means within ΔR &lt; 0.1 of the muon's simulated position at the station where the L1 standalone muon is measured. An L1 tracker muon counts when it is built on the muon's own L1 track. Stations reached are the DT and CSC stations with simulated hits of the muon.</p>
+<p class="pg">3</p>
+<aside>Inside-out finds most of the muons outside-in misses, less so at 3 to 4 GeV. The causes, not checked, point to missing L1 standalone muons for outside-in, and to missing L1 muons or too few stations passing the cuts for what both miss. Source studies/io-match/2026-12-14-overall-eff.</aside>
+</section>

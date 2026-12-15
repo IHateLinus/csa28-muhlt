@@ -1,0 +1,85 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+section{padding:128px 128px 160px;background:#FBFBF8;color:#14213D;font-family:'Inter',Arial,sans-serif;display:flex;flex-direction:column}
+h1{font-family:'Space Grotesk',Arial,sans-serif;font-size:72px;line-height:1.1;font-weight:700;margin:0 0 32px;color:#14213D}
+h2{font-family:'Space Grotesk',Arial,sans-serif;font-size:52px;line-height:1.1;font-weight:700;margin:0 0 40px;color:#14213D}
+ul{margin:0;padding-left:40px}
+li{font-size:32px;line-height:1.3;margin:0 0 10px;color:#2B3445}
+p{font-size:32px;line-height:1.35;margin:0;color:#2B3445}
+.sub{font-size:32px;color:#4A5568}
+.names{font-size:32px;color:#1F5FAF;margin-top:48px}
+.cond{font-size:24px;color:#4A5568;margin-top:auto}
+.pg{position:absolute;right:128px;bottom:64px;width:200px;text-align:right;font-size:24px;color:#4A5568}
+.cover{background:#14213D;justify-content:center}
+.cover h1{color:#FBFBF8}
+.cover .sub{color:#C9D3E3}
+.cover .names{color:#9EC2F0}
+.bottom{margin-top:32px}
+.row{display:flex;gap:40px;align-items:flex-start}
+.row img{width:1220px;height:686px;object-fit:contain;background:#FFFFFF}
+.side{width:404px}
+.side li{font-size:28px}
+.backup{background:#EEF1F5}
+table{border-collapse:collapse;margin-top:8px}
+th,td{font-size:28px;padding:12px 28px;border-bottom:1px solid #D9DCE3;text-align:right;color:#2B3445}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:#14213D}
+</style></head><body><section id="strategy">
+<h2>Track-based muon path, the rough strategy</h2>
+<svg aria-label="Outside-in starts from an L1 standalone muon and takes the general tracks in its windows at the muon station. Inside-out starts from an L1 tracker muon, takes the general tracks in a cone of Delta R below 0.02 at the origin, and matches them to DT and CSC segments. Both feed a merge in a tentative order, first outside-in, then the seeded inside-out for muons outside-in missed, then a tight low-pT selection if needed." width="1664" height="300" viewBox="0 0 1664 300" style="flex-shrink:0">
+<defs><marker id="ar" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#4A5568"/></marker></defs>
+<text x="0" y="74" font-family="Space Grotesk, Arial" font-size="30" font-weight="600" fill="#14213D">Outside-in</text>
+<rect x="220" y="10" width="420" height="120" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="430" y="62" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">L1 standalone muon</text>
+<text x="430" y="96" text-anchor="middle" font-family="Inter, Arial" font-size="22" fill="#4A5568">endcap and barrel L1 fixes emulated</text>
+<rect x="720" y="10" width="520" height="120" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="980" y="56" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">General tracks in its η and φ windows</text>
+<text x="980" y="92" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">at the muon station</text>
+<text x="0" y="234" font-family="Space Grotesk, Arial" font-size="30" font-weight="600" fill="#14213D">Inside-out</text>
+<rect x="220" y="170" width="420" height="120" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="430" y="210" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">L1 tracker muon</text>
+<text x="430" y="244" text-anchor="middle" font-family="Inter, Arial" font-size="22" fill="#4A5568">cone ΔR &lt; 0.02 at the vertex</text>
+<text x="430" y="274" text-anchor="middle" font-family="Inter, Arial" font-size="22" fill="#C2410C">cone size tentative</text>
+<rect x="720" y="170" width="520" height="120" fill="#F1F2F5" stroke="#D9DCE3"/>
+<text x="980" y="210" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">General track in the cone,</text>
+<text x="980" y="244" text-anchor="middle" font-family="Inter, Arial" font-size="26" fill="#14213D">matched to DT and CSC segments</text>
+<text x="980" y="274" text-anchor="middle" font-family="Inter, Arial" font-size="22" fill="#4A5568">cuts on track-to-segment dx and dy, pull stored</text>
+<rect x="1320" y="10" width="344" height="280" fill="#E8F0FB" stroke="#9EC2F0"/>
+<text x="1340" y="50" font-family="Space Grotesk, Arial" font-size="26" font-weight="600" fill="#14213D">Merge, union</text>
+<text x="1340" y="80" font-family="Inter, Arial" font-size="22" fill="#C2410C">tentative</text>
+<text x="1340" y="122" font-family="Inter, Arial" font-size="23" fill="#14213D">A muon found by one</text>
+<text x="1340" y="152" font-family="Inter, Arial" font-size="23" fill="#14213D">path is kept.</text>
+<text x="1340" y="196" font-family="Inter, Arial" font-size="23" fill="#14213D">A muon found by both</text>
+<text x="1340" y="226" font-family="Inter, Arial" font-size="23" fill="#14213D">keeps the best candidate.</text>
+<text x="1340" y="270" font-family="Inter, Arial" font-size="22" fill="#C2410C">best not defined yet</text>
+<line x1="640" y1="70" x2="716" y2="70" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="640" y1="230" x2="716" y2="230" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="1240" y1="70" x2="1316" y2="70" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="1240" y1="230" x2="1316" y2="230" stroke="#4A5568" stroke-width="3" marker-end="url(#ar)"/>
+</svg>
+<p style="font-size:28px;margin-top:20px">The two paths are complementary. Each is built on its own and both outputs are merged. Both use only the HLT general tracks, with no new tracks and no global fits.</p>
+<div style="display:flex;gap:32px;margin-top:28px">
+<div style="flex:1;background:#F1F2F5;border:1px solid #D9DCE3;padding:20px 24px">
+<p style="font-family:'Space Grotesk',Arial;font-size:30px;font-weight:600;color:#14213D;margin-bottom:10px">Low pT, below 10 GeV</p>
+<p style="font-size:24px;line-height:1.3">Looser dx cut, plus extra cuts against fakes.</p>
+<p style="font-size:24px;line-height:1.3">Candidate cuts are the pull in x and the number of stations.</p>
+<p style="font-size:24px;line-height:1.3;color:#C2410C;margin-top:8px">No cut chosen yet.</p>
+</div>
+<div style="flex:1;background:#F1F2F5;border:1px solid #D9DCE3;padding:20px 24px">
+<p style="font-family:'Space Grotesk',Arial;font-size:30px;font-weight:600;color:#14213D;margin-bottom:10px">Medium pT, 10 to 200 GeV</p>
+<p style="font-size:24px;line-height:1.3">dx cut per station that keeps 99.5% of muons above 15 GeV in the pilot samples, plus a loose dy cut.</p>
+<p style="font-size:24px;line-height:1.3">W and Z muons, near 40 GeV, need maximum efficiency.</p>
+<p style="font-size:24px;line-height:1.3;color:#C2410C;margin-top:8px">Cuts tentative. Edge at 10 or 15 GeV open.</p>
+</div>
+<div style="flex:1;background:#F1F2F5;border:1px solid #D9DCE3;padding:20px 24px">
+<p style="font-family:'Space Grotesk',Arial;font-size:30px;font-weight:600;color:#14213D;margin-bottom:10px">High pT, above 200 GeV</p>
+<p style="font-size:24px;line-height:1.3">A muon above about 200 GeV may be accepted on the pT of the general track matched to its L1 muon.</p>
+<p style="font-size:24px;line-height:1.3">The present samples have no muons this high.</p>
+<p style="font-size:24px;line-height:1.3;color:#C2410C;margin-top:8px">Samples with such muons being copied.</p>
+</div>
+</div>
+<p class="cond" style="margin-top:20px">14 Dec 2026. pT edges are rough. dx and dy are in cm in the chamber plane. CMSSW_20_1_0_pre5, menu HLT_75e33, PU200, D128.</p>
+<p class="pg">1</p>
+<aside>Outside-in and inside-out are complementary. Both run and their outputs are merged, keeping the best candidate when both find the same muon. Every inside-out step starts from an L1 tracker muon and looks only in a cone around it. Each pT region gets its own cuts, and all of it is tentative.</aside>
+</section>
+</body></html>

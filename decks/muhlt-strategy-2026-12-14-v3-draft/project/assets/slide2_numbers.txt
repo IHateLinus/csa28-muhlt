@@ -1,0 +1,96 @@
+files per sample {'BsToMuMu': 19, 'ZMM': 10, 'WToMuNu': 10, 'Upsilon1S': 10, 'EtaBToJpsiJpsi': 10, 'ZpToMM_m6000': 5, 'SingleMuPt1000': 5, 'MinBias': 22}
+events per sample {'BsToMuMu': 2144, 'ZMM': 853, 'WToMuNu': 1000, 'Upsilon1S': 309, 'EtaBToJpsiJpsi': 206, 'ZpToMM_m6000': 250, 'SingleMuPt1000': 500, 'MinBias': 2200}
+table: sample, muons, k per path (release, outside-in, inside-out, either), unmatched per event [68%% bootstrap] (count)
+  ZMM n 1246 REL050 864/1246 OI 1185/1246 IO 1171/1246 EI 1222/1246 | REL050 unm 0.2415 [0.22509,0.25909] (206) all 1075 dup 0 | OI unm 0.17819 [0.16295,0.19226] (152) all 1342 dup 0 | IO unm 0.21102 [0.19343,0.22743] (180) all 1355 dup 0 | EI unm 0.35522 [0.33177,0.37632] (303) all 1530 dup 0
+  WToMuNu n 650 REL050 456/650 OI 617/650 IO 615/650 EI 640/650 | REL050 unm 0.2 [0.185,0.215] (200) all 659 dup 0 | OI unm 0.104 [0.093,0.115] (104) all 724 dup 0 | IO unm 0.223 [0.208,0.238] (223) all 841 dup 0 | EI unm 0.285 [0.266,0.302] (285) all 929 dup 0
+  ZpToMM_m6000 n 457 REL050 266/457 OI 418/457 IO 423/457 EI 442/457 | REL050 unm 0.236 [0.204,0.268] (59) all 329 dup 1 | OI unm 0.3 [0.264,0.336] (75) all 496 dup 0 | IO unm 0.244 [0.216,0.276] (61) all 487 dup 0 | EI unm 0.492 [0.448,0.54] (123) all 568 dup 0
+  SingleMuPt1000 n 844 REL050 618/844 OI 754/844 IO 799/844 EI 825/844 | REL050 unm 0.244 [0.22,0.266] (122) all 748 dup 2 | OI unm 0.216 [0.194,0.242] (108) all 869 dup 0 | IO unm 0.25 [0.228,0.274] (125) all 929 dup 0 | EI unm 0.406 [0.376,0.44] (203) all 1037 dup 0
+  Upsilon1S n 564 REL050 341/564 OI 414/564 IO 479/564 EI 510/564 | REL050 unm 0.21036 [0.18447,0.23625] (65) all 409 dup 0 | OI unm 0.17476 [0.14887,0.20065] (54) all 469 dup 0 | IO unm 0.22977 [0.20065,0.2589] (71) all 553 dup 0 | EI unm 0.3657 [0.3301,0.40453] (113) all 626 dup 0
+  EtaBToJpsiJpsi n 462 REL050 253/462 OI 246/462 IO 349/462 EI 376/462 | REL050 unm 0.28641 [0.24757,0.32039] (59) all 315 dup 0 | OI unm 0.19903 [0.16505,0.22816] (41) all 287 dup 0 | IO unm 0.27184 [0.23301,0.30583] (56) all 407 dup 0 | EI unm 0.41748 [0.37379,0.46117] (86) all 464 dup 0
+  BsToMuMu n 3123 REL050 1770/3123 OI 1446/3123 IO 2312/3123 EI 2458/3123 | REL050 unm 0.23088 [0.21968,0.24207] (495) all 2290 dup 4 | OI unm 0.10821 [0.10075,0.11567] (232) all 1681 dup 0 | IO unm 0.23554 [0.22481,0.24674] (505) all 2837 dup 0 | EI unm 0.30084 [0.28825,0.31297] (645) all 3123 dup 0
+  MinBias | REL050 unm 0.14773 [0.13864,0.15636] (325) all 325 dup 0 | OI unm 0.047273 [0.042273,0.052273] (104) all 104 dup 0 | IO unm 0.21364 [0.20409,0.22318] (470) all 470 dup 0 | EI unm 0.22773 [0.21773,0.23818] (501) all 501 dup 0
+plot, BsToMuMu, k/n per region and truth pT bin
+  barrel under 3 release 0/325
+  barrel 3-4 release 23/360
+  barrel 4-5 release 61/234
+  barrel 5-10 release 168/465
+  barrel 10-40 release 47/144
+  barrel 40-200 release 0/4
+  barrel over 200 release 0/0
+  barrel under 3 outside-in 0/325
+  barrel 3-4 outside-in 12/360
+  barrel 4-5 outside-in 58/234
+  barrel 5-10 outside-in 359/465
+  barrel 10-40 outside-in 133/144
+  barrel 40-200 outside-in 4/4
+  barrel over 200 outside-in 0/0
+  barrel under 3 inside-out 0/325
+  barrel 3-4 inside-out 50/360
+  barrel 4-5 inside-out 147/234
+  barrel 5-10 inside-out 422/465
+  barrel 10-40 inside-out 132/144
+  barrel 40-200 inside-out 4/4
+  barrel over 200 inside-out 0/0
+  barrel under 3 either 0/325
+  barrel 3-4 either 56/360
+  barrel 4-5 either 157/234
+  barrel 5-10 either 443/465
+  barrel 10-40 either 140/144
+  barrel 40-200 either 4/4
+  barrel over 200 either 0/0
+  overlap under 3 release 0/139
+  overlap 3-4 release 52/192
+  overlap 4-5 release 73/108
+  overlap 5-10 release 159/210
+  overlap 10-40 release 47/61
+  overlap 40-200 release 0/0
+  overlap over 200 release 0/0
+  overlap under 3 outside-in 0/139
+  overlap 3-4 outside-in 28/192
+  overlap 4-5 outside-in 60/108
+  overlap 5-10 outside-in 183/210
+  overlap 10-40 outside-in 56/61
+  overlap 40-200 outside-in 0/0
+  overlap over 200 outside-in 0/0
+  overlap under 3 inside-out 0/139
+  overlap 3-4 inside-out 35/192
+  overlap 4-5 inside-out 68/108
+  overlap 5-10 inside-out 184/210
+  overlap 10-40 inside-out 55/61
+  overlap 40-200 inside-out 0/0
+  overlap over 200 inside-out 0/0
+  overlap under 3 either 0/139
+  overlap 3-4 either 55/192
+  overlap 4-5 either 85/108
+  overlap 5-10 either 204/210
+  overlap 10-40 either 61/61
+  overlap 40-200 either 0/0
+  overlap over 200 either 0/0
+  endcap under 3 release 4/354
+  endcap 3-4 release 265/400
+  endcap 4-5 release 232/256
+  endcap 5-10 release 514/547
+  endcap 10-40 release 127/139
+  endcap 40-200 release 2/3
+  endcap over 200 release 0/0
+  endcap under 3 outside-in 0/354
+  endcap 3-4 outside-in 24/400
+  endcap 4-5 outside-in 45/256
+  endcap 5-10 outside-in 352/547
+  endcap 10-40 outside-in 130/139
+  endcap 40-200 outside-in 2/3
+  endcap over 200 outside-in 0/0
+  endcap under 3 inside-out 6/354
+  endcap 3-4 inside-out 339/400
+  endcap 4-5 inside-out 232/256
+  endcap 5-10 inside-out 515/547
+  endcap 10-40 inside-out 127/139
+  endcap 40-200 inside-out 2/3
+  endcap over 200 inside-out 0/0
+  endcap under 3 either 6/354
+  endcap 3-4 either 344/400
+  endcap 4-5 either 235/256
+  endcap 5-10 either 532/547
+  endcap 10-40 either 139/139
+  endcap 40-200 either 3/3
+  endcap over 200 either 0/0
