@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 15 Dec 2026 09:11 PT (session on cgpu-1)
+Last updated: 15 Dec 2026 09:19 PT (session on cgpu-1)
 
 
 ## 15 Dec 2026 session (started 06:44 PT). Read this first, then the 14 Dec handoff below
@@ -24,7 +24,10 @@ Last updated: 15 Dec 2026 09:11 PT (session on cgpu-1)
   - 2: studies/io-match/2026-12-15-barrel-lowpt-hole (not checked labels). Barrel 3-4 GeV: 443 of 842 reach < 2 stations in sim; of 399 reachable the union finds 146; misses 145 station cuts, 104 no L1.
   - 1: studies/io-seed/2026-12-15-coord2-losses (agent, not checked): all 14 losses are TPS cleaning reorderings, no units flaw; coord2 window at its cap and ties make them possible; odd far-away shared stub address in 4 cases, not followed up.
 - His words 09:05-ish "not sure about the thread count and limit." Open: proposal to count threads by job setting (1 per our job) checked against load average (cgpu-1 256 cores, load about 13 at 09:05; ps lwp count 547).
-- Not committed on purpose: studies/io-match/2026-12-14-duplicates-pureuse changes of 14 Dec 15:31 (two 60 MB track_dup.csv, 15 MB pairs.csv). Too large to push, needs his word.
+- His words (read 09:18): "do all. in the shape of additional slides added to the other bug reports found. your proposal thread count is good. push yesterday duplicate study files."
+  - [D] thread count = threads a job is set to compute with, checked against load average. Written into ~/csa28/muhlt/CLAUDE.md (rule "Shared machine").
+  - Duplicates study pushed; the four large tables (track_dup.csv 62 MB x2, pairs.csv 15 MB x2) pushed gzipped (.csv.gz), the plain .csv stay local only.
+  - "do all" = (1) the far-away shared stub addresses in 4 events, (2) wider coord2 window and keep-both ties tested with coord2, (3) the note to the GMT developers, as slides added to the barrel L1 bug-report deck (decks/muhlt-l1-barrel-backup-2026-12-14-v2-draft).
 
 
 ## Handoff for the restart, 15 Dec 2026 morning (written 14 Dec 18:40 PT)
