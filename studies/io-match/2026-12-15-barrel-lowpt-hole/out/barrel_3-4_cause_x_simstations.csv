@@ -1,0 +1,9 @@
+result,0 st,1 st,>=2 st,All
+found,0,0,146,146
+"in cone, < 2 stations pass, reaches < 2 in sim",2,52,0,54
+"in cone, < 2 stations pass, reaches >= 2 in sim",0,0,145,145
+"no L1 muon of either kind, reaches < 2 in sim",287,88,0,375
+"no L1 muon of either kind, reaches >= 2 in sim",0,0,104,104
+track pT <= 3 GeV,14,0,0,14
+tracker muon outside cone,0,0,4,4
+All,303,140,399,842

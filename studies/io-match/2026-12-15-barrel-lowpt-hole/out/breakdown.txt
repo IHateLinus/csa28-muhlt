@@ -1,0 +1,41 @@
+== BsToMuMu prompt barrel 3-4 GeV (union, fixed L1 + coord2)
+sim                                              0 st  1 st  >=2 st  All
+result                                                                  
+found                                               0     0     146  146
+in cone, < 2 stations pass, reaches < 2 in sim      2    52       0   54
+in cone, < 2 stations pass, reaches >= 2 in sim     0     0     145  145
+no L1 muon of either kind, reaches < 2 in sim     287    88       0  375
+no L1 muon of either kind, reaches >= 2 in sim      0     0     104  104
+track pT <= 3 GeV                                  14     0       0   14
+tracker muon outside cone                           0     0       4    4
+All                                               303   140     399  842
+found / reaching >= 2 stations in sim: 146 / 399
+
+== BsToMuMu prompt barrel 4-5 GeV (union, fixed L1 + coord2)
+sim                                                 0 st  1 st  >=2 st  All
+result                                                                     
+found                                                  0     0     383  383
+in cone, < 2 stations pass, reaches < 2 in sim         0     9       0    9
+in cone, < 2 stations pass, reaches >= 2 in sim        0     0      80   80
+no L1 muon of either kind, reaches < 2 in sim          5    12       0   17
+no L1 muon of either kind, reaches >= 2 in sim         0     0      63   63
+no general track                                       0     0       1    1
+no tracker muon, SA in reach, track not in windows     0     0       1    1
+tracker muon outside cone                              0     1       4    5
+All                                                    5    22     532  559
+found / reaching >= 2 stations in sim: 383 / 532
+
+== BsToMuMu prompt barrel 5-10 GeV (union, fixed L1 + coord2)
+sim                                                 0 st  1 st  >=2 st   All
+result                                                                      
+found                                                  0     2    1002  1004
+in cone, < 2 stations pass, reaches < 2 in sim         0     6       0     6
+in cone, < 2 stations pass, reaches >= 2 in sim        0     0      23    23
+no L1 muon of either kind, reaches < 2 in sim          1     1       0     2
+no L1 muon of either kind, reaches >= 2 in sim         0     0      11    11
+no general track                                       0     0       4     4
+no tracker muon, SA in reach, track not in windows     0     0       5     5
+tracker muon outside cone                              0     0       1     1
+All                                                    1     9    1046  1056
+found / reaching >= 2 stations in sim: 1002 / 1046
+

@@ -1,0 +1,10 @@
+result,0 st,1 st,>=2 st,All
+found,0,0,383,383
+"in cone, < 2 stations pass, reaches < 2 in sim",0,9,0,9
+"in cone, < 2 stations pass, reaches >= 2 in sim",0,0,80,80
+"no L1 muon of either kind, reaches < 2 in sim",5,12,0,17
+"no L1 muon of either kind, reaches >= 2 in sim",0,0,63,63
+no general track,0,0,1,1
+"no tracker muon, SA in reach, track not in windows",0,0,1,1
+tracker muon outside cone,0,1,4,5
+All,5,22,532,559
