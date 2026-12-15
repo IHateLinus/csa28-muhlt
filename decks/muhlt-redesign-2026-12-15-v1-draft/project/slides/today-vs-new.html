@@ -1,0 +1,18 @@
+<section id="today-vs-new">
+<p class="topic">Review of today's menu</p>
+<h2>Today muons are built around L1 seeds with private tracking, in 22 paths. The new design drops the seed and the private tracking.</h2>
+<table>
+<tr><th></th><th>Today, menu HLT_75e33</th><th>New design</th></tr>
+<tr><td>Where it runs</td><td>5 muon paths, and 17 other paths because particle flow reads the muons</td><td>every event</td></tr>
+<tr><td>Seed</td><td>every L1 tracker muon above 2 GeV</td><td>none</td></tr>
+<tr><td>Tracks</td><td>5 private track builders, 2 inside-out, 1 outside-in, 2 for isolation</td><td>the global tracks only</td></tr>
+<tr><td>Standalone muon</td><td>fit seeded by the stubs of the L1 tracker muon</td><td>our own light one from segments, to build</td></tr>
+<tr><td>Local reconstruction</td><td>whole muon system</td><td>the same, candidate for GPU or vectorized CPU</td></tr>
+<tr><td>Trigger decision</td><td>filters on the L1 seeded muons</td><td>chooses among all reconstructed muons, to define</td></tr>
+<tr><td>Time per event</td><td>about 300 ms</td><td>to measure step by step, budget 30 ms</td></tr>
+</table>
+<p class="fine" style="margin-top:22px">The 17 other paths are jets, HT, MET, b-tagging, taus and scouting. The fraction of events they cover and the time the L1 seed saves are not measured. An L1 tracker muon is an L1 track matched to muon stubs. An L1 standalone muon uses the muon system only.</p>
+<p class="source">Left column read from the CMSSW code in the muon desk study of 13 Nov 2026 and from the muon design deck of 14 Nov 2026. <span class="nc">Not checked by us.</span></p>
+<p class="pg">4</p>
+<aside>The five muon paths run after a Global Trigger filter. The other 17 run tracking, the muon sequence and particle flow after their own L1 filter.</aside>
+</section>

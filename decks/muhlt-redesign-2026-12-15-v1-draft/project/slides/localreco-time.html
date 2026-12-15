@@ -1,0 +1,19 @@
+<section id="localreco-time">
+<p class="topic">Cost of local reconstruction</p>
+<h2>Local reconstruction alone takes about 37 ms on one free CPU thread, above the 30 ms thumb. GEM is 24 ms of it, and the present matching does not read GEM.</h2>
+<div class="plotrow">
+<img src="assets/localreco_timing.png" alt="CPU time per event of the 7 muon local reconstruction modules for BsToMuMu and TTbar, with the 30 ms budget line" style="width:1040px;height:590px">
+<div class="col">
+<ul class="small">
+<li>This is the weak spot. The first measured step is above the whole muon budget, before unpacking, matching and the standalone muon.</li>
+<li>GEM rechits and segments take 24 ms, the GE0 station included. The present matching reads only DT and CSC, so this time is not used yet. Without GEM the sum is about 14 ms.</li>
+<li>Whether GEM is needed is open, slide 9. The options are to drop it, make it regional or move it to GPU.</li>
+<li>The units differ from the budget. Ours is one job on a nearly free EPYC 7763. The budget numbers are per stream on a fully loaded EPYC 9654 node with a GPU. The factor between them is not measured, so the comparison with 30 ms is rough.</li>
+<li>The time is the same in BsToMuMu and in TTbar. The second pass over the same events is about 4% faster in every module.</li>
+</ul>
+</div>
+</div>
+<p class="source">300 events per sample, first event included, each run twice, menu modules unchanged, input simulated digis so no unpacking. Table on backup slide 12. <span class="nc">Not checked.</span></p>
+<p class="pg">5</p>
+<aside>Source studies/timing/2026-12-15-muon-localreco, FastTimerService. The expectation was much less than 30 ms for all of muons. No GPU or vectorized version exists yet.</aside>
+</section>
