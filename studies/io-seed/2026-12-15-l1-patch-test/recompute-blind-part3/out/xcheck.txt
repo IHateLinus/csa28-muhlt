@@ -1,0 +1,30 @@
+_merge
+both          9353
+right_only       2
+left_only        0
+Name: count, dtype: int64
+                                           file    evt  idx  tp_index  pt    tp_pt  eta    tp_eta  vx  vy
+8918  6527488a-6a3a-410c-bca5-a340fdfc59d5.root  36835  NaN         0 NaN  2.66810  NaN -0.061884 NaN NaN
+8919  6527488a-6a3a-410c-bca5-a340fdfc59d5.root  36835  NaN         1 NaN  2.78307  NaN  0.076373 NaN NaN
+max |dpt| 4.997558593800022e-05 max |deta| 4.999809265049393e-06
+l1 BsToMuMu files 45 union files 45 union evts 4915
+minbias union vs l1 events {'both': 5479, 'left_only': 21, 'right_only': 0}
+_merge     file                                     
+left_only  00cea687-4097-4b75-807f-d15f58deee6f.root    1
+           04fc9639-3c8c-4389-af27-51963a000552.root    1
+           05cd29df-00a9-43d9-a910-ad6c3642b6b7.root    2
+           06ae579f-2381-4319-a3dd-3c79188b2db3.root    1
+           06d0098d-3fe8-46c3-aaa7-74ae19ca9823.root    1
+           06fbd1ed-388b-4c02-82e4-3b8dc1262eaa.root    1
+           07207041-8112-4d59-80f1-5ce942823bb0.root    1
+           0774f6b9-ea64-4174-a26d-b873dcf74498.root    1
+           0787d81b-9f7a-482d-bc81-a98f4c989752.root    1
+           078ebcc5-abc2-495c-92c0-e37c5d40aecf.root    1
+           08813cdf-cfc2-4a1d-a87c-72f9c85347c3.root    1
+           08bd158a-2b56-4ded-8a32-da16d5378246.root    1
+           0a1a9f0e-9263-437a-8c5d-6b01a3521452.root    1
+           0d35e859-f649-4854-864c-eb01af9c693a.root    1
+           0d957fe9-a9c8-4ad1-9ef6-88b54274c4b6.root    2
+           0df3b44d-9a2f-45bb-b1b8-da93fa36fce3.root    2
+           0e849ceb-f0ed-495d-a116-b6deca498d7b.root    1
+           0f79e9a8-241c-4947-9737-31fb61a70423.root    1

@@ -1,0 +1,219 @@
+CHECKS
+BsToMuMu: 45 files, 5087 listed events
+MinBias: 55 files, 5479 listed events
+tracker muons sharing (file,evt,hwPt,hwEta,hwPhi) within the same variant: 0
+tkmu per variant and sample:
+coll          K      M      P      R      T      W
+sample                                            
+BsToMuMu  22460  23392  23350  22408  22382  23354
+MinBias   14466  15253  14322  14442  14408  15215
+
+TABLE 1 found counts (k), n = prompt BsToMuMu truth muons
+ region       pt    n    P    R    K    M    T    W
+ barrel    (2,3]  760    3    2    2    3    2    2
+ barrel    (3,4]  842   78  307  342  315  309  343
+ barrel    (4,5]  559  163  457  465  463  457  468
+ barrel   (5,10] 1056  399 1005 1015 1013 1005 1021
+ barrel (10,inf)  330   99  312  314  314  312  316
+ barrel    all>2 3547  742 2083 2138 2108 2085 2150
+overlap    (2,3]  342   34   34   34   34   34   34
+overlap    (3,4]  427  201  235  244  242  241  252
+overlap    (4,5]  262  204  220  231  223  221  232
+overlap   (5,10]  515  426  481  485  485  482  490
+overlap (10,inf)  151  118  144  145  144  143  144
+overlap    all>2 1697  983 1114 1139 1128 1121 1152
+ endcap    (2,3]  855  714  712  712  729  712  729
+ endcap    (3,4]  975  858  858  858  865  858  865
+ endcap    (4,5]  654  600  600  600  611  600  611
+ endcap   (5,10] 1281 1228 1227 1227 1233 1227 1233
+ endcap (10,inf)  344  323  323  323  324  323  324
+ endcap    all>2 4109 3723 3720 3720 3762 3720 3762
+    all    (2,3] 1957  751  748  748  766  748  765
+    all    (3,4] 2244 1137 1400 1444 1422 1408 1460
+    all    (4,5] 1475  967 1277 1296 1297 1278 1311
+    all   (5,10] 2852 2053 2713 2727 2731 2714 2744
+    all (10,inf)  825  540  779  782  782  778  784
+    all    all>2 9353 5448 6917 6997 6998 6926 7064
+
+TABLE 2 gained/lost vs R
+ region       pt variant    n  found_R  found_v  gained  lost         p
+ barrel    (2,3]       P  760        2        3       2     1         1
+ barrel    (2,3]       K  760        2        2       0     0         1
+ barrel    (2,3]       M  760        2        3       1     0         1
+ barrel    (2,3]       T  760        2        2       0     0         1
+ barrel    (2,3]       W  760        2        2       0     0         1
+ barrel    (3,4]       P  842      307       78       7   236  1.33e-60
+ barrel    (3,4]       K  842      307      342      39     4  3.11e-08
+ barrel    (3,4]       M  842      307      315       8     0   0.00781
+ barrel    (3,4]       T  842      307      309       3     1     0.625
+ barrel    (3,4]       W  842      307      343      40     4  1.71e-08
+ barrel    (4,5]       P  559      457      163       5   299  1.31e-81
+ barrel    (4,5]       K  559      457      465      14     6     0.115
+ barrel    (4,5]       M  559      457      463       6     0    0.0312
+ barrel    (4,5]       T  559      457      457       1     1         1
+ barrel    (4,5]       W  559      457      468      17     6    0.0347
+ barrel   (5,10]       P 1056     1005      399       1   607 1.15e-180
+ barrel   (5,10]       K 1056     1005     1015      10     0   0.00195
+ barrel   (5,10]       M 1056     1005     1013       8     0   0.00781
+ barrel   (5,10]       T 1056     1005     1005       1     1         1
+ barrel   (5,10]       W 1056     1005     1021      17     1  0.000145
+ barrel (10,inf)       P  330      312       99       0   213  1.52e-64
+ barrel (10,inf)       K  330      312      314       2     0       0.5
+ barrel (10,inf)       M  330      312      314       2     0       0.5
+ barrel (10,inf)       T  330      312      312       0     0         1
+ barrel (10,inf)       W  330      312      316       4     0     0.125
+ barrel    all>2       P 3547     2083      742      15  1356         0
+ barrel    all>2       K 3547     2083     2138      65    10  5.15e-11
+ barrel    all>2       M 3547     2083     2108      25     0  5.96e-08
+ barrel    all>2       T 3547     2083     2085       5     3     0.727
+ barrel    all>2       W 3547     2083     2150      78    11  1.37e-13
+overlap    (2,3]       P  342       34       34       1     1         1
+overlap    (2,3]       K  342       34       34       0     0         1
+overlap    (2,3]       M  342       34       34       0     0         1
+overlap    (2,3]       T  342       34       34       0     0         1
+overlap    (2,3]       W  342       34       34       0     0         1
+overlap    (3,4]       P  427      235      201       5    39  1.41e-07
+overlap    (3,4]       K  427      235      244      12     3    0.0352
+overlap    (3,4]       M  427      235      242       7     0    0.0156
+overlap    (3,4]       T  427      235      241       8     2     0.109
+overlap    (3,4]       W  427      235      252      20     3  0.000488
+overlap    (4,5]       P  262      220      204       2    18  0.000402
+overlap    (4,5]       K  262      220      231      11     0  0.000977
+overlap    (4,5]       M  262      220      223       3     0      0.25
+overlap    (4,5]       T  262      220      221       2     1         1
+overlap    (4,5]       W  262      220      232      13     1   0.00183
+overlap   (5,10]       P  515      481      426       3    58  3.29e-14
+overlap   (5,10]       K  515      481      485       5     1     0.219
+overlap   (5,10]       M  515      481      485       4     0     0.125
+overlap   (5,10]       T  515      481      482       1     0         1
+overlap   (5,10]       W  515      481      490      10     1    0.0117
+overlap (10,inf)       P  151      144      118       0    26  2.98e-08
+overlap (10,inf)       K  151      144      145       1     0         1
+overlap (10,inf)       M  151      144      144       0     0         1
+overlap (10,inf)       T  151      144      143       0     1         1
+overlap (10,inf)       W  151      144      144       1     1         1
+overlap    all>2       P 1697     1114      983      11   142  3.54e-30
+overlap    all>2       K 1697     1114     1139      29     4  1.09e-05
+overlap    all>2       M 1697     1114     1128      14     0  0.000122
+overlap    all>2       T 1697     1114     1121      11     4     0.118
+overlap    all>2       W 1697     1114     1152      44     6  3.24e-08
+ endcap    (2,3]       P  855      712      714       2     0       0.5
+ endcap    (2,3]       K  855      712      712       0     0         1
+ endcap    (2,3]       M  855      712      729      17     0  1.53e-05
+ endcap    (2,3]       T  855      712      712       0     0         1
+ endcap    (2,3]       W  855      712      729      17     0  1.53e-05
+ endcap    (3,4]       P  975      858      858       0     0         1
+ endcap    (3,4]       K  975      858      858       0     0         1
+ endcap    (3,4]       M  975      858      865       7     0    0.0156
+ endcap    (3,4]       T  975      858      858       0     0         1
+ endcap    (3,4]       W  975      858      865       7     0    0.0156
+ endcap    (4,5]       P  654      600      600       0     0         1
+ endcap    (4,5]       K  654      600      600       0     0         1
+ endcap    (4,5]       M  654      600      611      11     0  0.000977
+ endcap    (4,5]       T  654      600      600       0     0         1
+ endcap    (4,5]       W  654      600      611      11     0  0.000977
+ endcap   (5,10]       P 1281     1227     1228       1     0         1
+ endcap   (5,10]       K 1281     1227     1227       0     0         1
+ endcap   (5,10]       M 1281     1227     1233       6     0    0.0312
+ endcap   (5,10]       T 1281     1227     1227       0     0         1
+ endcap   (5,10]       W 1281     1227     1233       6     0    0.0312
+ endcap (10,inf)       P  344      323      323       0     0         1
+ endcap (10,inf)       K  344      323      323       0     0         1
+ endcap (10,inf)       M  344      323      324       1     0         1
+ endcap (10,inf)       T  344      323      323       0     0         1
+ endcap (10,inf)       W  344      323      324       1     0         1
+ endcap    all>2       P 4109     3720     3723       3     0      0.25
+ endcap    all>2       K 4109     3720     3720       0     0         1
+ endcap    all>2       M 4109     3720     3762      42     0  4.55e-13
+ endcap    all>2       T 4109     3720     3720       0     0         1
+ endcap    all>2       W 4109     3720     3762      42     0  4.55e-13
+    all    (2,3]       P 1957      748      751       5     2     0.453
+    all    (2,3]       K 1957      748      748       0     0         1
+    all    (2,3]       M 1957      748      766      18     0  7.63e-06
+    all    (2,3]       T 1957      748      748       0     0         1
+    all    (2,3]       W 1957      748      765      17     0  1.53e-05
+    all    (3,4]       P 2244     1400     1137      12   275  4.34e-66
+    all    (3,4]       K 2244     1400     1444      51     7   2.4e-09
+    all    (3,4]       M 2244     1400     1422      22     0  4.77e-07
+    all    (3,4]       T 2244     1400     1408      11     3    0.0574
+    all    (3,4]       W 2244     1400     1460      67     7  2.12e-13
+    all    (4,5]       P 1475     1277      967       7   317  4.17e-84
+    all    (4,5]       K 1475     1277     1296      25     6  0.000878
+    all    (4,5]       M 1475     1277     1297      20     0  1.91e-06
+    all    (4,5]       T 1475     1277     1278       3     2         1
+    all    (4,5]       W 1475     1277     1311      41     7  6.24e-07
+    all   (5,10]       P 2852     2713     2053       5   665 4.56e-190
+    all   (5,10]       K 2852     2713     2727      15     1  0.000519
+    all   (5,10]       M 2852     2713     2731      18     0  7.63e-06
+    all   (5,10]       T 2852     2713     2714       2     1         1
+    all   (5,10]       W 2852     2713     2744      33     2  3.67e-08
+    all (10,inf)       P  825      779      540       0   239  2.26e-72
+    all (10,inf)       K  825      779      782       3     0      0.25
+    all (10,inf)       M  825      779      782       3     0      0.25
+    all (10,inf)       T  825      779      778       0     1         1
+    all (10,inf)       W  825      779      784       6     1     0.125
+    all    all>2       P 9353     6917     5448      29  1498         0
+    all    all>2       K 9353     6917     6997      94    14  1.01e-15
+    all    all>2       M 9353     6917     6998      81     0  8.27e-25
+    all    all>2       T 9353     6917     6926      16     7    0.0931
+    all    all>2       W 9353     6917     7064     164    17  2.26e-31
+
+TABLE 3a unmatched tracker muons (truth of any pT, origin, eta)
+  sample region  unm_P  unm_R  unm_K  unm_M  unm_T  unm_W
+BsToMuMu    all  17833  15423  15395  16322  15388  16218
+BsToMuMu barrel   1910   1165   1134   1269   1121   1169
+ MinBias    all  14317  14435  14459  15246  14401  15208
+ MinBias barrel    788    867    871    941    831    885
+
+TABLE 3b new/gone vs R
+  sample region variant  unm_R  unm_v  new  gone         p
+BsToMuMu    all       P  15423  17833 3832  1422 2.13e-251
+BsToMuMu barrel       P   1165   1910 1602   857  1.17e-51
+BsToMuMu    all       K  15423  15395  118   146    0.0964
+BsToMuMu barrel       K   1165   1134   70   101    0.0215
+BsToMuMu    all       M  15423  16322  900     1 1.07e-268
+BsToMuMu barrel       M   1165   1269  104     0  9.86e-32
+BsToMuMu    all       T  15423  15388   63    98   0.00718
+BsToMuMu barrel       T   1165   1121   21    65  2.15e-06
+BsToMuMu    all       W  15423  16218 1020   225 3.69e-121
+BsToMuMu barrel       W   1165   1169  156   152     0.864
+ MinBias    all       P  14435  14317 1094  1212    0.0148
+ MinBias barrel       P    867    788  561   640    0.0244
+ MinBias    all       K  14435  14459   62    38     0.021
+ MinBias barrel       K    867    871   28    24     0.678
+ MinBias    all       M  14435  15246  812     1 2.98e-242
+ MinBias barrel       M    867    941   74     0  1.06e-22
+ MinBias    all       T  14435  14401   42    76   0.00224
+ MinBias barrel       T    867    831   15    51  1.01e-05
+ MinBias    all       W  14435  15208  884   111 3.78e-150
+ MinBias barrel       W    867    885   90    72     0.181
+
+TABLE 3a-alt unmatched, truth restricted to |eta|<2.4
+  sample region  unm_P  unm_R  unm_K  unm_M  unm_T  unm_W
+BsToMuMu    all  17892  15482  15454  16385  15447  16281
+BsToMuMu barrel   1910   1165   1134   1269   1121   1169
+ MinBias    all  14317  14435  14459  15246  14401  15208
+ MinBias barrel    788    867    871    941    831    885
+
+TABLE 3b-alt
+  sample region variant  unm_R  unm_v  new  gone         p
+BsToMuMu    all       P  15482  17892 3832  1422 2.13e-251
+BsToMuMu barrel       P   1165   1910 1602   857  1.17e-51
+BsToMuMu    all       K  15482  15454  118   146    0.0964
+BsToMuMu barrel       K   1165   1134   70   101    0.0215
+BsToMuMu    all       M  15482  16385  904     1  6.7e-270
+BsToMuMu barrel       M   1165   1269  104     0  9.86e-32
+BsToMuMu    all       T  15482  15447   63    98   0.00718
+BsToMuMu barrel       T   1165   1121   21    65  2.15e-06
+BsToMuMu    all       W  15482  16281 1024   225 5.11e-122
+BsToMuMu barrel       W   1165   1169  156   152     0.864
+ MinBias    all       P  14435  14317 1094  1212    0.0148
+ MinBias barrel       P    867    788  561   640    0.0244
+ MinBias    all       K  14435  14459   62    38     0.021
+ MinBias barrel       K    867    871   28    24     0.678
+ MinBias    all       M  14435  15246  812     1 2.98e-242
+ MinBias barrel       M    867    941   74     0  1.06e-22
+ MinBias    all       T  14435  14401   42    76   0.00224
+ MinBias barrel       T    867    831   15    51  1.01e-05
+ MinBias    all       W  14435  15208  884   111 3.78e-150
+ MinBias barrel       W    867    885   90    72     0.181
