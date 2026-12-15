@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 15 Dec 2026 08:59 PT (session on cgpu-1)
+Last updated: 15 Dec 2026 09:11 PT (session on cgpu-1)
 
 
 ## 15 Dec 2026 session (started 06:44 PT). Read this first, then the 14 Dec handoff below
@@ -19,6 +19,11 @@ Last updated: 15 Dec 2026 08:59 PT (session on cgpu-1)
 - 08:55 part 3 done (tables-all/, NOT CHECKED; rel and fix agree with signal-samples 17752/17752). coord2 vs fixed, prompt BsToMuMu pT > 2: 6917 to 6997 of 9353, +94 -14 (losses new vs the 200-event test, 10 in barrel 3-5 GeV). Ties keep first +81 -0 but about +6% unmatched. 31 of the 94 gains already found by outside-in.
 - 08:56 union with coord2 (studies/io-match/2026-12-15-overall-eff-coord2, run-20261215-0853, NOT CHECKED; code reproduces 06:07 exactly from ntuple L1 and from the dump L1). BsToMuMu union 5846 to 5864 of 7396 (+23 -5); barrel 3-4 GeV 139 to 146 of 842; other samples 0 except Upsilon +3, EtaB +1; MinBias union objects 1267 to 1272 per 5500 events.
 - Offered (needs his word): why coord2 loses 14 muons; blind recompute of part 3 and of the union result.
+- His words (read about 09:00) "go w all" = items 1-3 of the 08:57 reply. Done:
+  - 3: blind recompute (fresh agent, /ceph/users/yagil/muhlt/l1test/blind-2026-12-15-part3/check, copy in recompute-blind-part3/) agrees in every count with part 3 and the coord2 union. Now CHECKED. Caveat: event lists built from dumps miss events with no stub (1 BsToMuMu event with 2 muons, 21 MinBias events); FIXME take the event list from the EDM at the next rerun.
+  - 2: studies/io-match/2026-12-15-barrel-lowpt-hole (not checked labels). Barrel 3-4 GeV: 443 of 842 reach < 2 stations in sim; of 399 reachable the union finds 146; misses 145 station cuts, 104 no L1.
+  - 1: studies/io-seed/2026-12-15-coord2-losses (agent, not checked): all 14 losses are TPS cleaning reorderings, no units flaw; coord2 window at its cap and ties make them possible; odd far-away shared stub address in 4 cases, not followed up.
+- His words 09:05-ish "not sure about the thread count and limit." Open: proposal to count threads by job setting (1 per our job) checked against load average (cgpu-1 256 cores, load about 13 at 09:05; ps lwp count 547).
 - Not committed on purpose: studies/io-match/2026-12-14-duplicates-pureuse changes of 14 Dec 15:31 (two 60 MB track_dup.csv, 15 MB pairs.csv). Too large to push, needs his word.
 
 
