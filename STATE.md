@@ -1,6 +1,18 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 19:08 PT (session on cgpu-1)
+Last updated: 15 Dec 2026 08:25 PT (session on cgpu-1)
+
+
+## 15 Dec 2026 session (started 06:44 PT). Read this first, then the 14 Dec handoff below
+- Overnight all fine. v13 production 170 ntuples (incl. 20 pion files). Copies lowpt v1-v3 all done. 06:00 rerun of the 4 post-fix studies rc=0, overall-eff now 150 files (all muon and MinBias files, pions not used), run-20261215-0607, committed 7dd0303. BsToMuMu union > 3 GeV 5846/7396 (was 1920/2427), NOT CHECKED for the added files.
+- Patch test parts 1 and 2 (studies/io-seed/2026-12-15-l1-patch-test/README.md) read and reported at 06:50. Candidate: coord2 scale gains 6/397 prompt BsToMuMu muons, loses 0, no unmatched increase. Ties keep first adds 23 unmatched.
+- His words 15 Dec (read about 07:00 PT): "update the latest verion Dec14) and remove the older one. do as you suggested. update live page when done". The first part = the how-ayagil-works skill (his choice in a question, answered by 08:08).
+  - Done 08:08: synced how-ayagil-works replaced by the 14 Dec source copy (19932 bytes). Old copy (19234) kept in ~/csa28/skills-src/earlier/. A later claude.ai sync may restore whatever is published there.
+  - "do as you suggested" = blind recompute of the patch test first, then the coord2 scale run on all files. Go file messages/to-cc/go-l1-patch-test-all-2026-12-15.txt.
+  - Blind recompute: fresh agent started 08:13 on parts 2 data, variants renamed (key ~/csa28/muhlt/blind-keys/l1-patch-test-2026-12-15.txt, not in the repo folder). Inputs and its REPORT.md in studies/io-seed/2026-12-15-l1-patch-test/recompute-blind/.
+  - Part 3: all six variants on all 45 BsToMuMu and 55 MinBias pre5 files (about 100 events each), runner code/runner_all.sh started 08:09, pilot OK 08:11 (1 min 22 s, 1.5 GB). 3 jobs at once (memory cap 110 GB for all yagil, btag uses about 92 GB). Outputs /ceph/users/yagil/muhlt/l1test/out-patch/all/, runner log /ceph/users/yagil/muhlt/l1test/out-patch/all-runner.log. Analysis code/analyze_all.py (tested on the pilot file, rel and fix found flags equal the signal-samples study 368/368).
+  - Then: live page update with part 3 and the recompute report.
+- Not committed on purpose: studies/io-match/2026-12-14-duplicates-pureuse changes of 14 Dec 15:31 (two 60 MB track_dup.csv, 15 MB pairs.csv). Too large to push, needs his word.
 
 
 ## Handoff for the restart, 15 Dec 2026 morning (written 14 Dec 18:40 PT)
