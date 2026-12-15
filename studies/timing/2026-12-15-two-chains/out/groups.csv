@@ -1,0 +1,19 @@
+chain,group,cpu_ms_bs300-r1,cpu_ms_bs300-r2,real_ms_bs300-r1,real_ms_bs300-r2
+today,a. muon raw to digi (output not used),9.791,9.689,9.901,9.766
+today,b. muon local reco,38.121,37.468,38.453,37.727
+today,c. L2,2.287,2.289,2.306,2.306
+today,d. L3 inside-out,64.625,63.678,65.148,64.102
+today,e. L3 outside-in,0.886,0.860,0.893,0.866
+today,"f. merge, global fit, ID",8.694,8.529,8.763,8.585
+today,g. track isolation with private tracking,218.892,215.478,220.723,217.057
+today,x1. tracker local reco,157.180,160.239,158.496,161.740
+today,x2. calorimeter raw to digi and local reco,303.412,289.761,305.829,291.647
+today,x3. layer clusters (TICL input) and PF clustering,708.843,694.481,714.253,698.841
+today,x4. calorimeter isolation,31.624,31.926,31.926,32.143
+today,"x5. path begin, L1 filter, end",0.069,0.077,0.070,0.077
+today,"z. framework, input, output",263.204,266.613,710.710,658.202
+new,b. muon local reco,37.678,38.878,37.923,39.227
+new,c. match global tracks pT>2 to segments,152.123,157.935,153.173,159.481
+new,c3. match global tracks pT>3 to segments,49.232,50.543,49.567,51.004
+new,d. standalone muon,47.242,48.898,47.562,49.389
+new,"z. framework, input, output",81.577,79.050,366.800,90.682

@@ -1,0 +1,85 @@
+selection,n_events,group,cpu_ms_bs300-r1,cpu_ms_bs300-r2
+"path with filters, all events",299,a. muon raw to digi (output not used),0.196,0.198
+"path with filters, all events",299,b. muon local reco,0.767,0.768
+"path with filters, all events",299,c. L2,0.082,0.080
+"path with filters, all events",299,d. L3 inside-out,2.030,1.945
+"path with filters, all events",299,e. L3 outside-in,0.000,0.000
+"path with filters, all events",299,"f. merge, global fit, ID",0.381,0.373
+"path with filters, all events",299,g. track isolation with private tracking,0.816,0.842
+"path with filters, all events",299,x1. tracker local reco,2.926,2.875
+"path with filters, all events",299,x2. calorimeter raw to digi and local reco,2.357,2.674
+"path with filters, all events",299,x3. layer clusters (TICL input) and PF clustering,4.516,4.769
+"path with filters, all events",299,x4. calorimeter isolation,0.242,0.291
+"path with filters, all events",299,"x5. path begin, L1 filter, end",0.006,0.009
+"path with filters, events passing the L1 filter",6,a. muon raw to digi (output not used),9.783,9.867
+"path with filters, events passing the L1 filter",6,b. muon local reco,38.233,38.267
+"path with filters, events passing the L1 filter",6,c. L2,4.083,4.000
+"path with filters, events passing the L1 filter",6,d. L3 inside-out,101.183,96.950
+"path with filters, events passing the L1 filter",6,e. L3 outside-in,0.000,0.000
+"path with filters, events passing the L1 filter",6,"f. merge, global fit, ID",18.983,18.600
+"path with filters, events passing the L1 filter",6,g. track isolation with private tracking,40.667,41.950
+"path with filters, events passing the L1 filter",6,x1. tracker local reco,145.833,143.267
+"path with filters, events passing the L1 filter",6,x2. calorimeter raw to digi and local reco,117.450,133.267
+"path with filters, events passing the L1 filter",6,x3. layer clusters (TICL input) and PF clustering,225.033,237.633
+"path with filters, events passing the L1 filter",6,x4. calorimeter isolation,12.067,14.517
+"path with filters, events passing the L1 filter",6,"x5. path begin, L1 filter, end",0.017,0.067
+"path with filters, events passing the L3 pT 24 filter",2,a. muon raw to digi (output not used),10.350,10.850
+"path with filters, events passing the L3 pT 24 filter",2,b. muon local reco,39.600,40.200
+"path with filters, events passing the L3 pT 24 filter",2,c. L2,3.700,3.650
+"path with filters, events passing the L3 pT 24 filter",2,d. L3 inside-out,94.200,92.300
+"path with filters, events passing the L3 pT 24 filter",2,e. L3 outside-in,0.000,0.000
+"path with filters, events passing the L3 pT 24 filter",2,"f. merge, global fit, ID",14.650,14.150
+"path with filters, events passing the L3 pT 24 filter",2,g. track isolation with private tracking,122.000,125.850
+"path with filters, events passing the L3 pT 24 filter",2,x1. tracker local reco,137.350,139.200
+"path with filters, events passing the L3 pT 24 filter",2,x2. calorimeter raw to digi and local reco,288.050,332.000
+"path with filters, events passing the L3 pT 24 filter",2,x3. layer clusters (TICL input) and PF clustering,675.100,712.900
+"path with filters, events passing the L3 pT 24 filter",2,x4. calorimeter isolation,36.200,43.550
+"path with filters, events passing the L3 pT 24 filter",2,"x5. path begin, L1 filter, end",0.000,0.100
+"no filters, events passing the L1 filter",6,a. muon raw to digi (output not used),9.783,9.867
+"no filters, events passing the L1 filter",6,b. muon local reco,38.233,38.267
+"no filters, events passing the L1 filter",6,c. L2,4.083,4.000
+"no filters, events passing the L1 filter",6,d. L3 inside-out,101.183,96.950
+"no filters, events passing the L1 filter",6,e. L3 outside-in,0.000,0.000
+"no filters, events passing the L1 filter",6,"f. merge, global fit, ID",18.983,18.600
+"no filters, events passing the L1 filter",6,g. track isolation with private tracking,382.600,388.933
+"no filters, events passing the L1 filter",6,x1. tracker local reco,145.833,143.267
+"no filters, events passing the L1 filter",6,x2. calorimeter raw to digi and local reco,293.200,299.183
+"no filters, events passing the L1 filter",6,x3. layer clusters (TICL input) and PF clustering,688.633,700.750
+"no filters, events passing the L1 filter",6,x4. calorimeter isolation,47.317,51.300
+"no filters, events passing the L1 filter",6,"x5. path begin, L1 filter, end",0.017,0.067
+"no filters, events with an L3 muon",209,a. muon raw to digi (output not used),9.903,9.789
+"no filters, events with an L3 muon",209,b. muon local reco,38.150,37.502
+"no filters, events with an L3 muon",209,c. L2,3.187,3.184
+"no filters, events with an L3 muon",209,d. L3 inside-out,68.531,67.557
+"no filters, events with an L3 muon",209,e. L3 outside-in,1.185,1.148
+"no filters, events with an L3 muon",209,"f. merge, global fit, ID",12.356,12.122
+"no filters, events with an L3 muon",209,g. track isolation with private tracking,311.478,306.684
+"no filters, events with an L3 muon",209,x1. tracker local reco,157.230,159.825
+"no filters, events with an L3 muon",209,x2. calorimeter raw to digi and local reco,304.459,290.318
+"no filters, events with an L3 muon",209,x3. layer clusters (TICL input) and PF clustering,710.444,695.891
+"no filters, events with an L3 muon",209,x4. calorimeter isolation,41.077,41.271
+"no filters, events with an L3 muon",209,"x5. path begin, L1 filter, end",0.007,0.010
+"no filters, events without an L3 muon",90,a. muon raw to digi (output not used),9.536,9.448
+"no filters, events without an L3 muon",90,b. muon local reco,38.052,37.357
+"no filters, events without an L3 muon",90,c. L2,0.172,0.191
+"no filters, events without an L3 muon",90,d. L3 inside-out,54.952,54.048
+"no filters, events without an L3 muon",90,e. L3 outside-in,0.002,0.002
+"no filters, events without an L3 muon",90,"f. merge, global fit, ID",0.006,0.020
+"no filters, events without an L3 muon",90,g. track isolation with private tracking,3.480,3.378
+"no filters, events without an L3 muon",90,x1. tracker local reco,157.108,161.196
+"no filters, events without an L3 muon",90,x2. calorimeter raw to digi and local reco,301.120,288.492
+"no filters, events without an L3 muon",90,x3. layer clusters (TICL input) and PF clustering,705.169,691.202
+"no filters, events without an L3 muon",90,x4. calorimeter isolation,9.650,10.200
+"no filters, events without an L3 muon",90,"x5. path begin, L1 filter, end",0.003,0.007
+"no filters, events with no L1 tracker muon",3,a. muon raw to digi (output not used),7.600,8.167
+"no filters, events with no L1 tracker muon",3,b. muon local reco,30.833,30.000
+"no filters, events with no L1 tracker muon",3,c. L2,0.000,0.000
+"no filters, events with no L1 tracker muon",3,d. L3 inside-out,2.033,1.867
+"no filters, events with no L1 tracker muon",3,e. L3 outside-in,0.000,0.000
+"no filters, events with no L1 tracker muon",3,"f. merge, global fit, ID",0.000,0.000
+"no filters, events with no L1 tracker muon",3,g. track isolation with private tracking,3.467,3.667
+"no filters, events with no L1 tracker muon",3,x1. tracker local reco,145.300,141.533
+"no filters, events with no L1 tracker muon",3,x2. calorimeter raw to digi and local reco,290.833,277.100
+"no filters, events with no L1 tracker muon",3,x3. layer clusters (TICL input) and PF clustering,693.367,695.867
+"no filters, events with no L1 tracker muon",3,x4. calorimeter isolation,7.733,7.067
+"no filters, events with no L1 tracker muon",3,"x5. path begin, L1 filter, end",0.033,0.000

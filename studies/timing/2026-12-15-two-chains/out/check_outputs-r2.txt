@@ -1,0 +1,9 @@
+events 300
+hltPhase2L3Muons stored 536 rerun 536 events with identical pT lists 300
+events with >= 1 rerun muon 209 with pT > 24 2
+L1 tracker muons 1363 events with L1 tracker muon 297 phPt > 22: 4
+path stored accepts 2 rerun accepts 1
+stop index rerun  Counter({3: 294, 65: 4, 100: 1, 126: 1})
+stop index stored Counter({3: 294, 65: 4, 126: 2})
+global tracks 1901.85 pT>2 266.8833333333333 pT>3 70.04 per event
+new chain per event: ioMuons 19.85333333333333 ioMuons pT>3 6.08 standAlone 9.92
