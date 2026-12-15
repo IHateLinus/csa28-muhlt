@@ -1,0 +1,76 @@
+   table  det  station  dx_cut_cm  dy_cut_cm
+0     hi    1        1      4.173     68.110
+1     hi    1        2      5.743     22.100
+2     hi    1        3      8.704     63.210
+3     hi    1        4     10.550        inf
+4     hi    2        1      4.273     19.870
+5     hi    2        2      5.662     12.070
+6     hi    2        3      4.097      6.895
+7     hi    2        4      4.965      9.416
+8     lo    1        1     47.130     70.810
+9     lo    1        2     38.410     32.780
+10    lo    1        3     36.610     55.950
+11    lo    1        4     39.200        inf
+12    lo    2        1     30.670     38.220
+13    lo    2        2     33.360     59.070
+14    lo    2        3     28.260     38.260
+15    lo    2        4     38.180     43.850
+0 BsToMuMu 100 182 141
+1 BsToMuMu 115 214 165
+2 BsToMuMu 135 250 187
+3 BsToMuMu 112 208 160
+4 BsToMuMu 124 232 156
+5 BsToMuMu 126 232 171
+6 BsToMuMu 103 189 119
+7 BsToMuMu 116 219 145
+8 BsToMuMu 111 203 141
+9 BsToMuMu 16 28 21
+10 BsToMuMu 113 204 143
+11 ZMM 82 107 119
+12 ZMM 89 128 147
+13 ZMM 91 136 154
+14 ZMM 89 131 147
+15 ZMM 83 130 133
+16 ZMM 88 121 120
+17 ZMM 82 131 143
+18 ZMM 81 114 139
+19 WToMuNu 100 64 83
+20 WToMuNu 100 78 95
+21 WToMuNu 100 66 78
+22 WToMuNu 100 63 80
+23 WToMuNu 100 59 84
+24 WToMuNu 100 61 81
+25 WToMuNu 100 64 83
+26 WToMuNu 100 62 87
+27 WToMuNu 100 71 87
+28 WToMuNu 100 67 84
+29 Upsilon1S 32 60 54
+30 Upsilon1S 28 54 52
+31 Upsilon1S 27 52 51
+32 Upsilon1S 37 73 64
+33 Upsilon1S 28 56 45
+34 EtaBToJpsiJpsi 24 76 56
+35 EtaBToJpsiJpsi 22 62 36
+36 EtaBToJpsiJpsi 26 74 45
+37 EtaBToJpsiJpsi 18 55 38
+38 EtaBToJpsiJpsi 22 64 49
+39 EtaBToJpsiJpsi 19 55 40
+40 EtaBToJpsiJpsi 15 47 39
+41 EtaBToJpsiJpsi 22 65 44
+42 EtaBToJpsiJpsi 22 60 37
+43 EtaBToJpsiJpsi 16 45 24
+44 ZpToMM_m6000 50 91 104
+45 ZpToMM_m6000 50 91 91
+46 ZpToMM_m6000 50 91 97
+47 SingleMuPt1000 100 168 184
+48 MinBias 100 0 28
+49 MinBias 100 0 19
+50 MinBias 100 0 23
+51 MinBias 100 0 21
+52 MinBias 100 1 32
+53 MinBias 100 0 15
+54 MinBias 100 0 24
+55 MinBias 100 0 13
+56 MinBias 100 0 19
+ANOMALIES 0
+DONE
