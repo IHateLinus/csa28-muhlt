@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 17:01 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 17:02 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -294,3 +294,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 16:31 PT [D] low-pT region starts at 3 GeV. His "yes" (16:31) to: "Your message reads 'we start from  GeV', with the number missing. Is the lower edge of the low-pT region 3 GeV?" Applies to the v13 reruns of the inside-out studies (track pT threshold and low-pT bins now from 2 GeV). Plots still show the region below 3 GeV as an underflow bin.
 - 14 Dec 16:35 PT: L1 fix test redone with cone 0.025, phCharge and 3-4/4-5 GeV bins (agent, not checked; I recounted the BsToMuMu barrel bins and read check_redump ALL OK). Cone change: one object in SingleMuPt100 and BsToMuMu, nothing material. Charge right in 1083/1083. BsToMuMu barrel fixed L1: 3-4 4/22, 4-5 18/19, 5-10 39/40 (released 0/22, 5/19, 13/40). Comparison table studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/out/compare_dr0p02_dr0p025.md. The backup slides (drafted with 0.02) need these numbers when finalized.
 - 14 Dec 17:01 PT: his words about 16:55 "publish the line as stated. / do both by agents". Skill line drafted in ~/csa28/skills-src/how-ayagil-works (section 5); PublishPlugin refused: a plugin of this name is already in his uploads, replacing needs his yes. Agents started 16:52: seeded-io postfix (studies/io-match/2026-12-14-seeded-io-postfix), L1 fix in signal samples (studies/io-seed/2026-12-14-l1-fix-signal-samples). Agents started about 17:00: blind recompute of the extended L1 test (studies/io-seed/2026-12-14-l1-barrel-stub-test-v2-recompute), blind recheck of v13 validation (studies/io-seed/2026-12-14-probe-v13-recheck), punch-through pions and rechit shower (studies/io-match/2026-12-14-punchthrough-shower). Copies ZMM and W done 10/10.
+- 14 Dec 17:02 PT: blind recompute of the extended L1 test (cone 0.025) agrees: BsToMuMu barrel 22/147 -> 73/147, bins 0/22->4/22, 5/19->18/19, 13/40->39/40, 4/14->12/14; charge 225/225 and 279/279; BsToMuMu fakes per event 3.47 -> 3.015 (mean of its two files); MinBias fake counts 531 and 536 identical. Only difference: its MinBias per-event rates used 185 events seen in the tables (gen files hold only muons); the EDM files have 100 events each (edmFileUtil), so 200 is right and the original 2.655 -> 2.680 stands.

@@ -1,0 +1,230 @@
+BsToMuMu-f1-100: tkmu rows 1403, gen rows 240
+  tkmu columns: run,lumi,evt,coll,idx,pt,eta,phi,charge,hwPt,hwEta,hwPhi,hwQual,hwZ0,hwD0,nMatches,nStations,stub_layers,stub_types,hwCharge
+  gen columns: run,lumi,evt,idx,pdgId,pt,eta,phi,vx,vy,vz
+BsToMuMu-f2-100: tkmu rows 1317, gen rows 256
+  tkmu columns: run,lumi,evt,coll,idx,pt,eta,phi,charge,hwPt,hwEta,hwPhi,hwQual,hwZ0,hwD0,nMatches,nStations,stub_layers,stub_types,hwCharge
+  gen columns: run,lumi,evt,idx,pdgId,pt,eta,phi,vx,vy,vz
+MinBias-f1-100: tkmu rows 761, gen rows 3
+  tkmu columns: run,lumi,evt,coll,idx,pt,eta,phi,charge,hwPt,hwEta,hwPhi,hwQual,hwZ0,hwD0,nMatches,nStations,stub_layers,stub_types,hwCharge
+  gen columns: run,lumi,evt,idx,pdgId,pt,eta,phi,vx,vy,vz
+MinBias-f2-100: tkmu rows 837, gen rows 1
+  tkmu columns: run,lumi,evt,coll,idx,pt,eta,phi,charge,hwPt,hwEta,hwPhi,hwQual,hwZ0,hwD0,nMatches,nStations,stub_layers,stub_types,hwCharge
+  gen columns: run,lumi,evt,idx,pdgId,pt,eta,phi,vx,vy,vz
+
+=== 1. Collection identity ===
+BsToMuMu-f1-100: rows per coll {'stored': 469, 'a': 469, 'b': 465}
+  a == stored (ordered, all columns except coll, as strings): True
+  a == stored (as multisets): True
+  b vs a: total 465 vs 469; events (with any tkmu) where b has more 18, fewer 16, same count 66
+  b rows identical to an a row (all columns except coll and idx): 370; b-only 95; a-only 99
+  b rows with same (evt,pt,eta,phi,charge) as an a row: 400; b-only 65; a-only 69
+  in kinematically identical a/b pairs, columns that differ (count of pairs): {'nMatches': 29, 'nStations': 29, 'stub_layers': 30, 'stub_types': 29, 'hwQual': 20}
+  b-only rows by |eta| region: {'endcap': 5, 'barrel': 46, 'overlap': 14}
+  a-only rows by |eta| region: {'barrel': 30, 'endcap': 29, 'overlap': 9, 'beyond2.4': 1}
+BsToMuMu-f2-100: rows per coll {'stored': 450, 'a': 450, 'b': 417}
+  a == stored (ordered, all columns except coll, as strings): True
+  a == stored (as multisets): True
+  b vs a: total 417 vs 450; events (with any tkmu) where b has more 10, fewer 34, same count 55
+  b rows identical to an a row (all columns except coll and idx): 336; b-only 81; a-only 114
+  b rows with same (evt,pt,eta,phi,charge) as an a row: 365; b-only 52; a-only 85
+  in kinematically identical a/b pairs, columns that differ (count of pairs): {'hwQual': 19, 'nMatches': 28, 'nStations': 28, 'stub_layers': 29, 'stub_types': 28}
+  b-only rows by |eta| region: {'barrel': 42, 'overlap': 6, 'endcap': 4}
+  a-only rows by |eta| region: {'endcap': 35, 'overlap': 16, 'barrel': 33, 'beyond2.4': 1}
+MinBias-f1-100: rows per coll {'stored': 254, 'a': 254, 'b': 253}
+  a == stored (ordered, all columns except coll, as strings): True
+  a == stored (as multisets): True
+  b vs a: total 253 vs 254; events (with any tkmu) where b has more 6, fewer 8, same count 77
+  b rows identical to an a row (all columns except coll and idx): 233; b-only 20; a-only 21
+  b rows with same (evt,pt,eta,phi,charge) as an a row: 239; b-only 14; a-only 15
+  in kinematically identical a/b pairs, columns that differ (count of pairs): {'hwQual': 6, 'nMatches': 6, 'nStations': 6, 'stub_layers': 6, 'stub_types': 6}
+  b-only rows by |eta| region: {'overlap': 4, 'barrel': 8, 'endcap': 2}
+  a-only rows by |eta| region: {'endcap': 8, 'barrel': 7}
+MinBias-f2-100: rows per coll {'stored': 277, 'a': 277, 'b': 283}
+  a == stored (ordered, all columns except coll, as strings): True
+  a == stored (as multisets): True
+  b vs a: total 283 vs 277; events (with any tkmu) where b has more 8, fewer 3, same count 83
+  b rows identical to an a row (all columns except coll and idx): 266; b-only 17; a-only 11
+  b rows with same (evt,pt,eta,phi,charge) as an a row: 266; b-only 17; a-only 11
+  in kinematically identical a/b pairs, columns that differ (count of pairs): {}
+  b-only rows by |eta| region: {'barrel': 7, 'overlap': 7, 'endcap': 3}
+  a-only rows by |eta| region: {'barrel': 7, 'endcap': 4}
+
+=== 2. BsToMuMu f1+f2: found k/n per region ===
+truth muons total: 496
+barrel      stored: 22/147 = 0.150 [0.120, 0.185]  a: 22/147 = 0.150 [0.120, 0.185]  b: 73/147 = 0.497 [0.452, 0.541]
+overlap     stored: 40/74 = 0.541 [0.476, 0.604]  a: 40/74 = 0.541 [0.476, 0.604]  b: 43/74 = 0.581 [0.516, 0.644]
+endcap      stored: 162/194 = 0.835 [0.804, 0.862]  a: 162/194 = 0.835 [0.804, 0.862]  b: 162/194 = 0.835 [0.804, 0.862]
+beyond2.4   stored: 1/81 = 0.012 [0.002, 0.040]  a: 1/81 = 0.012 [0.002, 0.040]  b: 1/81 = 0.012 [0.002, 0.040]
+
+Barrel by truth pT
+pT <2     stored: 0/13 = 0.000 [0.000, 0.132]  a: 0/13 = 0.000 [0.000, 0.132]  b: 0/13 = 0.000 [0.000, 0.132]
+pT 2-3    stored: 0/39 = 0.000 [0.000, 0.046]  a: 0/39 = 0.000 [0.000, 0.046]  b: 0/39 = 0.000 [0.000, 0.046]
+pT 3-4    stored: 0/22 = 0.000 [0.000, 0.080]  a: 0/22 = 0.000 [0.000, 0.080]  b: 4/22 = 0.182 [0.097, 0.302]
+pT 4-5    stored: 5/19 = 0.263 [0.155, 0.402]  a: 5/19 = 0.263 [0.155, 0.402]  b: 18/19 = 0.947 [0.837, 0.991]
+pT 5-10   stored: 13/40 = 0.325 [0.245, 0.415]  a: 13/40 = 0.325 [0.245, 0.415]  b: 39/40 = 0.975 [0.920, 0.996]
+pT >10    stored: 4/14 = 0.286 [0.154, 0.455]  a: 4/14 = 0.286 [0.154, 0.455]  b: 12/14 = 0.857 [0.699, 0.949]
+
+Found by only one of a and b, per region (and barrel pT)
+barrel     a-only 0, b-only 51   a-only pT []   b-only pT [4.51, 7.69, 4.59, 8.72, 6.95, 5.21, 4.71, 10.09, 9.49, 4.33, 3.58, 7.03, 4.87, 18.4, 7.44, 13.89, 10.27, 7.81, 5.12, 4.07, 8.44, 17.5, 4.09, 11.7, 5.49, 4.21, 7.69, 9.94, 4.62, 3.74, 6.96, 7.08, 8.93, 6.29, 7.13, 6.03, 7.67, 4.74, 7.61, 7.77, 4.94, 3.35, 6.18, 7.34, 6.7, 13.12, 4.12, 5.4, 4.11, 3.19, 10.87]
+overlap    a-only 0, b-only 3   a-only pT []   b-only pT [5.41, 3.16, 12.34]
+endcap     a-only 0, b-only 0   a-only pT []   b-only pT []
+beyond2.4  a-only 0, b-only 0   a-only pT []   b-only pT []
+found by stored but not a, or a but not stored: 0
+
+=== 3. Charge of nearest matched tkmu equals truth charge ===
+barrel      stored: 22/22 = 1.000 [0.920, 1.000]  a: 22/22 = 1.000 [0.920, 1.000]  b: 73/73 = 1.000 [0.975, 1.000]
+overlap     stored: 40/40 = 1.000 [0.955, 1.000]  a: 40/40 = 1.000 [0.955, 1.000]  b: 43/43 = 1.000 [0.958, 1.000]
+endcap      stored: 162/162 = 1.000 [0.989, 1.000]  a: 162/162 = 1.000 [0.989, 1.000]  b: 162/162 = 1.000 [0.989, 1.000]
+beyond2.4   stored: 1/1 = 1.000 [0.159, 1.000]  a: 1/1 = 1.000 [0.159, 1.000]  b: 1/1 = 1.000 [0.159, 1.000]
+all regions stored: 225/225 = 1.000 [0.992, 1.000]
+all regions a: 225/225 = 1.000 [0.992, 1.000]
+all regions b: 279/279 = 1.000 [0.993, 1.000]
+
+=== 4. Fakes per event ===
+
+BsToMuMu-f1-100: distinct events in gen file 100; distinct events with any tkmu 100; union 100; tkmu events not in gen 0
+  normalisation N=gen events (given definition) = 100
+  normalisation N=union of gen and tkmu events = 100
+  region      fakes a  fakes b | a per event [68% boot], N=union    | b per event [68% boot], N=union    | b-a per event [68% paired boot]   
+  barrel           38       30 | 0.380 [0.310, 0.450]               | 0.300 [0.248, 0.360]               | -0.080 [-0.150, -0.010]           
+              per gen-event (N=100): a 0.380  b 0.300  b-a -0.080
+  overlap          25       28 | 0.250 [0.200, 0.300]               | 0.280 [0.230, 0.330]               | 0.030 [-0.020, 0.070]             
+              per gen-event (N=100): a 0.250  b 0.280  b-a 0.030
+  endcap          283      259 | 2.830 [2.640, 3.000]               | 2.590 [2.410, 2.760]               | -0.240 [-0.300, -0.180]           
+              per gen-event (N=100): a 2.830  b 2.590  b-a -0.240
+  beyond2.4         6        5 | 0.060 [0.040, 0.080]               | 0.050 [0.030, 0.070]               | -0.010 [-0.020, 0.000]            
+              per gen-event (N=100): a 0.060  b 0.050  b-a -0.010
+  total           352      322 | 3.520 [3.290, 3.730]               | 3.220 [3.030, 3.410]               | -0.300 [-0.410, -0.190]           
+              per gen-event (N=100): a 3.520  b 3.220  b-a -0.300
+
+BsToMuMu-f2-100: distinct events in gen file 100; distinct events with any tkmu 99; union 100; tkmu events not in gen 0
+  normalisation N=gen events (given definition) = 100
+  normalisation N=union of gen and tkmu events = 100
+  region      fakes a  fakes b | a per event [68% boot], N=union    | b per event [68% boot], N=union    | b-a per event [68% paired boot]   
+  barrel           39       21 | 0.390 [0.310, 0.470]               | 0.210 [0.160, 0.260]               | -0.180 [-0.260, -0.100]           
+              per gen-event (N=100): a 0.390  b 0.210  b-a -0.180
+  overlap          27       16 | 0.270 [0.210, 0.330]               | 0.160 [0.120, 0.200]               | -0.110 [-0.160, -0.060]           
+              per gen-event (N=100): a 0.270  b 0.160  b-a -0.110
+  endcap          274      243 | 2.740 [2.550, 2.940]               | 2.430 [2.240, 2.620]               | -0.310 [-0.370, -0.250]           
+              per gen-event (N=100): a 2.740  b 2.430  b-a -0.310
+  beyond2.4         2        1 | 0.020 [0.010, 0.030]               | 0.010 [0.000, 0.020]               | -0.010 [-0.020, 0.000]            
+              per gen-event (N=100): a 0.020  b 0.010  b-a -0.010
+  total           342      281 | 3.420 [3.190, 3.650]               | 2.810 [2.620, 3.010]               | -0.610 [-0.710, -0.500]           
+              per gen-event (N=100): a 3.420  b 2.810  b-a -0.610
+
+MinBias-f1-100: distinct events in gen file 3; distinct events with any tkmu 91; union 91; tkmu events not in gen 88
+  normalisation N=gen events (given definition) = 3
+  normalisation N=union of gen and tkmu events = 91
+  region      fakes a  fakes b | a per event [68% boot], N=union    | b per event [68% boot], N=union    | b-a per event [68% paired boot]   
+  barrel           11       12 | 0.121 [0.077, 0.165]               | 0.132 [0.099, 0.167]               | 0.011 [-0.033, 0.055]             
+              per gen-event (N=3): a 3.667  b 4.000  b-a 0.333
+  overlap           8       12 | 0.088 [0.055, 0.121]               | 0.132 [0.088, 0.176]               | 0.044 [0.022, 0.066]              
+              per gen-event (N=3): a 2.667  b 4.000  b-a 1.333
+  endcap          230      224 | 2.527 [2.396, 2.659]               | 2.462 [2.330, 2.593]               | -0.066 [-0.088, -0.044]           
+              per gen-event (N=3): a 76.667  b 74.667  b-a -2.000
+  beyond2.4         5        5 | 0.055 [0.033, 0.077]               | 0.055 [0.033, 0.077]               | 0.000 [0.000, 0.000]              
+              per gen-event (N=3): a 1.667  b 1.667  b-a 0.000
+  total           254      253 | 2.791 [2.637, 2.956]               | 2.780 [2.637, 2.934]               | -0.011 [-0.055, 0.033]            
+              per gen-event (N=3): a 84.667  b 84.333  b-a -0.333
+
+MinBias-f2-100: distinct events in gen file 1; distinct events with any tkmu 94; union 94; tkmu events not in gen 93
+  normalisation N=gen events (given definition) = 1
+  normalisation N=union of gen and tkmu events = 94
+  region      fakes a  fakes b | a per event [68% boot], N=union    | b per event [68% boot], N=union    | b-a per event [68% paired boot]   
+  barrel            9        9 | 0.096 [0.064, 0.128]               | 0.096 [0.064, 0.128]               | 0.000 [-0.032, 0.032]             
+              per gen-event (N=1): a 9.000  b 9.000  b-a 0.000
+  overlap          10       17 | 0.106 [0.074, 0.138]               | 0.181 [0.138, 0.223]               | 0.074 [0.043, 0.106]              
+              per gen-event (N=1): a 10.000  b 17.000  b-a 7.000
+  endcap          253      252 | 2.691 [2.532, 2.862]               | 2.681 [2.511, 2.851]               | -0.011 [-0.043, 0.011]            
+              per gen-event (N=1): a 253.000  b 252.000  b-a -1.000
+  beyond2.4         5        5 | 0.053 [0.032, 0.074]               | 0.053 [0.032, 0.074]               | 0.000 [0.000, 0.000]              
+              per gen-event (N=1): a 5.000  b 5.000  b-a 0.000
+  total           277      283 | 2.947 [2.766, 3.128]               | 3.011 [2.830, 3.191]               | 0.064 [0.021, 0.106]              
+              per gen-event (N=1): a 277.000  b 283.000  b-a 6.000
+
+=== 5. Checks ===
+BsToMuMu-f1-100 gen pdgId counts: {'13': 119, '-13': 121}
+  gen rows with |eta|>2.4: 38; gen pT min 0.126 max 30.216
+  duplicate (evt,coll,idx) in tkmu: 0
+  tkmu charge values: {'-1': 739, '1': 664}  hwCharge: {'1': 739, '0': 664}
+  charge vs hwCharge pairs: {('-1', '1'): 739, ('1', '0'): 664}
+  tkmu pT min 2.001; |eta| max 2.426; |phi| max 3.1392
+  stored: nStations {'1': 285, '2': 56, '3': 49, '4': 78, '5': 1}; nMatches {'1': 271, '2': 55, '3': 33, '4': 41, '5': 23, '6': 20, '7': 12, '8': 14}; hwQual {'1': 271, '15': 143, '3': 14, '7': 41}
+     stub_types top: [('0', 203), ('1', 82), ('0000', 77), ('000', 45), ('00', 40), ('10', 8), ('11', 8), ('100', 4)]
+     stub_layers top: [('0', 155), ('1', 46), ('0123', 45), ('2', 33), ('1234', 31), ('4', 28), ('3', 23), ('123', 20)]
+     rows by region: {'endcap': 367, 'barrel': 49, 'overlap': 47, 'beyond2.4': 6}
+  a: nStations {'1': 285, '2': 56, '3': 49, '4': 78, '5': 1}; nMatches {'1': 271, '2': 55, '3': 33, '4': 41, '5': 23, '6': 20, '7': 12, '8': 14}; hwQual {'1': 271, '15': 143, '3': 14, '7': 41}
+     stub_types top: [('0', 203), ('1', 82), ('0000', 77), ('000', 45), ('00', 40), ('10', 8), ('11', 8), ('100', 4)]
+     stub_layers top: [('0', 155), ('1', 46), ('0123', 45), ('2', 33), ('1234', 31), ('4', 28), ('3', 23), ('123', 20)]
+     rows by region: {'endcap': 367, 'barrel': 49, 'overlap': 47, 'beyond2.4': 6}
+  b: nStations {'1': 248, '2': 56, '3': 59, '4': 100, '5': 2}; nMatches {'1': 244, '2': 42, '3': 40, '4': 44, '5': 37, '6': 32, '7': 11, '8': 15}; hwQual {'1': 244, '15': 179, '3': 4, '7': 38}
+     stub_types top: [('0', 203), ('0000', 76), ('1', 45), ('000', 43), ('00', 38), ('1111', 16), ('11', 14), ('111', 11)]
+     stub_layers top: [('0', 146), ('0123', 61), ('1', 35), ('1234', 30), ('4', 26), ('2', 23), ('123', 22), ('3', 18)]
+     rows by region: {'endcap': 343, 'barrel': 65, 'overlap': 52, 'beyond2.4': 5}
+  duplicate gen (evt,idx): 0
+  gen muons per event: {3: 20, 2: 70, 4: 10}
+BsToMuMu-f2-100 gen pdgId counts: {'13': 122, '-13': 134}
+  gen rows with |eta|>2.4: 43; gen pT min 0.009 max 42.566
+  duplicate (evt,coll,idx) in tkmu: 0
+  tkmu charge values: {'-1': 661, '1': 656}  hwCharge: {'1': 661, '0': 656}
+  charge vs hwCharge pairs: {('-1', '1'): 661, ('1', '0'): 656}
+  tkmu pT min 2.001; |eta| max 2.441; |phi| max 3.1231
+  stored: nStations {'1': 288, '2': 52, '3': 41, '4': 65, '5': 4}; nMatches {'1': 279, '2': 46, '3': 25, '4': 38, '5': 21, '6': 15, '7': 14, '8': 11, '9': 1}; hwQual {'1': 279, '15': 125, '3': 9, '7': 37}
+     stub_types top: [('0', 197), ('1', 91), ('0000', 63), ('00', 41), ('000', 39), ('11', 8), ('00000', 4), ('111', 2)]
+     stub_layers top: [('0', 148), ('1', 49), ('4', 35), ('1234', 31), ('0123', 31), ('2', 31), ('123', 27), ('3', 25)]
+     rows by region: {'endcap': 352, 'overlap': 45, 'barrel': 50, 'beyond2.4': 3}
+  a: nStations {'1': 288, '2': 52, '3': 41, '4': 65, '5': 4}; nMatches {'1': 279, '2': 46, '3': 25, '4': 38, '5': 21, '6': 15, '7': 14, '8': 11, '9': 1}; hwQual {'1': 279, '15': 125, '3': 9, '7': 37}
+     stub_types top: [('0', 197), ('1', 91), ('0000', 63), ('00', 41), ('000', 39), ('11', 8), ('00000', 4), ('111', 2)]
+     stub_layers top: [('0', 148), ('1', 49), ('4', 35), ('1234', 31), ('0123', 31), ('2', 31), ('123', 27), ('3', 25)]
+     rows by region: {'endcap': 352, 'overlap': 45, 'barrel': 50, 'beyond2.4': 3}
+  b: nStations {'1': 218, '2': 51, '3': 63, '4': 80, '5': 5}; nMatches {'1': 212, '2': 40, '3': 31, '4': 47, '5': 39, '6': 22, '7': 13, '8': 12, '9': 1}; hwQual {'1': 212, '15': 165, '3': 6, '7': 34}
+     stub_types top: [('0', 194), ('0000', 63), ('000', 39), ('00', 36), ('1', 24), ('111', 18), ('11', 13), ('1111', 13)]
+     stub_layers top: [('0', 123), ('0123', 44), ('4', 31), ('1234', 30), ('123', 30), ('1', 27), ('2', 22), ('13', 16)]
+     rows by region: {'endcap': 321, 'overlap': 35, 'barrel': 59, 'beyond2.4': 2}
+  duplicate gen (evt,idx): 0
+  gen muons per event: {3: 33, 2: 58, 6: 2, 4: 6, 5: 1}
+MinBias-f1-100 gen pdgId counts: {'13': 1, '-13': 2}
+  gen rows with |eta|>2.4: 2; gen pT min 0.785 max 0.972
+  duplicate (evt,coll,idx) in tkmu: 0
+  tkmu charge values: {'-1': 371, '1': 390}  hwCharge: {'1': 371, '0': 390}
+  charge vs hwCharge pairs: {('-1', '1'): 371, ('1', '0'): 390}
+  tkmu pT min 2.002; |eta| max 2.429; |phi| max 3.1214
+  stored: nStations {'1': 185, '2': 36, '3': 12, '4': 19, '5': 2}; nMatches {'1': 182, '2': 34, '3': 9, '4': 16, '5': 5, '6': 4, '7': 1, '8': 3}; hwQual {'1': 182, '15': 38, '3': 3, '7': 31}
+     stub_types top: [('0', 165), ('00', 34), ('1', 20), ('0000', 19), ('000', 12), ('00000', 2), ('10', 2)]
+     stub_layers top: [('0', 107), ('1', 37), ('0123', 15), ('2', 14), ('3', 14), ('4', 13), ('13', 10), ('02', 7)]
+     rows by region: {'endcap': 230, 'barrel': 11, 'overlap': 8, 'beyond2.4': 5}
+  a: nStations {'1': 185, '2': 36, '3': 12, '4': 19, '5': 2}; nMatches {'1': 182, '2': 34, '3': 9, '4': 16, '5': 5, '6': 4, '7': 1, '8': 3}; hwQual {'1': 182, '15': 38, '3': 3, '7': 31}
+     stub_types top: [('0', 165), ('00', 34), ('1', 20), ('0000', 19), ('000', 12), ('00000', 2), ('10', 2)]
+     stub_layers top: [('0', 107), ('1', 37), ('0123', 15), ('2', 14), ('3', 14), ('4', 13), ('13', 10), ('02', 7)]
+     rows by region: {'endcap': 230, 'barrel': 11, 'overlap': 8, 'beyond2.4': 5}
+  b: nStations {'1': 181, '2': 35, '3': 16, '4': 19, '5': 2}; nMatches {'1': 179, '2': 31, '3': 12, '4': 17, '5': 6, '6': 4, '7': 1, '8': 3}; hwQual {'1': 179, '15': 43, '3': 2, '7': 29}
+     stub_types top: [('0', 165), ('00', 33), ('0000', 19), ('1', 16), ('000', 12), ('111', 3), ('00000', 2), ('11', 1)]
+     stub_layers top: [('0', 109), ('1', 35), ('0123', 15), ('3', 13), ('4', 13), ('2', 11), ('13', 10), ('02', 6)]
+     rows by region: {'overlap': 12, 'endcap': 224, 'barrel': 12, 'beyond2.4': 5}
+  duplicate gen (evt,idx): 0
+  gen muons per event: {1: 3}
+MinBias-f2-100 gen pdgId counts: {'-13': 1}
+  gen rows with |eta|>2.4: 1; gen pT min 0.842 max 0.842
+  duplicate (evt,coll,idx) in tkmu: 0
+  tkmu charge values: {'-1': 448, '1': 389}  hwCharge: {'1': 448, '0': 389}
+  charge vs hwCharge pairs: {('-1', '1'): 448, ('1', '0'): 389}
+  tkmu pT min 2.001; |eta| max 2.438; |phi| max 3.1412
+  stored: nStations {'1': 212, '2': 25, '3': 19, '4': 19, '5': 2}; nMatches {'1': 208, '2': 26, '3': 13, '4': 10, '5': 12, '6': 6, '7': 2}; hwQual {'1': 208, '15': 43, '3': 4, '7': 22}
+     stub_types top: [('0', 199), ('00', 24), ('0000', 19), ('000', 19), ('1', 13), ('00000', 2), ('11', 1)]
+     stub_layers top: [('0', 124), ('1', 34), ('2', 23), ('4', 22), ('0123', 12), ('13', 11), ('3', 9), ('123', 7)]
+     rows by region: {'endcap': 253, 'overlap': 10, 'barrel': 9, 'beyond2.4': 5}
+  a: nStations {'1': 212, '2': 25, '3': 19, '4': 19, '5': 2}; nMatches {'1': 208, '2': 26, '3': 13, '4': 10, '5': 12, '6': 6, '7': 2}; hwQual {'1': 208, '15': 43, '3': 4, '7': 22}
+     stub_types top: [('0', 199), ('00', 24), ('0000', 19), ('000', 19), ('1', 13), ('00000', 2), ('11', 1)]
+     stub_layers top: [('0', 124), ('1', 34), ('2', 23), ('4', 22), ('0123', 12), ('13', 11), ('3', 9), ('123', 7)]
+     rows by region: {'endcap': 253, 'overlap': 10, 'barrel': 9, 'beyond2.4': 5}
+  b: nStations {'1': 218, '2': 24, '3': 20, '4': 19, '5': 2}; nMatches {'1': 214, '2': 25, '3': 13, '4': 11, '5': 12, '6': 6, '7': 2}; hwQual {'1': 214, '15': 44, '3': 4, '7': 21}
+     stub_types top: [('0', 199), ('00', 24), ('1', 19), ('0000', 19), ('000', 19), ('00000', 2), ('111', 1)]
+     stub_layers top: [('0', 132), ('1', 32), ('2', 23), ('4', 22), ('0123', 12), ('13', 11), ('3', 9), ('123', 7)]
+     rows by region: {'barrel': 9, 'endcap': 252, 'overlap': 17, 'beyond2.4': 5}
+  duplicate gen (evt,idx): 0
+  gen muons per event: {1: 1}
+BsToMuMu-f1-100 truth muon pairs closer than 0.05 in one event: 0
+BsToMuMu-f2-100 truth muon pairs closer than 0.05 in one event: 1
+event-id overlap f1/f2 Bs: 0; MinBias: 0
+
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-v2-recompute/out/recompute_table.csv
