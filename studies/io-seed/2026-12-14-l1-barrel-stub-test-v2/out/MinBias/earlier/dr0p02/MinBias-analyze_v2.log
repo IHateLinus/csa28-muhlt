@@ -1,0 +1,72 @@
+Mon Dec 14 15:59:49 PST 2026
+python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/code/analyze_v2.py /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/out/MinBias MinBias_14TeV /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/out/MinBias-f1-100:MinBias-f1-100 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/out/MinBias-f2-100:MinBias-f2-100
+sample MinBias_14TeV files ['MinBias-f1-100', 'MinBias-f2-100'] events 200
+truth muons 4 by region {'outside': 3, 'endcap': 1} by pT bin {'pt<2': 4}
+stored == a for every truth muon: True
+FRACTION of truth muons with an L1 tk muon within dR < 0.02, (a) vs (b), 68% CP; paired only a / only b
+  barrel   pt<2   n   0
+  barrel   2-3    n   0
+  barrel   3-5    n   0
+  barrel   5-10   n   0
+  barrel   >10    n   0
+  barrel   all    n   0
+  barrel   pt>=2  n   0
+  overlap  pt<2   n   0
+  overlap  2-3    n   0
+  overlap  3-5    n   0
+  overlap  5-10   n   0
+  overlap  >10    n   0
+  overlap  all    n   0
+  overlap  pt>=2  n   0
+  endcap   pt<2   n   1  a   0 0.000 [0.000, 0.841]  b   0 0.000 [0.000, 0.841]  only a 0 only b 0
+  endcap   2-3    n   0
+  endcap   3-5    n   0
+  endcap   5-10   n   0
+  endcap   >10    n   0
+  endcap   all    n   1  a   0 0.000 [0.000, 0.841]  b   0 0.000 [0.000, 0.841]  only a 0 only b 0
+  endcap   pt>=2  n   0
+  outside  pt<2   n   3  a   0 0.000 [0.000, 0.459]  b   0 0.000 [0.000, 0.459]  only a 0 only b 0
+  outside  2-3    n   0
+  outside  3-5    n   0
+  outside  5-10   n   0
+  outside  >10    n   0
+  outside  all    n   3  a   0 0.000 [0.000, 0.459]  b   0 0.000 [0.000, 0.459]  only a 0 only b 0
+  outside  pt>=2  n   0
+stored == a for the fake set: True
+FAKES per event (tk muon with no truth muon within dR < 0.02), region by tk |eta|, 68% bootstrap over events
+  all      all    a  531 2.655 [2.530, 2.775]  b  536 2.680 [2.560, 2.795]  b-a 0.025 [0.000, 0.055]  common 505 only a 26 only b 31
+  all      pt>=2  a  531 2.655 [2.530, 2.775]  b  536 2.680 [2.560, 2.795]  b-a 0.025 [0.000, 0.055]  common 505 only a 26 only b 31
+  all      pt<2   a    0 0.000 [0.000, 0.000]  b    0 0.000 [0.000, 0.000]  b-a 0.000 [0.000, 0.000]  common 0 only a 0 only b 0
+  all      2-5    a  508 2.540 [2.420, 2.655]  b  515 2.575 [2.450, 2.690]  b-a 0.035 [0.005, 0.065]  common 484 only a 24 only b 31
+  all      5-10   a   22 0.110 [0.085, 0.135]  b   20 0.100 [0.080, 0.120]  b-a -0.010 [-0.015, -0.005]  common 20 only a 2 only b 0
+  all      >10    a    1 0.005 [0.000, 0.010]  b    1 0.005 [0.000, 0.010]  b-a 0.000 [0.000, 0.000]  common 1 only a 0 only b 0
+  barrel   all    a   20 0.100 [0.075, 0.125]  b   21 0.105 [0.080, 0.125]  b-a 0.005 [-0.020, 0.030]  common 6 only a 14 only b 15
+  barrel   pt>=2  a   20 0.100 [0.075, 0.125]  b   21 0.105 [0.080, 0.125]  b-a 0.005 [-0.020, 0.030]  common 6 only a 14 only b 15
+  barrel   pt<2   a    0 0.000 [0.000, 0.000]  b    0 0.000 [0.000, 0.000]  b-a 0.000 [0.000, 0.000]  common 0 only a 0 only b 0
+  barrel   2-5    a   17 0.085 [0.065, 0.105]  b   19 0.095 [0.075, 0.115]  b-a 0.010 [-0.015, 0.035]  common 4 only a 13 only b 15
+  barrel   5-10   a    3 0.015 [0.005, 0.025]  b    2 0.010 [0.005, 0.015]  b-a -0.005 [-0.010, 0.000]  common 2 only a 1 only b 0
+  barrel   >10    a    0 0.000 [0.000, 0.000]  b    0 0.000 [0.000, 0.000]  b-a 0.000 [0.000, 0.000]  common 0 only a 0 only b 0
+  overlap  all    a   18 0.090 [0.065, 0.110]  b   29 0.145 [0.115, 0.175]  b-a 0.055 [0.040, 0.075]  common 18 only a 0 only b 11
+  overlap  pt>=2  a   18 0.090 [0.065, 0.110]  b   29 0.145 [0.115, 0.175]  b-a 0.055 [0.040, 0.075]  common 18 only a 0 only b 11
+  overlap  pt<2   a    0 0.000 [0.000, 0.000]  b    0 0.000 [0.000, 0.000]  b-a 0.000 [0.000, 0.000]  common 0 only a 0 only b 0
+  overlap  2-5    a   16 0.080 [0.060, 0.100]  b   27 0.135 [0.110, 0.160]  b-a 0.055 [0.040, 0.075]  common 16 only a 0 only b 11
+  overlap  5-10   a    2 0.010 [0.005, 0.015]  b    2 0.010 [0.005, 0.015]  b-a 0.000 [0.000, 0.000]  common 2 only a 0 only b 0
+  overlap  >10    a    0 0.000 [0.000, 0.000]  b    0 0.000 [0.000, 0.000]  b-a 0.000 [0.000, 0.000]  common 0 only a 0 only b 0
+  endcap   all    a  483 2.415 [2.300, 2.530]  b  476 2.380 [2.265, 2.490]  b-a -0.035 [-0.055, -0.015]  common 471 only a 12 only b 5
+  endcap   pt>=2  a  483 2.415 [2.300, 2.530]  b  476 2.380 [2.265, 2.490]  b-a -0.035 [-0.055, -0.015]  common 471 only a 12 only b 5
+  endcap   pt<2   a    0 0.000 [0.000, 0.000]  b    0 0.000 [0.000, 0.000]  b-a 0.000 [0.000, 0.000]  common 0 only a 0 only b 0
+  endcap   2-5    a  465 2.325 [2.210, 2.440]  b  459 2.295 [2.180, 2.405]  b-a -0.030 [-0.050, -0.015]  common 454 only a 11 only b 5
+  endcap   5-10   a   17 0.085 [0.065, 0.105]  b   16 0.080 [0.060, 0.100]  b-a -0.005 [-0.010, 0.000]  common 16 only a 1 only b 0
+  endcap   >10    a    1 0.005 [0.000, 0.010]  b    1 0.005 [0.000, 0.010]  b-a 0.000 [0.000, 0.000]  common 1 only a 0 only b 0
+  outside  all    a   10 0.050 [0.035, 0.065]  b   10 0.050 [0.035, 0.065]  b-a 0.000 [0.000, 0.000]  common 10 only a 0 only b 0
+  outside  pt>=2  a   10 0.050 [0.035, 0.065]  b   10 0.050 [0.035, 0.065]  b-a 0.000 [0.000, 0.000]  common 10 only a 0 only b 0
+  outside  pt<2   a    0 0.000 [0.000, 0.000]  b    0 0.000 [0.000, 0.000]  b-a 0.000 [0.000, 0.000]  common 0 only a 0 only b 0
+  outside  2-5    a   10 0.050 [0.035, 0.065]  b   10 0.050 [0.035, 0.065]  b-a 0.000 [0.000, 0.000]  common 10 only a 0 only b 0
+  outside  5-10   a    0 0.000 [0.000, 0.000]  b    0 0.000 [0.000, 0.000]  b-a 0.000 [0.000, 0.000]  common 0 only a 0 only b 0
+  outside  >10    a    0 0.000 [0.000, 0.000]  b    0 0.000 [0.000, 0.000]  b-a 0.000 [0.000, 0.000]  common 0 only a 0 only b 0
+  fakes in a by region and barrel stub: {('barrel', 'with barrel stub'): 20, ('endcap', 'no barrel stub'): 469, ('endcap', 'with barrel stub'): 14, ('outside', 'no barrel stub'): 10, ('overlap', 'no barrel stub'): 16, ('overlap', 'with barrel stub'): 2}
+  fakes in b by region and barrel stub: {('barrel', 'with barrel stub'): 21, ('endcap', 'no barrel stub'): 470, ('endcap', 'with barrel stub'): 6, ('outside', 'no barrel stub'): 10, ('overlap', 'no barrel stub'): 14, ('overlap', 'with barrel stub'): 15}
+events at the GMT cap of 12 tk muons: {'stored': 0, 'a': 0, 'b': 0}
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/out/MinBias
+PY END rc=0
+Mon Dec 14 15:59:54 PST 2026

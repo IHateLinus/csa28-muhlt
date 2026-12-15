@@ -140,3 +140,35 @@ Plots. out/SingleMuPt100/ana/eff_vs_abseta.png, out/SingleMuPt10/ana/eff_vs_abse
 - The sigma tables of the matching (TPSLUTs) were tuned with the released stubs. They were not retuned.
 - Downstream effects (HLT muon reconstruction seeded by l1tTkMuonsGmt) not rerun.
 - No git commit or push (as instructed). STATE.md not updated by me.
+
+## Update 14 Dec 2026, 16:26 to 16:36 PT. Cone dR < 0.025 and the L1 charge [M, NOT CHECKED]
+Decisions of A. Yagil, 14 Dec 2026 about 16:24 PT. "Dr<0.025 cone." "add the charge when can".
+Made by a sub-agent (Opus 5.5) on cgpu-1, CPU only, one python process at a time. The text above is kept as it was (dR < 0.02).
+Here "released L1" is (a) and "fixed L1" is (b).
+
+What changed
+- code/dump.py. The charge column is now m.phCharge() = (-1)^hwCharge() (TrackerMuon.h line 62). It was m.charge(), which
+  l1t::TrackerMuon never fills (0 for all 1441 and 1538 tk muons). New last column hwCharge (0 or 1). Rerun on the same EDM files
+  by code/run_redump.sh (FWLite only, no new CMSSW job). Old csv and dump.log in out/<sample>/earlier/charge0-dr0p02/.
+  code/check_redump.py (out/check_redump.txt): every other column is identical, row by row, in tkmu, stubs and gen csv. ALL OK.
+- code/analyze.py and code/fake_pairs.py. Named constant DR_CONE = 0.025 for found and for fakes. Old outputs in
+  out/<sample>/ana/earlier/dr0p02/ and out/earlier/dr0p02/fake_pairs.txt. Rerun by code/run_reanalyze.sh
+  (new out/fake_pairs.txt is SingleMuPt100, out/fake_pairs_SingleMuPt10.txt is SingleMuPt10).
+- Plots. Legend "released L1" and "fixed L1", outside the axes. k/n printed in each series' colour for under/overflow and every bin with n < 10.
+- Code as it was before this update: code/earlier/charge0-dr0p02/.
+- The 5-event pilot (out/pilot5) was not redumped. Its csv still carry charge 0.
+
+Validation of the released rerun is unchanged. Stored = released L1 in every event and column, now including the real charge.
+
+Cone 0.02 to 0.025, side by side: ../2026-12-14-l1-barrel-stub-test-v2/out/compare_dr0p02_dr0p025.md (code/compare_dr.py in v2).
+No material change. One truth muon more is found in the SingleMuPt100 barrel, by both released and fixed L1
+(released 24/72 to 25/72, 0.35 [0.29, 0.41]; fixed 69/72 to 70/72, 0.97 [0.94, 0.99]). Fakes go down by 1 in SingleMuPt100
+(released 381 to 380, fixed 294 to 293, both barrel). SingleMuPt10 is identical in every row. No muon is lost.
+
+Charge (out/<sample>/ana/charge_regions.csv). For each found truth muon, the tk muon nearest in dR inside the cone
+(every found muon has exactly one) has the truth charge (-sign of pdgId) in every case.
+| sample | released L1 barrel / overlap / endcap / all | fixed L1 barrel / overlap / endcap / all |
+|---|---|---|
+| SingleMuPt100 | 25/25, 19/19, 69/69, 114/114 | 70/70, 20/20, 69/69, 160/160 |
+| SingleMuPt10 | 20/20, 20/20, 91/91, 133/133 | 57/57, 22/22, 91/91, 172/172 |
+("all" includes the |eta| >= 2.4 muons, 1 and 2.) No wrong charge. At 100 and 10 GeV this says little about the charge at low pT.

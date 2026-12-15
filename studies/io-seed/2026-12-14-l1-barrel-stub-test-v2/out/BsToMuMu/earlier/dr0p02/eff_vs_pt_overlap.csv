@@ -1,0 +1,11 @@
+sample,selection,bin,lo,hi,coll,n_truth,n_found,eff,cp68_lo,cp68_hi
+BsToMuMu_14TeV,"overlap 0.83 <= |eta| < 1.24, all pT",pt<2,0,2,a,15,0,0.0000,0.0000,0.1155
+BsToMuMu_14TeV,"overlap 0.83 <= |eta| < 1.24, all pT",2-3,2,3,a,7,2,0.2857,0.1036,0.5457
+BsToMuMu_14TeV,"overlap 0.83 <= |eta| < 1.24, all pT",3-5,3,5,a,23,13,0.5652,0.4400,0.6838
+BsToMuMu_14TeV,"overlap 0.83 <= |eta| < 1.24, all pT",5-10,5,10,a,22,19,0.8636,0.7485,0.9369
+BsToMuMu_14TeV,"overlap 0.83 <= |eta| < 1.24, all pT",>10,10,inf,a,7,6,0.8571,0.6000,0.9756
+BsToMuMu_14TeV,"overlap 0.83 <= |eta| < 1.24, all pT",pt<2,0,2,b,15,0,0.0000,0.0000,0.1155
+BsToMuMu_14TeV,"overlap 0.83 <= |eta| < 1.24, all pT",2-3,2,3,b,7,2,0.2857,0.1036,0.5457
+BsToMuMu_14TeV,"overlap 0.83 <= |eta| < 1.24, all pT",3-5,3,5,b,23,14,0.6087,0.4827,0.7235
+BsToMuMu_14TeV,"overlap 0.83 <= |eta| < 1.24, all pT",5-10,5,10,b,22,20,0.9091,0.8015,0.9676
+BsToMuMu_14TeV,"overlap 0.83 <= |eta| < 1.24, all pT",>10,10,inf,b,7,7,1.0000,0.7687,1.0000

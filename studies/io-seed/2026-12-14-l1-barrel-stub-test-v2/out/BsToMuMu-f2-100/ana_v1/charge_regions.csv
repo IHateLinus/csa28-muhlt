@@ -1,0 +1,16 @@
+sample,region,coll,n_found,n_charge_right,frac,cp68_lo,cp68_hi,n_charge_wrong
+BsToMuMu-f2-100,barrel,stored,11,11,1.0000,0.8459,1.0000,0
+BsToMuMu-f2-100,barrel,a,11,11,1.0000,0.8459,1.0000,0
+BsToMuMu-f2-100,barrel,b,38,38,1.0000,0.9527,1.0000,0
+BsToMuMu-f2-100,overlap,stored,18,18,1.0000,0.9028,1.0000,0
+BsToMuMu-f2-100,overlap,a,18,18,1.0000,0.9028,1.0000,0
+BsToMuMu-f2-100,overlap,b,19,19,1.0000,0.9077,1.0000,0
+BsToMuMu-f2-100,endcap,stored,78,78,1.0000,0.9767,1.0000,0
+BsToMuMu-f2-100,endcap,a,78,78,1.0000,0.9767,1.0000,0
+BsToMuMu-f2-100,endcap,b,78,78,1.0000,0.9767,1.0000,0
+BsToMuMu-f2-100,outside,stored,1,1,1.0000,0.1587,1.0000,0
+BsToMuMu-f2-100,outside,a,1,1,1.0000,0.1587,1.0000,0
+BsToMuMu-f2-100,outside,b,1,1,1.0000,0.1587,1.0000,0
+BsToMuMu-f2-100,all,stored,108,108,1.0000,0.9831,1.0000,0
+BsToMuMu-f2-100,all,a,108,108,1.0000,0.9831,1.0000,0
+BsToMuMu-f2-100,all,b,136,136,1.0000,0.9866,1.0000,0

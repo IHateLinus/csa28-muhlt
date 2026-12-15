@@ -1,39 +1,63 @@
-Mon Dec 14 15:59:49 PST 2026
+Mon Dec 14 16:32:56 PST 2026
 python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/code/analyze_v2.py /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/out/MinBias MinBias_14TeV /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/out/MinBias-f1-100:MinBias-f1-100 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/out/MinBias-f2-100:MinBias-f2-100
 sample MinBias_14TeV files ['MinBias-f1-100', 'MinBias-f2-100'] events 200
 truth muons 4 by region {'outside': 3, 'endcap': 1} by pT bin {'pt<2': 4}
 stored == a for every truth muon: True
-FRACTION of truth muons with an L1 tk muon within dR < 0.02, (a) vs (b), 68% CP; paired only a / only b
+FRACTION of truth muons with an L1 tk muon within dR < 0.025, (a) vs (b), 68% CP; paired only a / only b
   barrel   pt<2   n   0
   barrel   2-3    n   0
-  barrel   3-5    n   0
+  barrel   3-4    n   0
+  barrel   4-5    n   0
   barrel   5-10   n   0
   barrel   >10    n   0
+  barrel   3-5    n   0
   barrel   all    n   0
   barrel   pt>=2  n   0
   overlap  pt<2   n   0
   overlap  2-3    n   0
-  overlap  3-5    n   0
+  overlap  3-4    n   0
+  overlap  4-5    n   0
   overlap  5-10   n   0
   overlap  >10    n   0
+  overlap  3-5    n   0
   overlap  all    n   0
   overlap  pt>=2  n   0
   endcap   pt<2   n   1  a   0 0.000 [0.000, 0.841]  b   0 0.000 [0.000, 0.841]  only a 0 only b 0
   endcap   2-3    n   0
-  endcap   3-5    n   0
+  endcap   3-4    n   0
+  endcap   4-5    n   0
   endcap   5-10   n   0
   endcap   >10    n   0
+  endcap   3-5    n   0
   endcap   all    n   1  a   0 0.000 [0.000, 0.841]  b   0 0.000 [0.000, 0.841]  only a 0 only b 0
   endcap   pt>=2  n   0
   outside  pt<2   n   3  a   0 0.000 [0.000, 0.459]  b   0 0.000 [0.000, 0.459]  only a 0 only b 0
   outside  2-3    n   0
-  outside  3-5    n   0
+  outside  3-4    n   0
+  outside  4-5    n   0
   outside  5-10   n   0
   outside  >10    n   0
+  outside  3-5    n   0
   outside  all    n   3  a   0 0.000 [0.000, 0.459]  b   0 0.000 [0.000, 0.459]  only a 0 only b 0
   outside  pt>=2  n   0
+CHARGE of the matched (nearest) tk muon equal to the truth charge, found truth muons, 68% CP
+  barrel   all    stored right   0 /   0  wrong 0
+  barrel   all    a      right   0 /   0  wrong 0
+  barrel   all    b      right   0 /   0  wrong 0
+  overlap  all    stored right   0 /   0  wrong 0
+  overlap  all    a      right   0 /   0  wrong 0
+  overlap  all    b      right   0 /   0  wrong 0
+  endcap   all    stored right   0 /   0  wrong 0
+  endcap   all    a      right   0 /   0  wrong 0
+  endcap   all    b      right   0 /   0  wrong 0
+  outside  all    stored right   0 /   0  wrong 0
+  outside  all    a      right   0 /   0  wrong 0
+  outside  all    b      right   0 /   0  wrong 0
+  all      all    stored right   0 /   0  wrong 0
+  all      all    a      right   0 /   0  wrong 0
+  all      all    b      right   0 /   0  wrong 0
 stored == a for the fake set: True
-FAKES per event (tk muon with no truth muon within dR < 0.02), region by tk |eta|, 68% bootstrap over events
+FAKES per event (tk muon with no truth muon within dR < 0.025), region by tk |eta|, 68% bootstrap over events
   all      all    a  531 2.655 [2.530, 2.775]  b  536 2.680 [2.560, 2.795]  b-a 0.025 [0.000, 0.055]  common 505 only a 26 only b 31
   all      pt>=2  a  531 2.655 [2.530, 2.775]  b  536 2.680 [2.560, 2.795]  b-a 0.025 [0.000, 0.055]  common 505 only a 26 only b 31
   all      pt<2   a    0 0.000 [0.000, 0.000]  b    0 0.000 [0.000, 0.000]  b-a 0.000 [0.000, 0.000]  common 0 only a 0 only b 0
@@ -69,4 +93,4 @@ FAKES per event (tk muon with no truth muon within dR < 0.02), region by tk |eta
 events at the GMT cap of 12 tk muons: {'stored': 0, 'a': 0, 'b': 0}
 wrote /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/out/MinBias
 PY END rc=0
-Mon Dec 14 15:59:54 PST 2026
+Mon Dec 14 16:33:09 PST 2026

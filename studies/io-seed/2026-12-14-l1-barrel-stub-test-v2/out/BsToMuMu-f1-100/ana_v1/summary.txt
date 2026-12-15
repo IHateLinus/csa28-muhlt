@@ -5,11 +5,11 @@ VALIDATION kmtf stubs: stored_kmtf 255 objects, a_kmtf 255 objects, events diffe
 VALIDATION kmtf stubs (b): stored_kmtf 255 objects, b_kmtf 255 objects, events differing 0 of 100 (all columns: type,etaRegion,phiRegion,depth,tfLayer,bx,quality,etaQuality,coord1,coord2,eta1,eta2,id,offline_coord1,offline_coord2,offline_eta1,offline_eta2)
 b vs a tps stubs: 255 stubs differ; (stub type, columns) {('1', ('eta1', 'eta2')): 255}
 stub type of tps stubs (a): {'0': 1359, '1': 255}
-EFFICIENCY (truth muon with an L1 tk muon within dR < 0.02), 68% CP
-  barrel   stored  10 /  64 = 0.156 [0.110, 0.215]
-  barrel   a       10 /  64 = 0.156 [0.110, 0.215]
-  barrel   b       34 /  64 = 0.531 [0.461, 0.600]
-  barrel   paired: both 10, only a 0, only b 24, neither 30
+EFFICIENCY (truth muon with an L1 tk muon within dR < 0.025), 68% CP
+  barrel   stored  11 /  64 = 0.172 [0.123, 0.232]
+  barrel   a       11 /  64 = 0.172 [0.123, 0.232]
+  barrel   b       35 /  64 = 0.547 [0.477, 0.615]
+  barrel   paired: both 11, only a 0, only b 24, neither 29
   overlap  stored  22 /  38 = 0.579 [0.485, 0.668]
   overlap  a       22 /  38 = 0.579 [0.485, 0.668]
   overlap  b       24 /  38 = 0.632 [0.538, 0.718]
@@ -23,31 +23,47 @@ EFFICIENCY (truth muon with an L1 tk muon within dR < 0.02), 68% CP
   outside  b        0 /  38 = 0.000 [0.000, 0.047]
   outside  paired: both 0, only a 0, only b 0, neither 38
 matched-tk-muon station count (best match) per region, a vs b:
-  barrel   a {-1: 54, 1: 10}
-  barrel   b {-1: 30, 1: 1, 2: 10, 3: 9, 4: 14}
+  barrel   a {-1: 53, 1: 11}
+  barrel   b {-1: 29, 1: 1, 2: 10, 3: 10, 4: 14}
   overlap  a {-1: 16, 1: 6, 2: 5, 3: 8, 4: 3}
   overlap  b {-1: 14, 1: 2, 2: 6, 3: 7, 4: 9}
   endcap   a {-1: 16, 1: 1, 2: 8, 3: 21, 4: 53, 5: 1}
   endcap   b {-1: 16, 1: 1, 2: 8, 3: 21, 4: 52, 5: 2}
-FAKES (tk muon with no truth muon within dR < 0.02) per event; duplicates separately
-  stored all      all    tk  469  fake  353 (3.53 / event)  duplicates 0
+CHARGE of the matched (nearest) tk muon equal to the truth charge, found truth muons, 68% CP
+  barrel   stored right  11 /  11  wrong 0
+  barrel   a      right  11 /  11  wrong 0
+  barrel   b      right  35 /  35  wrong 0
+  overlap  stored right  22 /  22  wrong 0
+  overlap  a      right  22 /  22  wrong 0
+  overlap  b      right  24 /  24  wrong 0
+  endcap   stored right  84 /  84  wrong 0
+  endcap   a      right  84 /  84  wrong 0
+  endcap   b      right  84 /  84  wrong 0
+  outside  stored right   0 /   0  wrong 0
+  outside  a      right   0 /   0  wrong 0
+  outside  b      right   0 /   0  wrong 0
+  all      stored right 117 / 117  wrong 0
+  all      a      right 117 / 117  wrong 0
+  all      b      right 143 / 143  wrong 0
+FAKES (tk muon with no truth muon within dR < 0.025) per event; duplicates separately
+  stored all      all    tk  469  fake  352 (3.52 / event)  duplicates 0
   stored all      pt>5   tk   72  fake   14 (0.14 / event)  duplicates 0
-  stored all      pt<=5  tk  397  fake  339 (3.39 / event)  duplicates 0
-  stored barrel   all    tk   49  fake   39 (0.39 / event)  duplicates 0
+  stored all      pt<=5  tk  397  fake  338 (3.38 / event)  duplicates 0
+  stored barrel   all    tk   49  fake   38 (0.38 / event)  duplicates 0
   stored overlap  all    tk   47  fake   25 (0.25 / event)  duplicates 0
   stored endcap   all    tk  367  fake  283 (2.83 / event)  duplicates 0
   stored outside  all    tk    6  fake    6 (0.06 / event)  duplicates 0
-  a      all      all    tk  469  fake  353 (3.53 / event)  duplicates 0
+  a      all      all    tk  469  fake  352 (3.52 / event)  duplicates 0
   a      all      pt>5   tk   72  fake   14 (0.14 / event)  duplicates 0
-  a      all      pt<=5  tk  397  fake  339 (3.39 / event)  duplicates 0
-  a      barrel   all    tk   49  fake   39 (0.39 / event)  duplicates 0
+  a      all      pt<=5  tk  397  fake  338 (3.38 / event)  duplicates 0
+  a      barrel   all    tk   49  fake   38 (0.38 / event)  duplicates 0
   a      overlap  all    tk   47  fake   25 (0.25 / event)  duplicates 0
   a      endcap   all    tk  367  fake  283 (2.83 / event)  duplicates 0
   a      outside  all    tk    6  fake    6 (0.06 / event)  duplicates 0
-  b      all      all    tk  465  fake  323 (3.23 / event)  duplicates 0
+  b      all      all    tk  465  fake  322 (3.22 / event)  duplicates 0
   b      all      pt>5   tk   89  fake   14 (0.14 / event)  duplicates 0
-  b      all      pt<=5  tk  376  fake  309 (3.09 / event)  duplicates 0
-  b      barrel   all    tk   65  fake   31 (0.31 / event)  duplicates 0
+  b      all      pt<=5  tk  376  fake  308 (3.08 / event)  duplicates 0
+  b      barrel   all    tk   65  fake   30 (0.30 / event)  duplicates 0
   b      overlap  all    tk   52  fake   28 (0.28 / event)  duplicates 0
   b      endcap   all    tk  343  fake  259 (2.59 / event)  duplicates 0
   b      outside  all    tk    5  fake    5 (0.05 / event)  duplicates 0

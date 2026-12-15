@@ -1,2 +1,2 @@
-evt,pt,eta,phi,region,found_stored,nmatch_stored,nst_stored,found_a,nmatch_a,nst_a,found_b,nmatch_b,nst_b
-65715,0.84229,-6.01309,2.72563,outside,0,0,-1,0,0,-1,0,0,-1
+evt,pdgId,pt,eta,phi,region,q_truth,found_stored,q_stored,qok_stored,nmatch_stored,nst_stored,found_a,q_a,qok_a,nmatch_a,nst_a,found_b,q_b,qok_b,nmatch_b,nst_b
+65715,-13,0.84229,-6.01309,2.72563,outside,1,0,,,0,-1,0,,,0,-1,0,,,0,-1

@@ -116,3 +116,45 @@ Bootstrap percentiles move in steps of 1/200 = 0.005 per event, so intervals of 
 - MinBias fakes are not split into decay-in-flight muons, pileup muons and true fakes (no sim-track truth in the dump).
 - Only 200 events per sample. No retuning of the TPS sigma tables. No downstream HLT rerun.
 - No git commit or push. STATE.md not updated.
+
+## Update 14 Dec 2026, 16:26 to 16:36 PT. Cone dR < 0.025, L1 charge, barrel pT bins 3-4 and 4-5 [M, NOT CHECKED]
+Decisions of A. Yagil, 14 Dec 2026 about 16:24 PT. "Dr<0.025 cone." "add the charge when can".
+"maybe add a bin of 3-4, 4-5 given the steepness".
+Made by a sub-agent (Opus 5.5) on cgpu-1, CPU only, one python process at a time. The text above is kept as it was (dR < 0.02).
+Here "released L1" is (a) and "fixed L1" is (b).
+
+What changed
+- code/dump.py (identical to v1). Charge column = m.phCharge() = (-1)^hwCharge(), was m.charge() = 0 always. New last column hwCharge.
+  Redumped from the same EDM files (v1 code/run_redump.sh). Old csv and dump.log in out/<tag>/earlier/charge0-dr0p02/.
+  v1 code/check_redump.py (v1 out/check_redump.txt): all other columns identical, row by row, in all 4 files. ALL OK.
+- code/analyze.py (identical to v1) and code/analyze_v2.py. DR_CONE = 0.025 for found and for fakes.
+  Truth pT bins < 2, 2-3, 3-4, 4-5, 5-10, > 10 in the tables of every region, plus the sum 3-5 (comparable with before).
+  Barrel efficiency vs pT plot uses < 2 (underflow), 2-3, 3-4, 4-5, 5-10, > 10 (overflow). Overlap and endcap plots keep 3-5.
+  New charge_region.csv. Legend "released L1", "fixed L1" outside the axes, k/n in series colour for under/overflow and n < 10.
+- Old outputs in out/BsToMuMu/earlier/dr0p02/, out/MinBias/earlier/dr0p02/, out/<tag>/ana_v1/earlier/dr0p02/, out/earlier/dr0p02/.
+  Code as it was before: code/earlier/charge0-dr0p02/. Rerun by v1 code/run_reanalyze.sh.
+- code/compare_dr.py writes out/compare_dr0p02_dr0p025.md, old and new side by side for all 4 samples, with gained and lost truth muons paired.
+
+Cone 0.02 to 0.025. No material change.
+- BsToMuMu. One barrel truth muon (4-5 GeV) more is found by both released and fixed L1. Barrel 3-5 released 4/41 to 5/41,
+  fixed 21/41 to 22/41. Barrel all pT released 21/147 to 22/147, fixed 72/147 to 73/147. Overlap and endcap identical.
+  Fakes go down by 1 in both (released 695 to 694, 3.470 [3.305, 3.620] per event; fixed 604 to 603, 3.015 [2.870, 3.150]; both barrel 2-5 GeV).
+  Difference fixed - released unchanged, -0.455 [-0.530, -0.375].
+- MinBias. Identical in every row (4 generator muons, all pT < 2, none found; fakes 531 and 536).
+- No muon is lost.
+
+BsToMuMu barrel, truth pT bins (out/BsToMuMu/eff_region_ptbin.csv, eff_vs_pt_barrel.png), 68% Clopper-Pearson
+| truth pT [GeV] | n | released L1 | frac [68% CP] | fixed L1 | frac [68% CP] | only fixed |
+|---|---|---|---|---|---|---|
+| < 2 (underflow) | 13 | 0 | 0.00 [0.00, 0.13] | 0 | 0.00 [0.00, 0.13] | 0 |
+| 2-3 | 39 | 0 | 0.00 [0.00, 0.05] | 0 | 0.00 [0.00, 0.05] | 0 |
+| 3-4 | 22 | 0 | 0.00 [0.00, 0.08] | 4 | 0.18 [0.10, 0.30] | 4 |
+| 4-5 | 19 | 5 | 0.26 [0.15, 0.40] | 18 | 0.95 [0.84, 0.99] | 13 |
+| 5-10 | 40 | 13 | 0.33 [0.24, 0.42] | 39 | 0.97 [0.92, 1.00] | 26 |
+| > 10 (overflow) | 14 | 4 | 0.29 [0.15, 0.45] | 12 | 0.86 [0.70, 0.95] | 8 |
+No muon is found only by released L1. The fixed L1 efficiency rises from 3-4 to 4-5 GeV. Why is not studied.
+
+Charge (out/<sample>/charge_region.csv). For each found truth muon, the tk muon nearest in dR inside the cone has the truth charge in every case.
+Every found muon has exactly one tk muon in the cone (checked on the BsToMuMu csv, released 225 and fixed 279).
+BsToMuMu released L1: barrel 22/22, overlap 40/40, endcap 162/162, all 225/225. Fixed L1: 73/73, 43/43, 162/162, 279/279.
+MinBias: no truth muon is found, so no charge test. No wrong charge anywhere.

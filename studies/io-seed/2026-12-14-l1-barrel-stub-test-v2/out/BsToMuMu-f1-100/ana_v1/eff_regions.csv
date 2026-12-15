@@ -1,7 +1,7 @@
 sample,region,coll,n_truth,n_found,eff,cp68_lo,cp68_hi
-BsToMuMu-f1-100,barrel,stored,64,10,0.1562,0.1096,0.2154
-BsToMuMu-f1-100,barrel,a,64,10,0.1562,0.1096,0.2154
-BsToMuMu-f1-100,barrel,b,64,34,0.5312,0.4611,0.6003
+BsToMuMu-f1-100,barrel,stored,64,11,0.1719,0.1231,0.2324
+BsToMuMu-f1-100,barrel,a,64,11,0.1719,0.1231,0.2324
+BsToMuMu-f1-100,barrel,b,64,35,0.5469,0.4766,0.6155
 BsToMuMu-f1-100,overlap,stored,38,22,0.5789,0.4847,0.6684
 BsToMuMu-f1-100,overlap,a,38,22,0.5789,0.4847,0.6684
 BsToMuMu-f1-100,overlap,b,38,24,0.6316,0.5375,0.7177

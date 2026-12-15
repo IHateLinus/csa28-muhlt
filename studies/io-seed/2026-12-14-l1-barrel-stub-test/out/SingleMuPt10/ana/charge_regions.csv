@@ -1,0 +1,16 @@
+sample,region,coll,n_found,n_charge_right,frac,cp68_lo,cp68_hi,n_charge_wrong
+SingleMuPt10,barrel,stored,20,20,1.0000,0.9121,1.0000,0
+SingleMuPt10,barrel,a,20,20,1.0000,0.9121,1.0000,0
+SingleMuPt10,barrel,b,57,57,1.0000,0.9682,1.0000,0
+SingleMuPt10,overlap,stored,20,20,1.0000,0.9121,1.0000,0
+SingleMuPt10,overlap,a,20,20,1.0000,0.9121,1.0000,0
+SingleMuPt10,overlap,b,22,22,1.0000,0.9197,1.0000,0
+SingleMuPt10,endcap,stored,91,91,1.0000,0.9800,1.0000,0
+SingleMuPt10,endcap,a,91,91,1.0000,0.9800,1.0000,0
+SingleMuPt10,endcap,b,91,91,1.0000,0.9800,1.0000,0
+SingleMuPt10,outside,stored,2,2,1.0000,0.3983,1.0000,0
+SingleMuPt10,outside,a,2,2,1.0000,0.3983,1.0000,0
+SingleMuPt10,outside,b,2,2,1.0000,0.3983,1.0000,0
+SingleMuPt10,all,stored,133,133,1.0000,0.9863,1.0000,0
+SingleMuPt10,all,a,133,133,1.0000,0.9863,1.0000,0
+SingleMuPt10,all,b,172,172,1.0000,0.9894,1.0000,0

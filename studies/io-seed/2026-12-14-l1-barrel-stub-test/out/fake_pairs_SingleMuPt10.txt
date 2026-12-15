@@ -1,0 +1,9 @@
+Mon Dec 14 16:32:22 PST 2026
+python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/code/fake_pairs.py /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/out/SingleMuPt10 SingleMuPt10
+SingleMuPt10 fakes a 391 b 318 common 280
+  only in a, by region {'barrel': 45, 'endcap': 45, 'overlap': 20, 'outside': 1}
+  only in b, by region {'overlap': 11, 'barrel': 22, 'endcap': 5}
+  fakes in a by region and barrel stub: {('barrel', 'with barrel stub'): 48, ('endcap', 'no barrel stub'): 256, ('endcap', 'with barrel stub'): 45, ('outside', 'no barrel stub'): 5, ('outside', 'with barrel stub'): 2, ('overlap', 'no barrel stub'): 12, ('overlap', 'with barrel stub'): 23}
+  fakes in b by region and barrel stub: {('barrel', 'no barrel stub'): 1, ('barrel', 'with barrel stub'): 24, ('endcap', 'no barrel stub'): 256, ('endcap', 'with barrel stub'): 5, ('outside', 'no barrel stub'): 6, ('overlap', 'no barrel stub'): 11, ('overlap', 'with barrel stub'): 15}
+PY END rc=0
+Mon Dec 14 16:32:22 PST 2026

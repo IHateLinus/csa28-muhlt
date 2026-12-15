@@ -1,0 +1,19 @@
+SingleMuPt100 tkmu rows new 1441 old 1441 other columns identical True; old charge values {'0': 1441}; new charge {'-1': 712, '1': 729}; hwCharge {'1': 712, '0': 729}; charge == (-1)^hwCharge True
+SingleMuPt100 stubs rows new 5937 old 5937 identical True
+SingleMuPt100 gen rows new 200 old 200 identical True
+SingleMuPt10 tkmu rows new 1538 old 1538 other columns identical True; old charge values {'0': 1538}; new charge {'-1': 822, '1': 716}; hwCharge {'1': 822, '0': 716}; charge == (-1)^hwCharge True
+SingleMuPt10 stubs rows new 5925 old 5925 identical True
+SingleMuPt10 gen rows new 200 old 200 identical True
+BsToMuMu-f1-100 tkmu rows new 1403 old 1403 other columns identical True; old charge values {'0': 1403}; new charge {'-1': 739, '1': 664}; hwCharge {'1': 739, '0': 664}; charge == (-1)^hwCharge True
+BsToMuMu-f1-100 stubs rows new 5607 old 5607 identical True
+BsToMuMu-f1-100 gen rows new 240 old 240 identical True
+BsToMuMu-f2-100 tkmu rows new 1317 old 1317 other columns identical True; old charge values {'0': 1317}; new charge {'-1': 661, '1': 656}; hwCharge {'1': 661, '0': 656}; charge == (-1)^hwCharge True
+BsToMuMu-f2-100 stubs rows new 4932 old 4932 identical True
+BsToMuMu-f2-100 gen rows new 256 old 256 identical True
+MinBias-f1-100 tkmu rows new 761 old 761 other columns identical True; old charge values {'0': 761}; new charge {'-1': 371, '1': 390}; hwCharge {'1': 371, '0': 390}; charge == (-1)^hwCharge True
+MinBias-f1-100 stubs rows new 3081 old 3081 identical True
+MinBias-f1-100 gen rows new 3 old 3 identical True
+MinBias-f2-100 tkmu rows new 837 old 837 other columns identical True; old charge values {'0': 837}; new charge {'-1': 448, '1': 389}; hwCharge {'1': 448, '0': 389}; charge == (-1)^hwCharge True
+MinBias-f2-100 stubs rows new 3105 old 3105 identical True
+MinBias-f2-100 gen rows new 1 old 1 identical True
+ALL OK

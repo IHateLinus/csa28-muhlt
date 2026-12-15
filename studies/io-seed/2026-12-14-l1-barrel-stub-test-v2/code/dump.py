@@ -3,6 +3,9 @@
 #                                   b (L1TEST l1tTkMuonsGmtFix, patched barrel stub eta); in collection order)
 #        <outdir>/<tag>_stubs.csv (GMT tps and kmtf stubs: stored HLT, rerun a, rerun b)
 #        <outdir>/<tag>_gen.csv   (generator muons: status 1, |pdgId| 13, all eta and pT)
+# Charge (changed 14 Dec 2026, A. Yagil about 16:24 PT, "add the charge when can"). The column charge is m.phCharge() = (-1)^hwCharge()
+# (DataFormats/L1TMuonPhase2/interface/TrackerMuon.h line 62). Before, it was m.charge(), the base candidate charge that
+# l1t::TrackerMuon never fills (always 0); those tables are in out/<tag>/earlier/charge0-dr0p02/. Column hwCharge (0 or 1, written as int) added at the end.
 # usage: python3 dump.py <outdir> <tag> <edm file>
 import sys, csv, ROOT
 ROOT.gSystem.Load('libFWCoreFWLite.so'); ROOT.FWLiteEnabler.enable()
@@ -21,7 +24,7 @@ for inst in ['tps', 'kmtf']:
 hgen = Handle('std::vector<reco::io_v1::GenParticle>')
 ft = csv.writer(open('%s/%s_tkmu.csv' % (outdir, tag), 'w'))
 ft.writerow(['run', 'lumi', 'evt', 'coll', 'idx', 'pt', 'eta', 'phi', 'charge', 'hwPt', 'hwEta', 'hwPhi', 'hwQual', 'hwZ0', 'hwD0',
-             'nMatches', 'nStations', 'stub_layers', 'stub_types'])
+             'nMatches', 'nStations', 'stub_layers', 'stub_types', 'hwCharge'])
 fs = csv.writer(open('%s/%s_stubs.csv' % (outdir, tag), 'w'))
 fs.writerow(['run', 'lumi', 'evt', 'coll', 'idx', 'type', 'etaRegion', 'phiRegion', 'depth', 'tfLayer', 'bx', 'quality', 'etaQuality',
              'coord1', 'coord2', 'eta1', 'eta2', 'id', 'offline_coord1', 'offline_coord2', 'offline_eta1', 'offline_eta2'])
@@ -37,8 +40,8 @@ for e in Events(fname):
         for i, m in enumerate(h.product()):
             lay = ''.join(str(s.tfLayer()) for s in m.stubs())
             typ = ''.join(str(s.type()) for s in m.stubs())
-            ft.writerow(key + [c, i, '%.5f' % m.pt(), '%.5f' % m.eta(), '%.5f' % m.phi(), m.charge(), m.hwPt(), m.hwEta(), m.hwPhi(),
-                               m.hwQual(), m.hwZ0(), m.hwD0(), m.numberOfMatches(), m.numberOfStations(), lay, typ])
+            ft.writerow(key + [c, i, '%.5f' % m.pt(), '%.5f' % m.eta(), '%.5f' % m.phi(), m.phCharge(), m.hwPt(), m.hwEta(), m.hwPhi(),
+                               m.hwQual(), m.hwZ0(), m.hwD0(), m.numberOfMatches(), m.numberOfStations(), lay, typ, int(m.hwCharge())])
     for c, (h, lab) in HS.items():
         if not e.getByLabel(lab, h) or not h.isValid():
             missing.add(c); continue

@@ -5,7 +5,7 @@ VALIDATION kmtf stubs: stored_kmtf 57 objects, a_kmtf 57 objects, events differi
 VALIDATION kmtf stubs (b): stored_kmtf 57 objects, b_kmtf 57 objects, events differing 0 of 100 (all columns: type,etaRegion,phiRegion,depth,tfLayer,bx,quality,etaQuality,coord1,coord2,eta1,eta2,id,offline_coord1,offline_coord2,offline_eta1,offline_eta2)
 b vs a tps stubs: 57 stubs differ; (stub type, columns) {('1', ('eta1', 'eta2')): 57}
 stub type of tps stubs (a): {'0': 913, '1': 57}
-EFFICIENCY (truth muon with an L1 tk muon within dR < 0.02), 68% CP
+EFFICIENCY (truth muon with an L1 tk muon within dR < 0.025), 68% CP
   barrel   stored   0 /   0 = nan [nan, nan]
   barrel   a        0 /   0 = nan [nan, nan]
   barrel   b        0 /   0 = nan [nan, nan]
@@ -29,7 +29,23 @@ matched-tk-muon station count (best match) per region, a vs b:
   overlap  b {}
   endcap   a {-1: 1}
   endcap   b {-1: 1}
-FAKES (tk muon with no truth muon within dR < 0.02) per event; duplicates separately
+CHARGE of the matched (nearest) tk muon equal to the truth charge, found truth muons, 68% CP
+  barrel   stored right   0 /   0  wrong 0
+  barrel   a      right   0 /   0  wrong 0
+  barrel   b      right   0 /   0  wrong 0
+  overlap  stored right   0 /   0  wrong 0
+  overlap  a      right   0 /   0  wrong 0
+  overlap  b      right   0 /   0  wrong 0
+  endcap   stored right   0 /   0  wrong 0
+  endcap   a      right   0 /   0  wrong 0
+  endcap   b      right   0 /   0  wrong 0
+  outside  stored right   0 /   0  wrong 0
+  outside  a      right   0 /   0  wrong 0
+  outside  b      right   0 /   0  wrong 0
+  all      stored right   0 /   0  wrong 0
+  all      a      right   0 /   0  wrong 0
+  all      b      right   0 /   0  wrong 0
+FAKES (tk muon with no truth muon within dR < 0.025) per event; duplicates separately
   stored all      all    tk  254  fake  254 (2.54 / event)  duplicates 0
   stored all      pt>5   tk   14  fake   14 (0.14 / event)  duplicates 0
   stored all      pt<=5  tk  240  fake  240 (2.40 / event)  duplicates 0

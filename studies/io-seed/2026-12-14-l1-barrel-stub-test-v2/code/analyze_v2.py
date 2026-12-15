@@ -3,14 +3,21 @@
 # Definitions, the same as v1 analyze.py (unchanged copy in this folder):
 #  truth muon: generator muon, status 1, |pdgId| 13 (genParticles of the signal event only). Region by truth |eta|:
 #              barrel < 0.83, overlap 0.83-1.24, endcap 1.24-2.4, outside >= 2.4.
-#  found: at least one L1 tracker muon of the collection with dR(tk muon eta/phi, truth eta/phi at the vertex) < 0.02.
-#  fake: an L1 tracker muon with no truth muon (any |eta|, any pT) within dR < 0.02. Region of a fake by its own |eta()|.
+#  found: at least one L1 tracker muon of the collection with dR(tk muon eta/phi, truth eta/phi at the vertex) < DR_CONE.
+#  fake: an L1 tracker muon with no truth muon (any |eta|, any pT) within dR < DR_CONE. Region of a fake by its own |eta()|.
 #  tk muon identity for the paired a/b lists: (file, event, hwPt, hwEta, hwPhi), as in v1 fake_pairs.py.
 # New here
 #  truth pT bins 2-3, 3-5, 5-10, > 10 GeV, with < 2 GeV kept as an underflow row.
 #  L1 pT bins for fakes 2-5, 5-10, > 10 GeV, with < 2 GeV kept as an underflow row.
 #  68% Clopper-Pearson for fractions (ROOT TEfficiency). 68% bootstrap over events (2000 resamples, seed 12345, 16-84% percentiles)
 #  for fakes per event in (a), in (b) and for the paired difference (b) - (a) on the same resampled events.
+# Changed 14 Dec 2026 (A. Yagil about 16:24 PT). Outputs made before are in <outdir>/earlier/dr0p02/.
+#  DR_CONE = 0.025 (was 0.02), "Dr<0.025 cone.", for found truth muons and for fakes.
+#  Truth pT bins 3-4 and 4-5 replace 3-5 ("maybe add a bin of 3-4, 4-5 given the steepness"). Tables carry 3-4, 4-5 and the sum 3-5
+#  in every region. The barrel plot uses < 2, 2-3, 3-4, 4-5, 5-10, > 10. The overlap and endcap plots keep 3-5.
+#  Charge ("add the charge when can"): column charge of the dump is phCharge. For each found truth muon, the tk muon with the
+#  smallest dR inside the cone is compared with the truth charge -sign(pdgId). Output charge_region.csv.
+#  Plot names "released L1" (a) and "fixed L1" (b).
 # usage: python3 analyze_v2.py <outdir> <sample label> <dumpdir1>:<tag1> [<dumpdir2>:<tag2> ...]
 import sys, csv, math, collections, os, random
 import ROOT
@@ -19,6 +26,8 @@ outdir, label = sys.argv[1], sys.argv[2]
 inputs = [a.split(':') for a in sys.argv[3:]]
 os.makedirs(outdir, exist_ok=True)
 CL = 0.682689492
+# Match cone. A. Yagil, 14 Dec 2026 about 16:24 PT, "Dr<0.025 cone." (was 0.02). Used for found truth muons and for fakes.
+DR_CONE = 0.025
 def cp(k, n):
     if n == 0:
         return (float('nan'), float('nan'))
@@ -34,10 +43,17 @@ REGS = ['barrel', 'overlap', 'endcap', 'outside']
 def tbin(pt):
     if pt < 2: return 'pt<2'
     if pt < 3: return '2-3'
-    if pt < 5: return '3-5'
+    if pt < 4: return '3-4'
+    if pt < 5: return '4-5'
     if pt < 10: return '5-10'
     return '>10'
-TBINS = ['pt<2', '2-3', '3-5', '5-10', '>10']
+TBINS = ['pt<2', '2-3', '3-4', '4-5', '5-10', '>10']
+def inbin(r, pb):
+    # table row selector: a single bin, '3-5' = 3-4 + 4-5, 'pt>=2', 'all'
+    if pb == 'all': return True
+    if pb == 'pt>=2': return r['ptbin'] != 'pt<2'
+    if pb == '3-5': return r['ptbin'] == '3-4' or r['ptbin'] == '4-5'
+    return r['ptbin'] == pb
 def lbin(pt):
     if pt < 2: return 'pt<2'
     if pt < 5: return '2-5'
@@ -66,10 +82,16 @@ for ev in events:
     for g in gen.get(ev, []):
         ge, gp, gpt = float(g['eta']), float(g['phi']), float(g['pt'])
         row = {'file': ev[0], 'evt': ev[1], 'pdgId': g['pdgId'], 'pt': g['pt'], 'eta': g['eta'], 'phi': g['phi'],
-               'region': region(abs(ge)), 'ptbin': tbin(gpt)}
+               'region': region(abs(ge)), 'ptbin': tbin(gpt), 'q_truth': -1 if int(g['pdgId']) > 0 else 1}
         for c in ['stored', 'a', 'b']:
-            m = [t for t in tk.get(ev + (c,), []) if dr(float(t['eta']), float(t['phi']), ge, gp) < 0.02]
+            m = [t for t in tk.get(ev + (c,), []) if dr(float(t['eta']), float(t['phi']), ge, gp) < DR_CONE]
             row['found_' + c] = int(len(m) > 0)
+            # charge of the matched tk muon (nearest in dR) vs truth charge; '' if not found
+            if m:
+                best = min(m, key=lambda t: dr(float(t['eta']), float(t['phi']), ge, gp))
+                row['q_' + c] = int(best['charge']); row['qok_' + c] = int(int(best['charge']) == row['q_truth'])
+            else:
+                row['q_' + c] = ''; row['qok_' + c] = ''
             row['nst_' + c] = max([int(t['nStations']) for t in m], default=-1)
         rows.append(row)
 if rows:
@@ -82,10 +104,10 @@ with open('%s/eff_region_ptbin.csv' % outdir, 'w') as f:
     w = csv.writer(f)
     w.writerow(['sample', 'region', 'truth_pt_bin', 'n_truth', 'found_a', 'eff_a', 'cp68_lo_a', 'cp68_hi_a',
                 'found_b', 'eff_b', 'cp68_lo_b', 'cp68_hi_b', 'both', 'only_a', 'only_b', 'neither'])
-    P('FRACTION of truth muons with an L1 tk muon within dR < 0.02, (a) vs (b), 68% CP; paired only a / only b')
+    P('FRACTION of truth muons with an L1 tk muon within dR < %g, (a) vs (b), 68%% CP; paired only a / only b' % DR_CONE)
     for reg in REGS:
-        for pb in TBINS + ['all', 'pt>=2']:
-            rr = [r for r in rows if r['region'] == reg and (pb == 'all' or r['ptbin'] == pb or (pb == 'pt>=2' and r['ptbin'] != 'pt<2'))]
+        for pb in TBINS + ['3-5', 'all', 'pt>=2']:
+            rr = [r for r in rows if r['region'] == reg and inbin(r, pb)]
             n = len(rr); ka = sum(r['found_a'] for r in rr); kb = sum(r['found_b'] for r in rr)
             both = sum(1 for r in rr if r['found_a'] and r['found_b'])
             oa = sum(1 for r in rr if r['found_a'] and not r['found_b']); ob = sum(1 for r in rr if r['found_b'] and not r['found_a'])
@@ -98,6 +120,18 @@ with open('%s/eff_region_ptbin.csv' % outdir, 'w') as f:
                   (reg, pb, n, ka, ka / n, la, ha, kb, kb / n, lb, hb, oa, ob))
             else:
                 P('  %-8s %-6s n   0' % (reg, pb))
+# charge of the matched tk muon vs truth charge, found truth muons, per region (and truth pT >= 2)
+with open('%s/charge_region.csv' % outdir, 'w') as f:
+    w = csv.writer(f); w.writerow(['sample', 'region', 'truth_pt_bin', 'coll', 'n_found', 'n_charge_right', 'frac', 'cp68_lo', 'cp68_hi', 'n_charge_wrong'])
+    P('CHARGE of the matched (nearest) tk muon equal to the truth charge, found truth muons, 68% CP')
+    for reg in REGS + ['all']:
+        for pb in ['all', 'pt>=2']:
+            rr = [r for r in rows if (reg == 'all' or r['region'] == reg) and inbin(r, pb)]
+            for c in ['stored', 'a', 'b']:
+                fd = [r for r in rr if r['found_' + c]]; n = len(fd); k = sum(r['qok_' + c] for r in fd); lo, hi = cp(k, n)
+                w.writerow([label, reg, pb, c, n, k, '%.4f' % (k / n) if n else '', '%.4f' % lo if n else '', '%.4f' % hi if n else '', n - k])
+                if pb == 'all':
+                    P('  %-8s %-6s %-6s right %3d / %3d  wrong %d' % (reg, pb, c, k, n, n - k))
 with open('%s/truth_only_a_or_b.csv' % outdir, 'w') as f:
     w = csv.writer(f); w.writerow(['file', 'evt', 'pdgId', 'pt', 'eta', 'phi', 'region', 'found_a', 'found_b', 'nst_a', 'nst_b'])
     for r in rows:
@@ -106,7 +140,7 @@ with open('%s/truth_only_a_or_b.csv' % outdir, 'w') as f:
 
 # 2. plots: fraction vs truth |eta| (truth pT >= 2) and vs truth pT per region; under and overflow bins in each series' colour
 COL = {'a': '#1f6fb4', 'b': '#d9541e'}
-NAME = {'a': '(a) released rerun', 'b': '(b) patched barrel stub eta'}
+NAME = {'a': 'released L1', 'b': 'fixed L1'}
 COND = 'CMSSW_20_1_0_pre5 PU200 D128, %d events (%d files)' % (len(events), len(inputs))
 def plot(bins, xpos, xlab, ticks, ticklabels, sel, fname, csvname, xlim):
     # bins: list of (name, lo, hi, selector); first and last are under and overflow
@@ -125,13 +159,13 @@ def plot(bins, xpos, xlab, ticks, ticklabels, sel, fname, csvname, xlim):
                 elif c == 'a' and 0 < i < len(bins) - 1:
                     ax.annotate('no\ntruth', (xpos[i], 0.03), ha='center', fontsize=7, color='k')
                 if i == 0 or i == len(bins) - 1 or n < 10:
-                    ax.annotate('%s %d/%d' % (c, k, n), (xpos[i], 1.10 - 0.06 * j), ha='center', fontsize=7, color=COL[c])
+                    ax.annotate('%d/%d' % (k, n), (xpos[i], 1.10 - 0.06 * j), ha='center', fontsize=7, color=COL[c])
             ax.errorbar(xs, ys, yerr=[el, eh], fmt='o', ms=4, color=COL[c], label=NAME[c], capsize=2)
         ax.set_xticks(ticks); ax.set_xticklabels(ticklabels); ax.set_xlim(*xlim); ax.set_ylim(0, 1.18)
-        ax.set_xlabel(xlab); ax.set_ylabel('fraction with an L1 tracker muon within dR < 0.02')
-        ax.set_title('%s, %s. Truth muons (status 1), %s.\nL1 tracker muon (GMT rerun) within dR < 0.02 of truth direction. '
-                     '68%% CP. Counts k/n printed for under/overflow and bins with n < 10. NOT CHECKED' % (label, COND, sel), fontsize=8.5)
-        ax.legend(loc='lower left', fontsize=9)
+        ax.set_xlabel(xlab); ax.set_ylabel('fraction with an L1 tracker muon within dR < %g' % DR_CONE)
+        ax.set_title('%s, %s. Truth muons (status 1), %s.\nL1 tracker muon (GMT rerun) within dR < %g of truth direction. '
+                     '68%% CP. k/n in series colour for under/overflow and bins with n < 10. NOT CHECKED' % (label, COND, sel, DR_CONE), fontsize=8.5)
+        ax.legend(loc='upper left', bbox_to_anchor=(1.005, 1.0), fontsize=8.5)  # outside the axes, clear of points and k/n counts
         fig.tight_layout(); fig.savefig('%s/%s' % (outdir, fname), dpi=120); plt.close(fig)
 # vs |eta|, 0.1 bins 0-2.4, underflow |eta| < 0 (empty by construction), overflow |eta| >= 2.4; truth pT >= 2 GeV
 eb = [('under', '-inf', 0.0, lambda r: abs(float(r['eta'])) < 0)]
@@ -143,13 +177,19 @@ eb[0] = ('under', '-inf', 0.0, lambda r: abs(float(r['eta'])) < 0 and float(r['p
 plot(eb, [-0.15] + [0.05 + 0.1 * i for i in range(24)] + [2.55], 'truth muon |eta|',
      [-0.15, 0.0, 0.4, 0.83, 1.24, 1.6, 2.0, 2.4, 2.55], ['under\n(<0)', '0', '0.4', '0.83', '1.24', '1.6', '2.0', '2.4', 'over\n(>=2.4)'],
      'truth pT >= 2 GeV, all |eta|', 'eff_vs_abseta.png', 'eff_vs_abseta.csv', (-0.3, 2.7))
-# vs pT per region: underflow < 2, 2-3, 3-5, 5-10, overflow > 10 (the table bins); x positions evenly spaced
+# vs pT per region: underflow < 2, then the table bins, overflow > 10; x positions evenly spaced.
+# Barrel: 2-3, 3-4, 4-5, 5-10 (A. Yagil 14 Dec 2026, "maybe add a bin of 3-4, 4-5 given the steepness"). Overlap, endcap: 2-3, 3-5, 5-10.
 for reg in ['barrel', 'overlap', 'endcap']:
-    pbins = [(pb, lo, hi, (lambda pb: lambda r: r['region'] == reg and r['ptbin'] == pb)(pb))
-             for pb, lo, hi in [('pt<2', 0, 2), ('2-3', 2, 3), ('3-5', 3, 5), ('5-10', 5, 10), ('>10', 10, 'inf')]]
+    if reg == 'barrel':
+        bl = [('pt<2', 0, 2), ('2-3', 2, 3), ('3-4', 3, 4), ('4-5', 4, 5), ('5-10', 5, 10), ('>10', 10, 'inf')]
+    else:
+        bl = [('pt<2', 0, 2), ('2-3', 2, 3), ('3-5', 3, 5), ('5-10', 5, 10), ('>10', 10, 'inf')]
+    pbins = [(pb, lo, hi, (lambda pb, reg: lambda r: r['region'] == reg and inbin(r, pb))(pb, reg)) for pb, lo, hi in bl]
     lim = {'barrel': '|eta| < 0.83', 'overlap': '0.83 <= |eta| < 1.24', 'endcap': '1.24 <= |eta| < 2.4'}[reg]
-    plot(pbins, [0, 1, 2, 3, 4], 'truth muon pT [GeV]', [0, 1, 2, 3, 4], ['under\n(<2)', '2-3', '3-5', '5-10', 'over\n(>10)'],
-         '%s %s, all pT' % (reg, lim), 'eff_vs_pt_%s.png' % reg, 'eff_vs_pt_%s.csv' % reg, (-0.6, 4.6))
+    nb = len(bl)
+    plot(pbins, list(range(nb)), 'truth muon pT [GeV]', list(range(nb)),
+         ['under\n(<2)'] + [b[0] for b in bl[1:-1]] + ['over\n(>10)'],
+         '%s %s, all pT' % (reg, lim), 'eff_vs_pt_%s.png' % reg, 'eff_vs_pt_%s.csv' % reg, (-0.6, nb - 0.4))
 
 # 3. fakes per event, by region (tk |eta|) and L1 pT bin, (a) vs (b), 68% bootstrap over events; paired lists
 fk = {}   # (coll) -> list of fake rows with key
@@ -160,7 +200,7 @@ for c in ['stored', 'a', 'b']:
     for ev in events:
         for t in tk.get(ev + (c,), []):
             te, tp = float(t['eta']), float(t['phi'])
-            if any(dr(te, tp, float(g['eta']), float(g['phi'])) < 0.02 for g in gen.get(ev, [])):
+            if any(dr(te, tp, float(g['eta']), float(g['phi'])) < DR_CONE for g in gen.get(ev, [])):
                 continue
             reg, lb = region(abs(te)), lbin(float(t['pt']))
             for k in [(reg, lb), (reg, 'all'), ('all', lb), ('all', 'all'), (reg, 'pt>=2'), ('all', 'pt>=2')]:
@@ -182,7 +222,7 @@ with open('%s/fakes_per_event.csv' % outdir, 'w') as f:
     w.writerow(['sample', 'tk_region', 'l1_pt_bin', 'n_events', 'n_fake_a', 'per_event_a', 'boot68_lo_a', 'boot68_hi_a',
                 'n_fake_b', 'per_event_b', 'boot68_lo_b', 'boot68_hi_b', 'diff_b_minus_a', 'boot68_lo_diff', 'boot68_hi_diff',
                 'common', 'only_a', 'only_b'])
-    P('FAKES per event (tk muon with no truth muon within dR < 0.02), region by tk |eta|, 68% bootstrap over events')
+    P('FAKES per event (tk muon with no truth muon within dR < %g), region by tk |eta|, 68%% bootstrap over events' % DR_CONE)
     for reg in ['all'] + REGS:
         for lb in ['all', 'pt>=2'] + LBINS:
             ca, cb = perev[('a', reg, lb)], perev[('b', reg, lb)]

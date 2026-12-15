@@ -1,0 +1,11 @@
+sample,selection,bin,lo,hi,coll,n_truth,n_found,eff,cp68_lo,cp68_hi
+BsToMuMu_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",pt<2,0,2,a,19,1,0.0526,0.0091,0.1635
+BsToMuMu_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",2-3,2,3,a,33,30,0.9091,0.8285,0.9582
+BsToMuMu_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",3-5,3,5,a,64,59,0.9219,0.8725,0.9552
+BsToMuMu_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",5-10,5,10,a,61,57,0.9344,0.8856,0.9655
+BsToMuMu_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",>10,10,inf,a,17,15,0.8824,0.7478,0.9580
+BsToMuMu_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",pt<2,0,2,b,19,1,0.0526,0.0091,0.1635
+BsToMuMu_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",2-3,2,3,b,33,30,0.9091,0.8285,0.9582
+BsToMuMu_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",3-5,3,5,b,64,59,0.9219,0.8725,0.9552
+BsToMuMu_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",5-10,5,10,b,61,57,0.9344,0.8856,0.9655
+BsToMuMu_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",>10,10,inf,b,17,15,0.8824,0.7478,0.9580

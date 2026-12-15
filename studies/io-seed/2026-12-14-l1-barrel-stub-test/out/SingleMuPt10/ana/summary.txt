@@ -5,7 +5,7 @@ VALIDATION kmtf stubs: stored_kmtf 313 objects, a_kmtf 313 objects, events diffe
 VALIDATION kmtf stubs (b): stored_kmtf 313 objects, b_kmtf 313 objects, events differing 0 of 100 (all columns: type,etaRegion,phiRegion,depth,tfLayer,bx,quality,etaQuality,coord1,coord2,eta1,eta2,id,offline_coord1,offline_coord2,offline_eta1,offline_eta2)
 b vs a tps stubs: 313 stubs differ; (stub type, columns) {('1', ('eta1', 'eta2')): 313}
 stub type of tps stubs (a): {'0': 1349, '1': 313}
-EFFICIENCY (truth muon with an L1 tk muon within dR < 0.02), 68% CP
+EFFICIENCY (truth muon with an L1 tk muon within dR < 0.025), 68% CP
   barrel   stored  20 /  58 = 0.345 [0.277, 0.418]
   barrel   a       20 /  58 = 0.345 [0.277, 0.418]
   barrel   b       57 /  58 = 0.983 [0.944, 0.997]
@@ -29,7 +29,23 @@ matched-tk-muon station count (best match) per region, a vs b:
   overlap  b {2: 3, 3: 9, 4: 10}
   endcap   a {-1: 3, 1: 1, 2: 6, 3: 18, 4: 62, 5: 4}
   endcap   b {-1: 3, 1: 1, 2: 6, 3: 18, 4: 62, 5: 4}
-FAKES (tk muon with no truth muon within dR < 0.02) per event; duplicates separately
+CHARGE of the matched (nearest) tk muon equal to the truth charge, found truth muons, 68% CP
+  barrel   stored right  20 /  20  wrong 0
+  barrel   a      right  20 /  20  wrong 0
+  barrel   b      right  57 /  57  wrong 0
+  overlap  stored right  20 /  20  wrong 0
+  overlap  a      right  20 /  20  wrong 0
+  overlap  b      right  22 /  22  wrong 0
+  endcap   stored right  91 /  91  wrong 0
+  endcap   a      right  91 /  91  wrong 0
+  endcap   b      right  91 /  91  wrong 0
+  outside  stored right   2 /   2  wrong 0
+  outside  a      right   2 /   2  wrong 0
+  outside  b      right   2 /   2  wrong 0
+  all      stored right 133 / 133  wrong 0
+  all      a      right 133 / 133  wrong 0
+  all      b      right 172 / 172  wrong 0
+FAKES (tk muon with no truth muon within dR < 0.025) per event; duplicates separately
   stored all      all    tk  524  fake  391 (3.91 / event)  duplicates 0
   stored all      pt>5   tk  143  fake   10 (0.10 / event)  duplicates 0
   stored all      pt<=5  tk  381  fake  381 (3.81 / event)  duplicates 0

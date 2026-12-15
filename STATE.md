@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 16:31 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 16:35 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -292,3 +292,4 @@ Questions put to him on 12 Dec, still open.
   - dz rerun 0.01 -> 0.02: event pairs sharing tracks unchanged (e.g. MinBias different files 55 and 55), control 0, so the pileup reuse finding holds. Keep 0.02 (his 15:30 choice) unless he says otherwise.
   - Open: "we start from  GeV" has the number missing, asked him.
 - 14 Dec 16:31 PT [D] low-pT region starts at 3 GeV. His "yes" (16:31) to: "Your message reads 'we start from  GeV', with the number missing. Is the lower edge of the low-pT region 3 GeV?" Applies to the v13 reruns of the inside-out studies (track pT threshold and low-pT bins now from 2 GeV). Plots still show the region below 3 GeV as an underflow bin.
+- 14 Dec 16:35 PT: L1 fix test redone with cone 0.025, phCharge and 3-4/4-5 GeV bins (agent, not checked; I recounted the BsToMuMu barrel bins and read check_redump ALL OK). Cone change: one object in SingleMuPt100 and BsToMuMu, nothing material. Charge right in 1083/1083. BsToMuMu barrel fixed L1: 3-4 4/22, 4-5 18/19, 5-10 39/40 (released 0/22, 5/19, 13/40). Comparison table studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/out/compare_dr0p02_dr0p025.md. The backup slides (drafted with 0.02) need these numbers when finalized.
