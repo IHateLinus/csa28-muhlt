@@ -96,3 +96,71 @@ What changed muon by muon (tables/truth_muon_changes.csv, tables/tkmu_changes_vs
 - out/<job>/<job>_{tkmu,stubs}.csv (dumps), out/*.log.
 - tables/found.csv, studied_muons_found.csv, studied_muons_per_variant.csv, unmatched.csv, truth_muon_changes.csv, tkmu_changes_vs_fixed.csv, truth_muons_all.csv, tkmu_all.csv, analyze_log.txt.
 - plots/found_prompt_barrel_pt_per_variant.{png,pdf}. NOT CHECKED.
+
+# Part 2. Unselected run (14 Dec 18:50 PT, same request) [M, candidate, NOT CHECKED]
+The same six variants on the stub-test-v2 inputs. That is the first 100 events of BsToMuMu f1 (00916ac8) and f2 (01be2cce), and of MinBias f1 (001505d3).
+3 jobs, 1 thread, about 1.6 GB each (code/run_job_unsel.sh, launch_unsel.sh). EDM in /ceph/users/yagil/muhlt/l1test/out-patch/unselected/<tag>/.
+Dumps and logs in out-unselected/, tables in tables-unselected/, plot plots/found_prompt_barrel_pt_per_variant_unselected.{png,pdf}.
+Code code/validate_unsel.py and analyze_unsel.py, with the same definitions as Part 1. Region for truth by |tp_eta|, for tk muons by |phEta|.
+
+## Validation (out-unselected/validate.log), all OK
+- Released, fixed and stored tk muons and released and fixed tps stubs equal the stub-test-v2 dumps, event by event and row by row, for all 300 events. That is 469/469/465 tk muons in f1, 450/450/417 in f2 and 254/254/253 in MinBias, with 1614, 1429 and 970 stubs.
+- Released and fixed found flags equal the signal-samples study for all 739 BsToMuMu truth muons, differing 0.
+
+## Found prompt BsToMuMu muons, 200 events (tables-unselected/found.csv)
+Cell = k/n, then gained and lost vs fixed L1 and the two-sided sign-test p.
+
+| barrel, truth pT | released | fixed | + coord2 scale | + ties keep first | + k unwrap | + all three |
+|---|---|---|---|---|---|---|
+| 2-3 | 0/39 | 0/39 | 0/39 | 0/39 | 0/39 | 0/39 |
+| 3-4 | 0/22 | 4/22 | 8/22 (+4 -0, p 0.12) | 6/22 (+2 -0, p 0.5) | 5/22 (+1 -0, p 1) | 8/22 (+4 -0, p 0.12) |
+| 4-5 | 5/19 | 18/19 | 18/19 | 18/19 | 18/19 | 18/19 |
+| 5-10 | 13/40 | 39/40 | 39/40 | 39/40 | 39/40 | 39/40 |
+| above 10 | 4/14 | 12/14 | 12/14 | 12/14 | 12/14 | 12/14 |
+| all pT | 22/145 | 73/145 | 77/145 (+4 -0) | 75/145 (+2 -0) | 74/145 (+1 -0) | 77/145 (+4 -0) |
+
+| all pT | released | fixed | + coord2 scale | + ties keep first | + k unwrap | + all three |
+|---|---|---|---|---|---|---|
+| overlap | 40/66 | 43/66 | 45/66 (+2 -0) | 43/66 | 43/66 | 45/66 (+2 -0) |
+| endcap | 162/186 | 162/186 | 162/186 | 163/186 (+1 -0) | 162/186 | 163/186 (+1 -0) |
+| all \|eta\|<2.4, 3-5 GeV | 77/128 | 95/128 | 100/128 (+5 -0, p 0.06) | 97/128 (+2 -0) | 96/128 (+1 -0) | 100/128 (+5 -0, p 0.06) |
+| all \|eta\|<2.4 | 224/397 | 278/397 | 284/397 (+6 -0, p 0.03) | 281/397 (+3 -0, p 0.25) | 279/397 (+1 -0) | 285/397 (+7 -0, p 0.016) |
+
+No variant loses a single muon that the fixed L1 finds, in any region or pT bin.
+
+Gained muons (tables-unselected/truth_muon_changes.csv)
+- + coord2 scale gains 6. These are 268666, 180306 and 180671 itp1, which are also among the 20 selected events of Part 1, and 3 new ones: 179026 itp1 (barrel 3.7 GeV), 265984 (overlap 7.2 GeV) and 268134 (overlap 4.8 GeV).
+- + ties keep first gains 3. These are 268666 and 180306 (the same tie cases as in Part 1) and 179689 itp1 (endcap 6.3 GeV).
+- + k unwrap gains 1, 179026 itp1, which + coord2 scale also gains.
+- + all three gains 7, the union of these.
+- 3 of the 4 barrel 3-4 GeV gains of + coord2 scale come from events that are also in Part 1, so Parts 1 and 2 are not independent.
+
+## Unmatched L1 tracker muons (tables-unselected/unmatched.csv)
+Count, then the change vs fixed L1, and new / gone tk muons paired with the fixed L1 with the sign-test p.
+
+| sample | released | fixed | + coord2 scale | + ties keep first | + k unwrap | + all three |
+|---|---|---|---|---|---|---|
+| BsToMuMu 200 ev, all | 693 | 602 | 600 (-2, 1 new / 3 gone) | 625 (+23, 23 / 0, p 2e-7) | 600 (-2, 2 / 4) | 618 (+16, 23 / 7, p 0.005) |
+| barrel | 77 | 51 | 49 | 56 (+5) | 50 | 51 (0, 5 / 5) |
+| overlap | 52 | 44 | 44 | 47 (+3) | 43 | 44 |
+| endcap | 556 | 501 | 501 | 516 (+15) | 501 | 517 (+16) |
+| MinBias 100 ev, all | 254 | 253 | 254 (+1, 1 / 0) | 271 (+18, 18 / 0, p 8e-6) | 253 (0) | 271 (+18, 18 / 0) |
+| barrel | 11 | 12 | 12 | 12 | 12 | 12 |
+| overlap | 8 | 12 | 12 | 14 (+2) | 12 | 14 (+2) |
+| endcap | 230 | 224 | 225 (+1) | 239 (+15) | 224 | 239 (+15) |
+
+Per event, MinBias unmatched goes from 2.53 (fixed) to 2.71 with ties keep first (+7%). With coord2 scale it is 2.54, and with k unwrap 2.53.
+Unmatched tk muons above 5 GeV L1 pT do not change in any variant (BsToMuMu 27, MinBias 13).
+
+## Reading (candidate)
+- + coord2 scale. 6 gained and 0 lost (p 0.03 over all prompt muons). Unmatched -2 in BsToMuMu and +1 in MinBias. It is the only change that gains muons with no visible fake cost at this size.
+  In barrel 3-4 GeV it moves the fixed L1 from 4/22 to 8/22. That is 4 muons, p 0.12 alone.
+- + ties keep first. 3 gained, but unmatched +23 in BsToMuMu and +18 in MinBias (all new, none gone), mostly in the endcap. The fake cost is clear. The released rule of dropping tied premuons works as an endcap fake filter.
+- + k unwrap. 1 gained, unmatched -2 and 0. No measurable effect here.
+- + all three equals coord2 scale plus the ties cost.
+- Counts are small. 22 barrel 3-4 GeV muons and 100 MinBias events. A gain of 4 muons and a fake change of 1 or 2 cannot be told apart from zero at the 5% level. The ties cost is the exception.
+
+## Not done (Part 2)
+- No larger sample. Running on all copied BsToMuMu and MinBias files would need his go if above 10 jobs.
+- The keep-both ties option and the downstream quality effects of coord2 scale were not studied.
+- No independent recomputation (to be offered).

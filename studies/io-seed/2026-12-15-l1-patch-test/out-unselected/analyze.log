@@ -1,0 +1,177 @@
+BsToMuMu-f1-100: events 100, with probe entry 100
+BsToMuMu-f2-100: events 100, with probe entry 100
+MinBias-f1-100: events 100, with probe entry 100
+check rel_found vs signal-samples study, 739 of 739 BsToMuMu tps in common: differing 0
+check fix_found vs signal-samples study, 739 of 739 BsToMuMu tps in common: differing 0
+
+FOUND prompt BsToMuMu (k, n, gained/lost vs fixed, sign p)
+-- barrel
+coll       rel     fix                 c1                c2              c3                 c4
+bin                                                                                           
+2-3.0     0/39    0/39       0/39 +0-0 p1      0/39 +0-0 p1    0/39 +0-0 p1       0/39 +0-0 p1
+3-4.0     0/22    4/22    8/22 +4-0 p0.12    6/22 +2-0 p0.5    5/22 +1-0 p1    8/22 +4-0 p0.12
+4-5.0     5/19   18/19      18/19 +0-0 p1     18/19 +0-0 p1   18/19 +0-0 p1      18/19 +0-0 p1
+3-5.0     5/41   22/41   26/41 +4-0 p0.12   24/41 +2-0 p0.5   23/41 +1-0 p1   26/41 +4-0 p0.12
+5-10.0   13/40   39/40      39/40 +0-0 p1     39/40 +0-0 p1   39/40 +0-0 p1      39/40 +0-0 p1
+10-inf    4/14   12/14      12/14 +0-0 p1     12/14 +0-0 p1   12/14 +0-0 p1      12/14 +0-0 p1
+2-inf   22/134  73/134  77/134 +4-0 p0.12  75/134 +2-0 p0.5  74/134 +1-0 p1  77/134 +4-0 p0.12
+0-inf   22/145  73/145  77/145 +4-0 p0.12  75/145 +2-0 p0.5  74/145 +1-0 p1  77/145 +4-0 p0.12
+-- overlap
+coll      rel    fix               c1             c2             c3               c4
+bin                                                                                 
+2-3.0     2/7    2/7      2/7 +0-0 p1    2/7 +0-0 p1    2/7 +0-0 p1      2/7 +0-0 p1
+3-4.0    6/15   7/15     7/15 +0-0 p1   7/15 +0-0 p1   7/15 +0-0 p1     7/15 +0-0 p1
+4-5.0     7/8    7/8      8/8 +1-0 p1    7/8 +0-0 p1    7/8 +0-0 p1      8/8 +1-0 p1
+3-5.0   13/23  14/23    15/23 +1-0 p1  14/23 +0-0 p1  14/23 +0-0 p1    15/23 +1-0 p1
+5-10.0  19/22  20/22    21/22 +1-0 p1  20/22 +0-0 p1  20/22 +0-0 p1    21/22 +1-0 p1
+10-inf    6/7    7/7      7/7 +0-0 p1    7/7 +0-0 p1    7/7 +0-0 p1      7/7 +0-0 p1
+2-inf   40/59  43/59  45/59 +2-0 p0.5  43/59 +0-0 p1  43/59 +0-0 p1  45/59 +2-0 p0.5
+0-inf   40/66  43/66  45/66 +2-0 p0.5  43/66 +0-0 p1  43/66 +0-0 p1  45/66 +2-0 p0.5
+-- endcap
+coll        rel      fix               c1               c2               c3               c4
+bin                                                                                         
+2-3.0     30/33    30/33    30/33 +0-0 p1    30/33 +0-0 p1    30/33 +0-0 p1    30/33 +0-0 p1
+3-4.0     35/39    35/39    35/39 +0-0 p1    35/39 +0-0 p1    35/39 +0-0 p1    35/39 +0-0 p1
+4-5.0     24/25    24/25    24/25 +0-0 p1    24/25 +0-0 p1    24/25 +0-0 p1    24/25 +0-0 p1
+3-5.0     59/64    59/64    59/64 +0-0 p1    59/64 +0-0 p1    59/64 +0-0 p1    59/64 +0-0 p1
+5-10.0    57/61    57/61    57/61 +0-0 p1    58/61 +1-0 p1    57/61 +0-0 p1    58/61 +1-0 p1
+10-inf    15/17    15/17    15/17 +0-0 p1    15/17 +0-0 p1    15/17 +0-0 p1    15/17 +0-0 p1
+2-inf   161/175  161/175  161/175 +0-0 p1  162/175 +1-0 p1  161/175 +0-0 p1  162/175 +1-0 p1
+0-inf   162/186  162/186  162/186 +0-0 p1  163/186 +1-0 p1  162/186 +0-0 p1  163/186 +1-0 p1
+-- all |eta|<2.4
+coll        rel      fix                   c1                  c2               c3                   c4
+bin                                                                                                    
+2-3.0     32/79    32/79        32/79 +0-0 p1       32/79 +0-0 p1    32/79 +0-0 p1        32/79 +0-0 p1
+3-4.0     41/76    46/76     50/76 +4-0 p0.12     48/76 +2-0 p0.5    47/76 +1-0 p1     50/76 +4-0 p0.12
+4-5.0     36/52    49/52        50/52 +1-0 p1       49/52 +0-0 p1    49/52 +0-0 p1        50/52 +1-0 p1
+3-5.0    77/128   95/128  100/128 +5-0 p0.062    97/128 +2-0 p0.5   96/128 +1-0 p1  100/128 +5-0 p0.062
+5-10.0   89/123  116/123      117/123 +1-0 p1     117/123 +1-0 p1  116/123 +0-0 p1    118/123 +2-0 p0.5
+10-inf    25/38    34/38        34/38 +0-0 p1       34/38 +0-0 p1    34/38 +0-0 p1        34/38 +0-0 p1
+2-inf   223/368  277/368  283/368 +6-0 p0.031  280/368 +3-0 p0.25  278/368 +1-0 p1  284/368 +7-0 p0.016
+0-inf   224/397  278/397  284/397 +6-0 p0.031  281/397 +3-0 p0.25  279/397 +1-0 p1  285/397 +7-0 p0.016
+
+FOUND prompt MinBias
+       region  pt_lo  pt_hi coll  k  n  gained  lost
+       endcap      0    inf  rel  0  1       0     0
+       endcap      0    inf  fix  0  1       0     0
+       endcap      0    inf   c1  0  1       0     0
+       endcap      0    inf   c2  0  1       0     0
+       endcap      0    inf   c3  0  1       0     0
+       endcap      0    inf   c4  0  1       0     0
+all |eta|<2.4      0    inf  rel  0  1       0     0
+all |eta|<2.4      0    inf  fix  0  1       0     0
+all |eta|<2.4      0    inf   c1  0  1       0     0
+all |eta|<2.4      0    inf   c2  0  1       0     0
+all |eta|<2.4      0    inf   c3  0  1       0     0
+all |eta|<2.4      0    inf   c4  0  1       0     0
+
+UNMATCHED
+  sample    region coll  unmatched  per_event  delta_vs_fixed  new_vs_fixed  gone_vs_fixed       sign_p  unmatched_pt_gt5
+BsToMuMu    barrel  rel         77      0.385              26            63             37 1.203298e-02                 3
+BsToMuMu   overlap  rel         52      0.260               8            25             17 2.799562e-01                 3
+BsToMuMu    endcap  rel        556      2.780              55            64              9 2.378890e-11                17
+BsToMuMu beyond2.4  rel          8      0.040               2             2              0 5.000000e-01                 0
+BsToMuMu       all  rel        693      3.465              91           154             63 5.623340e-10                23
+BsToMuMu    barrel  fix         51      0.255               0             0              0 1.000000e+00                 7
+BsToMuMu   overlap  fix         44      0.220               0             0              0 1.000000e+00                 4
+BsToMuMu    endcap  fix        501      2.505               0             0              0 1.000000e+00                16
+BsToMuMu beyond2.4  fix          6      0.030               0             0              0 1.000000e+00                 0
+BsToMuMu       all  fix        602      3.010               0             0              0 1.000000e+00                27
+BsToMuMu    barrel   c1         49      0.245              -2             1              3 6.250000e-01                 7
+BsToMuMu   overlap   c1         44      0.220               0             0              0 1.000000e+00                 4
+BsToMuMu    endcap   c1        501      2.505               0             0              0 1.000000e+00                16
+BsToMuMu beyond2.4   c1          6      0.030               0             0              0 1.000000e+00                 0
+BsToMuMu       all   c1        600      3.000              -2             1              3 6.250000e-01                27
+BsToMuMu    barrel   c2         56      0.280               5             5              0 6.250000e-02                 7
+BsToMuMu   overlap   c2         47      0.235               3             3              0 2.500000e-01                 4
+BsToMuMu    endcap   c2        516      2.580              15            15              0 6.103516e-05                16
+BsToMuMu beyond2.4   c2          6      0.030               0             0              0 1.000000e+00                 0
+BsToMuMu       all   c2        625      3.125              23            23              0 2.384186e-07                27
+BsToMuMu    barrel   c3         50      0.250              -1             1              2 1.000000e+00                 7
+BsToMuMu   overlap   c3         43      0.215              -1             1              2 1.000000e+00                 4
+BsToMuMu    endcap   c3        501      2.505               0             0              0 1.000000e+00                16
+BsToMuMu beyond2.4   c3          6      0.030               0             0              0 1.000000e+00                 0
+BsToMuMu       all   c3        600      3.000              -2             2              4 6.875000e-01                27
+BsToMuMu    barrel   c4         51      0.255               0             5              5 1.000000e+00                 7
+BsToMuMu   overlap   c4         44      0.220               0             2              2 1.000000e+00                 4
+BsToMuMu    endcap   c4        517      2.585              16            16              0 3.051758e-05                16
+BsToMuMu beyond2.4   c4          6      0.030               0             0              0 1.000000e+00                 0
+BsToMuMu       all   c4        618      3.090              16            23              7 5.222879e-03                27
+ MinBias    barrel  rel         11      0.110              -1             7              8 1.000000e+00                 2
+ MinBias   overlap  rel          8      0.080              -4             0              4 1.250000e-01                 1
+ MinBias    endcap  rel        230      2.300               6             8              2 1.093750e-01                11
+ MinBias beyond2.4  rel          5      0.050               0             0              0 1.000000e+00                 0
+ MinBias       all  rel        254      2.540               1            15             14 1.000000e+00                14
+ MinBias    barrel  fix         12      0.120               0             0              0 1.000000e+00                 2
+ MinBias   overlap  fix         12      0.120               0             0              0 1.000000e+00                 1
+ MinBias    endcap  fix        224      2.240               0             0              0 1.000000e+00                10
+ MinBias beyond2.4  fix          5      0.050               0             0              0 1.000000e+00                 0
+ MinBias       all  fix        253      2.530               0             0              0 1.000000e+00                13
+ MinBias    barrel   c1         12      0.120               0             0              0 1.000000e+00                 2
+ MinBias   overlap   c1         12      0.120               0             0              0 1.000000e+00                 1
+ MinBias    endcap   c1        225      2.250               1             1              0 1.000000e+00                10
+ MinBias beyond2.4   c1          5      0.050               0             0              0 1.000000e+00                 0
+ MinBias       all   c1        254      2.540               1             1              0 1.000000e+00                13
+ MinBias    barrel   c2         12      0.120               0             0              0 1.000000e+00                 2
+ MinBias   overlap   c2         14      0.140               2             2              0 5.000000e-01                 1
+ MinBias    endcap   c2        239      2.390              15            15              0 6.103516e-05                10
+ MinBias beyond2.4   c2          6      0.060               1             1              0 1.000000e+00                 0
+ MinBias       all   c2        271      2.710              18            18              0 7.629395e-06                13
+ MinBias    barrel   c3         12      0.120               0             0              0 1.000000e+00                 2
+ MinBias   overlap   c3         12      0.120               0             0              0 1.000000e+00                 1
+ MinBias    endcap   c3        224      2.240               0             0              0 1.000000e+00                10
+ MinBias beyond2.4   c3          5      0.050               0             0              0 1.000000e+00                 0
+ MinBias       all   c3        253      2.530               0             0              0 1.000000e+00                13
+ MinBias    barrel   c4         12      0.120               0             0              0 1.000000e+00                 2
+ MinBias   overlap   c4         14      0.140               2             2              0 5.000000e-01                 1
+ MinBias    endcap   c4        239      2.390              15            15              0 6.103516e-05                10
+ MinBias beyond2.4   c4          6      0.060               1             1              0 1.000000e+00                 0
+ MinBias       all   c4        271      2.710              18            18              0 7.629395e-06                13
+
+TKMU CHANGES vs fixed, counts
+sample    coll  change            region     unmatched
+BsToMuMu  c1    only in fixed L1  barrel     1.0           3
+                only in variant   barrel     0.0           4
+                                             1.0           1
+                                  overlap    0.0           2
+          c2    only in variant   barrel     0.0           2
+                                             1.0           5
+                                  endcap     0.0           1
+                                             1.0          15
+                                  overlap    1.0           3
+          c3    only in fixed L1  barrel     1.0           2
+                                  overlap    1.0           2
+                only in variant   barrel     0.0           1
+                                             1.0           1
+                                  overlap    1.0           1
+          c4    only in fixed L1  barrel     1.0           5
+                                  overlap    1.0           2
+                only in variant   barrel     0.0           4
+                                             1.0           5
+                                  endcap     0.0           1
+                                             1.0          16
+                                  overlap    0.0           2
+                                             1.0           2
+          rel   only in fixed L1  barrel     0.0          51
+                                             1.0          37
+                                  endcap     1.0           9
+                                  overlap    0.0           3
+                                             1.0          17
+                only in variant   barrel     1.0          63
+                                  beyond2.4  1.0           2
+                                  endcap     1.0          64
+                                  overlap    1.0          25
+MinBias   c1    only in variant   endcap     1.0           1
+          c2    only in variant   beyond2.4  1.0           1
+                                  endcap     1.0          15
+                                  overlap    1.0           2
+          c4    only in variant   beyond2.4  1.0           1
+                                  endcap     1.0          15
+                                  overlap    1.0           2
+          rel   only in fixed L1  barrel     1.0           8
+                                  endcap     1.0           2
+                                  overlap    1.0           4
+                only in variant   barrel     1.0           7
+                                  endcap     1.0           8
+plot written
+rc=0
