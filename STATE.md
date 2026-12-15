@@ -447,3 +447,4 @@ Waiting on him:
 - Full v14 production NOT started, needs his go (150 files, about 2 h at 10 jobs at once, 30 GB memory, 2 GB output). Build and runner pattern: code/probe-v14.
 - Timing of the two chains: agent running since 13:50, studies/timing/2026-12-15-two-chains. 4 jobs.
 
+- 15 Dec 14:12 PT, his words "yes to 150 file job". Probe-v14 production v1 started 14:13 (code/jobs/probe_v14_prod_v1.sh, 10 jobs in parallel, outputs /ceph/users/yagil/muhlt/probe-v14-prod-v1, runner log beside it with suffix .runner.log, go file messages/to-cc/go-probe-v14-prod-v1.txt). Overlaps with the end of the timing runs.
