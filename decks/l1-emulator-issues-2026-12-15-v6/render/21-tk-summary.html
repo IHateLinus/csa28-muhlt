@@ -33,13 +33,13 @@ th { font-weight:600; }
 .fine { font-size: 24px; color: #4A5568; }
 </style></head><body><section id="tk-summary">
 <p class="topic">Tracker muons, proposed changes</p>
-<h2>Two fixes in the stub producer recover the barrel tracker muons. The cleaning can stay as it is.</h2>
+<h2>Two fixes in the barrel stub path recover the barrel tracker muons above 5 GeV. The cleaning can stay as it is.</h2>
 <table>
 <tr><th>Issue</th><th>Where</th><th>Proposed change</th><th>Effect, BsToMuMu</th></tr>
 <tr><td>barrel stub eta fields hold z and slope</td><td class="code">L1TPhase2GMTBarrelStubProcessor.cc:177-183<br>Phase2L1TGMTStubProducer.cc:89-90</td><td>convert z and slope to eta for the tracker muon stubs</td><td>barrel 742 to 2083 of 3547</td></tr>
 <tr><td>stub bend about 20 times too small</td><td class="code">Phase2L1TGMTStubProducer.cc:85</td><td>bend in units of 2π/1024</td><td>all 6917 to 6997 of 9353</td></tr>
-<tr><td>ties in the cleaning remove both</td><td class="code">TPSAlgorithm.cc:767</td><td>none, keeping both adds fakes</td><td>89 more found, 1800 more unmatched</td></tr>
-<tr><td>barrel bend window at its cap</td><td class="code">TPSAlgorithm.h:36</td><td>none</td><td>no change</td></tr>
+<tr><td>ties in the cleaning remove both</td><td class="code">TPSAlgorithm.cc:767</td><td>none, keeping both costs 12% more unmatched</td><td>1.3% more found</td></tr>
+<tr><td>barrel bend window at its cap</td><td class="code">TPSAlgorithm.h:36</td><td>none</td><td>8 gained, 6 lost</td></tr>
 </table>
 <p class="fine" style="margin-top:24px">The standalone muon issues are on slides 3 to 17. Both fixes are switches, off by default, in our patch of CMSSW_20_1_0_pre5. The endcap is untouched.</p>
 <p class="source">Slides 18 to 20. The first two rows checked by an independent blind recomputation, the last two not checked.</p>
