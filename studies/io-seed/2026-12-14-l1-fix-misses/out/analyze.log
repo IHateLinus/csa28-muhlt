@@ -1,0 +1,325 @@
+Mon Dec 14 17:42:37 PST 2026
+python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-fix-misses/code/analyze_misses.py /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-fix-misses/out
+lost evt 26698: stored == rerun (a) True (4 tk muons)
+lost evt 103403: stored == rerun (a) True (7 tk muons)
+lost evt 105216: stored == rerun (a) True (5 tk muons)
+lost evt 119815: stored == rerun (a) True (1 tk muons)
+lost evt 166074: stored == rerun (a) True (7 tk muons)
+lost evt 166484: stored == rerun (a) True (8 tk muons)
+lost evt 174108: stored == rerun (a) True (2 tk muons)
+lost evt 174720: stored == rerun (a) True (2 tk muons)
+lost evt 251701: stored == rerun (a) True (9 tk muons)
+miss evt 121030: stored == rerun (a) True (4 tk muons)
+miss evt 121708: stored == rerun (a) True (6 tk muons)
+miss evt 179803: stored == rerun (a) True (3 tk muons)
+miss evt 180306: stored == rerun (a) True (2 tk muons)
+miss evt 180671: stored == rerun (a) True (4 tk muons)
+miss evt 250803: stored == rerun (a) True (4 tk muons)
+miss evt 251788: stored == rerun (a) True (4 tk muons)
+miss evt 252842: stored == rerun (a) True (3 tk muons)
+miss evt 252974: stored == rerun (a) True (4 tk muons)
+miss evt 268178: stored == rerun (a) True (3 tk muons)
+miss evt 268666: stored == rerun (a) True (7 tk muons)
+00916ac8-620f-4370-8ab7-ce7fa6aae2a3 evt 268178 rerun (a) pt list == ntuple l1tk: True (3 vs 3)
+00916ac8-620f-4370-8ab7-ce7fa6aae2a3 evt 268178 rerun (b) pt list == ntuple l1tkfix: True (4 vs 4)
+00916ac8-620f-4370-8ab7-ce7fa6aae2a3 evt 268666 rerun (a) pt list == ntuple l1tk: True (7 vs 7)
+00916ac8-620f-4370-8ab7-ce7fa6aae2a3 evt 268666 rerun (b) pt list == ntuple l1tkfix: True (5 vs 5)
+01be2cce-a64f-4fb8-b8a8-2afccad24c73 evt 179803 rerun (a) pt list == ntuple l1tk: True (3 vs 3)
+01be2cce-a64f-4fb8-b8a8-2afccad24c73 evt 179803 rerun (b) pt list == ntuple l1tkfix: True (3 vs 3)
+01be2cce-a64f-4fb8-b8a8-2afccad24c73 evt 180306 rerun (a) pt list == ntuple l1tk: True (2 vs 2)
+01be2cce-a64f-4fb8-b8a8-2afccad24c73 evt 180306 rerun (b) pt list == ntuple l1tkfix: True (1 vs 1)
+01be2cce-a64f-4fb8-b8a8-2afccad24c73 evt 180671 rerun (a) pt list == ntuple l1tk: True (4 vs 4)
+01be2cce-a64f-4fb8-b8a8-2afccad24c73 evt 180671 rerun (b) pt list == ntuple l1tkfix: True (7 vs 7)
+04ab7075-1035-46b1-8cc6-9ef4d90d2ec1 evt 166074 rerun (a) pt list == ntuple l1tk: True (7 vs 7)
+04ab7075-1035-46b1-8cc6-9ef4d90d2ec1 evt 166074 rerun (b) pt list == ntuple l1tkfix: True (7 vs 7)
+04ab7075-1035-46b1-8cc6-9ef4d90d2ec1 evt 166484 rerun (a) pt list == ntuple l1tk: True (8 vs 8)
+04ab7075-1035-46b1-8cc6-9ef4d90d2ec1 evt 166484 rerun (b) pt list == ntuple l1tkfix: True (5 vs 5)
+0b990667-3cfc-45b3-a008-50b4614962ff evt 174108 rerun (a) pt list == ntuple l1tk: True (2 vs 2)
+0b990667-3cfc-45b3-a008-50b4614962ff evt 174108 rerun (b) pt list == ntuple l1tkfix: True (1 vs 1)
+0b990667-3cfc-45b3-a008-50b4614962ff evt 174720 rerun (a) pt list == ntuple l1tk: True (2 vs 2)
+0b990667-3cfc-45b3-a008-50b4614962ff evt 174720 rerun (b) pt list == ntuple l1tkfix: True (2 vs 2)
+1016be8b-8f5d-47f5-9754-1112012546cb evt 26698 rerun (a) pt list == ntuple l1tk: True (4 vs 4)
+1016be8b-8f5d-47f5-9754-1112012546cb evt 26698 rerun (b) pt list == ntuple l1tkfix: True (4 vs 4)
+137ceb36-9620-4e07-aad1-a282555294d4 evt 119815 rerun (a) pt list == ntuple l1tk: True (1 vs 1)
+137ceb36-9620-4e07-aad1-a282555294d4 evt 119815 rerun (b) pt list == ntuple l1tkfix: True (1 vs 1)
+137ceb36-9620-4e07-aad1-a282555294d4 evt 121030 rerun (a) pt list == ntuple l1tk: True (4 vs 4)
+137ceb36-9620-4e07-aad1-a282555294d4 evt 121030 rerun (b) pt list == ntuple l1tkfix: True (3 vs 3)
+137ceb36-9620-4e07-aad1-a282555294d4 evt 121708 rerun (a) pt list == ntuple l1tk: True (6 vs 6)
+137ceb36-9620-4e07-aad1-a282555294d4 evt 121708 rerun (b) pt list == ntuple l1tkfix: True (6 vs 6)
+13808284-c523-4fdc-b398-570d7d53ba07 evt 103403 rerun (a) pt list == ntuple l1tk: True (7 vs 7)
+13808284-c523-4fdc-b398-570d7d53ba07 evt 103403 rerun (b) pt list == ntuple l1tkfix: True (7 vs 7)
+13808284-c523-4fdc-b398-570d7d53ba07 evt 105216 rerun (a) pt list == ntuple l1tk: True (5 vs 5)
+13808284-c523-4fdc-b398-570d7d53ba07 evt 105216 rerun (b) pt list == ntuple l1tkfix: True (5 vs 5)
+2beda93e-4da7-414c-a5f4-2eb185974e79 evt 250803 rerun (a) pt list == ntuple l1tk: True (4 vs 4)
+2beda93e-4da7-414c-a5f4-2eb185974e79 evt 250803 rerun (b) pt list == ntuple l1tkfix: True (4 vs 4)
+2beda93e-4da7-414c-a5f4-2eb185974e79 evt 251701 rerun (a) pt list == ntuple l1tk: True (9 vs 9)
+2beda93e-4da7-414c-a5f4-2eb185974e79 evt 251701 rerun (b) pt list == ntuple l1tkfix: True (6 vs 6)
+2beda93e-4da7-414c-a5f4-2eb185974e79 evt 251788 rerun (a) pt list == ntuple l1tk: True (4 vs 4)
+2beda93e-4da7-414c-a5f4-2eb185974e79 evt 251788 rerun (b) pt list == ntuple l1tkfix: True (3 vs 3)
+2beda93e-4da7-414c-a5f4-2eb185974e79 evt 252842 rerun (a) pt list == ntuple l1tk: True (3 vs 3)
+2beda93e-4da7-414c-a5f4-2eb185974e79 evt 252842 rerun (b) pt list == ntuple l1tkfix: True (4 vs 4)
+2beda93e-4da7-414c-a5f4-2eb185974e79 evt 252974 rerun (a) pt list == ntuple l1tk: True (4 vs 4)
+2beda93e-4da7-414c-a5f4-2eb185974e79 evt 252974 rerun (b) pt list == ntuple l1tkfix: True (3 vs 3)
+=== lost  evt 166074 (04ab7075 entry 23) tp 0: pt 2.616 eta -1.432 phi +0.811 q +1  rprod 0.016 cm  sim DT st 0 CSC st 3  own DT seg st none  nl1trk 1
+  L1 track idx 26.0: pt 2.641 eta -1.428 phi +0.811 nstubs 6.0 z0 -2.43 phiSector 1.0 curvature 11812  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #25: hw pt 85 eta -1862 (stub units -58) phi 1056; 9 stubs tested; premuon valid 1 quality 31; final tk muon on this track 1 (nStations 1)
+    L4 barrelprop 0 EC wh -4 sec 1 st 1 etaQ 3: c1 stub -2 prop 14 d 16/13 m0 | c2 stub -4 prop 19 d 23/13 m0 | eta1 stub -63 d 4/15 m1 | eta2 stub -63 d 4/15 m1 | prop eta -59 | q 0
+    L3 barrelprop 0 EC wh -4 sec 1 st 4 etaQ 1: c1 stub -14 prop 7 d 21/15 m0 | c2 stub 0 prop 10 d 10/15 m0 | eta1 stub -65 d 6/15 m1 | eta2 stub 0 d 31/15 m0 | prop eta -59 | q 0
+    L2 barrelprop 0 EC wh 4 sec 1 st 2 etaQ 2: c1 stub 0 prop 6 d 6/15 m0 | c2 stub -11 prop 13 d 24/13 m0 | eta1 stub 0 d 31/15 m0 | eta2 stub -62 d 3/15 m1 | prop eta -59 | q 0
+    L1 barrelprop 0 EC wh 4 sec 36 st 3 etaQ 2: c1 stub 0 prop 6 d 6/15 m0 | c2 stub -14 prop 10 d 24/15 m0 | eta1 stub 0 d 31/15 m0 | eta2 stub -65 d 6/15 m1 | prop eta -59 | q 0
+    L2 barrelprop 0 DT wh -1 sec 4 st 3 etaQ 3: c1 stub 339 prop 6 d 31/15 m0 | c2 stub 0 prop 13 d 13/13 m1 | eta1 stub -7579 d 31/15 m0 | eta2 stub -9009 d 10/15 m1 | prop eta -59 | q 29
+    premuon stub IDs [np.int64(4095), np.int64(4095), np.int64(3856), np.int64(4095), np.int64(4095)] quality 31: kept in cleanAll
+  [fix] converted track #25: hw pt 85 eta -1862 (stub units -58) phi 1056; 9 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L4 barrelprop 0 EC wh -4 sec 1 st 1 etaQ 3: c1 stub -2 prop 14 d 16/13 m0 | c2 stub -4 prop 19 d 23/13 m0 | eta1 stub -63 d 4/15 m1 | eta2 stub -63 d 4/15 m1 | prop eta -59 | q 0
+    L3 barrelprop 0 EC wh -4 sec 1 st 4 etaQ 1: c1 stub -14 prop 7 d 21/15 m0 | c2 stub 0 prop 10 d 10/15 m0 | eta1 stub -65 d 6/15 m1 | eta2 stub 0 d 31/15 m0 | prop eta -59 | q 0
+    L2 barrelprop 0 EC wh 4 sec 1 st 2 etaQ 2: c1 stub 0 prop 6 d 6/15 m0 | c2 stub -11 prop 13 d 24/13 m0 | eta1 stub 0 d 31/15 m0 | eta2 stub -62 d 3/15 m1 | prop eta -59 | q 0
+    L1 barrelprop 0 EC wh 4 sec 36 st 3 etaQ 2: c1 stub 0 prop 6 d 6/15 m0 | c2 stub -14 prop 10 d 24/15 m0 | eta1 stub 0 d 31/15 m0 | eta2 stub -65 d 6/15 m1 | prop eta -59 | q 0
+
+=== lost (also miss2st)  evt 166484 (04ab7075 entry 40) tp 0: pt 4.159 eta +0.161 phi +2.562 q +1  rprod 0.070 cm  sim DT st 2 CSC st 0  own DT seg st 1.0  nl1trk 1
+  L1 track idx 95.0: pt 4.151 eta +0.164 phi +2.561 nstubs 5.0 z0 -2.43 phiSector 4.0 curvature 7515  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #87: hw pt 133 eta 214 (stub units 6) phi 3339; 6 stubs tested; premuon valid 1 quality 33; final tk muon on this track 1 (nStations 1)
+    L0 barrelprop 1 EC wh 5 sec 12 st 1 etaQ 1: c1 stub 312 prop 300 d 12/12 m1 | c2 stub 0 prop -74 d 31/15 m0 | eta1 stub 97 d 31/10 m0 | eta2 stub 0 d 6/11 m0 | prop eta 6 | q 0
+    L0 barrelprop 1 DT wh -1 sec 3 st 1 etaQ 3: c1 stub 289 prop 300 d 11/12 m1 | c2 stub 3 prop -74 d 31/15 m0 | eta1 stub -8587 d 31/10 m0 | eta2 stub -19208 d 14/11 m0 | prop eta 6 | q 0
+    L1 barrelprop 1 DT wh -1 sec 4 st 2 etaQ 3: c1 stub 301 prop 289 d 12/13 m1 | c2 stub 1 prop -38 d 31/15 m0 | eta1 stub -10240 d 6/10 m1 | eta2 stub -13781 d 31/10 m0 | prop eta 6 | q 29
+    L0 barrelprop 1 DT wh 0 sec 3 st 1 etaQ 3: c1 stub 281 prop 300 d 19/12 m0 | c2 stub -4 prop -74 d 31/15 m0 | eta1 stub 3764 d 31/10 m0 | eta2 stub 6055 d 31/11 m0 | prop eta 6 | q 0
+    L1 barrelprop 1 DT wh 0 sec 3 st 2 etaQ 3: c1 stub 267 prop 289 d 22/13 m0 | c2 stub -2 prop -38 d 31/15 m0 | eta1 stub 4550 d 31/10 m0 | eta2 stub 7004 d 31/10 m0 | prop eta 6 | q 0
+    premuon stub IDs [np.int64(4095), np.int64(3856), np.int64(4095), np.int64(4095), np.int64(4095)] quality 33: kept in cleanAll
+  [fix] converted track #87: hw pt 133 eta 214 (stub units 6) phi 3339; 6 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 EC wh 5 sec 12 st 1 etaQ 1: c1 stub 312 prop 300 d 12/12 m1 | c2 stub 0 prop -74 d 31/15 m0 | eta1 stub 97 d 31/10 m0 | eta2 stub 0 d 6/11 m0 | prop eta 6 | q 0
+    L0 barrelprop 1 DT wh -1 sec 3 st 1 etaQ 3: c1 stub 289 prop 300 d 11/12 m1 | c2 stub 3 prop -74 d 31/15 m0 | eta1 stub -17 d 23/10 m0 | eta2 stub -22 d 28/11 m0 | prop eta 6 | q 0
+    L1 barrelprop 1 DT wh -1 sec 4 st 2 etaQ 3: c1 stub 301 prop 289 d 12/13 m1 | c2 stub 1 prop -38 d 31/15 m0 | eta1 stub -17 d 23/10 m0 | eta2 stub -16 d 22/10 m0 | prop eta 6 | q 0
+    L0 barrelprop 1 DT wh 0 sec 3 st 1 etaQ 3: c1 stub 281 prop 300 d 19/12 m0 | c2 stub -4 prop -74 d 31/15 m0 | eta1 stub 7 d 1/10 m1 | eta2 stub 7 d 1/11 m1 | prop eta 6 | q 0
+    L1 barrelprop 1 DT wh 0 sec 3 st 2 etaQ 3: c1 stub 267 prop 289 d 22/13 m0 | c2 stub -2 prop -38 d 31/15 m0 | eta1 stub 8 d 2/10 m1 | eta2 stub 8 d 2/10 m1 | prop eta 6 | q 0
+
+=== lost  evt 174108 (0b990667 entry 76) tp 0: pt 2.641 eta -0.925 phi -1.345 q +1  rprod 0.020 cm  sim DT st 0 CSC st 0  own DT seg st none  nl1trk 1
+  L1 track idx 152.0: pt 2.600 eta -0.924 phi -1.346 nstubs 6.0 z0 +4.95 phiSector 7.0 curvature 12000  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #144: hw pt 83 eta -1205 (stub units -37) phi -1756; 7 stubs tested; premuon valid 1 quality 63; final tk muon on this track 1 (nStations 1)
+    L4 barrelprop 0 EC wh -3 sec 22 st 1 etaQ 3: c1 stub -434 prop -421 d 13/15 m1 | c2 stub -435 prop -408 d 27/15 m0 | eta1 stub -38 d 0/15 m1 | eta2 stub -38 d 0/15 m1 | prop eta -38 | q 29
+    L0 barrelprop 1 DT wh -2 sec 7 st 1 etaQ 3: c1 stub -441 prop -444 d 3/15 m1 | c2 stub 3 prop -108 d 31/15 m0 | eta1 stub -20453 d 31/14 m0 | eta2 stub 26334 d 4/14 m1 | prop eta -38 | q 32
+    L1 barrelprop 1 DT wh -2 sec 7 st 2 etaQ 3: c1 stub -434 prop -439 d 5/15 m1 | c2 stub 0 prop 255 d 31/15 m0 | eta1 stub -24770 d 31/15 m0 | eta2 stub 20623 d 31/15 m0 | prop eta -38 | q 0
+    premuon stub IDs [np.int64(3612), np.int64(4095), np.int64(4095), np.int64(4095), np.int64(3416)] quality 63: kept in cleanAll
+  [fix] converted track #144: hw pt 83 eta -1205 (stub units -37) phi -1756; 7 stubs tested; premuon valid 1 quality 94; final tk muon on this track 0
+    L4 barrelprop 0 EC wh -3 sec 22 st 1 etaQ 3: c1 stub -434 prop -421 d 13/15 m1 | c2 stub -435 prop -408 d 27/15 m0 | eta1 stub -38 d 0/15 m1 | eta2 stub -38 d 0/15 m1 | prop eta -38 | q 29
+    L0 barrelprop 1 DT wh -2 sec 7 st 1 etaQ 3: c1 stub -441 prop -444 d 3/15 m1 | c2 stub 3 prop -108 d 31/15 m0 | eta1 stub -37 d 1/14 m1 | eta2 stub 29 d 31/14 m0 | prop eta -38 | q 32
+    L1 barrelprop 1 DT wh -2 sec 7 st 2 etaQ 3: c1 stub -434 prop -439 d 5/15 m1 | c2 stub 0 prop 255 d 31/15 m0 | eta1 stub -38 d 0/15 m1 | eta2 stub 24 d 31/15 m0 | prop eta -38 | q 31
+    premuon stub IDs [np.int64(3612), np.int64(3612), np.int64(4095), np.int64(4095), np.int64(3416)] quality 94: discarded in cleanAll
+      shares layers [1, 4] with premuon pt 3.65625 eta -0.885107 phi 2.86394 quality 122 (kept); nearest truth muon tp 1 pt 3.67 dR 0.004
+      shares layers [0, 1, 4] with premuon pt 2.3125 eta -1.21031 phi -1.64136 quality 94 (discarded); nearest truth muon tp 0 pt 2.64 dR 0.412
+      shares layers [4] with premuon pt 2.375 eta -0.81301 phi -1.32383 quality 64 (discarded); nearest truth muon tp 0 pt 2.64 dR 0.114
+
+=== lost  evt 174720 (0b990667 entry 105) tp 0: pt 3.831 eta +0.559 phi +3.125 q +1  rprod 0.072 cm  sim DT st 1 CSC st 0  own DT seg st 1.0  nl1trk 1
+  L1 track idx 86.0: pt 3.806 eta +0.558 phi +3.127 nstubs 6.0 z0 -1.55 phiSector 4.0 curvature 8197  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #82: hw pt 121 eta 727 (stub units 22) phi 4076; 7 stubs tested; premuon valid 1 quality 33; final tk muon on this track 1 (nStations 1)
+    L0 barrelprop 1 DT wh 1 sec 4 st 1 etaQ 3: c1 stub 386 prop 375 d 11/14 m1 | c2 stub -3 prop -85 d 31/15 m0 | eta1 stub 12821 d 1/10 m1 | eta2 stub 20933 d 31/9 m0 | prop eta 22 | q 30
+    premuon stub IDs [np.int64(272), np.int64(4095), np.int64(4095), np.int64(4095), np.int64(4095)] quality 33: kept in cleanAll
+  [fix] converted track #82: hw pt 121 eta 727 (stub units 22) phi 4076; 7 stubs tested; premuon valid 1 quality 33; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 1 sec 4 st 1 etaQ 3: c1 stub 386 prop 375 d 11/14 m1 | c2 stub -3 prop -85 d 31/15 m0 | eta1 stub 25 d 3/10 m1 | eta2 stub 24 d 2/9 m1 | prop eta 22 | q 30
+    premuon stub IDs [np.int64(272), np.int64(4095), np.int64(4095), np.int64(4095), np.int64(4095)] quality 33: discarded in cleanAll
+      shares layers [0] with premuon pt 2.59375 eta 0.492408 phi 0.946466 quality 93 (kept); nearest truth muon tp 0 pt 3.83 dR 2.179
+      shares layers [0] with premuon pt 2.40625 eta 0.570641 phi -2.41755 quality 31 (discarded); nearest truth muon tp 1 pt 4.24 dR 0.736
+
+=== lost  evt 174720 (0b990667 entry 105) tp 1: pt 4.238 eta +0.911 phi -1.766 q -1  rprod 0.072 cm  sim DT st 2 CSC st 1  own DT seg st 12.0  nl1trk 1
+  L1 track idx 129.0: pt 4.191 eta +0.916 phi -1.768 nstubs 6.0 z0 -1.79 phiSector 7.0 curvature -7445  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #122: hw pt 134 eta 1195 (stub units 37) phi -2307; 8 stubs tested; premuon valid 1 quality 65; final tk muon on this track 1 (nStations 1)
+    L4 barrelprop 0 EC wh 3 sec 31 st 1 etaQ 3: c1 stub -177 prop -173 d 4/15 m1 | c2 stub -177 prop -185 d 8/15 m1 | eta1 stub 39 d 2/15 m1 | eta2 stub 41 d 4/15 m1 | prop eta 37 | q 61
+    L0 barrelprop 1 DT wh 2 sec 10 st 1 etaQ 3: c1 stub -186 prop -180 d 6/13 m1 | c2 stub 2 prop 58 d 31/15 m0 | eta1 stub 21145 d 31/9 m0 | eta2 stub -30317 d 31/9 m0 | prop eta 37 | q 0
+    L1 barrelprop 1 DT wh 2 sec 10 st 2 etaQ 3: c1 stub -179 prop -174 d 5/14 m1 | c2 stub 1 prop 30 d 29/15 m0 | eta1 stub 25252 d 31/10 m0 | eta2 stub -27948 d 31/10 m0 | prop eta 37 | q 0
+    premuon stub IDs [np.int64(4095), np.int64(4095), np.int64(4095), np.int64(4095), np.int64(892)] quality 65: kept in cleanAll
+  [fix] converted track #122: hw pt 134 eta 1195 (stub units 37) phi -2307; 8 stubs tested; premuon valid 1 quality 127; final tk muon on this track 0
+    L4 barrelprop 0 EC wh 3 sec 31 st 1 etaQ 3: c1 stub -177 prop -173 d 4/15 m1 | c2 stub -177 prop -185 d 8/15 m1 | eta1 stub 39 d 2/15 m1 | eta2 stub 41 d 4/15 m1 | prop eta 37 | q 61
+    L0 barrelprop 1 DT wh 2 sec 10 st 1 etaQ 3: c1 stub -186 prop -180 d 6/13 m1 | c2 stub 2 prop 58 d 31/15 m0 | eta1 stub 38 d 1/9 m1 | eta2 stub -33 d 31/9 m0 | prop eta 37 | q 31
+    L1 barrelprop 1 DT wh 2 sec 10 st 2 etaQ 3: c1 stub -179 prop -174 d 5/14 m1 | c2 stub 1 prop 30 d 29/15 m0 | eta1 stub 38 d 1/10 m1 | eta2 stub -31 d 31/10 m0 | prop eta 37 | q 31
+    premuon stub IDs [np.int64(552), np.int64(552), np.int64(4095), np.int64(4095), np.int64(892)] quality 127: discarded in cleanAll
+      shares layers [1] with premuon pt 3.28125 eta -0.395 phi -2.31938 quality 32 (discarded); nearest truth muon tp 2 pt 0.58 dR 1.090
+      shares layers [0] with premuon pt 3.21875 eta -1.00092 phi -2.17518 quality 32 (discarded); nearest truth muon tp 2 pt 0.58 dR 1.259
+      shares layers [0, 1, 4] with premuon pt 3.53125 eta 1.04848 phi -0.336709 quality 157 (kept); nearest truth muon tp 1 pt 4.24 dR 1.435
+
+=== lost  evt 26698 (1016be8b entry 77) tp 1: pt 5.622 eta +0.917 phi -2.286 q -1  rprod 0.003 cm  sim DT st 2 CSC st 1  own DT seg st 12.0  nl1trk 1
+  L1 track idx 93.0: pt 5.609 eta +0.916 phi -2.285 nstubs 5.0 z0 +1.55 phiSector 6.0 curvature -5563  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #85: hw pt 180 eta 1195 (stub units 37) phi -2981; 10 stubs tested; premuon valid 1 quality 35; final tk muon on this track 1 (nStations 1)
+    L4 barrelprop 0 EC wh 3 sec 27 st 1 etaQ 3: c1 stub -279 prop -290 d 11/12 m1 | c2 stub -279 prop -299 d 20/12 m0 | eta1 stub 39 d 2/12 m1 | eta2 stub 41 d 4/12 m1 | prop eta 37 | q 30
+    L0 barrelprop 1 EC wh -5 sec 25 st 1 etaQ 3: c1 stub -328 prop -299 d 29/10 m0 | c2 stub 0 prop 41 d 31/12 m0 | eta1 stub -90 d 31/7 m0 | eta2 stub -91 d 31/7 m0 | prop eta 37 | q 0
+    L0 barrelprop 1 EC wh -5 sec 26 st 1 etaQ 3: c1 stub -323 prop -299 d 24/10 m0 | c2 stub 0 prop 41 d 31/12 m0 | eta1 stub -90 d 31/7 m0 | eta2 stub -91 d 31/7 m0 | prop eta 37 | q 0
+    L0 barrelprop 1 DT wh 2 sec 8 st 1 etaQ 3: c1 stub -288 prop -299 d 11/10 m0 | c2 stub 2 prop 41 d 31/12 m0 | eta1 stub 26526 d 31/7 m0 | eta2 stub -23165 d 31/7 m0 | prop eta 37 | q 0
+    L1 barrelprop 1 DT wh 2 sec 9 st 2 etaQ 3: c1 stub -283 prop -293 d 10/10 m1 | c2 stub 1 prop 23 d 22/14 m0 | eta1 stub 26223 d 31/7 m0 | eta2 stub -28483 d 31/7 m0 | prop eta 37 | q 0
+    premuon stub IDs [np.int64(4095), np.int64(4095), np.int64(4095), np.int64(4095), np.int64(876)] quality 35: kept in cleanAll
+  [fix] converted track #85: hw pt 180 eta 1195 (stub units 37) phi -2981; 10 stubs tested; premuon valid 1 quality 65; final tk muon on this track 0
+    L4 barrelprop 0 EC wh 3 sec 27 st 1 etaQ 3: c1 stub -279 prop -290 d 11/12 m1 | c2 stub -279 prop -299 d 20/12 m0 | eta1 stub 39 d 2/12 m1 | eta2 stub 41 d 4/12 m1 | prop eta 37 | q 30
+    L0 barrelprop 1 EC wh -5 sec 25 st 1 etaQ 3: c1 stub -328 prop -299 d 29/10 m0 | c2 stub 0 prop 41 d 31/12 m0 | eta1 stub -90 d 31/7 m0 | eta2 stub -91 d 31/7 m0 | prop eta 37 | q 0
+    L0 barrelprop 1 EC wh -5 sec 26 st 1 etaQ 3: c1 stub -323 prop -299 d 24/10 m0 | c2 stub 0 prop 41 d 31/12 m0 | eta1 stub -90 d 31/7 m0 | eta2 stub -91 d 31/7 m0 | prop eta 37 | q 0
+    L0 barrelprop 1 DT wh 2 sec 8 st 1 etaQ 3: c1 stub -288 prop -299 d 11/10 m0 | c2 stub 2 prop 41 d 31/12 m0 | eta1 stub 45 d 8/7 m0 | eta2 stub -26 d 31/7 m0 | prop eta 37 | q 0
+    L1 barrelprop 1 DT wh 2 sec 9 st 2 etaQ 3: c1 stub -283 prop -293 d 10/10 m1 | c2 stub 1 prop 23 d 22/14 m0 | eta1 stub 39 d 2/7 m1 | eta2 stub -31 d 31/7 m0 | prop eta 37 | q 30
+    premuon stub IDs [np.int64(4095), np.int64(548), np.int64(4095), np.int64(4095), np.int64(876)] quality 65: discarded in cleanAll
+      shares layers [1] with premuon pt 3.15625 eta -1.08222 phi -0.814544 quality 33 (discarded); nearest truth muon tp 0 pt 3.14 dR 1.649
+      shares layers [1, 4] with premuon pt 2.59375 eta 0.953369 phi -0.391165 quality 93 (kept); nearest truth muon tp 1 pt 5.62 dR 1.895
+
+=== lost  evt 119815 (137ceb36 entry 34) tp 0: pt 3.355 eta -0.809 phi -0.367 q +1  rprod 0.076 cm  sim DT st 1 CSC st 0  own DT seg st 1.0  nl1trk 1
+  L1 track idx 146.0: pt 3.407 eta -0.816 phi -0.365 nstubs 5.0 z0 +6.24 phiSector 8.0 curvature 9157  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #139: hw pt 109 eta -1064 (stub units -33) phi -478; 6 stubs tested; premuon valid 1 quality 34; final tk muon on this track 1 (nStations 1)
+    L0 barrelprop 1 DT wh -2 sec 9 st 1 etaQ 3: c1 stub -206 prop -212 d 6/15 m1 | c2 stub -1 prop -79 d 31/15 m0 | eta1 stub -26910 d 4/15 m1 | eta2 stub -25995 d 31/15 m0 | prop eta -34 | q 31
+    L0 barrelprop 1 DT wh -2 sec 9 st 1 etaQ 3: c1 stub -206 prop -212 d 6/15 m1 | c2 stub 0 prop -79 d 31/15 m0 | eta1 stub -26910 d 4/15 m1 | eta2 stub -25995 d 31/15 m0 | prop eta -34 | q 31
+    premuon stub IDs [np.int64(3620), np.int64(4095), np.int64(4095), np.int64(4095), np.int64(4095)] quality 34: kept in cleanAll
+  [fix] converted track #139: hw pt 109 eta -1064 (stub units -33) phi -478; 6 stubs tested; premuon valid 1 quality 34; final tk muon on this track 0
+    L0 barrelprop 1 DT wh -2 sec 9 st 1 etaQ 3: c1 stub -206 prop -212 d 6/15 m1 | c2 stub -1 prop -79 d 31/15 m0 | eta1 stub -45 d 11/15 m1 | eta2 stub -29 d 5/15 m1 | prop eta -34 | q 31
+    L0 barrelprop 1 DT wh -2 sec 9 st 1 etaQ 3: c1 stub -206 prop -212 d 6/15 m1 | c2 stub 0 prop -79 d 31/15 m0 | eta1 stub -45 d 11/15 m1 | eta2 stub -29 d 5/15 m1 | prop eta -34 | q 31
+    premuon stub IDs [np.int64(3620), np.int64(4095), np.int64(4095), np.int64(4095), np.int64(4095)] quality 34: discarded in cleanAll
+      shares layers [0] with premuon pt 3.75 eta -1.1804 phi -0.602854 quality 35 (kept); nearest truth muon tp 0 pt 3.35 dR 0.440
+
+=== lost (also miss2st)  evt 103403 (13808284 entry 9) tp 0: pt 3.295 eta +0.373 phi +1.337 q +1  rprod 0.047 cm  sim DT st 2 CSC st 0  own DT seg st 12.0  nl1trk 1
+  L1 track idx 28.0: pt 3.277 eta +0.373 phi +1.338 nstubs 6.0 z0 +2.72 phiSector 2.0 curvature 9519  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #26: hw pt 105 eta 486 (stub units 15) phi 1744; 6 stubs tested; premuon valid 1 quality 32; final tk muon on this track 1 (nStations 1)
+    L0 barrelprop 1 DT wh -2 sec 1 st 1 etaQ 0: c1 stub 63 prop 48 d 15/15 m1 | c2 stub 3 prop -105 d 31/15 m0 | eta1 stub -23290 d 9/15 m1 | eta2 stub -32768 d 15/9 m0 | prop eta 15 | q 29
+    L0 barrelprop 1 DT wh 1 sec 0 st 1 etaQ 3: c1 stub 27 prop 48 d 21/15 m0 | c2 stub -6 prop -105 d 31/15 m0 | eta1 stub 9850 d 31/11 m0 | eta2 stub 16080 d 31/9 m0 | prop eta 15 | q 0
+    L1 barrelprop 1 DT wh 1 sec 0 st 2 etaQ 0: c1 stub 14 prop 32 d 18/15 m0 | c2 stub 0 prop -34 d 31/15 m0 | eta1 stub 11730 d 31/15 m0 | eta2 stub 16725 d 31/15 m0 | prop eta 15 | q 0
+    premuon stub IDs [np.int64(3588), np.int64(4095), np.int64(4095), np.int64(4095), np.int64(4095)] quality 32: kept in cleanAll
+  [fix] converted track #26: hw pt 105 eta 486 (stub units 15) phi 1744; 6 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 DT wh -2 sec 1 st 1 etaQ 0: c1 stub 63 prop 48 d 15/15 m1 | c2 stub 3 prop -105 d 31/15 m0 | eta1 stub -41 d 31/15 m0 | eta2 stub -41 d 31/9 m0 | prop eta 15 | q 0
+    L0 barrelprop 1 DT wh 1 sec 0 st 1 etaQ 3: c1 stub 27 prop 48 d 21/15 m0 | c2 stub -6 prop -105 d 31/15 m0 | eta1 stub 19 d 4/11 m1 | eta2 stub 19 d 4/9 m1 | prop eta 15 | q 0
+    L1 barrelprop 1 DT wh 1 sec 0 st 2 etaQ 0: c1 stub 14 prop 32 d 18/15 m0 | c2 stub 0 prop -34 d 31/15 m0 | eta1 stub 19 d 4/15 m1 | eta2 stub 19 d 4/15 m0 | prop eta 15 | q 0
+
+=== lost  evt 105216 (13808284 entry 77) tp 1: pt 2.636 eta +0.349 phi -1.662 q -1  rprod 0.004 cm  sim DT st 0 CSC st 0  own DT seg st none  nl1trk 1
+  L1 track idx 135.0: pt 2.626 eta +0.353 phi -1.663 nstubs 6.0 z0 +0.67 phiSector 7.0 curvature -11881  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #121: hw pt 84 eta 460 (stub units 14) phi -2170; 12 stubs tested; premuon valid 1 quality 33; final tk muon on this track 1 (nStations 1)
+    L1 barrelprop 1 EC wh 5 sec 21 st 3 etaQ 2: c1 stub 0 prop -16 d 16/15 m0 | c2 stub -389 prop -23 d 31/15 m0 | eta1 stub 0 d 14/15 m0 | eta2 stub -85 d 31/15 m0 | prop eta 14 | q 0
+    L1 barrelprop 1 EC wh -4 sec 21 st 3 etaQ 2: c1 stub 0 prop -16 d 16/15 m0 | c2 stub -456 prop -23 d 31/15 m0 | eta1 stub 0 d 14/15 m0 | eta2 stub 70 d 31/15 m0 | prop eta 14 | q 0
+    L0 barrelprop 1 DT wh 2 sec 0 st 1 etaQ 3: c1 stub -19 prop -24 d 5/15 m1 | c2 stub 0 prop 143 d 31/15 m0 | eta1 stub 24597 d 7/13 m1 | eta2 stub 22719 d 31/12 m0 | prop eta 14 | q 31
+    premuon stub IDs [np.int64(512), np.int64(4095), np.int64(4095), np.int64(4095), np.int64(4095)] quality 33: kept in cleanAll
+  [fix] converted track #121: hw pt 84 eta 460 (stub units 14) phi -2170; 12 stubs tested; premuon valid 1 quality 33; final tk muon on this track 0
+    L1 barrelprop 1 EC wh 5 sec 21 st 3 etaQ 2: c1 stub 0 prop -16 d 16/15 m0 | c2 stub -389 prop -23 d 31/15 m0 | eta1 stub 0 d 14/15 m0 | eta2 stub -85 d 31/15 m0 | prop eta 14 | q 0
+    L1 barrelprop 1 EC wh -4 sec 21 st 3 etaQ 2: c1 stub 0 prop -16 d 16/15 m0 | c2 stub -456 prop -23 d 31/15 m0 | eta1 stub 0 d 14/15 m0 | eta2 stub 70 d 31/15 m0 | prop eta 14 | q 0
+    L0 barrelprop 1 DT wh 2 sec 0 st 1 etaQ 3: c1 stub -19 prop -24 d 5/15 m1 | c2 stub 0 prop 143 d 31/15 m0 | eta1 stub 42 d 28/13 m0 | eta2 stub 26 d 12/12 m1 | prop eta 14 | q 31
+    premuon stub IDs [np.int64(512), np.int64(4095), np.int64(4095), np.int64(4095), np.int64(4095)] quality 33: discarded in cleanAll
+      shares layers [0] with premuon pt 2.53125 eta 1.07609 phi -1.32996 quality 33 (discarded); nearest truth muon tp 1 pt 2.64 dR 0.800
+      shares layers [0] with premuon pt 3.53125 eta 1.28394 phi -0.785398 quality 35 (kept); nearest truth muon tp 0 pt 2.74 dR 0.649
+
+=== lost  evt 251701 (2beda93e entry 54) tp 0: pt 5.508 eta +0.540 phi +0.093 q +1  rprod 0.158 cm  sim DT st 4 CSC st 0  own DT seg st 123.0  nl1trk 1
+  L1 track idx 8.0: pt 5.540 eta +0.542 phi +0.090 nstubs 6.0 z0 +1.26 phiSector 0.0 curvature 5631  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #8: hw pt 178 eta 707 (stub units 22) phi 117; 13 stubs tested; premuon valid 1 quality 95; final tk muon on this track 1 (nStations 2)
+    L3 barrelprop 1 DT wh 1 sec 0 st 4 etaQ 0: c1 stub -57 prop -73 d 16/13 m0 | c2 stub 0 prop 14 d 14/15 m1 | eta1 stub 11730 d 31/14 m0 | eta2 stub 12051 d 3/8 m0 | prop eta 22 | q 0
+    L0 barrelprop 1 DT wh 1 sec 11 st 1 etaQ 3: c1 stub -65 prop -64 d 1/9 m1 | c2 stub 1 prop -52 d 31/11 m0 | eta1 stub 11291 d 5/7 m1 | eta2 stub 18981 d 15/6 m0 | prop eta 22 | q 32
+    L0 barrelprop 1 DT wh 1 sec 11 st 1 etaQ 3: c1 stub -54 prop -64 d 10/9 m0 | c2 stub -2 prop -52 d 31/11 m0 | eta1 stub 11291 d 5/7 m1 | eta2 stub 18981 d 15/6 m0 | prop eta 22 | q 0
+    L1 barrelprop 1 DT wh 1 sec 11 st 2 etaQ 3: c1 stub -60 prop -72 d 12/9 m0 | c2 stub -1 prop -32 d 31/12 m0 | eta1 stub 13477 d 31/11 m0 | eta2 stub 19155 d 31/11 m0 | prop eta 22 | q 0
+    L1 barrelprop 1 DT wh 1 sec 11 st 2 etaQ 3: c1 stub -61 prop -72 d 11/9 m0 | c2 stub 0 prop -32 d 31/12 m0 | eta1 stub 13477 d 31/11 m0 | eta2 stub 19155 d 31/11 m0 | prop eta 22 | q 0
+    L2 barrelprop 1 DT wh 1 sec 11 st 3 etaQ 3: c1 stub -63 prop -75 d 12/10 m0 | c2 stub 0 prop -8 d 8/15 m1 | eta1 stub 15922 d 28/12 m0 | eta2 stub 17163 d 11/13 m1 | prop eta 22 | q 0
+    L2 barrelprop 1 DT wh 1 sec 11 st 3 etaQ 3: c1 stub -58 prop -75 d 17/10 m0 | c2 stub 0 prop -8 d 8/15 m1 | eta1 stub 15922 d 28/12 m0 | eta2 stub 17163 d 11/13 m1 | prop eta 22 | q 0
+    L3 barrelprop 1 DT wh 2 sec 0 st 4 etaQ 0: c1 stub -60 prop -73 d 13/13 m1 | c2 stub 0 prop 14 d 14/15 m1 | eta1 stub 23327 d 9/14 m1 | eta2 stub 23966 d 31/8 m0 | prop eta 22 | q 58
+    premuon stub IDs [np.int64(300), np.int64(4095), np.int64(4095), np.int64(512), np.int64(4095)] quality 95: kept in cleanAll
+  [fix] converted track #8: hw pt 178 eta 707 (stub units 22) phi 117; 13 stubs tested; premuon valid 1 quality 95; final tk muon on this track 0
+    L3 barrelprop 1 DT wh 1 sec 0 st 4 etaQ 0: c1 stub -57 prop -73 d 16/13 m0 | c2 stub 0 prop 14 d 14/15 m1 | eta1 stub 14 d 8/14 m1 | eta2 stub 14 d 8/8 m0 | prop eta 22 | q 0
+    L0 barrelprop 1 DT wh 1 sec 11 st 1 etaQ 3: c1 stub -65 prop -64 d 1/9 m1 | c2 stub 1 prop -52 d 31/11 m0 | eta1 stub 22 d 0/7 m1 | eta2 stub 22 d 0/6 m1 | prop eta 22 | q 32
+    L0 barrelprop 1 DT wh 1 sec 11 st 1 etaQ 3: c1 stub -54 prop -64 d 10/9 m0 | c2 stub -2 prop -52 d 31/11 m0 | eta1 stub 22 d 0/7 m1 | eta2 stub 22 d 0/6 m1 | prop eta 22 | q 0
+    L1 barrelprop 1 DT wh 1 sec 11 st 2 etaQ 3: c1 stub -60 prop -72 d 12/9 m0 | c2 stub -1 prop -32 d 31/12 m0 | eta1 stub 22 d 0/11 m1 | eta2 stub 22 d 0/11 m1 | prop eta 22 | q 0
+    L1 barrelprop 1 DT wh 1 sec 11 st 2 etaQ 3: c1 stub -61 prop -72 d 11/9 m0 | c2 stub 0 prop -32 d 31/12 m0 | eta1 stub 22 d 0/11 m1 | eta2 stub 22 d 0/11 m1 | prop eta 22 | q 0
+    L2 barrelprop 1 DT wh 1 sec 11 st 3 etaQ 3: c1 stub -63 prop -75 d 12/10 m0 | c2 stub 0 prop -8 d 8/15 m1 | eta1 stub 22 d 0/12 m1 | eta2 stub 20 d 2/13 m1 | prop eta 22 | q 0
+    L2 barrelprop 1 DT wh 1 sec 11 st 3 etaQ 3: c1 stub -58 prop -75 d 17/10 m0 | c2 stub 0 prop -8 d 8/15 m1 | eta1 stub 22 d 0/12 m1 | eta2 stub 20 d 2/13 m1 | prop eta 22 | q 0
+    L3 barrelprop 1 DT wh 2 sec 0 st 4 etaQ 0: c1 stub -60 prop -73 d 13/13 m1 | c2 stub 0 prop 14 d 14/15 m1 | eta1 stub 27 d 5/14 m1 | eta2 stub 27 d 5/8 m0 | prop eta 22 | q 58
+    premuon stub IDs [np.int64(300), np.int64(4095), np.int64(4095), np.int64(512), np.int64(4095)] quality 95: discarded in cleanAll
+      shares layers [0, 3] with premuon pt 9.1875 eta 0.393466 phi -0.671884 quality 199 (kept); nearest truth muon tp 1 pt 9.03 dR 0.001
+
+=== miss2st v2 file  evt 268178 (00916ac8 entry 75) tp 1: pt 3.417 eta -0.766 phi -1.437 q -1  rprod 0.013 cm  sim DT st 2 CSC st 0  own DT seg st none  nl1trk 1
+  L1 track idx 142.0: pt 3.420 eta -0.772 phi -1.435 nstubs 6.0 z0 +4.31 phiSector 7.0 curvature -9123  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #129: hw pt 109 eta -1006 (stub units -31) phi -1873; 4 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 DT wh -2 sec 11 st 1 etaQ 3: c1 stub -101 prop -81 d 20/15 m0 | c2 stub 3 prop 93 d 31/15 m0 | eta1 stub -20317 d 31/15 m0 | eta2 stub 25810 d 14/15 m1 | prop eta -32 | q 0
+    L1 barrelprop 1 DT wh -2 sec 11 st 2 etaQ 3: c1 stub -96 prop -76 d 20/15 m0 | c2 stub -1 prop 0 d 1/15 m1 | eta1 stub -25208 d 31/14 m0 | eta2 stub 14100 d 31/13 m0 | prop eta -32 | q 0
+  [fix] converted track #129: hw pt 109 eta -1006 (stub units -31) phi -1873; 4 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 DT wh -2 sec 11 st 1 etaQ 3: c1 stub -101 prop -81 d 20/15 m0 | c2 stub 3 prop 93 d 31/15 m0 | eta1 stub -37 d 5/15 m1 | eta2 stub 29 d 31/15 m0 | prop eta -32 | q 0
+    L1 barrelprop 1 DT wh -2 sec 11 st 2 etaQ 3: c1 stub -96 prop -76 d 20/15 m0 | c2 stub -1 prop 0 d 1/15 m1 | eta1 stub -38 d 6/14 m1 | eta2 stub 17 d 31/13 m0 | prop eta -32 | q 0
+
+=== miss2st v2 file  evt 268666 (00916ac8 entry 96) tp 0: pt 3.888 eta -0.065 phi +0.469 q +1  rprod 0.069 cm  sim DT st 2 CSC st 0  own DT seg st 12.0  nl1trk 1
+  L1 track idx 18.0: pt 3.888 eta -0.069 phi +0.471 nstubs 6.0 z0 -4.01 phiSector 1.0 curvature 8023  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #18: hw pt 124 eta -90 (stub units -2) phi 613; 10 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 0 sec 11 st 1 etaQ 3: c1 stub -56 prop -52 d 4/14 m1 | c2 stub -3 prop -80 d 31/15 m0 | eta1 stub -2572 d 9/6 m0 | eta2 stub -6443 d 31/8 m0 | prop eta -3 | q 0
+    L1 barrelprop 1 DT wh 0 sec 11 st 2 etaQ 3: c1 stub -66 prop -64 d 2/13 m1 | c2 stub -2 prop -39 d 31/15 m0 | eta1 stub -3008 d 31/15 m0 | eta2 stub -2620 d 31/15 m0 | prop eta -3 | q 0
+  [fix] converted track #18: hw pt 124 eta -90 (stub units -2) phi 613; 10 stubs tested; premuon valid 1 quality 66; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 0 sec 11 st 1 etaQ 3: c1 stub -56 prop -52 d 4/14 m1 | c2 stub -3 prop -80 d 31/15 m0 | eta1 stub -5 d 2/6 m1 | eta2 stub -7 d 4/8 m1 | prop eta -3 | q 31
+    L1 barrelprop 1 DT wh 0 sec 11 st 2 etaQ 3: c1 stub -66 prop -64 d 2/13 m1 | c2 stub -2 prop -39 d 31/15 m0 | eta1 stub -5 d 2/15 m1 | eta2 stub -3 d 0/15 m1 | prop eta -3 | q 32
+    premuon stub IDs [np.int64(44), np.int64(44), np.int64(4095), np.int64(4095), np.int64(4095)] quality 66: discarded in cleanAll
+      shares layers [0, 1] with premuon pt 3.78125 eta -0.304495 phi 0.51235 quality 66 (discarded); nearest truth muon tp 0 pt 3.89 dR 0.243
+
+  NOTE 2 L1 tracks with pt 3.2434; taking the one nearest the truth direction (dR 0.002, 2.301)
+=== miss2st v2 file  evt 179803 (01be2cce entry 61) tp 2: pt 3.244 eta +0.512 phi +0.803 q -1  rprod 0.002 cm  sim DT st 2 CSC st 0  own DT seg st none  nl1trk 1
+  L1 track idx 29.0: pt 3.243 eta +0.513 phi +0.803 nstubs 6.0 z0 -5.65 phiSector 1.0 curvature -9620  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #29: hw pt 104 eta 669 (stub units 20) phi 1046; 7 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 1 sec 3 st 1 etaQ 3: c1 stub 273 prop 300 d 27/15 m0 | c2 stub -2 prop 105 d 31/15 m0 | eta1 stub 8566 d 31/11 m0 | eta2 stub 16655 d 5/10 m1 | prop eta 20 | q 0
+    L1 barrelprop 1 DT wh 1 sec 4 st 2 etaQ 3: c1 stub 319 prop 314 d 5/15 m1 | c2 stub 3 prop 29 d 26/15 m0 | eta1 stub 15268 d 31/15 m0 | eta2 stub 15452 d 31/15 m0 | prop eta 20 | q 0
+  [fix] converted track #29: hw pt 104 eta 669 (stub units 20) phi 1046; 7 stubs tested; premuon valid 1 quality 34; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 1 sec 3 st 1 etaQ 3: c1 stub 273 prop 300 d 27/15 m0 | c2 stub -2 prop 105 d 31/15 m0 | eta1 stub 17 d 3/11 m1 | eta2 stub 19 d 1/10 m1 | prop eta 20 | q 0
+    L1 barrelprop 1 DT wh 1 sec 4 st 2 etaQ 3: c1 stub 319 prop 314 d 5/15 m1 | c2 stub 3 prop 29 d 26/15 m0 | eta1 stub 25 d 5/15 m1 | eta2 stub 18 d 2/15 m1 | prop eta 20 | q 31
+    premuon stub IDs [np.int64(4095), np.int64(272), np.int64(4095), np.int64(4095), np.int64(4095)] quality 34: discarded in cleanAll
+      shares layers [1] with premuon pt 6.0 eta 0.436418 phi 2.45897 quality 37 (kept); nearest truth muon tp 1 pt 5.92 dR 0.346
+      shares layers [1] with premuon pt 4.625 eta 0.572942 phi 2.64918 quality 36 (discarded); nearest truth muon tp 1 pt 5.92 dR 0.559
+
+=== miss2st v2 file  evt 180306 (01be2cce entry 76) tp 1: pt 3.377 eta +0.429 phi +1.749 q +1  rprod 0.108 cm  sim DT st 2 CSC st 0  own DT seg st 12.0  nl1trk 1
+  L1 track idx 37.0: pt 3.376 eta +0.427 phi +1.748 nstubs 6.0 z0 -2.37 phiSector 2.0 curvature 9242  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #33: hw pt 108 eta 557 (stub units 17) phi 2278; 9 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 1 sec 1 st 1 etaQ 3: c1 stub 114 prop 124 d 10/15 m1 | c2 stub -5 prop -100 d 31/15 m0 | eta1 stub 11203 d 31/11 m0 | eta2 stub 21561 d 31/10 m0 | prop eta 17 | q 0
+    L1 barrelprop 1 DT wh 1 sec 1 st 2 etaQ 3: c1 stub 100 prop 109 d 9/15 m1 | c2 stub -2 prop -42 d 31/15 m0 | eta1 stub 13873 d 31/15 m0 | eta2 stub 23472 d 31/15 m0 | prop eta 17 | q 0
+  [fix] converted track #33: hw pt 108 eta 557 (stub units 17) phi 2278; 9 stubs tested; premuon valid 1 quality 63; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 1 sec 1 st 1 etaQ 3: c1 stub 114 prop 124 d 10/15 m1 | c2 stub -5 prop -100 d 31/15 m0 | eta1 stub 22 d 5/11 m1 | eta2 stub 25 d 8/10 m1 | prop eta 17 | q 30
+    L1 barrelprop 1 DT wh 1 sec 1 st 2 etaQ 3: c1 stub 100 prop 109 d 9/15 m1 | c2 stub -2 prop -42 d 31/15 m0 | eta1 stub 23 d 6/15 m1 | eta2 stub 27 d 10/15 m1 | prop eta 17 | q 30
+    premuon stub IDs [np.int64(260), np.int64(260), np.int64(4095), np.int64(4095), np.int64(4095)] quality 63: discarded in cleanAll
+      shares layers [0, 1] with premuon pt 2.28125 eta 0.528456 phi 2.22274 quality 63 (discarded); nearest truth muon tp 1 pt 3.38 dR 0.484
+
+=== miss2st v2 file  evt 180671 (01be2cce entry 92) tp 1: pt 3.764 eta +0.407 phi +1.393 q -1  rprod 0.019 cm  sim DT st 3 CSC st 0  own DT seg st 123.0  nl1trk 1
+  L1 track idx 34.0: pt 3.786 eta +0.408 phi +1.393 nstubs 6.0 z0 +3.02 phiSector 2.0 curvature -8241  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #31: hw pt 121 eta 531 (stub units 16) phi 1815; 10 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 1 sec 4 st 1 etaQ 3: c1 stub 358 prop 360 d 2/14 m1 | c2 stub 4 prop 85 d 31/15 m0 | eta1 stub 7840 d 31/10 m0 | eta2 stub 10293 d 31/8 m0 | prop eta 16 | q 0
+    L0 barrelprop 1 DT wh 1 sec 4 st 1 etaQ 3: c1 stub 340 prop 360 d 20/14 m0 | c2 stub -2 prop 85 d 31/15 m0 | eta1 stub 7840 d 31/10 m0 | eta2 stub 10293 d 31/8 m0 | prop eta 16 | q 0
+    L1 barrelprop 1 DT wh 1 sec 4 st 2 etaQ 0: c1 stub 372 prop 375 d 3/14 m1 | c2 stub 2 prop 41 d 31/15 m0 | eta1 stub 11730 d 31/15 m0 | eta2 stub 16725 d 31/15 m0 | prop eta 16 | q 0
+    L2 barrelprop 1 DT wh 1 sec 4 st 3 etaQ 3: c1 stub 375 prop 372 d 3/15 m1 | c2 stub -1 prop -21 d 20/15 m0 | eta1 stub 9852 d 31/15 m0 | eta2 stub 6577 d 31/15 m0 | prop eta 16 | q 0
+  [fix] converted track #31: hw pt 121 eta 531 (stub units 16) phi 1815; 10 stubs tested; premuon valid 1 quality 99; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 1 sec 4 st 1 etaQ 3: c1 stub 358 prop 360 d 2/14 m1 | c2 stub 4 prop 85 d 31/15 m0 | eta1 stub 15 d 1/10 m1 | eta2 stub 12 d 4/8 m1 | prop eta 16 | q 32
+    L0 barrelprop 1 DT wh 1 sec 4 st 1 etaQ 3: c1 stub 340 prop 360 d 20/14 m0 | c2 stub -2 prop 85 d 31/15 m0 | eta1 stub 15 d 1/10 m1 | eta2 stub 12 d 4/8 m1 | prop eta 16 | q 0
+    L1 barrelprop 1 DT wh 1 sec 4 st 2 etaQ 0: c1 stub 372 prop 375 d 3/14 m1 | c2 stub 2 prop 41 d 31/15 m0 | eta1 stub 19 d 3/15 m1 | eta2 stub 19 d 3/15 m0 | prop eta 16 | q 32
+    L2 barrelprop 1 DT wh 1 sec 4 st 3 etaQ 3: c1 stub 375 prop 372 d 3/15 m1 | c2 stub -1 prop -21 d 20/15 m0 | eta1 stub 14 d 2/15 m1 | eta2 stub 8 d 8/15 m1 | prop eta 16 | q 32
+    premuon stub IDs [np.int64(272), np.int64(272), np.int64(272), np.int64(4095), np.int64(4095)] quality 99: discarded in cleanAll
+      shares layers [0, 1, 2] with premuon pt 2.96875 eta 0.60899 phi 1.02623 quality 128 (kept); nearest truth muon tp 5 pt 0.63 dR 0.236
+      shares layers [1, 2] with premuon pt 4.125 eta 0.409573 phi 1.5685 quality 93 (discarded); nearest truth muon tp 1 pt 3.76 dR 0.176
+
+=== miss2st random  evt 121030 (137ceb36 entry 75) tp 0: pt 3.867 eta -0.334 phi -2.758 q +1  rprod 0.122 cm  sim DT st 2 CSC st 0  own DT seg st 1.0  nl1trk 1
+  L1 track idx 72.0: pt 3.814 eta -0.331 phi -2.757 nstubs 6.0 z0 +5.95 phiSector 5.0 curvature 8180  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #64: hw pt 122 eta -431 (stub units -13) phi -3596; 11 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 DT wh -1 sec 5 st 1 etaQ 3: c1 stub 430 prop 441 d 11/14 m1 | c2 stub -5 prop -85 d 31/15 m0 | eta1 stub -7926 d 24/8 m0 | eta2 stub -12939 d 31/8 m0 | prop eta -14 | q 0
+    L1 barrelprop 1 DT wh -1 sec 5 st 2 etaQ 0: c1 stub 414 prop 429 d 15/14 m0 | c2 stub -2 prop -38 d 31/15 m0 | eta1 stub -11697 d 31/15 m0 | eta2 stub -16678 d 24/15 m0 | prop eta -14 | q 0
+  [fix] converted track #64: hw pt 122 eta -431 (stub units -13) phi -3596; 11 stubs tested; premuon valid 1 quality 33; final tk muon on this track 0
+    L0 barrelprop 1 DT wh -1 sec 5 st 1 etaQ 3: c1 stub 430 prop 441 d 11/14 m1 | c2 stub -5 prop -85 d 31/15 m0 | eta1 stub -16 d 2/8 m1 | eta2 stub -15 d 1/8 m1 | prop eta -14 | q 30
+    L1 barrelprop 1 DT wh -1 sec 5 st 2 etaQ 0: c1 stub 414 prop 429 d 15/14 m0 | c2 stub -2 prop -38 d 31/15 m0 | eta1 stub -19 d 5/15 m1 | eta2 stub -19 d 5/15 m0 | prop eta -14 | q 0
+    premuon stub IDs [np.int64(3860), np.int64(4095), np.int64(4095), np.int64(4095), np.int64(4095)] quality 33: discarded in cleanAll
+      shares layers [0] with premuon pt 2.65625 eta -0.566039 phi 1.18423 quality 34 (kept); nearest truth muon tp 0 pt 3.87 dR 2.352
+
+=== miss2st random  evt 121708 (137ceb36 entry 107) tp 2: pt 4.888 eta -0.522 phi -1.781 q -1  rprod 0.062 cm  sim DT st 3 CSC st 0  own DT seg st 234.0  nl1trk 0
+  L1 track: 0 candidates with pt -1.0000 (tp_l1trk_pt). FIXME no unique L1 track
+=== miss2st random  evt 250803 (2beda93e entry 29) tp 1: pt 3.756 eta -0.385 phi +0.321 q -1  rprod 0.036 cm  sim DT st 3 CSC st 0  own DT seg st none  nl1trk 1
+  L1 track idx 28.0: pt 3.767 eta -0.388 phi +0.322 nstubs 6.0 z0 -4.54 phiSector 1.0 curvature -8284  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #26: hw pt 120 eta -505 (stub units -15) phi 420; 12 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L1 barrelprop 1 DT wh -1 sec 3 st 2 etaQ 3: c1 stub 226 prop 201 d 25/14 m0 | c2 stub 2 prop 41 d 31/15 m0 | eta1 stub -9586 d 31/15 m0 | eta2 stub -6149 d 11/15 m1 | prop eta -16 | q 0
+    L2 barrelprop 1 DT wh -1 sec 3 st 3 etaQ 3: c1 stub 229 prop 200 d 29/15 m0 | c2 stub 0 prop -22 d 22/15 m0 | eta1 stub -9940 d 31/15 m0 | eta2 stub 2727 d 31/15 m0 | prop eta -16 | q 0
+  [fix] converted track #26: hw pt 120 eta -505 (stub units -15) phi 420; 12 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L1 barrelprop 1 DT wh -1 sec 3 st 2 etaQ 3: c1 stub 226 prop 201 d 25/14 m0 | c2 stub 2 prop 41 d 31/15 m0 | eta1 stub -16 d 0/15 m1 | eta2 stub -7 d 9/15 m1 | prop eta -16 | q 0
+    L2 barrelprop 1 DT wh -1 sec 3 st 3 etaQ 3: c1 stub 229 prop 200 d 29/15 m0 | c2 stub 0 prop -22 d 22/15 m0 | eta1 stub -14 d 2/15 m1 | eta2 stub 3 d 19/15 m0 | prop eta -16 | q 0
+
+=== miss2st random  evt 251788 (2beda93e entry 58) tp 1: pt 4.236 eta +0.425 phi -0.741 q +1  rprod 0.018 cm  sim DT st 2 CSC st 0  own DT seg st 1.0  nl1trk 1
+  L1 track idx 149.0: pt 4.295 eta +0.427 phi -0.742 nstubs 6.0 z0 -6.36 phiSector 8.0 curvature 7264  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #137: hw pt 137 eta 557 (stub units 17) phi -969; 10 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 1 sec 9 st 1 etaQ 3: c1 stub -247 prop -233 d 14/12 m0 | c2 stub -4 prop -72 d 31/15 m0 | eta1 stub 8842 d 31/9 m0 | eta2 stub 14784 d 31/8 m0 | prop eta 17 | q 0
+    L1 barrelprop 1 DT wh 1 sec 9 st 2 etaQ 3: c1 stub -259 prop -244 d 15/12 m0 | c2 stub -2 prop -42 d 31/15 m0 | eta1 stub 10681 d 31/15 m0 | eta2 stub 16562 d 31/15 m0 | prop eta 17 | q 0
+  [fix] converted track #137: hw pt 137 eta 557 (stub units 17) phi -969; 10 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 1 sec 9 st 1 etaQ 3: c1 stub -247 prop -233 d 14/12 m0 | c2 stub -4 prop -72 d 31/15 m0 | eta1 stub 17 d 0/9 m1 | eta2 stub 17 d 0/8 m1 | prop eta 17 | q 0
+    L1 barrelprop 1 DT wh 1 sec 9 st 2 etaQ 3: c1 stub -259 prop -244 d 15/12 m0 | c2 stub -2 prop -42 d 31/15 m0 | eta1 stub 18 d 1/15 m1 | eta2 stub 19 d 2/15 m1 | prop eta 17 | q 0
+
+=== miss2st random  evt 252842 (2beda93e entry 101) tp 0: pt 4.031 eta +0.386 phi +1.146 q +1  rprod 0.033 cm  sim DT st 2 CSC st 0  own DT seg st none  nl1trk 1
+  L1 track idx 35.0: pt 4.051 eta +0.389 phi +1.148 nstubs 6.0 z0 +1.14 phiSector 2.0 curvature 7701  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #31: hw pt 130 eta 508 (stub units 15) phi 1496; 5 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 1 sec 0 st 1 etaQ 3: c1 stub 42 prop 65 d 23/13 m0 | c2 stub -4 prop -78 d 31/15 m0 | eta1 stub 9238 d 7/9 m1 | eta2 stub 13875 d 31/7 m0 | prop eta 15 | q 0
+    L1 barrelprop 1 DT wh 1 sec 0 st 2 etaQ 3: c1 stub 30 prop 53 d 23/13 m0 | c2 stub -2 prop -41 d 31/15 m0 | eta1 stub 10769 d 2/15 m1 | eta2 stub 13140 d 31/15 m0 | prop eta 15 | q 0
+  [fix] converted track #31: hw pt 130 eta 508 (stub units 15) phi 1496; 5 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+    L0 barrelprop 1 DT wh 1 sec 0 st 1 etaQ 3: c1 stub 42 prop 65 d 23/13 m0 | c2 stub -4 prop -78 d 31/15 m0 | eta1 stub 18 d 3/9 m1 | eta2 stub 16 d 1/7 m1 | prop eta 15 | q 0
+    L1 barrelprop 1 DT wh 1 sec 0 st 2 etaQ 3: c1 stub 30 prop 53 d 23/13 m0 | c2 stub -2 prop -41 d 31/15 m0 | eta1 stub 18 d 3/15 m1 | eta2 stub 15 d 0/15 m1 | prop eta 15 | q 0
+
+=== miss2st random  evt 252974 (2beda93e entry 107) tp 0: pt 3.389 eta +0.374 phi -0.370 q +1  rprod 0.223 cm  sim DT st 2 CSC st 0  own DT seg st none  nl1trk 1
+  L1 track idx 159.0: pt 3.327 eta +0.377 phi -0.366 nstubs 5.0 z0 -0.67 phiSector 8.0 curvature 9376  GMT input (pt >= 2, >= 4 stubs) 1.0
+  [rel] converted track #145: hw pt 106 eta 491 (stub units 15) phi -479; 7 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+  [fix] converted track #145: hw pt 106 eta 491 (stub units 15) phi -479; 7 stubs tested; premuon valid 0 quality 0; final tk muon on this track 0
+
+PY END rc=0
+Mon Dec 14 17:42:41 PST 2026

@@ -1,0 +1,18 @@
+Mon Dec 14 17:39:53 PST 2026
+python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-fix-misses/code/check_stub_address.py /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-fix-misses/out
+lost a_tps: stubs 131 (by type {0: 101, 1: 30}), (evt, layer, address) groups 130, with > 1 stub 1, with > 1 distinct coord1 0; exact duplicate stub rows 0
+lost b_tps: stubs 131 (by type {0: 101, 1: 30}), (evt, layer, address) groups 130, with > 1 stub 1, with > 1 distinct coord1 0; exact duplicate stub rows 0
+  duplicate rows, first 6:
+Empty DataFrame
+Columns: [evt, type, etaRegion, phiRegion, depth, tfLayer, id, coord1, coord2, eta1, eta2, etaQuality, offline_eta1, address]
+Index: []
+miss a_tps: stubs 132 (by type {0: 87, 1: 45}), (evt, layer, address) groups 130, with > 1 stub 2, with > 1 distinct coord1 1; exact duplicate stub rows 0
+miss b_tps: stubs 132 (by type {0: 87, 1: 45}), (evt, layer, address) groups 130, with > 1 stub 2, with > 1 distinct coord1 1; exact duplicate stub rows 0
+389  250803  0 -5  1  3  1  0  0  1 -72 -70  3  2820
+390  250803  0 -5  1  3  1  0  2  1 -72 -70  3  2820
+  duplicate rows, first 6:
+Empty DataFrame
+Columns: [evt, type, etaRegion, phiRegion, depth, tfLayer, id, coord1, coord2, eta1, eta2, etaQuality, offline_eta1, address]
+Index: []
+PY END rc=0
+Mon Dec 14 17:39:54 PST 2026

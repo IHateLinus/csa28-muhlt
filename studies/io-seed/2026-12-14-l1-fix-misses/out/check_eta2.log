@@ -1,0 +1,57 @@
+Mon Dec 14 17:45:32 PST 2026
+python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-fix-misses/code/check_eta2.py /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-fix-misses/out
+barrel tps stubs (fixed) by etaQuality: {3: 59, 0: 16}
+etaQuality 3: per wheel and station, n, median eta1, median eta2, median eta2 - eta1, n opposite sign (|eta1| > 3)
+  wheel -2 st 1: n 4, eta1 -41, eta2 +0, d +41, flips 2
+  wheel -2 st 2: n 2, eta1 -38, eta2 +20, d +58, flips 2
+  wheel -1 st 1: n 2, eta1 -16, eta2 -18, d -2, flips 0
+  wheel -1 st 2: n 3, eta1 -17, eta2 -16, d +2, flips 0
+  wheel -1 st 3: n 3, eta1 -14, eta2 -11, d +4, flips 1
+  wheel +0 st 1: n 4, eta1 -6, eta2 -6, d -0, flips 0
+  wheel +0 st 2: n 6, eta1 -2, eta2 -2, d -2, flips 0
+  wheel +0 st 3: n 1, eta1 -6, eta2 -8, d -2, flips 0
+  wheel +1 st 1: n 10, eta1 +18, eta2 +19, d +0, flips 0
+  wheel +1 st 2: n 8, eta1 +20, eta2 +18, d +0, flips 0
+  wheel +1 st 3: n 5, eta1 +17, eta2 +19, d -2, flips 0
+  wheel +2 st 1: n 7, eta1 +41, eta2 -6, d -46, flips 4
+  wheel +2 st 2: n 3, eta1 +38, eta2 -31, d -69, flips 2
+  wheel +2 st 3: n 1, eta1 +33, eta2 +34, d +1, flips 0
+wheel sums:
+  wheel -2: n 6, opposite sign 4, |eta2 - eta1| <= 3: 0
+  wheel -1: n 8, opposite sign 1, |eta2 - eta1| <= 3: 4
+  wheel +0: n 11, opposite sign 0, |eta2 - eta1| <= 3: 11
+  wheel +1: n 23, opposite sign 0, |eta2 - eta1| <= 3: 20
+  wheel +2: n 11, opposite sign 6, |eta2 - eta1| <= 3: 2
+        evt  etaRegion  phiRegion  depth  eta1  eta2  offline_eta1  offline_eta2
+52   166074         -1          4      3   -10   -11   -173.469543     -0.274933
+95   166484         -1          3      1   -17   -22   -196.540833     -0.586182
+96   166484         -1          4      2   -17   -16   -234.375000     -0.420563
+97   166484          0          3      1     7     7     86.151123      0.184784
+98   166484          0          3      2     8     8    104.141235      0.213745
+145  174108         -2          7      1   -37    29   -468.132019      0.803650
+146  174108         -2          7      2   -38    24   -566.940308      0.629364
+187  174720          1          4      1    25    24    293.449402      0.638824
+190  174720          2         10      1    38   -33    483.970642     -0.925201
+191  174720          2         10      2    38   -31    577.972412     -0.852905
+261   26698          2          3      1    41    12    537.025452      0.309479
+262   26698          2          8      1    45   -26    607.131958     -0.706940
+263   26698          2          9      2    39   -31    600.196838     -0.869232
+295  119815         -2          9      1   -45   -29   -615.921021     -0.793304
+296  119815         -2          9      1   -45   -29   -615.921021     -0.793304
+334  103403          1          0      1    19    19    225.448608      0.490723
+386  105216          2          0      1    42    26    562.980652      0.693329
+452  251701          1         11      1    22    22    258.430481      0.579254
+453  251701          1         11      1    22    22    258.430481      0.579254
+454  251701          1         11      2    22    22    308.464050      0.584564
+455  251701          1         11      2    22    22    308.464050      0.584564
+456  251701          1         11      3    22    20    364.425659      0.523773
+457  251701          1         11      3    22    20    364.425659      0.523773
+22   268178         -2         11      1   -37    29   -465.019226      0.787659
+23   268178         -2         11      2   -38    17   -576.965332      0.430298
+70   268666          0         11      1    -5    -7    -58.868408     -0.196625
+71   268666          0         11      2    -5    -3    -68.847656     -0.079956
+72   268666          2          3      1    41   -22    535.011292     -0.589325
+74   268666          2         10      1    40    -6    525.970459     -0.154327
+115  179803          1          3      1    17    19    196.060181      0.508270
+PY END rc=0
+Mon Dec 14 17:45:33 PST 2026

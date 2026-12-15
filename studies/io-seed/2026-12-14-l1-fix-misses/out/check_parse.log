@@ -1,0 +1,45 @@
+Mon Dec 14 17:41:50 PST 2026
+python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-fix-misses/code/check_parse.py /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-fix-misses/out
+lost evt 26698 fix: valid premuons 7, in cleanAll 7, kept 4, output tk muons 4, output subset of kept True -> OK
+lost evt 26698 rel: valid premuons 5, in cleanAll 5, kept 4, output tk muons 4, output subset of kept True -> OK
+lost evt 103403 fix: valid premuons 9, in cleanAll 9, kept 7, output tk muons 7, output subset of kept True -> OK
+lost evt 103403 rel: valid premuons 11, in cleanAll 11, kept 7, output tk muons 7, output subset of kept True -> OK
+lost evt 105216 fix: valid premuons 8, in cleanAll 8, kept 5, output tk muons 5, output subset of kept True -> OK
+lost evt 105216 rel: valid premuons 6, in cleanAll 6, kept 5, output tk muons 5, output subset of kept True -> OK
+lost evt 119815 fix: valid premuons 4, in cleanAll 4, kept 1, output tk muons 1, output subset of kept True -> OK
+lost evt 119815 rel: valid premuons 3, in cleanAll 3, kept 1, output tk muons 1, output subset of kept True -> OK
+lost evt 166074 fix: valid premuons 12, in cleanAll 12, kept 7, output tk muons 7, output subset of kept True -> OK
+lost evt 166074 rel: valid premuons 11, in cleanAll 11, kept 7, output tk muons 7, output subset of kept True -> OK
+lost evt 166484 fix: valid premuons 8, in cleanAll 8, kept 5, output tk muons 5, output subset of kept True -> OK
+lost evt 166484 rel: valid premuons 11, in cleanAll 11, kept 8, output tk muons 8, output subset of kept True -> OK
+lost evt 174108 fix: valid premuons 4, in cleanAll 4, kept 1, output tk muons 1, output subset of kept True -> OK
+lost evt 174108 rel: valid premuons 6, in cleanAll 6, kept 2, output tk muons 2, output subset of kept True -> OK
+lost evt 174720 fix: valid premuons 7, in cleanAll 7, kept 2, output tk muons 2, output subset of kept True -> OK
+lost evt 174720 rel: valid premuons 5, in cleanAll 5, kept 2, output tk muons 2, output subset of kept True -> OK
+lost evt 251701 fix: valid premuons 12, in cleanAll 12, kept 6, output tk muons 6, output subset of kept True -> OK
+lost evt 251701 rel: valid premuons 14, in cleanAll 14, kept 9, output tk muons 9, output subset of kept True -> OK
+miss evt 121030 fix: valid premuons 5, in cleanAll 5, kept 3, output tk muons 3, output subset of kept True -> OK
+miss evt 121030 rel: valid premuons 5, in cleanAll 5, kept 4, output tk muons 4, output subset of kept True -> OK
+miss evt 121708 fix: valid premuons 11, in cleanAll 11, kept 6, output tk muons 6, output subset of kept True -> OK
+miss evt 121708 rel: valid premuons 11, in cleanAll 11, kept 6, output tk muons 6, output subset of kept True -> OK
+miss evt 179803 fix: valid premuons 6, in cleanAll 6, kept 3, output tk muons 3, output subset of kept True -> OK
+miss evt 179803 rel: valid premuons 5, in cleanAll 5, kept 3, output tk muons 3, output subset of kept True -> OK
+miss evt 180306 fix: valid premuons 4, in cleanAll 4, kept 1, output tk muons 1, output subset of kept True -> OK
+miss evt 180306 rel: valid premuons 2, in cleanAll 2, kept 2, output tk muons 2, output subset of kept True -> OK
+miss evt 180671 fix: valid premuons 11, in cleanAll 11, kept 7, output tk muons 7, output subset of kept True -> OK
+miss evt 180671 rel: valid premuons 8, in cleanAll 8, kept 4, output tk muons 4, output subset of kept True -> OK
+miss evt 250803 fix: valid premuons 9, in cleanAll 9, kept 4, output tk muons 4, output subset of kept True -> OK
+miss evt 250803 rel: valid premuons 8, in cleanAll 8, kept 4, output tk muons 4, output subset of kept True -> OK
+miss evt 251788 fix: valid premuons 4, in cleanAll 4, kept 3, output tk muons 3, output subset of kept True -> OK
+miss evt 251788 rel: valid premuons 6, in cleanAll 6, kept 4, output tk muons 4, output subset of kept True -> OK
+miss evt 252842 fix: valid premuons 6, in cleanAll 6, kept 4, output tk muons 4, output subset of kept True -> OK
+miss evt 252842 rel: valid premuons 5, in cleanAll 5, kept 3, output tk muons 3, output subset of kept True -> OK
+miss evt 252974 fix: valid premuons 8, in cleanAll 8, kept 3, output tk muons 3, output subset of kept True -> OK
+miss evt 252974 rel: valid premuons 7, in cleanAll 7, kept 4, output tk muons 4, output subset of kept True -> OK
+miss evt 268178 fix: valid premuons 4, in cleanAll 4, kept 4, output tk muons 4, output subset of kept True -> OK
+miss evt 268178 rel: valid premuons 3, in cleanAll 3, kept 3, output tk muons 3, output subset of kept True -> OK
+miss evt 268666 fix: valid premuons 12, in cleanAll 12, kept 5, output tk muons 5, output subset of kept True -> OK
+miss evt 268666 rel: valid premuons 11, in cleanAll 11, kept 7, output tk muons 7, output subset of kept True -> OK
+mismatches 0
+PY END rc=0
+Mon Dec 14 17:41:51 PST 2026
