@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 15 Dec 2026 08:25 PT (session on cgpu-1)
+Last updated: 15 Dec 2026 08:22 PT (session on cgpu-1)
 
 
 ## 15 Dec 2026 session (started 06:44 PT). Read this first, then the 14 Dec handoff below
@@ -12,6 +12,9 @@ Last updated: 15 Dec 2026 08:25 PT (session on cgpu-1)
   - Blind recompute: fresh agent started 08:13 on parts 2 data, variants renamed (key ~/csa28/muhlt/blind-keys/l1-patch-test-2026-12-15.txt, not in the repo folder). Inputs and its REPORT.md in studies/io-seed/2026-12-15-l1-patch-test/recompute-blind/.
   - Part 3: all six variants on all 45 BsToMuMu and 55 MinBias pre5 files (about 100 events each), runner code/runner_all.sh started 08:09, pilot OK 08:11 (1 min 22 s, 1.5 GB). 3 jobs at once (memory cap 110 GB for all yagil, btag uses about 92 GB). Outputs /ceph/users/yagil/muhlt/l1test/out-patch/all/, runner log /ceph/users/yagil/muhlt/l1test/out-patch/all-runner.log. Analysis code/analyze_all.py (tested on the pilot file, rel and fix found flags equal the signal-samples study 368/368).
   - Then: live page update with part 3 and the recompute report.
+- 08:13 blind recompute agrees exactly with patch test part 2 (REPORT.md in recompute-blind/, commit a22c810). Part 2 numbers now checked.
+- His question 08:19 "is coord2 worth the extra complexity?", then (read 08:21) "check if the added ones have been found by outside-in. I suspect not... but OK. it is a bug fix." [D] coord2 scale is treated as a bug fix. Check 08:21: of its 6 gains in 200 events, 3 found by outside-in already (2 overlap, 1 barrel 3.9 GeV), 3 new to the union (barrel 3.4-3.8 GeV). To repeat on the 100-file part 3 (join with overall-eff per_muon_overall.csv).
+- Open, his word: how the 128-thread rule counts (ps lwp count shows 651 for yagil, nearly all internal threads of the btag CMSSW jobs; I started 6 one-thread jobs 08:09 by counting CPU use, flagged as rule broken 08:13).
 - Not committed on purpose: studies/io-match/2026-12-14-duplicates-pureuse changes of 14 Dec 15:31 (two 60 MB track_dup.csv, 15 MB pairs.csv). Too large to push, needs his word.
 
 
