@@ -1,0 +1,225 @@
+sample,region,ptbin,total,no general track,track pT <= 3 GeV,"in cone, < 2 stations pass, reaches >= 2 in sim","in cone, < 2 stations pass, reaches < 2 in sim",tracker muon outside cone,"no L1 muon of either kind, reaches >= 2 in sim","no L1 muon of either kind, reaches < 2 in sim","no tracker muon, SA in reach, track not in windows",other
+BsToMuMu,all,all > 3,1550,32,39,368,100,3,473,515,20,0
+BsToMuMu,all,under 3,1936,11,1903,1,1,0,2,18,0,0
+BsToMuMu,all,3-4,1152,6,39,227,82,1,299,491,7,0
+BsToMuMu,all,4-5,284,7,0,109,10,1,131,19,7,0
+BsToMuMu,all,5-10,104,18,0,28,6,1,40,5,6,0
+BsToMuMu,all,10-40,10,1,0,4,2,0,3,0,0,0
+BsToMuMu,all,40-200,0,0,0,0,0,0,0,0,0,0
+BsToMuMu,all,over 200,0,0,0,0,0,0,0,0,0,0
+BsToMuMu,barrel,all > 3,947,6,14,231,67,1,222,400,6,0
+BsToMuMu,barrel,under 3,762,2,746,0,0,0,0,14,0,0
+BsToMuMu,barrel,3-4,703,0,14,126,49,0,134,380,0,0
+BsToMuMu,barrel,4-5,182,1,0,78,10,0,75,17,1,0
+BsToMuMu,barrel,5-10,54,4,0,23,6,1,12,3,5,0
+BsToMuMu,barrel,10-40,8,1,0,4,2,0,1,0,0,0
+BsToMuMu,barrel,40-200,0,0,0,0,0,0,0,0,0,0
+BsToMuMu,barrel,over 200,0,0,0,0,0,0,0,0,0,0
+BsToMuMu,overlap,all > 3,375,12,4,117,32,0,87,111,12,0
+BsToMuMu,overlap,under 3,342,2,336,0,0,0,0,4,0,0
+BsToMuMu,overlap,3-4,301,0,4,84,32,0,68,108,5,0
+BsToMuMu,overlap,4-5,54,5,0,29,0,0,12,2,6,0
+BsToMuMu,overlap,5-10,19,7,0,4,0,0,6,1,1,0
+BsToMuMu,overlap,10-40,1,0,0,0,0,0,1,0,0,0
+BsToMuMu,overlap,40-200,0,0,0,0,0,0,0,0,0,0
+BsToMuMu,overlap,over 200,0,0,0,0,0,0,0,0,0,0
+BsToMuMu,endcap,all > 3,228,14,21,20,1,2,164,4,2,0
+BsToMuMu,endcap,under 3,832,7,821,1,1,0,2,0,0,0
+BsToMuMu,endcap,3-4,148,6,21,17,1,1,97,3,2,0
+BsToMuMu,endcap,4-5,48,1,0,2,0,1,44,0,0,0
+BsToMuMu,endcap,5-10,31,7,0,1,0,0,22,1,0,0
+BsToMuMu,endcap,10-40,1,0,0,0,0,0,1,0,0,0
+BsToMuMu,endcap,40-200,0,0,0,0,0,0,0,0,0,0
+BsToMuMu,endcap,over 200,0,0,0,0,0,0,0,0,0,0
+Upsilon1S,all,all > 3,54,0,2,11,4,0,23,13,1,0
+Upsilon1S,all,under 3,30,0,30,0,0,0,0,0,0,0
+Upsilon1S,all,3-4,30,0,2,6,2,0,7,12,1,0
+Upsilon1S,all,4-5,10,0,0,3,1,0,6,0,0,0
+Upsilon1S,all,5-10,9,0,0,1,0,0,8,0,0,0
+Upsilon1S,all,10-40,5,0,0,1,1,0,2,1,0,0
+Upsilon1S,all,40-200,0,0,0,0,0,0,0,0,0,0
+Upsilon1S,all,over 200,0,0,0,0,0,0,0,0,0,0
+Upsilon1S,barrel,all > 3,27,0,1,6,4,0,5,11,0,0
+Upsilon1S,barrel,under 3,11,0,11,0,0,0,0,0,0,0
+Upsilon1S,barrel,3-4,19,0,1,3,2,0,2,11,0,0
+Upsilon1S,barrel,4-5,3,0,0,1,1,0,1,0,0,0
+Upsilon1S,barrel,5-10,3,0,0,1,0,0,2,0,0,0
+Upsilon1S,barrel,10-40,2,0,0,1,1,0,0,0,0,0
+Upsilon1S,barrel,40-200,0,0,0,0,0,0,0,0,0,0
+Upsilon1S,barrel,over 200,0,0,0,0,0,0,0,0,0,0
+Upsilon1S,overlap,all > 3,16,0,0,5,0,0,8,2,1,0
+Upsilon1S,overlap,under 3,2,0,2,0,0,0,0,0,0,0
+Upsilon1S,overlap,3-4,7,0,0,3,0,0,2,1,1,0
+Upsilon1S,overlap,4-5,5,0,0,2,0,0,3,0,0,0
+Upsilon1S,overlap,5-10,3,0,0,0,0,0,3,0,0,0
+Upsilon1S,overlap,10-40,1,0,0,0,0,0,0,1,0,0
+Upsilon1S,overlap,40-200,0,0,0,0,0,0,0,0,0,0
+Upsilon1S,overlap,over 200,0,0,0,0,0,0,0,0,0,0
+Upsilon1S,endcap,all > 3,11,0,1,0,0,0,10,0,0,0
+Upsilon1S,endcap,under 3,17,0,17,0,0,0,0,0,0,0
+Upsilon1S,endcap,3-4,4,0,1,0,0,0,3,0,0,0
+Upsilon1S,endcap,4-5,2,0,0,0,0,0,2,0,0,0
+Upsilon1S,endcap,5-10,3,0,0,0,0,0,3,0,0,0
+Upsilon1S,endcap,10-40,2,0,0,0,0,0,2,0,0,0
+Upsilon1S,endcap,40-200,0,0,0,0,0,0,0,0,0,0
+Upsilon1S,endcap,over 200,0,0,0,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,all,all > 3,86,1,2,22,9,0,27,24,1,0
+EtaBToJpsiJpsi,all,under 3,140,0,140,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,all,3-4,67,0,2,17,7,0,16,24,1,0
+EtaBToJpsiJpsi,all,4-5,10,0,0,5,1,0,4,0,0,0
+EtaBToJpsiJpsi,all,5-10,7,0,0,0,1,0,6,0,0,0
+EtaBToJpsiJpsi,all,10-40,2,1,0,0,0,0,1,0,0,0
+EtaBToJpsiJpsi,all,40-200,0,0,0,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,all,over 200,0,0,0,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,barrel,all > 3,56,1,2,13,4,0,14,21,1,0
+EtaBToJpsiJpsi,barrel,under 3,59,0,59,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,barrel,3-4,44,0,2,10,2,0,8,21,1,0
+EtaBToJpsiJpsi,barrel,4-5,6,0,0,3,1,0,2,0,0,0
+EtaBToJpsiJpsi,barrel,5-10,4,0,0,0,1,0,3,0,0,0
+EtaBToJpsiJpsi,barrel,10-40,2,1,0,0,0,0,1,0,0,0
+EtaBToJpsiJpsi,barrel,40-200,0,0,0,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,barrel,over 200,0,0,0,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,overlap,all > 3,19,0,0,7,5,0,4,3,0,0
+EtaBToJpsiJpsi,overlap,under 3,26,0,26,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,overlap,3-4,17,0,0,5,5,0,4,3,0,0
+EtaBToJpsiJpsi,overlap,4-5,2,0,0,2,0,0,0,0,0,0
+EtaBToJpsiJpsi,overlap,5-10,0,0,0,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,overlap,10-40,0,0,0,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,overlap,40-200,0,0,0,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,overlap,over 200,0,0,0,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,endcap,all > 3,11,0,0,2,0,0,9,0,0,0
+EtaBToJpsiJpsi,endcap,under 3,55,0,55,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,endcap,3-4,6,0,0,2,0,0,4,0,0,0
+EtaBToJpsiJpsi,endcap,4-5,2,0,0,0,0,0,2,0,0,0
+EtaBToJpsiJpsi,endcap,5-10,3,0,0,0,0,0,3,0,0,0
+EtaBToJpsiJpsi,endcap,10-40,0,0,0,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,endcap,40-200,0,0,0,0,0,0,0,0,0,0
+EtaBToJpsiJpsi,endcap,over 200,0,0,0,0,0,0,0,0,0,0
+ZMM,all,all > 3,24,7,0,5,5,0,5,1,1,0
+ZMM,all,under 3,7,0,7,0,0,0,0,0,0,0
+ZMM,all,3-4,3,0,0,1,1,0,0,1,0,0
+ZMM,all,4-5,0,0,0,0,0,0,0,0,0,0
+ZMM,all,5-10,0,0,0,0,0,0,0,0,0,0
+ZMM,all,10-40,16,5,0,4,3,0,3,0,1,0
+ZMM,all,40-200,5,2,0,0,1,0,2,0,0,0
+ZMM,all,over 200,0,0,0,0,0,0,0,0,0,0
+ZMM,barrel,all > 3,14,3,0,5,4,0,0,1,1,0
+ZMM,barrel,under 3,5,0,5,0,0,0,0,0,0,0
+ZMM,barrel,3-4,2,0,0,1,0,0,0,1,0,0
+ZMM,barrel,4-5,0,0,0,0,0,0,0,0,0,0
+ZMM,barrel,5-10,0,0,0,0,0,0,0,0,0,0
+ZMM,barrel,10-40,11,3,0,4,3,0,0,0,1,0
+ZMM,barrel,40-200,1,0,0,0,1,0,0,0,0,0
+ZMM,barrel,over 200,0,0,0,0,0,0,0,0,0,0
+ZMM,overlap,all > 3,4,3,0,0,1,0,0,0,0,0
+ZMM,overlap,under 3,0,0,0,0,0,0,0,0,0,0
+ZMM,overlap,3-4,1,0,0,0,1,0,0,0,0,0
+ZMM,overlap,4-5,0,0,0,0,0,0,0,0,0,0
+ZMM,overlap,5-10,0,0,0,0,0,0,0,0,0,0
+ZMM,overlap,10-40,2,2,0,0,0,0,0,0,0,0
+ZMM,overlap,40-200,1,1,0,0,0,0,0,0,0,0
+ZMM,overlap,over 200,0,0,0,0,0,0,0,0,0,0
+ZMM,endcap,all > 3,6,1,0,0,0,0,5,0,0,0
+ZMM,endcap,under 3,2,0,2,0,0,0,0,0,0,0
+ZMM,endcap,3-4,0,0,0,0,0,0,0,0,0,0
+ZMM,endcap,4-5,0,0,0,0,0,0,0,0,0,0
+ZMM,endcap,5-10,0,0,0,0,0,0,0,0,0,0
+ZMM,endcap,10-40,3,0,0,0,0,0,3,0,0,0
+ZMM,endcap,40-200,3,1,0,0,0,0,2,0,0,0
+ZMM,endcap,over 200,0,0,0,0,0,0,0,0,0,0
+WToMuNu,all,all > 3,10,1,0,6,1,0,2,0,0,0
+WToMuNu,all,under 3,5,0,5,0,0,0,0,0,0,0
+WToMuNu,all,3-4,2,0,0,1,1,0,0,0,0,0
+WToMuNu,all,4-5,1,0,0,0,0,0,1,0,0,0
+WToMuNu,all,5-10,1,0,0,1,0,0,0,0,0,0
+WToMuNu,all,10-40,5,0,0,4,0,0,1,0,0,0
+WToMuNu,all,40-200,1,1,0,0,0,0,0,0,0,0
+WToMuNu,all,over 200,0,0,0,0,0,0,0,0,0,0
+WToMuNu,barrel,all > 3,7,0,0,6,1,0,0,0,0,0
+WToMuNu,barrel,under 3,1,0,1,0,0,0,0,0,0,0
+WToMuNu,barrel,3-4,2,0,0,1,1,0,0,0,0,0
+WToMuNu,barrel,4-5,0,0,0,0,0,0,0,0,0,0
+WToMuNu,barrel,5-10,1,0,0,1,0,0,0,0,0,0
+WToMuNu,barrel,10-40,4,0,0,4,0,0,0,0,0,0
+WToMuNu,barrel,40-200,0,0,0,0,0,0,0,0,0,0
+WToMuNu,barrel,over 200,0,0,0,0,0,0,0,0,0,0
+WToMuNu,overlap,all > 3,0,0,0,0,0,0,0,0,0,0
+WToMuNu,overlap,under 3,3,0,3,0,0,0,0,0,0,0
+WToMuNu,overlap,3-4,0,0,0,0,0,0,0,0,0,0
+WToMuNu,overlap,4-5,0,0,0,0,0,0,0,0,0,0
+WToMuNu,overlap,5-10,0,0,0,0,0,0,0,0,0,0
+WToMuNu,overlap,10-40,0,0,0,0,0,0,0,0,0,0
+WToMuNu,overlap,40-200,0,0,0,0,0,0,0,0,0,0
+WToMuNu,overlap,over 200,0,0,0,0,0,0,0,0,0,0
+WToMuNu,endcap,all > 3,3,1,0,0,0,0,2,0,0,0
+WToMuNu,endcap,under 3,1,0,1,0,0,0,0,0,0,0
+WToMuNu,endcap,3-4,0,0,0,0,0,0,0,0,0,0
+WToMuNu,endcap,4-5,1,0,0,0,0,0,1,0,0,0
+WToMuNu,endcap,5-10,0,0,0,0,0,0,0,0,0,0
+WToMuNu,endcap,10-40,1,0,0,0,0,0,1,0,0,0
+WToMuNu,endcap,40-200,1,1,0,0,0,0,0,0,0,0
+WToMuNu,endcap,over 200,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,all,all > 3,15,5,0,6,0,0,4,0,0,0
+ZpToMM_m6000,all,under 3,2,0,2,0,0,0,0,0,0,0
+ZpToMM_m6000,all,3-4,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,all,4-5,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,all,5-10,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,all,10-40,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,all,40-200,3,1,0,1,0,0,1,0,0,0
+ZpToMM_m6000,all,over 200,12,4,0,5,0,0,3,0,0,0
+ZpToMM_m6000,barrel,all > 3,7,0,0,5,0,0,2,0,0,0
+ZpToMM_m6000,barrel,under 3,2,0,2,0,0,0,0,0,0,0
+ZpToMM_m6000,barrel,3-4,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,barrel,4-5,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,barrel,5-10,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,barrel,10-40,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,barrel,40-200,1,0,0,1,0,0,0,0,0,0
+ZpToMM_m6000,barrel,over 200,6,0,0,4,0,0,2,0,0,0
+ZpToMM_m6000,overlap,all > 3,2,1,0,1,0,0,0,0,0,0
+ZpToMM_m6000,overlap,under 3,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,overlap,3-4,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,overlap,4-5,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,overlap,5-10,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,overlap,10-40,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,overlap,40-200,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,overlap,over 200,2,1,0,1,0,0,0,0,0,0
+ZpToMM_m6000,endcap,all > 3,6,4,0,0,0,0,2,0,0,0
+ZpToMM_m6000,endcap,under 3,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,endcap,3-4,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,endcap,4-5,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,endcap,5-10,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,endcap,10-40,0,0,0,0,0,0,0,0,0,0
+ZpToMM_m6000,endcap,40-200,2,1,0,0,0,0,1,0,0,0
+ZpToMM_m6000,endcap,over 200,4,3,0,0,0,0,1,0,0,0
+SingleMuPt1000,all,all > 3,19,11,0,1,2,0,4,1,0,0
+SingleMuPt1000,all,under 3,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,all,3-4,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,all,4-5,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,all,5-10,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,all,10-40,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,all,40-200,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,all,over 200,19,11,0,1,2,0,4,1,0,0
+SingleMuPt1000,barrel,all > 3,4,0,0,1,2,0,0,1,0,0
+SingleMuPt1000,barrel,under 3,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,barrel,3-4,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,barrel,4-5,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,barrel,5-10,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,barrel,10-40,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,barrel,40-200,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,barrel,over 200,4,0,0,1,2,0,0,1,0,0
+SingleMuPt1000,overlap,all > 3,8,8,0,0,0,0,0,0,0,0
+SingleMuPt1000,overlap,under 3,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,overlap,3-4,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,overlap,4-5,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,overlap,5-10,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,overlap,10-40,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,overlap,40-200,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,overlap,over 200,8,8,0,0,0,0,0,0,0,0
+SingleMuPt1000,endcap,all > 3,7,3,0,0,0,0,4,0,0,0
+SingleMuPt1000,endcap,under 3,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,endcap,3-4,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,endcap,4-5,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,endcap,5-10,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,endcap,10-40,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,endcap,40-200,0,0,0,0,0,0,0,0,0,0
+SingleMuPt1000,endcap,over 200,7,3,0,0,0,0,4,0,0,0

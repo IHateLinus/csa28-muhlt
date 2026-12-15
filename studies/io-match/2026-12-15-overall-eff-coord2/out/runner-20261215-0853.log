@@ -1,0 +1,6 @@
+Tue Dec 15 08:53:47 PST 2026 files: 150
+Tue Dec 15 08:55:33 PST 2026 extract rc signal=0 minbias=0
+Tue Dec 15 08:55:48 PST 2026 analyze l1tkfix rc=0
+Tue Dec 15 08:56:04 PST 2026 analyze l1tkdfix rc=0
+Tue Dec 15 08:56:20 PST 2026 analyze l1tkc1 rc=0
+RUN END rc=0
