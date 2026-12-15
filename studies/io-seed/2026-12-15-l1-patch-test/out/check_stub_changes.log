@@ -1,0 +1,13 @@
+c1_tps rows 412 changed per field {'coord2': 82}
+  coord2 changed 82 median |variant/fixed| 23.12 quantiles 10/90 21.14 33.0 variant coord2 range -125 90
+c3_tps rows 412 changed per field {'eta2': 9, 'offline_eta2': 9}
+  eta2 changed rows by etaRegion (wheel) {-2: 4, 2: 5}  all barrel etaQ3 stubs by wheel {-5: 20, -4: 13, -3: 1, -2: 9, -1: 8, 0: 11, 1: 23, 2: 12, 3: 2, 4: 7, 5: 29}
+  |eta2 - eta1| > 3 among etaQ>0 barrel: fixed 9 of 9 , variant 6 of 9
+  offline_eta2 fixed -> variant, first 5 changed: [(0.80365, -1.19635, -468.132019), (0.629364, -1.370636, -566.940308), (-0.925201, 1.074799, 483.970642), (-0.852905, 1.147095, 577.972412), (-0.869232, 1.130768, 600.196838)]
+c4_tps rows 412 changed per field {'coord2': 82, 'eta2': 9, 'offline_eta2': 9}
+  eta2 changed rows by etaRegion (wheel) {-2: 4, 2: 5}  all barrel etaQ3 stubs by wheel {-5: 20, -4: 13, -3: 1, -2: 9, -1: 8, 0: 11, 1: 23, 2: 12, 3: 2, 4: 7, 5: 29}
+  |eta2 - eta1| > 3 among etaQ>0 barrel: fixed 9 of 9 , variant 6 of 9
+  offline_eta2 fixed -> variant, first 5 changed: [(0.80365, -1.19635, -468.132019), (0.629364, -1.370636, -566.940308), (-0.925201, 1.074799, 483.970642), (-0.852905, 1.147095, 577.972412), (-0.869232, 1.130768, 600.196838)]
+  coord2 changed 82 median |variant/fixed| 23.12 quantiles 10/90 21.14 33.0 variant coord2 range -125 90
+rows in c3 stubs with |offline_eta2| > 1: 168  fixed: 159
+rc=0

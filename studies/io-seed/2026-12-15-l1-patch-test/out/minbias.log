@@ -1,0 +1,51 @@
+Mon Dec 14 18:43:03 PST 2026
+CMSSW_BASE /ceph/users/yagil/muhlt/l1test/CMSSW_20_1_0_pre5_patch
+args inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root maxEvents=20
+14-Dec-2026 18:43:18 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root
+14-Dec-2026 18:43:23 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root
+Begin processing the 1st record. Run 1, Event 17101, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:03.357 PST
+Begin processing the 2nd record. Run 1, Event 17102, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.362 PST
+Begin processing the 3rd record. Run 1, Event 17103, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.381 PST
+Begin processing the 4th record. Run 1, Event 17104, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.397 PST
+Begin processing the 5th record. Run 1, Event 17105, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.415 PST
+Begin processing the 6th record. Run 1, Event 17106, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.432 PST
+Begin processing the 7th record. Run 1, Event 17107, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.446 PST
+Begin processing the 8th record. Run 1, Event 17108, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.477 PST
+Begin processing the 9th record. Run 1, Event 17109, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.491 PST
+Begin processing the 10th record. Run 1, Event 17110, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.511 PST
+Begin processing the 11th record. Run 1, Event 17111, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.525 PST
+Begin processing the 12th record. Run 1, Event 17112, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.547 PST
+Begin processing the 13th record. Run 1, Event 17113, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.577 PST
+Begin processing the 14th record. Run 1, Event 17114, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.593 PST
+Begin processing the 15th record. Run 1, Event 17115, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.608 PST
+Begin processing the 16th record. Run 1, Event 17116, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.640 PST
+Begin processing the 17th record. Run 1, Event 17117, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.665 PST
+Begin processing the 18th record. Run 1, Event 17118, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.682 PST
+Begin processing the 19th record. Run 1, Event 17119, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.697 PST
+Begin processing the 20th record. Run 1, Event 17120, LumiSection 172 on stream 0 at 14-Dec-2026 18:44:34.716 PST
+14-Dec-2026 18:44:34 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root
+	Command being timed: "cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-15-l1-patch-test/code/rerun_variants_cfg.py inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root maxEvents=20 outputFile=/ceph/users/yagil/muhlt/l1test/out-patch/minbias/minbias.root"
+	User time (seconds): 14.09
+	System time (seconds): 1.88
+	Percent of CPU this job got: 17%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:32.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1547096
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 18
+	Minor (reclaiming a frame) page faults: 106864
+	Voluntary context switches: 30592
+	Involuntary context switches: 851
+	Swaps: 0
+	File system inputs: 16
+	File system outputs: 1984
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+RUN END rc=0
+Mon Dec 14 18:44:35 PST 2026

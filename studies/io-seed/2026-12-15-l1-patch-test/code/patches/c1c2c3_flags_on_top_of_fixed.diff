@@ -1,0 +1,142 @@
+diff -ru '--exclude=__pycache__' CMSSW_20_1_0_pre5/src/L1Trigger/Phase2L1GMT/interface/L1TPhase2GMTBarrelStubProcessor.h CMSSW_20_1_0_pre5_patch/src/L1Trigger/Phase2L1GMT/interface/L1TPhase2GMTBarrelStubProcessor.h
+--- CMSSW_20_1_0_pre5/src/L1Trigger/Phase2L1GMT/interface/L1TPhase2GMTBarrelStubProcessor.h	2026-10-30 03:55:52.000000000 -0700
++++ CMSSW_20_1_0_pre5_patch/src/L1Trigger/Phase2L1GMT/interface/L1TPhase2GMTBarrelStubProcessor.h	2026-12-14 18:40:01.943391005 -0800
+@@ -44,6 +44,9 @@
+   int verbose_;
+   double phiLSB_;
+   double etaLSB_;
++  // l1-patch-test c3 (muhlt, 15 Dec 2026): if true, offline_eta2 (k = dz/dr) is taken from the int k of the theta digi,
++  // before the ap_int<16> cast that wraps |k| > 1. Default false = released behaviour. Hardware eta2 (k) is unchanged.
++  bool unwrapThetaK_;
+ };
+ 
+ #endif
+diff -ru '--exclude=__pycache__' CMSSW_20_1_0_pre5/src/L1Trigger/Phase2L1GMT/interface/TPSAlgorithm.h CMSSW_20_1_0_pre5_patch/src/L1Trigger/Phase2L1GMT/interface/TPSAlgorithm.h
+--- CMSSW_20_1_0_pre5/src/L1Trigger/Phase2L1GMT/interface/TPSAlgorithm.h	2026-10-30 03:55:52.000000000 -0700
++++ CMSSW_20_1_0_pre5_patch/src/L1Trigger/Phase2L1GMT/interface/TPSAlgorithm.h	2026-12-14 18:40:01.964390979 -0800
+@@ -78,6 +78,9 @@
+ 
+   private:
+     int verbose_;
++    // l1-patch-test c2 (muhlt, 15 Dec 2026): if true, in cleanAll two different premuons of equal quality are treated like
++    // identical ones: the first (lower index) keeps its stubs, the later one loses the shared layers. Default false = released.
++    bool keepFirstOnTie_;
+     propagation_t propagate(const ConvertedTTTrack& track, uint layer) const;
+     ap_uint<BITSSIGMAETA + 1> deltaEta(const ap_int<BITSSTUBETA>& eta1, const ap_int<BITSSTUBETA>& eta2) const;
+     ap_uint<BITSSIGMACOORD + 1> deltaCoord(const ap_int<BITSSTUBCOORD>& phi1, const ap_int<BITSSTUBCOORD>& phi2) const;
+diff -ru '--exclude=__pycache__' CMSSW_20_1_0_pre5/src/L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTStubProducer.cc CMSSW_20_1_0_pre5_patch/src/L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTStubProducer.cc
+--- CMSSW_20_1_0_pre5/src/L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTStubProducer.cc	2026-12-14 15:32:41.993606627 -0800
++++ CMSSW_20_1_0_pre5_patch/src/L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTStubProducer.cc	2026-12-14 18:40:01.938391011 -0800
+@@ -50,6 +50,10 @@
+   // Default false = released behaviour (DT theta z and k digis in eta1/eta2). The "kmtf" collection is never changed.
+   bool barrelTpsEtaFromZ_;
+   double barrelEtaLSB_;
++  // l1-patch-test c1 (muhlt, 15 Dec 2026): if true, the barrel tps stub coord2 is the bend in the unit of the propagated
++  // coord2 (2 pi / 1024 rad, TPSAlgorithm.cc: coord2 = dphi_c2 >> PHISHIFT), from offline_coord2 = phiBend * 0.49e-3 rad
++  // (L1TPhase2GMTBarrelStubProcessor::buildStubwithZandkSlope). Default false = released behaviour (phiBend / 256).
++  bool barrelTpsCoord2PropScale_;
+ };
+ 
+ Phase2L1TGMTStubProducer::Phase2L1TGMTStubProducer(const edm::ParameterSet& iConfig)
+@@ -63,7 +67,8 @@
+       procBarrel_(new L1TPhase2GMTBarrelStubProcessor(iConfig.getParameter<edm::ParameterSet>("Barrel"))),
+       verbose_(iConfig.getParameter<int>("verbose")),
+       barrelTpsEtaFromZ_(iConfig.getParameter<bool>("barrelTpsEtaFromZ")),
+-      barrelEtaLSB_(iConfig.getParameter<edm::ParameterSet>("Barrel").getParameter<double>("etaLSB")) {
++      barrelEtaLSB_(iConfig.getParameter<edm::ParameterSet>("Barrel").getParameter<double>("etaLSB")),
++      barrelTpsCoord2PropScale_(iConfig.getParameter<bool>("barrelTpsCoord2PropScale")) {
+   produces<l1t::MuonStubCollection>("kmtf");
+   produces<l1t::MuonStubCollection>("tps");
+   edm::ConsumesCollector consumesColl(consumesCollector());
+@@ -101,12 +106,17 @@
+       edm::LogWarning("Phase2L1TGMTStubProducer") << "FIXME barrelTpsEtaFromZ: station " << st << " out of range, eta not converted";
+     }
+   }
++  int hwCoord2 = stub.coord2() / 256;  //for track matching was 1024
++  if (barrelTpsCoord2PropScale_) {
++    // l1-patch-test c1: offline_coord2 (rad) in units of the propagated coord2, 2 pi / 1024 rad
++    hwCoord2 = int(std::lround(stub.offline_coord2() / (2. * M_PI / 1024.)));
++  }
+   l1t::MuonStub hybrid(stub.etaRegion(),
+                        stub.phiRegion(),
+                        stub.depthRegion(),
+                        stub.tfLayer(),
+                        stub.coord1() / 256,  //for track matching was 1024
+-                       stub.coord2() / 256,  //for track matching was 1024
++                       hwCoord2,
+                        stub.id(),
+                        stub.bxNum(),
+                        0x3,  //for track matching
+@@ -173,6 +183,7 @@
+   desc.add<edm::InputTag>("srcDTPairs", edm::InputTag("dtTriggerPhase2PrimitivePairDigis"));
+   desc.add<edm::InputTag>("srcRPC", edm::InputTag("simMuonRPCDigis"));
+   desc.add<bool>("barrelTpsEtaFromZ", false);  // l1-barrel-stub-test, default = released behaviour
++  desc.add<bool>("barrelTpsCoord2PropScale", false);  // l1-patch-test c1, default = released behaviour
+   {
+     edm::ParameterSetDescription psd0;
+     psd0.add<unsigned int>("verbose", 0);
+@@ -190,6 +201,7 @@
+     edm::ParameterSetDescription psd0;
+     psd0.add<int>("verbose", 0);
+     psd0.add<int>("minPhiQuality", 0);
++    psd0.add<bool>("unwrapThetaK", false);  // l1-patch-test c3, default = released behaviour
+     psd0.add<int>("minThetaQuality", 0);
+     psd0.add<int>("minBX", 0);
+     psd0.add<int>("maxBX", 0);
+diff -ru '--exclude=__pycache__' CMSSW_20_1_0_pre5/src/L1Trigger/Phase2L1GMT/src/L1TPhase2GMTBarrelStubProcessor.cc CMSSW_20_1_0_pre5_patch/src/L1Trigger/Phase2L1GMT/src/L1TPhase2GMTBarrelStubProcessor.cc
+--- CMSSW_20_1_0_pre5/src/L1Trigger/Phase2L1GMT/src/L1TPhase2GMTBarrelStubProcessor.cc	2026-10-30 03:55:52.000000000 -0700
++++ CMSSW_20_1_0_pre5_patch/src/L1Trigger/Phase2L1GMT/src/L1TPhase2GMTBarrelStubProcessor.cc	2026-12-14 18:40:01.962390982 -0800
+@@ -6,7 +6,8 @@
+ #include <iomanip>
+ #include <ap_int.h>
+ 
+-L1TPhase2GMTBarrelStubProcessor::L1TPhase2GMTBarrelStubProcessor() : minPhiQuality_(0), minBX_(-3), maxBX_(3) {}
++L1TPhase2GMTBarrelStubProcessor::L1TPhase2GMTBarrelStubProcessor()
++    : minPhiQuality_(0), minBX_(-3), maxBX_(3), unwrapThetaK_(false) {}
+ 
+ L1TPhase2GMTBarrelStubProcessor::L1TPhase2GMTBarrelStubProcessor(const edm::ParameterSet& iConfig)
+     : minPhiQuality_(iConfig.getParameter<int>("minPhiQuality")),
+@@ -23,7 +24,8 @@
+       phiBFactor_(iConfig.getParameter<int>("phiBDivider")),
+       verbose_(iConfig.getParameter<int>("verbose")),
+       phiLSB_(iConfig.getParameter<double>("phiLSB")),
+-      etaLSB_(iConfig.getParameter<double>("etaLSB")) {}
++      etaLSB_(iConfig.getParameter<double>("etaLSB")),
++      unwrapThetaK_(iConfig.existsAs<bool>("unwrapThetaK") ? iConfig.getParameter<bool>("unwrapThetaK") : false) {}
+ 
+ L1TPhase2GMTBarrelStubProcessor::~L1TPhase2GMTBarrelStubProcessor() {}
+ 
+@@ -146,6 +148,8 @@
+   ap_int<16> k = pairs.thetaDigi().k();
+   float zPhys = z * (1500. / (1 << 16));
+   float kPhys = k * (2. / (1 << 16));
++  if (unwrapThetaK_)  // l1-patch-test c3: no 16-bit wrap of k (int from the theta digi)
++    kPhys = pairs.thetaDigi().k() * (2. / (1 << 16));
+ 
+   //slight asymmetry in wheels w.r.t. the origin calls for different z_center values for case where no theta digi was matched
+   //defining z_center adn k_center for when theta digi does NOT exist!!
+diff -ru '--exclude=__pycache__' CMSSW_20_1_0_pre5/src/L1Trigger/Phase2L1GMT/src/TPSAlgorithm.cc CMSSW_20_1_0_pre5_patch/src/L1Trigger/Phase2L1GMT/src/TPSAlgorithm.cc
+--- CMSSW_20_1_0_pre5/src/L1Trigger/Phase2L1GMT/src/TPSAlgorithm.cc	2026-10-30 03:55:52.000000000 -0700
++++ CMSSW_20_1_0_pre5_patch/src/L1Trigger/Phase2L1GMT/src/TPSAlgorithm.cc	2026-12-14 18:40:01.967390976 -0800
+@@ -2,7 +2,9 @@
+ 
+ using namespace Phase2L1GMT;
+ 
+-TPSAlgorithm::TPSAlgorithm(const edm::ParameterSet& iConfig) : verbose_(iConfig.getParameter<int>("verbose")) {}
++TPSAlgorithm::TPSAlgorithm(const edm::ParameterSet& iConfig)
++    : verbose_(iConfig.getParameter<int>("verbose")),
++      keepFirstOnTie_(iConfig.getUntrackedParameter<bool>("keepFirstOnTie", false)) {}
+ 
+ std::vector<PreTrackMatchedMuon> TPSAlgorithm::processNonant(const std::vector<ConvertedTTTrack>& convertedTracks,
+                                                              const l1t::MuonStubRefVector& stubs) const {
+@@ -79,7 +81,9 @@
+            (muons[i].stubID0() == muons[j].stubID0()) && (muons[i].stubID1() == muons[j].stubID1()) &&
+            (muons[i].stubID2() == muons[j].stubID2()) && (muons[i].stubID3() == muons[j].stubID3()) &&
+            (muons[i].stubID4() == muons[j].stubID4()));
+-      bool equality = (muons_equal && (i < j));
++      // l1-patch-test c2: with keepFirstOnTie_, an equal quality counts as a duplicate (first one survives)
++      bool tie = keepFirstOnTie_ && (muons[i].quality() == muons[j].quality());
++      bool equality = ((muons_equal || tie) && (i < j));
+       mask = mask & cleanMuon(muons[i], muons[j], equality);  //only the first duplicate survives
+     }
+     muons[i].setCleanMask(mask);

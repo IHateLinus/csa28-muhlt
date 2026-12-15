@@ -1,0 +1,31 @@
+selection,variant,coll,k,n,frac,cp68_lo,cp68_hi,delta_vs_fixed,gained_vs_fixed,lost_vs_fixed
+BsToMuMu prompt barrel 3<pT<=5,released L1,rel,5,18,0.2778,0.1640,0.4214,3,4,1
+BsToMuMu prompt barrel 3<pT<=5,fixed L1,fix,2,18,0.1111,0.0399,0.2387,0,0,0
+BsToMuMu prompt barrel 3<pT<=5,fixed L1 + coord2 scale,c1,5,18,0.2778,0.1640,0.4214,3,3,0
+BsToMuMu prompt barrel 3<pT<=5,fixed L1 + ties keep first,c2,4,18,0.2222,0.1195,0.3627,2,2,0
+BsToMuMu prompt barrel 3<pT<=5,fixed L1 + k unwrap,c3,2,18,0.1111,0.0399,0.2387,0,0,0
+BsToMuMu prompt barrel 3<pT<=5,fixed L1 + all three,c4,5,18,0.2778,0.1640,0.4214,3,3,0
+BsToMuMu prompt barrel all pT,released L1,rel,9,31,0.2903,0.2027,0.3937,2,6,4
+BsToMuMu prompt barrel all pT,fixed L1,fix,7,31,0.2258,0.1469,0.3256,0,0,0
+BsToMuMu prompt barrel all pT,fixed L1 + coord2 scale,c1,11,31,0.3548,0.2605,0.4600,4,4,0
+BsToMuMu prompt barrel all pT,fixed L1 + ties keep first,c2,9,31,0.2903,0.2027,0.3937,2,2,0
+BsToMuMu prompt barrel all pT,fixed L1 + k unwrap,c3,7,31,0.2258,0.1469,0.3256,0,0,0
+BsToMuMu prompt barrel all pT,fixed L1 + all three,c4,11,31,0.3548,0.2605,0.4600,4,4,0
+BsToMuMu prompt all eta all pT,released L1,rel,18,45,0.4000,0.3198,0.4852,5,10,5
+BsToMuMu prompt all eta all pT,fixed L1,fix,13,45,0.2889,0.2168,0.3716,0,0,0
+BsToMuMu prompt all eta all pT,fixed L1 + coord2 scale,c1,19,45,0.4222,0.3409,0.5075,6,6,0
+BsToMuMu prompt all eta all pT,fixed L1 + ties keep first,c2,15,45,0.3333,0.2575,0.4176,2,2,0
+BsToMuMu prompt all eta all pT,fixed L1 + k unwrap,c3,13,45,0.2889,0.2168,0.3716,0,0,0
+BsToMuMu prompt all eta all pT,fixed L1 + all three,c4,19,45,0.4222,0.3409,0.5075,6,6,0
+BsToMuMu prompt all eta pT>2,released L1,rel,18,40,0.4500,0.3620,0.5409,5,10,5
+BsToMuMu prompt all eta pT>2,fixed L1,fix,13,40,0.3250,0.2450,0.4150,0,0,0
+BsToMuMu prompt all eta pT>2,fixed L1 + coord2 scale,c1,19,40,0.4750,0.3860,0.5654,6,6,0
+BsToMuMu prompt all eta pT>2,fixed L1 + ties keep first,c2,15,40,0.3750,0.2912,0.4659,2,2,0
+BsToMuMu prompt all eta pT>2,fixed L1 + k unwrap,c3,13,40,0.3250,0.2450,0.4150,0,0,0
+BsToMuMu prompt all eta pT>2,fixed L1 + all three,c4,19,40,0.4750,0.3860,0.5654,6,6,0
+MinBias prompt all eta pT>2,released L1,rel,0,0,,,,0,0,0
+MinBias prompt all eta pT>2,fixed L1,fix,0,0,,,,0,0,0
+MinBias prompt all eta pT>2,fixed L1 + coord2 scale,c1,0,0,,,,0,0,0
+MinBias prompt all eta pT>2,fixed L1 + ties keep first,c2,0,0,,,,0,0,0
+MinBias prompt all eta pT>2,fixed L1 + k unwrap,c3,0,0,,,,0,0,0
+MinBias prompt all eta pT>2,fixed L1 + all three,c4,0,0,,,,0,0,0

@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 18:38 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 18:50 PT (session on cgpu-1)
 
 
 ## Handoff for the restart, 15 Dec 2026 morning (written 14 Dec 18:40 PT)
@@ -359,3 +359,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 18:38 PT: his "yes run the patch test. summarize all and prepare a restart. will do it first thing in morning." (18:37). Patch test started by agent (see handoff). Restart handoff written at the top.
 - 14 Dec 18:43 PT: his "need comparison w DF and also add fake rates to eff table" (about 18:42). Read DF = decays in flight. Agent started: studies/io-match/2026-12-14-overall-eff-dif-fakes (prompt eff reproduced, DIF acceptance per path, objects per event split prompt / DIF / other, combined table with MinBias row). Then into slide 2 draft and live page.
 - 14 Dec 18:44 PT: his "sorry, meant the release" (about 18:44). DF = the release (Phase-2 HLT muon reco hltPhase2L3Muons, ntuple l3_*, seeded by the released L1 tracker muons). Agent redirected: combined table release / outside-in / inside-out / either, efficiency on prompt muons > 3 GeV plus unmatched objects per event in each sample and MinBias. Found rule for the release dR < 0.05 (13 Dec decision), dR < 0.025 shown beside it, his choice. Folder studies/io-match/2026-12-14-overall-eff-release-fakes.
+- 14 Dec 18:50 PT: L1 patch test on the 20 selected events (agent, NOT CHECKED; I matched its report to tables/found.csv, unmatched.csv; validation ALL OK): studies/io-seed/2026-12-15-l1-patch-test. Fixed L1 + coord2 scale: +6 prompt BsToMuMu muons found (13/45 -> 19/45), 0 lost, unmatched -2. + ties keep first: +2 (the 2 ties), unmatched +8 in BsToMuMu, +2 MinBias. + k unwrap: no found muon changes. coord1-window misses unchanged by all. Events selected for misses, so losses and fakes barely tested. Unselected run (BsToMuMu 200 ev, MinBias 100 ev) started as the next step of his 18:37 go. Patched area /ceph/users/yagil/muhlt/l1test/CMSSW_20_1_0_pre5_patch, diffs in code/patches/.
