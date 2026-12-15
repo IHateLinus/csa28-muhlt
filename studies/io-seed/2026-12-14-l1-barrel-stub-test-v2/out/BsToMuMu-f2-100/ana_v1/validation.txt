@@ -1,0 +1,4 @@
+VALIDATION tracker muons: stored 450 objects, a 450 objects, events differing 0 of 100 (all columns: pt,eta,phi,charge,hwPt,hwEta,hwPhi,hwQual,hwZ0,hwD0,nMatches,nStations,stub_layers,stub_types)
+VALIDATION tps stubs: stored_tps 1429 objects, a_tps 1429 objects, events differing 0 of 100 (all columns: type,etaRegion,phiRegion,depth,tfLayer,bx,quality,etaQuality,coord1,coord2,eta1,eta2,id,offline_coord1,offline_coord2,offline_eta1,offline_eta2)
+VALIDATION kmtf stubs: stored_kmtf 215 objects, a_kmtf 215 objects, events differing 0 of 100 (all columns: type,etaRegion,phiRegion,depth,tfLayer,bx,quality,etaQuality,coord1,coord2,eta1,eta2,id,offline_coord1,offline_coord2,offline_eta1,offline_eta2)
+VALIDATION kmtf stubs (b): stored_kmtf 215 objects, b_kmtf 215 objects, events differing 0 of 100 (all columns: type,etaRegion,phiRegion,depth,tfLayer,bx,quality,etaQuality,coord1,coord2,eta1,eta2,id,offline_coord1,offline_coord2,offline_eta1,offline_eta2)

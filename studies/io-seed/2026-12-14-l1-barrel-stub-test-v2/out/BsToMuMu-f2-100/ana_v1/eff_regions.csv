@@ -1,0 +1,13 @@
+sample,region,coll,n_truth,n_found,eff,cp68_lo,cp68_hi
+BsToMuMu-f2-100,barrel,stored,83,11,0.1325,0.0945,0.1807
+BsToMuMu-f2-100,barrel,a,83,11,0.1325,0.0945,0.1807
+BsToMuMu-f2-100,barrel,b,83,38,0.4578,0.3981,0.5187
+BsToMuMu-f2-100,overlap,stored,36,18,0.5000,0.4043,0.5957
+BsToMuMu-f2-100,overlap,a,36,18,0.5000,0.4043,0.5957
+BsToMuMu-f2-100,overlap,b,36,19,0.5278,0.4313,0.6224
+BsToMuMu-f2-100,endcap,stored,94,78,0.8298,0.7819,0.8697
+BsToMuMu-f2-100,endcap,a,94,78,0.8298,0.7819,0.8697
+BsToMuMu-f2-100,endcap,b,94,78,0.8298,0.7819,0.8697
+BsToMuMu-f2-100,outside,stored,43,1,0.0233,0.0040,0.0747
+BsToMuMu-f2-100,outside,a,43,1,0.0233,0.0040,0.0747
+BsToMuMu-f2-100,outside,b,43,1,0.0233,0.0040,0.0747

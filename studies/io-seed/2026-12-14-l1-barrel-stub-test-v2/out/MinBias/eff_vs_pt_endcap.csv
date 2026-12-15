@@ -1,0 +1,11 @@
+sample,selection,bin,lo,hi,coll,n_truth,n_found,eff,cp68_lo,cp68_hi
+MinBias_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",pt<2,0,2,a,1,0,0.0000,0.0000,0.8413
+MinBias_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",2-3,2,3,a,0,0,,,
+MinBias_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",3-5,3,5,a,0,0,,,
+MinBias_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",5-10,5,10,a,0,0,,,
+MinBias_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",>10,10,inf,a,0,0,,,
+MinBias_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",pt<2,0,2,b,1,0,0.0000,0.0000,0.8413
+MinBias_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",2-3,2,3,b,0,0,,,
+MinBias_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",3-5,3,5,b,0,0,,,
+MinBias_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",5-10,5,10,b,0,0,,,
+MinBias_14TeV,"endcap 1.24 <= |eta| < 2.4, all pT",>10,10,inf,b,0,0,,,

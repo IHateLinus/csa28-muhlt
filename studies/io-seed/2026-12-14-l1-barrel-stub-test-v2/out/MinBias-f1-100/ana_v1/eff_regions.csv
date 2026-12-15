@@ -1,0 +1,13 @@
+sample,region,coll,n_truth,n_found,eff,cp68_lo,cp68_hi
+MinBias-f1-100,barrel,stored,0,0,nan,nan,nan
+MinBias-f1-100,barrel,a,0,0,nan,nan,nan
+MinBias-f1-100,barrel,b,0,0,nan,nan,nan
+MinBias-f1-100,overlap,stored,0,0,nan,nan,nan
+MinBias-f1-100,overlap,a,0,0,nan,nan,nan
+MinBias-f1-100,overlap,b,0,0,nan,nan,nan
+MinBias-f1-100,endcap,stored,1,0,0.0000,0.0000,0.8413
+MinBias-f1-100,endcap,a,1,0,0.0000,0.0000,0.8413
+MinBias-f1-100,endcap,b,1,0,0.0000,0.0000,0.8413
+MinBias-f1-100,outside,stored,2,0,0.0000,0.0000,0.6017
+MinBias-f1-100,outside,a,2,0,0.0000,0.0000,0.6017
+MinBias-f1-100,outside,b,2,0,0.0000,0.0000,0.6017

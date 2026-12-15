@@ -1,0 +1,55 @@
+sample MinBias-f1-100 tag MinBias-f1-100 events 100
+VALIDATION tracker muons: stored 254 objects, a 254 objects, events differing 0 of 100 (all columns: pt,eta,phi,charge,hwPt,hwEta,hwPhi,hwQual,hwZ0,hwD0,nMatches,nStations,stub_layers,stub_types)
+VALIDATION tps stubs: stored_tps 970 objects, a_tps 970 objects, events differing 0 of 100 (all columns: type,etaRegion,phiRegion,depth,tfLayer,bx,quality,etaQuality,coord1,coord2,eta1,eta2,id,offline_coord1,offline_coord2,offline_eta1,offline_eta2)
+VALIDATION kmtf stubs: stored_kmtf 57 objects, a_kmtf 57 objects, events differing 0 of 100 (all columns: type,etaRegion,phiRegion,depth,tfLayer,bx,quality,etaQuality,coord1,coord2,eta1,eta2,id,offline_coord1,offline_coord2,offline_eta1,offline_eta2)
+VALIDATION kmtf stubs (b): stored_kmtf 57 objects, b_kmtf 57 objects, events differing 0 of 100 (all columns: type,etaRegion,phiRegion,depth,tfLayer,bx,quality,etaQuality,coord1,coord2,eta1,eta2,id,offline_coord1,offline_coord2,offline_eta1,offline_eta2)
+b vs a tps stubs: 57 stubs differ; (stub type, columns) {('1', ('eta1', 'eta2')): 57}
+stub type of tps stubs (a): {'0': 913, '1': 57}
+EFFICIENCY (truth muon with an L1 tk muon within dR < 0.02), 68% CP
+  barrel   stored   0 /   0 = nan [nan, nan]
+  barrel   a        0 /   0 = nan [nan, nan]
+  barrel   b        0 /   0 = nan [nan, nan]
+  barrel   paired: both 0, only a 0, only b 0, neither 0
+  overlap  stored   0 /   0 = nan [nan, nan]
+  overlap  a        0 /   0 = nan [nan, nan]
+  overlap  b        0 /   0 = nan [nan, nan]
+  overlap  paired: both 0, only a 0, only b 0, neither 0
+  endcap   stored   0 /   1 = 0.000 [0.000, 0.841]
+  endcap   a        0 /   1 = 0.000 [0.000, 0.841]
+  endcap   b        0 /   1 = 0.000 [0.000, 0.841]
+  endcap   paired: both 0, only a 0, only b 0, neither 1
+  outside  stored   0 /   2 = 0.000 [0.000, 0.602]
+  outside  a        0 /   2 = 0.000 [0.000, 0.602]
+  outside  b        0 /   2 = 0.000 [0.000, 0.602]
+  outside  paired: both 0, only a 0, only b 0, neither 2
+matched-tk-muon station count (best match) per region, a vs b:
+  barrel   a {}
+  barrel   b {}
+  overlap  a {}
+  overlap  b {}
+  endcap   a {-1: 1}
+  endcap   b {-1: 1}
+FAKES (tk muon with no truth muon within dR < 0.02) per event; duplicates separately
+  stored all      all    tk  254  fake  254 (2.54 / event)  duplicates 0
+  stored all      pt>5   tk   14  fake   14 (0.14 / event)  duplicates 0
+  stored all      pt<=5  tk  240  fake  240 (2.40 / event)  duplicates 0
+  stored barrel   all    tk   11  fake   11 (0.11 / event)  duplicates 0
+  stored overlap  all    tk    8  fake    8 (0.08 / event)  duplicates 0
+  stored endcap   all    tk  230  fake  230 (2.30 / event)  duplicates 0
+  stored outside  all    tk    5  fake    5 (0.05 / event)  duplicates 0
+  a      all      all    tk  254  fake  254 (2.54 / event)  duplicates 0
+  a      all      pt>5   tk   14  fake   14 (0.14 / event)  duplicates 0
+  a      all      pt<=5  tk  240  fake  240 (2.40 / event)  duplicates 0
+  a      barrel   all    tk   11  fake   11 (0.11 / event)  duplicates 0
+  a      overlap  all    tk    8  fake    8 (0.08 / event)  duplicates 0
+  a      endcap   all    tk  230  fake  230 (2.30 / event)  duplicates 0
+  a      outside  all    tk    5  fake    5 (0.05 / event)  duplicates 0
+  b      all      all    tk  253  fake  253 (2.53 / event)  duplicates 0
+  b      all      pt>5   tk   13  fake   13 (0.13 / event)  duplicates 0
+  b      all      pt<=5  tk  240  fake  240 (2.40 / event)  duplicates 0
+  b      barrel   all    tk   12  fake   12 (0.12 / event)  duplicates 0
+  b      overlap  all    tk   12  fake   12 (0.12 / event)  duplicates 0
+  b      endcap   all    tk  224  fake  224 (2.24 / event)  duplicates 0
+  b      outside  all    tk    5  fake    5 (0.05 / event)  duplicates 0
+events at the GMT cap of 12 tk muons: {'stored': 0, 'a': 0, 'b': 0}
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test-v2/out/MinBias-f1-100/ana_v1
