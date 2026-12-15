@@ -1,0 +1,85 @@
+variant,tagged,set,k,n,bkg
+default,0,K,2995,3720,3135
+default,0,M,3091,3720,4461
+default,0,R,3080,3720,3366
+default,0,T f=1,3071,3720,1231
+default,0,T f=0.99,3054,3720,1015
+default,0,T f=0.98,3038,3720,937
+default,0,T f=0.95,2983,3720,726
+default,1,K,2807,3720,562
+default,1,M,2885,3720,643
+default,1,R,2876,3720,576
+default,1,T f=1,2872,3720,442
+default,1,T f=0.99,2857,3720,412
+default,1,T f=0.98,2840,3720,406
+default,1,T f=0.95,2780,3720,367
+tie: smallest y first,0,K,2995,3720,3135
+tie: smallest y first,0,M,3091,3720,4458
+tie: smallest y first,0,R,3080,3720,3365
+tie: smallest y first,0,T f=1,3071,3720,1229
+tie: smallest y first,0,T f=0.99,3054,3720,1014
+tie: smallest y first,0,T f=0.98,3039,3720,937
+tie: smallest y first,0,T f=0.95,2979,3720,724
+tie: smallest y first,1,K,2807,3720,562
+tie: smallest y first,1,M,2885,3720,643
+tie: smallest y first,1,R,2876,3720,576
+tie: smallest y first,1,T f=1,2871,3720,442
+tie: smallest y first,1,T f=0.99,2857,3720,412
+tie: smallest y first,1,T f=0.98,2842,3720,406
+tie: smallest y first,1,T f=0.95,2787,3720,367
+tie: largest y first,0,K,2995,3720,3135
+tie: largest y first,0,M,3091,3720,4461
+tie: largest y first,0,R,3080,3720,3367
+tie: largest y first,0,T f=1,3072,3720,1231
+tie: largest y first,0,T f=0.99,3054,3720,1016
+tie: largest y first,0,T f=0.98,3038,3720,937
+tie: largest y first,0,T f=0.95,2984,3720,727
+tie: largest y first,1,K,2807,3720,562
+tie: largest y first,1,M,2885,3720,643
+tie: largest y first,1,R,2876,3720,576
+tie: largest y first,1,T f=1,2872,3720,442
+tie: largest y first,1,T f=0.99,2855,3720,411
+tie: largest y first,1,T f=0.98,2839,3720,406
+tie: largest y first,1,T f=0.95,2782,3720,367
+Cy of a pooled source uses Cx of that source,0,K,2995,3720,3135
+Cy of a pooled source uses Cx of that source,0,M,3091,3720,4461
+Cy of a pooled source uses Cx of that source,0,R,3080,3720,3366
+Cy of a pooled source uses Cx of that source,0,T f=1,3071,3720,1231
+Cy of a pooled source uses Cx of that source,0,T f=0.99,3054,3720,1015
+Cy of a pooled source uses Cx of that source,0,T f=0.98,3038,3720,937
+Cy of a pooled source uses Cx of that source,0,T f=0.95,2983,3720,726
+Cy of a pooled source uses Cx of that source,1,K,2807,3720,562
+Cy of a pooled source uses Cx of that source,1,M,2885,3720,643
+Cy of a pooled source uses Cx of that source,1,R,2876,3720,576
+Cy of a pooled source uses Cx of that source,1,T f=1,2872,3720,442
+Cy of a pooled source uses Cx of that source,1,T f=0.99,2857,3720,412
+Cy of a pooled source uses Cx of that source,1,T f=0.98,2840,3720,406
+Cy of a pooled source uses Cx of that source,1,T f=0.95,2780,3720,367
+"Cy from overall best segment only, if it measures",0,K,2995,3720,3135
+"Cy from overall best segment only, if it measures",0,M,3091,3720,4461
+"Cy from overall best segment only, if it measures",0,R,3080,3720,3366
+"Cy from overall best segment only, if it measures",0,T f=1,3071,3720,1231
+"Cy from overall best segment only, if it measures",0,T f=0.99,3054,3720,1015
+"Cy from overall best segment only, if it measures",0,T f=0.98,3038,3720,937
+"Cy from overall best segment only, if it measures",0,T f=0.95,2983,3720,726
+"Cy from overall best segment only, if it measures",1,K,2807,3720,562
+"Cy from overall best segment only, if it measures",1,M,2885,3720,643
+"Cy from overall best segment only, if it measures",1,R,2876,3720,576
+"Cy from overall best segment only, if it measures",1,T f=1,2872,3720,442
+"Cy from overall best segment only, if it measures",1,T f=0.99,2857,3720,412
+"Cy from overall best segment only, if it measures",1,T f=0.98,2840,3720,406
+"Cy from overall best segment only, if it measures",1,T f=0.95,2780,3720,367
+working point muons tp_pt>2 in 3-4 bin,0,K,2995,3720,3135
+working point muons tp_pt>2 in 3-4 bin,0,M,3091,3720,4461
+working point muons tp_pt>2 in 3-4 bin,0,R,3080,3720,3366
+working point muons tp_pt>2 in 3-4 bin,0,T f=1,3071,3720,1231
+working point muons tp_pt>2 in 3-4 bin,0,T f=0.99,3054,3720,1015
+working point muons tp_pt>2 in 3-4 bin,0,T f=0.98,3038,3720,937
+working point muons tp_pt>2 in 3-4 bin,0,T f=0.95,2983,3720,726
+working point muons tp_pt>2 in 3-4 bin,1,K,2807,3720,562
+working point muons tp_pt>2 in 3-4 bin,1,M,2885,3720,643
+working point muons tp_pt>2 in 3-4 bin,1,R,2876,3720,576
+working point muons tp_pt>2 in 3-4 bin,1,T f=1,2872,3720,442
+working point muons tp_pt>2 in 3-4 bin,1,T f=0.99,2858,3720,422
+working point muons tp_pt>2 in 3-4 bin,1,T f=0.98,2840,3720,406
+working point muons tp_pt>2 in 3-4 bin,1,T f=0.95,2780,3720,367

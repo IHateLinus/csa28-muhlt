@@ -1,0 +1,8 @@
+/ceph/users/yagil/muhlt/probe-v14-pilot/prod-bs.root events 100 v13 100
+1. events with differing segment rows (<50 cm): 100 of 100 rows 14223
+2. io segments (DT phi, CSC) not found in ms_*: 0 of 15610
+3. tracks pT>3 per event 69.8; with a tracking particle 0.986; from pileup 0.933; bx!=0 0
+   |pdg| of tracks pT>3: {0: 101, 11: 56, 13: 176, 211: 4033, 321: 1448, 2212: 1022, 3112: 76, 3222: 48, 3312: 24}
+   with a stored decay to a muon: 57  radii [ 25.6  70.7 120.7]
+   pileup muons pT>3 |eta|<2.4: all bx 180 bx0 27 of these r<1cm 11 per event bx0 0.270  bx values [-3, -2, -1, 0, 1, 2, 3] max interaction 242
+4. |direction pull| own segments n 501 quantiles [0.7  1.87 5.28] ; segments on non-signal tracks n 2582 [ 6.26 22.57 52.27]

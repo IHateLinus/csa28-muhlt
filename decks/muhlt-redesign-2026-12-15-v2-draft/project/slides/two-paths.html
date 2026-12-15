@@ -1,0 +1,19 @@
+<section id="two-paths">
+<p class="topic">Muon chain, today and new</p>
+<h2>The new chain reuses the global tracks. Today's chain builds its own.</h2>
+<style>
+#two-paths table{width:100%;margin-top:30px}
+#two-paths th,#two-paths td{font-size:32px;padding:26px 20px;vertical-align:top}
+#two-paths th{color:var(--soft)}
+#two-paths td:first-child{font-weight:600;width:380px}
+</style>
+<table>
+<tr><th></th><th>Today</th><th>New</th></tr>
+<tr><td>Muon hits and segments</td><td>All chambers</td><td>The same</td></tr>
+<tr><td>Tracks</td><td>Private tracking around each L1 muon</td><td>Global tracks, already there</td></tr>
+<tr><td>Muons</td><td>Start from L1, standalone fit, then match</td><td>Match every track to segments, plus a standalone muon. No L1.</td></tr>
+<tr><td>Isolation</td><td>Private tracking again, plus calorimeter clusters</td><td>Sum tracks and towers in a cone</td></tr>
+</table>
+<p class="pg">6</p>
+<aside>Both chains are being timed on the same 300 events. The time column goes in when it is measured. Today is HLT_IsoMu24_FromL1TkMuon of the Phase-2 menu in CMSSW_20_1_0_pre5.</aside>
+</section>

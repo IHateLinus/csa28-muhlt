@@ -434,3 +434,16 @@ Waiting on him:
 - The 1.14 to 1.6 and 1.22 objects per event quoted earlier today are properties of the wide windows. Slides 5-7 of the redesign draft need the pull numbers once he chooses.
 - Open for him (new): pull cut or p-binned windows, working point f = 1 or 0.99, a new ntuple version with segment direction, chamber id and pileup truth, blind recompute of this scan. The five items of the afternoon handoff stay open.
 - sa_out.root of the standalone timing (22 MB) and the extracted tables of the scan (79 MB) stay on cgpu-1 only.
+- 15 Dec, read 13:48 PT, his answers to the six questions of the 13:40 reply. His words: "1. yes / 2. It is kind of OK but ugly and messy as hell. stop the fancy stuff. I want simple. / 3. yes (but we reco all for other paths) / 4. yes / 5. yes / 6. yes".
+  - [D] 1: inside-out matching uses the pull cut, working point f = 0.99 (about 1% fewer muons), as recommended.
+  - [D] 2: slide 6 content is kind of OK, redraw it simple. Then time today's chain against the new one (4 jobs).
+  - [D] 3: a trigger path's HLT muon must match the L1 muon that fired it. All muons are reconstructed without L1 for every other use.
+  - [D] 4: new ntuple version with segment direction, chamber id and pileup truth, one-file pilot first.
+  - [D] 5: blind recompute of the pull scan and of the pT-binned windows by a fresh agent.
+  - [D] 6: TOCLUS = the HGCAL towers of his HLT design.
+- 14:06 PT. Blind recompute done: the pT-binned windows and the pull scan are CHECKED (exact at f = 0.99; studies/io-match/2026-12-15-pull-direction-scan/recompute-blind).
+- Slide 6 redrawn as a plain table: decks/muhlt-redesign-2026-12-15-v2-draft (render/06-two-paths.png). Waits for his look. Slides 5 and 7-10 to update in one pass when the timing is in.
+- Ntuple v14 pilot done (studies/io-match/2026-12-15-probe-v14). Old branches identical. Pileup truth available. 13 of 45 MinBias pull objects are real muons; real in-time pileup muons pT > 3, |eta| < 2.4 are 0.29 +- 0.04 per event (200 events). The critical review had guessed 0.03 to 0.1 from memory.
+- Full v14 production NOT started, needs his go (150 files, about 2 h at 10 jobs at once, 30 GB memory, 2 GB output). Build and runner pattern: code/probe-v14.
+- Timing of the two chains: agent running since 13:50, studies/timing/2026-12-15-two-chains. 4 jobs.
+

@@ -1,0 +1,19 @@
+<section id="backup-samples">
+<p class="topic">Backup, all signal samples</p>
+<h2>With no L1 the matching alone finds within about 1% of the same matching with L1 in every sample, at 5 times the MinBias objects.</h2>
+<table>
+<tr><th>Sample</th><th class="num">Prompt muons above 3 GeV</th><th class="num">Global track above 3 GeV</th><th class="num">With L1, outside-in or inside-out</th><th class="num">No L1, every track matched</th><th class="num">Gained</th><th class="num">Lost</th></tr>
+<tr><td>BsToMuMu</td><td class="num">7396</td><td class="num">7325</td><td class="num">5864</td><td class="num">5913</td><td class="num">217</td><td class="num">168</td></tr>
+<tr><td>Upsilon1S</td><td class="num">564</td><td class="num">562</td><td class="num">513</td><td class="num">514</td><td class="num">14</td><td class="num">13</td></tr>
+<tr><td>EtaBToJpsiJpsi</td><td class="num">462</td><td class="num">459</td><td class="num">377</td><td class="num">379</td><td class="num">15</td><td class="num">13</td></tr>
+<tr><td>ZMM</td><td class="num">1246</td><td class="num">1239</td><td class="num">1222</td><td class="num">1213</td><td class="num">5</td><td class="num">14</td></tr>
+<tr><td>WToMuNu</td><td class="num">650</td><td class="num">649</td><td class="num">640</td><td class="num">636</td><td class="num">2</td><td class="num">6</td></tr>
+<tr><td>ZpToMM, 6 TeV</td><td class="num">457</td><td class="num">452</td><td class="num">442</td><td class="num">439</td><td class="num">4</td><td class="num">7</td></tr>
+<tr><td>SingleMu, 1 TeV</td><td class="num">844</td><td class="num">833</td><td class="num">825</td><td class="num">828</td><td class="num">4</td><td class="num">1</td></tr>
+<tr><td></td><td class="nc">not checked</td><td class="nc">not checked</td><td class="ck">checked</td><td class="nc">not checked</td><td class="nc">not checked</td><td class="nc">not checked</td></tr>
+</table>
+<p class="fine" style="margin-top:22px">Gained are muons found with no L1 and missed with L1. Lost are the reverse. The numbers in this paragraph are not checked. The small samples rest on a few muons each way. In the Z, W and 6 TeV samples the no L1 matching loses a few more muons than it gains, 27 lost and 11 gained in all three together. In BsToMuMu the losses are in the overlap, 107 lost and 29 gained, and the gains in the endcap, 156 gained and 12 lost.</p>
+<p class="source">Prompt truth muons, |η| &lt; 2.4, made within 1 cm of the beam line. PU200, D128, CMSSW_20_1_0_pre5, 95 signal files.</p>
+<p class="pg">12</p>
+<aside>Source ana-l1tkc1/per_muon_overall.csv of studies/io-match/2026-12-15-overall-eff-coord2. No L1 is trk_pt above 3 and io equal 1.</aside>
+</section>

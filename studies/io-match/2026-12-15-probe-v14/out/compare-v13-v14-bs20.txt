@@ -1,0 +1,50 @@
+v12 /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/00916ac8-620f-4370-8ab7-ce7fa6aae2a3.root: 100 events, 173 branches
+v13 /ceph/users/yagil/muhlt/probe-v14-pilot/val-bs_numEvent20.root: 20 events, 215 branches
+only in v12: []
+only in v13: ['io_ch_dxdz', 'io_ch_dxdzerr', 'io_ch_dydz', 'io_ch_dydzerr', 'io_ch_id', 'io_seg_dxdz', 'io_seg_dxdzerr', 'io_seg_dydz', 'io_seg_dydzerr', 'io_seg_xerr', 'io_seg_yerr', 'ms_det', 'ms_dxdz', 'ms_dxdzerr', 'ms_dydz', 'ms_dydzerr', 'ms_hasphi', 'ms_haszed', 'ms_id', 'ms_nhit', 'ms_ring', 'ms_st', 'ms_x', 'ms_xerr', 'ms_y', 'ms_yerr', 'pumu_bx', 'pumu_eta', 'pumu_evt', 'pumu_mother', 'pumu_phi', 'pumu_pt', 'pumu_q', 'pumu_r', 'pumu_z', 'trk_any_bx', 'trk_any_evt', 'trk_any_mudec_r', 'trk_any_pdg', 'trk_any_pt', 'trk_any_qual', 'trk_any_r']
+common events: 20 (v12 only 80, v13 only 0)
+identical branches: 173 of 173 common
+differing branches: []
+entries (all events) of some branches: l1tk_pt 97, l1sa_pt 27, l1sb_pt 38, trk_pt 37781, io_ch_trk 10161, io_seg_dx 2843, io_ch_nrh 10161, tp_pt 70
+v13 new branch io_ch_dxdz: 10161 entries
+v13 new branch io_ch_dxdzerr: 10161 entries
+v13 new branch io_ch_dydz: 10161 entries
+v13 new branch io_ch_dydzerr: 10161 entries
+v13 new branch io_ch_id: 10161 entries
+v13 new branch io_seg_dxdz: 2843 entries
+v13 new branch io_seg_dxdzerr: 2843 entries
+v13 new branch io_seg_dydz: 2843 entries
+v13 new branch io_seg_dydzerr: 2843 entries
+v13 new branch io_seg_xerr: 2843 entries
+v13 new branch io_seg_yerr: 2843 entries
+v13 new branch ms_det: 2076 entries
+v13 new branch ms_dxdz: 2076 entries
+v13 new branch ms_dxdzerr: 2076 entries
+v13 new branch ms_dydz: 2076 entries
+v13 new branch ms_dydzerr: 2076 entries
+v13 new branch ms_hasphi: 2076 entries
+v13 new branch ms_haszed: 2076 entries
+v13 new branch ms_id: 2076 entries
+v13 new branch ms_nhit: 2076 entries
+v13 new branch ms_ring: 2076 entries
+v13 new branch ms_st: 2076 entries
+v13 new branch ms_x: 2076 entries
+v13 new branch ms_xerr: 2076 entries
+v13 new branch ms_y: 2076 entries
+v13 new branch ms_yerr: 2076 entries
+v13 new branch pumu_bx: 11288 entries
+v13 new branch pumu_eta: 11288 entries
+v13 new branch pumu_evt: 11288 entries
+v13 new branch pumu_mother: 11288 entries
+v13 new branch pumu_phi: 11288 entries
+v13 new branch pumu_pt: 11288 entries
+v13 new branch pumu_q: 11288 entries
+v13 new branch pumu_r: 11288 entries
+v13 new branch pumu_z: 11288 entries
+v13 new branch trk_any_bx: 37781 entries
+v13 new branch trk_any_evt: 37781 entries
+v13 new branch trk_any_mudec_r: 37781 entries
+v13 new branch trk_any_pdg: 37781 entries
+v13 new branch trk_any_pt: 37781 entries
+v13 new branch trk_any_qual: 37781 entries
+v13 new branch trk_any_r: 37781 entries

@@ -1,4 +1,4 @@
-# Inside-out matching without L1: pull cut scan, and why the endcap windows are wide (15 Dec 2026). NOT CHECKED
+# Inside-out matching without L1: pull cut scan, and why the endcap windows are wide (15 Dec 2026). Totals and cell counts CHECKED, rest not
 
 Request. A. Yagil 15 Dec about 13:16 PT, go for "an efficiency-against-objects curve per bin x region, scanning a pull cut and a direction cut on the stored ntuples, with the cut derived on even events and tested on odd".
 Then "be good to understand the endcap in particular at low pT" and "as p is gonna be huge".
@@ -62,4 +62,9 @@ seg_thr in pdlib.py caches the cell labels by column name. In endcap_lowpt.py pa
 - Direction cut, random-match control (no chamber id) and pileup truth. All three need a new ntuple version.
 - Segments beyond 50 cm are not stored. This touches ME3 and ME4 below p 10 GeV.
 - The extracted segment and track tables (signal/ and minbias/, 79 MB) stay on cgpu-1, not in the repository. extract_pd.py remakes them in about 1 minute.
-- No independent recompute.
+
+## Independent check (15 Dec 13:55 PT, fresh agent, blind, recompute-blind/REPORT.md)
+- Cut sets K, M, R, T = this morning's flat windows, windows per pT bin, windows per pT bin and region, pull cut.
+- Windows identical (2995, 3091, 3080 of 3720, objects 3135, 4461, 3366). Pull f = 0.99 identical, all (3054, 1015) and seeded (2857, 412).
+- Pull at the other points differs by at most 2 muons and 1 object, from the order of ties in the derivation.
+- Endcap |dx| and pull quantiles by p agree. The |eta| and p window schemes, the chi2 cut and the 3 station cut were not part of the check.
