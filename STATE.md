@@ -448,3 +448,10 @@ Waiting on him:
 - Timing of the two chains: agent running since 13:50, studies/timing/2026-12-15-two-chains. 4 jobs.
 
 - 15 Dec 14:12 PT, his words "yes to 150 file job". Probe-v14 production v1 started 14:13 (code/jobs/probe_v14_prod_v1.sh, 10 jobs in parallel, outputs /ceph/users/yagil/muhlt/probe-v14-prod-v1, runner log beside it with suffix .runner.log, go file messages/to-cc/go-probe-v14-prod-v1.txt). Overlaps with the end of the timing runs.
+
+## Handoff, 15 Dec 14:32 PT (long session, summarized once; a fresh session can start here)
+- Two-chain timing done, NOT independently checked (studies/timing/2026-12-15-two-chains). CPU ms per event, 299 BsToMuMu PU200 events. Before isolation today 114, new 136 (matching 50, standalone fit 48, local reco 38). Track isolation around every muon 217, cone sums not timed.
+- OPEN choices for him from that timing: (1) matching for tracks above 3 GeV (50 ms, new sum 136) or 2 GeV as in the probe (155 ms, new sum 241). The 3 GeV number was put in the headline without asking him. (2) today's isolation around every muon or only after a muon above 24 GeV (2 of 299 events). (3) standalone muon in every event or not (48 ms). (4) GEM segments in or out (19.5 ms).
+- Probe v14 production running since 14:13, ends about 16:15. Then: compare with v13, direction cut on even and odd halves, truth of leftover MinBias objects, slide 8 plot with the pull cut.
+- Deck v2 draft: slides 2, 5, 6, 9, 10, 11 redrafted, rendered, NOT yet looked over, no fresh reader yet, not on the live page.
+- Proposed, not started, needs his word: prototype of our own light track-to-segment matching on stored ntuples.

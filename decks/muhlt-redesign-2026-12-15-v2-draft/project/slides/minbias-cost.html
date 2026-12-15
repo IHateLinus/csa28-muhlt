@@ -1,20 +1,24 @@
 <section id="minbias-cost">
 <p class="topic">Inside-out without L1, cost in MinBias</p>
-<h2>With the present wide windows, no L1 gives about one object per MinBias event above 3 GeV. This is the cost of these cuts. The method with tight cuts is not tested yet.</h2>
-<div class="plotrow">
-<img src="assets/minbias_objects.png" alt="Objects per MinBias event against the track pT threshold, all tracks with no L1 and tracks with an L1 tracker muon in the cone" style="width:1000px;height:590px">
-<div class="col">
-<ul class="small">
-<li>Below 15 GeV the station windows are 28 to 47 cm wide in x and 33 to 71 cm in y. Above 15 GeV they are 4 to 11 cm in x and still up to 68 cm in y. The L1 cone was what kept the count small.</li>
-<li>So most of these objects are probably random matches of tracks and segments. This is inference. The random-match control is not run.</li>
-<li>About 65% of MinBias events have at least one object, and about 83% of the objects lie at 1.6 &lt; |η| &lt; 2.4. 371 objects lie beyond 2.4, outside the range of the efficiency.</li>
-<li>"Muons are rare" is therefore not shown yet. The object as cut now is not rare at 3 GeV.</li>
-<li>We cannot tell real muons from the rest. The saved truth does not cover pileup particles.</li>
-<li>Above 15 GeV, with the tighter windows, no L1 and with L1 give the same 6 objects.</li>
+<h2>Cutting on the distance in units of its expected error leaves 3 times fewer MinBias objects and loses no muons.</h2>
+<style>
+#minbias-cost table{width:100%;margin-top:26px}
+#minbias-cost th,#minbias-cost td{font-size:30px;padding:22px 18px;vertical-align:top}
+#minbias-cost th{color:var(--soft)}
+#minbias-cost td:first-child{font-weight:600;width:760px}
+#minbias-cost .num{text-align:right;white-space:nowrap}
+</style>
+<table>
+<tr><th>Matching cut, no L1</th><th class="num">BsToMuMu muons found</th><th class="num">Objects per MinBias event</th></tr>
+<tr><td>Fixed windows in cm</td><td class="num">80.5%</td><td class="num">1.14</td></tr>
+<tr><td>Windows in cm per pT bin and region</td><td class="num">82.8%</td><td class="num">1.22</td></tr>
+<tr><td>Distance over its expected error, chosen</td><td class="num"><b>82.1%</b></td><td class="num"><b>0.37</b></td></tr>
+</table>
+<ul style="margin-top:26px">
+<li>A 3 GeV muon scatters far more than a 20 GeV muon. The expected error knows this, a fixed window does not.</li>
+<li>Part of what is left is real muons from pileup. In a first look at 100 events, 13 of 45 objects are. <span class="nc">Not checked.</span></li>
 </ul>
-</div>
-</div>
-<p class="source">5500 RelValMinBias events. Each is one PU200 crossing with no L1 requirement, so this is not a trigger rate. Objects above 3 GeV are 6281 with no L1, 1188 with the L1 cone, and 1272 with L1 outside-in or inside-out, the baseline of slide 8. <span class="nc">Not checked.</span></p>
+<p class="source">Muons and tracks above 3 GeV, at least 2 stations. Cuts set on one half of the events and counted on the other, 3720 muons and 2750 MinBias events at PU200. Table <span class="ck">checked</span> by an independent recomputation.</p>
 <p class="pg">9</p>
-<aside>Source studies/io-match/2026-12-15-unseeded-io, out/run-20261215-1204/minbias/tracks.csv. Windows from studies/io-match/2026-12-14-seeded-io-postfix/out/cuts-for-recompute/cuts.csv. They are flat 99.5% quantiles of all signal muons below 15 GeV. The seeded counts reproduce the earlier seeded study exactly.</aside>
+<aside>Counts 2995, 3080 and 3054 of 3720 muons. Objects 3135, 3366 and 1015. The cut on the direction of the segment comes next.</aside>
 </section>
