@@ -1,0 +1,38 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+/* plain style, 15 Dec 2026. Black on white, one font, no boxes, no colors. */
+section { padding:90px 120px 130px; background:#FFFFFF; color:#000000; font-family:Arial, Helvetica, sans-serif; font-size:32px; }
+section h1 { font-size:64px; font-weight:700; line-height:1.15; margin:0 0 36px 0; }
+section h2 { font-size:44px; font-weight:700; line-height:1.15; margin:0 0 40px 0; }
+section p, section li { font-size:32px; line-height:1.35; margin:0 0 16px 0; color:#000000; }
+section ul, section ol { margin:32px 0 0 0; padding-left:40px; }
+table { border-collapse:collapse; width:100%; }
+th, td { font-size:30px; padding:14px 16px; border-bottom:1px solid #BBBBBB; text-align:left; vertical-align:top; color:#000000; }
+th { font-weight:700; }
+.num { text-align:right; white-space:nowrap; }
+.small th, .small td { font-size:26px; padding:9px 14px; }
+ul.small li { font-size:26px; margin-bottom:10px; }
+.fine { font-size:26px; }
+.source { position:absolute; left:120px; bottom:44px; width:1560px; font-size:22px; color:#444444; margin:0; }
+.pg { position:absolute; right:120px; bottom:44px; font-size:22px; color:#444444; margin:0; }
+.cover { display:flex; flex-direction:column; justify-content:center; }
+</style></head><body><section id="backup-barrel-hole">
+<h2>Backup. Half of the barrel muons at 3 to 4 GeV do not reach 2 stations. L1 makes no difference.</h2>
+<table class="small">
+<tr><th>BsToMuMu barrel muons, 3 to 4 GeV</th><th class="num">Muons</th><th class="num">Found, with L1</th><th class="num">Found, no L1</th></tr>
+<tr><td>reach no station in simulation</td><td class="num">303</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>reach 1 station</td><td class="num">140</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>reach 2 or more stations</td><td class="num">399</td><td class="num">146</td><td class="num">147</td></tr>
+<tr><td><b>all</b></td><td class="num"><b>842</b></td><td class="num"><b>146</b></td><td class="num"><b>147</b></td></tr>
+</table>
+<ul class="small">
+<li>The matching asks for segments in 2 stations, so 443 of the 842 are out of its reach whatever the seed.</li>
+<li>Of the 253 reachable muons missed with L1, 145 have an L1 tracker muon but fewer than 2 stations pass the cuts. 104 have no L1 muon at all, and 4 have the L1 tracker muon outside the cone.</li>
+<li>Dropping the L1 seed recovers only 12 of those 104. So the segments or the station cuts are what limits this region.</li>
+<li>At 4 to 5 GeV 27 of 559 reach fewer than 2 stations, and 383 of 532 reachable muons are found with L1.</li>
+</ul>
+<p class="source">Fixed cuts in cm. Stations reached are the DT and CSC stations with simulated hits of the muon. Not checked, except the 146 (checked).</p>
+<p class="pg">13</p>
+<aside>Source studies/io-match/2026-12-15-barrel-lowpt-hole. The definition of stations reached is still open. A one-station muon category is a possible answer and is not studied.</aside>
+</section>
+</body></html>

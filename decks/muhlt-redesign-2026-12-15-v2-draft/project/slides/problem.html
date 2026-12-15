@@ -1,19 +1,15 @@
 <section id="problem">
-<p class="topic">The problem</p>
-<h2>Muons cost about 300 ms per event today, as much as all of tracking. The thumb target is 30 ms.</h2>
+<h2>Muons cost as much as tracking. They should cost 10% of it.</h2>
 <table>
-<tr><th>Time per event</th><th class="num">2021 baseline</th><th class="num">Today</th><th class="num">Budget</th></tr>
-<tr><td>Tracking, hits to fitted tracks</td><td class="num">2107 ms</td><td class="num">250 to 280 ms</td><td class="num">300 ms</td></tr>
-<tr><td><b>Muons</b></td><td class="num"><b>281 ms</b></td><td class="num"><b>about 300 ms</b></td><td class="num"><b>30 ms</b></td></tr>
-<tr><td>Whole HLT</td><td class="num">5289 ms</td><td class="num">5100 ms</td><td class="num">about 1100 ms</td></tr>
+<tr><th>ms per event</th><th class="num">2021</th><th class="num">Today</th><th class="num">Budget</th></tr>
+<tr><td>Tracking</td><td class="num">2107</td><td class="num">250 to 280</td><td class="num">300</td></tr>
+<tr><td><b>Muons</b></td><td class="num"><b>281</b></td><td class="num"><b>about 300</b></td><td class="num"><b>30</b></td></tr>
+<tr><td>Whole HLT</td><td class="num">5289</td><td class="num">5100</td><td class="num">about 1100</td></tr>
 </table>
-<ul style="margin-top:28px">
-<li>Tracking was redesigned against a time target and became 8 times faster. Muons were never budgeted.</li>
-<li>The muon code builds its own tracks five times around L1 muons, while the global tracks already exist. One public table puts this private tracking at 126 of 184 ms of muon time.</li>
-<li>The planned HLT stream keeps 400 kHz of small events, so nearly every L1 accept is reconstructed and formatted, muons included. The standard muon paths still need a low rate.</li>
-<li>The 30 ms is a thumb number, 10% of tracking. We measure what each step really costs. The split of the 300 ms by module is not known.</li>
+<ul>
+<li>Tracking had a time target and became 8 times faster. Muons never had one.</li>
+<li>The muon code builds its own tracks. The global tracks are already there.</li>
 </ul>
-<p class="source">Numbers from the Phase-2 HLT time budget deck of 15 Nov 2026, slides 4, 6, 8 and 19. Today is the GPU menu of 2 Nov 2026. Its muon number is read off a bar chart, good to about 50 ms. <span class="nc">Not measured by us, not checked.</span></p>
+<p class="source">Phase-2 HLT time budget deck, 15 Nov 2026. 2021 is CPU only, today is the GPU menu. Today's muon number is read off a chart, good to 50 ms. Not checked.</p>
 <p class="pg">3</p>
-<aside>2021 is arXiv:2211.03684 on CPU. The two columns are different machines, so compare the pattern. One public table has private tracking at 126 of 184 ms of the muon time.</aside>
 </section>

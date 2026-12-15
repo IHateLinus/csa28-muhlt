@@ -455,3 +455,5 @@ Waiting on him:
 - Probe v14 production running since 14:13, ends about 16:15. Then: compare with v13, direction cut on even and odd halves, truth of leftover MinBias objects, slide 8 plot with the pull cut.
 - Deck v2 draft: slides 2, 5, 6, 9, 10, 11 redrafted, rendered, NOT yet looked over, no fresh reader yet, not on the live page.
 - Proposed, not started, needs his word: prototype of our own light track-to-segment matching on stored ntuples.
+- 15 Dec, read 14:38 PT, his words ">3 GeV" (answer to: match tracks above 3 GeV or above 2 GeV). [D] The matching takes global tracks above 3 GeV. New chain before isolation is 136 ms.
+- 15 Dec about 14:37 PT, his words "fix slides. speak like me and dont use silly graphics and styles. simple and clean / run the dir cut as suggested". [D] Deck style is plain, no boxes, no colors, his voice. Direction cut runs by itself when the v14 production ends (studies/io-match/2026-12-15-direction-cut/code/run_full.sh, log out/full.log).

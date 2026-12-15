@@ -1,35 +1,12 @@
 <section id="goal">
-<p class="topic">The goal</p>
-<h2>The Run-3 HLT does not scale to Run 4. We rethink it from first principles, and muhlt does the muon slice.</h2>
-<div style="display:flex;gap:56px;margin-top:8px">
-<div style="flex:1;font-size:27px">
-<h3 style="margin:0 0 8px 0">The HLT for Run 4</h3>
+<h2>The Run-3 HLT does not scale to Run 4. We rethink it, and start here with muons.</h2>
 <ul>
-<li>The farm is 4 to 5 times short. Run 3 scaled up does not fit.</li>
-<li>Global objects are built once per event and shared.</li>
-<li>Regional work only where L1 points. L1 is the check.</li>
-<li>A 400 kHz output stream, so the HLT mostly reconstructs.</li>
-<li>Each slice has a time budget in units of tracking time.</li>
+<li>The farm is 4 to 5 times short.</li>
+<li>Build global objects once per event. Everybody uses them.</li>
+<li>No private tracking.</li>
+<li>Every piece gets a time budget. Muons get 30 ms.</li>
+<li>We question every Run-3 choice and measure each step.</li>
 </ul>
-<h3 style="margin:22px 0 8px 0">The muon slice</h3>
-<ul>
-<li>What should muon reconstruction be without a private chain started by L1, and what does it cost?</li>
-<li>Question every Run-3 choice. The L1 seed, L2 and L3, private tracking, inherited cuts.</li>
-<li>Measure each step in ms, in objects per event and in physics gained.</li>
-</ul>
-</div>
-<div style="flex:1.05">
-<h3 style="margin:0 0 10px 0">Where the muon slice stands, 15 Dec 2026</h3>
-<table>
-<tr><th>Piece</th><th>What we know</th><th>Design question</th></tr>
-<tr><td>Local reconstruction</td><td>About 37 ms on one CPU thread, half of it GEM segments</td><td>GPU or vectorized. Does GEM earn its time?</td></tr>
-<tr><td>Standalone muon</td><td>The existing fit takes about 48 ms</td><td>Our own light standalone muon</td></tr>
-<tr><td>All tracks matched to segments</td><td>0.37 objects per MinBias event, 50 ms</td><td>A light matching of our own</td></tr>
-<tr><td>Trigger choice</td><td>Must match the L1 muon that fired</td><td>What is the rate?</td></tr>
-</table>
-</div>
-</div>
-<p class="source">Budget from the Phase-2 HLT time budget deck of 15 Nov 2026. Times are CPU per event, one thread of an AMD EPYC 7763, PU200, slides 6, 7 and 14. <span class="nc">Not checked.</span></p>
+<p class="source">Phase-2 HLT time budget deck, 15 Nov 2026.</p>
 <p class="pg">2</p>
-<aside>A. Yagil, 15 Dec 2026, "I try to guide a complete rethinking and redesign of how CMS does things, post run3", "it wont work otherwise in run4".</aside>
 </section>

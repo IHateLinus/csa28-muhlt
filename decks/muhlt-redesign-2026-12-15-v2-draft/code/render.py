@@ -9,7 +9,7 @@ for i, sid in enumerate(d['order'], 1):
     if only and sid not in only: continue
     sec = open(os.path.join(base, 'slides', sid + '.html')).read()
     sec = sec.replace('src="assets/', 'src="file://' + os.path.abspath(os.path.join(HERE, '..', 'assets')) + '/')
-    html = f'''<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+    html = f'''<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 body{{margin:0}} section{{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden}} aside{{display:none}}
 {css}</style></head><body>{sec}</body></html>'''
     h = os.path.join(out, f'{i:02d}-{sid}.html'); open(h, 'w').write(html); png = h[:-5] + '.png'

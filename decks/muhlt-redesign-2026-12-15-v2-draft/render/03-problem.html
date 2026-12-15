@@ -1,0 +1,34 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+/* plain style, 15 Dec 2026. Black on white, one font, no boxes, no colors. */
+section { padding:90px 120px 130px; background:#FFFFFF; color:#000000; font-family:Arial, Helvetica, sans-serif; font-size:32px; }
+section h1 { font-size:64px; font-weight:700; line-height:1.15; margin:0 0 36px 0; }
+section h2 { font-size:44px; font-weight:700; line-height:1.15; margin:0 0 40px 0; }
+section p, section li { font-size:32px; line-height:1.35; margin:0 0 16px 0; color:#000000; }
+section ul, section ol { margin:32px 0 0 0; padding-left:40px; }
+table { border-collapse:collapse; width:100%; }
+th, td { font-size:30px; padding:14px 16px; border-bottom:1px solid #BBBBBB; text-align:left; vertical-align:top; color:#000000; }
+th { font-weight:700; }
+.num { text-align:right; white-space:nowrap; }
+.small th, .small td { font-size:26px; padding:9px 14px; }
+ul.small li { font-size:26px; margin-bottom:10px; }
+.fine { font-size:26px; }
+.source { position:absolute; left:120px; bottom:44px; width:1560px; font-size:22px; color:#444444; margin:0; }
+.pg { position:absolute; right:120px; bottom:44px; font-size:22px; color:#444444; margin:0; }
+.cover { display:flex; flex-direction:column; justify-content:center; }
+</style></head><body><section id="problem">
+<h2>Muons cost as much as tracking. They should cost 10% of it.</h2>
+<table>
+<tr><th>ms per event</th><th class="num">2021</th><th class="num">Today</th><th class="num">Budget</th></tr>
+<tr><td>Tracking</td><td class="num">2107</td><td class="num">250 to 280</td><td class="num">300</td></tr>
+<tr><td><b>Muons</b></td><td class="num"><b>281</b></td><td class="num"><b>about 300</b></td><td class="num"><b>30</b></td></tr>
+<tr><td>Whole HLT</td><td class="num">5289</td><td class="num">5100</td><td class="num">about 1100</td></tr>
+</table>
+<ul>
+<li>Tracking had a time target and became 8 times faster. Muons never had one.</li>
+<li>The muon code builds its own tracks. The global tracks are already there.</li>
+</ul>
+<p class="source">Phase-2 HLT time budget deck, 15 Nov 2026. 2021 is CPU only, today is the GPU menu. Today's muon number is read off a chart, good to 50 ms. Not checked.</p>
+<p class="pg">3</p>
+</section>
+</body></html>

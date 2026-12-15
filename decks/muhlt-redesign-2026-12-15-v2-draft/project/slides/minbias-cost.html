@@ -1,24 +1,17 @@
 <section id="minbias-cost">
-<p class="topic">Inside-out without L1, cost in MinBias</p>
-<h2>Cutting on the distance in units of its expected error leaves 3 times fewer MinBias objects and loses no muons.</h2>
-<style>
-#minbias-cost table{width:100%;margin-top:26px}
-#minbias-cost th,#minbias-cost td{font-size:30px;padding:22px 18px;vertical-align:top}
-#minbias-cost th{color:var(--soft)}
-#minbias-cost td:first-child{font-weight:600;width:760px}
-#minbias-cost .num{text-align:right;white-space:nowrap}
-</style>
+<h2>The price is 0.37 objects per MinBias event. Today it is 0.13.</h2>
 <table>
-<tr><th>Matching cut, no L1</th><th class="num">BsToMuMu muons found</th><th class="num">Objects per MinBias event</th></tr>
-<tr><td>Fixed windows in cm</td><td class="num">80.5%</td><td class="num">1.14</td></tr>
-<tr><td>Windows in cm per pT bin and region</td><td class="num">82.8%</td><td class="num">1.22</td></tr>
-<tr><td>Distance over its expected error, chosen</td><td class="num"><b>82.1%</b></td><td class="num"><b>0.37</b></td></tr>
+<tr><th></th><th class="num">Muons found</th><th class="num">Objects per MinBias event</th></tr>
+<tr><td>Today's HLT</td><td class="num">58.5%</td><td class="num">0.13</td></tr>
+<tr><td>New, fixed cuts in cm</td><td class="num">80.5%</td><td class="num">1.14</td></tr>
+<tr><td>New, cuts in cm per pT bin and region</td><td class="num">82.8%</td><td class="num">1.22</td></tr>
+<tr><td><b>New, distance over its error</b></td><td class="num"><b>82.1%</b></td><td class="num"><b>0.37</b></td></tr>
 </table>
-<ul style="margin-top:26px">
-<li>A 3 GeV muon scatters far more than a 20 GeV muon. The expected error knows this, a fixed window does not.</li>
-<li>Part of what is left is real muons from pileup. In a first look at 100 events, 13 of 45 objects are. <span class="nc">Not checked.</span></li>
+<ul>
+<li>We cut on the distance between track and segment, divided by its expected error. This is the one we use.</li>
+<li>Some of the 0.37 are real muons from pileup, 13 of 45 in a first look at 100 events.</li>
 </ul>
-<p class="source">Muons and tracks above 3 GeV, at least 2 stations. Cuts set on one half of the events and counted on the other, 3720 muons and 2750 MinBias events at PU200. Table <span class="ck">checked</span> by an independent recomputation.</p>
+<p class="source">3720 BsToMuMu muons and 2750 MinBias events, above 3 GeV, at least 2 stations, PU200. Cuts are set on one half of the events and counted on the other. The three new rows are checked. Today's row and the 13 of 45 are not.</p>
 <p class="pg">9</p>
-<aside>Counts 2995, 3080 and 3054 of 3720 muons. Objects 3135, 3366 and 1015. The cut on the direction of the segment comes next.</aside>
+<aside>Objects 363, 3135, 3366 and 1015.</aside>
 </section>
