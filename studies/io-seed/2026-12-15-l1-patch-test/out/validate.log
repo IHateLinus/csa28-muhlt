@@ -1,0 +1,17 @@
+BsToMuMu lost tk muons stored == earlier stored: 45 vs 45 rows, 9 events, events differing 0 -> OK
+BsToMuMu lost tk muons rel == earlier a: 45 vs 45 rows, 9 events, events differing 0 -> OK
+BsToMuMu lost tk muons fix == earlier b: 38 vs 38 rows, 9 events, events differing 0 -> OK
+BsToMuMu lost stubs rel_tps == earlier a_tps: 131 vs 131 rows, 9 events, events differing 0 -> OK
+BsToMuMu lost stubs fix_tps == earlier b_tps: 131 vs 131 rows, 9 events, events differing 0 -> OK
+BsToMuMu miss tk muons stored == earlier stored: 44 vs 44 rows, 11 events, events differing 0 -> OK
+BsToMuMu miss tk muons rel == earlier a: 44 vs 44 rows, 11 events, events differing 0 -> OK
+BsToMuMu miss tk muons fix == earlier b: 43 vs 43 rows, 11 events, events differing 0 -> OK
+BsToMuMu miss stubs rel_tps == earlier a_tps: 132 vs 132 rows, 11 events, events differing 0 -> OK
+BsToMuMu miss stubs fix_tps == earlier b_tps: 132 vs 132 rows, 11 events, events differing 0 -> OK
+MinBias tk muons stored == stub-test-v2 stored: 39 vs 39 rows, 15 events, events differing 0 -> OK
+MinBias tk muons rel == stub-test-v2 a: 39 vs 39 rows, 15 events, events differing 0 -> OK
+MinBias tk muons fix == stub-test-v2 b: 41 vs 41 rows, 16 events, events differing 0 -> OK
+MinBias stubs rel_tps == stub-test-v2 a_tps: 149 vs 149 rows, 20 events, events differing 0 -> OK
+MinBias stubs fix_tps == stub-test-v2 b_tps: 149 vs 149 rows, 20 events, events differing 0 -> OK
+ALL OK
+rc=0

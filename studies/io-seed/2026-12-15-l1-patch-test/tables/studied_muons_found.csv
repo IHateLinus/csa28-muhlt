@@ -1,0 +1,13 @@
+group,variant,coll,k,n
+"lost (found by released, not fixed)",released L1,rel,10,10
+"lost (found by released, not fixed)",fixed L1,fix,0,10
+"lost (found by released, not fixed)",fixed L1 + coord2 scale,c1,3,10
+"lost (found by released, not fixed)",fixed L1 + ties keep first,c2,0,10
+"lost (found by released, not fixed)",fixed L1 + k unwrap,c3,0,10
+"lost (found by released, not fixed)",fixed L1 + all three,c4,3,10
+"miss2st (prompt barrel 3-5 GeV, >=2 sim DT st)",released L1,rel,2,13
+"miss2st (prompt barrel 3-5 GeV, >=2 sim DT st)",fixed L1,fix,0,13
+"miss2st (prompt barrel 3-5 GeV, >=2 sim DT st)",fixed L1 + coord2 scale,c1,3,13
+"miss2st (prompt barrel 3-5 GeV, >=2 sim DT st)",fixed L1 + ties keep first,c2,2,13
+"miss2st (prompt barrel 3-5 GeV, >=2 sim DT st)",fixed L1 + k unwrap,c3,0,13
+"miss2st (prompt barrel 3-5 GeV, >=2 sim DT st)",fixed L1 + all three,c4,3,13

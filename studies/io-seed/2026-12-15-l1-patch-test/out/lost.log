@@ -1,0 +1,55 @@
+Mon Dec 14 18:43:03 PST 2026
+CMSSW_BASE /ceph/users/yagil/muhlt/l1test/CMSSW_20_1_0_pre5_patch
+args inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/0b990667-3cfc-45b3-a008-50b4614962ff.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/1016be8b-8f5d-47f5-9754-1112012546cb.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/137ceb36-9620-4e07-aad1-a282555294d4.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/13808284-c523-4fdc-b398-570d7d53ba07.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/2beda93e-4da7-414c-a5f4-2eb185974e79.root events=1:54:166074,1:54:166484,1:56:174108,1:56:174720,1:9:26698,1:39:119815,1:34:103403,1:34:105216,1:81:251701
+14-Dec-2026 18:43:27 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root
+14-Dec-2026 18:43:31 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root
+Begin processing the 1st record. Run 1, Event 166074, LumiSection 54 on stream 0 at 14-Dec-2026 18:44:15.494 PST
+Begin processing the 2nd record. Run 1, Event 166484, LumiSection 54 on stream 0 at 14-Dec-2026 18:44:18.768 PST
+14-Dec-2026 18:44:19 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root
+14-Dec-2026 18:44:19 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/0b990667-3cfc-45b3-a008-50b4614962ff.root
+14-Dec-2026 18:44:19 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/0b990667-3cfc-45b3-a008-50b4614962ff.root
+Begin processing the 3rd record. Run 1, Event 174108, LumiSection 56 on stream 0 at 14-Dec-2026 18:44:30.229 PST
+Begin processing the 4th record. Run 1, Event 174720, LumiSection 56 on stream 0 at 14-Dec-2026 18:44:30.593 PST
+14-Dec-2026 18:44:30 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/0b990667-3cfc-45b3-a008-50b4614962ff.root
+14-Dec-2026 18:44:30 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/1016be8b-8f5d-47f5-9754-1112012546cb.root
+14-Dec-2026 18:44:31 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/1016be8b-8f5d-47f5-9754-1112012546cb.root
+Begin processing the 5th record. Run 1, Event 26698, LumiSection 9 on stream 0 at 14-Dec-2026 18:44:43.424 PST
+14-Dec-2026 18:44:43 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/1016be8b-8f5d-47f5-9754-1112012546cb.root
+14-Dec-2026 18:44:43 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/137ceb36-9620-4e07-aad1-a282555294d4.root
+14-Dec-2026 18:44:43 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/137ceb36-9620-4e07-aad1-a282555294d4.root
+Begin processing the 6th record. Run 1, Event 119815, LumiSection 39 on stream 0 at 14-Dec-2026 18:44:44.357 PST
+14-Dec-2026 18:44:44 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/137ceb36-9620-4e07-aad1-a282555294d4.root
+14-Dec-2026 18:44:44 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/13808284-c523-4fdc-b398-570d7d53ba07.root
+14-Dec-2026 18:44:45 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/13808284-c523-4fdc-b398-570d7d53ba07.root
+Begin processing the 7th record. Run 1, Event 103403, LumiSection 34 on stream 0 at 14-Dec-2026 18:44:55.812 PST
+Begin processing the 8th record. Run 1, Event 105216, LumiSection 34 on stream 0 at 14-Dec-2026 18:44:56.088 PST
+14-Dec-2026 18:44:56 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/13808284-c523-4fdc-b398-570d7d53ba07.root
+14-Dec-2026 18:44:56 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/2beda93e-4da7-414c-a5f4-2eb185974e79.root
+14-Dec-2026 18:44:56 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/2beda93e-4da7-414c-a5f4-2eb185974e79.root
+Begin processing the 9th record. Run 1, Event 251701, LumiSection 81 on stream 0 at 14-Dec-2026 18:44:56.933 PST
+14-Dec-2026 18:44:57 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/2beda93e-4da7-414c-a5f4-2eb185974e79.root
+	Command being timed: "cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-15-l1-patch-test/code/rerun_variants_cfg.py inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/0b990667-3cfc-45b3-a008-50b4614962ff.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/1016be8b-8f5d-47f5-9754-1112012546cb.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/137ceb36-9620-4e07-aad1-a282555294d4.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/13808284-c523-4fdc-b398-570d7d53ba07.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/2beda93e-4da7-414c-a5f4-2eb185974e79.root events=1:54:166074,1:54:166484,1:56:174108,1:56:174720,1:9:26698,1:39:119815,1:34:103403,1:34:105216,1:81:251701 outputFile=/ceph/users/yagil/muhlt/l1test/out-patch/lost/lost.root"
+	User time (seconds): 17.06
+	System time (seconds): 2.55
+	Percent of CPU this job got: 17%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:54.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1454240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 317395
+	Voluntary context switches: 18424
+	Involuntary context switches: 794
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2096
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+RUN END rc=0
+Mon Dec 14 18:44:58 PST 2026

@@ -1,0 +1,13 @@
+sample,variant,coll,n_events,n_tkmu,unmatched,per_event,unmatched_barrel,unmatched_overlap,unmatched_endcap,unmatched_pt_gt5,d_unmatched,d_unmatched_barrel,d_unmatched_overlap,d_unmatched_endcap,d_unmatched_pt_gt5
+BsToMuMu,released L1,rel,20,89,71,3.5500,7,5,59,0,3.0000,-5.0000,-3.0000,11.0000,-2.0000
+BsToMuMu,fixed L1,fix,20,81,68,3.4000,12,8,48,2,0.0000,0.0000,0.0000,0.0000,0.0000
+BsToMuMu,fixed L1 + coord2 scale,c1,20,85,66,3.3000,11,7,48,2,-2.0000,-1.0000,-1.0000,0.0000,0.0000
+BsToMuMu,fixed L1 + ties keep first,c2,20,91,76,3.8000,13,9,54,2,8.0000,1.0000,1.0000,6.0000,0.0000
+BsToMuMu,fixed L1 + k unwrap,c3,20,82,69,3.4500,12,9,48,2,1.0000,0.0000,1.0000,0.0000,0.0000
+BsToMuMu,fixed L1 + all three,c4,20,93,74,3.7000,12,8,54,2,6.0000,0.0000,0.0000,6.0000,0.0000
+MinBias,released L1,rel,20,39,39,1.9500,1,0,38,1,-2.0000,-1.0000,-1.0000,0.0000,0.0000
+MinBias,fixed L1,fix,20,41,41,2.0500,2,1,38,1,0.0000,0.0000,0.0000,0.0000,0.0000
+MinBias,fixed L1 + coord2 scale,c1,20,41,41,2.0500,2,1,38,1,0.0000,0.0000,0.0000,0.0000,0.0000
+MinBias,fixed L1 + ties keep first,c2,20,43,43,2.1500,2,1,40,1,2.0000,0.0000,0.0000,2.0000,0.0000
+MinBias,fixed L1 + k unwrap,c3,20,41,41,2.0500,2,1,38,1,0.0000,0.0000,0.0000,0.0000,0.0000
+MinBias,fixed L1 + all three,c4,20,43,43,2.1500,2,1,40,1,2.0000,0.0000,0.0000,2.0000,0.0000
