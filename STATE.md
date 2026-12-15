@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 16:26 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 16:31 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -291,3 +291,4 @@ Questions put to him on 12 Dec, still open.
   - [D] strategy slides: say post bug fix, refer to backup. Wait with finalizing slides.
   - dz rerun 0.01 -> 0.02: event pairs sharing tracks unchanged (e.g. MinBias different files 55 and 55), control 0, so the pileup reuse finding holds. Keep 0.02 (his 15:30 choice) unless he says otherwise.
   - Open: "we start from  GeV" has the number missing, asked him.
+- 14 Dec 16:31 PT [D] low-pT region starts at 3 GeV. His "yes" (16:31) to: "Your message reads 'we start from  GeV', with the number missing. Is the lower edge of the low-pT region 3 GeV?" Applies to the v13 reruns of the inside-out studies (track pT threshold and low-pT bins now from 2 GeV). Plots still show the region below 3 GeV as an underflow bin.
