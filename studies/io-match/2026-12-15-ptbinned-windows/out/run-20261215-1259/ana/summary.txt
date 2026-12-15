@@ -1,0 +1,135 @@
+signal: 8207 events, 13763 prompt muons, 900720 segment rows; MinBias: 5500 events, 523972 segment rows
+
+VALIDATION, present windows, all events (reference: overall-eff-coord2 run-20261215-0853 ana-l1tkc1, unseeded-io run-20261215-1204)
+  Bs muons > 3           got   7396  reference   7396  OK
+  Bs IO seeded           got   5560  reference   5560  OK
+  Bs IO unseeded         got   5913  reference   5913  OK
+  MinBias events         got   5500  reference   5500  OK
+  MinBias IO seeded      got   1188  reference   1188  OK
+  MinBias IO unseeded    got   6281  reference   6281  OK
+  MinBias tracks of unseeded-io tracks.csv: 118064 rows, rows that differ here: {'nst': 0, 'io': 0, 'B': 0, 'in_l1tkc1_c025': 0}
+  signal prompt muons: coord2 13763, here 13763; nst sum coord2 37395, here 37395
+  VALIDATION PASSED
+
+WINDOWS (cm), 99.5% quantile, even signal events. n = muon-track stations in the source; * = source below 200
+  MB1: present dx 47.1 / 4.2 (<=15 / >15 GeV), dy 70.8 / 68.1
+    bins, all    dx 3-4  49.4 n246.0  4-5  46.7 n307.0  5-10  30.8 n718.0  10-200  11.2 n669.0  >200  29.3 n273.0
+                 dy 3-4 149.9 n222.0  4-5 145.4 n277.0  5-10 119.8 n636.0  10-200 171.7 n601.0  >200 172.3 n225.0
+    x barrel     dx 3-4  49.4 n186.0->3-4:barrel+overlap  4-5  46.9 n227.0  5-10  31.0 n495.0  10-200   9.5 n454.0  >200  29.3 n179.0->>200:barrel+overlap
+                 dy 3-4 149.9 n222.0  4-5 146.8 n202.0  5-10 111.6 n453.0  10-200 178.1 n406.0  >200 172.3 n225.0
+    x overlap    dx 3-4  49.4 n60.0->3-4:barrel+overlap  4-5  46.7 n80.0->4-5:barrel+overlap  5-10  25.3 n223.0  10-200  11.8 n215.0  >200  29.3 n94.0->>200:barrel+overlap
+                 dy 3-4 149.9 n222.0  4-5 145.4 n277.0  5-10 119.9 n632.0  10-200 171.6 n602.0  >200 172.3 n225.0
+    x endcap     dx 3-4  49.4 n0.0->3-4:barrel+overlap+endcap  4-5  46.7 n0.0->4-5:barrel+overlap+endcap  5-10  25.3 n0.0->5-10:endcap+overlap  10-200  11.8 n0.0->10-200:endcap+overlap  >200  29.3 n0.0->>200:barrel+overlap+endcap
+                 dy 3-4 149.9 n222.0  4-5 145.4 n277.0  5-10 119.9 n632.0  10-200 171.6 n602.0  >200 172.3 n225.0
+  MB2: present dx 38.4 / 5.7 (<=15 / >15 GeV), dy 32.8 / 22.1
+    bins, all    dx 3-4  48.2 n158.0*  4-5  48.0 n256.0  5-10  44.2 n634.0  10-200  14.8 n622.0  >200   2.9 n237.0
+                 dy 3-4 109.4 n149.0  4-5 162.5 n232.0  5-10 191.4 n581.0  10-200  87.9 n561.0  >200 117.2 n218.0
+    x barrel     dx 3-4  48.2 n147.0->3-4:barrel+overlap+endcap*  4-5  48.0 n213.0  5-10  44.7 n507.0  10-200  17.1 n482.0  >200   2.9 n176.0->>200:barrel+overlap
+                 dy 3-4 109.4 n149.0  4-5 162.5 n232.0  5-10 187.0 n465.0  10-200  89.3 n440.0  >200 117.2 n218.0
+    x overlap    dx 3-4  48.2 n11.0->3-4:barrel+overlap+endcap*  4-5  48.0 n43.0->4-5:barrel+overlap  5-10  44.2 n127.0->5-10:barrel+overlap  10-200  14.8 n140.0->10-200:barrel+overlap  >200   2.9 n61.0->>200:barrel+overlap
+                 dy 3-4 109.4 n149.0  4-5 162.5 n232.0  5-10 191.4 n581.0  10-200  87.9 n561.0  >200 117.2 n218.0
+    x endcap     dx 3-4  48.2 n0.0->3-4:barrel+overlap+endcap*  4-5  48.0 n0.0->4-5:barrel+overlap+endcap  5-10  44.2 n0.0->5-10:barrel+overlap+endcap  10-200  14.8 n0.0->10-200:barrel+overlap+endcap  >200   2.9 n0.0->>200:barrel+overlap+endcap
+                 dy 3-4 109.4 n149.0  4-5 162.5 n232.0  5-10 191.4 n581.0  10-200  87.9 n561.0  >200 117.2 n218.0
+  MB3: present dx 36.6 / 8.7 (<=15 / >15 GeV), dy 56.0 / 63.2
+    bins, all    dx 3-4  47.3 n22.0*  4-5  46.9 n190.0*  5-10  45.0 n530.0  10-200  15.4 n527.0  >200  11.6 n206.0
+                 dy 3-4  75.3 n20.0  4-5 102.4 n174.0  5-10  64.9 n505.0  10-200  99.0 n482.0  >200  99.3 n469.0
+    x barrel     dx 3-4  47.3 n22.0->3-4:barrel+overlap+endcap*  4-5  46.9 n186.0->4-5:barrel+overlap+endcap*  5-10  45.3 n493.0  10-200  15.5 n475.0  >200  11.6 n181.0->>200:barrel+overlap
+                 dy 3-4  75.3 n20.0  4-5 102.4 n174.0  5-10  47.8 n473.0  10-200 100.2 n441.0  >200 100.5 n431.0
+    x overlap    dx 3-4  47.3 n0.0->3-4:barrel+overlap+endcap*  4-5  46.9 n4.0->4-5:barrel+overlap+endcap*  5-10  45.0 n37.0->5-10:barrel+overlap  10-200  15.4 n52.0->10-200:barrel+overlap  >200  11.6 n25.0->>200:barrel+overlap
+                 dy 3-4  75.3 n20.0  4-5 102.4 n174.0  5-10  64.9 n505.0  10-200  99.0 n482.0  >200  99.3 n469.0
+    x endcap     dx 3-4  47.3 n0.0->3-4:barrel+overlap+endcap*  4-5  46.9 n0.0->4-5:barrel+overlap+endcap*  5-10  45.0 n0.0->5-10:barrel+overlap+endcap  10-200  15.4 n0.0->10-200:barrel+overlap+endcap  >200  11.6 n0.0->>200:barrel+overlap+endcap
+                 dy 3-4  75.3 n20.0  4-5 102.4 n174.0  5-10  64.9 n505.0  10-200  99.0 n482.0  >200  99.3 n469.0
+  MB4: present dx 39.2 / 10.6 (<=15 / >15 GeV), dy inf / inf
+    bins, all    dx 3-4   inf n0.0*  4-5  45.6 n51.0*  5-10  48.6 n476.0  10-200  21.6 n495.0  >200  21.6 n177.0->10-200:barrel+overlap+endcap
+                 dy 3-4   inf n0.0  4-5   inf n0.0  5-10   inf n0.0  10-200   inf n0.0  >200   inf n0.0
+    x barrel     dx 3-4   inf n0.0->3-4:barrel+overlap+endcap*  4-5  45.6 n51.0->4-5:barrel+overlap+endcap*  5-10  48.6 n476.0  10-200  21.6 n495.0  >200  21.6 n177.0->10-200:barrel
+                 dy 3-4   inf n0.0  4-5   inf n0.0  5-10   inf n0.0  10-200   inf n0.0  >200   inf n0.0
+    x overlap    dx 3-4   inf n0.0->3-4:barrel+overlap+endcap*  4-5  45.6 n0.0->4-5:barrel+overlap+endcap*  5-10  48.6 n0.0->5-10:barrel+overlap  10-200  21.6 n0.0->10-200:barrel+overlap  >200  21.6 n0.0->10-200:barrel+overlap
+                 dy 3-4   inf n0.0  4-5   inf n0.0  5-10   inf n0.0  10-200   inf n0.0  >200   inf n0.0
+    x endcap     dx 3-4   inf n0.0->3-4:barrel+overlap+endcap*  4-5  45.6 n0.0->4-5:barrel+overlap+endcap*  5-10  48.6 n0.0->5-10:barrel+overlap+endcap  10-200  21.6 n0.0->10-200:barrel+overlap+endcap  >200  21.6 n0.0->10-200:barrel+overlap+endcap
+                 dy 3-4   inf n0.0  4-5   inf n0.0  5-10   inf n0.0  10-200   inf n0.0  >200   inf n0.0
+  ME1: present dx 30.7 / 4.3 (<=15 / >15 GeV), dy 38.2 / 19.9
+    bins, all    dx 3-4  37.3 n1056.0  4-5  39.4 n402.0  5-10  36.0 n825.0  10-200   9.6 n779.0  >200   0.5 n273.0
+                 dy 3-4  62.3 n1050.0  4-5  44.2 n399.0  5-10  35.3 n820.0  10-200  30.7 n775.0  >200  25.0 n271.0
+    x barrel     dx 3-4  37.3 n0.0->3-4:barrel+overlap+endcap  4-5  39.4 n0.0->4-5:barrel+overlap+endcap  5-10  36.0 n0.0->5-10:barrel+overlap+endcap  10-200   9.6 n0.0->10-200:barrel+overlap+endcap  >200   0.5 n0.0->>200:barrel+overlap+endcap
+                 dy 3-4  62.3 n1050.0  4-5  44.2 n399.0  5-10  35.3 n820.0  10-200  30.7 n775.0  >200  25.0 n271.0
+    x overlap    dx 3-4  37.3 n108.0->3-4:endcap+overlap  4-5  39.4 n71.0->4-5:endcap+overlap  5-10  36.0 n138.0->5-10:endcap+overlap  10-200   9.6 n108.0->10-200:endcap+overlap  >200   0.5 n43.0->>200:endcap+overlap
+                 dy 3-4  62.3 n1050.0  4-5  44.2 n399.0  5-10  35.3 n820.0  10-200  30.7 n775.0  >200  25.0 n271.0
+    x endcap     dx 3-4  31.8 n948.0  4-5  16.7 n331.0  5-10  13.9 n687.0  10-200   4.7 n671.0  >200   0.5 n230.0
+                 dy 3-4  36.5 n943.0  4-5  29.5 n329.0  5-10  32.5 n683.0  10-200  32.5 n667.0  >200  26.3 n228.0
+  ME2: present dx 33.4 / 5.7 (<=15 / >15 GeV), dy 59.1 / 12.1
+    bins, all    dx 3-4  43.9 n898.0  4-5  46.8 n392.0  5-10  31.0 n798.0  10-200  14.5 n773.0  >200   0.8 n272.0
+                 dy 3-4  87.3 n893.0  4-5  65.2 n390.0  5-10  44.6 n794.0  10-200  17.4 n769.0  >200  14.4 n270.0
+    x barrel     dx 3-4  43.9 n0.0->3-4:barrel+overlap+endcap  4-5  46.8 n0.0->4-5:barrel+overlap+endcap  5-10  31.0 n0.0->5-10:barrel+overlap+endcap  10-200  14.5 n0.0->10-200:barrel+overlap+endcap  >200   0.8 n0.0->>200:barrel+overlap+endcap
+                 dy 3-4  87.3 n893.0  4-5  65.2 n390.0  5-10  44.6 n794.0  10-200  17.4 n769.0  >200  14.4 n270.0
+    x overlap    dx 3-4  43.9 n82.0->3-4:endcap+overlap  4-5  46.8 n79.0->4-5:endcap+overlap  5-10  31.0 n168.0->5-10:endcap+overlap  10-200  14.5 n144.0->10-200:endcap+overlap  >200   0.8 n56.0->>200:endcap+overlap
+                 dy 3-4  87.3 n893.0  4-5  65.2 n390.0  5-10  44.6 n794.0  10-200  17.4 n769.0  >200  14.4 n270.0
+    x endcap     dx 3-4  38.8 n816.0  4-5  24.8 n313.0  5-10  20.1 n630.0  10-200   6.5 n629.0  >200   0.7 n216.0
+                 dy 3-4  70.8 n811.0  4-5  36.7 n311.0  5-10  24.4 n626.0  10-200  14.1 n625.0  >200   7.0 n214.0
+  ME3: present dx 28.3 / 4.1 (<=15 / >15 GeV), dy 38.3 / 6.9
+    bins, all    dx 3-4  45.6 n848.0  4-5  35.2 n357.0  5-10  34.5 n734.0  10-200  12.4 n709.0  >200   1.1 n241.0
+                 dy 3-4 105.5 n843.0  4-5  79.5 n355.0  5-10  41.1 n730.0  10-200  13.8 n705.0  >200   8.5 n239.0
+    x barrel     dx 3-4  45.6 n0.0->3-4:barrel+overlap+endcap  4-5  35.2 n0.0->4-5:barrel+overlap+endcap  5-10  34.5 n0.0->5-10:barrel+overlap+endcap  10-200  12.4 n0.0->10-200:barrel+overlap+endcap  >200   1.1 n0.0->>200:barrel+overlap+endcap
+                 dy 3-4 105.5 n843.0  4-5  79.5 n355.0  5-10  41.1 n730.0  10-200  13.8 n705.0  >200   8.5 n239.0
+    x overlap    dx 3-4  45.6 n33.0->3-4:endcap+overlap  4-5  35.2 n46.0->4-5:endcap+overlap  5-10  34.5 n109.0->5-10:endcap+overlap  10-200  12.4 n91.0->10-200:endcap+overlap  >200   1.1 n36.0->>200:endcap+overlap
+                 dy 3-4 105.5 n843.0  4-5  79.5 n355.0  5-10  41.1 n730.0  10-200  13.8 n705.0  >200   8.5 n239.0
+    x endcap     dx 3-4  43.2 n815.0  4-5  29.8 n311.0  5-10  24.1 n625.0  10-200   7.6 n618.0  >200   1.0 n205.0
+                 dy 3-4  74.4 n810.0  4-5  45.6 n309.0  5-10  32.9 n621.0  10-200  11.3 n614.0  >200   8.7 n203.0
+  ME4: present dx 38.2 / 5.0 (<=15 / >15 GeV), dy 43.9 / 9.4
+    bins, all    dx 3-4  46.8 n746.0  4-5  39.5 n316.0  5-10  31.6 n686.0  10-200  12.1 n654.0  >200   1.0 n224.0
+                 dy 3-4  70.3 n742.0  4-5  87.3 n314.0  5-10  40.8 n682.0  10-200  14.5 n650.0  >200  14.2 n222.0
+    x barrel     dx 3-4  46.8 n0.0->3-4:barrel+overlap+endcap  4-5  39.5 n0.0->4-5:barrel+overlap+endcap  5-10  31.6 n0.0->5-10:barrel+overlap+endcap  10-200  12.1 n0.0->10-200:barrel+overlap+endcap  >200   1.0 n0.0->>200:barrel+overlap+endcap
+                 dy 3-4  70.3 n742.0  4-5  87.3 n314.0  5-10  40.8 n682.0  10-200  14.5 n650.0  >200  14.2 n222.0
+    x overlap    dx 3-4  46.8 n17.0->3-4:endcap+overlap  4-5  39.5 n28.0->4-5:endcap+overlap  5-10  31.6 n50.0->5-10:endcap+overlap  10-200  12.1 n33.0->10-200:endcap+overlap  >200   1.0 n11.0->>200:endcap+overlap
+                 dy 3-4  70.3 n742.0  4-5  87.3 n314.0  5-10  40.8 n682.0  10-200  14.5 n650.0  >200  14.2 n222.0
+    x endcap     dx 3-4  45.2 n729.0  4-5  36.6 n288.0  5-10  27.0 n636.0  10-200   8.8 n621.0  >200   1.0 n213.0
+                 dy 3-4  65.2 n725.0  4-5  58.6 n286.0  5-10  36.7 n632.0  10-200  14.5 n617.0  >200  14.4 n211.0
+
+SIGNAL EFFICIENCY, odd events, truth pT > 3, all regions (k / n; gain/loss = muons found only with this set / only with present)
+  BsToMuMu        present   n= 3720 OI 1708 (0.4591) IOs 2807 (0.7546) IOu 2995 (0.8051) Us 2963 (0.7965) Uu 3081 (0.8282)
+  BsToMuMu        bins      n= 3720 OI 1708 (0.4591) IOs 2885 (0.7755) IOu 3091 (0.8309) Us 3017 (0.8110) Uu 3150 (0.8468)  IOs +84/-6 IOu +105/-9 Uu +71/-2
+  BsToMuMu        binsxreg  n= 3720 OI 1708 (0.4591) IOs 2876 (0.7731) IOu 3080 (0.8280) Us 3014 (0.8102) Uu 3147 (0.8460)  IOs +82/-13 IOu +102/-17 Uu +70/-4
+  Upsilon1S       present   n=  298 OI 221 (0.7416) IOs 256 (0.8591) IOu 275 (0.9228) Us 273 (0.9161) Uu 281 (0.9430)
+  Upsilon1S       bins      n=  298 OI 221 (0.7416) IOs 259 (0.8691) IOu 279 (0.9362) Us 273 (0.9161) Uu 282 (0.9463)  IOs +3/-0 IOu +4/-0 Uu +1/-0
+  Upsilon1S       binsxreg  n=  298 OI 221 (0.7416) IOs 259 (0.8691) IOu 278 (0.9329) Us 273 (0.9161) Uu 281 (0.9430)  IOs +3/-0 IOu +4/-1 Uu +1/-1
+  EtaBToJpsiJpsi  present   n=  233 OI 130 (0.5579) IOs 172 (0.7382) IOu 187 (0.8026) Us 186 (0.7983) Uu 193 (0.8283)
+  EtaBToJpsiJpsi  bins      n=  233 OI 130 (0.5579) IOs 183 (0.7854) IOu 198 (0.8498) Us 193 (0.8283) Uu 200 (0.8584)  IOs +11/-0 IOu +11/-0 Uu +7/-0
+  EtaBToJpsiJpsi  binsxreg  n=  233 OI 130 (0.5579) IOs 183 (0.7854) IOu 197 (0.8455) Us 193 (0.8283) Uu 199 (0.8541)  IOs +11/-0 IOu +11/-1 Uu +7/-1
+  ZMM             present   n=  649 OI 615 (0.9476) IOs 609 (0.9384) IOu 630 (0.9707) Us 634 (0.9769) Uu 637 (0.9815)
+  ZMM             bins      n=  649 OI 615 (0.9476) IOs 615 (0.9476) IOu 638 (0.9831) Us 635 (0.9784) Uu 638 (0.9831)  IOs +6/-0 IOu +8/-0 Uu +1/-0
+  ZMM             binsxreg  n=  649 OI 615 (0.9476) IOs 615 (0.9476) IOu 638 (0.9831) Us 635 (0.9784) Uu 638 (0.9831)  IOs +6/-0 IOu +8/-0 Uu +1/-0
+  WToMuNu         present   n=  329 OI 316 (0.9605) IOs 309 (0.9392) IOu 322 (0.9787) Us 324 (0.9848) Uu 326 (0.9909)
+  WToMuNu         bins      n=  329 OI 316 (0.9605) IOs 312 (0.9483) IOu 326 (0.9909) Us 325 (0.9878) Uu 327 (0.9939)  IOs +3/-0 IOu +4/-0 Uu +1/-0
+  WToMuNu         binsxreg  n=  329 OI 316 (0.9605) IOs 311 (0.9453) IOu 325 (0.9878) Us 325 (0.9878) Uu 327 (0.9939)  IOs +3/-1 IOu +4/-1 Uu +1/-0
+  ZpToMM_m6000    present   n=  223 OI 208 (0.9327) IOs 205 (0.9193) IOu 214 (0.9596) Us 216 (0.9686) Uu 218 (0.9776)
+  ZpToMM_m6000    bins      n=  223 OI 208 (0.9327) IOs 206 (0.9238) IOu 215 (0.9641) Us 216 (0.9686) Uu 218 (0.9776)  IOs +1/-0 IOu +1/-0 Uu +0/-0
+  ZpToMM_m6000    binsxreg  n=  223 OI 208 (0.9327) IOs 206 (0.9238) IOu 215 (0.9641) Us 216 (0.9686) Uu 218 (0.9776)  IOs +1/-0 IOu +1/-0 Uu +0/-0
+  SingleMuPt1000  present   n=  438 OI 393 (0.8973) IOs 419 (0.9566) IOu 432 (0.9863) Us 431 (0.9840) Uu 433 (0.9886)
+  SingleMuPt1000  bins      n=  438 OI 393 (0.8973) IOs 418 (0.9543) IOu 431 (0.9840) Us 431 (0.9840) Uu 433 (0.9886)  IOs +0/-1 IOu +0/-1 Uu +0/-0
+  SingleMuPt1000  binsxreg  n=  438 OI 393 (0.8973) IOs 418 (0.9543) IOu 431 (0.9840) Us 431 (0.9840) Uu 433 (0.9886)  IOs +0/-1 IOu +0/-1 Uu +0/-0
+
+MINBIAS OBJECTS, odd events (2750), per event [68% bootstrap], objects in brackets
+  all      all > 3  present: IOs 0.2044 (562) IOu 1.1400 (3135) | bins: IOs 0.2338 (643) IOu 1.6222 (4461) | binsxreg: IOs 0.2095 (576) IOu 1.2240 (3366)
+  all      3-4      present: IOs 0.1236 (340) IOu 0.7516 (2067) | bins: IOs 0.1505 (414) IOu 1.1855 (3260) | binsxreg: IOs 0.1371 (377) IOu 0.9571 (2632)
+  all      4-5      present: IOs 0.0396 (109) IOu 0.2127 (585) | bins: IOs 0.0440 (121) IOu 0.2844 (782) | binsxreg: IOs 0.0367 (101) IOu 0.1684 (463)
+  all      5-10     present: IOs 0.0378 (104) IOu 0.1647 (453) | bins: IOs 0.0364 (100) IOu 0.1473 (405) | binsxreg: IOs 0.0327 (90) IOu 0.0949 (261)
+  all      10-200   present: IOs 0.0033 (9) IOu 0.0109 (30) | bins: IOs 0.0029 (8) IOu 0.0051 (14) | binsxreg: IOs 0.0029 (8) IOu 0.0036 (10)
+  all      >200     present: IOs 0.0000 (0) IOu 0.0000 (0) | bins: IOs 0.0000 (0) IOu 0.0000 (0) | binsxreg: IOs 0.0000 (0) IOu 0.0000 (0)
+  barrel   all > 3  present: IOs 0.0316 (87) IOu 0.0411 (113) | bins: IOs 0.0335 (92) IOu 0.0484 (133) | binsxreg: IOs 0.0335 (92) IOu 0.0484 (133)
+  barrel   3-4      present: IOs 0.0055 (15) IOu 0.0091 (25) | bins: IOs 0.0065 (18) IOu 0.0113 (31) | binsxreg: IOs 0.0065 (18) IOu 0.0113 (31)
+  barrel   4-5      present: IOs 0.0109 (30) IOu 0.0142 (39) | bins: IOs 0.0116 (32) IOu 0.0182 (50) | binsxreg: IOs 0.0116 (32) IOu 0.0182 (50)
+  barrel   5-10     present: IOs 0.0149 (41) IOu 0.0175 (48) | bins: IOs 0.0149 (41) IOu 0.0185 (51) | binsxreg: IOs 0.0149 (41) IOu 0.0185 (51)
+  barrel   10-200   present: IOs 0.0004 (1) IOu 0.0004 (1) | bins: IOs 0.0004 (1) IOu 0.0004 (1) | binsxreg: IOs 0.0004 (1) IOu 0.0004 (1)
+  barrel   >200     present: IOs 0.0000 (0) IOu 0.0000 (0) | bins: IOs 0.0000 (0) IOu 0.0000 (0) | binsxreg: IOs 0.0000 (0) IOu 0.0000 (0)
+  overlap  all > 3  present: IOs 0.0156 (43) IOu 0.0200 (55) | bins: IOs 0.0175 (48) IOu 0.0284 (78) | binsxreg: IOs 0.0175 (48) IOu 0.0284 (78)
+  overlap  3-4      present: IOs 0.0073 (20) IOu 0.0113 (31) | bins: IOs 0.0091 (25) IOu 0.0178 (49) | binsxreg: IOs 0.0091 (25) IOu 0.0178 (49)
+  overlap  4-5      present: IOs 0.0033 (9) IOu 0.0033 (9) | bins: IOs 0.0036 (10) IOu 0.0055 (15) | binsxreg: IOs 0.0036 (10) IOu 0.0055 (15)
+  overlap  5-10     present: IOs 0.0044 (12) IOu 0.0047 (13) | bins: IOs 0.0044 (12) IOu 0.0047 (13) | binsxreg: IOs 0.0044 (12) IOu 0.0047 (13)
+  overlap  10-200   present: IOs 0.0007 (2) IOu 0.0007 (2) | bins: IOs 0.0004 (1) IOu 0.0004 (1) | binsxreg: IOs 0.0004 (1) IOu 0.0004 (1)
+  overlap  >200     present: IOs 0.0000 (0) IOu 0.0000 (0) | bins: IOs 0.0000 (0) IOu 0.0000 (0) | binsxreg: IOs 0.0000 (0) IOu 0.0000 (0)
+  endcap   all > 3  present: IOs 0.1538 (423) IOu 1.0127 (2785) | bins: IOs 0.1796 (494) IOu 1.4535 (3997) | binsxreg: IOs 0.1553 (427) IOu 1.0764 (2960)
+  endcap   3-4      present: IOs 0.1091 (300) IOu 0.6887 (1894) | bins: IOs 0.1331 (366) IOu 1.0898 (2997) | binsxreg: IOs 0.1196 (329) IOu 0.8738 (2403)
+  endcap   4-5      present: IOs 0.0255 (70) IOu 0.1840 (506) | bins: IOs 0.0287 (79) IOu 0.2476 (681) | binsxreg: IOs 0.0215 (59) IOu 0.1356 (373)
+  endcap   5-10     present: IOs 0.0171 (47) IOu 0.1305 (359) | bins: IOs 0.0156 (43) IOu 0.1120 (308) | binsxreg: IOs 0.0120 (33) IOu 0.0640 (176)
+  endcap   10-200   present: IOs 0.0022 (6) IOu 0.0095 (26) | bins: IOs 0.0022 (6) IOu 0.0040 (11) | binsxreg: IOs 0.0022 (6) IOu 0.0029 (8)
+  endcap   >200     present: IOs 0.0000 (0) IOu 0.0000 (0) | bins: IOs 0.0000 (0) IOu 0.0000 (0) | binsxreg: IOs 0.0000 (0) IOu 0.0000 (0)
