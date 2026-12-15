@@ -1,14 +1,14 @@
 <section id="two-paths">
-<h2>With existing code the new chain is slower than today, 136 ms against 114. Both are far above 30 ms.</h2>
+<h2>Without isolation the new chain takes 136 ms, today's takes 114. Both are far above 30 ms.</h2>
 <table>
 <tr><th>ms per event</th><th class="num">Today</th><th class="num">New</th></tr>
 <tr><td>Hits and segments</td><td class="num">38</td><td class="num">38</td></tr>
 <tr><td>Private tracking</td><td class="num">65</td><td class="num">0</td></tr>
-<tr><td>Muons</td><td class="num">11</td><td class="num">98</td></tr>
+<tr><td>Matching and fits</td><td class="num">11</td><td class="num">98</td></tr>
 <tr><td><b>Sum</b></td><td class="num"><b>114</b></td><td class="num"><b>136</b></td></tr>
 </table>
 <ul>
-<li>The 98 ms is 50 for matching and 48 for the standalone fit. Both use existing code. We have to write light ones.</li>
+<li>Our 98 ms is 50 for matching and 48 for the standalone fit. Both use existing code. We have to write light ones.</li>
 <li>Today adds private tracking for isolation, 217 ms when every muon is isolated. The menu does it only above 24 GeV. We just sum global tracks, not timed yet.</li>
 </ul>
 <p class="source">CPU time, one thread of an EPYC 7763, 299 BsToMuMu events at PU200, all steps run on every event. Global tracking is not included. The 30 ms is for a loaded node, so that comparison is rough. Not checked.</p>
