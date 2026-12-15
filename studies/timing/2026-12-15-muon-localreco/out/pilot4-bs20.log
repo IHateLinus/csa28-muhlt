@@ -1,0 +1,45 @@
+Tue Dec 15 12:07:14 PST 2026 host cgpu-1.t2.ucsd.edu cpu: model name	: AMD EPYC 7763 64-Core Processor load: 17.95 17.51 17.83 29/6251 2987341
+inputs: /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/629b4a5a-341d-4ec1-ba36-fd435813758d.root
+----- Begin Fatal Exception 15-Dec-2026 12:07:15 PST-----------------------
+An exception of category 'ConfigFileReadError' occurred while
+   [0] Processing the python configuration file named /home/users/yagil/csa28/exchange/muhlt/studies/timing/2026-12-15-muon-localreco/code/time_muon_localreco_cfg.py
+Exception Message:
+ unknown python problem occurred.
+AttributeError: 'Process' object has no attribute 'SiStripClusterChargeCutLoose'
+
+At:
+  /cvmfs/cms.cern.ch/el8_amd64_gcc14/cms/cmssw/CMSSW_20_1_0_pre5/src/FWCore/ParameterSet/python/Config.py(1288): getTopPSet_
+  /cvmfs/cms.cern.ch/el8_amd64_gcc14/cms/cmssw/CMSSW_20_1_0_pre5/src/FWCore/ParameterSet/python/Types.py(1154): insertContentsInto
+  /cvmfs/cms.cern.ch/el8_amd64_gcc14/cms/cmssw/CMSSW_20_1_0_pre5/src/FWCore/ParameterSet/python/Types.py(1150): insertInto
+  /cvmfs/cms.cern.ch/el8_amd64_gcc14/cms/cmssw/CMSSW_20_1_0_pre5/src/FWCore/ParameterSet/python/Mixins.py(402): insertContentsInto
+  /cvmfs/cms.cern.ch/el8_amd64_gcc14/cms/cmssw/CMSSW_20_1_0_pre5/src/FWCore/ParameterSet/python/Mixins.py(537): insertInto
+  /cvmfs/cms.cern.ch/el8_amd64_gcc14/cms/cmssw/CMSSW_20_1_0_pre5/src/FWCore/ParameterSet/python/Config.py(1119): _insertManyInto
+  /cvmfs/cms.cern.ch/el8_amd64_gcc14/cms/cmssw/CMSSW_20_1_0_pre5/src/FWCore/ParameterSet/python/Config.py(1340): fillProcessDesc
+  <string>(1): <module>
+
+----- End Fatal Exception -------------------------------------------------
+Command exited with non-zero status 90
+	Command being timed: "cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/timing/2026-12-15-muon-localreco/code/time_muon_localreco_cfg.py inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/629b4a5a-341d-4ec1-ba36-fd435813758d.root maxEvents=20 jsonOut=/home/users/yagil/csa28/exchange/muhlt/studies/timing/2026-12-15-muon-localreco/out/pilot4-bs20/timing.json"
+	User time (seconds): 0.31
+	System time (seconds): 0.09
+	Percent of CPU this job got: 43%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.96
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 54668
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 6429
+	Voluntary context switches: 3496
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 16
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 90
+Tue Dec 15 12:07:15 PST 2026 RUN END rc=0 load: 17.95 17.51 17.83 29/6252 2987371

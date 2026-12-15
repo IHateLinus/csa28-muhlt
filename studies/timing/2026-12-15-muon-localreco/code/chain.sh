@@ -1,0 +1,8 @@
+#!/bin/bash
+# Full timing, run one after another (A. Yagil go 15 Dec 12:05 PT). 4 single-thread jobs, never two at once.
+H=/home/users/yagil/csa28/exchange/muhlt/studies/timing/2026-12-15-muon-localreco
+for r in 1 2; do
+  bash $H/code/run_timing.sh bs300-r$r 300 /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/00916ac8-620f-4370-8ab7-ce7fa6aae2a3.root /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01be2cce-a64f-4fb8-b8a8-2afccad24c73.root /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root  > $H/out/bs300-r$r.log 2>&1
+  bash $H/code/run_timing.sh ttbar300-r$r 300 /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre4/RelValTTbar_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261012_192421_RV32-v1/2830000/01ebcbc4-3a1e-4755-9a54-c11a073ce3ff.root /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre4/RelValTTbar_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261012_192421_RV32-v1/2830000/02cf84b5-b653-40c1-8b75-f8d29994a32e.root /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre4/RelValTTbar_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261012_192421_RV32-v1/2830000/04f489da-d2a7-41c8-83c7-9ba146bae38c.root  > $H/out/ttbar300-r$r.log 2>&1
+done
+echo CHAIN END
