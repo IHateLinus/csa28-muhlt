@@ -1,0 +1,49 @@
+Traceback (most recent call last):
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-overall-eff-release-fakes/code/analyze_release.py", line 319, in <module>
+    main()
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-overall-eff-release-fakes/code/analyze_release.py", line 241, in main
+    M = muons(out)
+        ^^^^^^^^^^
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-overall-eff-release-fakes/code/analyze_release.py", line 63, in muons
+    M = pd.read_csv(f'{out}/signal/per_muon_overall.csv')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/py3-pandas/3.0.6-eba73183ce501f0f28780c198698343a/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 872, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/py3-pandas/3.0.6-eba73183ce501f0f28780c198698343a/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/py3-pandas/3.0.6-eba73183ce501f0f28780c198698343a/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1643, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/py3-pandas/3.0.6-eba73183ce501f0f28780c198698343a/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1907, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/py3-pandas/3.0.6-eba73183ce501f0f28780c198698343a/lib/python3.12/site-packages/pandas/io/common.py", line 930, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'out/run-20261214-184823/signal/per_muon_overall.csv'
+Command exited with non-zero status 1
+	Command being timed: "python3 code/analyze_release.py out/run-20261214-184823"
+	User time (seconds): 2.04
+	System time (seconds): 0.48
+	Percent of CPU this job got: 87%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 150068
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 75685
+	Voluntary context switches: 7654
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 40
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
