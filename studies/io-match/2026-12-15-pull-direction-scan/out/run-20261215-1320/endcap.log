@@ -1,0 +1,141 @@
+PART 1. True muons, best own CSC segment per station, track cell endcap 3-4 / 4-5, all signal events.
+  columns: n, true p median, |dx| q50 q90 q99 q99.5 max, frac |dx|>45, xerr median, |pull x| q50 q99 q99.5, q*sign(eta)*dx mean +- err, track pT/true pT q01 q99, own-hit fraction min
+  3-4|endcap ME1 all        n= 1854 p   9.5 |dx|   2.6  10.0  26.6  29.8  39.7 >45 0.000 xerr   4.7 pull 0.55 2.34 2.41 sres -0.19+-0.15 ptr 0.952-1.042 own>= 0.50
+  3-4|endcap ME1 1.24-1.6   n=  635 p   6.7 |dx|   5.4  15.7  30.9  34.1  39.7 >45 0.000 xerr  10.2 pull 0.60 2.46 2.60 sres  0.00+-0.40 ptr 0.962-1.030 own>= 0.50
+  3-4|endcap ME1 1.6-2.0    n=  646 p   9.6 |dx|   2.5   6.4  10.9  12.6  21.2 >45 0.000 xerr   4.7 pull 0.52 2.09 2.24 sres -0.44+-0.16 ptr 0.962-1.043 own>= 0.50
+  3-4|endcap ME1 2.0-2.4    n=  573 p  13.9 |dx|   1.6   3.9   6.3   6.7   7.0 >45 0.000 xerr   3.0 pull 0.53 1.91 2.18 sres -0.13+-0.10 ptr 0.942-1.047 own>= 0.50
+  3-4|endcap ME1 pT>=3 only n=  999 p  10.3 |dx|   2.3   8.6  24.4  29.0  39.7 >45 0.000 xerr   4.2 pull 0.53 2.35 2.39 sres -0.27+-0.19 ptr 0.958-1.045 own>= 0.50
+  3-4|endcap ME2 all        n= 1612 p  10.1 |dx|   5.7  15.6  31.6  35.3  44.6 >45 0.000 xerr  10.1 pull 0.57 2.13 2.35 sres -1.07+-0.24 ptr 0.950-1.043 own>= 0.50
+  3-4|endcap ME2 1.24-1.6   n=  413 p   6.9 |dx|   8.5  20.9  36.5  39.0  44.5 >45 0.000 xerr  15.3 pull 0.55 2.34 2.43 sres -1.25+-0.65 ptr 0.957-1.036 own>= 0.50
+  3-4|endcap ME2 1.6-2.0    n=  642 p   9.6 |dx|   6.1  16.0  27.5  32.6  44.6 >45 0.000 xerr  10.7 pull 0.58 2.11 2.30 sres -1.58+-0.39 ptr 0.962-1.040 own>= 0.50
+  3-4|endcap ME2 2.0-2.4    n=  557 p  13.9 |dx|   3.9   9.9  15.3  16.4  22.6 >45 0.000 xerr   6.9 pull 0.58 1.93 2.08 sres -0.34+-0.25 ptr 0.942-1.048 own>= 0.50
+  3-4|endcap ME2 pT>=3 only n=  901 p  10.7 |dx|   4.9  14.5  30.3  34.1  40.4 >45 0.000 xerr   9.4 pull 0.55 2.25 2.36 sres -0.79+-0.30 ptr 0.958-1.047 own>= 0.50
+  3-4|endcap ME3 all        n= 1611 p   9.9 |dx|   7.4  21.3  37.9  42.3  48.8 >45 0.004 xerr  13.6 pull 0.54 2.10 2.24 sres  1.57+-0.32 ptr 0.954-1.043 own>= 0.50
+  3-4|endcap ME3 1.24-1.6   n=  523 p   6.9 |dx|  10.2  27.7  43.2  46.2  48.8 >45 0.010 xerr  19.5 pull 0.50 2.18 2.26 sres  2.27+-0.71 ptr 0.971-1.029 own>= 0.50
+  3-4|endcap ME3 1.6-2.0    n=  530 p   9.8 |dx|   8.1  21.9  32.5  35.7  48.4 >45 0.002 xerr  14.4 pull 0.56 2.10 2.36 sres  2.19+-0.55 ptr 0.962-1.046 own>= 0.50
+  3-4|endcap ME3 2.0-2.4    n=  558 p  13.9 |dx|   5.2  13.1  20.5  21.3  28.8 >45 0.000 xerr   9.3 pull 0.58 2.03 2.15 sres  0.33+-0.34 ptr 0.942-1.048 own>= 0.50
+  3-4|endcap ME3 pT>=3 only n=  889 p  10.7 |dx|   6.6  18.5  38.0  41.1  46.4 >45 0.002 xerr  12.6 pull 0.54 2.20 2.27 sres  1.28+-0.39 ptr 0.958-1.047 own>= 0.50
+  3-4|endcap ME4 all        n= 1448 p  10.0 |dx|   8.7  24.6  44.3  45.8  49.7 >45 0.006 xerr  16.7 pull 0.52 2.04 2.21 sres  2.30+-0.39 ptr 0.953-1.043 own>= 0.50
+  3-4|endcap ME4 1.24-1.6   n=  496 p   7.0 |dx|  12.3  31.9  46.4  47.7  49.7 >45 0.016 xerr  24.3 pull 0.47 2.09 2.27 sres  4.08+-0.82 ptr 0.971-1.029 own>= 0.50
+  3-4|endcap ME4 1.6-2.0    n=  424 p  10.0 |dx|   9.7  24.8  39.2  44.2  45.4 >45 0.002 xerr  17.4 pull 0.57 1.99 2.14 sres  2.72+-0.72 ptr 0.963-1.044 own>= 0.50
+  3-4|endcap ME4 2.0-2.4    n=  528 p  13.8 |dx|   6.3  16.8  24.9  27.1  32.9 >45 0.000 xerr  11.5 pull 0.55 1.99 2.11 sres  0.29+-0.44 ptr 0.941-1.048 own>= 0.50
+  3-4|endcap ME4 pT>=3 only n=  826 p  10.7 |dx|   7.8  22.3  43.4  44.5  48.9 >45 0.004 xerr  15.5 pull 0.51 2.19 2.32 sres  1.62+-0.47 ptr 0.960-1.045 own>= 0.50
+  4-5|endcap ME1 all        n=  700 p  13.2 |dx|   1.9   7.1  15.7  17.4  23.7 >45 0.000 xerr   3.3 pull 0.51 2.31 2.44 sres -0.34+-0.17 ptr 0.963-1.040 own>= 0.50
+  4-5|endcap ME1 1.24-1.6   n=  257 p   9.7 |dx|   3.6  12.6  19.2  22.8  23.7 >45 0.000 xerr   6.6 pull 0.52 2.38 2.51 sres -0.70+-0.43 ptr 0.975-1.023 own>= 0.50
+  4-5|endcap ME1 1.6-2.0    n=  259 p  13.9 |dx|   1.8   4.1   6.8   8.8  12.9 >45 0.000 xerr   3.2 pull 0.58 2.28 2.42 sres -0.25+-0.17 ptr 0.965-1.035 own>= 0.50
+  4-5|endcap ME1 2.0-2.4    n=  184 p  20.4 |dx|   0.9   2.5   3.5   4.0   4.9 >45 0.000 xerr   2.0 pull 0.41 1.90 2.07 sres  0.04+-0.11 ptr 0.942-1.060 own>= 0.50
+  4-5|endcap ME1 pT>=3 only n=  700 p  13.2 |dx|   1.9   7.1  15.7  17.4  23.7 >45 0.000 xerr   3.3 pull 0.51 2.31 2.44 sres -0.34+-0.17 ptr 0.963-1.040 own>= 0.50
+  4-5|endcap ME2 all        n=  649 p  13.7 |dx|   3.8  12.4  24.5  27.9  33.7 >45 0.000 xerr   7.3 pull 0.54 2.17 2.30 sres -0.89+-0.29 ptr 0.962-1.043 own>= 0.50
+  4-5|endcap ME2 1.24-1.6   n=  218 p   9.4 |dx|   5.8  18.5  28.7  30.1  33.7 >45 0.000 xerr  10.5 pull 0.56 2.14 2.19 sres -1.49+-0.71 ptr 0.975-1.024 own>= 0.50
+  4-5|endcap ME2 1.6-2.0    n=  248 p  14.0 |dx|   4.1  10.2  17.4  18.3  19.5 >45 0.000 xerr   7.1 pull 0.56 2.33 2.47 sres -1.09+-0.39 ptr 0.965-1.034 own>= 0.50
+  4-5|endcap ME2 2.0-2.4    n=  183 p  20.4 |dx|   2.1   5.7   7.8   7.9   8.2 >45 0.000 xerr   4.6 pull 0.46 1.82 1.85 sres  0.09+-0.25 ptr 0.942-1.060 own>= 0.67
+  4-5|endcap ME2 pT>=3 only n=  649 p  13.7 |dx|   3.8  12.4  24.5  27.9  33.7 >45 0.000 xerr   7.3 pull 0.54 2.17 2.30 sres -0.89+-0.29 ptr 0.962-1.043 own>= 0.50
+  4-5|endcap ME3 all        n=  656 p  13.5 |dx|   4.9  15.3  30.3  34.7  38.2 >45 0.000 xerr   9.8 pull 0.56 2.27 2.39 sres  0.96+-0.37 ptr 0.964-1.043 own>= 0.50
+  4-5|endcap ME3 1.24-1.6   n=  251 p   9.6 |dx|   7.2  20.9  35.5  37.3  38.2 >45 0.000 xerr  12.6 pull 0.54 2.25 2.28 sres  1.67+-0.79 ptr 0.975-1.023 own>= 0.50
+  4-5|endcap ME3 1.6-2.0    n=  226 p  14.2 |dx|   5.3  13.1  22.8  23.4  24.0 >45 0.000 xerr   9.3 pull 0.60 2.42 2.45 sres  1.09+-0.54 ptr 0.966-1.036 own>= 0.50
+  4-5|endcap ME3 2.0-2.4    n=  179 p  20.4 |dx|   3.2   7.5  11.5  12.0  12.4 >45 0.000 xerr   6.0 pull 0.52 1.87 1.94 sres -0.20+-0.34 ptr 0.941-1.060 own>= 0.50
+  4-5|endcap ME3 pT>=3 only n=  656 p  13.5 |dx|   4.9  15.3  30.3  34.7  38.2 >45 0.000 xerr   9.8 pull 0.56 2.27 2.39 sres  0.96+-0.37 ptr 0.964-1.043 own>= 0.50
+  4-5|endcap ME4 all        n=  619 p  12.7 |dx|   6.2  18.8  38.7  39.8  45.1 >45 0.002 xerr  12.3 pull 0.53 2.24 2.33 sres  1.08+-0.46 ptr 0.964-1.040 own>= 0.50
+  4-5|endcap ME4 1.24-1.6   n=  251 p   9.7 |dx|   8.8  24.0  40.5  42.1  45.1 >45 0.004 xerr  15.3 pull 0.52 2.24 2.29 sres  1.63+-0.93 ptr 0.975-1.023 own>= 0.50
+  4-5|endcap ME4 1.6-2.0    n=  200 p  14.1 |dx|   6.5  17.9  27.0  27.1  27.6 >45 0.000 xerr  11.4 pull 0.59 2.34 2.41 sres  1.30+-0.72 ptr 0.965-1.032 own>= 0.50
+  4-5|endcap ME4 2.0-2.4    n=  168 p  20.3 |dx|   3.8   9.2  14.9  15.2  15.7 >45 0.000 xerr   7.4 pull 0.52 1.93 2.09 sres  0.01+-0.44 ptr 0.948-1.061 own>= 0.50
+  4-5|endcap ME4 pT>=3 only n=  619 p  12.7 |dx|   6.2  18.8  38.7  39.8  45.1 >45 0.002 xerr  12.3 pull 0.53 2.24 2.33 sres  1.08+-0.46 ptr 0.964-1.040 own>= 0.50
+
+  by true p (endcap 3-4 and 4-5 cells pooled):
+station p_true_bin   n  dx_q50  dx_q99  dx_q995  xerr_med  pull_q99
+    ME1        0-7 381    6.90   33.02    34.20     11.67      2.56
+    ME1       7-10 796    3.41   19.57    23.72      6.25      2.31
+    ME1      10-14 795    2.03   10.31    11.94      3.70      2.22
+    ME1      14-20 463    1.42    5.56     6.41      2.65      2.17
+    ME1     20-inf 119    0.87    3.35     3.61      1.86      1.81
+    ME2        0-7 237    9.73   42.10    44.21     17.89      2.33
+    ME2       7-10 714    7.34   28.80    31.46     12.13      2.22
+    ME2      10-14 742    4.58   17.74    18.91      8.30      2.09
+    ME2      14-20 451    3.37   13.10    16.34      5.98      2.06
+    ME2     20-inf 117    1.98    7.77     7.96      4.26      1.82
+    ME3        0-7 289   12.29   46.04    46.47     23.40      1.93
+    ME3       7-10 691    9.13   36.39    38.09     15.98      2.22
+    ME3      10-14 717    6.22   24.46    25.22     10.94      2.12
+    ME3      14-20 453    4.40   17.13    20.31      7.95      2.19
+    ME3     20-inf 117    2.90   11.12    11.52      5.62      1.85
+    ME4        0-7 251   14.78   46.69    47.94     29.73      1.63
+    ME4       7-10 624   10.44   44.47    45.39     19.77      2.19
+    ME4      10-14 675    7.47   28.98    31.43     13.48      2.06
+    ME4      14-20 414    5.19   21.29    26.14      9.66      2.21
+    ME4     20-inf 103    3.37   13.57    13.99      6.84      1.85
+
+GEM rows by station, ring: signal: {(0, 1): 249219}; minbias: {(0, 1): 156584}
+
+PART 2. binsxreg unseeded objects, track cell endcap 3-4 / 4-5. MinBias: all 5500 events. True muons: odd signal events.
+
+  3-4|endcap: MinBias objects 5131 in 5500 events (0.9329/event); true muons 499
+   MinBias: |eta| slices {np.str_('1.24-1.6'): np.int64(303), np.str_('1.6-2.0'): np.int64(1314), np.str_('2.0-2.4'): np.int64(3514)}; nst {2: 2719, 3: 1215, 4: 1197}; truth-linked 1 (motherId {-421.0: 1}, prod r>1cm 0); GE0 segs on track 2301; trk nhits med 19; |dxy|>0.1cm 357
+      patterns: {'ME1+ME2': 1674, 'ME1+ME2+ME3+ME4': 1197, 'ME1+ME2+ME3': 634, 'ME2+ME3': 384, 'ME2+ME3+ME4': 362, 'ME1+ME3': 283}
+   true mu: |eta| slices {np.str_('1.24-1.6'): np.int64(177), np.str_('1.6-2.0'): np.int64(174), np.str_('2.0-2.4'): np.int64(148)}; nst {2: 29, 3: 133, 4: 337}; truth-linked 499 (motherId {531.0: 251, -531.0: 207, 13.0: 9, 443.0: 8, 553.0: 7, -13.0: 5}, prod r>1cm 0); GE0 segs on track 158; trk nhits med 20; |dxy|>0.1cm 33
+      patterns: {'ME1+ME2+ME3+ME4': 337, 'ME1+ME2+ME3': 58, 'ME1+ME3+ME4': 41, 'ME1+ME2+ME4': 28, 'ME1+ME2': 20, 'ME2+ME3+ME4': 6}
+   MinBias ME1 passing best seg n= 4232: |dx| med   6.5 |pullx| med 2.06 q90 5.85 |pully| med 4.47 nhit med 5 (<=4: 0.34) nrh10 med 6 xerr med 3.0 own-linked 0.00 rings {4: 2606, 1: 1405, 2: 221}
+   MinBias ME2 passing best seg n= 4385: |dx| med  13.6 |pullx| med 1.87 q90 4.78 |pully| med 3.05 nhit med 6 (<=4: 0.21) nrh10 med 0 xerr med 6.7 own-linked 0.00
+   MinBias ME3 passing best seg n= 3098: |dx| med  15.6 |pullx| med 1.54 q90 3.90 |pully| med 2.42 nhit med 6 (<=4: 0.19) nrh10 med 0 xerr med 9.2 own-linked 0.00
+   MinBias ME4 passing best seg n= 2156: |dx| med  16.3 |pullx| med 1.33 q90 3.37 |pully| med 1.83 nhit med 6 (<=4: 0.15) nrh10 med 0 xerr med 11.3 own-linked 0.00
+   true mu ME1 passing best seg n=  492: |dx| med   2.1 |pullx| med 0.50 q90 1.27 |pully| med 0.62 nhit med 6 (<=4: 0.16) nrh10 med 7 xerr med 4.2 own-linked 0.88 rings {1: 237, 2: 149, 4: 106}
+   true mu ME2 passing best seg n=  450: |dx| med   5.0 |pullx| med 0.56 q90 1.43 |pully| med 0.63 nhit med 6 (<=4: 0.10) nrh10 med 6 xerr med 9.4 own-linked 0.90
+   true mu ME3 passing best seg n=  449: |dx| med   6.2 |pullx| med 0.55 q90 1.35 |pully| med 0.56 nhit med 6 (<=4: 0.08) nrh10 med 6 xerr med 12.6 own-linked 0.96
+   true mu ME4 passing best seg n=  414: |dx| med   7.3 |pullx| med 0.52 q90 1.34 |pully| med 0.51 nhit med 6 (<=4: 0.09) nrh10 med 6 xerr med 15.6 own-linked 0.93
+
+  4-5|endcap: MinBias objects 808 in 5500 events (0.1469/event); true muons 368
+   MinBias: |eta| slices {np.str_('1.24-1.6'): np.int64(53), np.str_('1.6-2.0'): np.int64(153), np.str_('2.0-2.4'): np.int64(602)}; nst {2: 402, 3: 240, 4: 166}; truth-linked 0 (motherId {}, prod r>1cm 0); GE0 segs on track 382; trk nhits med 19; |dxy|>0.1cm 59
+      patterns: {'ME1+ME2': 204, 'ME1+ME2+ME3+ME4': 166, 'ME1+ME2+ME3': 85, 'ME2+ME3+ME4': 80, 'ME2+ME3': 57, 'ME1+ME4': 56}
+   true mu: |eta| slices {np.str_('1.24-1.6'): np.int64(137), np.str_('1.6-2.0'): np.int64(132), np.str_('2.0-2.4'): np.int64(99)}; nst {2: 14, 3: 82, 4: 272}; truth-linked 368 (motherId {531.0: 189, -531.0: 151, -13.0: 8, 553.0: 7, 13.0: 7, 443.0: 3}, prod r>1cm 0); GE0 segs on track 108; trk nhits med 20; |dxy|>0.1cm 15
+      patterns: {'ME1+ME2+ME3+ME4': 272, 'ME1+ME2+ME3': 33, 'ME1+ME3+ME4': 31, 'ME1+ME2+ME4': 16, 'ME1+ME2': 9, 'ME3+ME4': 2}
+   MinBias ME1 passing best seg n=  631: |dx| med   4.5 |pullx| med 1.84 q90 5.74 |pully| med 4.46 nhit med 6 (<=4: 0.29) nrh10 med 6 xerr med 2.2 own-linked 0.00 rings {4: 413, 1: 171, 2: 47}
+   MinBias ME2 passing best seg n=  618: |dx| med   9.0 |pullx| med 1.67 q90 4.39 |pully| med 2.89 nhit med 6 (<=4: 0.19) nrh10 med 5 xerr med 4.8 own-linked 0.00
+   MinBias ME3 passing best seg n=  522: |dx| med   9.8 |pullx| med 1.41 q90 3.78 |pully| med 2.51 nhit med 6 (<=4: 0.18) nrh10 med 4 xerr med 6.5 own-linked 0.00
+   MinBias ME4 passing best seg n=  417: |dx| med  11.0 |pullx| med 1.22 q90 3.62 |pully| med 2.22 nhit med 6 (<=4: 0.14) nrh10 med 0 xerr med 8.2 own-linked 0.00
+   true mu ME1 passing best seg n=  363: |dx| med   1.8 |pullx| med 0.51 q90 1.22 |pully| med 0.67 nhit med 6 (<=4: 0.13) nrh10 med 6 xerr med 3.3 own-linked 0.94 rings {1: 153, 2: 130, 4: 80}
+   true mu ME2 passing best seg n=  333: |dx| med   3.9 |pullx| med 0.50 q90 1.31 |pully| med 0.55 nhit med 6 (<=4: 0.13) nrh10 med 6 xerr med 7.2 own-linked 0.92
+   true mu ME3 passing best seg n=  341: |dx| med   4.9 |pullx| med 0.52 q90 1.32 |pully| med 0.56 nhit med 6 (<=4: 0.09) nrh10 med 6 xerr med 9.6 own-linked 0.93
+   true mu ME4 passing best seg n=  325: |dx| med   6.3 |pullx| med 0.55 q90 1.31 |pully| med 0.56 nhit med 6 (<=4: 0.11) nrh10 med 6 xerr med 12.0 own-linked 0.96
+  part 3 scheme bxr done
+  part 3 scheme bxr_pt3 done
+  part 3 scheme eta done
+Traceback (most recent call last):
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-15-pull-direction-scan/code/endcap_lowpt.py", line 378, in <module>
+    main()
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-15-pull-direction-scan/code/endcap_lowpt.py", line 186, in main
+    part3(Ds, Dm, thr_ref, out, P)
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-15-pull-direction-scan/code/endcap_lowpt.py", line 213, in part3
+    D.S['scell'] = scheme_cells(D, scheme)
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-15-pull-direction-scan/code/endcap_lowpt.py", line 202, in scheme_cells
+    lab = 'endcap ' + plab(S.trk_pt.values * np.cosh(S.trk_eta.values))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-15-pull-direction-scan/code/endcap_lowpt.py", line 52, in plab
+    return np.select([p < PBINS[i + 1] for i in range(len(PBINS) - 1)],
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/py3-numpy/2.5.4-0a88113c96bbf63c2162a21e3713f5bf/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 899, in select
+    raise TypeError(msg) from None
+TypeError: Choicelist and default value do not have a common dtype: The DType <class 'numpy.dtypes._PyLongDType'> could not be promoted by <class 'numpy.dtypes.StrDType'>. This means that no common DType exists for the given inputs. For example they cannot be stored in a single array unless the dtype is `object`. The full list of DTypes is: (<class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes._PyLongDType'>)
+Command exited with non-zero status 1
+	Command being timed: "python3 code/endcap_lowpt.py out/run-20261215-1320"
+	User time (seconds): 78.26
+	System time (seconds): 3.20
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:22.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1540932
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 596167
+	Voluntary context switches: 12153
+	Involuntary context switches: 235
+	Swaps: 0
+	File system inputs: 6192
+	File system outputs: 10200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

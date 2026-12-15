@@ -1,0 +1,961 @@
+scheme,q,cell,station,x_cut,y_cut,n_x,n_y,x_src
+eta,0.5,3-4|endcap 1.24-1.6,MB1,17.483,16.023,246,111,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 1.24-1.6,MB2,18.843,16.788,158,76,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 1.24-1.6,MB3,21.362,34.473,22,10,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 1.24-1.6,ME1,5.8661,3.565,323,452,3-4|endcap 1.24-1.6
+eta,0.5,3-4|endcap 1.24-1.6,ME2,8.3176,6.7861,202,304,3-4|endcap 1.24-1.6
+eta,0.5,3-4|endcap 1.24-1.6,ME3,10.145,8.8502,262,286,3-4|endcap 1.24-1.6
+eta,0.5,3-4|endcap 1.24-1.6,ME4,11.594,10.981,245,250,3-4|endcap 1.24-1.6
+eta,0.5,3-4|endcap 1.6-2.0,MB1,17.483,16.023,246,111,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 1.6-2.0,MB2,18.843,16.788,158,76,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 1.6-2.0,MB3,21.362,34.473,22,10,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 1.6-2.0,ME1,2.4849,2.003,335,372,3-4|endcap 1.6-2.0
+eta,0.5,3-4|endcap 1.6-2.0,ME2,6.4545,4.5485,333,361,3-4|endcap 1.6-2.0
+eta,0.5,3-4|endcap 1.6-2.0,ME3,8.7514,5.5589,272,328,3-4|endcap 1.6-2.0
+eta,0.5,3-4|endcap 1.6-2.0,ME4,10.194,6.8445,218,283,3-4|endcap 1.6-2.0
+eta,0.5,3-4|endcap 2.0-2.4,MB1,17.483,16.023,246,111,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 2.0-2.4,MB2,18.843,16.788,158,76,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 2.0-2.4,MB3,21.362,34.473,22,10,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 2.0-2.4,ME1,1.4993,1.8497,290,245,3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 2.0-2.4,ME2,3.986,4.3713,281,255,3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 2.0-2.4,ME3,5.6071,5.2476,281,234,3-4|endcap 2.0-2.4
+eta,0.5,3-4|endcap 2.0-2.4,ME4,6.5182,6.7496,266,207,3-4|endcap 2.0-2.4
+eta,0.5,4-5|endcap 1.24-1.6,MB1,10.634,7.1798,307,132,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 1.24-1.6,MB2,14.282,9.2065,256,113,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 1.24-1.6,MB3,16.773,17.249,190,86,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 1.24-1.6,MB4,16.186,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 1.24-1.6,ME1,2.3917,1.9219,244,201,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.5,4-5|endcap 1.24-1.6,ME2,4.3906,4.1732,227,205,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.5,4-5|endcap 1.24-1.6,ME3,5.8739,5.8092,225,202,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.5,4-5|endcap 1.24-1.6,ME4,6.7988,6.9906,210,178,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.5,4-5|endcap 1.6-2.0,MB1,10.634,7.1798,307,132,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 1.6-2.0,MB2,14.282,9.2065,256,113,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 1.6-2.0,MB3,16.773,17.249,190,86,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 1.6-2.0,MB4,16.186,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 1.6-2.0,ME1,1.2062,2.0362,216,132,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 1.6-2.0,ME2,3.0194,4.1732,209,149,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 1.6-2.0,ME3,4.6963,5.8632,311,168,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 1.6-2.0,ME4,5.5891,6.95,288,150,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 2.0-2.4,MB1,10.634,7.1798,307,132,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 2.0-2.4,MB2,14.282,9.2065,256,113,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 2.0-2.4,MB3,16.773,17.249,190,86,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 2.0-2.4,MB4,16.186,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 2.0-2.4,ME1,1.2062,2.0362,216,132,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.5,4-5|endcap 2.0-2.4,ME2,3.0194,4.1732,209,149,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.5,4-5|endcap 2.0-2.4,ME3,4.6963,5.8632,311,168,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.5,4-5|endcap 2.0-2.4,ME4,5.5891,6.95,288,150,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,3-4|endcap 1.24-1.6,MB1,22.018,20.01,246,134,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 1.24-1.6,MB2,23.597,21.209,158,90,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 1.24-1.6,MB3,26.759,40.329,22,12,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 1.24-1.6,ME1,8.1526,4.588,323,514,3-4|endcap 1.24-1.6
+eta,0.6,3-4|endcap 1.24-1.6,ME2,9.9575,8.7994,202,352,3-4|endcap 1.24-1.6
+eta,0.6,3-4|endcap 1.24-1.6,ME3,12.243,11.294,262,342,3-4|endcap 1.24-1.6
+eta,0.6,3-4|endcap 1.24-1.6,ME4,13.678,14.053,245,289,3-4|endcap 1.24-1.6
+eta,0.6,3-4|endcap 1.6-2.0,MB1,22.018,20.01,246,134,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 1.6-2.0,MB2,23.597,21.209,158,90,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 1.6-2.0,MB3,26.759,40.329,22,12,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 1.6-2.0,ME1,3.2134,3.6571,335,201,3-4|endcap 1.6-2.0
+eta,0.6,3-4|endcap 1.6-2.0,ME2,8.1886,7.1308,333,200,3-4|endcap 1.6-2.0
+eta,0.6,3-4|endcap 1.6-2.0,ME3,10.69,7.3575,272,385,3-4|endcap 1.6-2.0
+eta,0.6,3-4|endcap 1.6-2.0,ME4,11.874,9.2292,218,323,3-4|endcap 1.6-2.0
+eta,0.6,3-4|endcap 2.0-2.4,MB1,22.018,20.01,246,134,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 2.0-2.4,MB2,23.597,21.209,158,90,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 2.0-2.4,MB3,26.759,40.329,22,12,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 2.0-2.4,ME1,2.0219,2.7094,290,313,3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 2.0-2.4,ME2,5.0259,5.6641,281,304,3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 2.0-2.4,ME3,7.3636,7.3914,281,289,3-4|endcap 2.0-2.4
+eta,0.6,3-4|endcap 2.0-2.4,ME4,8.7328,9.2062,266,254,3-4|endcap 2.0-2.4
+eta,0.6,4-5|endcap 1.24-1.6,MB1,12.755,11.157,307,160,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 1.24-1.6,MB2,16.657,13.344,256,135,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 1.24-1.6,MB3,20.599,22.582,190,104,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 1.24-1.6,MB4,20.601,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 1.24-1.6,ME1,2.947,2.4785,244,227,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.6,4-5|endcap 1.24-1.6,ME2,5.4034,4.8867,227,215,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.6,4-5|endcap 1.24-1.6,ME3,7.8565,6.8752,225,217,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.6,4-5|endcap 1.24-1.6,ME4,9.0605,8.4854,210,212,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.6,4-5|endcap 1.6-2.0,MB1,12.755,11.157,307,160,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 1.6-2.0,MB2,16.657,13.344,256,135,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 1.6-2.0,MB3,20.599,22.582,190,104,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 1.6-2.0,MB4,20.601,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 1.6-2.0,ME1,1.6239,2.4785,216,157,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 1.6-2.0,ME2,3.8004,5.2793,209,183,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 1.6-2.0,ME3,5.8754,6.9605,311,203,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 1.6-2.0,ME4,6.9481,8.4539,288,182,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 2.0-2.4,MB1,12.755,11.157,307,160,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 2.0-2.4,MB2,16.657,13.344,256,135,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 2.0-2.4,MB3,20.599,22.582,190,104,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 2.0-2.4,MB4,20.601,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 2.0-2.4,ME1,1.6239,2.4785,216,157,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.6,4-5|endcap 2.0-2.4,ME2,3.8004,5.2793,209,183,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.6,4-5|endcap 2.0-2.4,ME3,5.8754,6.9605,311,203,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.6,4-5|endcap 2.0-2.4,ME4,6.9481,8.4539,288,182,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,3-4|endcap 1.24-1.6,MB1,25.072,23.569,246,157,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 1.24-1.6,MB2,28.21,29.191,158,105,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 1.24-1.6,MB3,28.693,43.928,22,14,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 1.24-1.6,ME1,9.5894,9.8377,323,226,3-4|endcap 1.24-1.6
+eta,0.7,3-4|endcap 1.24-1.6,ME2,12.823,11.407,202,410,3-4|endcap 1.24-1.6
+eta,0.7,3-4|endcap 1.24-1.6,ME3,15.705,14.642,262,394,3-4|endcap 1.24-1.6
+eta,0.7,3-4|endcap 1.24-1.6,ME4,17.143,17.384,245,338,3-4|endcap 1.24-1.6
+eta,0.7,3-4|endcap 1.6-2.0,MB1,25.072,23.569,246,157,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 1.6-2.0,MB2,28.21,29.191,158,105,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 1.6-2.0,MB3,28.693,43.928,22,14,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 1.6-2.0,ME1,4.1275,4.4934,335,234,3-4|endcap 1.6-2.0
+eta,0.7,3-4|endcap 1.6-2.0,ME2,10.034,10.238,333,233,3-4|endcap 1.6-2.0
+eta,0.7,3-4|endcap 1.6-2.0,ME3,12.857,9.4598,272,432,3-4|endcap 1.6-2.0
+eta,0.7,3-4|endcap 1.6-2.0,ME4,14.567,11.172,218,369,3-4|endcap 1.6-2.0
+eta,0.7,3-4|endcap 2.0-2.4,MB1,25.072,23.569,246,157,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 2.0-2.4,MB2,28.21,29.191,158,105,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 2.0-2.4,MB3,28.693,43.928,22,14,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 2.0-2.4,ME1,2.4447,2.7462,290,203,3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 2.0-2.4,ME2,6.4721,7.1568,281,363,3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 2.0-2.4,ME3,9.1905,9.1114,281,339,3-4|endcap 2.0-2.4
+eta,0.7,3-4|endcap 2.0-2.4,ME4,11.412,11.795,266,312,3-4|endcap 2.0-2.4
+eta,0.7,4-5|endcap 1.24-1.6,MB1,16.046,13.84,307,190,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 1.24-1.6,MB2,21.31,18.669,256,160,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 1.24-1.6,MB3,25.527,26.503,190,120,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 1.24-1.6,MB4,25.103,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 1.24-1.6,ME1,3.7839,3.2901,244,258,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.7,4-5|endcap 1.24-1.6,ME2,7.0157,5.7139,227,240,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.7,4-5|endcap 1.24-1.6,ME3,9.3449,8.1574,225,242,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.7,4-5|endcap 1.24-1.6,ME4,11.389,10.892,210,223,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.7,4-5|endcap 1.6-2.0,MB1,16.046,13.84,307,190,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 1.6-2.0,MB2,21.31,18.669,256,160,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 1.6-2.0,MB3,25.527,26.503,190,120,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 1.6-2.0,MB4,25.103,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 1.6-2.0,ME1,2.1141,3.0197,216,182,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 1.6-2.0,ME2,4.627,6.7957,209,213,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 1.6-2.0,ME3,7.8801,7.9555,311,217,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 1.6-2.0,ME4,9.2155,10.091,288,201,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 2.0-2.4,MB1,16.046,13.84,307,190,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 2.0-2.4,MB2,21.31,18.669,256,160,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 2.0-2.4,MB3,25.527,26.503,190,120,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 2.0-2.4,MB4,25.103,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 2.0-2.4,ME1,2.1141,3.0197,216,182,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.7,4-5|endcap 2.0-2.4,ME2,4.627,6.7957,209,213,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.7,4-5|endcap 2.0-2.4,ME3,7.8801,7.9555,311,217,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.7,4-5|endcap 2.0-2.4,ME4,9.2155,10.091,288,201,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,3-4|endcap 1.24-1.6,MB1,29.966,34.249,246,177,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 1.24-1.6,MB2,32.861,42.036,158,120,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 1.24-1.6,MB3,30.926,51.687,22,16,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 1.24-1.6,ME1,12.388,12.142,323,258,3-4|endcap 1.24-1.6
+eta,0.8,3-4|endcap 1.24-1.6,ME2,16.45,14.205,202,465,3-4|endcap 1.24-1.6
+eta,0.8,3-4|endcap 1.24-1.6,ME3,20.8,24.359,262,209,3-4|endcap 1.24-1.6
+eta,0.8,3-4|endcap 1.24-1.6,ME4,22.445,23.641,245,385,3-4|endcap 1.24-1.6
+eta,0.8,3-4|endcap 1.6-2.0,MB1,29.966,34.249,246,177,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 1.6-2.0,MB2,32.861,42.036,158,120,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 1.6-2.0,MB3,30.926,51.687,22,16,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 1.6-2.0,ME1,5.1612,5.6723,335,268,3-4|endcap 1.6-2.0
+eta,0.8,3-4|endcap 1.6-2.0,ME2,12.715,12.289,333,266,3-4|endcap 1.6-2.0
+eta,0.8,3-4|endcap 1.6-2.0,ME3,17.137,15.315,272,217,3-4|endcap 1.6-2.0
+eta,0.8,3-4|endcap 1.6-2.0,ME4,19.427,14.05,218,425,3-4|endcap 1.6-2.0
+eta,0.8,3-4|endcap 2.0-2.4,MB1,29.966,34.249,246,177,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 2.0-2.4,MB2,32.861,42.036,158,120,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 2.0-2.4,MB3,30.926,51.687,22,16,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 2.0-2.4,ME1,3.0767,3.6096,290,232,3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 2.0-2.4,ME2,7.9168,7.0049,281,224,3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 2.0-2.4,ME3,10.901,9.6993,281,224,3-4|endcap 2.0-2.4
+eta,0.8,3-4|endcap 2.0-2.4,ME4,13.813,12.055,266,212,3-4|endcap 2.0-2.4
+eta,0.8,4-5|endcap 1.24-1.6,MB1,20.16,19.531,307,220,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 1.24-1.6,MB2,25.144,23.776,256,184,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 1.24-1.6,MB3,29.198,32.658,190,138,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 1.24-1.6,MB4,28.499,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 1.24-1.6,ME1,5.5244,5.0394,244,282,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.8,4-5|endcap 1.24-1.6,ME2,9.62,8.5165,227,267,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.8,4-5|endcap 1.24-1.6,ME3,12.598,11.524,225,266,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.8,4-5|endcap 1.24-1.6,ME4,16.702,14.2,210,246,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.8,4-5|endcap 1.6-2.0,MB1,20.16,19.531,307,220,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 1.6-2.0,MB2,25.144,23.776,256,184,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 1.6-2.0,MB3,29.198,32.658,190,138,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 1.6-2.0,MB4,28.499,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 1.6-2.0,ME1,2.6851,3.9458,216,218,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 1.6-2.0,ME2,5.8536,7.7948,209,223,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 1.6-2.0,ME3,9.5725,10.768,311,248,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 1.6-2.0,ME4,12.206,13.416,288,230,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 2.0-2.4,MB1,20.16,19.531,307,220,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 2.0-2.4,MB2,25.144,23.776,256,184,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 2.0-2.4,MB3,29.198,32.658,190,138,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 2.0-2.4,MB4,28.499,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 2.0-2.4,ME1,2.6851,3.9458,216,218,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.8,4-5|endcap 2.0-2.4,ME2,5.8536,7.7948,209,223,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.8,4-5|endcap 2.0-2.4,ME3,9.5725,10.768,311,248,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.8,4-5|endcap 2.0-2.4,ME4,12.206,13.416,288,230,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,3-4|endcap 1.24-1.6,MB1,32.464,44.448,246,190,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 1.24-1.6,MB2,37.491,46.851,158,127,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 1.24-1.6,MB3,31.897,52.496,22,17,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 1.24-1.6,ME1,14.504,14.453,323,274,3-4|endcap 1.24-1.6
+eta,0.85,3-4|endcap 1.24-1.6,ME2,18.812,17.279,202,486,3-4|endcap 1.24-1.6
+eta,0.85,3-4|endcap 1.24-1.6,ME3,23.457,27.511,262,222,3-4|endcap 1.24-1.6
+eta,0.85,3-4|endcap 1.24-1.6,ME4,26.488,33.416,245,208,3-4|endcap 1.24-1.6
+eta,0.85,3-4|endcap 1.6-2.0,MB1,32.464,44.448,246,190,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 1.6-2.0,MB2,37.491,46.851,158,127,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 1.6-2.0,MB3,31.897,52.496,22,17,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 1.6-2.0,ME1,5.693,6.4389,335,284,3-4|endcap 1.6-2.0
+eta,0.85,3-4|endcap 1.6-2.0,ME2,14.052,13.503,333,283,3-4|endcap 1.6-2.0
+eta,0.85,3-4|endcap 1.6-2.0,ME3,18.899,17.669,272,231,3-4|endcap 1.6-2.0
+eta,0.85,3-4|endcap 1.6-2.0,ME4,21.937,17.069,218,442,3-4|endcap 1.6-2.0
+eta,0.85,3-4|endcap 2.0-2.4,MB1,32.464,44.448,246,190,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 2.0-2.4,MB2,37.491,46.851,158,127,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 2.0-2.4,MB3,31.897,52.496,22,17,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 2.0-2.4,ME1,3.7735,4.417,290,246,3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 2.0-2.4,ME2,8.9813,8.3834,281,238,3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 2.0-2.4,ME3,11.972,11.384,281,238,3-4|endcap 2.0-2.4
+eta,0.85,3-4|endcap 2.0-2.4,ME4,15.214,13.93,266,226,3-4|endcap 2.0-2.4
+eta,0.85,4-5|endcap 1.24-1.6,MB1,23.493,21.303,307,235,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 1.24-1.6,MB2,28.335,26.868,256,196,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 1.24-1.6,MB3,32.15,37.328,190,146,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 1.24-1.6,MB4,30.706,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 1.24-1.6,ME1,6.3937,6.2222,244,207,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.85,4-5|endcap 1.24-1.6,ME2,11.306,10.352,227,279,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.85,4-5|endcap 1.24-1.6,ME3,14.717,13.593,225,277,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.85,4-5|endcap 1.24-1.6,ME4,18.605,17.233,210,256,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.85,4-5|endcap 1.6-2.0,MB1,23.493,21.303,307,235,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 1.6-2.0,MB2,28.335,26.868,256,196,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 1.6-2.0,MB3,32.15,37.328,190,146,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 1.6-2.0,MB4,30.706,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 1.6-2.0,ME1,3.0959,5.3118,216,234,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 1.6-2.0,ME2,7.0332,9.9588,209,240,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 1.6-2.0,ME3,12.497,12.717,311,264,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 1.6-2.0,ME4,16.159,16.315,288,244,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 2.0-2.4,MB1,23.493,21.303,307,235,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 2.0-2.4,MB2,28.335,26.868,256,196,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 2.0-2.4,MB3,32.15,37.328,190,146,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 2.0-2.4,MB4,30.706,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 2.0-2.4,ME1,3.0959,5.3118,216,234,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.85,4-5|endcap 2.0-2.4,ME2,7.0332,9.9588,209,240,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.85,4-5|endcap 2.0-2.4,ME3,12.497,12.717,311,264,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.85,4-5|endcap 2.0-2.4,ME4,16.159,16.315,288,244,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,3-4|endcap 1.24-1.6,MB1,35.846,53.399,246,200,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 1.24-1.6,MB2,39.753,58.965,158,135,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 1.24-1.6,MB3,32.171,58.749,22,18,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 1.24-1.6,ME1,16.174,17.437,323,290,3-4|endcap 1.24-1.6
+eta,0.9,3-4|endcap 1.24-1.6,ME2,20.992,20.62,202,504,3-4|endcap 1.24-1.6
+eta,0.9,3-4|endcap 1.24-1.6,ME3,28.809,33.81,262,235,3-4|endcap 1.24-1.6
+eta,0.9,3-4|endcap 1.24-1.6,ME4,33.116,39.033,245,220,3-4|endcap 1.24-1.6
+eta,0.9,3-4|endcap 1.6-2.0,MB1,35.846,53.399,246,200,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 1.6-2.0,MB2,39.753,58.965,158,135,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 1.6-2.0,MB3,32.171,58.749,22,18,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 1.6-2.0,ME1,6.3175,7.658,335,301,3-4|endcap 1.6-2.0
+eta,0.9,3-4|endcap 1.6-2.0,ME2,15.689,16.494,333,299,3-4|endcap 1.6-2.0
+eta,0.9,3-4|endcap 1.6-2.0,ME3,22.146,21.029,272,244,3-4|endcap 1.6-2.0
+eta,0.9,3-4|endcap 1.6-2.0,ME4,24.426,20.627,218,456,3-4|endcap 1.6-2.0
+eta,0.9,3-4|endcap 2.0-2.4,MB1,35.846,53.399,246,200,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 2.0-2.4,MB2,39.753,58.965,158,135,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 2.0-2.4,MB3,32.171,58.749,22,18,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 2.0-2.4,ME1,4.3645,5.5854,290,261,3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 2.0-2.4,ME2,10.458,9.7687,281,252,3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 2.0-2.4,ME3,14.335,12.963,281,252,3-4|endcap 2.0-2.4
+eta,0.9,3-4|endcap 2.0-2.4,ME4,17.301,16.559,266,239,3-4|endcap 2.0-2.4
+eta,0.9,4-5|endcap 1.24-1.6,MB1,28.101,26.191,307,248,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 1.24-1.6,MB2,34.288,31.376,256,209,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 1.24-1.6,MB3,35.401,42.158,190,156,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 1.24-1.6,MB4,32.088,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 1.24-1.6,ME1,8.9103,10.481,244,219,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.9,4-5|endcap 1.24-1.6,ME2,13.489,14.118,227,204,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.9,4-5|endcap 1.24-1.6,ME3,17.344,20.371,225,202,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.9,4-5|endcap 1.24-1.6,ME4,22.243,21.343,210,267,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.9,4-5|endcap 1.6-2.0,MB1,28.101,26.191,307,248,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 1.6-2.0,MB2,34.288,31.376,256,209,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 1.6-2.0,MB3,35.401,42.158,190,156,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 1.6-2.0,MB4,32.088,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 1.6-2.0,ME1,3.6923,6.169,216,255,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 1.6-2.0,ME2,7.7165,11.749,209,253,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 1.6-2.0,ME3,15.307,17.015,311,279,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 1.6-2.0,ME4,18.989,21.332,288,259,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 2.0-2.4,MB1,28.101,26.191,307,248,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 2.0-2.4,MB2,34.288,31.376,256,209,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 2.0-2.4,MB3,35.401,42.158,190,156,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 2.0-2.4,MB4,32.088,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 2.0-2.4,ME1,3.6923,6.169,216,255,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.9,4-5|endcap 2.0-2.4,ME2,7.7165,11.749,209,253,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.9,4-5|endcap 2.0-2.4,ME3,15.307,17.015,311,279,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9,4-5|endcap 2.0-2.4,ME4,18.989,21.332,288,259,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,3-4|endcap 1.24-1.6,MB1,36.908,59.463,246,205,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 1.24-1.6,MB2,41.616,68.86,158,137,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 1.24-1.6,MB3,36.755,71.984,22,19,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 1.24-1.6,ME1,17.215,18.047,323,297,3-4|endcap 1.24-1.6
+eta,0.92,3-4|endcap 1.24-1.6,ME2,22.548,22.392,202,511,3-4|endcap 1.24-1.6
+eta,0.92,3-4|endcap 1.24-1.6,ME3,31.312,34.793,262,241,3-4|endcap 1.24-1.6
+eta,0.92,3-4|endcap 1.24-1.6,ME4,35.439,43.315,245,225,3-4|endcap 1.24-1.6
+eta,0.92,3-4|endcap 1.6-2.0,MB1,36.908,59.463,246,205,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 1.6-2.0,MB2,41.616,68.86,158,137,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 1.6-2.0,MB3,36.755,71.984,22,19,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 1.6-2.0,ME1,6.7901,8.1868,335,308,3-4|endcap 1.6-2.0
+eta,0.92,3-4|endcap 1.6-2.0,ME2,16.704,18.94,333,306,3-4|endcap 1.6-2.0
+eta,0.92,3-4|endcap 1.6-2.0,ME3,23.413,21.864,272,250,3-4|endcap 1.6-2.0
+eta,0.92,3-4|endcap 1.6-2.0,ME4,25.029,28.361,218,200,3-4|endcap 1.6-2.0
+eta,0.92,3-4|endcap 2.0-2.4,MB1,36.908,59.463,246,205,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 2.0-2.4,MB2,41.616,68.86,158,137,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 2.0-2.4,MB3,36.755,71.984,22,19,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 2.0-2.4,ME1,4.7104,6.7314,290,266,3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 2.0-2.4,ME2,11.363,10.373,281,258,3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 2.0-2.4,ME3,15.515,13.791,281,258,3-4|endcap 2.0-2.4
+eta,0.92,3-4|endcap 2.0-2.4,ME4,18.933,17.694,266,244,3-4|endcap 2.0-2.4
+eta,0.92,4-5|endcap 1.24-1.6,MB1,29.961,29.245,307,254,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 1.24-1.6,MB2,36.519,34.113,256,214,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 1.24-1.6,MB3,38.265,43.889,190,159,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 1.24-1.6,MB4,33.839,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 1.24-1.6,ME1,9.949,10.99,244,224,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.92,4-5|endcap 1.24-1.6,ME2,14.294,15.504,227,208,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.92,4-5|endcap 1.24-1.6,ME3,19.82,20.931,225,207,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.92,4-5|endcap 1.24-1.6,ME4,23.709,23.238,210,271,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.92,4-5|endcap 1.6-2.0,MB1,29.961,29.245,307,254,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 1.6-2.0,MB2,36.519,34.113,256,214,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 1.6-2.0,MB3,38.265,43.889,190,159,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 1.6-2.0,MB4,33.839,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 1.6-2.0,ME1,4.0437,7.8308,216,263,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 1.6-2.0,ME2,8.1399,12.745,209,258,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 1.6-2.0,ME3,16.377,18.182,311,286,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 1.6-2.0,ME4,21.377,23.263,288,265,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 2.0-2.4,MB1,29.961,29.245,307,254,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 2.0-2.4,MB2,36.519,34.113,256,214,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 2.0-2.4,MB3,38.265,43.889,190,159,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 2.0-2.4,MB4,33.839,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 2.0-2.4,ME1,4.0437,7.8308,216,263,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.92,4-5|endcap 2.0-2.4,ME2,8.1399,12.745,209,258,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.92,4-5|endcap 2.0-2.4,ME3,16.377,18.182,311,286,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.92,4-5|endcap 2.0-2.4,ME4,21.377,23.263,288,265,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,3-4|endcap 1.24-1.6,MB1,40.569,64.232,246,210,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 1.24-1.6,MB2,42.71,70.132,158,140,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 1.24-1.6,MB3,42.749,72.061,22,19,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 1.24-1.6,ME1,19.935,19.615,323,303,3-4|endcap 1.24-1.6
+eta,0.94,3-4|endcap 1.24-1.6,ME2,28.614,24.164,202,519,3-4|endcap 1.24-1.6
+eta,0.94,3-4|endcap 1.24-1.6,ME3,34.012,40.312,262,246,3-4|endcap 1.24-1.6
+eta,0.94,3-4|endcap 1.24-1.6,ME4,37.731,46.688,245,230,3-4|endcap 1.24-1.6
+eta,0.94,3-4|endcap 1.6-2.0,MB1,40.569,64.232,246,210,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 1.6-2.0,MB2,42.71,70.132,158,140,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 1.6-2.0,MB3,42.749,72.061,22,19,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 1.6-2.0,ME1,7.4176,9.8097,335,314,3-4|endcap 1.6-2.0
+eta,0.94,3-4|endcap 1.6-2.0,ME2,17.635,20.813,333,313,3-4|endcap 1.6-2.0
+eta,0.94,3-4|endcap 1.6-2.0,ME3,25.247,23.285,272,255,3-4|endcap 1.6-2.0
+eta,0.94,3-4|endcap 1.6-2.0,ME4,27.22,28.958,218,204,3-4|endcap 1.6-2.0
+eta,0.94,3-4|endcap 2.0-2.4,MB1,40.569,64.232,246,210,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 2.0-2.4,MB2,42.71,70.132,158,140,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 2.0-2.4,MB3,42.749,72.061,22,19,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 2.0-2.4,ME1,4.9616,8.1122,290,272,3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 2.0-2.4,ME2,12.476,11.823,281,264,3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 2.0-2.4,ME3,16.33,14.837,281,264,3-4|endcap 2.0-2.4
+eta,0.94,3-4|endcap 2.0-2.4,ME4,19.299,18.534,266,250,3-4|endcap 2.0-2.4
+eta,0.94,4-5|endcap 1.24-1.6,MB1,32.46,31.188,307,260,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 1.24-1.6,MB2,39.101,36.278,256,219,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 1.24-1.6,MB3,39.259,47.88,190,163,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 1.24-1.6,MB4,38.251,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 1.24-1.6,ME1,11.548,12.182,244,229,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.94,4-5|endcap 1.24-1.6,ME2,16.764,17.392,227,213,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.94,4-5|endcap 1.24-1.6,ME3,20.952,23.861,225,211,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.94,4-5|endcap 1.24-1.6,ME4,26.686,26.67,210,275,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.94,4-5|endcap 1.6-2.0,MB1,32.46,31.188,307,260,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 1.6-2.0,MB2,39.101,36.278,256,219,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 1.6-2.0,MB3,39.259,47.88,190,163,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 1.6-2.0,MB4,38.251,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 1.6-2.0,ME1,4.4388,5.6232,216,203,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 1.6-2.0,ME2,9.0254,13.87,209,263,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 1.6-2.0,ME3,19.582,20.881,311,292,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 1.6-2.0,ME4,23.598,26.349,288,270,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 2.0-2.4,MB1,32.46,31.188,307,260,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 2.0-2.4,MB2,39.101,36.278,256,219,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 2.0-2.4,MB3,39.259,47.88,190,163,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 2.0-2.4,MB4,38.251,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 2.0-2.4,ME1,4.4388,5.6232,216,203,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.94,4-5|endcap 2.0-2.4,ME2,9.0254,13.87,209,263,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.94,4-5|endcap 2.0-2.4,ME3,19.582,20.881,311,292,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.94,4-5|endcap 2.0-2.4,ME4,23.598,26.349,288,270,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,3-4|endcap 1.24-1.6,MB1,42.965,65.761,246,212,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 1.24-1.6,MB2,43.348,73.371,158,142,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 1.24-1.6,MB3,45.746,72.44,22,19,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 1.24-1.6,ME1,22.506,20.454,323,306,3-4|endcap 1.24-1.6
+eta,0.95,3-4|endcap 1.24-1.6,ME2,29.092,26.032,202,521,3-4|endcap 1.24-1.6
+eta,0.95,3-4|endcap 1.24-1.6,ME3,34.601,44.251,262,248,3-4|endcap 1.24-1.6
+eta,0.95,3-4|endcap 1.24-1.6,ME4,39.503,49.661,245,232,3-4|endcap 1.24-1.6
+eta,0.95,3-4|endcap 1.6-2.0,MB1,42.965,65.761,246,212,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 1.6-2.0,MB2,43.348,73.371,158,142,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 1.6-2.0,MB3,45.746,72.44,22,19,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 1.6-2.0,ME1,7.7392,10.541,335,318,3-4|endcap 1.6-2.0
+eta,0.95,3-4|endcap 1.6-2.0,ME2,19.252,22.416,333,316,3-4|endcap 1.6-2.0
+eta,0.95,3-4|endcap 1.6-2.0,ME3,25.909,26.695,272,258,3-4|endcap 1.6-2.0
+eta,0.95,3-4|endcap 1.6-2.0,ME4,27.735,29.387,218,207,3-4|endcap 1.6-2.0
+eta,0.95,3-4|endcap 2.0-2.4,MB1,42.965,65.761,246,212,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 2.0-2.4,MB2,43.348,73.371,158,142,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 2.0-2.4,MB3,45.746,72.44,22,19,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 2.0-2.4,ME1,5.2537,9.3321,290,275,3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 2.0-2.4,ME2,12.553,13.268,281,266,3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 2.0-2.4,ME3,16.73,15.53,281,266,3-4|endcap 2.0-2.4
+eta,0.95,3-4|endcap 2.0-2.4,ME4,20.201,19.85,266,252,3-4|endcap 2.0-2.4
+eta,0.95,4-5|endcap 1.24-1.6,MB1,33.118,31.808,307,263,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 1.24-1.6,MB2,39.734,39.851,256,222,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 1.24-1.6,MB3,39.423,49.098,190,165,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 1.24-1.6,MB4,39.3,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 1.24-1.6,ME1,12.469,12.46,244,231,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.95,4-5|endcap 1.24-1.6,ME2,17.735,18.146,227,215,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.95,4-5|endcap 1.24-1.6,ME3,22.362,24.216,225,213,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.95,4-5|endcap 1.24-1.6,ME4,27.523,27.76,210,277,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.95,4-5|endcap 1.6-2.0,MB1,33.118,31.808,307,263,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 1.6-2.0,MB2,39.734,39.851,256,222,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 1.6-2.0,MB3,39.423,49.098,190,165,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 1.6-2.0,MB4,39.3,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 1.6-2.0,ME1,4.6228,5.7875,216,205,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 1.6-2.0,ME2,10.133,14.989,209,269,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 1.6-2.0,ME3,20.031,22.442,311,295,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 1.6-2.0,ME4,24.447,27.458,288,273,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 2.0-2.4,MB1,33.118,31.808,307,263,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 2.0-2.4,MB2,39.734,39.851,256,222,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 2.0-2.4,MB3,39.423,49.098,190,165,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 2.0-2.4,MB4,39.3,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 2.0-2.4,ME1,4.6228,5.7875,216,205,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.95,4-5|endcap 2.0-2.4,ME2,10.133,14.989,209,269,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.95,4-5|endcap 2.0-2.4,ME3,20.031,22.442,311,295,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.95,4-5|endcap 2.0-2.4,ME4,24.447,27.458,288,273,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,3-4|endcap 1.24-1.6,MB1,44.581,68.107,246,214,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 1.24-1.6,MB2,44,74.837,158,143,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 1.24-1.6,MB3,46.601,72.945,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 1.24-1.6,ME1,24.583,23.512,323,310,3-4|endcap 1.24-1.6
+eta,0.96,3-4|endcap 1.24-1.6,ME2,31.082,27.339,202,523,3-4|endcap 1.24-1.6
+eta,0.96,3-4|endcap 1.24-1.6,ME3,37.35,45.277,262,251,3-4|endcap 1.24-1.6
+eta,0.96,3-4|endcap 1.24-1.6,ME4,42.176,51.637,245,235,3-4|endcap 1.24-1.6
+eta,0.96,3-4|endcap 1.6-2.0,MB1,44.581,68.107,246,214,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 1.6-2.0,MB2,44,74.837,158,143,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 1.6-2.0,MB3,46.601,72.945,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 1.6-2.0,ME1,8.4113,11.32,335,321,3-4|endcap 1.6-2.0
+eta,0.96,3-4|endcap 1.6-2.0,ME2,19.74,24.149,333,319,3-4|endcap 1.6-2.0
+eta,0.96,3-4|endcap 1.6-2.0,ME3,26.763,27.811,272,261,3-4|endcap 1.6-2.0
+eta,0.96,3-4|endcap 1.6-2.0,ME4,29.83,30.519,218,209,3-4|endcap 1.6-2.0
+eta,0.96,3-4|endcap 2.0-2.4,MB1,44.581,68.107,246,214,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 2.0-2.4,MB2,44,74.837,158,143,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 2.0-2.4,MB3,46.601,72.945,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 2.0-2.4,ME1,5.4118,10.685,290,278,3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 2.0-2.4,ME2,13.12,14.004,281,269,3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 2.0-2.4,ME3,17.21,17.702,281,269,3-4|endcap 2.0-2.4
+eta,0.96,3-4|endcap 2.0-2.4,ME4,20.657,21.424,266,255,3-4|endcap 2.0-2.4
+eta,0.96,4-5|endcap 1.24-1.6,MB1,35.343,38.948,307,266,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 1.24-1.6,MB2,40.845,42.982,256,223,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 1.24-1.6,MB3,40.991,52.466,190,167,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 1.24-1.6,MB4,40.349,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 1.24-1.6,ME1,13.286,13.736,244,234,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.96,4-5|endcap 1.24-1.6,ME2,17.945,18.584,227,217,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.96,4-5|endcap 1.24-1.6,ME3,25.011,27.716,225,216,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.96,4-5|endcap 1.24-1.6,ME4,29.638,34.337,210,201,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.96,4-5|endcap 1.6-2.0,MB1,35.343,38.948,307,266,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 1.6-2.0,MB2,40.845,42.982,256,223,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 1.6-2.0,MB3,40.991,52.466,190,167,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 1.6-2.0,MB4,40.349,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 1.6-2.0,ME1,4.7662,6.2454,216,207,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 1.6-2.0,ME2,10.47,12.71,209,200,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 1.6-2.0,ME3,21.262,24.002,311,298,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 1.6-2.0,ME4,27.27,33.001,288,276,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 2.0-2.4,MB1,35.343,38.948,307,266,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 2.0-2.4,MB2,40.845,42.982,256,223,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 2.0-2.4,MB3,40.991,52.466,190,167,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 2.0-2.4,MB4,40.349,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 2.0-2.4,ME1,4.7662,6.2454,216,207,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.96,4-5|endcap 2.0-2.4,ME2,10.47,12.71,209,200,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.96,4-5|endcap 2.0-2.4,ME3,21.262,24.002,311,298,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.96,4-5|endcap 2.0-2.4,ME4,27.27,33.001,288,276,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,3-4|endcap 1.24-1.6,MB1,46.757,77.202,246,216,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 1.24-1.6,MB2,44.533,79.674,158,145,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 1.24-1.6,MB3,46.787,73.632,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 1.24-1.6,ME1,28.329,25.288,323,313,3-4|endcap 1.24-1.6
+eta,0.97,3-4|endcap 1.24-1.6,ME2,32.607,33.252,202,525,3-4|endcap 1.24-1.6
+eta,0.97,3-4|endcap 1.24-1.6,ME3,40.349,46.684,262,254,3-4|endcap 1.24-1.6
+eta,0.97,3-4|endcap 1.24-1.6,ME4,44.12,57.841,245,237,3-4|endcap 1.24-1.6
+eta,0.97,3-4|endcap 1.6-2.0,MB1,46.757,77.202,246,216,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 1.6-2.0,MB2,44.533,79.674,158,145,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 1.6-2.0,MB3,46.787,73.632,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 1.6-2.0,ME1,9.1215,11.946,335,324,3-4|endcap 1.6-2.0
+eta,0.97,3-4|endcap 1.6-2.0,ME2,20.89,26.476,333,323,3-4|endcap 1.6-2.0
+eta,0.97,3-4|endcap 1.6-2.0,ME3,28.08,29.423,272,263,3-4|endcap 1.6-2.0
+eta,0.97,3-4|endcap 1.6-2.0,ME4,30.474,31.895,218,211,3-4|endcap 1.6-2.0
+eta,0.97,3-4|endcap 2.0-2.4,MB1,46.757,77.202,246,216,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 2.0-2.4,MB2,44.533,79.674,158,145,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 2.0-2.4,MB3,46.787,73.632,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 2.0-2.4,ME1,5.5574,12.331,290,281,3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 2.0-2.4,ME2,14.055,15.046,281,272,3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 2.0-2.4,ME3,18.685,19.149,281,272,3-4|endcap 2.0-2.4
+eta,0.97,3-4|endcap 2.0-2.4,ME4,22.31,22.818,266,258,3-4|endcap 2.0-2.4
+eta,0.97,4-5|endcap 1.24-1.6,MB1,39.893,47.959,307,269,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 1.24-1.6,MB2,41.923,59.113,256,226,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 1.24-1.6,MB3,42.273,57.025,190,169,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 1.24-1.6,MB4,41.282,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 1.24-1.6,ME1,13.677,17.854,244,236,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.97,4-5|endcap 1.24-1.6,ME2,19.095,21.133,227,220,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.97,4-5|endcap 1.24-1.6,ME3,26.023,30.583,225,218,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.97,4-5|endcap 1.24-1.6,ME4,31.164,35.016,210,203,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.97,4-5|endcap 1.6-2.0,MB1,39.893,47.959,307,269,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 1.6-2.0,MB2,41.923,59.113,256,226,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 1.6-2.0,MB3,42.273,57.025,190,169,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 1.6-2.0,MB4,41.282,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 1.6-2.0,ME1,5.6802,7.6893,216,209,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 1.6-2.0,ME2,10.738,12.779,209,202,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 1.6-2.0,ME3,24.712,27.446,311,301,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 1.6-2.0,ME4,28.897,34.281,288,279,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 2.0-2.4,MB1,39.893,47.959,307,269,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 2.0-2.4,MB2,41.923,59.113,256,226,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 2.0-2.4,MB3,42.273,57.025,190,169,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 2.0-2.4,MB4,41.282,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 2.0-2.4,ME1,5.6802,7.6893,216,209,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.97,4-5|endcap 2.0-2.4,ME2,10.738,12.779,209,202,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.97,4-5|endcap 2.0-2.4,ME3,24.712,27.446,311,301,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.97,4-5|endcap 2.0-2.4,ME4,28.897,34.281,288,279,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,3-4|endcap 1.24-1.6,MB1,47.122,89.02,246,217,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 1.24-1.6,MB2,44.817,83.17,158,146,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 1.24-1.6,MB3,46.879,73.975,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 1.24-1.6,ME1,29.172,25.79,323,314,3-4|endcap 1.24-1.6
+eta,0.975,3-4|endcap 1.24-1.6,ME2,33.741,38.125,202,527,3-4|endcap 1.24-1.6
+eta,0.975,3-4|endcap 1.24-1.6,ME3,41.586,48.868,262,255,3-4|endcap 1.24-1.6
+eta,0.975,3-4|endcap 1.24-1.6,ME4,44.167,59.595,245,238,3-4|endcap 1.24-1.6
+eta,0.975,3-4|endcap 1.6-2.0,MB1,47.122,89.02,246,217,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 1.6-2.0,MB2,44.817,83.17,158,146,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 1.6-2.0,MB3,46.879,73.975,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 1.6-2.0,ME1,10.021,12.399,335,326,3-4|endcap 1.6-2.0
+eta,0.975,3-4|endcap 1.6-2.0,ME2,21.634,27.615,333,324,3-4|endcap 1.6-2.0
+eta,0.975,3-4|endcap 1.6-2.0,ME3,28.789,29.665,272,265,3-4|endcap 1.6-2.0
+eta,0.975,3-4|endcap 1.6-2.0,ME4,31.379,32.091,218,212,3-4|endcap 1.6-2.0
+eta,0.975,3-4|endcap 2.0-2.4,MB1,47.122,89.02,246,217,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 2.0-2.4,MB2,44.817,83.17,158,146,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 2.0-2.4,MB3,46.879,73.975,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 2.0-2.4,ME1,5.5993,14.872,290,282,3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 2.0-2.4,ME2,14.38,15.337,281,273,3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 2.0-2.4,ME3,18.98,19.552,281,273,3-4|endcap 2.0-2.4
+eta,0.975,3-4|endcap 2.0-2.4,ME4,23.414,23.776,266,259,3-4|endcap 2.0-2.4
+eta,0.975,4-5|endcap 1.24-1.6,MB1,41.335,72.346,307,271,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 1.24-1.6,MB2,42.778,80.57,256,227,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 1.24-1.6,MB3,43.007,57.65,190,170,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 1.24-1.6,MB4,41.749,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 1.24-1.6,ME1,14.131,22.518,244,237,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.975,4-5|endcap 1.24-1.6,ME2,20.857,22.782,227,221,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.975,4-5|endcap 1.24-1.6,ME3,26.295,33.038,225,219,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.975,4-5|endcap 1.24-1.6,ME4,31.826,35.476,210,204,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.975,4-5|endcap 1.6-2.0,MB1,41.335,72.346,307,271,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 1.6-2.0,MB2,42.778,80.57,256,227,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 1.6-2.0,MB3,43.007,57.65,190,170,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 1.6-2.0,MB4,41.749,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 1.6-2.0,ME1,5.9546,7.8141,216,210,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 1.6-2.0,ME2,11.161,13.083,209,203,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 1.6-2.0,ME3,25.29,28.577,311,303,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 1.6-2.0,ME4,30.824,34.368,288,280,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 2.0-2.4,MB1,41.335,72.346,307,271,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 2.0-2.4,MB2,42.778,80.57,256,227,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 2.0-2.4,MB3,43.007,57.65,190,170,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 2.0-2.4,MB4,41.749,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 2.0-2.4,ME1,5.9546,7.8141,216,210,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.975,4-5|endcap 2.0-2.4,ME2,11.161,13.083,209,203,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.975,4-5|endcap 2.0-2.4,ME3,25.29,28.577,311,303,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.975,4-5|endcap 2.0-2.4,ME4,30.824,34.368,288,280,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,3-4|endcap 1.24-1.6,MB1,47.274,94.563,246,219,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 1.24-1.6,MB2,46.241,86.771,158,146,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 1.24-1.6,MB3,46.972,74.318,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 1.24-1.6,ME1,30.17,29.167,323,316,3-4|endcap 1.24-1.6
+eta,0.98,3-4|endcap 1.24-1.6,ME2,34.373,39.125,202,528,3-4|endcap 1.24-1.6
+eta,0.98,3-4|endcap 1.24-1.6,ME3,42.299,53.943,262,256,3-4|endcap 1.24-1.6
+eta,0.98,3-4|endcap 1.24-1.6,ME4,44.512,60.898,245,240,3-4|endcap 1.24-1.6
+eta,0.98,3-4|endcap 1.6-2.0,MB1,47.274,94.563,246,219,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 1.6-2.0,MB2,46.241,86.771,158,146,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 1.6-2.0,MB3,46.972,74.318,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 1.6-2.0,ME1,10.542,12.668,335,328,3-4|endcap 1.6-2.0
+eta,0.98,3-4|endcap 1.6-2.0,ME2,22.483,33.354,333,326,3-4|endcap 1.6-2.0
+eta,0.98,3-4|endcap 1.6-2.0,ME3,30.035,29.798,272,266,3-4|endcap 1.6-2.0
+eta,0.98,3-4|endcap 1.6-2.0,ME4,32.292,32.643,218,213,3-4|endcap 1.6-2.0
+eta,0.98,3-4|endcap 2.0-2.4,MB1,47.274,94.563,246,219,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 2.0-2.4,MB2,46.241,86.771,158,146,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 2.0-2.4,MB3,46.972,74.318,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 2.0-2.4,ME1,5.8999,17.109,290,284,3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 2.0-2.4,ME2,14.657,16.153,281,275,3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 2.0-2.4,ME3,20.242,20.2,281,275,3-4|endcap 2.0-2.4
+eta,0.98,3-4|endcap 2.0-2.4,ME4,24.555,24.541,266,260,3-4|endcap 2.0-2.4
+eta,0.98,4-5|endcap 1.24-1.6,MB1,42.149,86.09,307,272,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 1.24-1.6,MB2,45.476,99.754,256,228,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 1.24-1.6,MB3,43.981,65.665,190,171,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 1.24-1.6,MB4,42.216,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 1.24-1.6,ME1,14.853,22.835,244,239,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.98,4-5|endcap 1.24-1.6,ME2,22.614,28.24,227,222,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.98,4-5|endcap 1.24-1.6,ME3,27.085,36.448,225,220,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.98,4-5|endcap 1.24-1.6,ME4,32.238,42.423,210,205,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.98,4-5|endcap 1.6-2.0,MB1,42.149,86.09,307,272,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 1.6-2.0,MB2,45.476,99.754,256,228,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 1.6-2.0,MB3,43.981,65.665,190,171,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 1.6-2.0,MB4,42.216,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 1.6-2.0,ME1,6.1926,8.2821,216,211,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 1.6-2.0,ME2,11.713,13.308,209,204,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 1.6-2.0,ME3,26.081,31.915,311,304,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 1.6-2.0,ME4,31.464,35.23,288,282,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 2.0-2.4,MB1,42.149,86.09,307,272,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 2.0-2.4,MB2,45.476,99.754,256,228,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 2.0-2.4,MB3,43.981,65.665,190,171,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 2.0-2.4,MB4,42.216,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 2.0-2.4,ME1,6.1926,8.2821,216,211,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.98,4-5|endcap 2.0-2.4,ME2,11.713,13.308,209,204,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.98,4-5|endcap 2.0-2.4,ME3,26.081,31.915,311,304,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.98,4-5|endcap 2.0-2.4,ME4,31.464,35.23,288,282,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,3-4|endcap 1.24-1.6,MB1,47.763,95.248,246,220,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 1.24-1.6,MB2,47.184,89.684,158,147,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 1.24-1.6,MB3,47.065,74.661,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 1.24-1.6,ME1,31.594,31.877,323,318,3-4|endcap 1.24-1.6
+eta,0.985,3-4|endcap 1.24-1.6,ME2,36.564,42.517,202,529,3-4|endcap 1.24-1.6
+eta,0.985,3-4|endcap 1.24-1.6,ME3,43.207,59.911,262,258,3-4|endcap 1.24-1.6
+eta,0.985,3-4|endcap 1.24-1.6,ME4,45.211,65.233,245,241,3-4|endcap 1.24-1.6
+eta,0.985,3-4|endcap 1.6-2.0,MB1,47.763,95.248,246,220,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 1.6-2.0,MB2,47.184,89.684,158,147,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 1.6-2.0,MB3,47.065,74.661,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 1.6-2.0,ME1,11.059,15.244,335,329,3-4|endcap 1.6-2.0
+eta,0.985,3-4|endcap 1.6-2.0,ME2,23.934,39.671,333,328,3-4|endcap 1.6-2.0
+eta,0.985,3-4|endcap 1.6-2.0,ME3,30.471,30.691,272,267,3-4|endcap 1.6-2.0
+eta,0.985,3-4|endcap 1.6-2.0,ME4,36.148,34.477,218,214,3-4|endcap 1.6-2.0
+eta,0.985,3-4|endcap 2.0-2.4,MB1,47.763,95.248,246,220,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 2.0-2.4,MB2,47.184,89.684,158,147,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 2.0-2.4,MB3,47.065,74.661,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 2.0-2.4,ME1,6.4791,18.875,290,285,3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 2.0-2.4,ME2,15.395,17.725,281,276,3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 2.0-2.4,ME3,20.623,20.908,281,276,3-4|endcap 2.0-2.4
+eta,0.985,3-4|endcap 2.0-2.4,ME4,25.074,24.819,266,262,3-4|endcap 2.0-2.4
+eta,0.985,4-5|endcap 1.24-1.6,MB1,42.862,102.65,307,274,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 1.24-1.6,MB2,46.184,115.98,256,230,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 1.24-1.6,MB3,44.433,73.721,190,172,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 1.24-1.6,MB4,43.329,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 1.24-1.6,ME1,15.502,25.224,244,240,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.985,4-5|endcap 1.24-1.6,ME2,23.754,34.389,227,223,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.985,4-5|endcap 1.24-1.6,ME3,27.64,41.317,225,221,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.985,4-5|endcap 1.24-1.6,ME4,32.361,47.581,210,206,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.985,4-5|endcap 1.6-2.0,MB1,42.862,102.65,307,274,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 1.6-2.0,MB2,46.184,115.98,256,230,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 1.6-2.0,MB3,44.433,73.721,190,172,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 1.6-2.0,MB4,43.329,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 1.6-2.0,ME1,6.2966,10.598,216,212,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 1.6-2.0,ME2,13.274,13.545,209,205,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 1.6-2.0,ME3,26.921,35.619,311,306,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 1.6-2.0,ME4,32.199,41.296,288,283,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 2.0-2.4,MB1,42.862,102.65,307,274,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 2.0-2.4,MB2,46.184,115.98,256,230,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 2.0-2.4,MB3,44.433,73.721,190,172,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 2.0-2.4,MB4,43.329,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 2.0-2.4,ME1,6.2966,10.598,216,212,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.985,4-5|endcap 2.0-2.4,ME2,13.274,13.545,209,205,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.985,4-5|endcap 2.0-2.4,ME3,26.921,35.619,311,306,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.985,4-5|endcap 2.0-2.4,ME4,32.199,41.296,288,283,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,3-4|endcap 1.24-1.6,MB1,48.536,99.611,246,221,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 1.24-1.6,MB2,47.698,92.538,158,148,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 1.24-1.6,MB3,47.157,75.005,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 1.24-1.6,ME1,34.049,35.42,323,319,3-4|endcap 1.24-1.6
+eta,0.99,3-4|endcap 1.24-1.6,ME2,38.993,51.932,202,530,3-4|endcap 1.24-1.6
+eta,0.99,3-4|endcap 1.24-1.6,ME3,44.313,67.06,262,259,3-4|endcap 1.24-1.6
+eta,0.99,3-4|endcap 1.24-1.6,ME4,46.523,68.298,245,242,3-4|endcap 1.24-1.6
+eta,0.99,3-4|endcap 1.6-2.0,MB1,48.536,99.611,246,221,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 1.6-2.0,MB2,47.698,92.538,158,148,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 1.6-2.0,MB3,47.157,75.005,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 1.6-2.0,ME1,12.351,24.519,335,331,3-4|endcap 1.6-2.0
+eta,0.99,3-4|endcap 1.6-2.0,ME2,26.342,75.531,333,329,3-4|endcap 1.6-2.0
+eta,0.99,3-4|endcap 1.6-2.0,ME3,31.268,37.162,272,269,3-4|endcap 1.6-2.0
+eta,0.99,3-4|endcap 1.6-2.0,ME4,38.205,35.674,218,215,3-4|endcap 1.6-2.0
+eta,0.99,3-4|endcap 2.0-2.4,MB1,48.536,99.611,246,221,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 2.0-2.4,MB2,47.698,92.538,158,148,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 2.0-2.4,MB3,47.157,75.005,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 2.0-2.4,ME1,6.7401,22.561,290,287,3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 2.0-2.4,ME2,16.118,22.903,281,278,3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 2.0-2.4,ME3,21.218,25.406,281,278,3-4|endcap 2.0-2.4
+eta,0.99,3-4|endcap 2.0-2.4,ME4,27.089,28.601,266,263,3-4|endcap 2.0-2.4
+eta,0.99,4-5|endcap 1.24-1.6,MB1,45.639,126.1,307,275,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 1.24-1.6,MB2,47.375,139.25,256,231,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 1.24-1.6,MB3,46.362,78.488,190,173,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 1.24-1.6,MB4,44.442,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 1.24-1.6,ME1,16.193,28.421,244,241,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.99,4-5|endcap 1.24-1.6,ME2,24.243,36.145,227,224,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.99,4-5|endcap 1.24-1.6,ME3,28.14,43.91,225,222,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.99,4-5|endcap 1.24-1.6,ME4,32.937,56.142,210,207,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.99,4-5|endcap 1.6-2.0,MB1,45.639,126.1,307,275,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 1.6-2.0,MB2,47.375,139.25,256,231,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 1.6-2.0,MB3,46.362,78.488,190,173,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 1.6-2.0,MB4,44.442,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 1.6-2.0,ME1,6.3619,11.304,216,213,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 1.6-2.0,ME2,14.234,14.75,209,206,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 1.6-2.0,ME3,27.677,42.433,311,307,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 1.6-2.0,ME4,32.453,49.345,288,285,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 2.0-2.4,MB1,45.639,126.1,307,275,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 2.0-2.4,MB2,47.375,139.25,256,231,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 2.0-2.4,MB3,46.362,78.488,190,173,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 2.0-2.4,MB4,44.442,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 2.0-2.4,ME1,6.3619,11.304,216,213,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.99,4-5|endcap 2.0-2.4,ME2,14.234,14.75,209,206,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.99,4-5|endcap 2.0-2.4,ME3,27.677,42.433,311,307,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.99,4-5|endcap 2.0-2.4,ME4,32.453,49.345,288,285,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 1.24-1.6,MB1,48.998,119.51,246,222,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 1.24-1.6,MB2,47.821,93.976,158,148,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 1.24-1.6,MB3,47.204,75.176,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 1.24-1.6,ME1,34.359,35.992,323,320,3-4|endcap 1.24-1.6
+eta,0.9925,3-4|endcap 1.24-1.6,ME2,39.696,50.047,202,200,3-4|endcap 1.24-1.6
+eta,0.9925,3-4|endcap 1.24-1.6,ME3,46.016,68.171,262,260,3-4|endcap 1.24-1.6
+eta,0.9925,3-4|endcap 1.24-1.6,ME4,47.192,69.758,245,243,3-4|endcap 1.24-1.6
+eta,0.9925,3-4|endcap 1.6-2.0,MB1,48.998,119.51,246,222,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 1.6-2.0,MB2,47.821,93.976,158,148,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 1.6-2.0,MB3,47.204,75.176,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 1.6-2.0,ME1,13.072,32.456,335,332,3-4|endcap 1.6-2.0
+eta,0.9925,3-4|endcap 1.6-2.0,ME2,30.181,95.037,333,330,3-4|endcap 1.6-2.0
+eta,0.9925,3-4|endcap 1.6-2.0,ME3,31.933,37.766,272,269,3-4|endcap 1.6-2.0
+eta,0.9925,3-4|endcap 1.6-2.0,ME4,38.757,36.546,218,216,3-4|endcap 1.6-2.0
+eta,0.9925,3-4|endcap 2.0-2.4,MB1,48.998,119.51,246,222,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 2.0-2.4,MB2,47.821,93.976,158,148,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 2.0-2.4,MB3,47.204,75.176,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 2.0-2.4,ME1,6.8218,25.162,290,287,3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 2.0-2.4,ME2,16.764,27.845,281,278,3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 2.0-2.4,ME3,21.255,29.593,281,278,3-4|endcap 2.0-2.4
+eta,0.9925,3-4|endcap 2.0-2.4,ME4,27.201,32.823,266,264,3-4|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 1.24-1.6,MB1,46.19,141.55,307,276,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 1.24-1.6,MB2,47.848,151.04,256,232,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 1.24-1.6,MB3,46.596,80.185,190,173,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 1.24-1.6,MB4,44.999,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 1.24-1.6,ME1,16.662,29.181,244,242,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.9925,4-5|endcap 1.24-1.6,ME2,24.606,36.54,227,225,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.9925,4-5|endcap 1.24-1.6,ME3,29.33,45.224,225,223,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.9925,4-5|endcap 1.24-1.6,ME4,35.731,58.144,210,208,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.9925,4-5|endcap 1.6-2.0,MB1,46.19,141.55,307,276,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 1.6-2.0,MB2,47.848,151.04,256,232,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 1.6-2.0,MB3,46.596,80.185,190,173,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 1.6-2.0,MB4,44.999,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 1.6-2.0,ME1,6.5573,17.148,216,214,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 1.6-2.0,ME2,14.671,15.217,209,207,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 1.6-2.0,ME3,28.09,43.769,311,308,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 1.6-2.0,ME4,32.898,55.532,288,285,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 2.0-2.4,MB1,46.19,141.55,307,276,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 2.0-2.4,MB2,47.848,151.04,256,232,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 2.0-2.4,MB3,46.596,80.185,190,173,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 2.0-2.4,MB4,44.999,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 2.0-2.4,ME1,6.5573,17.148,216,214,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.9925,4-5|endcap 2.0-2.4,ME2,14.671,15.217,209,207,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.9925,4-5|endcap 2.0-2.4,ME3,28.09,43.769,311,308,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9925,4-5|endcap 2.0-2.4,ME4,32.898,55.532,288,285,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,3-4|endcap 1.24-1.6,MB1,49.395,149.87,246,222,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 1.24-1.6,MB2,48.247,109.41,158,149,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 1.24-1.6,MB3,47.25,75.348,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 1.24-1.6,ME1,35.779,38.723,323,321,3-4|endcap 1.24-1.6
+eta,0.995,3-4|endcap 1.24-1.6,ME2,40.388,52.024,202,200,3-4|endcap 1.24-1.6
+eta,0.995,3-4|endcap 1.24-1.6,ME3,46.361,72.689,262,260,3-4|endcap 1.24-1.6
+eta,0.995,3-4|endcap 1.24-1.6,ME4,47.977,72.78,245,243,3-4|endcap 1.24-1.6
+eta,0.995,3-4|endcap 1.6-2.0,MB1,49.395,149.87,246,222,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 1.6-2.0,MB2,48.247,109.41,158,149,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 1.6-2.0,MB3,47.25,75.348,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 1.6-2.0,ME1,13.92,39.554,335,333,3-4|endcap 1.6-2.0
+eta,0.995,3-4|endcap 1.6-2.0,ME2,36.466,104.13,333,331,3-4|endcap 1.6-2.0
+eta,0.995,3-4|endcap 1.6-2.0,ME3,32.945,88.071,272,270,3-4|endcap 1.6-2.0
+eta,0.995,3-4|endcap 1.6-2.0,ME4,39.318,37.577,218,216,3-4|endcap 1.6-2.0
+eta,0.995,3-4|endcap 2.0-2.4,MB1,49.395,149.87,246,222,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 2.0-2.4,MB2,48.247,109.41,158,149,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 2.0-2.4,MB3,47.25,75.348,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 2.0-2.4,ME1,6.9099,25.815,290,288,3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 2.0-2.4,ME2,17.342,28.937,281,279,3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 2.0-2.4,ME3,24.045,45.647,281,279,3-4|endcap 2.0-2.4
+eta,0.995,3-4|endcap 2.0-2.4,ME4,28.965,34.304,266,264,3-4|endcap 2.0-2.4
+eta,0.995,4-5|endcap 1.24-1.6,MB1,46.656,145.36,307,277,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 1.24-1.6,MB2,48.023,162.51,256,232,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 1.24-1.6,MB3,46.891,102.41,190,174,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 1.24-1.6,MB4,45.556,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 1.24-1.6,ME1,16.723,30.36,244,242,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.995,4-5|endcap 1.24-1.6,ME2,25.232,37.048,227,225,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.995,4-5|endcap 1.24-1.6,ME3,31.164,46.873,225,223,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.995,4-5|endcap 1.24-1.6,ME4,39.04,59.855,210,208,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.995,4-5|endcap 1.6-2.0,MB1,46.656,145.36,307,277,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 1.6-2.0,MB2,48.023,162.51,256,232,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 1.6-2.0,MB3,46.891,102.41,190,174,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 1.6-2.0,MB4,45.556,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 1.6-2.0,ME1,6.8144,24.83,216,214,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 1.6-2.0,ME2,15.109,15.674,209,207,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 1.6-2.0,ME3,29.756,45.595,311,309,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 1.6-2.0,ME4,36.57,58.566,288,286,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 2.0-2.4,MB1,46.656,145.36,307,277,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 2.0-2.4,MB2,48.023,162.51,256,232,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 2.0-2.4,MB3,46.891,102.41,190,174,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 2.0-2.4,MB4,45.556,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 2.0-2.4,ME1,6.8144,24.83,216,214,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.995,4-5|endcap 2.0-2.4,ME2,15.109,15.674,209,207,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.995,4-5|endcap 2.0-2.4,ME3,29.756,45.595,311,309,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.995,4-5|endcap 2.0-2.4,ME4,36.57,58.566,288,286,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 1.24-1.6,MB1,49.568,162.87,246,223,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 1.24-1.6,MB2,48.652,122.25,158,149,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 1.24-1.6,MB3,47.278,75.451,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 1.24-1.6,ME1,37.373,41.748,323,321,3-4|endcap 1.24-1.6
+eta,0.9965,3-4|endcap 1.24-1.6,ME2,41.601,57.875,202,201,3-4|endcap 1.24-1.6
+eta,0.9965,3-4|endcap 1.24-1.6,ME3,46.717,76.141,262,261,3-4|endcap 1.24-1.6
+eta,0.9965,3-4|endcap 1.24-1.6,ME4,48.464,76.119,245,244,3-4|endcap 1.24-1.6
+eta,0.9965,3-4|endcap 1.6-2.0,MB1,49.568,162.87,246,223,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 1.6-2.0,MB2,48.652,122.25,158,149,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 1.6-2.0,MB3,47.278,75.451,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 1.6-2.0,ME1,15.006,43.084,335,333,3-4|endcap 1.6-2.0
+eta,0.9965,3-4|endcap 1.6-2.0,ME2,41.44,104.17,333,331,3-4|endcap 1.6-2.0
+eta,0.9965,3-4|endcap 1.6-2.0,ME3,34.253,115.4,272,271,3-4|endcap 1.6-2.0
+eta,0.9965,3-4|endcap 1.6-2.0,ME4,40.664,37.952,218,217,3-4|endcap 1.6-2.0
+eta,0.9965,3-4|endcap 2.0-2.4,MB1,49.568,162.87,246,223,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 2.0-2.4,MB2,48.652,122.25,158,149,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 2.0-2.4,MB3,47.278,75.451,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 2.0-2.4,ME1,6.9639,25.91,290,288,3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 2.0-2.4,ME2,17.765,29.588,281,280,3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 2.0-2.4,ME3,25.959,55.574,281,280,3-4|endcap 2.0-2.4
+eta,0.9965,3-4|endcap 2.0-2.4,ME4,30.054,35.036,266,265,3-4|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 1.24-1.6,MB1,46.945,147.57,307,277,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 1.24-1.6,MB2,48.131,174.04,256,233,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 1.24-1.6,MB3,47.341,142.94,190,174,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 1.24-1.6,MB4,45.89,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 1.24-1.6,ME1,17.318,31.797,244,243,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.9965,4-5|endcap 1.24-1.6,ME2,25.935,37.575,227,226,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.9965,4-5|endcap 1.24-1.6,ME3,32.936,48.196,225,224,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.9965,4-5|endcap 1.24-1.6,ME4,39.447,60.249,210,209,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.9965,4-5|endcap 1.6-2.0,MB1,46.945,147.57,307,277,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 1.6-2.0,MB2,48.131,174.04,256,233,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 1.6-2.0,MB3,47.341,142.94,190,174,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 1.6-2.0,MB4,45.89,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 1.6-2.0,ME1,8.3595,26.53,216,215,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 1.6-2.0,ME2,15.576,17.045,209,208,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 1.6-2.0,ME3,31.279,46.968,311,309,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 1.6-2.0,ME4,39.296,59.974,288,286,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 2.0-2.4,MB1,46.945,147.57,307,277,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 2.0-2.4,MB2,48.131,174.04,256,233,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 2.0-2.4,MB3,47.341,142.94,190,174,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 2.0-2.4,MB4,45.89,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 2.0-2.4,ME1,8.3595,26.53,216,215,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.9965,4-5|endcap 2.0-2.4,ME2,15.576,17.045,209,208,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.9965,4-5|endcap 2.0-2.4,ME3,31.279,46.968,311,309,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.9965,4-5|endcap 2.0-2.4,ME4,39.296,59.974,288,286,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,3-4|endcap 1.24-1.6,MB1,49.638,173.68,246,223,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 1.24-1.6,MB2,49.057,135.08,158,149,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 1.24-1.6,MB3,47.306,75.554,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 1.24-1.6,ME1,38.465,78.483,323,322,3-4|endcap 1.24-1.6
+eta,0.998,3-4|endcap 1.24-1.6,ME2,42.828,63.825,202,201,3-4|endcap 1.24-1.6
+eta,0.998,3-4|endcap 1.24-1.6,ME3,47.598,82.18,262,261,3-4|endcap 1.24-1.6
+eta,0.998,3-4|endcap 1.24-1.6,ME4,48.976,81.702,245,244,3-4|endcap 1.24-1.6
+eta,0.998,3-4|endcap 1.6-2.0,MB1,49.638,173.68,246,223,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 1.6-2.0,MB2,49.057,135.08,158,149,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 1.6-2.0,MB3,47.306,75.554,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 1.6-2.0,ME1,17.31,44.726,335,334,3-4|endcap 1.6-2.0
+eta,0.998,3-4|endcap 1.6-2.0,ME2,43.565,120.83,333,332,3-4|endcap 1.6-2.0
+eta,0.998,3-4|endcap 1.6-2.0,ME3,40.313,121.55,272,271,3-4|endcap 1.6-2.0
+eta,0.998,3-4|endcap 1.6-2.0,ME4,42.367,38.259,218,217,3-4|endcap 1.6-2.0
+eta,0.998,3-4|endcap 2.0-2.4,MB1,49.638,173.68,246,223,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 2.0-2.4,MB2,49.057,135.08,158,149,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 2.0-2.4,MB3,47.306,75.554,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 2.0-2.4,ME1,6.994,27.433,290,289,3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 2.0-2.4,ME2,19.845,35.054,281,280,3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 2.0-2.4,ME3,27.16,69.167,281,280,3-4|endcap 2.0-2.4
+eta,0.998,3-4|endcap 2.0-2.4,ME4,31.277,35.157,266,265,3-4|endcap 2.0-2.4
+eta,0.998,4-5|endcap 1.24-1.6,MB1,47.036,156.54,307,278,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 1.24-1.6,MB2,48.25,189.7,256,233,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 1.24-1.6,MB3,47.791,183.47,190,174,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 1.24-1.6,MB4,46.224,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 1.24-1.6,ME1,18.716,34.255,244,243,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.998,4-5|endcap 1.24-1.6,ME2,26.841,38.237,227,226,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.998,4-5|endcap 1.24-1.6,ME3,35.08,49.715,225,224,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.998,4-5|endcap 1.24-1.6,ME4,39.59,60.567,210,209,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.998,4-5|endcap 1.6-2.0,MB1,47.036,156.54,307,278,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 1.6-2.0,MB2,48.25,189.7,256,233,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 1.6-2.0,MB3,47.791,183.47,190,174,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 1.6-2.0,MB4,46.224,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 1.6-2.0,ME1,10.326,27.505,216,215,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 1.6-2.0,ME2,16.072,18.56,209,208,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 1.6-2.0,ME3,33.982,48.934,311,310,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 1.6-2.0,ME4,39.519,60.408,288,287,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 2.0-2.4,MB1,47.036,156.54,307,278,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 2.0-2.4,MB2,48.25,189.7,256,233,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 2.0-2.4,MB3,47.791,183.47,190,174,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 2.0-2.4,MB4,46.224,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 2.0-2.4,ME1,10.326,27.505,216,215,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.998,4-5|endcap 2.0-2.4,ME2,16.072,18.56,209,208,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.998,4-5|endcap 2.0-2.4,ME3,33.982,48.934,311,310,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.998,4-5|endcap 2.0-2.4,ME4,39.519,60.408,288,287,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,3-4|endcap 1.24-1.6,MB1,49.685,180.88,246,223,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 1.24-1.6,MB2,49.327,143.64,158,149,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 1.24-1.6,MB3,47.324,75.622,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 1.24-1.6,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 1.24-1.6,ME1,39.073,110.74,323,322,3-4|endcap 1.24-1.6
+eta,0.999,3-4|endcap 1.24-1.6,ME2,43.646,67.792,202,201,3-4|endcap 1.24-1.6
+eta,0.999,3-4|endcap 1.24-1.6,ME3,48.185,86.206,262,261,3-4|endcap 1.24-1.6
+eta,0.999,3-4|endcap 1.24-1.6,ME4,49.318,85.424,245,244,3-4|endcap 1.24-1.6
+eta,0.999,3-4|endcap 1.6-2.0,MB1,49.685,180.88,246,223,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 1.6-2.0,MB2,49.327,143.64,158,149,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 1.6-2.0,MB3,47.324,75.622,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 1.6-2.0,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 1.6-2.0,ME1,19.259,45.218,335,334,3-4|endcap 1.6-2.0
+eta,0.999,3-4|endcap 1.6-2.0,ME2,44.065,137.12,333,332,3-4|endcap 1.6-2.0
+eta,0.999,3-4|endcap 1.6-2.0,ME3,44.353,125.66,272,271,3-4|endcap 1.6-2.0
+eta,0.999,3-4|endcap 1.6-2.0,ME4,43.503,38.464,218,217,3-4|endcap 1.6-2.0
+eta,0.999,3-4|endcap 2.0-2.4,MB1,49.685,180.88,246,223,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 2.0-2.4,MB2,49.327,143.64,158,149,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 2.0-2.4,MB3,47.324,75.622,22,20,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 2.0-2.4,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap 1.24-1.6+3-4|endcap 1.6-2.0+3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 2.0-2.4,ME1,7.0136,28.467,290,289,3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 2.0-2.4,ME2,21.233,38.697,281,280,3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 2.0-2.4,ME3,27.961,78.228,281,280,3-4|endcap 2.0-2.4
+eta,0.999,3-4|endcap 2.0-2.4,ME4,32.093,35.237,266,265,3-4|endcap 2.0-2.4
+eta,0.999,4-5|endcap 1.24-1.6,MB1,47.073,162.58,307,278,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 1.24-1.6,MB2,48.329,200.14,256,233,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 1.24-1.6,MB3,48.092,210.49,190,174,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 1.24-1.6,MB4,46.446,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 1.24-1.6,ME1,19.648,35.893,244,243,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.999,4-5|endcap 1.24-1.6,ME2,27.445,38.679,227,226,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.999,4-5|endcap 1.24-1.6,ME3,36.509,50.727,225,224,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.999,4-5|endcap 1.24-1.6,ME4,39.686,60.78,210,209,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0
+eta,0.999,4-5|endcap 1.6-2.0,MB1,47.073,162.58,307,278,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 1.6-2.0,MB2,48.329,200.14,256,233,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 1.6-2.0,MB3,48.092,210.49,190,174,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 1.6-2.0,MB4,46.446,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 1.6-2.0,ME1,11.637,28.154,216,215,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 1.6-2.0,ME2,16.403,19.57,209,208,4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 1.6-2.0,ME3,35.96,50.337,311,310,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 1.6-2.0,ME4,39.65,60.7,288,287,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 2.0-2.4,MB1,47.073,162.58,307,278,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 2.0-2.4,MB2,48.329,200.14,256,233,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 2.0-2.4,MB3,48.092,210.49,190,174,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 2.0-2.4,MB4,46.446,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 2.0-2.4,ME1,11.637,28.154,216,215,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.999,4-5|endcap 2.0-2.4,ME2,16.403,19.57,209,208,4-5|endcap 2.0-2.4+4-5|endcap 1.6-2.0
+eta,0.999,4-5|endcap 2.0-2.4,ME3,35.96,50.337,311,310,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4
+eta,0.999,4-5|endcap 2.0-2.4,ME4,39.65,60.7,288,287,4-5|endcap 1.24-1.6+4-5|endcap 1.6-2.0+4-5|endcap 2.0-2.4

@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 15 Dec 2026 13:3x PT (session on cgpu-1)
+Last updated: 15 Dec 2026 13:40 PT (session on cgpu-1, restarted 13:31). Newest first: the section at the end of this file "After the restart", then the afternoon handoff above it.
 
 
 ## 15 Dec 2026 session (started 06:44 PT). Read this first, then the 14 Dec handoff below
@@ -425,3 +425,12 @@ Waiting on him:
 3. Blind recompute of the pT-binned window tables (launch only on his word).
 4. Draft choices listed in the deck agent report (order of work on slide 11 puts our own SA last; "upper bound" wording; 3 GeV threshold inherited).
 5. Confirm TOCLUS = the HGCAL towers of his design.
+
+## After the restart, 15 Dec 2026 (13:40 PT)
+- The scan agent of 13:16 died with the old session at 13:31. Finished here: studies/io-match/2026-12-15-pull-direction-scan (README.md, plots, tables). NOT CHECKED.
+- Result: without L1 seed a pull cut gives MinBias objects 1.224 to 0.448 per event at equal efficiency (BsToMuMu 3080 and 3071 of 3720, odd events). At f = 0.99, 0.369 (3054). Seeded with the pull 0.150 (2857). Direction cut not possible on probe-v13 (no segment direction).
+- Endcap low pT: windows were wide because a pT bin mixes p 5 to 25 GeV. ME1 99.5% |dx| 34 cm below p 7 GeV, 3.6 cm above 20 GeV. 99% |pull x| 1.6 to 2.6 in all p bins. In narrow eta slices windows and pull give the same curve.
+- Bug fixed 13:35: cached cell labels in seg_thr made the eta and p window schemes return the reference. Wrong tables kept in ana/endcap/earlier/. Main scan not affected.
+- The 1.14 to 1.6 and 1.22 objects per event quoted earlier today are properties of the wide windows. Slides 5-7 of the redesign draft need the pull numbers once he chooses.
+- Open for him (new): pull cut or p-binned windows, working point f = 1 or 0.99, a new ntuple version with segment direction, chamber id and pileup truth, blind recompute of this scan. The five items of the afternoon handoff stay open.
+- sa_out.root of the standalone timing (22 MB) and the extracted tables of the scan (79 MB) stay on cgpu-1 only.

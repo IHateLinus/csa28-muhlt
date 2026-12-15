@@ -1,0 +1,131 @@
+Tue Dec 15 12:35:27 PST 2026 host cgpu-1.t2.ucsd.edu cpu: model name	: AMD EPYC 7763 64-Core Processor load: 10.69 12.37 14.01 10/6160 3027690
+inputs: /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/00916ac8-620f-4370-8ab7-ce7fa6aae2a3.root /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01be2cce-a64f-4fb8-b8a8-2afccad24c73.root /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root
+15-Dec-2026 12:35:34 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/00916ac8-620f-4370-8ab7-ce7fa6aae2a3.root
+15-Dec-2026 12:35:38 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/00916ac8-620f-4370-8ab7-ce7fa6aae2a3.root
+Begin processing the 1st record. Run 1, Event 265642, LumiSection 86 on stream 0 at 15-Dec-2026 12:35:52.515 PST
+Begin processing the 51st record. Run 1, Event 267043, LumiSection 86 on stream 0 at 15-Dec-2026 12:35:58.836 PST
+15-Dec-2026 12:36:02 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/00916ac8-620f-4370-8ab7-ce7fa6aae2a3.root
+15-Dec-2026 12:36:02 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01be2cce-a64f-4fb8-b8a8-2afccad24c73.root
+15-Dec-2026 12:36:02 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01be2cce-a64f-4fb8-b8a8-2afccad24c73.root
+Begin processing the 101st record. Run 1, Event 178131, LumiSection 58 on stream 0 at 15-Dec-2026 12:36:13.226 PST
+Begin processing the 151st record. Run 1, Event 179545, LumiSection 58 on stream 0 at 15-Dec-2026 12:36:17.167 PST
+Begin processing the 201st record. Run 1, Event 180871, LumiSection 58 on stream 0 at 15-Dec-2026 12:36:20.416 PST
+15-Dec-2026 12:36:21 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01be2cce-a64f-4fb8-b8a8-2afccad24c73.root
+15-Dec-2026 12:36:21 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root
+15-Dec-2026 12:36:21 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root
+Begin processing the 251st record. Run 1, Event 166385, LumiSection 54 on stream 0 at 15-Dec-2026 12:36:33.843 PST
+15-Dec-2026 12:36:37 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root
+
+TrigReport ---------- Event  Summary ------------
+TrigReport Events total = 300 passed = 300 failed = 0
+
+TrigReport ---------- Path   Summary ------------
+TrigReport  Trig Bit#   Executed     Passed     Failed      Error Name
+TrigReport     1    0        300        300          0          0 saPath
+
+
+TrigReport -------End-Path   Summary ------------
+TrigReport  Trig Bit#   Executed     Passed     Failed      Error Name
+TrigReport     0    0        300        300          0          0 outPath
+
+
+TrigReport ---------- Modules in Path: saPath ------------
+TrigReport  Trig Bit#    Visited     Passed     Failed      Error Name
+TrigReport     1    0        300        300          0          0 ancientMuonSeed
+TrigReport     1    1        300        300          0          0 standAloneMuons
+
+
+TrigReport ------ Modules in End-Path: outPath ------------
+TrigReport  Trig Bit#    Visited     Passed     Failed      Error Name
+TrigReport     0    0        300        300          0          0 out
+
+
+TrigReport ---------- Module Summary ------------
+TrigReport    Visited   Executed     Passed     Failed      Error Name
+TrigReport        300        300        300          0          0 TriggerResults
+TrigReport        300        300        300          0          0 ancientMuonSeed
+TrigReport        300        300        300          0          0 csc2DRecHits
+TrigReport        300        300        300          0          0 cscSegments
+TrigReport        300        300        300          0          0 dt1DRecHits
+TrigReport        300        300        300          0          0 dt4DSegments
+TrigReport        300        300        300          0          0 gemRecHits
+TrigReport        300        300        300          0          0 out
+TrigReport        300        300        300          0          0 rpcRecHits
+TrigReport        300        300        300          0          0 saPath
+TrigReport        300        300        300          0          0 standAloneMuons
+
+
+TimeReport ---------- Event  Summary ---[sec]----
+TimeReport       event loop CPU/event = 0.089437
+TimeReport      event loop Real/event = 0.189768
+TimeReport     sum Streams Real/event = 0.111208
+TimeReport efficiency CPU/Real/thread = 0.471297
+
+TimeReport ---------- Path   Summary ---[Real sec]----
+TimeReport  per event     per exec  Name
+TimeReport   0.073530     0.073530  saPath
+
+TimeReport  per event     per exec  Name
+
+TimeReport -------End-Path   Summary ---[Real sec]----
+TimeReport  per event     per exec  Name
+TimeReport   0.079073     0.079073  outPath
+
+TimeReport  per event     per exec  Name
+
+TimeReport ---------- Modules in Path: saPath ---[Real sec]----
+TimeReport  per event    per visit  Name
+TimeReport   0.000344     0.000344  ancientMuonSeed
+TimeReport   0.042524     0.042524  standAloneMuons
+
+TimeReport  per event    per visit  Name
+
+TimeReport ------ Modules in End-Path: outPath ---[Real sec]----
+TimeReport  per event    per visit  Name
+TimeReport   0.002718     0.002718  out
+
+TimeReport  per event    per visit  Name
+
+TimeReport ---------- Module Summary ---[Real sec]----
+TimeReport  per event     per exec    per visit  Name
+TimeReport   0.000001     0.000001     0.000001  TriggerResults
+TimeReport   0.000344     0.000344     0.000344  ancientMuonSeed
+TimeReport   0.003728     0.003728     0.003728  csc2DRecHits
+TimeReport   0.005482     0.005482     0.005482  cscSegments
+TimeReport   0.000083     0.000083     0.000083  dt1DRecHits
+TimeReport   0.002727     0.002727     0.002727  dt4DSegments
+TimeReport   0.003862     0.003862     0.003862  gemRecHits
+TimeReport   0.002718     0.002718     0.002718  out
+TimeReport   0.000111     0.000111     0.000111  rpcRecHits
+TimeReport   0.000002     0.000002     0.000002  saPath
+TimeReport   0.042524     0.042524     0.042524  standAloneMuons
+
+TimeReport  per event     per exec    per visit  Name
+
+T---Report end!
+
+
+	Command being timed: "cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/timing/2026-12-15-muon-localreco/code/time_sa_cfg.py inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/00916ac8-620f-4370-8ab7-ce7fa6aae2a3.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/01be2cce-a64f-4fb8-b8a8-2afccad24c73.root,file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root maxEvents=300 jsonOut=/home/users/yagil/csa28/exchange/muhlt/studies/timing/2026-12-15-muon-localreco/out/sa-bs300-v2/timing.json"
+	User time (seconds): 36.88
+	System time (seconds): 1.62
+	Percent of CPU this job got: 54%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:10.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1795648
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 11
+	Minor (reclaiming a frame) page faults: 106672
+	Voluntary context switches: 34913
+	Involuntary context switches: 346
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 44704
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Tue Dec 15 12:36:38 PST 2026 RUN END rc=0 load: 10.66 11.98 13.75 6/6217 3028213

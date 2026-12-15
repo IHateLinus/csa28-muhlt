@@ -1,0 +1,801 @@
+scheme,q,cell,station,x_cut,y_cut,n_x,n_y,x_src
+p,0.5,endcap p0-7,MB1,17.483,16.023,246,111,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p0-7,MB2,18.843,16.788,158,76,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p0-7,MB3,21.362,34.473,22,10,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p0-7,ME1,8.0719,2.62,208,1105,endcap p0-7
+p,0.5,endcap p0-7,ME2,4.88,4.4199,1129,564,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p0-7,ME3,6.7715,6.0137,1126,563,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p0-7,ME4,7.6722,7.6967,1017,508,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p10-14,MB1,17.483,16.023,246,111,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p10-14,MB2,18.843,16.788,158,76,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p10-14,MB3,21.362,34.473,22,10,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p10-14,ME1,2.0548,2.1391,397,557,endcap p10-14
+p,0.5,endcap p10-14,ME2,4.8833,4.411,376,566,endcap p10-14
+p,0.5,endcap p10-14,ME3,7.0411,6.0217,361,579,endcap p10-14
+p,0.5,endcap p10-14,ME4,8.0723,7.6668,338,522,endcap p10-14
+p,0.5,endcap p14-20,MB1,17.483,16.023,246,111,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p14-20,MB2,18.843,16.788,158,76,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p14-20,MB3,21.362,34.473,22,10,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p14-20,ME1,1.153,2.0136,228,355,endcap p14-20
+p,0.5,endcap p14-20,ME2,2.7259,4.3713,222,349,endcap p14-20
+p,0.5,endcap p14-20,ME3,3.9329,5.9279,220,367,endcap p14-20
+p,0.5,endcap p14-20,ME4,4.4404,7.7591,200,326,endcap p14-20
+p,0.5,endcap p20-inf,MB1,17.483,16.023,246,111,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p20-inf,MB2,18.843,16.788,158,76,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p20-inf,MB3,21.362,34.473,22,10,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p20-inf,ME1,2.4187,2.1746,1279,639,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p20-inf,ME2,4.88,4.4199,1129,564,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p20-inf,ME3,6.7715,6.0137,1126,563,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p20-inf,ME4,7.6722,7.6967,1017,508,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p7-10,MB1,17.483,16.023,246,111,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p7-10,MB2,18.843,16.788,158,76,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p7-10,MB3,21.362,34.473,22,10,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.5,endcap p7-10,ME1,3.1883,2.2639,396,766,endcap p7-10
+p,0.5,endcap p7-10,ME2,6.9641,4.6836,359,711,endcap p7-10
+p,0.5,endcap p7-10,ME3,8.6654,6.253,335,675,endcap p7-10
+p,0.5,endcap p7-10,ME4,10.369,7.7731,301,611,endcap p7-10
+p,0.6,endcap p0-7,MB1,22.018,20.01,246,134,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p0-7,MB2,23.597,21.209,158,90,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p0-7,MB3,26.759,40.329,22,12,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p0-7,ME1,9.1829,3.5024,208,1144,endcap p0-7
+p,0.6,endcap p0-7,ME2,6.4782,5.8204,1129,677,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p0-7,ME3,8.6654,7.6746,1126,675,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p0-7,ME4,10.349,10.072,1017,610,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p10-14,MB1,22.018,20.01,246,134,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p10-14,MB2,23.597,21.209,158,90,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p10-14,MB3,26.759,40.329,22,12,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p10-14,ME1,2.5082,3.017,397,238,endcap p10-14
+p,0.6,endcap p10-14,ME2,5.9373,6.6238,376,225,endcap p10-14
+p,0.6,endcap p10-14,ME3,8.5596,8.0448,361,216,endcap p10-14
+p,0.6,endcap p10-14,ME4,10.406,10.063,338,203,endcap p10-14
+p,0.6,endcap p14-20,MB1,22.018,20.01,246,134,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p14-20,MB2,23.597,21.209,158,90,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p14-20,MB3,26.759,40.329,22,12,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p14-20,ME1,1.5353,2.7105,228,450,endcap p14-20
+p,0.6,endcap p14-20,ME2,3.709,5.2984,222,448,endcap p14-20
+p,0.6,endcap p14-20,ME3,5.1214,7.1423,220,454,endcap p14-20
+p,0.6,endcap p14-20,ME4,6.1481,9.7238,200,426,endcap p14-20
+p,0.6,endcap p20-inf,MB1,22.018,20.01,246,134,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p20-inf,MB2,23.597,21.209,158,90,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p20-inf,MB3,26.759,40.329,22,12,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p20-inf,ME1,3.1971,2.9524,1279,767,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p20-inf,ME2,6.4782,5.8204,1129,677,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p20-inf,ME3,8.6654,7.6746,1126,675,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p20-inf,ME4,10.349,10.072,1017,610,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p7-10,MB1,22.018,20.01,246,134,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p7-10,MB2,23.597,21.209,158,90,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p7-10,MB3,26.759,40.329,22,12,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.6,endcap p7-10,ME1,4.1173,4.4607,396,237,endcap p7-10
+p,0.6,endcap p7-10,ME2,8.7453,9.4704,359,215,endcap p7-10
+p,0.6,endcap p7-10,ME3,10.873,11.793,335,201,endcap p7-10
+p,0.6,endcap p7-10,ME4,12.974,10.2,301,711,endcap p7-10
+p,0.7,endcap p0-7,MB1,25.072,23.569,246,157,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p0-7,MB2,28.21,29.191,158,105,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p0-7,MB3,28.693,43.928,22,14,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p0-7,ME1,11.082,4.9323,208,1184,endcap p0-7
+p,0.7,endcap p0-7,ME2,8.2586,7.4123,1129,790,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p0-7,ME3,10.872,10.189,1126,788,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p0-7,ME4,12.988,12.55,1017,712,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p10-14,MB1,25.072,23.569,246,157,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p10-14,MB2,28.21,29.191,158,105,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p10-14,MB3,28.693,43.928,22,14,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p10-14,ME1,3.2648,3.7848,397,278,endcap p10-14
+p,0.7,endcap p10-14,ME2,7.3966,7.7564,376,263,endcap p10-14
+p,0.7,endcap p10-14,ME3,9.9789,9.7712,361,252,endcap p10-14
+p,0.7,endcap p10-14,ME4,12.224,11.869,338,236,endcap p10-14
+p,0.7,endcap p14-20,MB1,25.072,23.569,246,157,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p14-20,MB2,28.21,29.191,158,105,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p14-20,MB3,28.693,43.928,22,14,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p14-20,ME1,2.093,3.6042,228,567,endcap p14-20
+p,0.7,endcap p14-20,ME2,4.8046,7.2055,222,554,endcap p14-20
+p,0.7,endcap p14-20,ME3,6.5653,9.1417,220,548,endcap p14-20
+p,0.7,endcap p14-20,ME4,7.4528,12.159,200,499,endcap p14-20
+p,0.7,endcap p20-inf,MB1,25.072,23.569,246,157,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p20-inf,MB2,28.21,29.191,158,105,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p20-inf,MB3,28.693,43.928,22,14,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p20-inf,ME1,4.2609,3.9545,1279,895,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p20-inf,ME2,8.2586,7.4123,1129,790,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p20-inf,ME3,10.872,10.189,1126,788,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p20-inf,ME4,12.988,12.55,1017,712,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p7-10,MB1,25.072,23.569,246,157,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p7-10,MB2,28.21,29.191,158,105,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p7-10,MB3,28.693,43.928,22,14,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.7,endcap p7-10,ME1,5.2491,5.6551,396,277,endcap p7-10
+p,0.7,endcap p7-10,ME2,11.349,11.461,359,251,endcap p7-10
+p,0.7,endcap p7-10,ME3,13.441,14.956,335,234,endcap p7-10
+p,0.7,endcap p7-10,ME4,16.318,17.812,301,210,endcap p7-10
+p,0.8,endcap p0-7,MB1,29.966,34.249,246,177,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p0-7,MB2,32.861,42.036,158,120,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p0-7,MB3,30.926,51.687,22,16,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p0-7,ME1,14.349,6.8043,208,1221,endcap p0-7
+p,0.8,endcap p0-7,ME2,11.111,10.598,1129,903,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p0-7,ME3,14.291,13.794,1126,900,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p0-7,ME4,16.399,16.975,1017,813,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p10-14,MB1,29.966,34.249,246,177,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p10-14,MB2,32.861,42.036,158,120,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p10-14,MB3,30.926,51.687,22,16,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p10-14,ME1,4.1118,5.2414,397,317,endcap p10-14
+p,0.8,endcap p10-14,ME2,9.3524,9.9189,376,300,endcap p10-14
+p,0.8,endcap p10-14,ME3,11.972,12.765,361,288,endcap p10-14
+p,0.8,endcap p10-14,ME4,14.918,14.699,338,270,endcap p10-14
+p,0.8,endcap p14-20,MB1,29.966,34.249,246,177,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p14-20,MB2,32.861,42.036,158,120,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p14-20,MB3,30.926,51.687,22,16,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p14-20,ME1,2.6275,5.141,228,683,endcap p14-20
+p,0.8,endcap p14-20,ME2,6.1664,10.102,222,663,endcap p14-20
+p,0.8,endcap p14-20,ME3,8.2301,13.091,220,650,endcap p14-20
+p,0.8,endcap p14-20,ME4,9.3767,15.356,200,578,endcap p14-20
+p,0.8,endcap p20-inf,MB1,29.966,34.249,246,177,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p20-inf,MB2,32.861,42.036,158,120,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p20-inf,MB3,30.926,51.687,22,16,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p20-inf,ME1,5.8752,5.773,1279,1023,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p20-inf,ME2,11.111,10.598,1129,903,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p20-inf,ME3,14.291,13.794,1126,900,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p20-inf,ME4,16.399,16.975,1017,813,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p7-10,MB1,29.966,34.249,246,177,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p7-10,MB2,32.861,42.036,158,120,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p7-10,MB3,30.926,51.687,22,16,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.8,endcap p7-10,ME1,6.6495,7.6563,396,316,endcap p7-10
+p,0.8,endcap p7-10,ME2,13.952,14.745,359,287,endcap p7-10
+p,0.8,endcap p7-10,ME3,17.785,19.503,335,268,endcap p7-10
+p,0.8,endcap p7-10,ME4,21.794,24.139,301,240,endcap p7-10
+p,0.85,endcap p0-7,MB1,32.464,44.448,246,190,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p0-7,MB2,37.491,46.851,158,127,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p0-7,MB3,31.897,52.496,22,17,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p0-7,ME1,15.653,8.6588,208,1239,endcap p0-7
+p,0.85,endcap p0-7,ME2,12.787,12.545,1129,959,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p0-7,ME3,16.577,16.763,1126,957,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p0-7,ME4,19.105,20.757,1017,864,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p10-14,MB1,32.464,44.448,246,190,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p10-14,MB2,37.491,46.851,158,127,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p10-14,MB3,31.897,52.496,22,17,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p10-14,ME1,4.547,5.6174,397,337,endcap p10-14
+p,0.85,endcap p10-14,ME2,10.309,11.021,376,319,endcap p10-14
+p,0.85,endcap p10-14,ME3,13.94,14.038,361,306,endcap p10-14
+p,0.85,endcap p10-14,ME4,17.004,17.112,338,287,endcap p10-14
+p,0.85,endcap p14-20,MB1,32.464,44.448,246,190,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p14-20,MB2,37.491,46.851,158,127,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p14-20,MB3,31.897,52.496,22,17,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p14-20,ME1,2.9473,5.9768,228,732,endcap p14-20
+p,0.85,endcap p14-20,ME2,7.0431,11.697,222,716,endcap p14-20
+p,0.85,endcap p14-20,ME3,9.2067,15.395,220,701,endcap p14-20
+p,0.85,endcap p14-20,ME4,10.552,19.49,200,622,endcap p14-20
+p,0.85,endcap p20-inf,MB1,32.464,44.448,246,190,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p20-inf,MB2,37.491,46.851,158,127,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p20-inf,MB3,31.897,52.496,22,17,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p20-inf,ME1,7.4257,7.2742,1279,1087,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p20-inf,ME2,12.787,12.545,1129,959,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p20-inf,ME3,16.577,16.763,1126,957,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p20-inf,ME4,19.105,20.757,1017,864,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p7-10,MB1,32.464,44.448,246,190,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p7-10,MB2,37.491,46.851,158,127,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p7-10,MB3,31.897,52.496,22,17,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.85,endcap p7-10,ME1,8.088,9.5879,396,336,endcap p7-10
+p,0.85,endcap p7-10,ME2,15.626,17.317,359,305,endcap p7-10
+p,0.85,endcap p7-10,ME3,20.067,21.627,335,284,endcap p7-10
+p,0.85,endcap p7-10,ME4,23.923,27.455,301,255,endcap p7-10
+p,0.9,endcap p0-7,MB1,35.846,53.399,246,200,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p0-7,MB2,39.753,58.965,158,135,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p0-7,MB3,32.171,58.749,22,18,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p0-7,ME1,17.634,11.274,208,1253,endcap p0-7
+p,0.9,endcap p0-7,ME2,14.989,15.101,1129,1016,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p0-7,ME3,20.145,20.672,1126,1013,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p0-7,ME4,22.893,25.597,1017,915,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p10-14,MB1,35.846,53.399,246,200,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p10-14,MB2,39.753,58.965,158,135,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p10-14,MB3,32.171,58.749,22,18,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p10-14,ME1,5.4341,6.968,397,357,endcap p10-14
+p,0.9,endcap p10-14,ME2,11.699,12.711,376,338,endcap p10-14
+p,0.9,endcap p10-14,ME3,16.112,15.721,361,324,endcap p10-14
+p,0.9,endcap p10-14,ME4,19.308,19.939,338,304,endcap p10-14
+p,0.9,endcap p14-20,MB1,35.846,53.399,246,200,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p14-20,MB2,39.753,58.965,158,135,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p14-20,MB3,32.171,58.749,22,18,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p14-20,ME1,3.2156,3.9528,228,205,endcap p14-20
+p,0.9,endcap p14-20,ME2,7.5427,14.118,222,748,endcap p14-20
+p,0.9,endcap p14-20,ME3,10.457,19.396,220,772,endcap p14-20
+p,0.9,endcap p14-20,ME4,12.65,23.218,200,701,endcap p14-20
+p,0.9,endcap p20-inf,MB1,35.846,53.399,246,200,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p20-inf,MB2,39.753,58.965,158,135,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p20-inf,MB3,32.171,58.749,22,18,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p20-inf,ME1,9.5593,10.527,1279,1151,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p20-inf,ME2,14.989,15.101,1129,1016,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p20-inf,ME3,20.145,20.672,1126,1013,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p20-inf,ME4,22.893,25.597,1017,915,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p7-10,MB1,35.846,53.399,246,200,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p7-10,MB2,39.753,58.965,158,135,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p7-10,MB3,32.171,58.749,22,18,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9,endcap p7-10,ME1,9.806,11.271,396,356,endcap p7-10
+p,0.9,endcap p7-10,ME2,17.933,20.156,359,323,endcap p7-10
+p,0.9,endcap p7-10,ME3,23.21,25.085,335,301,endcap p7-10
+p,0.9,endcap p7-10,ME4,26.314,29.451,301,270,endcap p7-10
+p,0.92,endcap p0-7,MB1,36.908,59.463,246,205,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p0-7,MB2,41.616,68.86,158,137,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p0-7,MB3,36.755,71.984,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p0-7,ME1,19.656,12.329,208,1257,endcap p0-7
+p,0.92,endcap p0-7,ME2,16.133,17.346,1129,1038,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p0-7,ME3,21.742,23.2,1126,1035,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p0-7,ME4,24.621,27.584,1017,935,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p10-14,MB1,36.908,59.463,246,205,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p10-14,MB2,41.616,68.86,158,137,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p10-14,MB3,36.755,71.984,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p10-14,ME1,5.6614,8.2396,397,365,endcap p10-14
+p,0.92,endcap p10-14,ME2,12.718,13.301,376,345,endcap p10-14
+p,0.92,endcap p10-14,ME3,16.745,17.347,361,332,endcap p10-14
+p,0.92,endcap p10-14,ME4,20.478,21.517,338,311,endcap p10-14
+p,0.92,endcap p14-20,MB1,36.908,59.463,246,205,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p14-20,MB2,41.616,68.86,158,137,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p14-20,MB3,36.755,71.984,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p14-20,ME1,3.3315,4.4298,228,209,endcap p14-20
+p,0.92,endcap p14-20,ME2,7.8974,7.7048,222,204,endcap p14-20
+p,0.92,endcap p14-20,ME3,11.483,11.652,220,202,endcap p14-20
+p,0.92,endcap p14-20,ME4,13.325,26.111,200,724,endcap p14-20
+p,0.92,endcap p20-inf,MB1,36.908,59.463,246,205,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p20-inf,MB2,41.616,68.86,158,137,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p20-inf,MB3,36.755,71.984,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p20-inf,ME1,10.673,11.436,1279,1176,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p20-inf,ME2,16.133,17.346,1129,1038,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p20-inf,ME3,21.742,23.2,1126,1035,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p20-inf,ME4,24.621,27.584,1017,935,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p7-10,MB1,36.908,59.463,246,205,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p7-10,MB2,41.616,68.86,158,137,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p7-10,MB3,36.755,71.984,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.92,endcap p7-10,ME1,10.751,12.258,396,364,endcap p7-10
+p,0.92,endcap p7-10,ME2,19.2,22.321,359,330,endcap p7-10
+p,0.92,endcap p7-10,ME3,25.503,27.774,335,308,endcap p7-10
+p,0.92,endcap p7-10,ME4,27.659,33.577,301,276,endcap p7-10
+p,0.94,endcap p0-7,MB1,40.569,64.232,246,210,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p0-7,MB2,42.71,70.132,158,140,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p0-7,MB3,42.749,72.061,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p0-7,ME1,22.483,14.306,208,1262,endcap p0-7
+p,0.94,endcap p0-7,ME2,17.697,20.092,1129,1061,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p0-7,ME3,24.335,26.511,1126,1058,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p0-7,ME4,27.224,31.795,1017,956,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p10-14,MB1,40.569,64.232,246,210,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p10-14,MB2,42.71,70.132,158,140,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p10-14,MB3,42.749,72.061,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p10-14,ME1,6.0992,10.076,397,373,endcap p10-14
+p,0.94,endcap p10-14,ME2,13.545,14.759,376,353,endcap p10-14
+p,0.94,endcap p10-14,ME3,17.928,18.908,361,339,endcap p10-14
+p,0.94,endcap p10-14,ME4,21.191,23.058,338,317,endcap p10-14
+p,0.94,endcap p14-20,MB1,40.569,64.232,246,210,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p14-20,MB2,42.71,70.132,158,140,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p14-20,MB3,42.749,72.061,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p14-20,ME1,3.7814,4.9126,228,214,endcap p14-20
+p,0.94,endcap p14-20,ME2,8.4527,9.995,222,208,endcap p14-20
+p,0.94,endcap p14-20,ME3,11.987,11.86,220,206,endcap p14-20
+p,0.94,endcap p14-20,ME4,14.77,29.517,200,768,endcap p14-20
+p,0.94,endcap p20-inf,MB1,40.569,64.232,246,210,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p20-inf,MB2,42.71,70.132,158,140,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p20-inf,MB3,42.749,72.061,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p20-inf,ME1,12.678,12.969,1279,1202,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p20-inf,ME2,17.697,20.092,1129,1061,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p20-inf,ME3,24.335,26.511,1126,1058,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p20-inf,ME4,27.224,31.795,1017,956,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p7-10,MB1,40.569,64.232,246,210,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p7-10,MB2,42.71,70.132,158,140,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p7-10,MB3,42.749,72.061,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.94,endcap p7-10,ME1,12.276,12.848,396,372,endcap p7-10
+p,0.94,endcap p7-10,ME2,19.85,24.493,359,337,endcap p7-10
+p,0.94,endcap p7-10,ME3,26.702,29.448,335,314,endcap p7-10
+p,0.94,endcap p7-10,ME4,30.743,35.02,301,282,endcap p7-10
+p,0.95,endcap p0-7,MB1,42.965,65.761,246,212,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p0-7,MB2,43.348,73.371,158,142,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p0-7,MB3,45.746,72.44,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p0-7,ME1,24.69,16.14,208,1266,endcap p0-7
+p,0.95,endcap p0-7,ME2,18.822,21.731,1129,1072,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p0-7,ME3,25.88,28.348,1126,1069,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p0-7,ME4,28.654,33.551,1017,966,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p10-14,MB1,42.965,65.761,246,212,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p10-14,MB2,43.348,73.371,158,142,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p10-14,MB3,45.746,72.44,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p10-14,ME1,6.6332,11.083,397,377,endcap p10-14
+p,0.95,endcap p10-14,ME2,13.96,15.864,376,357,endcap p10-14
+p,0.95,endcap p10-14,ME3,18.98,19.665,361,342,endcap p10-14
+p,0.95,endcap p10-14,ME4,22.577,23.269,338,321,endcap p10-14
+p,0.95,endcap p14-20,MB1,42.965,65.761,246,212,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p14-20,MB2,43.348,73.371,158,142,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p14-20,MB3,45.746,72.44,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p14-20,ME1,4.0613,5.3407,228,216,endcap p14-20
+p,0.95,endcap p14-20,ME2,8.9016,10.125,222,210,endcap p14-20
+p,0.95,endcap p14-20,ME3,12.37,12.157,220,209,endcap p14-20
+p,0.95,endcap p14-20,ME4,15.266,31.902,200,783,endcap p14-20
+p,0.95,endcap p20-inf,MB1,42.965,65.761,246,212,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p20-inf,MB2,43.348,73.371,158,142,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p20-inf,MB3,45.746,72.44,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p20-inf,ME1,13.703,14.93,1279,1215,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p20-inf,ME2,18.822,21.731,1129,1072,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p20-inf,ME3,25.88,28.348,1126,1069,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p20-inf,ME4,28.654,33.551,1017,966,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p7-10,MB1,42.965,65.761,246,212,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p7-10,MB2,43.348,73.371,158,142,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p7-10,MB3,45.746,72.44,22,19,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.95,endcap p7-10,ME1,12.998,14.287,396,376,endcap p7-10
+p,0.95,endcap p7-10,ME2,20.917,27.296,359,341,endcap p7-10
+p,0.95,endcap p7-10,ME3,27.206,31.314,335,318,endcap p7-10
+p,0.95,endcap p7-10,ME4,31.281,35.639,301,285,endcap p7-10
+p,0.96,endcap p0-7,MB1,44.581,68.107,246,214,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p0-7,MB2,44,74.837,158,143,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p0-7,MB3,46.601,72.945,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p0-7,ME1,27.638,17.515,208,1268,endcap p0-7
+p,0.96,endcap p0-7,ME2,19.884,23.391,1129,1083,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p0-7,ME3,27.299,31.21,1126,1080,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p0-7,ME4,31.194,35.425,1017,976,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p10-14,MB1,44.581,68.107,246,214,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p10-14,MB2,44,74.837,158,143,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p10-14,MB3,46.601,72.945,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p10-14,ME1,6.8422,12.02,397,381,endcap p10-14
+p,0.96,endcap p10-14,ME2,14.809,16.393,376,360,endcap p10-14
+p,0.96,endcap p10-14,ME3,20.1,20.913,361,346,endcap p10-14
+p,0.96,endcap p10-14,ME4,23.726,24.714,338,324,endcap p10-14
+p,0.96,endcap p14-20,MB1,44.581,68.107,246,214,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p14-20,MB2,44,74.837,158,143,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p14-20,MB3,46.601,72.945,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p14-20,ME1,4.4185,6.2542,228,218,endcap p14-20
+p,0.96,endcap p14-20,ME2,9.7695,10.378,222,213,endcap p14-20
+p,0.96,endcap p14-20,ME3,12.919,13.874,220,211,endcap p14-20
+p,0.96,endcap p14-20,ME4,16.07,34.35,200,803,endcap p14-20
+p,0.96,endcap p20-inf,MB1,44.581,68.107,246,214,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p20-inf,MB2,44,74.837,158,143,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p20-inf,MB3,46.601,72.945,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p20-inf,ME1,14.943,17.035,1279,1227,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p20-inf,ME2,19.884,23.391,1129,1083,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p20-inf,ME3,27.299,31.21,1126,1080,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p20-inf,ME4,31.194,35.425,1017,976,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p7-10,MB1,44.581,68.107,246,214,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p7-10,MB2,44,74.837,158,143,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p7-10,MB3,46.601,72.945,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.96,endcap p7-10,ME1,13.841,15.016,396,380,endcap p7-10
+p,0.96,endcap p7-10,ME2,22.158,29.019,359,344,endcap p7-10
+p,0.96,endcap p7-10,ME3,28.015,33.846,335,321,endcap p7-10
+p,0.96,endcap p7-10,ME4,31.984,37.588,301,288,endcap p7-10
+p,0.97,endcap p0-7,MB1,46.757,77.202,246,216,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p0-7,MB2,44.533,79.674,158,145,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p0-7,MB3,46.787,73.632,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p0-7,ME1,29.041,27.816,208,201,endcap p0-7
+p,0.97,endcap p0-7,ME2,22.147,26.238,1129,1095,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p0-7,ME3,29.372,33.883,1126,1092,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p0-7,ME4,33.6,38.521,1017,986,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p10-14,MB1,46.757,77.202,246,216,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p10-14,MB2,44.533,79.674,158,145,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p10-14,MB3,46.787,73.632,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p10-14,ME1,7.4771,13.919,397,385,endcap p10-14
+p,0.97,endcap p10-14,ME2,15.347,17.978,376,364,endcap p10-14
+p,0.97,endcap p10-14,ME3,21.218,21.497,361,350,endcap p10-14
+p,0.97,endcap p10-14,ME4,24.979,25.74,338,327,endcap p10-14
+p,0.97,endcap p14-20,MB1,46.757,77.202,246,216,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p14-20,MB2,44.533,79.674,158,145,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p14-20,MB3,46.787,73.632,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p14-20,ME1,4.529,6.8934,228,221,endcap p14-20
+p,0.97,endcap p14-20,ME2,10.321,10.72,222,215,endcap p14-20
+p,0.97,endcap p14-20,ME3,13.646,16.91,220,213,endcap p14-20
+p,0.97,endcap p14-20,ME4,16.156,37.251,200,806,endcap p14-20
+p,0.97,endcap p20-inf,MB1,46.757,77.202,246,216,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p20-inf,MB2,44.533,79.674,158,145,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p20-inf,MB3,46.787,73.632,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p20-inf,ME1,15.809,18.499,1279,1240,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p20-inf,ME2,22.147,26.238,1129,1095,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p20-inf,ME3,29.372,33.883,1126,1092,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p20-inf,ME4,33.6,38.521,1017,986,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p7-10,MB1,46.757,77.202,246,216,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p7-10,MB2,44.533,79.674,158,145,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p7-10,MB3,46.787,73.632,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.97,endcap p7-10,ME1,15.044,17.291,396,384,endcap p7-10
+p,0.97,endcap p7-10,ME2,23.09,34.301,359,348,endcap p7-10
+p,0.97,endcap p7-10,ME3,28.755,35.249,335,324,endcap p7-10
+p,0.97,endcap p7-10,ME4,32.992,41.886,301,291,endcap p7-10
+p,0.975,endcap p0-7,MB1,47.122,89.02,246,217,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p0-7,MB2,44.817,83.17,158,146,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p0-7,MB3,46.879,73.975,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p0-7,ME1,30.132,29.698,208,202,endcap p0-7
+p,0.975,endcap p0-7,ME2,22.606,28.038,1129,1100,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p0-7,ME3,30.89,35.14,1126,1097,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p0-7,ME4,35.551,42.583,1017,991,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p10-14,MB1,47.122,89.02,246,217,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p10-14,MB2,44.817,83.17,158,146,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p10-14,MB3,46.879,73.975,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p10-14,ME1,7.9928,17.113,397,387,endcap p10-14
+p,0.975,endcap p10-14,ME2,15.56,18.378,376,366,endcap p10-14
+p,0.975,endcap p10-14,ME3,21.347,22.776,361,351,endcap p10-14
+p,0.975,endcap p10-14,ME4,26.395,26.669,338,329,endcap p10-14
+p,0.975,endcap p14-20,MB1,47.122,89.02,246,217,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p14-20,MB2,44.817,83.17,158,146,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p14-20,MB3,46.879,73.975,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p14-20,ME1,4.5786,7.5182,228,222,endcap p14-20
+p,0.975,endcap p14-20,ME2,10.568,11.047,222,216,endcap p14-20
+p,0.975,endcap p14-20,ME3,14.421,17.304,220,214,endcap p14-20
+p,0.975,endcap p14-20,ME4,16.846,40.754,200,820,endcap p14-20
+p,0.975,endcap p20-inf,MB1,47.122,89.02,246,217,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p20-inf,MB2,44.817,83.17,158,146,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p20-inf,MB3,46.879,73.975,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p20-inf,ME1,16.755,19.652,1279,1247,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p20-inf,ME2,22.606,28.038,1129,1100,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p20-inf,ME3,30.89,35.14,1126,1097,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p20-inf,ME4,35.551,42.583,1017,991,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p7-10,MB1,47.122,89.02,246,217,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p7-10,MB2,44.817,83.17,158,146,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p7-10,MB3,46.879,73.975,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.975,endcap p7-10,ME1,15.465,18.051,396,386,endcap p7-10
+p,0.975,endcap p7-10,ME2,23.933,36.135,359,350,endcap p7-10
+p,0.975,endcap p7-10,ME3,29.567,37.916,335,326,endcap p7-10
+p,0.975,endcap p7-10,ME4,36.658,42.907,301,293,endcap p7-10
+p,0.98,endcap p0-7,MB1,47.274,94.563,246,219,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p0-7,MB2,46.241,86.771,158,146,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p0-7,MB3,46.972,74.318,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p0-7,ME1,31.06,31.039,208,203,endcap p0-7
+p,0.98,endcap p0-7,ME2,24.214,31.517,1129,1106,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p0-7,ME3,31.983,39.958,1126,1103,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p0-7,ME4,37.284,44.354,1017,996,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p10-14,MB1,47.274,94.563,246,219,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p10-14,MB2,46.241,86.771,158,146,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p10-14,MB3,46.972,74.318,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p10-14,ME1,8.5363,18.133,397,389,endcap p10-14
+p,0.98,endcap p10-14,ME2,16.03,20.428,376,368,endcap p10-14
+p,0.98,endcap p10-14,ME3,21.47,23.205,361,353,endcap p10-14
+p,0.98,endcap p10-14,ME4,27.182,27.81,338,331,endcap p10-14
+p,0.98,endcap p14-20,MB1,47.274,94.563,246,219,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p14-20,MB2,46.241,86.771,158,146,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p14-20,MB3,46.972,74.318,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p14-20,ME1,4.6992,7.9567,228,223,endcap p14-20
+p,0.98,endcap p14-20,ME2,10.667,11.422,222,217,endcap p14-20
+p,0.98,endcap p14-20,ME3,15.001,17.627,220,215,endcap p14-20
+p,0.98,endcap p14-20,ME4,17.862,44.603,200,842,endcap p14-20
+p,0.98,endcap p20-inf,MB1,47.274,94.563,246,219,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p20-inf,MB2,46.241,86.771,158,146,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p20-inf,MB3,46.972,74.318,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p20-inf,ME1,17.702,23.337,1279,1253,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p20-inf,ME2,24.214,31.517,1129,1106,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p20-inf,ME3,31.983,39.958,1126,1103,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p20-inf,ME4,37.284,44.354,1017,996,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p7-10,MB1,47.274,94.563,246,219,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p7-10,MB2,46.241,86.771,158,146,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p7-10,MB3,46.972,74.318,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.98,endcap p7-10,ME1,15.653,19.327,396,388,endcap p7-10
+p,0.98,endcap p7-10,ME2,24.252,37.157,359,351,endcap p7-10
+p,0.98,endcap p7-10,ME3,30.225,43.409,335,328,endcap p7-10
+p,0.98,endcap p7-10,ME4,38.372,43.921,301,294,endcap p7-10
+p,0.985,endcap p0-7,MB1,47.763,95.248,246,220,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p0-7,MB2,47.184,89.684,158,147,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p0-7,MB3,47.065,74.661,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p0-7,ME1,33.36,34.148,208,204,endcap p0-7
+p,0.985,endcap p0-7,ME2,27.243,36.828,1129,1112,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p0-7,ME3,34.449,44.851,1126,1109,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p0-7,ME4,39.389,48.868,1017,1001,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p10-14,MB1,47.763,95.248,246,220,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p10-14,MB2,47.184,89.684,158,147,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p10-14,MB3,47.065,74.661,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p10-14,ME1,9.1379,23.064,397,391,endcap p10-14
+p,0.985,endcap p10-14,ME2,16.76,23.49,376,370,endcap p10-14
+p,0.985,endcap p10-14,ME3,23.486,24.121,361,355,endcap p10-14
+p,0.985,endcap p10-14,ME4,27.597,28.7,338,332,endcap p10-14
+p,0.985,endcap p14-20,MB1,47.763,95.248,246,220,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p14-20,MB2,47.184,89.684,158,147,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p14-20,MB3,47.065,74.661,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p14-20,ME1,5.2205,9.3848,228,224,endcap p14-20
+p,0.985,endcap p14-20,ME2,11.915,12.705,222,218,endcap p14-20
+p,0.985,endcap p14-20,ME3,15.224,17.708,220,216,endcap p14-20
+p,0.985,endcap p14-20,ME4,17.986,49.003,200,844,endcap p14-20
+p,0.985,endcap p20-inf,MB1,47.763,95.248,246,220,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p20-inf,MB2,47.184,89.684,158,147,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p20-inf,MB3,47.065,74.661,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p20-inf,ME1,21.102,25.7,1279,1259,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p20-inf,ME2,27.243,36.828,1129,1112,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p20-inf,ME3,34.449,44.851,1126,1109,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p20-inf,ME4,39.389,48.868,1017,1001,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p7-10,MB1,47.763,95.248,246,220,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p7-10,MB2,47.184,89.684,158,147,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p7-10,MB3,47.065,74.661,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.985,endcap p7-10,ME1,16.652,22.782,396,390,endcap p7-10
+p,0.985,endcap p7-10,ME2,25.079,38.729,359,353,endcap p7-10
+p,0.985,endcap p7-10,ME3,31.547,45.967,335,329,endcap p7-10
+p,0.985,endcap p7-10,ME4,39.365,52.961,301,296,endcap p7-10
+p,0.99,endcap p0-7,MB1,48.536,99.611,246,221,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p0-7,MB2,47.698,92.538,158,148,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p0-7,MB3,47.157,75.005,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p0-7,ME1,34.133,36.125,208,205,endcap p0-7
+p,0.99,endcap p0-7,ME2,30.813,41.408,1129,1117,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p0-7,ME3,37.871,49.377,1126,1114,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p0-7,ME4,42.774,56.451,1017,1006,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p10-14,MB1,48.536,99.611,246,221,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p10-14,MB2,47.698,92.538,158,148,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p10-14,MB3,47.157,75.005,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p10-14,ME1,10.306,30.113,397,393,endcap p10-14
+p,0.99,endcap p10-14,ME2,16.972,33.069,376,372,endcap p10-14
+p,0.99,endcap p10-14,ME3,24.261,29.836,361,357,endcap p10-14
+p,0.99,endcap p10-14,ME4,28.928,31.053,338,334,endcap p10-14
+p,0.99,endcap p14-20,MB1,48.536,99.611,246,221,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p14-20,MB2,47.698,92.538,158,148,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p14-20,MB3,47.157,75.005,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p14-20,ME1,5.5761,11.027,228,225,endcap p14-20
+p,0.99,endcap p14-20,ME2,12.525,14.484,222,219,endcap p14-20
+p,0.99,endcap p14-20,ME3,15.498,18.987,220,217,endcap p14-20
+p,0.99,endcap p14-20,ME4,19,57.358,200,859,endcap p14-20
+p,0.99,endcap p20-inf,MB1,48.536,99.611,246,221,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p20-inf,MB2,47.698,92.538,158,148,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p20-inf,MB3,47.157,75.005,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p20-inf,ME1,24.715,29.048,1279,1266,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p20-inf,ME2,30.813,41.408,1129,1117,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p20-inf,ME3,37.871,49.377,1126,1114,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p20-inf,ME4,42.774,56.451,1017,1006,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p7-10,MB1,48.536,99.611,246,221,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p7-10,MB2,47.698,92.538,158,148,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p7-10,MB3,47.157,75.005,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.99,endcap p7-10,ME1,20.772,25.546,396,392,endcap p7-10
+p,0.99,endcap p7-10,ME2,28.332,45.183,359,355,endcap p7-10
+p,0.99,endcap p7-10,ME3,32.968,50.378,335,331,endcap p7-10
+p,0.99,endcap p7-10,ME4,39.781,60.012,301,297,endcap p7-10
+p,0.9925,endcap p0-7,MB1,48.998,119.51,246,222,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p0-7,MB2,47.821,93.976,158,148,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p0-7,MB3,47.204,75.176,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p0-7,ME1,34.315,39.117,208,206,endcap p0-7
+p,0.9925,endcap p0-7,ME2,32.871,45.848,1129,1120,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p0-7,ME3,40.694,57.315,1126,1117,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p0-7,ME4,44.141,59.737,1017,1009,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p10-14,MB1,48.998,119.51,246,222,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p10-14,MB2,47.821,93.976,158,148,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p10-14,MB3,47.204,75.176,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p10-14,ME1,10.742,37.164,397,394,endcap p10-14
+p,0.9925,endcap p10-14,ME2,17.325,44.355,376,373,endcap p10-14
+p,0.9925,endcap p10-14,ME3,24.74,30.717,361,358,endcap p10-14
+p,0.9925,endcap p10-14,ME4,29.747,32.645,338,335,endcap p10-14
+p,0.9925,endcap p14-20,MB1,48.998,119.51,246,222,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p14-20,MB2,47.821,93.976,158,148,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p14-20,MB3,47.204,75.176,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p14-20,ME1,5.8153,15.82,228,226,endcap p14-20
+p,0.9925,endcap p14-20,ME2,13.145,15.114,222,220,endcap p14-20
+p,0.9925,endcap p14-20,ME3,15.836,19.866,220,218,endcap p14-20
+p,0.9925,endcap p14-20,ME4,19.135,59.841,200,865,endcap p14-20
+p,0.9925,endcap p20-inf,MB1,48.998,119.51,246,222,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p20-inf,MB2,47.821,93.976,158,148,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p20-inf,MB3,47.204,75.176,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p20-inf,ME1,28.336,30.924,1279,1269,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p20-inf,ME2,32.871,45.848,1129,1120,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p20-inf,ME3,40.694,57.315,1126,1117,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p20-inf,ME4,44.141,59.737,1017,1009,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p7-10,MB1,48.998,119.51,246,222,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p7-10,MB2,47.821,93.976,158,148,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p7-10,MB3,47.204,75.176,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9925,endcap p7-10,ME1,24.417,27.454,396,393,endcap p7-10
+p,0.9925,endcap p7-10,ME2,28.844,50.102,359,356,endcap p7-10
+p,0.9925,endcap p7-10,ME3,35.69,53.125,335,332,endcap p7-10
+p,0.9925,endcap p7-10,ME4,43.03,60.76,301,298,endcap p7-10
+p,0.995,endcap p0-7,MB1,49.395,149.87,246,222,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p0-7,MB2,48.247,109.41,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p0-7,MB3,47.25,75.348,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p0-7,ME1,34.481,42.347,208,206,endcap p0-7
+p,0.995,endcap p0-7,ME2,35.181,51.929,1129,1123,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p0-7,ME3,42.665,67.042,1126,1120,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p0-7,ME4,44.625,60.948,1017,1011,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p10-14,MB1,49.395,149.87,246,222,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p10-14,MB2,48.247,109.41,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p10-14,MB3,47.25,75.348,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p10-14,ME1,11.527,37.732,397,395,endcap p10-14
+p,0.995,endcap p10-14,ME2,17.378,56.359,376,374,endcap p10-14
+p,0.995,endcap p10-14,ME3,25.11,36.864,361,359,endcap p10-14
+p,0.995,endcap p10-14,ME4,30.631,32.776,338,336,endcap p10-14
+p,0.995,endcap p14-20,MB1,49.395,149.87,246,222,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p14-20,MB2,48.247,109.41,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p14-20,MB3,47.25,75.348,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p14-20,ME1,6.2108,23.895,228,226,endcap p14-20
+p,0.995,endcap p14-20,ME2,14.116,15.614,222,220,endcap p14-20
+p,0.995,endcap p14-20,ME3,16.261,20.794,220,218,endcap p14-20
+p,0.995,endcap p14-20,ME4,19.275,62.809,200,867,endcap p14-20
+p,0.995,endcap p20-inf,MB1,49.395,149.87,246,222,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p20-inf,MB2,48.247,109.41,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p20-inf,MB3,47.25,75.348,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p20-inf,ME1,30.188,36.012,1279,1272,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p20-inf,ME2,35.181,51.929,1129,1123,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p20-inf,ME3,42.665,67.042,1126,1120,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p20-inf,ME4,44.625,60.948,1017,1011,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p7-10,MB1,49.395,149.87,246,222,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p7-10,MB2,48.247,109.41,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p7-10,MB3,47.25,75.348,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.995,endcap p7-10,ME1,24.563,27.948,396,394,endcap p7-10
+p,0.995,endcap p7-10,ME2,29.851,63.404,359,357,endcap p7-10
+p,0.995,endcap p7-10,ME3,38.685,67.309,335,333,endcap p7-10
+p,0.995,endcap p7-10,ME4,44.376,64.325,301,299,endcap p7-10
+p,0.9965,endcap p0-7,MB1,49.568,162.87,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p0-7,MB2,48.652,122.25,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p0-7,MB3,47.278,75.451,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p0-7,ME1,35.922,70.544,208,207,endcap p0-7
+p,0.9965,endcap p0-7,ME2,39.089,72.613,1129,1125,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p0-7,ME3,43.411,75.707,1126,1122,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p0-7,ME4,45.327,65.455,1017,1013,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p10-14,MB1,49.568,162.87,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p10-14,MB2,48.652,122.25,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p10-14,MB3,47.278,75.451,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p10-14,ME1,12.388,41.693,397,395,endcap p10-14
+p,0.9965,endcap p10-14,ME2,17.563,74.696,376,374,endcap p10-14
+p,0.9965,endcap p10-14,ME3,25.383,49.063,361,359,endcap p10-14
+p,0.9965,endcap p10-14,ME4,31.916,32.8,338,336,endcap p10-14
+p,0.9965,endcap p14-20,MB1,49.568,162.87,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p14-20,MB2,48.652,122.25,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p14-20,MB3,47.278,75.451,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p14-20,ME1,6.3918,25.736,228,227,endcap p14-20
+p,0.9965,endcap p14-20,ME2,14.361,15.782,222,221,endcap p14-20
+p,0.9965,endcap p14-20,ME3,16.483,36.665,220,219,endcap p14-20
+p,0.9965,endcap p14-20,ME4,19.676,67.315,200,874,endcap p14-20
+p,0.9965,endcap p20-inf,MB1,49.568,162.87,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p20-inf,MB2,48.652,122.25,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p20-inf,MB3,47.278,75.451,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p20-inf,ME1,32.463,37.355,1279,1274,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p20-inf,ME2,39.089,72.613,1129,1125,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p20-inf,ME3,43.411,75.707,1126,1122,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p20-inf,ME4,45.327,65.455,1017,1013,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p7-10,MB1,49.568,162.87,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p7-10,MB2,48.652,122.25,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p7-10,MB3,47.278,75.451,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.9965,endcap p7-10,ME1,27.849,29.667,396,394,endcap p7-10
+p,0.9965,endcap p7-10,ME2,31.745,91.269,359,357,endcap p7-10
+p,0.9965,endcap p7-10,ME3,39.818,72.922,335,333,endcap p7-10
+p,0.9965,endcap p7-10,ME4,44.612,67.246,301,299,endcap p7-10
+p,0.998,endcap p0-7,MB1,49.638,173.68,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p0-7,MB2,49.057,135.08,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p0-7,MB3,47.306,75.554,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p0-7,ME1,37.533,101.6,208,207,endcap p0-7
+p,0.998,endcap p0-7,ME2,42.376,99.256,1129,1126,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p0-7,ME3,46.39,89.515,1126,1123,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p0-7,ME4,46.94,68.8,1017,1014,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p10-14,MB1,49.638,173.68,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p10-14,MB2,49.057,135.08,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p10-14,MB3,47.306,75.554,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p10-14,ME1,13.201,44.543,397,396,endcap p10-14
+p,0.998,endcap p10-14,ME2,17.699,102.02,376,375,endcap p10-14
+p,0.998,endcap p10-14,ME3,25.623,75.947,361,360,endcap p10-14
+p,0.998,endcap p10-14,ME4,32.547,33.631,338,337,endcap p10-14
+p,0.998,endcap p14-20,MB1,49.638,173.68,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p14-20,MB2,49.057,135.08,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p14-20,MB3,47.306,75.554,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p14-20,ME1,6.5357,25.811,228,227,endcap p14-20
+p,0.998,endcap p14-20,ME2,14.449,15.898,222,221,endcap p14-20
+p,0.998,endcap p14-20,ME3,16.69,58.361,220,219,endcap p14-20
+p,0.998,endcap p14-20,ME4,20.078,70.092,200,875,endcap p14-20
+p,0.998,endcap p20-inf,MB1,49.638,173.68,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p20-inf,MB2,49.057,135.08,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p20-inf,MB3,47.306,75.554,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p20-inf,ME1,34.314,43.282,1279,1276,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p20-inf,ME2,42.376,99.256,1129,1126,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p20-inf,ME3,46.39,89.515,1126,1123,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p20-inf,ME4,46.94,68.8,1017,1014,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p7-10,MB1,49.638,173.68,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p7-10,MB2,49.057,135.08,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p7-10,MB3,47.306,75.554,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.998,endcap p7-10,ME1,31.613,31.802,396,395,endcap p7-10
+p,0.998,endcap p7-10,ME2,32.958,104.13,359,358,endcap p7-10
+p,0.998,endcap p7-10,ME3,42.92,88.046,335,334,endcap p7-10
+p,0.998,endcap p7-10,ME4,45.163,76.218,301,300,endcap p7-10
+p,0.999,endcap p0-7,MB1,49.685,180.88,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p0-7,MB2,49.327,143.64,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p0-7,MB3,47.324,75.622,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p0-7,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p0-7,ME1,38.607,122.3,208,207,endcap p0-7
+p,0.999,endcap p0-7,ME2,44.283,104.17,1129,1127,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p0-7,ME3,48.16,111.57,1126,1124,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p0-7,ME4,48.24,73.759,1017,1015,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p10-14,MB1,49.685,180.88,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p10-14,MB2,49.327,143.64,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p10-14,MB3,47.324,75.622,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p10-14,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p10-14,ME1,13.684,45.127,397,396,endcap p10-14
+p,0.999,endcap p10-14,ME2,17.749,127.72,376,375,endcap p10-14
+p,0.999,endcap p10-14,ME3,25.762,102.85,361,360,endcap p10-14
+p,0.999,endcap p10-14,ME4,32.728,34.474,338,337,endcap p10-14
+p,0.999,endcap p14-20,MB1,49.685,180.88,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p14-20,MB2,49.327,143.64,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p14-20,MB3,47.324,75.622,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p14-20,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p14-20,ME1,6.6317,25.861,228,227,endcap p14-20
+p,0.999,endcap p14-20,ME2,14.508,15.975,222,221,endcap p14-20
+p,0.999,endcap p14-20,ME3,16.829,72.826,220,219,endcap p14-20
+p,0.999,endcap p14-20,ME4,20.345,75.728,200,877,endcap p14-20
+p,0.999,endcap p20-inf,MB1,49.685,180.88,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p20-inf,MB2,49.327,143.64,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p20-inf,MB3,47.324,75.622,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p20-inf,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p20-inf,ME1,36.875,45.303,1279,1277,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p20-inf,ME2,44.283,104.17,1129,1127,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p20-inf,ME3,48.16,111.57,1126,1124,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p20-inf,ME4,48.24,73.759,1017,1015,endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p7-10,MB1,49.685,180.88,246,223,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p7-10,MB2,49.327,143.64,158,149,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p7-10,MB3,47.324,75.622,22,20,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p7-10,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+endcap p0-7+endcap p10-14+endcap p14-20+endcap p20-inf+endcap p7-10
+p,0.999,endcap p7-10,ME1,34.702,33.735,396,395,endcap p7-10
+p,0.999,endcap p7-10,ME2,33.364,104.16,359,358,endcap p7-10
+p,0.999,endcap p7-10,ME3,45.657,101.3,335,334,endcap p7-10
+p,0.999,endcap p7-10,ME4,45.556,82.682,301,300,endcap p7-10
