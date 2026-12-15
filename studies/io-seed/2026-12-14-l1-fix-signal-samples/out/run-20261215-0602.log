@@ -1,0 +1,564 @@
+files: 95 at Tue Dec 15 06:04:41 PST 2026
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/00916ac8-620f-4370-8ab7-ce7fa6aae2a3.root events 100 truth 368 l1 934
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/01be2cce-a64f-4fb8-b8a8-2afccad24c73.root events 115 truth 425 l1 995
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root events 135 truth 468 l1 1238
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/0b990667-3cfc-45b3-a008-50b4614962ff.root events 112 truth 408 l1 1068
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/0bbc0a64-ddcf-4f04-a787-f61ab6cde008.root events 124 truth 421 l1 1059
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/1016be8b-8f5d-47f5-9754-1112012546cb.root events 126 truth 439 l1 1112
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/1320d35c-349f-4f51-a18d-7d056a0684f3.root events 103 truth 348 l1 875
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/137ceb36-9620-4e07-aad1-a282555294d4.root events 116 truth 381 l1 1054
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/13808284-c523-4fdc-b398-570d7d53ba07.root events 111 truth 365 l1 983
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/15687f7a-eff8-4a27-83e3-ef541f3344c9.root events 16 truth 64 l1 131
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/15f11709-0cff-4067-8d40-f9a5cb2a6743.root events 97 truth 332 l1 873
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/16bc7ed4-9eab-4fe4-a4ff-01de35f32a23.root events 131 truth 463 l1 1174
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/17a879ae-1125-462b-8d37-dffdc941570b.root events 119 truth 414 l1 1076
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/181cdc11-5a6d-4eaf-afcd-d4a969cf83fd.root events 123 truth 440 l1 1176
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/232f3d7e-c736-4930-a063-d7e823e3eb76.root events 117 truth 402 l1 1054
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/2beda93e-4da7-414c-a5f4-2eb185974e79.root events 113 truth 404 l1 971
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/2ca93d1d-1529-49a6-9d79-3a06df447aae.root events 141 truth 501 l1 1339
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/2e8b24ec-1dc8-4d6b-9e00-1d7ec9495c01.root events 109 truth 375 l1 871
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/3181309d-ea8d-497f-9cc5-d69bd6d68476.root events 126 truth 454 l1 1072
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/37f876b5-a51e-4a49-a169-a418edbf1144.root events 121 truth 395 l1 1090
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/3ba2e1ca-00fd-4130-bccf-44a8022bf3d7.root events 122 truth 405 l1 1170
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/3c606f1c-24a1-4220-8fd3-14f13206ac47.root events 111 truth 401 l1 1004
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/3fd55a8d-9f66-401f-b98b-bd205d53b0ec.root events 110 truth 409 l1 1049
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/406751cf-7b47-4be9-a0a4-2383a465bffc.root events 113 truth 402 l1 1048
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/42e2fcdf-b919-4ca9-b893-6af7e0ad406e.root events 104 truth 361 l1 938
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/441bd7f6-c61e-4bc9-845a-22765944e0a0.root events 133 truth 441 l1 1139
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/4a57b49c-cfe3-4a29-bdcd-fde6e6018f55.root events 117 truth 407 l1 1062
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/4cac69aa-3c69-41bb-bbe9-d2438a0d3722.root events 131 truth 450 l1 1249
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/4decc8e0-1bac-4de3-b179-3788d5895629.root events 129 truth 464 l1 1166
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/50e4472d-52e7-431c-a640-c9b36bb1be85.root events 120 truth 421 l1 1011
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/5474d236-4e4f-44f4-b427-cda091dcf6fe.root events 107 truth 380 l1 1007
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/55a60eb3-0c5d-46a8-870b-f7748ecf5218.root events 121 truth 436 l1 1108
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/55cd60c1-2c98-4197-86a3-de9407518436.root events 124 truth 419 l1 1094
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/58a6c42f-a052-4f03-817c-2e205c56519c.root events 93 truth 323 l1 844
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/60658686-2bc6-4de1-a256-1f788c29d39f.root events 98 truth 341 l1 843
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/6083459c-88b6-4a46-9159-a2a3cc0faabc.root events 120 truth 439 l1 1121
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/6259f24a-505b-476a-9484-651d1a78b943.root events 107 truth 361 l1 908
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/629b4a5a-341d-4ec1-ba36-fd435813758d.root events 111 truth 396 l1 998
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/62e0d131-fbc5-4c4e-8ce2-a8147b5141e9.root events 98 truth 336 l1 852
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/63220311-9c77-42a5-94e9-79d360d2e06a.root events 121 truth 421 l1 1066
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/64ac50cd-059c-464c-b281-2d459e29af53.root events 109 truth 373 l1 967
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/64c3e8d9-6c00-4398-b792-8404c70ec1b0.root events 111 truth 364 l1 1050
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/6527488a-6a3a-410c-bca5-a340fdfc59d5.root events 114 truth 418 l1 1021
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/6f825203-e513-4781-9c34-40326e22e008.root events 109 truth 372 l1 987
+BsToMuMu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/6fba0759-13bd-4caf-81e6-5ab70c976f2b.root events 101 truth 353 l1 911
+ZMM /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZMM_14/040171cf-52cb-4f99-9b27-bb6bc15ba501.root events 82 truth 250 l1 692
+ZMM /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZMM_14/04966f16-ed41-4d97-8473-2d57892cbf9b.root events 89 truth 285 l1 832
+ZMM /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZMM_14/06dce689-1f51-4bcf-9805-4222efa76219.root events 91 truth 288 l1 856
+ZMM /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZMM_14/0a6e824d-afbd-4870-9e1e-e04cc0a539b4.root events 89 truth 295 l1 805
+ZMM /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZMM_14/0bbe00be-71de-4f24-986d-8f5993e317ac.root events 83 truth 254 l1 733
+ZMM /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZMM_14/0f4eeab5-48d4-4788-85cd-6b123a9b3440.root events 88 truth 300 l1 749
+ZMM /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZMM_14/110e2328-16a4-4628-96ef-e2064bcb0b1c.root events 82 truth 264 l1 792
+ZMM /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZMM_14/1156f7aa-4d4b-4eac-b7a7-6ab26f1c795c.root events 81 truth 255 l1 705
+ZMM /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZMM_14/115eb8a3-85ad-411a-8abd-10b0534c449f.root events 87 truth 294 l1 688
+ZMM /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZMM_14/1245615f-b2fc-440e-823f-ecccc9090891.root events 81 truth 254 l1 744
+WToMuNu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValWToMuNu_14TeV/001bbdcc-f9b0-4162-b1ea-49727501feec.root events 100 truth 228 l1 724
+WToMuNu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValWToMuNu_14TeV/00f6a180-9ed8-44c6-be3f-6e14dd35e366.root events 100 truth 221 l1 715
+WToMuNu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValWToMuNu_14TeV/0acdf065-a1b6-4dab-9a94-5143b6930427.root events 100 truth 191 l1 679
+WToMuNu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValWToMuNu_14TeV/0aeec214-c783-4abb-ab02-d3488656fc2d.root events 100 truth 223 l1 787
+WToMuNu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValWToMuNu_14TeV/0af372c2-511a-4532-bbf0-92d9435f1776.root events 100 truth 199 l1 727
+WToMuNu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValWToMuNu_14TeV/0eae47ba-ca26-4a0d-8657-c494cd04f617.root events 100 truth 219 l1 693
+WToMuNu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValWToMuNu_14TeV/0ffb82af-64a8-4c3e-853c-e1407623b756.root events 100 truth 218 l1 699
+WToMuNu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValWToMuNu_14TeV/10aa3ae3-020d-4868-93c6-0be489b0620f.root events 100 truth 226 l1 697
+WToMuNu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValWToMuNu_14TeV/11b22d47-1129-4ab8-9053-1ec43681f99f.root events 100 truth 247 l1 734
+WToMuNu /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValWToMuNu_14TeV/144f4dd0-e8c8-4356-880d-9f1bb53415f9.root events 100 truth 219 l1 705
+Upsilon1S /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValUpsilon1SToMuMu_14/04b34a11-ed45-4388-80a5-75d87d299190.root events 32 truth 110 l1 277
+Upsilon1S /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValUpsilon1SToMuMu_14/05dfb819-7397-490a-9d3a-dd1722f2ae84.root events 28 truth 86 l1 283
+Upsilon1S /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValUpsilon1SToMuMu_14/069de68d-220a-4b22-a878-e0e00f3c9647.root events 27 truth 93 l1 232
+Upsilon1S /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValUpsilon1SToMuMu_14/07aa451d-ed1a-4a86-9edb-e537a9c420aa.root events 37 truth 120 l1 354
+Upsilon1S /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValUpsilon1SToMuMu_14/09ecab26-5070-46c9-a6f7-6a9d88dd7153.root events 28 truth 104 l1 284
+Upsilon1S /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValUpsilon1SToMuMu_14/0a2eb1e4-fa4c-4105-b029-48ff422103da.root events 30 truth 114 l1 274
+Upsilon1S /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValUpsilon1SToMuMu_14/0a58fd65-d726-4615-bca3-bbe971673714.root events 31 truth 104 l1 310
+Upsilon1S /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValUpsilon1SToMuMu_14/0abeb48d-9d8a-402c-a3e5-f473dc08644d.root events 31 truth 105 l1 302
+Upsilon1S /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValUpsilon1SToMuMu_14/0bfc6ff7-d33e-495a-8fe7-5d98317417ad.root events 29 truth 100 l1 301
+Upsilon1S /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValUpsilon1SToMuMu_14/0d479df1-ba07-4250-a5ff-fc929e91e6e7.root events 36 truth 118 l1 331
+EtaBToJpsiJpsi /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValEtaBToJpsiJpsi_14TeV/007df305-4a25-469e-9946-bbfb66bae7d1.root events 24 truth 131 l1 298
+EtaBToJpsiJpsi /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValEtaBToJpsiJpsi_14TeV/00b43d41-18d3-4aaf-ba79-941f957f0e62.root events 22 truth 123 l1 250
+EtaBToJpsiJpsi /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValEtaBToJpsiJpsi_14TeV/047ac67b-8741-4be5-b8c2-0b45fc3ebbf3.root events 26 truth 116 l1 266
+EtaBToJpsiJpsi /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValEtaBToJpsiJpsi_14TeV/05b3563e-a14f-4a47-a8a8-2d349a10c785.root events 18 truth 92 l1 214
+EtaBToJpsiJpsi /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValEtaBToJpsiJpsi_14TeV/07d27c2f-fe13-42c7-99e7-48ede29f9ef5.root events 22 truth 103 l1 272
+EtaBToJpsiJpsi /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValEtaBToJpsiJpsi_14TeV/07d89f14-44ef-4fb2-8138-c84c340124e7.root events 19 truth 92 l1 203
+EtaBToJpsiJpsi /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValEtaBToJpsiJpsi_14TeV/098caa2e-3d09-4a61-be68-0ebe2294025b.root events 15 truth 77 l1 160
+EtaBToJpsiJpsi /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValEtaBToJpsiJpsi_14TeV/09f35256-2183-454e-8958-50a6c0e0c2c5.root events 22 truth 107 l1 251
+EtaBToJpsiJpsi /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValEtaBToJpsiJpsi_14TeV/0af182ea-c53a-4329-b3fa-a2c9a875cf1a.root events 22 truth 118 l1 228
+EtaBToJpsiJpsi /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValEtaBToJpsiJpsi_14TeV/0c66f979-af44-4ccd-9aed-5fa3e75bb545.root events 16 truth 73 l1 171
+ZpToMM6TeV /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZpToMM_m6000_14TeV/01f73f74-f09c-47c9-aefb-7a325e703e10.root events 50 truth 154 l1 455
+ZpToMM6TeV /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZpToMM_m6000_14TeV/0257ef2e-f06f-4501-9d7b-5ee4b54b1977.root events 50 truth 156 l1 536
+ZpToMM6TeV /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZpToMM_m6000_14TeV/0314d1ab-96e1-45cc-8b89-ba32641a6d94.root events 50 truth 162 l1 507
+ZpToMM6TeV /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZpToMM_m6000_14TeV/036e99fb-e7c9-478d-a15b-ee7583944987.root events 50 truth 158 l1 487
+ZpToMM6TeV /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZpToMM_m6000_14TeV/03c684ac-402a-4302-b0d6-56cbea17826a.root events 50 truth 144 l1 534
+SingleMuPt1000 /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValSingleMuPt1000/032d000a-1ee9-4d6b-b79a-8c9341c8af7e.root events 100 truth 200 l1 872
+SingleMuPt1000 /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValSingleMuPt1000/0647229a-71ad-4ee3-b739-7d21f6329289.root events 100 truth 200 l1 1010
+SingleMuPt1000 /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValSingleMuPt1000/0730a861-ddfc-49d5-96ca-97a69a13a24f.root events 100 truth 200 l1 1059
+SingleMuPt1000 /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValSingleMuPt1000/0ac62bbb-82a5-4d93-85cf-67c780c27ea0.root events 100 truth 200 l1 1076
+SingleMuPt1000 /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValSingleMuPt1000/0b4b661c-5c93-446e-b909-bc446aacf932.root events 100 truth 200 l1 949
+wrote out 26550 73260 8207
+# Summary (generated by code/analyze.py). NOT CHECKED
+
+Files and events per sample. BsToMuMu 45 files 5089 events, Upsilon1S 10 files 309 events, EtaBToJpsiJpsi 10 files 206 events, ZMM 10 files 853 events, WToMuNu 10 files 1000 events, ZpToMM6TeV 5 files 250 events, SingleMuPt1000 5 files 500 events
+
+## Efficiency, signal truth muons
+### BsToMuMu (45 files, 5089 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | < 3 | 3710 | 3/3710 = 0.00 [0.00, 0.00] | 2/3710 = 0.00 [0.00, 0.00] | 1 | 2 | 0/3 | 0/2 |
+| barrel | 3-4 | 845 | 78/845 = 0.09 [0.08, 0.10] | 307/845 = 0.36 [0.35, 0.38] | 236 | 7 | 0/78 | 0/307 |
+| barrel | 4-5 | 560 | 163/560 = 0.29 [0.27, 0.31] | 457/560 = 0.82 [0.80, 0.83] | 299 | 5 | 0/163 | 0/457 |
+| barrel | 5-10 | 1058 | 399/1058 = 0.38 [0.36, 0.39] | 1005/1058 = 0.95 [0.94, 0.96] | 607 | 1 | 0/399 | 0/1005 |
+| barrel | 10-40 | 323 | 97/323 = 0.30 [0.27, 0.33] | 306/323 = 0.95 [0.93, 0.96] | 209 | 0 | 0/97 | 0/306 |
+| barrel | 40-200 | 7 | 2/7 | 6/7 | 4 | 0 | 0/2 | 0/6 |
+| barrel | all | 6503 | 742/6503 = 0.11 [0.11, 0.12] | 2083/6503 = 0.32 [0.31, 0.33] | 1356 | 15 | 0/742 | 0/2083 |
+| overlap | < 3 | 1430 | 34/1430 = 0.02 [0.02, 0.03] | 34/1430 = 0.02 [0.02, 0.03] | 1 | 1 | 0/34 | 0/34 |
+| overlap | 3-4 | 433 | 201/433 = 0.46 [0.44, 0.49] | 235/433 = 0.54 [0.52, 0.57] | 39 | 5 | 0/201 | 0/235 |
+| overlap | 4-5 | 262 | 204/262 = 0.78 [0.75, 0.80] | 220/262 = 0.84 [0.81, 0.86] | 18 | 2 | 0/204 | 0/220 |
+| overlap | 5-10 | 515 | 426/515 = 0.83 [0.81, 0.84] | 481/515 = 0.93 [0.92, 0.94] | 58 | 3 | 0/426 | 0/481 |
+| overlap | 10-40 | 151 | 118/151 = 0.78 [0.74, 0.82] | 144/151 = 0.95 [0.93, 0.97] | 26 | 0 | 0/118 | 0/144 |
+| overlap | all | 2791 | 983/2791 = 0.35 [0.34, 0.36] | 1114/2791 = 0.40 [0.39, 0.41] | 142 | 11 | 0/983 | 0/1114 |
+| endcap | < 3 | 3009 | 720/3009 = 0.24 [0.23, 0.25] | 717/3009 = 0.24 [0.23, 0.25] | 0 | 3 | 1/720 | 0/717 |
+| endcap | 3-4 | 980 | 858/980 = 0.88 [0.86, 0.89] | 858/980 = 0.88 [0.86, 0.89] | 0 | 0 | 0/858 | 0/858 |
+| endcap | 4-5 | 655 | 600/655 = 0.92 [0.90, 0.93] | 600/655 = 0.92 [0.90, 0.93] | 0 | 0 | 0/600 | 0/600 |
+| endcap | 5-10 | 1282 | 1229/1282 = 0.96 [0.95, 0.96] | 1228/1282 = 0.96 [0.95, 0.96] | 0 | 1 | 0/1229 | 0/1228 |
+| endcap | 10-40 | 340 | 320/340 = 0.94 [0.93, 0.95] | 320/340 = 0.94 [0.93, 0.95] | 0 | 0 | 0/320 | 0/320 |
+| endcap | 40-200 | 4 | 3/4 | 3/4 | 0 | 0 | 0/3 | 0/3 |
+| endcap | all | 6270 | 3730/6270 = 0.59 [0.59, 0.60] | 3726/6270 = 0.59 [0.59, 0.60] | 0 | 4 | 1/3730 | 0/3726 |
+| abs eta >= 2.4 | all | 2196 | 59/2196 = 0.03 [0.02, 0.03] | 59/2196 = 0.03 [0.02, 0.03] | 0 | 0 | 0/59 | 0/59 |
+| all | all | 17760 | 5514/17760 = 0.31 [0.31, 0.31] | 6982/17760 = 0.39 [0.39, 0.40] | 1498 | 30 | 1/5514 | 0/6982 |
+
+### Upsilon1S (10 files, 309 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | < 3 | 175 | 0/175 = 0.00 [0.00, 0.01] | 0/175 = 0.00 [0.00, 0.01] | 0 | 0 | 0/0 | 0/0 |
+| barrel | 3-4 | 25 | 3/25 = 0.12 [0.06, 0.22] | 10/25 = 0.40 [0.29, 0.52] | 7 | 0 | 0/3 | 0/10 |
+| barrel | 4-5 | 15 | 6/15 = 0.40 [0.26, 0.56] | 14/15 = 0.93 [0.80, 0.99] | 8 | 0 | 0/6 | 0/14 |
+| barrel | 5-10 | 77 | 27/77 = 0.35 [0.29, 0.41] | 71/77 = 0.92 [0.88, 0.95] | 44 | 0 | 0/27 | 0/71 |
+| barrel | 10-40 | 107 | 30/107 = 0.28 [0.23, 0.33] | 105/107 = 0.98 [0.96, 0.99] | 75 | 0 | 0/30 | 0/105 |
+| barrel | 40-200 | 6 | 2/6 | 6/6 | 4 | 0 | 0/2 | 0/6 |
+| barrel | all | 405 | 68/405 = 0.17 [0.15, 0.19] | 206/405 = 0.51 [0.48, 0.53] | 138 | 0 | 0/68 | 0/206 |
+| overlap | < 3 | 89 | 0/89 = 0.00 [0.00, 0.02] | 0/89 = 0.00 [0.00, 0.02] | 0 | 0 | 0/0 | 0/0 |
+| overlap | 3-4 | 10 | 6/10 = 0.60 [0.40, 0.78] | 6/10 = 0.60 [0.40, 0.78] | 0 | 0 | 0/6 | 0/6 |
+| overlap | 4-5 | 15 | 7/15 = 0.47 [0.31, 0.62] | 8/15 = 0.53 [0.38, 0.69] | 1 | 0 | 0/7 | 0/8 |
+| overlap | 5-10 | 36 | 33/36 = 0.92 [0.84, 0.96] | 33/36 = 0.92 [0.84, 0.96] | 0 | 0 | 0/33 | 0/33 |
+| overlap | 10-40 | 56 | 44/56 = 0.79 [0.72, 0.84] | 53/56 = 0.95 [0.90, 0.98] | 9 | 0 | 0/44 | 0/53 |
+| overlap | 40-200 | 1 | 1/1 | 1/1 | 0 | 0 | 0/1 | 0/1 |
+| overlap | all | 207 | 91/207 = 0.44 [0.40, 0.48] | 101/207 = 0.49 [0.45, 0.52] | 10 | 0 | 0/91 | 0/101 |
+| endcap | < 3 | 152 | 14/152 = 0.09 [0.07, 0.12] | 14/152 = 0.09 [0.07, 0.12] | 0 | 0 | 0/14 | 0/14 |
+| endcap | 3-4 | 20 | 17/20 = 0.85 [0.73, 0.93] | 17/20 = 0.85 [0.73, 0.93] | 0 | 0 | 0/17 | 0/17 |
+| endcap | 4-5 | 24 | 21/24 = 0.88 [0.77, 0.94] | 21/24 = 0.88 [0.77, 0.94] | 0 | 0 | 0/21 | 0/21 |
+| endcap | 5-10 | 61 | 58/61 = 0.95 [0.91, 0.98] | 58/61 = 0.95 [0.91, 0.98] | 0 | 0 | 0/58 | 0/58 |
+| endcap | 10-40 | 110 | 100/110 = 0.91 [0.87, 0.94] | 100/110 = 0.91 [0.87, 0.94] | 0 | 0 | 0/100 | 0/100 |
+| endcap | 40-200 | 3 | 3/3 | 3/3 | 0 | 0 | 0/3 | 0/3 |
+| endcap | all | 370 | 213/370 = 0.58 [0.55, 0.60] | 213/370 = 0.58 [0.55, 0.60] | 0 | 0 | 0/213 | 0/213 |
+| abs eta >= 2.4 | all | 72 | 3/72 = 0.04 [0.02, 0.08] | 3/72 = 0.04 [0.02, 0.08] | 0 | 0 | 0/3 | 0/3 |
+| all | all | 1054 | 375/1054 = 0.36 [0.34, 0.37] | 523/1054 = 0.50 [0.48, 0.51] | 148 | 0 | 0/375 | 0/523 |
+
+### EtaBToJpsiJpsi (10 files, 206 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | < 3 | 230 | 0/230 = 0.00 [0.00, 0.01] | 0/230 = 0.00 [0.00, 0.01] | 0 | 0 | 0/0 | 0/0 |
+| barrel | 3-4 | 54 | 3/54 = 0.06 [0.03, 0.11] | 22/54 = 0.41 [0.33, 0.48] | 19 | 0 | 0/3 | 0/22 |
+| barrel | 4-5 | 27 | 10/27 = 0.37 [0.27, 0.48] | 25/27 = 0.93 [0.84, 0.97] | 15 | 0 | 0/10 | 0/25 |
+| barrel | 5-10 | 68 | 19/68 = 0.28 [0.22, 0.34] | 61/68 = 0.90 [0.85, 0.93] | 42 | 0 | 0/19 | 0/61 |
+| barrel | 10-40 | 47 | 9/47 = 0.19 [0.13, 0.27] | 45/47 = 0.96 [0.90, 0.98] | 36 | 0 | 0/9 | 0/45 |
+| barrel | 40-200 | 5 | 2/5 | 5/5 | 3 | 0 | 0/2 | 0/5 |
+| barrel | all | 431 | 43/431 = 0.10 [0.09, 0.12] | 158/431 = 0.37 [0.34, 0.39] | 115 | 0 | 0/43 | 0/158 |
+| overlap | < 3 | 96 | 1/96 = 0.01 [0.00, 0.03] | 1/96 = 0.01 [0.00, 0.03] | 0 | 0 | 0/1 | 0/1 |
+| overlap | 3-4 | 28 | 17/28 = 0.61 [0.50, 0.71] | 19/28 = 0.68 [0.57, 0.77] | 2 | 0 | 0/17 | 0/19 |
+| overlap | 4-5 | 14 | 10/14 = 0.71 [0.55, 0.85] | 11/14 = 0.79 [0.62, 0.90] | 1 | 0 | 0/10 | 0/11 |
+| overlap | 5-10 | 28 | 24/28 = 0.86 [0.76, 0.92] | 26/28 = 0.93 [0.84, 0.97] | 2 | 0 | 0/24 | 0/26 |
+| overlap | 10-40 | 26 | 19/26 = 0.73 [0.62, 0.82] | 25/26 = 0.96 [0.88, 0.99] | 6 | 0 | 0/19 | 0/25 |
+| overlap | 40-200 | 1 | 1/1 | 1/1 | 0 | 0 | 0/1 | 0/1 |
+| overlap | all | 193 | 72/193 = 0.37 [0.34, 0.41] | 83/193 = 0.43 [0.39, 0.47] | 11 | 0 | 0/72 | 0/83 |
+| endcap | < 3 | 198 | 46/198 = 0.23 [0.20, 0.27] | 46/198 = 0.23 [0.20, 0.27] | 0 | 0 | 1/46 | 1/46 |
+| endcap | 3-4 | 39 | 35/39 = 0.90 [0.82, 0.95] | 35/39 = 0.90 [0.82, 0.95] | 0 | 0 | 0/35 | 0/35 |
+| endcap | 4-5 | 29 | 25/29 = 0.86 [0.77, 0.93] | 25/29 = 0.86 [0.77, 0.93] | 0 | 0 | 0/25 | 0/25 |
+| endcap | 5-10 | 57 | 53/57 = 0.93 [0.88, 0.96] | 53/57 = 0.93 [0.88, 0.96] | 0 | 0 | 0/53 | 0/53 |
+| endcap | 10-40 | 36 | 34/36 = 0.94 [0.88, 0.98] | 34/36 = 0.94 [0.88, 0.98] | 0 | 0 | 0/34 | 0/34 |
+| endcap | 40-200 | 4 | 4/4 | 4/4 | 0 | 0 | 0/4 | 0/4 |
+| endcap | all | 363 | 197/363 = 0.54 [0.52, 0.57] | 197/363 = 0.54 [0.52, 0.57] | 0 | 0 | 1/197 | 1/197 |
+| abs eta >= 2.4 | all | 45 | 2/45 = 0.04 [0.02, 0.10] | 2/45 = 0.04 [0.02, 0.10] | 0 | 0 | 0/2 | 0/2 |
+| all | all | 1032 | 314/1032 = 0.30 [0.29, 0.32] | 440/1032 = 0.43 [0.41, 0.44] | 126 | 0 | 1/314 | 1/440 |
+
+### ZMM (10 files, 853 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | < 3 | 444 | 0/444 = 0.00 [0.00, 0.00] | 0/444 = 0.00 [0.00, 0.00] | 0 | 0 | 0/0 | 0/0 |
+| barrel | 3-4 | 2 | 0/2 | 1/2 | 1 | 0 | 0/0 | 0/1 |
+| barrel | 4-5 | 1 | 0/1 | 0/1 | 0 | 0 | 0/0 | 0/0 |
+| barrel | 5-10 | 9 | 1/9 | 8/9 | 7 | 0 | 0/1 | 0/8 |
+| barrel | 10-40 | 283 | 99/283 = 0.35 [0.32, 0.38] | 270/283 = 0.95 [0.94, 0.97] | 172 | 1 | 0/99 | 0/270 |
+| barrel | 40-200 | 172 | 59/172 = 0.34 [0.31, 0.38] | 170/172 = 0.99 [0.97, 1.00] | 111 | 0 | 0/59 | 0/170 |
+| barrel | all | 911 | 159/911 = 0.17 [0.16, 0.19] | 449/911 = 0.49 [0.48, 0.51] | 291 | 1 | 0/159 | 0/449 |
+| overlap | < 3 | 137 | 0/137 = 0.00 [0.00, 0.01] | 1/137 = 0.01 [0.00, 0.02] | 1 | 0 | 0/0 | 0/1 |
+| overlap | 3-4 | 1 | 1/1 | 1/1 | 0 | 0 | 0/1 | 0/1 |
+| overlap | 10-40 | 117 | 92/117 = 0.79 [0.74, 0.83] | 114/117 = 0.97 [0.95, 0.99] | 22 | 0 | 0/92 | 0/114 |
+| overlap | 40-200 | 87 | 75/87 = 0.86 [0.81, 0.90] | 85/87 = 0.98 [0.95, 0.99] | 10 | 0 | 0/75 | 0/85 |
+| overlap | all | 342 | 168/342 = 0.49 [0.46, 0.52] | 201/342 = 0.59 [0.56, 0.62] | 33 | 0 | 0/168 | 0/201 |
+| endcap | < 3 | 298 | 2/298 = 0.01 [0.00, 0.02] | 2/298 = 0.01 [0.00, 0.02] | 0 | 0 | 0/2 | 0/2 |
+| endcap | 3-4 | 4 | 3/4 | 3/4 | 0 | 0 | 0/3 | 0/3 |
+| endcap | 4-5 | 3 | 3/3 | 3/3 | 0 | 0 | 0/3 | 0/3 |
+| endcap | 5-10 | 13 | 12/13 = 0.92 [0.77, 0.99] | 12/13 = 0.92 [0.77, 0.99] | 0 | 0 | 0/12 | 0/12 |
+| endcap | 10-40 | 336 | 320/336 = 0.95 [0.94, 0.96] | 320/336 = 0.95 [0.94, 0.96] | 0 | 0 | 0/320 | 0/320 |
+| endcap | 40-200 | 220 | 211/220 = 0.96 [0.94, 0.97] | 211/220 = 0.96 [0.94, 0.97] | 0 | 0 | 0/211 | 0/211 |
+| endcap | all | 874 | 551/874 = 0.63 [0.61, 0.65] | 551/874 = 0.63 [0.61, 0.65] | 0 | 0 | 0/551 | 0/551 |
+| abs eta >= 2.4 | all | 612 | 5/612 = 0.01 [0.00, 0.01] | 5/612 = 0.01 [0.00, 0.01] | 0 | 0 | 0/5 | 0/5 |
+| all | all | 2739 | 883/2739 = 0.32 [0.31, 0.33] | 1206/2739 = 0.44 [0.43, 0.45] | 324 | 1 | 0/883 | 0/1206 |
+
+### WToMuNu (10 files, 1000 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | < 3 | 497 | 0/497 = 0.00 [0.00, 0.00] | 0/497 = 0.00 [0.00, 0.00] | 0 | 0 | 0/0 | 0/0 |
+| barrel | 3-4 | 4 | 1/4 | 3/4 | 2 | 0 | 0/1 | 0/3 |
+| barrel | 4-5 | 2 | 1/2 | 1/2 | 0 | 0 | 0/1 | 0/1 |
+| barrel | 5-10 | 8 | 5/8 | 8/8 | 3 | 0 | 0/5 | 0/8 |
+| barrel | 10-40 | 175 | 51/175 = 0.29 [0.26, 0.33] | 172/175 = 0.98 [0.97, 0.99] | 121 | 0 | 0/51 | 0/172 |
+| barrel | 40-200 | 40 | 13/40 = 0.33 [0.25, 0.41] | 39/40 = 0.97 [0.92, 1.00] | 26 | 0 | 0/13 | 0/39 |
+| barrel | all | 726 | 71/726 = 0.10 [0.09, 0.11] | 223/726 = 0.31 [0.29, 0.33] | 152 | 0 | 0/71 | 0/223 |
+| overlap | < 3 | 205 | 0/205 = 0.00 [0.00, 0.01] | 0/205 = 0.00 [0.00, 0.01] | 0 | 0 | 0/0 | 0/0 |
+| overlap | 5-10 | 8 | 6/8 | 8/8 | 2 | 0 | 0/6 | 0/8 |
+| overlap | 10-40 | 89 | 76/89 = 0.85 [0.81, 0.89] | 87/89 = 0.98 [0.95, 0.99] | 11 | 0 | 0/76 | 0/87 |
+| overlap | 40-200 | 21 | 18/21 = 0.86 [0.74, 0.93] | 19/21 = 0.90 [0.79, 0.97] | 1 | 0 | 0/18 | 0/19 |
+| overlap | all | 323 | 100/323 = 0.31 [0.28, 0.34] | 114/323 = 0.35 [0.33, 0.38] | 14 | 0 | 0/100 | 0/114 |
+| endcap | < 3 | 336 | 1/336 = 0.00 [0.00, 0.01] | 1/336 = 0.00 [0.00, 0.01] | 0 | 0 | 1/1 | 1/1 |
+| endcap | 3-4 | 2 | 1/2 | 1/2 | 0 | 0 | 0/1 | 0/1 |
+| endcap | 4-5 | 1 | 0/1 | 0/1 | 0 | 0 | 0/0 | 0/0 |
+| endcap | 5-10 | 12 | 10/12 = 0.83 [0.66, 0.94] | 10/12 = 0.83 [0.66, 0.94] | 0 | 0 | 0/10 | 0/10 |
+| endcap | 10-40 | 233 | 224/233 = 0.96 [0.94, 0.97] | 224/233 = 0.96 [0.94, 0.97] | 0 | 0 | 0/224 | 0/224 |
+| endcap | 40-200 | 58 | 55/58 = 0.95 [0.90, 0.98] | 55/58 = 0.95 [0.90, 0.98] | 0 | 0 | 0/55 | 0/55 |
+| endcap | all | 642 | 291/642 = 0.45 [0.43, 0.47] | 291/642 = 0.45 [0.43, 0.47] | 0 | 0 | 1/291 | 1/291 |
+| abs eta >= 2.4 | all | 500 | 3/500 = 0.01 [0.00, 0.01] | 3/500 = 0.01 [0.00, 0.01] | 0 | 0 | 0/3 | 0/3 |
+| all | all | 2191 | 465/2191 = 0.21 [0.20, 0.22] | 631/2191 = 0.29 [0.28, 0.30] | 166 | 0 | 1/465 | 1/631 |
+
+### ZpToMM6TeV (5 files, 250 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | < 3 | 114 | 0/114 = 0.00 [0.00, 0.02] | 0/114 = 0.00 [0.00, 0.02] | 0 | 0 | 0/0 | 0/0 |
+| barrel | 4-5 | 1 | 0/1 | 0/1 | 0 | 0 | 0/0 | 0/0 |
+| barrel | 10-40 | 2 | 0/2 | 2/2 | 2 | 0 | 0/0 | 0/2 |
+| barrel | 40-200 | 30 | 9/30 = 0.30 [0.21, 0.41] | 30/30 = 1.00 [0.94, 1.00] | 21 | 0 | 0/9 | 0/30 |
+| barrel | > 200 | 195 | 58/195 = 0.30 [0.26, 0.33] | 190/195 = 0.97 [0.96, 0.99] | 132 | 0 | 1/58 | 6/190 |
+| barrel | all | 342 | 67/342 = 0.20 [0.17, 0.22] | 222/342 = 0.65 [0.62, 0.68] | 155 | 0 | 1/67 | 6/222 |
+| overlap | < 3 | 48 | 0/48 = 0.00 [0.00, 0.04] | 0/48 = 0.00 [0.00, 0.04] | 0 | 0 | 0/0 | 0/0 |
+| overlap | 5-10 | 1 | 0/1 | 0/1 | 0 | 0 | 0/0 | 0/0 |
+| overlap | 10-40 | 4 | 4/4 | 4/4 | 0 | 0 | 0/4 | 0/4 |
+| overlap | 40-200 | 7 | 7/7 | 7/7 | 0 | 0 | 0/7 | 0/7 |
+| overlap | > 200 | 78 | 64/78 = 0.82 [0.77, 0.87] | 76/78 = 0.97 [0.94, 0.99] | 12 | 0 | 4/64 | 3/76 |
+| overlap | all | 138 | 75/138 = 0.54 [0.50, 0.59] | 87/138 = 0.63 [0.59, 0.67] | 12 | 0 | 4/75 | 3/87 |
+| endcap | < 3 | 78 | 0/78 = 0.00 [0.00, 0.02] | 0/78 = 0.00 [0.00, 0.02] | 0 | 0 | 0/0 | 0/0 |
+| endcap | 3-4 | 1 | 0/1 | 0/1 | 0 | 0 | 0/0 | 0/0 |
+| endcap | 5-10 | 3 | 3/3 | 3/3 | 0 | 0 | 0/3 | 0/3 |
+| endcap | 10-40 | 6 | 5/6 | 5/6 | 0 | 0 | 0/5 | 0/5 |
+| endcap | 40-200 | 34 | 29/34 = 0.85 [0.77, 0.91] | 29/34 = 0.85 [0.77, 0.91] | 0 | 0 | 0/29 | 0/29 |
+| endcap | > 200 | 98 | 93/98 = 0.95 [0.92, 0.97] | 93/98 = 0.95 [0.92, 0.97] | 0 | 0 | 3/93 | 3/93 |
+| endcap | all | 220 | 130/220 = 0.59 [0.56, 0.63] | 130/220 = 0.59 [0.56, 0.63] | 0 | 0 | 3/130 | 3/130 |
+| abs eta >= 2.4 | all | 74 | 3/74 = 0.04 [0.02, 0.08] | 3/74 = 0.04 [0.02, 0.08] | 0 | 0 | 0/3 | 0/3 |
+| all | all | 774 | 275/774 = 0.36 [0.34, 0.37] | 442/774 = 0.57 [0.55, 0.59] | 167 | 0 | 8/275 | 12/442 |
+
+### SingleMuPt1000 (5 files, 500 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | > 200 | 270 | 98/270 = 0.36 [0.33, 0.39] | 265/270 = 0.98 [0.97, 0.99] | 167 | 0 | 0/98 | 0/265 |
+| barrel | all | 270 | 98/270 = 0.36 [0.33, 0.39] | 265/270 = 0.98 [0.97, 0.99] | 167 | 0 | 0/98 | 0/265 |
+| overlap | > 200 | 154 | 128/154 = 0.83 [0.80, 0.86] | 148/154 = 0.96 [0.94, 0.98] | 20 | 0 | 1/128 | 2/148 |
+| overlap | all | 154 | 128/154 = 0.83 [0.80, 0.86] | 148/154 = 0.96 [0.94, 0.98] | 20 | 0 | 1/128 | 2/148 |
+| endcap | > 200 | 420 | 400/420 = 0.95 [0.94, 0.96] | 400/420 = 0.95 [0.94, 0.96] | 0 | 0 | 14/400 | 14/400 |
+| endcap | all | 420 | 400/420 = 0.95 [0.94, 0.96] | 400/420 = 0.95 [0.94, 0.96] | 0 | 0 | 14/400 | 14/400 |
+| abs eta >= 2.4 | all | 156 | 6/156 = 0.04 [0.02, 0.06] | 6/156 = 0.04 [0.02, 0.06] | 0 | 0 | 2/6 | 2/6 |
+| all | all | 1000 | 632/1000 = 0.63 [0.62, 0.65] | 819/1000 = 0.82 [0.81, 0.83] | 187 | 0 | 17/632 | 18/819 |
+
+## Efficiency, prompt truth muons
+### BsToMuMu (45 files, 5089 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | < 3 | 975 | 3/975 = 0.00 [0.00, 0.01] | 2/975 = 0.00 [0.00, 0.00] | 1 | 2 | 0/3 | 0/2 |
+| barrel | 3-4 | 842 | 78/842 = 0.09 [0.08, 0.10] | 307/842 = 0.36 [0.35, 0.38] | 236 | 7 | 0/78 | 0/307 |
+| barrel | 4-5 | 559 | 163/559 = 0.29 [0.27, 0.31] | 457/559 = 0.82 [0.80, 0.83] | 299 | 5 | 0/163 | 0/457 |
+| barrel | 5-10 | 1056 | 399/1056 = 0.38 [0.36, 0.39] | 1005/1056 = 0.95 [0.94, 0.96] | 607 | 1 | 0/399 | 0/1005 |
+| barrel | 10-40 | 323 | 97/323 = 0.30 [0.27, 0.33] | 306/323 = 0.95 [0.93, 0.96] | 209 | 0 | 0/97 | 0/306 |
+| barrel | 40-200 | 7 | 2/7 | 6/7 | 4 | 0 | 0/2 | 0/6 |
+| barrel | all | 3762 | 742/3762 = 0.20 [0.19, 0.20] | 2083/3762 = 0.55 [0.55, 0.56] | 1356 | 15 | 0/742 | 0/2083 |
+| overlap | < 3 | 457 | 34/457 = 0.07 [0.06, 0.09] | 34/457 = 0.07 [0.06, 0.09] | 1 | 1 | 0/34 | 0/34 |
+| overlap | 3-4 | 427 | 201/427 = 0.47 [0.45, 0.50] | 235/427 = 0.55 [0.53, 0.58] | 39 | 5 | 0/201 | 0/235 |
+| overlap | 4-5 | 262 | 204/262 = 0.78 [0.75, 0.80] | 220/262 = 0.84 [0.81, 0.86] | 18 | 2 | 0/204 | 0/220 |
+| overlap | 5-10 | 515 | 426/515 = 0.83 [0.81, 0.84] | 481/515 = 0.93 [0.92, 0.94] | 58 | 3 | 0/426 | 0/481 |
+| overlap | 10-40 | 151 | 118/151 = 0.78 [0.74, 0.82] | 144/151 = 0.95 [0.93, 0.97] | 26 | 0 | 0/118 | 0/144 |
+| overlap | all | 1812 | 983/1812 = 0.54 [0.53, 0.55] | 1114/1812 = 0.61 [0.60, 0.63] | 142 | 11 | 0/983 | 0/1114 |
+| endcap | < 3 | 1134 | 718/1134 = 0.63 [0.62, 0.65] | 716/1134 = 0.63 [0.62, 0.65] | 0 | 2 | 0/718 | 0/716 |
+| endcap | 3-4 | 975 | 858/975 = 0.88 [0.87, 0.89] | 858/975 = 0.88 [0.87, 0.89] | 0 | 0 | 0/858 | 0/858 |
+| endcap | 4-5 | 654 | 600/654 = 0.92 [0.91, 0.93] | 600/654 = 0.92 [0.91, 0.93] | 0 | 0 | 0/600 | 0/600 |
+| endcap | 5-10 | 1281 | 1228/1281 = 0.96 [0.95, 0.96] | 1227/1281 = 0.96 [0.95, 0.96] | 0 | 1 | 0/1228 | 0/1227 |
+| endcap | 10-40 | 340 | 320/340 = 0.94 [0.93, 0.95] | 320/340 = 0.94 [0.93, 0.95] | 0 | 0 | 0/320 | 0/320 |
+| endcap | 40-200 | 4 | 3/4 | 3/4 | 0 | 0 | 0/3 | 0/3 |
+| endcap | all | 4388 | 3727/4388 = 0.85 [0.84, 0.85] | 3724/4388 = 0.85 [0.84, 0.85] | 0 | 3 | 0/3727 | 0/3724 |
+| abs eta >= 2.4 | all | 1407 | 59/1407 = 0.04 [0.04, 0.05] | 59/1407 = 0.04 [0.04, 0.05] | 0 | 0 | 0/59 | 0/59 |
+| all | all | 11369 | 5511/11369 = 0.48 [0.48, 0.49] | 6980/11369 = 0.61 [0.61, 0.62] | 1498 | 29 | 0/5511 | 0/6980 |
+
+### Upsilon1S (10 files, 309 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | < 3 | 18 | 0/18 = 0.00 [0.00, 0.10] | 0/18 = 0.00 [0.00, 0.10] | 0 | 0 | 0/0 | 0/0 |
+| barrel | 3-4 | 24 | 3/24 = 0.12 [0.06, 0.23] | 10/24 = 0.42 [0.30, 0.54] | 7 | 0 | 0/3 | 0/10 |
+| barrel | 4-5 | 15 | 6/15 = 0.40 [0.26, 0.56] | 14/15 = 0.93 [0.80, 0.99] | 8 | 0 | 0/6 | 0/14 |
+| barrel | 5-10 | 77 | 27/77 = 0.35 [0.29, 0.41] | 71/77 = 0.92 [0.88, 0.95] | 44 | 0 | 0/27 | 0/71 |
+| barrel | 10-40 | 107 | 30/107 = 0.28 [0.23, 0.33] | 105/107 = 0.98 [0.96, 0.99] | 75 | 0 | 0/30 | 0/105 |
+| barrel | 40-200 | 6 | 2/6 | 6/6 | 4 | 0 | 0/2 | 0/6 |
+| barrel | all | 247 | 68/247 = 0.28 [0.25, 0.31] | 206/247 = 0.83 [0.81, 0.86] | 138 | 0 | 0/68 | 0/206 |
+| overlap | < 3 | 8 | 0/8 | 0/8 | 0 | 0 | 0/0 | 0/0 |
+| overlap | 3-4 | 10 | 6/10 = 0.60 [0.40, 0.78] | 6/10 = 0.60 [0.40, 0.78] | 0 | 0 | 0/6 | 0/6 |
+| overlap | 4-5 | 15 | 7/15 = 0.47 [0.31, 0.62] | 8/15 = 0.53 [0.38, 0.69] | 1 | 0 | 0/7 | 0/8 |
+| overlap | 5-10 | 36 | 33/36 = 0.92 [0.84, 0.96] | 33/36 = 0.92 [0.84, 0.96] | 0 | 0 | 0/33 | 0/33 |
+| overlap | 10-40 | 56 | 44/56 = 0.79 [0.72, 0.84] | 53/56 = 0.95 [0.90, 0.98] | 9 | 0 | 0/44 | 0/53 |
+| overlap | 40-200 | 1 | 1/1 | 1/1 | 0 | 0 | 0/1 | 0/1 |
+| overlap | all | 126 | 91/126 = 0.72 [0.68, 0.76] | 101/126 = 0.80 [0.76, 0.84] | 10 | 0 | 0/91 | 0/101 |
+| endcap | < 3 | 34 | 13/34 = 0.38 [0.29, 0.48] | 13/34 = 0.38 [0.29, 0.48] | 0 | 0 | 0/13 | 0/13 |
+| endcap | 3-4 | 20 | 17/20 = 0.85 [0.73, 0.93] | 17/20 = 0.85 [0.73, 0.93] | 0 | 0 | 0/17 | 0/17 |
+| endcap | 4-5 | 23 | 21/23 = 0.91 [0.81, 0.97] | 21/23 = 0.91 [0.81, 0.97] | 0 | 0 | 0/21 | 0/21 |
+| endcap | 5-10 | 61 | 58/61 = 0.95 [0.91, 0.98] | 58/61 = 0.95 [0.91, 0.98] | 0 | 0 | 0/58 | 0/58 |
+| endcap | 10-40 | 110 | 100/110 = 0.91 [0.87, 0.94] | 100/110 = 0.91 [0.87, 0.94] | 0 | 0 | 0/100 | 0/100 |
+| endcap | 40-200 | 3 | 3/3 | 3/3 | 0 | 0 | 0/3 | 0/3 |
+| endcap | all | 251 | 212/251 = 0.84 [0.82, 0.87] | 212/251 = 0.84 [0.82, 0.87] | 0 | 0 | 0/212 | 0/212 |
+| abs eta >= 2.4 | all | 25 | 3/25 = 0.12 [0.06, 0.22] | 3/25 = 0.12 [0.06, 0.22] | 0 | 0 | 0/3 | 0/3 |
+| all | all | 649 | 374/649 = 0.58 [0.56, 0.60] | 522/649 = 0.80 [0.79, 0.82] | 148 | 0 | 0/374 | 0/522 |
+
+### EtaBToJpsiJpsi (10 files, 206 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | < 3 | 132 | 0/132 = 0.00 [0.00, 0.01] | 0/132 = 0.00 [0.00, 0.01] | 0 | 0 | 0/0 | 0/0 |
+| barrel | 3-4 | 54 | 3/54 = 0.06 [0.03, 0.11] | 22/54 = 0.41 [0.33, 0.48] | 19 | 0 | 0/3 | 0/22 |
+| barrel | 4-5 | 27 | 10/27 = 0.37 [0.27, 0.48] | 25/27 = 0.93 [0.84, 0.97] | 15 | 0 | 0/10 | 0/25 |
+| barrel | 5-10 | 68 | 19/68 = 0.28 [0.22, 0.34] | 61/68 = 0.90 [0.85, 0.93] | 42 | 0 | 0/19 | 0/61 |
+| barrel | 10-40 | 47 | 9/47 = 0.19 [0.13, 0.27] | 45/47 = 0.96 [0.90, 0.98] | 36 | 0 | 0/9 | 0/45 |
+| barrel | 40-200 | 5 | 2/5 | 5/5 | 3 | 0 | 0/2 | 0/5 |
+| barrel | all | 333 | 43/333 = 0.13 [0.11, 0.15] | 158/333 = 0.47 [0.45, 0.50] | 115 | 0 | 0/43 | 0/158 |
+| overlap | < 3 | 64 | 1/64 = 0.02 [0.00, 0.05] | 1/64 = 0.02 [0.00, 0.05] | 0 | 0 | 0/1 | 0/1 |
+| overlap | 3-4 | 28 | 17/28 = 0.61 [0.50, 0.71] | 19/28 = 0.68 [0.57, 0.77] | 2 | 0 | 0/17 | 0/19 |
+| overlap | 4-5 | 14 | 10/14 = 0.71 [0.55, 0.85] | 11/14 = 0.79 [0.62, 0.90] | 1 | 0 | 0/10 | 0/11 |
+| overlap | 5-10 | 28 | 24/28 = 0.86 [0.76, 0.92] | 26/28 = 0.93 [0.84, 0.97] | 2 | 0 | 0/24 | 0/26 |
+| overlap | 10-40 | 26 | 19/26 = 0.73 [0.62, 0.82] | 25/26 = 0.96 [0.88, 0.99] | 6 | 0 | 0/19 | 0/25 |
+| overlap | 40-200 | 1 | 1/1 | 1/1 | 0 | 0 | 0/1 | 0/1 |
+| overlap | all | 161 | 72/161 = 0.45 [0.41, 0.49] | 83/161 = 0.52 [0.47, 0.56] | 11 | 0 | 0/72 | 0/83 |
+| endcap | < 3 | 128 | 46/128 = 0.36 [0.31, 0.41] | 46/128 = 0.36 [0.31, 0.41] | 0 | 0 | 1/46 | 1/46 |
+| endcap | 3-4 | 39 | 35/39 = 0.90 [0.82, 0.95] | 35/39 = 0.90 [0.82, 0.95] | 0 | 0 | 0/35 | 0/35 |
+| endcap | 4-5 | 28 | 25/28 = 0.89 [0.80, 0.95] | 25/28 = 0.89 [0.80, 0.95] | 0 | 0 | 0/25 | 0/25 |
+| endcap | 5-10 | 57 | 53/57 = 0.93 [0.88, 0.96] | 53/57 = 0.93 [0.88, 0.96] | 0 | 0 | 0/53 | 0/53 |
+| endcap | 10-40 | 36 | 34/36 = 0.94 [0.88, 0.98] | 34/36 = 0.94 [0.88, 0.98] | 0 | 0 | 0/34 | 0/34 |
+| endcap | 40-200 | 4 | 4/4 | 4/4 | 0 | 0 | 0/4 | 0/4 |
+| endcap | all | 292 | 197/292 = 0.67 [0.65, 0.70] | 197/292 = 0.67 [0.65, 0.70] | 0 | 0 | 1/197 | 1/197 |
+| abs eta >= 2.4 | all | 25 | 2/25 = 0.08 [0.03, 0.18] | 2/25 = 0.08 [0.03, 0.18] | 0 | 0 | 0/2 | 0/2 |
+| all | all | 811 | 314/811 = 0.39 [0.37, 0.40] | 440/811 = 0.54 [0.52, 0.56] | 126 | 0 | 1/314 | 1/440 |
+
+### ZMM (10 files, 853 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | < 3 | 19 | 0/19 = 0.00 [0.00, 0.09] | 0/19 = 0.00 [0.00, 0.09] | 0 | 0 | 0/0 | 0/0 |
+| barrel | 3-4 | 2 | 0/2 | 1/2 | 1 | 0 | 0/0 | 0/1 |
+| barrel | 5-10 | 9 | 1/9 | 8/9 | 7 | 0 | 0/1 | 0/8 |
+| barrel | 10-40 | 283 | 99/283 = 0.35 [0.32, 0.38] | 270/283 = 0.95 [0.94, 0.97] | 172 | 1 | 0/99 | 0/270 |
+| barrel | 40-200 | 172 | 59/172 = 0.34 [0.31, 0.38] | 170/172 = 0.99 [0.97, 1.00] | 111 | 0 | 0/59 | 0/170 |
+| barrel | all | 485 | 159/485 = 0.33 [0.31, 0.35] | 449/485 = 0.93 [0.91, 0.94] | 291 | 1 | 0/159 | 0/449 |
+| overlap | < 3 | 8 | 0/8 | 0/8 | 0 | 0 | 0/0 | 0/0 |
+| overlap | 3-4 | 1 | 1/1 | 1/1 | 0 | 0 | 0/1 | 0/1 |
+| overlap | 10-40 | 117 | 92/117 = 0.79 [0.74, 0.83] | 114/117 = 0.97 [0.95, 0.99] | 22 | 0 | 0/92 | 0/114 |
+| overlap | 40-200 | 87 | 75/87 = 0.86 [0.81, 0.90] | 85/87 = 0.98 [0.95, 0.99] | 10 | 0 | 0/75 | 0/85 |
+| overlap | all | 213 | 168/213 = 0.79 [0.76, 0.82] | 200/213 = 0.94 [0.92, 0.96] | 32 | 0 | 0/168 | 0/200 |
+| endcap | < 3 | 18 | 2/18 = 0.11 [0.04, 0.24] | 2/18 = 0.11 [0.04, 0.24] | 0 | 0 | 0/2 | 0/2 |
+| endcap | 3-4 | 3 | 3/3 | 3/3 | 0 | 0 | 0/3 | 0/3 |
+| endcap | 4-5 | 3 | 3/3 | 3/3 | 0 | 0 | 0/3 | 0/3 |
+| endcap | 5-10 | 13 | 12/13 = 0.92 [0.77, 0.99] | 12/13 = 0.92 [0.77, 0.99] | 0 | 0 | 0/12 | 0/12 |
+| endcap | 10-40 | 336 | 320/336 = 0.95 [0.94, 0.96] | 320/336 = 0.95 [0.94, 0.96] | 0 | 0 | 0/320 | 0/320 |
+| endcap | 40-200 | 220 | 211/220 = 0.96 [0.94, 0.97] | 211/220 = 0.96 [0.94, 0.97] | 0 | 0 | 0/211 | 0/211 |
+| endcap | all | 593 | 551/593 = 0.93 [0.92, 0.94] | 551/593 = 0.93 [0.92, 0.94] | 0 | 0 | 0/551 | 0/551 |
+| abs eta >= 2.4 | all | 498 | 5/498 = 0.01 [0.01, 0.02] | 5/498 = 0.01 [0.01, 0.02] | 0 | 0 | 0/5 | 0/5 |
+| all | all | 1789 | 883/1789 = 0.49 [0.48, 0.51] | 1205/1789 = 0.67 [0.66, 0.68] | 323 | 1 | 0/883 | 0/1205 |
+
+### WToMuNu (10 files, 1000 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | < 3 | 17 | 0/17 = 0.00 [0.00, 0.10] | 0/17 = 0.00 [0.00, 0.10] | 0 | 0 | 0/0 | 0/0 |
+| barrel | 3-4 | 3 | 1/3 | 3/3 | 2 | 0 | 0/1 | 0/3 |
+| barrel | 4-5 | 1 | 1/1 | 1/1 | 0 | 0 | 0/1 | 0/1 |
+| barrel | 5-10 | 8 | 5/8 | 8/8 | 3 | 0 | 0/5 | 0/8 |
+| barrel | 10-40 | 175 | 51/175 = 0.29 [0.26, 0.33] | 172/175 = 0.98 [0.97, 0.99] | 121 | 0 | 0/51 | 0/172 |
+| barrel | 40-200 | 40 | 13/40 = 0.33 [0.25, 0.41] | 39/40 = 0.97 [0.92, 1.00] | 26 | 0 | 0/13 | 0/39 |
+| barrel | all | 244 | 71/244 = 0.29 [0.26, 0.32] | 223/244 = 0.91 [0.89, 0.93] | 152 | 0 | 0/71 | 0/223 |
+| overlap | < 3 | 14 | 0/14 = 0.00 [0.00, 0.12] | 0/14 = 0.00 [0.00, 0.12] | 0 | 0 | 0/0 | 0/0 |
+| overlap | 5-10 | 8 | 6/8 | 8/8 | 2 | 0 | 0/6 | 0/8 |
+| overlap | 10-40 | 89 | 76/89 = 0.85 [0.81, 0.89] | 87/89 = 0.98 [0.95, 0.99] | 11 | 0 | 0/76 | 0/87 |
+| overlap | 40-200 | 21 | 18/21 = 0.86 [0.74, 0.93] | 19/21 = 0.90 [0.79, 0.97] | 1 | 0 | 0/18 | 0/19 |
+| overlap | all | 132 | 100/132 = 0.76 [0.71, 0.80] | 114/132 = 0.86 [0.83, 0.89] | 14 | 0 | 0/100 | 0/114 |
+| endcap | < 3 | 21 | 0/21 = 0.00 [0.00, 0.08] | 0/21 = 0.00 [0.00, 0.08] | 0 | 0 | 0/0 | 0/0 |
+| endcap | 3-4 | 1 | 1/1 | 1/1 | 0 | 0 | 0/1 | 0/1 |
+| endcap | 4-5 | 1 | 0/1 | 0/1 | 0 | 0 | 0/0 | 0/0 |
+| endcap | 5-10 | 12 | 10/12 = 0.83 [0.66, 0.94] | 10/12 = 0.83 [0.66, 0.94] | 0 | 0 | 0/10 | 0/10 |
+| endcap | 10-40 | 233 | 224/233 = 0.96 [0.94, 0.97] | 224/233 = 0.96 [0.94, 0.97] | 0 | 0 | 0/224 | 0/224 |
+| endcap | 40-200 | 58 | 55/58 = 0.95 [0.90, 0.98] | 55/58 = 0.95 [0.90, 0.98] | 0 | 0 | 0/55 | 0/55 |
+| endcap | all | 326 | 290/326 = 0.89 [0.87, 0.91] | 290/326 = 0.89 [0.87, 0.91] | 0 | 0 | 0/290 | 0/290 |
+| abs eta >= 2.4 | all | 375 | 3/375 = 0.01 [0.00, 0.02] | 3/375 = 0.01 [0.00, 0.02] | 0 | 0 | 0/3 | 0/3 |
+| all | all | 1077 | 464/1077 = 0.43 [0.42, 0.45] | 630/1077 = 0.58 [0.57, 0.60] | 166 | 0 | 0/464 | 0/630 |
+
+### ZpToMM6TeV (5 files, 250 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | < 3 | 5 | 0/5 | 0/5 | 0 | 0 | 0/0 | 0/0 |
+| barrel | 10-40 | 2 | 0/2 | 2/2 | 2 | 0 | 0/0 | 0/2 |
+| barrel | 40-200 | 30 | 9/30 = 0.30 [0.21, 0.41] | 30/30 = 1.00 [0.94, 1.00] | 21 | 0 | 0/9 | 0/30 |
+| barrel | > 200 | 195 | 58/195 = 0.30 [0.26, 0.33] | 190/195 = 0.97 [0.96, 0.99] | 132 | 0 | 1/58 | 6/190 |
+| barrel | all | 232 | 67/232 = 0.29 [0.26, 0.32] | 222/232 = 0.96 [0.94, 0.97] | 155 | 0 | 1/67 | 6/222 |
+| overlap | < 3 | 1 | 0/1 | 0/1 | 0 | 0 | 0/0 | 0/0 |
+| overlap | 10-40 | 4 | 4/4 | 4/4 | 0 | 0 | 0/4 | 0/4 |
+| overlap | 40-200 | 7 | 7/7 | 7/7 | 0 | 0 | 0/7 | 0/7 |
+| overlap | > 200 | 78 | 64/78 = 0.82 [0.77, 0.87] | 76/78 = 0.97 [0.94, 0.99] | 12 | 0 | 4/64 | 3/76 |
+| overlap | all | 90 | 75/90 = 0.83 [0.78, 0.87] | 87/90 = 0.97 [0.94, 0.98] | 12 | 0 | 4/75 | 3/87 |
+| endcap | < 3 | 3 | 0/3 | 0/3 | 0 | 0 | 0/0 | 0/0 |
+| endcap | 5-10 | 3 | 3/3 | 3/3 | 0 | 0 | 0/3 | 0/3 |
+| endcap | 10-40 | 6 | 5/6 | 5/6 | 0 | 0 | 0/5 | 0/5 |
+| endcap | 40-200 | 34 | 29/34 = 0.85 [0.77, 0.91] | 29/34 = 0.85 [0.77, 0.91] | 0 | 0 | 0/29 | 0/29 |
+| endcap | > 200 | 98 | 93/98 = 0.95 [0.92, 0.97] | 93/98 = 0.95 [0.92, 0.97] | 0 | 0 | 3/93 | 3/93 |
+| endcap | all | 144 | 130/144 = 0.90 [0.87, 0.93] | 130/144 = 0.90 [0.87, 0.93] | 0 | 0 | 3/130 | 3/130 |
+| abs eta >= 2.4 | all | 49 | 3/49 = 0.06 [0.03, 0.12] | 3/49 = 0.06 [0.03, 0.12] | 0 | 0 | 0/3 | 0/3 |
+| all | all | 515 | 275/515 = 0.53 [0.51, 0.56] | 442/515 = 0.86 [0.84, 0.87] | 167 | 0 | 8/275 | 12/442 |
+
+### SingleMuPt1000 (5 files, 500 events)
+| region | truth pT | n | released L1 | fixed L1 | gained | lost | wrong q rel | wrong q fix |
+|---|---|---|---|---|---|---|---|---|
+| barrel | > 200 | 270 | 98/270 = 0.36 [0.33, 0.39] | 265/270 = 0.98 [0.97, 0.99] | 167 | 0 | 0/98 | 0/265 |
+| barrel | all | 270 | 98/270 = 0.36 [0.33, 0.39] | 265/270 = 0.98 [0.97, 0.99] | 167 | 0 | 0/98 | 0/265 |
+| overlap | > 200 | 154 | 128/154 = 0.83 [0.80, 0.86] | 148/154 = 0.96 [0.94, 0.98] | 20 | 0 | 1/128 | 2/148 |
+| overlap | all | 154 | 128/154 = 0.83 [0.80, 0.86] | 148/154 = 0.96 [0.94, 0.98] | 20 | 0 | 1/128 | 2/148 |
+| endcap | > 200 | 420 | 400/420 = 0.95 [0.94, 0.96] | 400/420 = 0.95 [0.94, 0.96] | 0 | 0 | 14/400 | 14/400 |
+| endcap | all | 420 | 400/420 = 0.95 [0.94, 0.96] | 400/420 = 0.95 [0.94, 0.96] | 0 | 0 | 14/400 | 14/400 |
+| abs eta >= 2.4 | all | 156 | 6/156 = 0.04 [0.02, 0.06] | 6/156 = 0.04 [0.02, 0.06] | 0 | 0 | 2/6 | 2/6 |
+| all | all | 1000 | 632/1000 = 0.63 [0.62, 0.65] | 819/1000 = 0.82 [0.81, 0.83] | 187 | 0 | 17/632 | 18/819 |
+
+## Fakes per event (L1 tracker muon with no truth muon of the analyzer within 0.025), region by L1 |eta|
+| sample | region | events | released fakes | per event [68%] | fixed fakes | per event [68%] | fixed - released [68%] |
+|---|---|---|---|---|---|---|---|
+| BsToMuMu | all | 5089 | 17833 | 3.504 [3.474, 3.533] | 15423 | 3.031 [3.003, 3.057] | -0.474 [-0.488, -0.460] |
+| BsToMuMu | barrel | 5089 | 1910 | 0.375 [0.366, 0.385] | 1165 | 0.229 [0.222, 0.236] | -0.146 [-0.156, -0.137] |
+| BsToMuMu | overlap | 5089 | 1395 | 0.274 [0.266, 0.281] | 1200 | 0.236 [0.229, 0.242] | -0.038 [-0.044, -0.032] |
+| BsToMuMu | endcap | 5089 | 14246 | 2.799 [2.773, 2.825] | 12813 | 2.518 [2.492, 2.542] | -0.282 [-0.290, -0.273] |
+| BsToMuMu | abs eta >= 2.4 | 5089 | 282 | 0.055 [0.052, 0.059] | 245 | 0.048 [0.045, 0.051] | -0.007 [-0.008, -0.006] |
+| Upsilon1S | all | 309 | 1153 | 3.731 [3.612, 3.848] | 895 | 2.896 [2.793, 3.003] | -0.835 [-0.903, -0.764] |
+| Upsilon1S | barrel | 309 | 179 | 0.579 [0.531, 0.621] | 71 | 0.230 [0.201, 0.259] | -0.350 [-0.398, -0.298] |
+| Upsilon1S | overlap | 309 | 100 | 0.324 [0.291, 0.356] | 85 | 0.275 [0.246, 0.307] | -0.049 [-0.078, -0.022] |
+| Upsilon1S | endcap | 309 | 863 | 2.793 [2.696, 2.893] | 732 | 2.369 [2.275, 2.466] | -0.424 [-0.466, -0.382] |
+| Upsilon1S | abs eta >= 2.4 | 309 | 11 | 0.036 [0.026, 0.045] | 7 | 0.023 [0.013, 0.032] | -0.013 [-0.019, -0.006] |
+| EtaBToJpsiJpsi | all | 206 | 887 | 4.306 [4.141, 4.471] | 672 | 3.262 [3.131, 3.393] | -1.044 [-1.150, -0.937] |
+| EtaBToJpsiJpsi | barrel | 206 | 130 | 0.631 [0.573, 0.689] | 49 | 0.238 [0.209, 0.272] | -0.393 [-0.451, -0.335] |
+| EtaBToJpsiJpsi | overlap | 206 | 81 | 0.393 [0.345, 0.437] | 54 | 0.262 [0.223, 0.296] | -0.131 [-0.175, -0.087] |
+| EtaBToJpsiJpsi | endcap | 206 | 671 | 3.257 [3.117, 3.403] | 565 | 2.743 [2.616, 2.869] | -0.515 [-0.583, -0.456] |
+| EtaBToJpsiJpsi | abs eta >= 2.4 | 206 | 5 | 0.024 [0.015, 0.034] | 4 | 0.019 [0.010, 0.029] | -0.005 [-0.010, +0.000] |
+| ZMM | all | 853 | 3035 | 3.558 [3.484, 3.635] | 2472 | 2.898 [2.836, 2.965] | -0.660 [-0.701, -0.621] |
+| ZMM | barrel | 853 | 379 | 0.444 [0.421, 0.468] | 193 | 0.226 [0.210, 0.243] | -0.218 [-0.242, -0.195] |
+| ZMM | overlap | 853 | 233 | 0.273 [0.254, 0.291] | 179 | 0.210 [0.193, 0.226] | -0.063 [-0.079, -0.046] |
+| ZMM | endcap | 853 | 2371 | 2.780 [2.716, 2.846] | 2056 | 2.410 [2.352, 2.471] | -0.369 [-0.395, -0.345] |
+| ZMM | abs eta >= 2.4 | 853 | 52 | 0.061 [0.053, 0.069] | 44 | 0.052 [0.043, 0.060] | -0.009 [-0.013, -0.006] |
+| WToMuNu | all | 1000 | 3159 | 3.159 [3.096, 3.219] | 2905 | 2.905 [2.847, 2.962] | -0.254 [-0.282, -0.228] |
+| WToMuNu | barrel | 1000 | 247 | 0.247 [0.232, 0.263] | 184 | 0.184 [0.170, 0.198] | -0.063 [-0.082, -0.046] |
+| WToMuNu | overlap | 1000 | 244 | 0.244 [0.226, 0.260] | 236 | 0.236 [0.219, 0.252] | -0.008 [-0.021, +0.005] |
+| WToMuNu | endcap | 1000 | 2623 | 2.623 [2.567, 2.678] | 2442 | 2.442 [2.389, 2.494] | -0.181 [-0.198, -0.164] |
+| WToMuNu | abs eta >= 2.4 | 1000 | 45 | 0.045 [0.038, 0.051] | 43 | 0.043 [0.036, 0.049] | -0.002 [-0.003, -0.001] |
+| ZpToMM6TeV | all | 250 | 1027 | 4.108 [3.964, 4.252] | 774 | 3.096 [2.972, 3.216] | -1.012 [-1.088, -0.940] |
+| ZpToMM6TeV | barrel | 250 | 165 | 0.660 [0.612, 0.712] | 88 | 0.352 [0.312, 0.392] | -0.308 [-0.364, -0.256] |
+| ZpToMM6TeV | overlap | 250 | 93 | 0.372 [0.332, 0.412] | 69 | 0.276 [0.244, 0.308] | -0.096 [-0.132, -0.060] |
+| ZpToMM6TeV | endcap | 250 | 757 | 3.028 [2.916, 3.140] | 606 | 2.424 [2.316, 2.524] | -0.604 [-0.656, -0.556] |
+| ZpToMM6TeV | abs eta >= 2.4 | 250 | 12 | 0.048 [0.032, 0.064] | 11 | 0.044 [0.028, 0.056] | -0.004 [-0.008, +0.000] |
+| SingleMuPt1000 | all | 500 | 1916 | 3.832 [3.730, 3.932] | 1599 | 3.198 [3.108, 3.292] | -0.634 [-0.688, -0.576] |
+| SingleMuPt1000 | barrel | 500 | 249 | 0.498 [0.464, 0.530] | 142 | 0.284 [0.260, 0.308] | -0.214 [-0.248, -0.180] |
+| SingleMuPt1000 | overlap | 500 | 168 | 0.336 [0.308, 0.364] | 128 | 0.256 [0.232, 0.280] | -0.080 [-0.106, -0.056] |
+| SingleMuPt1000 | endcap | 500 | 1470 | 2.940 [2.856, 3.028] | 1305 | 2.610 [2.526, 2.696] | -0.330 [-0.362, -0.294] |
+| SingleMuPt1000 | abs eta >= 2.4 | 500 | 29 | 0.058 [0.046, 0.070] | 24 | 0.048 [0.038, 0.060] | -0.010 [-0.014, -0.006] |
+
+## Barrel 3-5 GeV, signal truth muons, by DT stations with own sim hits
+| sample | truth pT | sim DT stations | n | released found | fixed found | L1 track | own fixed L1 tk anywhere | own DT seg stations 0/1/2/3/4 | same, not found by fixed L1 | fixed found by L1 nst 1/2/3/4 | released found by L1 nst 1/2/3/4 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| BsToMuMu | 3-4 | 0 | 304 | 1 | 2 | 292 | 2 | 304/0/0/0/0 | 302/0/0/0/0 | 2/0/0/0 | 1/0/0/0 |
+| BsToMuMu | 3-4 | 1 | 141 | 6 | 47 | 137 | 47 | 80/61/0/0/0 | 58/36/0/0/0 | 46/1/0/0 | 6/0/0/0 |
+| BsToMuMu | 3-4 | 2 | 333 | 49 | 203 | 324 | 203 | 88/78/167/0/0 | 61/32/37/0/0 | 55/145/3/0 | 41/8/0/0 |
+| BsToMuMu | 3-4 | 3 | 67 | 22 | 55 | 65 | 55 | 4/16/22/25/0 | 2/3/5/2/0 | 4/14/34/3 | 15/5/2/0 |
+| BsToMuMu | 4-5 | 0 | 5 | 0 | 0 | 5 | 0 | 5/0/0/0/0 | 5/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| BsToMuMu | 4-5 | 1 | 23 | 1 | 10 | 22 | 10 | 7/16/0/0/0 | 7/6/0/0/0 | 10/0/0/0 | 1/0/0/0 |
+| BsToMuMu | 4-5 | 2 | 152 | 24 | 110 | 147 | 109 | 24/41/87/0/0 | 18/11/13/0/0 | 19/89/2/0 | 19/4/1/0 |
+| BsToMuMu | 4-5 | 3 | 295 | 100 | 255 | 289 | 255 | 11/27/82/175/0 | 8/8/11/13/0 | 14/63/177/1 | 85/15/0/0 |
+| BsToMuMu | 4-5 | 4 | 85 | 38 | 82 | 85 | 82 | 0/5/10/25/45 | 0/2/0/1/0 | 2/5/11/64 | 27/11/0/0 |
+| Upsilon1S | 3-4 | 0 | 9 | 0 | 0 | 8 | 0 | 9/0/0/0/0 | 9/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| Upsilon1S | 3-4 | 1 | 6 | 0 | 2 | 6 | 2 | 5/1/0/0/0 | 4/0/0/0/0 | 2/0/0/0 | 0/0/0/0 |
+| Upsilon1S | 3-4 | 2 | 9 | 2 | 7 | 9 | 7 | 2/3/4/0/0 | 0/2/0/0/0 | 3/4/0/0 | 2/0/0/0 |
+| Upsilon1S | 3-4 | 3 | 1 | 1 | 1 | 1 | 1 | 0/0/1/0/0 | 0/0/0/0/0 | 0/1/0/0 | 0/1/0/0 |
+| Upsilon1S | 4-5 | 1 | 1 | 0 | 1 | 1 | 1 | 0/1/0/0/0 | 0/0/0/0/0 | 1/0/0/0 | 0/0/0/0 |
+| Upsilon1S | 4-5 | 2 | 3 | 1 | 3 | 3 | 3 | 0/0/3/0/0 | 0/0/0/0/0 | 0/3/0/0 | 1/0/0/0 |
+| Upsilon1S | 4-5 | 3 | 9 | 4 | 8 | 9 | 8 | 0/0/2/7/0 | 0/0/1/0/0 | 0/1/6/1 | 4/0/0/0 |
+| Upsilon1S | 4-5 | 4 | 2 | 1 | 2 | 2 | 2 | 0/1/0/0/1 | 0/0/0/0/0 | 0/0/0/2 | 1/0/0/0 |
+| EtaBToJpsiJpsi | 3-4 | 0 | 17 | 0 | 0 | 17 | 0 | 17/0/0/0/0 | 17/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| EtaBToJpsiJpsi | 3-4 | 1 | 9 | 0 | 2 | 9 | 2 | 6/3/0/0/0 | 6/1/0/0/0 | 2/0/0/0 | 0/0/0/0 |
+| EtaBToJpsiJpsi | 3-4 | 2 | 21 | 1 | 14 | 21 | 14 | 6/5/10/0/0 | 3/1/3/0/0 | 8/5/1/0 | 1/0/0/0 |
+| EtaBToJpsiJpsi | 3-4 | 3 | 7 | 2 | 6 | 7 | 6 | 2/0/4/1/0 | 1/0/0/0/0 | 0/0/6/0 | 0/2/0/0 |
+| EtaBToJpsiJpsi | 4-5 | 1 | 1 | 0 | 1 | 1 | 1 | 0/1/0/0/0 | 0/0/0/0/0 | 1/0/0/0 | 0/0/0/0 |
+| EtaBToJpsiJpsi | 4-5 | 2 | 3 | 1 | 3 | 3 | 3 | 0/0/3/0/0 | 0/0/0/0/0 | 0/3/0/0 | 1/0/0/0 |
+| EtaBToJpsiJpsi | 4-5 | 3 | 18 | 6 | 16 | 18 | 16 | 0/3/6/9/0 | 0/0/2/0/0 | 2/2/12/0 | 4/2/0/0 |
+| EtaBToJpsiJpsi | 4-5 | 4 | 5 | 3 | 5 | 5 | 5 | 0/0/0/2/3 | 0/0/0/0/0 | 0/0/0/5 | 1/2/0/0 |
+| ZMM | 3-4 | 0 | 1 | 0 | 0 | 1 | 0 | 1/0/0/0/0 | 1/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| ZMM | 3-4 | 3 | 1 | 0 | 1 | 1 | 1 | 0/0/1/0/0 | 0/0/0/0/0 | 0/1/0/0 | 0/0/0/0 |
+| ZMM | 4-5 | 4 | 1 | 0 | 0 | 0 | 0 | 1/0/0/0/0 | 1/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| WToMuNu | 3-4 | 0 | 1 | 0 | 0 | 0 | 0 | 1/0/0/0/0 | 1/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| WToMuNu | 3-4 | 1 | 1 | 0 | 1 | 1 | 1 | 0/1/0/0/0 | 0/0/0/0/0 | 1/0/0/0 | 0/0/0/0 |
+| WToMuNu | 3-4 | 2 | 1 | 0 | 1 | 1 | 1 | 1/0/0/0/0 | 0/0/0/0/0 | 1/0/0/0 | 0/0/0/0 |
+| WToMuNu | 3-4 | 3 | 1 | 1 | 1 | 1 | 1 | 0/0/0/1/0 | 0/0/0/0/0 | 0/0/1/0 | 1/0/0/0 |
+| WToMuNu | 4-5 | 3 | 2 | 1 | 1 | 1 | 1 | 1/0/0/1/0 | 1/0/0/0/0 | 0/0/0/1 | 1/0/0/0 |
+| ZpToMM6TeV | 4-5 | 3 | 1 | 0 | 0 | 1 | 0 | 1/0/0/0/0 | 1/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| all samples (sum) | 3-4 | 0 | 332 | 1 | 2 | 318 | 2 | 332/0/0/0/0 | 330/0/0/0/0 | 2/0/0/0 | 1/0/0/0 |
+| all samples (sum) | 3-4 | 1 | 157 | 6 | 52 | 153 | 52 | 91/66/0/0/0 | 68/37/0/0/0 | 51/1/0/0 | 6/0/0/0 |
+| all samples (sum) | 3-4 | 2 | 364 | 52 | 225 | 355 | 225 | 97/86/181/0/0 | 64/35/40/0/0 | 67/154/4/0 | 44/8/0/0 |
+| all samples (sum) | 3-4 | 3 | 77 | 26 | 64 | 75 | 64 | 6/16/28/27/0 | 3/3/5/2/0 | 4/16/41/3 | 16/8/2/0 |
+| all samples (sum) | 4-5 | 0 | 5 | 0 | 0 | 5 | 0 | 5/0/0/0/0 | 5/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| all samples (sum) | 4-5 | 1 | 25 | 1 | 12 | 24 | 12 | 7/18/0/0/0 | 7/6/0/0/0 | 12/0/0/0 | 1/0/0/0 |
+| all samples (sum) | 4-5 | 2 | 158 | 26 | 116 | 153 | 115 | 24/41/93/0/0 | 18/11/13/0/0 | 19/95/2/0 | 21/4/1/0 |
+| all samples (sum) | 4-5 | 3 | 325 | 111 | 280 | 318 | 280 | 13/30/90/192/0 | 10/8/14/13/0 | 16/66/195/3 | 94/17/0/0 |
+| all samples (sum) | 4-5 | 4 | 93 | 42 | 89 | 92 | 89 | 1/6/10/27/49 | 1/2/0/1/0 | 2/5/11/71 | 29/13/0/0 |
+
+## Barrel 3-5 GeV, prompt truth muons, by DT stations with own sim hits
+| sample | truth pT | sim DT stations | n | released found | fixed found | L1 track | own fixed L1 tk anywhere | own DT seg stations 0/1/2/3/4 | same, not found by fixed L1 | fixed found by L1 nst 1/2/3/4 | released found by L1 nst 1/2/3/4 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| BsToMuMu | 3-4 | 0 | 303 | 1 | 2 | 292 | 2 | 303/0/0/0/0 | 301/0/0/0/0 | 2/0/0/0 | 1/0/0/0 |
+| BsToMuMu | 3-4 | 1 | 140 | 6 | 47 | 137 | 47 | 79/61/0/0/0 | 57/36/0/0/0 | 46/1/0/0 | 6/0/0/0 |
+| BsToMuMu | 3-4 | 2 | 332 | 49 | 203 | 324 | 203 | 87/78/167/0/0 | 60/32/37/0/0 | 55/145/3/0 | 41/8/0/0 |
+| BsToMuMu | 3-4 | 3 | 67 | 22 | 55 | 65 | 55 | 4/16/22/25/0 | 2/3/5/2/0 | 4/14/34/3 | 15/5/2/0 |
+| BsToMuMu | 4-5 | 0 | 5 | 0 | 0 | 5 | 0 | 5/0/0/0/0 | 5/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| BsToMuMu | 4-5 | 1 | 23 | 1 | 10 | 22 | 10 | 7/16/0/0/0 | 7/6/0/0/0 | 10/0/0/0 | 1/0/0/0 |
+| BsToMuMu | 4-5 | 2 | 151 | 24 | 110 | 147 | 109 | 23/41/87/0/0 | 17/11/13/0/0 | 19/89/2/0 | 19/4/1/0 |
+| BsToMuMu | 4-5 | 3 | 295 | 100 | 255 | 289 | 255 | 11/27/82/175/0 | 8/8/11/13/0 | 14/63/177/1 | 85/15/0/0 |
+| BsToMuMu | 4-5 | 4 | 85 | 38 | 82 | 85 | 82 | 0/5/10/25/45 | 0/2/0/1/0 | 2/5/11/64 | 27/11/0/0 |
+| Upsilon1S | 3-4 | 0 | 8 | 0 | 0 | 8 | 0 | 8/0/0/0/0 | 8/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| Upsilon1S | 3-4 | 1 | 6 | 0 | 2 | 6 | 2 | 5/1/0/0/0 | 4/0/0/0/0 | 2/0/0/0 | 0/0/0/0 |
+| Upsilon1S | 3-4 | 2 | 9 | 2 | 7 | 9 | 7 | 2/3/4/0/0 | 0/2/0/0/0 | 3/4/0/0 | 2/0/0/0 |
+| Upsilon1S | 3-4 | 3 | 1 | 1 | 1 | 1 | 1 | 0/0/1/0/0 | 0/0/0/0/0 | 0/1/0/0 | 0/1/0/0 |
+| Upsilon1S | 4-5 | 1 | 1 | 0 | 1 | 1 | 1 | 0/1/0/0/0 | 0/0/0/0/0 | 1/0/0/0 | 0/0/0/0 |
+| Upsilon1S | 4-5 | 2 | 3 | 1 | 3 | 3 | 3 | 0/0/3/0/0 | 0/0/0/0/0 | 0/3/0/0 | 1/0/0/0 |
+| Upsilon1S | 4-5 | 3 | 9 | 4 | 8 | 9 | 8 | 0/0/2/7/0 | 0/0/1/0/0 | 0/1/6/1 | 4/0/0/0 |
+| Upsilon1S | 4-5 | 4 | 2 | 1 | 2 | 2 | 2 | 0/1/0/0/1 | 0/0/0/0/0 | 0/0/0/2 | 1/0/0/0 |
+| EtaBToJpsiJpsi | 3-4 | 0 | 17 | 0 | 0 | 17 | 0 | 17/0/0/0/0 | 17/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| EtaBToJpsiJpsi | 3-4 | 1 | 9 | 0 | 2 | 9 | 2 | 6/3/0/0/0 | 6/1/0/0/0 | 2/0/0/0 | 0/0/0/0 |
+| EtaBToJpsiJpsi | 3-4 | 2 | 21 | 1 | 14 | 21 | 14 | 6/5/10/0/0 | 3/1/3/0/0 | 8/5/1/0 | 1/0/0/0 |
+| EtaBToJpsiJpsi | 3-4 | 3 | 7 | 2 | 6 | 7 | 6 | 2/0/4/1/0 | 1/0/0/0/0 | 0/0/6/0 | 0/2/0/0 |
+| EtaBToJpsiJpsi | 4-5 | 1 | 1 | 0 | 1 | 1 | 1 | 0/1/0/0/0 | 0/0/0/0/0 | 1/0/0/0 | 0/0/0/0 |
+| EtaBToJpsiJpsi | 4-5 | 2 | 3 | 1 | 3 | 3 | 3 | 0/0/3/0/0 | 0/0/0/0/0 | 0/3/0/0 | 1/0/0/0 |
+| EtaBToJpsiJpsi | 4-5 | 3 | 18 | 6 | 16 | 18 | 16 | 0/3/6/9/0 | 0/0/2/0/0 | 2/2/12/0 | 4/2/0/0 |
+| EtaBToJpsiJpsi | 4-5 | 4 | 5 | 3 | 5 | 5 | 5 | 0/0/0/2/3 | 0/0/0/0/0 | 0/0/0/5 | 1/2/0/0 |
+| ZMM | 3-4 | 0 | 1 | 0 | 0 | 1 | 0 | 1/0/0/0/0 | 1/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| ZMM | 3-4 | 3 | 1 | 0 | 1 | 1 | 1 | 0/0/1/0/0 | 0/0/0/0/0 | 0/1/0/0 | 0/0/0/0 |
+| WToMuNu | 3-4 | 1 | 1 | 0 | 1 | 1 | 1 | 0/1/0/0/0 | 0/0/0/0/0 | 1/0/0/0 | 0/0/0/0 |
+| WToMuNu | 3-4 | 2 | 1 | 0 | 1 | 1 | 1 | 1/0/0/0/0 | 0/0/0/0/0 | 1/0/0/0 | 0/0/0/0 |
+| WToMuNu | 3-4 | 3 | 1 | 1 | 1 | 1 | 1 | 0/0/0/1/0 | 0/0/0/0/0 | 0/0/1/0 | 1/0/0/0 |
+| WToMuNu | 4-5 | 3 | 1 | 1 | 1 | 1 | 1 | 0/0/0/1/0 | 0/0/0/0/0 | 0/0/0/1 | 1/0/0/0 |
+| all samples (sum) | 3-4 | 0 | 329 | 1 | 2 | 318 | 2 | 329/0/0/0/0 | 327/0/0/0/0 | 2/0/0/0 | 1/0/0/0 |
+| all samples (sum) | 3-4 | 1 | 156 | 6 | 52 | 153 | 52 | 90/66/0/0/0 | 67/37/0/0/0 | 51/1/0/0 | 6/0/0/0 |
+| all samples (sum) | 3-4 | 2 | 363 | 52 | 225 | 355 | 225 | 96/86/181/0/0 | 63/35/40/0/0 | 67/154/4/0 | 44/8/0/0 |
+| all samples (sum) | 3-4 | 3 | 77 | 26 | 64 | 75 | 64 | 6/16/28/27/0 | 3/3/5/2/0 | 4/16/41/3 | 16/8/2/0 |
+| all samples (sum) | 4-5 | 0 | 5 | 0 | 0 | 5 | 0 | 5/0/0/0/0 | 5/0/0/0/0 | 0/0/0/0 | 0/0/0/0 |
+| all samples (sum) | 4-5 | 1 | 25 | 1 | 12 | 24 | 12 | 7/18/0/0/0 | 7/6/0/0/0 | 12/0/0/0 | 1/0/0/0 |
+| all samples (sum) | 4-5 | 2 | 157 | 26 | 116 | 153 | 115 | 23/41/93/0/0 | 17/11/13/0/0 | 19/95/2/0 | 21/4/1/0 |
+| all samples (sum) | 4-5 | 3 | 323 | 111 | 280 | 317 | 280 | 11/30/90/192/0 | 8/8/14/13/0 | 16/66/195/3 | 94/17/0/0 |
+| all samples (sum) | 4-5 | 4 | 92 | 42 | 89 | 92 | 89 | 0/6/10/27/49 | 0/2/0/1/0 | 2/5/11/71 | 29/13/0/0 |
+
+RUN END rc=0

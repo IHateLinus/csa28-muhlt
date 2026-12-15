@@ -1,0 +1,10 @@
+etabin,pop,n,S20,S10,Sall,ratio,ncross,npass
+"(1.24, 1.6]",decays in flight,97,24,22,25,2.27,4,4
+"(1.24, 1.6]",punch-through hadrons,81,24,12,25,4,4,3
+"(1.24, 1.6]",real muons,982,25,24,27,2,4,4
+"(1.6, 2.0]",decays in flight,173,39,30,47,2.21,4,3
+"(1.6, 2.0]",punch-through hadrons,206,30.5,21,41.5,3.22,4,2
+"(1.6, 2.0]",real muons,1050,39,31.5,47,1.75,4,4
+"(2.0, 2.4]",decays in flight,129,48,39,51,1.54,4,4
+"(2.0, 2.4]",punch-through hadrons,441,33,22,42,2.83,4,3
+"(2.0, 2.4]",real muons,823,46,39,51,1.48,4,4

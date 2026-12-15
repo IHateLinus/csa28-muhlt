@@ -1,0 +1,1 @@
+Go: A. Yagil, 15 Dec 08:08 PT, "do as you suggested", for l1-patch-test part 3 (all six L1 variants on all 45 copied BsToMuMu and 55 MinBias pre5 files, 100 jobs, answering the 06:50 PT proposal: blind recompute first, then the larger coord2 scale run)

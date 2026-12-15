@@ -1,0 +1,428 @@
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-punchthrough-shower/code/analyze.py:95: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  lg = ax.legend(fontsize=fs, frameon=False, loc='upper right')
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-punchthrough-shower/code/analyze.py:95: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  lg = ax.legend(fontsize=fs, frameon=False, loc='upper right')
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-punchthrough-shower/code/analyze.py:95: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  lg = ax.legend(fontsize=fs, frameon=False, loc='upper right')
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-punchthrough-shower/code/analyze.py:95: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  lg = ax.legend(fontsize=fs, frameon=False, loc='upper right')
+Events per sample:
+sample
+BsToMuMu          5089
+EtaBToJpsiJpsi     206
+MinBias           5500
+Pions             2000
+Upsilon1S          309
+
+Selected candidates per sample, truth class, region, pT bin (2-3 = underflow, >10 = overflow):
+ptbin                             2-3  3-4  4-5  5-10  >10
+sample         cls      region                            
+BsToMuMu       dif_main barrel      0    0    0     1    0
+                        endcap      2    0    0     2    0
+               hadron   barrel      0    4   19     6    0
+                        endcap   1986  412  134    58    2
+                        overlap     0    5    7     6    0
+               mu_other barrel      0   16   40    56    3
+                        endcap    424  170   55    58   10
+                        overlap     1   23   16    26    1
+               notruth  barrel      0    3    3     2    0
+                        endcap    109   45    4     1    0
+                        overlap     2    2    0     2    0
+               other    endcap     10    4    0     1    0
+               real     barrel      0  118  364   958  302
+                        endcap    643  834  598  1218  324
+                        overlap     6   82  160   444  141
+EtaBToJpsiJpsi hadron   barrel      0    1    0     1    0
+                        endcap     95   15    5     4    0
+                        overlap     0    1    0     1    0
+               mu_other barrel      0    0    1     3    0
+                        endcap     19    8    5     2    0
+                        overlap     0    2    0     1    0
+               notruth  endcap      6    3    1     0    0
+                        overlap     0    0    0     1    0
+               other    endcap      0    1    0     0    0
+               real     barrel      0   10   19    59   48
+                        endcap     37   34   25    52   38
+                        overlap     0    7    7    28   23
+MinBias        dif_main overlap     0    0    0     0    1
+               hadron   barrel      0    4   18    10    0
+                        endcap   1671  405   96    48    1
+                        overlap     0    2    7     2    0
+               mu_other barrel      0   27   32    59    7
+                        endcap    473  185   62    42   14
+                        overlap     2   27   17    25    2
+               notruth  barrel      0    1    1     2    0
+                        endcap    121   46   10     1    0
+                        overlap     1    0    1     2    0
+               other    endcap      6    3    0     0    0
+               real     endcap      2    1    0     0    0
+Pions          hadron   barrel      0    0    4     4    1
+                        endcap    622  120   41    18    0
+                        overlap     0    1    1     1    0
+               mu_other barrel      0    9   10    20    2
+                        endcap    185   78   21    11    3
+                        overlap     2    5    6     4    0
+               notruth  barrel      0    0    1     2    0
+                        endcap     38   16    2     1    0
+                        overlap     0    0    2     0    0
+               other    endcap      1    0    0     0    0
+Upsilon1S      dif_main endcap      1    0    0     0    0
+               hadron   barrel      0    0    0     0    1
+                        endcap     98   25    7     6    0
+                        overlap     0    0    0     1    0
+               mu_other barrel      0    2    1     4    0
+                        endcap     27    9    5     2    0
+                        overlap     0    0    3     0    0
+               notruth  endcap      7    3    0     0    0
+               other    endcap      1    0    0     0    0
+               real     barrel      0    4   12    68  108
+                        endcap     12   16   20    58  103
+                        overlap     0    4    5    30   51
+
+Compared populations (selected), region x pT bin:
+ptbin                           2-3  3-4  4-5  5-10  >10
+pop                   region                            
+decays in flight      barrel      0   36   42    79    9
+                      endcap    658  263   83    53   17
+                      overlap     4   32   23    29    3
+punch-through hadrons barrel      0    4   22    14    1
+                      endcap   2293  525  137    66    1
+                      overlap     0    3    8     3    0
+real muons            barrel      0  132  395  1085  458
+                      endcap    692  884  643  1328  465
+                      overlap     6   93  172   502  215
+
+Medians of the measures, region x pT bin x population (selected, all events):
+                                       S5   S10   S20  Sz10  Sall   far  ratio  max20  inner20  mean20  nseg
+region  ptbin pop                                                                                           
+barrel  3-4   decays in flight        0.0   4.0  10.0   2.5  24.0   7.0   2.83    8.0      4.0    5.00   2.0
+              punch-through hadrons   2.0   4.0   8.0   2.5  22.0   6.0   3.50    6.0      4.0    3.00   2.0
+              real muons              3.0   8.0  14.0   2.5  24.0   9.0   4.00    8.0      8.0    6.00   2.0
+        4-5   decays in flight        5.0   8.0  17.0   6.5  35.0  12.0   2.25    8.0      7.0    5.71   3.0
+              punch-through hadrons   0.0   1.5  12.0   6.0  26.0   8.0   4.33    7.0      4.0    4.00   3.0
+              real muons              2.0   6.0  16.0   4.0  34.0  11.0   4.00    8.0      7.0    5.00   3.0
+        5-10  decays in flight        7.0  17.0  25.0   8.0  36.0  12.0   3.44    9.0      8.0    6.50   3.0
+              punch-through hadrons   2.5   6.0  15.5   5.5  32.5  10.0   3.79    8.0      3.0    3.88   3.0
+              real muons              6.0  16.0  24.0   7.0  38.0  14.0   3.80    8.0      8.0    6.25   4.0
+        >10   decays in flight       13.0  25.0  25.0   8.0  33.0  11.0   1.85    8.0      8.0    8.00   3.0
+              punch-through hadrons  32.0  34.0  34.0   4.0  53.0   2.0   1.06    9.0      8.0    8.50   5.0
+              real muons             18.0  25.0  28.0   9.0  41.0   8.0   1.44    9.0      8.0    7.29   4.0
+endcap  2-3   decays in flight       13.0  24.0  34.0   0.0  39.0  18.0   2.46   16.0     13.0    9.00   6.0
+              punch-through hadrons   9.0  17.0  29.0   0.0  38.0  18.0   3.10   16.0     13.0    7.50   5.0
+              real muons             13.0  24.0  32.0   0.0  37.5  18.0   2.46   15.0     12.0    8.25   5.0
+        3-4   decays in flight       19.0  28.0  36.0   0.0  40.0  18.0   2.03   17.0     13.0    9.25   6.0
+              punch-through hadrons  10.0  21.0  32.0   0.0  41.0  21.0   3.33   18.0     15.0    8.00   6.0
+              real muons             18.0  27.0  34.0   0.0  39.0  17.0   2.09   15.0     12.0    8.75   5.0
+        4-5   decays in flight       24.0  33.0  40.0   0.0  42.0  19.0   1.80   18.0     15.0   10.33   6.0
+              punch-through hadrons  11.0  20.0  28.0   0.0  37.0  16.0   2.50   16.0     15.0    7.00   5.0
+              real muons             22.0  28.0  33.0   0.0  39.0  16.0   1.80   14.0     12.0    8.50   5.0
+        5-10  decays in flight       24.0  30.0  35.0   0.0  41.0  13.0   1.59   15.0     11.0   10.00   5.0
+              punch-through hadrons  11.0  22.0  28.0   0.0  35.0  17.0   2.77   13.5     13.0    7.50   5.0
+              real muons             25.0  31.0  36.0   0.0  40.0  13.0   1.47   16.0     12.0    9.33   6.0
+        >10   decays in flight       33.0  41.0  52.0   0.0  64.0  11.0   1.30   31.0     12.0   13.00   8.0
+              punch-through hadrons  16.0  22.0  22.0   0.0  22.0   6.0   1.38    6.0      4.0    5.50   4.0
+              real muons             31.0  36.0  40.0   0.0  47.0   9.0   1.26   18.0     13.0   10.75   7.0
+overlap 2-3   decays in flight        0.0   4.0  10.0   0.0  10.0  10.0  10.00    6.0      4.0    3.33   2.0
+              real muons              5.0   6.5  13.0   0.0  17.5   8.0   2.71    7.0      6.0    6.50   2.5
+        3-4   decays in flight        1.5   6.0  12.0   0.0  14.0  10.0   5.67    6.0      6.0    4.00   2.0
+              punch-through hadrons   0.0   0.0   8.0   0.0  10.0   8.0   8.00    5.0      0.0    2.67   2.0
+              real muons              2.0   8.0  14.0   0.0  22.0   9.0   4.00    6.0      6.0    4.67   3.0
+        4-5   decays in flight        3.0  12.0  21.0   0.0  28.0  12.0   5.00    8.0      7.0    5.25   4.0
+              punch-through hadrons  15.0  21.5  22.0   0.5  33.0   7.0   1.47    9.0     12.5    6.12   4.5
+              real muons              4.0  12.0  19.0   0.0  27.0  12.0   4.00    8.0      8.0    5.50   4.0
+        5-10  decays in flight        1.0  12.0  23.0   0.0  26.0  16.0   9.00    9.0      8.0    6.25   4.0
+              punch-through hadrons   0.0   2.0  12.0   4.0  42.0  12.0  12.00    7.0      7.0    4.00   5.0
+              real muons              5.0  15.0  20.0   0.0  28.0  12.0   3.67    8.0      8.0    6.00   4.0
+        >10   decays in flight       26.0  26.0  26.0  11.0  38.0   0.0   1.00   10.0      8.0    6.50   4.0
+              real muons             16.0  21.0  23.0   4.0  30.0   5.0   1.31    8.0      8.0    6.67   4.0
+
+Mean track pT and |eta| per region and population (spectra differ inside a bin?), pT 3-10:
+                                 pt               aeta             
+                              count  mean median count  mean median
+region  pop                                                        
+barrel  decays in flight        157  5.41   5.03   157  0.40   0.40
+        punch-through hadrons    40  5.32   4.55    40  0.44   0.52
+        real muons             1612  6.03   5.72  1612  0.42   0.42
+endcap  decays in flight        399  3.99   3.58   399  1.84   1.81
+        punch-through hadrons   728  3.81   3.48   728  2.00   2.07
+        real muons             2855  5.25   4.80  2855  1.78   1.76
+overlap decays in flight         84  4.70   4.41    84  1.07   1.11
+        punch-through hadrons    14  4.99   4.27    14  1.01   0.97
+        real muons              767  5.98   5.75   767  1.05   1.06
+
+Like-for-like in eta: endcap, pT 3-10 GeV, medians (and counts) per |eta| bin and population
+                                      n   S20   S10  Sall  ratio  ncross  npass
+etabin      pop                                                                
+(1.24, 1.6] decays in flight         97  24.0  22.0  25.0   2.27     4.0    4.0
+            punch-through hadrons    81  24.0  12.0  25.0   4.00     4.0    3.0
+            real muons              982  25.0  24.0  27.0   2.00     4.0    4.0
+(1.6, 2.0]  decays in flight        173  39.0  30.0  47.0   2.21     4.0    3.0
+            punch-through hadrons   206  30.5  21.0  41.5   3.22     4.0    2.0
+            real muons             1050  39.0  31.5  47.0   1.75     4.0    4.0
+(2.0, 2.4]  decays in flight        129  48.0  39.0  51.0   1.54     4.0    4.0
+            punch-through hadrons   441  33.0  22.0  42.0   2.83     4.0    3.0
+            real muons              823  46.0  39.0  51.0   1.48     4.0    4.0
+
+Same number of passing stations: endcap, pT 3-10 GeV, medians per npass and population
+                                n   S20   S10    S5  ratio  mean20   eta
+npass pop                                                               
+2     decays in flight         16  19.0  15.0   8.0   2.56    5.29  1.72
+      punch-through hadrons   345  26.0  16.0   8.0   3.00    6.67  2.06
+      real muons              113  21.0  14.0   7.0   3.00    5.75  1.60
+3     decays in flight        132  33.0  25.0  19.0   1.98    9.75  1.72
+      punch-through hadrons   179  30.0  22.0  13.0   2.82    7.75  2.09
+      real muons              692  32.0  26.0  19.0   1.81    9.33  1.69
+4     decays in flight        251  39.0  31.0  24.0   1.82    9.75  1.92
+      punch-through hadrons   204  39.0  25.0  12.0   3.48    9.75  2.08
+      real muons             2050  36.0  31.0  25.0   1.60    9.00  1.88
+
+Per-station fraction of crossing tracks with 0 rechits within 20 cm, pT 3-10 GeV, all regions (k/n):
+  real muons             MB1 208/2145  MB2 330/1908  MB3 469/1586  MB4 408/1182  ME1 145/3372  ME2 208/3258  ME3 314/3117  ME4 416/2952
+  punch-through hadrons  MB1 13/51  MB2 15/47  MB3 22/35  MB4 11/16  ME1 39/740  ME2 139/724  ME3 271/719  ME4 405/715
+  decays in flight       MB1 17/188  MB2 34/182  MB3 34/136  MB4 38/90  ME1 16/470  ME2 32/442  ME3 57/429  ME4 69/400
+
+In addition to >= 3 passing stations. Endcap: ranking on even events (cut at even real-muon eff >= 0.95), then odd results
+measure keep    cut  sig_even_k  sig_even_n  had_even_rej_k  had_even_n  had_even_rej
+  ratio  low  16.00        1288        1355              26         194      0.134021
+    far  low  49.00        1290        1355              25         194      0.128866
+    S10 high   8.00        1290        1355              22         194      0.113402
+   nseg  low  15.00        1290        1355              13         194      0.067010
+  max20  low  51.00        1289        1355              12         194      0.061856
+   Sall  low 112.00        1289        1355              11         194      0.056701
+inner20  low  48.00        1289        1355               9         194      0.046392
+    S20  low  89.00        1288        1355               8         194      0.041237
+ mean20  low  23.25        1289        1355               7         194      0.036082
+     S5 high   0.00        1355        1355               0         194      0.000000
+   Sz10  low   0.00        1355        1355               0         194      0.000000
+npass>=3 endcap  3-4   S10     keep high cut      0 target 0.99: sig 400/400=1.00 [1.00,1.00]  had 0/143=0.00 [0.00,0.01]  dif 0/111=0.00 [0.00,0.02]  bkgall 0/278=0.00 [0.00,0.01]  hadx 0/133=0.00 [0.00,0.01]  
+npass>=3 endcap  3-4   S10     keep high cut      7 target 0.95: sig 373/400=0.93 [0.92,0.95]  had 18/143=0.13 [0.10,0.16]  dif 8/111=0.07 [0.05,0.11]  bkgall 30/278=0.11 [0.09,0.13]  hadx 11/133=0.08 [0.06,0.11]  
+npass>=3 endcap  3-4   S10     keep high cut     12 target 0.90: sig 355/400=0.89 [0.87,0.90]  had 38/143=0.27 [0.23,0.31]  dif 11/111=0.10 [0.07,0.14]  bkgall 54/278=0.19 [0.17,0.22]  hadx 29/133=0.22 [0.18,0.26]  
+npass>=3 endcap  3-4   S10     keep high cut     18 target 0.80: sig 323/400=0.81 [0.79,0.83]  had 48/143=0.34 [0.29,0.38]  dif 26/111=0.23 [0.19,0.28]  bkgall 79/278=0.28 [0.26,0.31]  hadx 52/133=0.39 [0.35,0.44]  
+npass>=3 endcap  3-4   far     keep low  cut     96 target 0.99: sig 399/400=1.00 [0.99,1.00]  had 0/143=0.00 [0.00,0.01]  dif 2/111=0.02 [0.01,0.04]  bkgall 2/278=0.01 [0.00,0.02]  hadx 2/133=0.02 [0.01,0.03]  
+npass>=3 endcap  3-4   far     keep low  cut     51 target 0.95: sig 378/400=0.94 [0.93,0.96]  had 15/143=0.10 [0.08,0.14]  dif 4/111=0.04 [0.02,0.06]  bkgall 19/278=0.07 [0.05,0.09]  hadx 15/133=0.11 [0.09,0.15]  
+npass>=3 endcap  3-4   far     keep low  cut     40 target 0.90: sig 352/400=0.88 [0.86,0.90]  had 25/143=0.17 [0.14,0.21]  dif 13/111=0.12 [0.09,0.16]  bkgall 39/278=0.14 [0.12,0.16]  hadx 25/133=0.19 [0.15,0.23]  
+npass>=3 endcap  3-4   far     keep low  cut     29 target 0.80: sig 305/400=0.76 [0.74,0.78]  had 50/143=0.35 [0.31,0.39]  dif 23/111=0.21 [0.17,0.25]  bkgall 76/278=0.27 [0.25,0.30]  hadx 41/133=0.31 [0.27,0.35]  
+npass>=3 endcap  3-4   ratio   keep low  cut     29 target 0.99: sig 394/400=0.98 [0.98,0.99]  had 11/143=0.08 [0.05,0.11]  dif 4/111=0.04 [0.02,0.06]  bkgall 15/278=0.05 [0.04,0.07]  hadx 8/133=0.06 [0.04,0.09]  
+npass>=3 endcap  3-4   ratio   keep low  cut     13 target 0.95: sig 371/400=0.93 [0.91,0.94]  had 25/143=0.17 [0.14,0.21]  dif 8/111=0.07 [0.05,0.11]  bkgall 34/278=0.12 [0.10,0.15]  hadx 19/133=0.14 [0.11,0.18]  
+npass>=3 endcap  3-4   ratio   keep low  cut      6 target 0.90: sig 345/400=0.86 [0.84,0.88]  had 43/143=0.30 [0.26,0.34]  dif 12/111=0.11 [0.08,0.15]  bkgall 62/278=0.22 [0.20,0.25]  hadx 31/133=0.23 [0.20,0.28]  
+npass>=3 endcap  3-4   ratio   keep low  cut      4 target 0.80: sig 302/400=0.76 [0.73,0.78]  had 68/143=0.48 [0.43,0.52]  dif 18/111=0.16 [0.13,0.20]  bkgall 93/278=0.33 [0.31,0.37]  hadx 52/133=0.39 [0.35,0.44]  
+npass>=3 endcap  4-5   S10     keep high cut      0 target 0.99: sig 326/326=1.00 [0.99,1.00]  had 0/30=0.00 [0.00,0.06]  dif 0/31=0.00 [0.00,0.06]  bkgall 0/63=0.00 [0.00,0.03]  hadx 0/38=0.00 [0.00,0.05]  
+npass>=3 endcap  4-5   S10     keep high cut      4 target 0.95: sig 318/326=0.98 [0.96,0.98]  had 1/30=0.03 [0.01,0.11]  dif 0/31=0.00 [0.00,0.06]  bkgall 1/63=0.02 [0.00,0.05]  hadx 3/38=0.08 [0.04,0.15]  
+npass>=3 endcap  4-5   S10     keep high cut     12 target 0.90: sig 297/326=0.91 [0.89,0.93]  had 3/30=0.10 [0.05,0.19]  dif 0/31=0.00 [0.00,0.06]  bkgall 3/63=0.05 [0.02,0.09]  hadx 6/38=0.16 [0.10,0.24]  
+npass>=3 endcap  4-5   S10     keep high cut     20 target 0.80: sig 257/326=0.79 [0.76,0.81]  had 8/30=0.27 [0.18,0.37]  dif 4/31=0.13 [0.07,0.22]  bkgall 12/63=0.19 [0.14,0.25]  hadx 15/38=0.39 [0.31,0.49]  
+npass>=3 endcap  4-5   far     keep low  cut     86 target 0.99: sig 325/326=1.00 [0.99,1.00]  had 1/30=0.03 [0.01,0.11]  dif 0/31=0.00 [0.00,0.06]  bkgall 1/63=0.02 [0.00,0.05]  hadx 1/38=0.03 [0.00,0.08]  
+npass>=3 endcap  4-5   far     keep low  cut     53 target 0.95: sig 314/326=0.96 [0.95,0.97]  had 4/30=0.13 [0.07,0.23]  dif 1/31=0.03 [0.01,0.10]  bkgall 5/63=0.08 [0.05,0.13]  hadx 4/38=0.11 [0.06,0.18]  
+npass>=3 endcap  4-5   far     keep low  cut     37 target 0.90: sig 292/326=0.90 [0.88,0.91]  had 4/30=0.13 [0.07,0.23]  dif 3/31=0.10 [0.04,0.18]  bkgall 7/63=0.11 [0.07,0.17]  hadx 7/38=0.18 [0.12,0.27]  
+npass>=3 endcap  4-5   far     keep low  cut     29 target 0.80: sig 271/326=0.83 [0.81,0.85]  had 7/30=0.23 [0.15,0.34]  dif 8/31=0.26 [0.17,0.36]  bkgall 15/63=0.24 [0.18,0.30]  hadx 10/38=0.26 [0.19,0.35]  
+npass>=3 endcap  4-5   ratio   keep low  cut     38 target 0.99: sig 326/326=1.00 [0.99,1.00]  had 2/30=0.07 [0.02,0.15]  dif 0/31=0.00 [0.00,0.06]  bkgall 2/63=0.03 [0.01,0.07]  hadx 1/38=0.03 [0.00,0.08]  
+npass>=3 endcap  4-5   ratio   keep low  cut     18 target 0.95: sig 306/326=0.94 [0.92,0.95]  had 3/30=0.10 [0.05,0.19]  dif 0/31=0.00 [0.00,0.06]  bkgall 3/63=0.05 [0.02,0.09]  hadx 5/38=0.13 [0.08,0.21]  
+npass>=3 endcap  4-5   ratio   keep low  cut      9 target 0.90: sig 292/326=0.90 [0.88,0.91]  had 5/30=0.17 [0.10,0.26]  dif 0/31=0.00 [0.00,0.06]  bkgall 5/63=0.08 [0.05,0.13]  hadx 8/38=0.21 [0.14,0.30]  
+npass>=3 endcap  4-5   ratio   keep low  cut   3.97 target 0.80: sig 257/326=0.79 [0.76,0.81]  had 9/30=0.30 [0.21,0.41]  dif 2/31=0.06 [0.02,0.14]  bkgall 11/63=0.17 [0.13,0.24]  hadx 15/38=0.39 [0.31,0.49]  
+npass>=3 endcap  5-10  S10     keep high cut      1 target 0.99: sig 656/661=0.99 [0.99,1.00]  had 0/16=0.00 [0.00,0.11]  dif 0/27=0.00 [0.00,0.07]  bkgall 0/43=0.00 [0.00,0.04]  hadx 0/21=0.00 [0.00,0.08]  
+npass>=3 endcap  5-10  S10     keep high cut     14 target 0.95: sig 626/661=0.95 [0.94,0.96]  had 3/16=0.19 [0.09,0.34]  dif 0/27=0.00 [0.00,0.07]  bkgall 3/43=0.07 [0.03,0.13]  hadx 7/21=0.33 [0.22,0.47]  
+npass>=3 endcap  5-10  S10     keep high cut     19 target 0.90: sig 607/661=0.92 [0.91,0.93]  had 3/16=0.19 [0.09,0.34]  dif 1/27=0.04 [0.01,0.12]  bkgall 4/43=0.09 [0.05,0.16]  hadx 10/21=0.48 [0.35,0.61]  
+npass>=3 endcap  5-10  S10     keep high cut     23 target 0.80: sig 561/661=0.85 [0.83,0.86]  had 3/16=0.19 [0.09,0.34]  dif 1/27=0.04 [0.01,0.12]  bkgall 4/43=0.09 [0.05,0.16]  hadx 11/21=0.52 [0.39,0.65]  
+npass>=3 endcap  5-10  far     keep high cut      0 target 0.99: sig 661/661=1.00 [1.00,1.00]  had 0/16=0.00 [0.00,0.11]  dif 0/27=0.00 [0.00,0.07]  bkgall 0/43=0.00 [0.00,0.04]  hadx 0/21=0.00 [0.00,0.08]  
+npass>=3 endcap  5-10  far     keep high cut      0 target 0.95: sig 661/661=1.00 [1.00,1.00]  had 0/16=0.00 [0.00,0.11]  dif 0/27=0.00 [0.00,0.07]  bkgall 0/43=0.00 [0.00,0.04]  hadx 0/21=0.00 [0.00,0.08]  
+npass>=3 endcap  5-10  far     keep high cut      0 target 0.90: sig 661/661=1.00 [1.00,1.00]  had 0/16=0.00 [0.00,0.11]  dif 0/27=0.00 [0.00,0.07]  bkgall 0/43=0.00 [0.00,0.04]  hadx 0/21=0.00 [0.00,0.08]  
+npass>=3 endcap  5-10  far     keep high cut      3 target 0.80: sig 522/661=0.79 [0.77,0.81]  had 3/16=0.19 [0.09,0.34]  dif 5/27=0.19 [0.11,0.29]  bkgall 8/43=0.19 [0.12,0.26]  hadx 2/21=0.10 [0.03,0.21]  
+npass>=3 endcap  5-10  ratio   keep low  cut     28 target 0.99: sig 657/661=0.99 [0.99,1.00]  had 2/16=0.12 [0.04,0.27]  dif 0/27=0.00 [0.00,0.07]  bkgall 2/43=0.05 [0.02,0.10]  hadx 2/21=0.10 [0.03,0.21]  
+npass>=3 endcap  5-10  ratio   keep low  cut     16 target 0.95: sig 635/661=0.96 [0.95,0.97]  had 4/16=0.25 [0.13,0.40]  dif 0/27=0.00 [0.00,0.07]  bkgall 4/43=0.09 [0.05,0.16]  hadx 4/21=0.19 [0.10,0.32]  
+npass>=3 endcap  5-10  ratio   keep low  cut   4.67 target 0.90: sig 607/661=0.92 [0.91,0.93]  had 5/16=0.31 [0.19,0.47]  dif 0/27=0.00 [0.00,0.07]  bkgall 5/43=0.12 [0.07,0.19]  hadx 6/21=0.29 [0.18,0.42]  
+npass>=3 endcap  5-10  ratio   keep low  cut   2.79 target 0.80: sig 546/661=0.83 [0.81,0.84]  had 6/16=0.38 [0.24,0.53]  dif 3/27=0.11 [0.05,0.21]  bkgall 9/43=0.21 [0.14,0.29]  hadx 14/21=0.67 [0.53,0.78]  
+npass>=3 endcap  3-10  S10     keep high cut      0 target 0.99: sig 1387/1387=1.00 [1.00,1.00]  had 0/189=0.00 [0.00,0.01]  dif 0/169=0.00 [0.00,0.01]  bkgall 0/384=0.00 [0.00,0.00]  hadx 0/192=0.00 [0.00,0.01]  
+npass>=3 endcap  3-10  S10     keep high cut      8 target 0.95: sig 1320/1387=0.95 [0.95,0.96]  had 23/189=0.12 [0.10,0.15]  dif 8/169=0.05 [0.03,0.07]  bkgall 35/384=0.09 [0.08,0.11]  hadx 21/192=0.11 [0.09,0.14]  
+npass>=3 endcap  3-10  S10     keep high cut     16 target 0.90: sig 1236/1387=0.89 [0.88,0.90]  had 53/189=0.28 [0.25,0.32]  dif 23/169=0.14 [0.11,0.17]  bkgall 81/384=0.21 [0.19,0.23]  hadx 67/192=0.35 [0.31,0.39]  
+npass>=3 endcap  3-10  S10     keep high cut     21 target 0.80: sig 1131/1387=0.82 [0.80,0.83]  had 69/189=0.37 [0.33,0.40]  dif 36/169=0.21 [0.18,0.25]  bkgall 113/384=0.29 [0.27,0.32]  hadx 82/192=0.43 [0.39,0.47]  
+npass>=3 endcap  3-10  far     keep low  cut     86 target 0.99: sig 1378/1387=0.99 [0.99,1.00]  had 2/189=0.01 [0.00,0.02]  dif 2/169=0.01 [0.00,0.03]  bkgall 4/384=0.01 [0.01,0.02]  hadx 4/192=0.02 [0.01,0.04]  
+npass>=3 endcap  3-10  far     keep low  cut     49 target 0.95: sig 1315/1387=0.95 [0.94,0.95]  had 22/189=0.12 [0.09,0.14]  dif 9/169=0.05 [0.04,0.08]  bkgall 31/384=0.08 [0.07,0.10]  hadx 23/192=0.12 [0.10,0.15]  
+npass>=3 endcap  3-10  far     keep low  cut     38 target 0.90: sig 1245/1387=0.90 [0.89,0.91]  had 35/189=0.19 [0.16,0.22]  dif 21/169=0.12 [0.10,0.15]  bkgall 57/384=0.15 [0.13,0.17]  hadx 39/192=0.20 [0.17,0.24]  
+npass>=3 endcap  3-10  far     keep low  cut     28 target 0.80: sig 1114/1387=0.80 [0.79,0.81]  had 61/189=0.32 [0.29,0.36]  dif 39/169=0.23 [0.20,0.27]  bkgall 103/384=0.27 [0.25,0.29]  hadx 57/192=0.30 [0.26,0.33]  
+npass>=3 endcap  3-10  ratio   keep low  cut     30 target 0.99: sig 1377/1387=0.99 [0.99,1.00]  had 15/189=0.08 [0.06,0.10]  dif 4/169=0.02 [0.01,0.04]  bkgall 19/384=0.05 [0.04,0.06]  hadx 10/192=0.05 [0.04,0.07]  
+npass>=3 endcap  3-10  ratio   keep low  cut     16 target 0.95: sig 1307/1387=0.94 [0.94,0.95]  had 32/189=0.17 [0.14,0.20]  dif 7/169=0.04 [0.03,0.06]  bkgall 39/384=0.10 [0.09,0.12]  hadx 28/192=0.15 [0.12,0.18]  
+npass>=3 endcap  3-10  ratio   keep low  cut   5.83 target 0.90: sig 1241/1387=0.89 [0.89,0.90]  had 55/189=0.29 [0.26,0.33]  dif 13/169=0.08 [0.06,0.10]  bkgall 75/384=0.20 [0.17,0.22]  hadx 48/192=0.25 [0.22,0.29]  
+npass>=3 endcap  3-10  ratio   keep low  cut    3.5 target 0.80: sig 1104/1387=0.80 [0.78,0.81]  had 89/189=0.47 [0.43,0.51]  dif 25/169=0.15 [0.12,0.18]  bkgall 122/384=0.32 [0.29,0.34]  hadx 83/192=0.43 [0.39,0.47]  
+
+Ranking (even events, endcap 3-10 GeV, cut at even real-muon efficiency >= 0.95): hadron rejection on even
+measure keep  cut  sig_even_k  sig_even_n  had_even_rej_k  had_even_n  had_even_rej
+    S20 high 18.0        1347        1415              75         381      0.196850
+ mean20 high  4.5        1353        1415              73         381      0.191601
+   Sall high 20.0        1347        1415              47         381      0.123360
+   nseg high  3.0        1398        1415              38         381      0.099738
+    S10 high  6.0        1357        1415              35         381      0.091864
+    far  low 49.0        1349        1415              33         381      0.086614
+  ratio  low 17.0        1345        1415              32         381      0.083990
+  max20  low 51.0        1345        1415              20         381      0.052493
+inner20  low 48.0        1345        1415              18         381      0.047244
+     S5 high  0.0        1415        1415               0         381      0.000000
+   Sz10  low  0.0        1415        1415               0         381      0.000000
+
+Best measures (even ranking): ['S20', 'mean20', 'Sall', 'nseg']
+
+Odd-event results for the best measures: sig = real-muon efficiency, had = hadrons removed, dif = decays in flight removed, bkgall = all selected background-sample candidates removed, hadx = hadrons (pileup) in the signal samples removed, cross-check; k/n and 68% CP interval
+barrel  3-4   S20     keep high cut      0 target 0.99: sig 57/57=1.00 [0.97,1.00]  had 0/1=0.00 [0.00,0.84]  dif 0/16=0.00 [0.00,0.11]  bkgall 0/17=0.00 [0.00,0.10]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   S20     keep high cut      2 target 0.95: sig 55/57=0.96 [0.92,0.99]  had 0/1=0.00 [0.00,0.84]  dif 3/16=0.19 [0.09,0.34]  bkgall 3/17=0.18 [0.08,0.32]  hadx 0/1=0.00 [0.00,0.84]  /home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-punchthrough-shower/code/analyze.py:95: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  lg = ax.legend(fontsize=fs, frameon=False, loc='upper right')
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-14-punchthrough-shower/code/analyze.py:95: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  lg = ax.legend(fontsize=fs, frameon=False, loc='upper right')
+
+barrel  3-4   S20     keep high cut      4 target 0.90: sig 54/57=0.95 [0.90,0.98]  had 0/1=0.00 [0.00,0.84]  dif 5/16=0.31 [0.19,0.47]  bkgall 5/17=0.29 [0.17,0.44]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   S20     keep high cut      8 target 0.80: sig 47/57=0.82 [0.76,0.88]  had 0/1=0.00 [0.00,0.84]  dif 7/16=0.44 [0.29,0.59]  bkgall 7/17=0.41 [0.27,0.56]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   Sall    keep high cut     15 target 0.99: sig 57/57=1.00 [0.97,1.00]  had 0/1=0.00 [0.00,0.84]  dif 0/16=0.00 [0.00,0.11]  bkgall 0/17=0.00 [0.00,0.10]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   Sall    keep high cut     17 target 0.95: sig 55/57=0.96 [0.92,0.99]  had 0/1=0.00 [0.00,0.84]  dif 3/16=0.19 [0.09,0.34]  bkgall 3/17=0.18 [0.08,0.32]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   Sall    keep high cut     20 target 0.90: sig 51/57=0.89 [0.84,0.94]  had 0/1=0.00 [0.00,0.84]  dif 5/16=0.31 [0.19,0.47]  bkgall 5/17=0.29 [0.17,0.44]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   Sall    keep high cut     22 target 0.80: sig 51/57=0.89 [0.84,0.94]  had 0/1=0.00 [0.00,0.84]  dif 5/16=0.31 [0.19,0.47]  bkgall 5/17=0.29 [0.17,0.44]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   mean20  keep high cut      0 target 0.99: sig 57/57=1.00 [0.97,1.00]  had 0/1=0.00 [0.00,0.84]  dif 0/16=0.00 [0.00,0.11]  bkgall 0/17=0.00 [0.00,0.10]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   mean20  keep high cut      1 target 0.95: sig 54/57=0.95 [0.90,0.98]  had 0/1=0.00 [0.00,0.84]  dif 3/16=0.19 [0.09,0.34]  bkgall 3/17=0.18 [0.08,0.32]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   mean20  keep high cut      2 target 0.90: sig 49/57=0.86 [0.80,0.91]  had 0/1=0.00 [0.00,0.84]  dif 6/16=0.38 [0.24,0.53]  bkgall 6/17=0.35 [0.22,0.50]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   mean20  keep high cut      3 target 0.80: sig 44/57=0.77 [0.70,0.83]  had 0/1=0.00 [0.00,0.84]  dif 7/16=0.44 [0.29,0.59]  bkgall 7/17=0.41 [0.27,0.56]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   nseg    keep low  cut      7 target 0.99: sig 56/57=0.98 [0.94,1.00]  had 0/1=0.00 [0.00,0.84]  dif 0/16=0.00 [0.00,0.11]  bkgall 0/17=0.00 [0.00,0.10]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   nseg    keep low  cut      5 target 0.95: sig 55/57=0.96 [0.92,0.99]  had 0/1=0.00 [0.00,0.84]  dif 0/16=0.00 [0.00,0.11]  bkgall 0/17=0.00 [0.00,0.10]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   nseg    keep low  cut      3 target 0.90: sig 55/57=0.96 [0.92,0.99]  had 0/1=0.00 [0.00,0.84]  dif 1/16=0.06 [0.01,0.19]  bkgall 1/17=0.06 [0.01,0.18]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-4   nseg    keep low  cut      3 target 0.80: sig 55/57=0.96 [0.92,0.99]  had 0/1=0.00 [0.00,0.84]  dif 1/16=0.06 [0.01,0.19]  bkgall 1/17=0.06 [0.01,0.18]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  4-5   S20     keep high cut      0 target 0.99: sig 200/200=1.00 [0.99,1.00]  had 0/12=0.00 [0.00,0.14]  dif 0/22=0.00 [0.00,0.08]  bkgall 0/35=0.00 [0.00,0.05]  hadx 0/8=0.00 [0.00,0.20]  
+barrel  4-5   S20     keep high cut      2 target 0.95: sig 191/200=0.95 [0.94,0.97]  had 3/12=0.25 [0.12,0.43]  dif 0/22=0.00 [0.00,0.08]  bkgall 3/35=0.09 [0.04,0.16]  hadx 1/8=0.12 [0.02,0.36]  
+barrel  4-5   S20     keep high cut      4 target 0.90: sig 183/200=0.92 [0.89,0.93]  had 3/12=0.25 [0.12,0.43]  dif 1/22=0.05 [0.01,0.14]  bkgall 4/35=0.11 [0.06,0.20]  hadx 1/8=0.12 [0.02,0.36]  
+barrel  4-5   S20     keep high cut      7 target 0.80: sig 159/200=0.80 [0.76,0.82]  had 5/12=0.42 [0.25,0.60]  dif 4/22=0.18 [0.10,0.30]  bkgall 9/35=0.26 [0.18,0.35]  hadx 3/8=0.38 [0.18,0.61]  
+barrel  4-5   Sall    keep high cut     13 target 0.99: sig 200/200=1.00 [0.99,1.00]  had 0/12=0.00 [0.00,0.14]  dif 0/22=0.00 [0.00,0.08]  bkgall 0/35=0.00 [0.00,0.05]  hadx 0/8=0.00 [0.00,0.20]  
+barrel  4-5   Sall    keep high cut     19 target 0.95: sig 190/200=0.95 [0.93,0.97]  had 1/12=0.08 [0.01,0.25]  dif 1/22=0.05 [0.01,0.14]  bkgall 2/35=0.06 [0.02,0.13]  hadx 0/8=0.00 [0.00,0.20]  
+barrel  4-5   Sall    keep high cut     23 target 0.90: sig 179/200=0.90 [0.87,0.92]  had 1/12=0.08 [0.01,0.25]  dif 2/22=0.09 [0.03,0.20]  bkgall 3/35=0.09 [0.04,0.16]  hadx 0/8=0.00 [0.00,0.20]  
+barrel  4-5   Sall    keep high cut     24 target 0.80: sig 172/200=0.86 [0.83,0.88]  had 1/12=0.08 [0.01,0.25]  dif 2/22=0.09 [0.03,0.20]  bkgall 3/35=0.09 [0.04,0.16]  hadx 0/8=0.00 [0.00,0.20]  
+barrel  4-5   mean20  keep high cut      0 target 0.99: sig 200/200=1.00 [0.99,1.00]  had 0/12=0.00 [0.00,0.14]  dif 0/22=0.00 [0.00,0.08]  bkgall 0/35=0.00 [0.00,0.05]  hadx 0/8=0.00 [0.00,0.20]  
+barrel  4-5   mean20  keep high cut  0.667 target 0.95: sig 191/200=0.95 [0.94,0.97]  had 3/12=0.25 [0.12,0.43]  dif 0/22=0.00 [0.00,0.08]  bkgall 3/35=0.09 [0.04,0.16]  hadx 1/8=0.12 [0.02,0.36]  
+barrel  4-5   mean20  keep high cut   1.25 target 0.90: sig 179/200=0.90 [0.87,0.92]  had 3/12=0.25 [0.12,0.43]  dif 1/22=0.05 [0.01,0.14]  bkgall 4/35=0.11 [0.06,0.20]  hadx 2/8=0.25 [0.09,0.49]  
+barrel  4-5   mean20  keep high cut      2 target 0.80: sig 159/200=0.80 [0.76,0.82]  had 5/12=0.42 [0.25,0.60]  dif 3/22=0.14 [0.06,0.25]  bkgall 8/35=0.23 [0.15,0.32]  hadx 3/8=0.38 [0.18,0.61]  
+barrel  4-5   nseg    keep low  cut     13 target 0.99: sig 199/200=0.99 [0.98,1.00]  had 0/12=0.00 [0.00,0.14]  dif 0/22=0.00 [0.00,0.08]  bkgall 0/35=0.00 [0.00,0.05]  hadx 0/8=0.00 [0.00,0.20]  
+barrel  4-5   nseg    keep low  cut      6 target 0.95: sig 190/200=0.95 [0.93,0.97]  had 0/12=0.00 [0.00,0.14]  dif 0/22=0.00 [0.00,0.08]  bkgall 0/35=0.00 [0.00,0.05]  hadx 0/8=0.00 [0.00,0.20]  
+barrel  4-5   nseg    keep low  cut      4 target 0.90: sig 180/200=0.90 [0.87,0.92]  had 0/12=0.00 [0.00,0.14]  dif 1/22=0.05 [0.01,0.14]  bkgall 1/35=0.03 [0.00,0.09]  hadx 0/8=0.00 [0.00,0.20]  
+barrel  4-5   nseg    keep low  cut      4 target 0.80: sig 180/200=0.90 [0.87,0.92]  had 0/12=0.00 [0.00,0.14]  dif 1/22=0.05 [0.01,0.14]  bkgall 1/35=0.03 [0.00,0.09]  hadx 0/8=0.00 [0.00,0.20]  
+barrel  5-10  S20     keep high cut      2 target 0.99: sig 526/534=0.99 [0.98,0.99]  had 0/8=0.00 [0.00,0.20]  dif 0/44=0.00 [0.00,0.04]  bkgall 0/55=0.00 [0.00,0.03]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  S20     keep high cut      6 target 0.95: sig 510/534=0.96 [0.94,0.96]  had 0/8=0.00 [0.00,0.20]  dif 2/44=0.05 [0.02,0.10]  bkgall 2/55=0.04 [0.01,0.08]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  S20     keep high cut     11 target 0.90: sig 481/534=0.90 [0.89,0.91]  had 1/8=0.12 [0.02,0.36]  dif 4/44=0.09 [0.05,0.16]  bkgall 5/55=0.09 [0.05,0.15]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  S20     keep high cut     15 target 0.80: sig 434/534=0.81 [0.79,0.83]  had 2/8=0.25 [0.09,0.49]  dif 9/44=0.20 [0.14,0.28]  bkgall 14/55=0.25 [0.19,0.33]  hadx 1/1=1.00 [0.16,1.00]  
+barrel  5-10  Sall    keep high cut     16 target 0.99: sig 529/534=0.99 [0.98,0.99]  had 0/8=0.00 [0.00,0.20]  dif 2/44=0.05 [0.02,0.10]  bkgall 2/55=0.04 [0.01,0.08]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  Sall    keep high cut     22 target 0.95: sig 503/534=0.94 [0.93,0.95]  had 1/8=0.12 [0.02,0.36]  dif 4/44=0.09 [0.05,0.16]  bkgall 6/55=0.11 [0.07,0.17]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  Sall    keep high cut     25 target 0.90: sig 482/534=0.90 [0.89,0.92]  had 3/8=0.38 [0.18,0.61]  dif 9/44=0.20 [0.14,0.28]  bkgall 13/55=0.24 [0.18,0.31]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  Sall    keep high cut     31 target 0.80: sig 422/534=0.79 [0.77,0.81]  had 3/8=0.38 [0.18,0.61]  dif 14/44=0.32 [0.24,0.40]  bkgall 18/55=0.33 [0.26,0.40]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  mean20  keep high cut    0.5 target 0.99: sig 526/534=0.99 [0.98,0.99]  had 0/8=0.00 [0.00,0.20]  dif 0/44=0.00 [0.00,0.04]  bkgall 0/55=0.00 [0.00,0.03]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  mean20  keep high cut    1.5 target 0.95: sig 511/534=0.96 [0.95,0.97]  had 0/8=0.00 [0.00,0.20]  dif 2/44=0.05 [0.02,0.10]  bkgall 2/55=0.04 [0.01,0.08]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  mean20  keep high cut   2.75 target 0.90: sig 486/534=0.91 [0.90,0.92]  had 1/8=0.12 [0.02,0.36]  dif 4/44=0.09 [0.05,0.16]  bkgall 5/55=0.09 [0.05,0.15]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  mean20  keep high cut      4 target 0.80: sig 439/534=0.82 [0.80,0.84]  had 2/8=0.25 [0.09,0.49]  dif 8/44=0.18 [0.12,0.26]  bkgall 12/55=0.22 [0.16,0.29]  hadx 1/1=1.00 [0.16,1.00]  
+barrel  5-10  nseg    keep high cut      2 target 0.99: sig 534/534=1.00 [1.00,1.00]  had 0/8=0.00 [0.00,0.20]  dif 0/44=0.00 [0.00,0.04]  bkgall 0/55=0.00 [0.00,0.03]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  nseg    keep high cut      2 target 0.95: sig 534/534=1.00 [1.00,1.00]  had 0/8=0.00 [0.00,0.20]  dif 0/44=0.00 [0.00,0.04]  bkgall 0/55=0.00 [0.00,0.03]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  nseg    keep high cut      2 target 0.90: sig 534/534=1.00 [1.00,1.00]  had 0/8=0.00 [0.00,0.20]  dif 0/44=0.00 [0.00,0.04]  bkgall 0/55=0.00 [0.00,0.03]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  5-10  nseg    keep high cut      3 target 0.80: sig 473/534=0.89 [0.87,0.90]  had 3/8=0.38 [0.18,0.61]  dif 10/44=0.23 [0.16,0.31]  bkgall 14/55=0.25 [0.19,0.33]  hadx 0/1=0.00 [0.00,0.84]  
+barrel  3-10  S20     keep high cut      0 target 0.99: sig 791/791=1.00 [1.00,1.00]  had 0/21=0.00 [0.00,0.08]  dif 0/82=0.00 [0.00,0.02]  bkgall 0/107=0.00 [0.00,0.02]  hadx 0/10=0.00 [0.00,0.17]  
+barrel  3-10  S20     keep high cut      4 target 0.95: sig 759/791=0.96 [0.95,0.97]  had 3/21=0.14 [0.07,0.26]  dif 6/82=0.07 [0.04,0.11]  bkgall 9/107=0.08 [0.06,0.12]  hadx 1/10=0.10 [0.02,0.29]  
+barrel  3-10  S20     keep high cut      7 target 0.90: sig 714/791=0.90 [0.89,0.91]  had 5/21=0.24 [0.14,0.37]  dif 13/82=0.16 [0.12,0.21]  bkgall 18/107=0.17 [0.13,0.21]  hadx 3/10=0.30 [0.14,0.51]  
+barrel  3-10  S20     keep high cut     12 target 0.80: sig 643/791=0.81 [0.80,0.83]  had 6/21=0.29 [0.18,0.42]  dif 19/82=0.23 [0.18,0.29]  bkgall 26/107=0.24 [0.20,0.29]  hadx 4/10=0.40 [0.22,0.60]  
+barrel  3-10  Sall    keep high cut     16 target 0.99: sig 783/791=0.99 [0.98,0.99]  had 0/21=0.00 [0.00,0.08]  dif 3/82=0.04 [0.02,0.07]  bkgall 3/107=0.03 [0.01,0.05]  hadx 0/10=0.00 [0.00,0.17]  
+barrel  3-10  Sall    keep high cut     20 target 0.95: sig 759/791=0.96 [0.95,0.97]  had 1/21=0.05 [0.01,0.15]  dif 8/82=0.10 [0.06,0.14]  bkgall 10/107=0.09 [0.07,0.13]  hadx 0/10=0.00 [0.00,0.17]  
+barrel  3-10  Sall    keep high cut     23 target 0.90: sig 727/791=0.92 [0.91,0.93]  had 3/21=0.14 [0.07,0.26]  dif 13/82=0.16 [0.12,0.21]  bkgall 17/107=0.16 [0.12,0.20]  hadx 0/10=0.00 [0.00,0.17]  
+barrel  3-10  Sall    keep high cut     26 target 0.80: sig 636/791=0.80 [0.79,0.82]  had 10/21=0.48 [0.35,0.61]  dif 30/82=0.37 [0.31,0.43]  bkgall 41/107=0.38 [0.33,0.44]  hadx 4/10=0.40 [0.22,0.60]  
+barrel  3-10  mean20  keep high cut      0 target 0.99: sig 791/791=1.00 [1.00,1.00]  had 0/21=0.00 [0.00,0.08]  dif 0/82=0.00 [0.00,0.02]  bkgall 0/107=0.00 [0.00,0.02]  hadx 0/10=0.00 [0.00,0.17]  
+barrel  3-10  mean20  keep high cut   1.25 target 0.95: sig 750/791=0.95 [0.94,0.96]  had 3/21=0.14 [0.07,0.26]  dif 6/82=0.07 [0.04,0.11]  bkgall 9/107=0.08 [0.06,0.12]  hadx 2/10=0.20 [0.07,0.40]  
+barrel  3-10  mean20  keep high cut      2 target 0.90: sig 716/791=0.91 [0.89,0.92]  had 5/21=0.24 [0.14,0.37]  dif 11/82=0.13 [0.10,0.18]  bkgall 16/107=0.15 [0.11,0.19]  hadx 3/10=0.30 [0.14,0.51]  
+barrel  3-10  mean20  keep high cut    3.5 target 0.80: sig 636/791=0.80 [0.79,0.82]  had 6/21=0.29 [0.18,0.42]  dif 19/82=0.23 [0.18,0.29]  bkgall 28/107=0.26 [0.22,0.31]  hadx 4/10=0.40 [0.22,0.60]  
+barrel  3-10  nseg    keep low  cut     12 target 0.99: sig 784/791=0.99 [0.99,0.99]  had 0/21=0.00 [0.00,0.08]  dif 0/82=0.00 [0.00,0.02]  bkgall 0/107=0.00 [0.00,0.02]  hadx 0/10=0.00 [0.00,0.17]  
+barrel  3-10  nseg    keep low  cut      7 target 0.95: sig 747/791=0.94 [0.94,0.95]  had 0/21=0.00 [0.00,0.08]  dif 1/82=0.01 [0.00,0.04]  bkgall 1/107=0.01 [0.00,0.03]  hadx 0/10=0.00 [0.00,0.17]  
+barrel  3-10  nseg    keep low  cut      5 target 0.90: sig 709/791=0.90 [0.88,0.91]  had 2/21=0.10 [0.03,0.21]  dif 2/82=0.02 [0.01,0.06]  bkgall 4/107=0.04 [0.02,0.07]  hadx 0/10=0.00 [0.00,0.17]  
+barrel  3-10  nseg    keep low  cut      4 target 0.80: sig 664/791=0.84 [0.83,0.85]  had 3/21=0.14 [0.07,0.26]  dif 3/82=0.04 [0.02,0.07]  bkgall 6/107=0.06 [0.03,0.09]  hadx 0/10=0.00 [0.00,0.17]  
+overlap 4-5   S20     keep low  cut     66 target 0.99: sig 92/92=1.00 [0.98,1.00]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 4-5   S20     keep low  cut     29 target 0.95: sig 86/92=0.93 [0.90,0.96]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 4-5   S20     keep low  cut     27 target 0.90: sig 85/92=0.92 [0.89,0.95]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 4-5   S20     keep low  cut     25 target 0.80: sig 81/92=0.88 [0.84,0.91]  had 1/3=0.33 [0.06,0.75]  dif 0/7=0.00 [0.00,0.23]  bkgall 1/11=0.09 [0.02,0.27]  hadx 1/3=0.33 [0.06,0.75]  
+overlap 4-5   Sall    keep low  cut    102 target 0.99: sig 92/92=1.00 [0.98,1.00]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 4-5   Sall    keep low  cut     49 target 0.95: sig 86/92=0.93 [0.90,0.96]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 4-5   Sall    keep low  cut     38 target 0.90: sig 83/92=0.90 [0.86,0.93]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 1/3=0.33 [0.06,0.75]  
+overlap 4-5   Sall    keep low  cut     33 target 0.80: sig 77/92=0.84 [0.79,0.88]  had 1/3=0.33 [0.06,0.75]  dif 1/7=0.14 [0.02,0.40]  bkgall 2/11=0.18 [0.07,0.37]  hadx 1/3=0.33 [0.06,0.75]  
+overlap 4-5   mean20  keep low  cut   16.5 target 0.99: sig 92/92=1.00 [0.98,1.00]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 4-5   mean20  keep low  cut      8 target 0.95: sig 86/92=0.93 [0.90,0.96]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 4-5   mean20  keep low  cut   7.67 target 0.90: sig 85/92=0.92 [0.89,0.95]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 4-5   mean20  keep low  cut      7 target 0.80: sig 79/92=0.86 [0.81,0.90]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 4-5   nseg    keep low  cut     14 target 0.99: sig 92/92=1.00 [0.98,1.00]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 4-5   nseg    keep low  cut      7 target 0.95: sig 87/92=0.95 [0.91,0.97]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 4-5   nseg    keep low  cut      6 target 0.90: sig 86/92=0.93 [0.90,0.96]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 4-5   nseg    keep low  cut      5 target 0.80: sig 81/92=0.88 [0.84,0.91]  had 0/3=0.00 [0.00,0.46]  dif 0/7=0.00 [0.00,0.23]  bkgall 0/11=0.00 [0.00,0.15]  hadx 0/3=0.00 [0.00,0.46]  
+overlap 3-10  S20     keep low  cut     49 target 0.99: sig 377/382=0.99 [0.98,0.99]  had 0/6=0.00 [0.00,0.26]  dif 0/39=0.00 [0.00,0.05]  bkgall 0/47=0.00 [0.00,0.04]  hadx 0/8=0.00 [0.00,0.20]  
+overlap 3-10  S20     keep low  cut     32 target 0.95: sig 355/382=0.93 [0.91,0.94]  had 0/6=0.00 [0.00,0.26]  dif 2/39=0.05 [0.02,0.11]  bkgall 2/47=0.04 [0.02,0.10]  hadx 0/8=0.00 [0.00,0.20]  
+overlap 3-10  S20     keep low  cut     28 target 0.90: sig 338/382=0.88 [0.87,0.90]  had 0/6=0.00 [0.00,0.26]  dif 2/39=0.05 [0.02,0.11]  bkgall 2/47=0.04 [0.02,0.10]  hadx 1/8=0.12 [0.02,0.36]  
+overlap 3-10  S20     keep low  cut     25 target 0.80: sig 308/382=0.81 [0.78,0.83]  had 1/6=0.17 [0.03,0.45]  dif 3/39=0.08 [0.04,0.15]  bkgall 4/47=0.09 [0.04,0.15]  hadx 3/8=0.38 [0.18,0.61]  
+overlap 3-10  Sall    keep low  cut     87 target 0.99: sig 380/382=0.99 [0.99,1.00]  had 0/6=0.00 [0.00,0.26]  dif 0/39=0.00 [0.00,0.05]  bkgall 0/47=0.00 [0.00,0.04]  hadx 0/8=0.00 [0.00,0.20]  
+overlap 3-10  Sall    keep low  cut     49 target 0.95: sig 357/382=0.93 [0.92,0.95]  had 0/6=0.00 [0.00,0.26]  dif 0/39=0.00 [0.00,0.05]  bkgall 0/47=0.00 [0.00,0.04]  hadx 0/8=0.00 [0.00,0.20]  
+overlap 3-10  Sall    keep low  cut     42 target 0.90: sig 334/382=0.87 [0.86,0.89]  had 0/6=0.00 [0.00,0.26]  dif 0/39=0.00 [0.00,0.05]  bkgall 0/47=0.00 [0.00,0.04]  hadx 0/8=0.00 [0.00,0.20]  
+overlap 3-10  Sall    keep low  cut     35 target 0.80: sig 298/382=0.78 [0.76,0.80]  had 0/6=0.00 [0.00,0.26]  dif 2/39=0.05 [0.02,0.11]  bkgall 2/47=0.04 [0.02,0.10]  hadx 2/8=0.25 [0.09,0.49]  
+overlap 3-10  mean20  keep low  cut     14 target 0.99: sig 374/382=0.98 [0.97,0.99]  had 0/6=0.00 [0.00,0.26]  dif 0/39=0.00 [0.00,0.05]  bkgall 0/47=0.00 [0.00,0.04]  hadx 0/8=0.00 [0.00,0.20]  
+overlap 3-10  mean20  keep low  cut   9.33 target 0.95: sig 356/382=0.93 [0.92,0.94]  had 0/6=0.00 [0.00,0.26]  dif 2/39=0.05 [0.02,0.11]  bkgall 2/47=0.04 [0.02,0.10]  hadx 0/8=0.00 [0.00,0.20]  
+overlap 3-10  mean20  keep low  cut      8 target 0.90: sig 334/382=0.87 [0.86,0.89]  had 0/6=0.00 [0.00,0.26]  dif 2/39=0.05 [0.02,0.11]  bkgall 2/47=0.04 [0.02,0.10]  hadx 0/8=0.00 [0.00,0.20]  
+overlap 3-10  mean20  keep low  cut   7.33 target 0.80: sig 304/382=0.80 [0.77,0.82]  had 0/6=0.00 [0.00,0.26]  dif 6/39=0.15 [0.09,0.23]  bkgall 6/47=0.13 [0.08,0.20]  hadx 1/8=0.12 [0.02,0.36]  
+overlap 3-10  nseg    keep low  cut     13 target 0.99: sig 377/382=0.99 [0.98,0.99]  had 0/6=0.00 [0.00,0.26]  dif 0/39=0.00 [0.00,0.05]  bkgall 0/47=0.00 [0.00,0.04]  hadx 0/8=0.00 [0.00,0.20]  
+overlap 3-10  nseg    keep low  cut      8 target 0.95: sig 362/382=0.95 [0.93,0.96]  had 0/6=0.00 [0.00,0.26]  dif 0/39=0.00 [0.00,0.05]  bkgall 0/47=0.00 [0.00,0.04]  hadx 0/8=0.00 [0.00,0.20]  
+overlap 3-10  nseg    keep low  cut      6 target 0.90: sig 344/382=0.90 [0.88,0.92]  had 0/6=0.00 [0.00,0.26]  dif 2/39=0.05 [0.02,0.11]  bkgall 2/47=0.04 [0.02,0.10]  hadx 0/8=0.00 [0.00,0.20]  
+overlap 3-10  nseg    keep low  cut      5 target 0.80: sig 320/382=0.84 [0.82,0.86]  had 0/6=0.00 [0.00,0.26]  dif 3/39=0.08 [0.04,0.15]  bkgall 3/47=0.06 [0.03,0.12]  hadx 0/8=0.00 [0.00,0.20]  
+endcap  3-4   S20     keep high cut      6 target 0.99: sig 428/430=1.00 [0.99,1.00]  had 2/246=0.01 [0.00,0.02]  dif 0/118=0.00 [0.00,0.02]  bkgall 4/399=0.01 [0.01,0.02]  hadx 6/231=0.03 [0.02,0.04]  
+endcap  3-4   S20     keep high cut     13 target 0.95: sig 411/430=0.96 [0.94,0.97]  had 20/246=0.08 [0.06,0.10]  dif 2/118=0.02 [0.01,0.04]  bkgall 32/399=0.08 [0.07,0.10]  hadx 23/231=0.10 [0.08,0.12]  
+endcap  3-4   S20     keep high cut     18 target 0.90: sig 398/430=0.93 [0.91,0.94]  had 44/246=0.18 [0.15,0.21]  dif 8/118=0.07 [0.04,0.10]  bkgall 64/399=0.16 [0.14,0.18]  hadx 40/231=0.17 [0.15,0.20]  
+endcap  3-4   S20     keep high cut     23 target 0.80: sig 349/430=0.81 [0.79,0.83]  had 65/246=0.26 [0.24,0.30]  dif 21/118=0.18 [0.14,0.22]  bkgall 99/399=0.25 [0.23,0.27]  hadx 59/231=0.26 [0.23,0.29]  
+endcap  3-4   Sall    keep low  cut    163 target 0.99: sig 430/430=1.00 [1.00,1.00]  had 1/246=0.00 [0.00,0.01]  dif 2/118=0.02 [0.01,0.04]  bkgall 3/399=0.01 [0.00,0.01]  hadx 2/231=0.01 [0.00,0.02]  
+endcap  3-4   Sall    keep low  cut    107 target 0.95: sig 413/430=0.96 [0.95,0.97]  had 12/246=0.05 [0.04,0.07]  dif 4/118=0.03 [0.02,0.06]  bkgall 18/399=0.05 [0.03,0.06]  hadx 19/231=0.08 [0.06,0.10]  
+endcap  3-4   Sall    keep low  cut     86 target 0.90: sig 381/430=0.89 [0.87,0.90]  had 30/246=0.12 [0.10,0.15]  dif 13/118=0.11 [0.08,0.15]  bkgall 46/399=0.12 [0.10,0.13]  hadx 28/231=0.12 [0.10,0.15]  
+endcap  3-4   Sall    keep low  cut     64 target 0.80: sig 338/430=0.79 [0.76,0.81]  had 61/246=0.25 [0.22,0.28]  dif 28/118=0.24 [0.20,0.28]  bkgall 92/399=0.23 [0.21,0.25]  hadx 48/231=0.21 [0.18,0.24]  
+endcap  3-4   mean20  keep high cut    1.5 target 0.99: sig 428/430=1.00 [0.99,1.00]  had 2/246=0.01 [0.00,0.02]  dif 0/118=0.00 [0.00,0.02]  bkgall 4/399=0.01 [0.01,0.02]  hadx 6/231=0.03 [0.02,0.04]  
+endcap  3-4   mean20  keep high cut   3.25 target 0.95: sig 411/430=0.96 [0.94,0.97]  had 17/246=0.07 [0.05,0.09]  dif 2/118=0.02 [0.01,0.04]  bkgall 29/399=0.07 [0.06,0.09]  hadx 23/231=0.10 [0.08,0.12]  
+endcap  3-4   mean20  keep high cut    4.5 target 0.90: sig 402/430=0.93 [0.92,0.95]  had 44/246=0.18 [0.15,0.21]  dif 7/118=0.06 [0.04,0.09]  bkgall 63/399=0.16 [0.14,0.18]  hadx 40/231=0.17 [0.15,0.20]  
+endcap  3-4   mean20  keep high cut      6 target 0.80: sig 348/430=0.81 [0.79,0.83]  had 69/246=0.28 [0.25,0.31]  dif 22/118=0.19 [0.15,0.23]  bkgall 104/399=0.26 [0.24,0.28]  hadx 62/231=0.27 [0.24,0.30]  
+endcap  3-4   nseg    keep low  cut     23 target 0.99: sig 430/430=1.00 [1.00,1.00]  had 1/246=0.00 [0.00,0.01]  dif 1/118=0.01 [0.00,0.03]  bkgall 2/399=0.01 [0.00,0.01]  hadx 3/231=0.01 [0.01,0.03]  
+endcap  3-4   nseg    keep low  cut     15 target 0.95: sig 414/430=0.96 [0.95,0.97]  had 10/246=0.04 [0.03,0.06]  dif 7/118=0.06 [0.04,0.09]  bkgall 19/399=0.05 [0.04,0.06]  hadx 10/231=0.04 [0.03,0.06]  
+endcap  3-4   nseg    keep low  cut     11 target 0.90: sig 381/430=0.89 [0.87,0.90]  had 31/246=0.13 [0.10,0.15]  dif 11/118=0.09 [0.07,0.13]  bkgall 45/399=0.11 [0.10,0.13]  hadx 21/231=0.09 [0.07,0.11]  
+endcap  3-4   nseg    keep low  cut      9 target 0.80: sig 346/430=0.80 [0.78,0.82]  had 47/246=0.19 [0.17,0.22]  dif 23/118=0.19 [0.16,0.24]  bkgall 73/399=0.18 [0.16,0.20]  hadx 36/231=0.16 [0.13,0.18]  
+endcap  4-5   S20     keep high cut      7 target 0.99: sig 337/339=0.99 [0.99,1.00]  had 2/70=0.03 [0.01,0.06]  dif 0/31=0.00 [0.00,0.06]  bkgall 2/103=0.02 [0.01,0.04]  hadx 3/69=0.04 [0.02,0.08]  
+endcap  4-5   S20     keep high cut     18 target 0.95: sig 324/339=0.96 [0.94,0.97]  had 15/70=0.21 [0.16,0.27]  dif 1/31=0.03 [0.01,0.10]  bkgall 16/103=0.16 [0.12,0.20]  hadx 11/69=0.16 [0.11,0.22]  
+endcap  4-5   S20     keep high cut     20 target 0.90: sig 310/339=0.91 [0.90,0.93]  had 18/70=0.26 [0.20,0.32]  dif 1/31=0.03 [0.01,0.10]  bkgall 19/103=0.18 [0.15,0.23]  hadx 14/69=0.20 [0.15,0.26]  
+endcap  4-5   S20     keep high cut     24 target 0.80: sig 282/339=0.83 [0.81,0.85]  had 26/70=0.37 [0.31,0.44]  dif 1/31=0.03 [0.01,0.10]  bkgall 28/103=0.27 [0.23,0.32]  hadx 18/69=0.26 [0.21,0.32]  
+endcap  4-5   Sall    keep high cut     18 target 0.99: sig 335/339=0.99 [0.98,0.99]  had 5/70=0.07 [0.04,0.12]  dif 1/31=0.03 [0.01,0.10]  bkgall 6/103=0.06 [0.04,0.09]  hadx 2/69=0.03 [0.01,0.07]  
+endcap  4-5   Sall    keep high cut     22 target 0.95: sig 319/339=0.94 [0.93,0.95]  had 11/70=0.16 [0.11,0.21]  dif 1/31=0.03 [0.01,0.10]  bkgall 13/103=0.13 [0.09,0.17]  hadx 8/69=0.12 [0.08,0.17]  
+endcap  4-5   Sall    keep high cut     24 target 0.90: sig 303/339=0.89 [0.87,0.91]  had 16/70=0.23 [0.18,0.29]  dif 1/31=0.03 [0.01,0.10]  bkgall 18/103=0.17 [0.14,0.22]  hadx 10/69=0.14 [0.10,0.20]  
+endcap  4-5   Sall    keep high cut     25 target 0.80: sig 282/339=0.83 [0.81,0.85]  had 17/70=0.24 [0.19,0.30]  dif 4/31=0.13 [0.07,0.22]  bkgall 22/103=0.21 [0.17,0.26]  hadx 12/69=0.17 [0.13,0.23]  
+endcap  4-5   mean20  keep high cut   1.75 target 0.99: sig 337/339=0.99 [0.99,1.00]  had 2/70=0.03 [0.01,0.06]  dif 0/31=0.00 [0.00,0.06]  bkgall 2/103=0.02 [0.01,0.04]  hadx 3/69=0.04 [0.02,0.08]  
+endcap  4-5   mean20  keep high cut    4.5 target 0.95: sig 327/339=0.96 [0.95,0.97]  had 15/70=0.21 [0.16,0.27]  dif 0/31=0.00 [0.00,0.06]  bkgall 15/103=0.15 [0.11,0.19]  hadx 10/69=0.14 [0.10,0.20]  
+endcap  4-5   mean20  keep high cut   5.25 target 0.90: sig 316/339=0.93 [0.92,0.95]  had 21/70=0.30 [0.24,0.36]  dif 0/31=0.00 [0.00,0.06]  bkgall 21/103=0.20 [0.16,0.25]  hadx 14/69=0.20 [0.15,0.26]  
+endcap  4-5   mean20  keep high cut      6 target 0.80: sig 293/339=0.86 [0.84,0.88]  had 24/70=0.34 [0.28,0.41]  dif 1/31=0.03 [0.01,0.10]  bkgall 25/103=0.24 [0.20,0.29]  hadx 18/69=0.26 [0.21,0.32]  
+endcap  4-5   nseg    keep high cut      3 target 0.99: sig 337/339=0.99 [0.99,1.00]  had 4/70=0.06 [0.03,0.10]  dif 0/31=0.00 [0.00,0.06]  bkgall 4/103=0.04 [0.02,0.07]  hadx 3/69=0.04 [0.02,0.08]  
+endcap  4-5   nseg    keep high cut      3 target 0.95: sig 337/339=0.99 [0.99,1.00]  had 4/70=0.06 [0.03,0.10]  dif 0/31=0.00 [0.00,0.06]  bkgall 4/103=0.04 [0.02,0.07]  hadx 3/69=0.04 [0.02,0.08]  
+endcap  4-5   nseg    keep high cut      4 target 0.90: sig 315/339=0.93 [0.91,0.94]  had 19/70=0.27 [0.22,0.33]  dif 1/31=0.03 [0.01,0.10]  bkgall 21/103=0.20 [0.16,0.25]  hadx 14/69=0.20 [0.15,0.26]  
+endcap  4-5   nseg    keep high cut      4 target 0.80: sig 315/339=0.93 [0.91,0.94]  had 19/70=0.27 [0.22,0.33]  dif 1/31=0.03 [0.01,0.10]  bkgall 21/103=0.20 [0.16,0.25]  hadx 14/69=0.20 [0.15,0.26]  
+endcap  5-10  S20     keep high cut     15 target 0.99: sig 663/671=0.99 [0.98,0.99]  had 1/31=0.03 [0.01,0.10]  dif 0/27=0.00 [0.00,0.07]  bkgall 1/58=0.02 [0.00,0.06]  hadx 2/34=0.06 [0.02,0.13]  
+endcap  5-10  S20     keep high cut     20 target 0.95: sig 648/671=0.97 [0.96,0.97]  had 8/31=0.26 [0.17,0.36]  dif 1/27=0.04 [0.01,0.12]  bkgall 9/58=0.16 [0.11,0.22]  hadx 10/34=0.29 [0.21,0.39]  
+endcap  5-10  S20     keep high cut     23 target 0.90: sig 613/671=0.91 [0.90,0.92]  had 9/31=0.29 [0.20,0.39]  dif 1/27=0.04 [0.01,0.12]  bkgall 10/58=0.17 [0.12,0.24]  hadx 12/34=0.35 [0.26,0.45]  
+endcap  5-10  S20     keep high cut     25 target 0.80: sig 553/671=0.82 [0.81,0.84]  had 13/31=0.42 [0.32,0.52]  dif 3/27=0.11 [0.05,0.21]  bkgall 16/58=0.28 [0.21,0.35]  hadx 14/34=0.41 [0.32,0.51]  
+endcap  5-10  Sall    keep high cut     18 target 0.99: sig 667/671=0.99 [0.99,1.00]  had 0/31=0.00 [0.00,0.06]  dif 0/27=0.00 [0.00,0.07]  bkgall 0/58=0.00 [0.00,0.03]  hadx 0/34=0.00 [0.00,0.05]  
+endcap  5-10  Sall    keep high cut     22 target 0.95: sig 648/671=0.97 [0.96,0.97]  had 2/31=0.06 [0.02,0.14]  dif 1/27=0.04 [0.01,0.12]  bkgall 3/58=0.05 [0.02,0.10]  hadx 2/34=0.06 [0.02,0.13]  
+endcap  5-10  Sall    keep high cut     24 target 0.90: sig 607/671=0.90 [0.89,0.92]  had 4/31=0.13 [0.07,0.22]  dif 1/27=0.04 [0.01,0.12]  bkgall 5/58=0.09 [0.05,0.14]  hadx 5/34=0.15 [0.09,0.23]  
+endcap  5-10  Sall    keep high cut     26 target 0.80: sig 550/671=0.82 [0.80,0.83]  had 6/31=0.19 [0.12,0.29]  dif 3/27=0.11 [0.05,0.21]  bkgall 9/58=0.16 [0.11,0.22]  hadx 7/34=0.21 [0.13,0.30]  
+endcap  5-10  mean20  keep high cut   3.75 target 0.99: sig 663/671=0.99 [0.98,0.99]  had 1/31=0.03 [0.01,0.10]  dif 0/27=0.00 [0.00,0.07]  bkgall 1/58=0.02 [0.00,0.06]  hadx 2/34=0.06 [0.02,0.13]  
+endcap  5-10  mean20  keep high cut   5.25 target 0.95: sig 656/671=0.98 [0.97,0.98]  had 8/31=0.26 [0.17,0.36]  dif 0/27=0.00 [0.00,0.07]  bkgall 8/58=0.14 [0.09,0.20]  hadx 9/34=0.26 [0.18,0.36]  
+endcap  5-10  mean20  keep high cut   5.75 target 0.90: sig 632/671=0.94 [0.93,0.95]  had 9/31=0.29 [0.20,0.39]  dif 0/27=0.00 [0.00,0.07]  bkgall 9/58=0.16 [0.11,0.22]  hadx 12/34=0.35 [0.26,0.45]  
+endcap  5-10  mean20  keep high cut   6.25 target 0.80: sig 570/671=0.85 [0.83,0.86]  had 12/31=0.39 [0.29,0.49]  dif 2/27=0.07 [0.03,0.16]  bkgall 14/58=0.24 [0.18,0.31]  hadx 13/34=0.38 [0.29,0.48]  
+endcap  5-10  nseg    keep high cut      3 target 0.99: sig 665/671=0.99 [0.99,0.99]  had 0/31=0.00 [0.00,0.06]  dif 0/27=0.00 [0.00,0.07]  bkgall 0/58=0.00 [0.00,0.03]  hadx 3/34=0.09 [0.04,0.17]  
+endcap  5-10  nseg    keep high cut      3 target 0.95: sig 665/671=0.99 [0.99,0.99]  had 0/31=0.00 [0.00,0.06]  dif 0/27=0.00 [0.00,0.07]  bkgall 0/58=0.00 [0.00,0.03]  hadx 3/34=0.09 [0.04,0.17]  
+endcap  5-10  nseg    keep high cut      4 target 0.90: sig 637/671=0.95 [0.94,0.96]  had 3/31=0.10 [0.04,0.18]  dif 1/27=0.04 [0.01,0.12]  bkgall 4/58=0.07 [0.04,0.12]  hadx 6/34=0.18 [0.11,0.27]  
+endcap  5-10  nseg    keep high cut      4 target 0.80: sig 637/671=0.95 [0.94,0.96]  had 3/31=0.10 [0.04,0.18]  dif 1/27=0.04 [0.01,0.12]  bkgall 4/58=0.07 [0.04,0.12]  hadx 6/34=0.18 [0.11,0.27]  
+endcap  3-10  S20     keep high cut      9 target 0.99: sig 1424/1440=0.99 [0.99,0.99]  had 10/347=0.03 [0.02,0.04]  dif 2/176=0.01 [0.00,0.03]  bkgall 18/560=0.03 [0.02,0.04]  hadx 21/334=0.06 [0.05,0.08]  
+endcap  3-10  S20     keep high cut     18 target 0.95: sig 1383/1440=0.96 [0.95,0.97]  had 63/347=0.18 [0.16,0.20]  dif 9/176=0.05 [0.03,0.07]  bkgall 84/560=0.15 [0.13,0.17]  hadx 58/334=0.17 [0.15,0.20]  
+endcap  3-10  S20     keep high cut     21 target 0.90: sig 1318/1440=0.92 [0.91,0.92]  had 89/347=0.26 [0.23,0.28]  dif 18/176=0.10 [0.08,0.13]  bkgall 120/560=0.21 [0.20,0.23]  hadx 76/334=0.23 [0.20,0.25]  
+endcap  3-10  S20     keep high cut     24 target 0.80: sig 1209/1440=0.84 [0.83,0.85]  had 105/347=0.30 [0.28,0.33]  dif 26/176=0.15 [0.12,0.18]  bkgall 146/560=0.26 [0.24,0.28]  hadx 94/334=0.28 [0.26,0.31]  
+endcap  3-10  Sall    keep high cut     15 target 0.99: sig 1432/1440=0.99 [0.99,1.00]  had 4/347=0.01 [0.01,0.02]  dif 0/176=0.00 [0.00,0.01]  bkgall 5/560=0.01 [0.01,0.01]  hadx 14/334=0.04 [0.03,0.06]  
+endcap  3-10  Sall    keep high cut     20 target 0.95: sig 1392/1440=0.97 [0.96,0.97]  had 25/347=0.07 [0.06,0.09]  dif 12/176=0.07 [0.05,0.09]  bkgall 41/560=0.07 [0.06,0.09]  hadx 37/334=0.11 [0.09,0.13]  
+endcap  3-10  Sall    keep high cut     23 target 0.90: sig 1326/1440=0.92 [0.91,0.93]  had 43/347=0.12 [0.11,0.14]  dif 16/176=0.09 [0.07,0.12]  bkgall 66/560=0.12 [0.10,0.13]  hadx 48/334=0.14 [0.12,0.17]  
+endcap  3-10  Sall    keep high cut     25 target 0.80: sig 1202/1440=0.83 [0.82,0.84]  had 63/347=0.18 [0.16,0.20]  dif 24/176=0.14 [0.11,0.17]  bkgall 96/560=0.17 [0.16,0.19]  hadx 67/334=0.20 [0.18,0.22]  
+endcap  3-10  mean20  keep high cut   2.25 target 0.99: sig 1424/1440=0.99 [0.99,0.99]  had 10/347=0.03 [0.02,0.04]  dif 2/176=0.01 [0.00,0.03]  bkgall 17/560=0.03 [0.02,0.04]  hadx 21/334=0.06 [0.05,0.08]  
+endcap  3-10  mean20  keep high cut    4.5 target 0.95: sig 1392/1440=0.97 [0.96,0.97]  had 63/347=0.18 [0.16,0.20]  dif 7/176=0.04 [0.03,0.06]  bkgall 82/560=0.15 [0.13,0.16]  hadx 55/334=0.16 [0.14,0.19]  
+endcap  3-10  mean20  keep high cut    5.5 target 0.90: sig 1331/1440=0.92 [0.92,0.93]  had 91/347=0.26 [0.24,0.29]  dif 18/176=0.10 [0.08,0.13]  bkgall 122/560=0.22 [0.20,0.24]  hadx 80/334=0.24 [0.22,0.27]  
+endcap  3-10  mean20  keep high cut   6.25 target 0.80: sig 1171/1440=0.81 [0.80,0.82]  had 118/347=0.34 [0.31,0.37]  dif 31/176=0.18 [0.15,0.21]  bkgall 163/560=0.29 [0.27,0.31]  hadx 103/334=0.31 [0.28,0.34]  
+endcap  3-10  nseg    keep high cut      2 target 0.99: sig 1440/1440=1.00 [1.00,1.00]  had 0/347=0.00 [0.00,0.01]  dif 0/176=0.00 [0.00,0.01]  bkgall 0/560=0.00 [0.00,0.00]  hadx 0/334=0.00 [0.00,0.01]  
+endcap  3-10  nseg    keep high cut      3 target 0.95: sig 1423/1440=0.99 [0.98,0.99]  had 18/347=0.05 [0.04,0.07]  dif 2/176=0.01 [0.00,0.03]  bkgall 25/560=0.04 [0.04,0.06]  hadx 27/334=0.08 [0.07,0.10]  
+endcap  3-10  nseg    keep high cut      4 target 0.90: sig 1342/1440=0.93 [0.92,0.94]  had 58/347=0.17 [0.15,0.19]  dif 12/176=0.07 [0.05,0.09]  bkgall 79/560=0.14 [0.13,0.16]  hadx 64/334=0.19 [0.17,0.22]  
+endcap  3-10  nseg    keep high cut      4 target 0.80: sig 1342/1440=0.93 [0.92,0.94]  had 58/347=0.17 [0.15,0.19]  dif 12/176=0.07 [0.05,0.09]  bkgall 79/560=0.14 [0.13,0.16]  hadx 64/334=0.19 [0.17,0.22]  
+ANALYZE END
+RUN END rc=0

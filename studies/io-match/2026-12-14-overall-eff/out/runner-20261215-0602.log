@@ -1,0 +1,12 @@
+Tue Dec 15 06:07:28 PST 2026 files: 150
+     45 BsToMuMu
+     10 EtaBToJpsiJpsi
+     55 MinBias
+      5 SingleMuPt1000
+     10 Upsilon1S
+     10 WToMuNu
+     10 ZMM
+      5 ZpToMM_m6000
+Tue Dec 15 06:08:42 PST 2026 extract rc signal=0 minbias=0
+Tue Dec 15 06:08:57 PST 2026 analyze rc=0, output out/run-20261215-0607
+RUN END rc=0
