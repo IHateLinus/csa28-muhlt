@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 17:10 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 17:28 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -298,3 +298,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 17:03 PT: two agent results on v13 (not checked; I recounted ZMM barrel 351/120/348 of 371-374 and BsToMuMu barrel 3-4 GeV 15 -> 61 of 196 with 77 reaching no DT station). (1) studies/io-match/2026-12-14-seeded-io-postfix: inside-out with fixed L1, cone 0.025, pT > 3: ZMM inside-out 684 -> 937 of 998, either 972; MinBias inside-out 0.203 -> 0.216 per event (900 events); step by step the 3 GeV threshold drops MinBias 0.624 -> 0.203. 4 BsToMuMu muons lost with the fix. Plot titles carry 'Path B' (internal label, to fix). (2) studies/io-seed/2026-12-14-l1-fix-signal-samples: fixed L1 in 7 signal samples, barrel gains everywhere, endcap identical, fakes per event drop 0.25-1.04 in signal samples; 3-4 GeV misses mostly muons that reach < 2 DT stations (100 of 135), 35 reach 2+. Charge right below 200 GeV except 1. Open choices for him in both READMEs (truth set prompt r < 1 cm; either uses fixed L1; bootstrap over events).
 - 14 Dec 17:05 PT: blind recheck of v13 validation agrees (studies/io-seed/2026-12-14-probe-v13-recheck): 161/161 branches identical in all v12/v13 pairs, l1tkfix_* equal the fixed EDM collection exactly 453/453, released 494/494; negative controls see differences. v13 validation counts as checked. Note: l1tk_d0 is always 0.
 - 14 Dec 17:10 PT: punch-through shower study (agent, not checked; studies/io-match/2026-12-14-punchthrough-shower, out/v1). Endcap 3-10 GeV odd events: best rechit cut keeps 0.94 of real muons and removes 0.25 (11/44, >=2 stations) or 0.21 (5/24, >=3 stations, ratio hits20/hits5) of hadrons. Weak. Hadron truth via seed L1 track tp (hadrons have no tp in ntuple). Only 1 pion file in (copies of pion files 15 GB each, slow). Rerun when more pion files: code/run.sh build out/v2. Open choices 1-7 in README.
+- 14 Dec 17:28 PT: his "yes. replace read and ollow." (17:28). how-ayagil-works replaced in the org library with the never-idle line (section 5). The synced copy on this machine updates at the next sync; until then I follow the line from the source copy ~/csa28/skills-src/how-ayagil-works.
