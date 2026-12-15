@@ -1,0 +1,17 @@
+<section id="backup-definitions">
+<p class="topic">Backup, definitions</p>
+<h2>What is counted on slides 6 to 11.</h2>
+<ul class="small">
+<li>A prompt muon is a truth muon of the signal interaction made within 1 cm of the beam line, with |η| &lt; 2.4. Totals use truth pT above 3 GeV.</li>
+<li>Global tracks are the tracks of the full HLT tracking, called general tracks in the code. A muon is found when its own global track, linked by hit association, is above 3 GeV and passes the requirements of the method below.</li>
+<li>Inside-out asks for segments in at least 2 DT or CSC stations that pass cuts on the track-to-segment distance. The cuts are provisional.</li>
+<li>No L1 means every global track above 3 GeV is tried.</li>
+<li>Inside-out with L1 also asks for an L1 tracker muon within ΔR &lt; 0.025 of the track at the origin.</li>
+<li>Outside-in asks that the track lies in the η and φ windows of an L1 standalone muon at the muon station. It exists only in the numbers with L1.</li>
+<li>A MinBias event is one PU200 crossing. A MinBias object is a global track above the stated pT that passes the requirements. Every object counts, real muons included.</li>
+<li>Checked means an independent blind recomputation from the saved tables agrees. Not checked means this has not been done.</li>
+</ul>
+<p class="source">Samples are RelVal, PU200, D128, CMSSW_20_1_0_pre5. 45 BsToMuMu files, 50 other signal files, 55 MinBias files with 5500 events.</p>
+<p class="pg">14</p>
+<aside>Definitions copied from studies/io-match/2026-12-14-overall-eff/README.md and 2026-12-15-unseeded-io/README.md.</aside>
+</section>

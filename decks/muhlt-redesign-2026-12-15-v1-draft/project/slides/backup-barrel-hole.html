@@ -1,0 +1,20 @@
+<section id="backup-barrel-hole">
+<p class="topic">Backup, barrel at 3 to 4 GeV</p>
+<h2>Half of the barrel muons at 3 to 4 GeV do not reach 2 stations. Of those that do, about 150 of 400 are found, with or without L1.</h2>
+<table>
+<tr><th>BsToMuMu barrel muons, 3 to 4 GeV</th><th class="num">Muons</th><th class="num">Found, with L1</th><th class="num">Found, no L1</th></tr>
+<tr><td>reach no station in simulation</td><td class="num">303</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>reach 1 station</td><td class="num">140</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>reach 2 or more stations</td><td class="num">399</td><td class="num">146</td><td class="num">147</td></tr>
+<tr><td><b>all</b></td><td class="num"><b>842</b></td><td class="num"><b>146</b></td><td class="num"><b>147</b></td></tr>
+</table>
+<ul style="margin-top:26px">
+<li>The matching asks for segments in 2 stations, so 443 of the 842 are out of its reach whatever the seed.</li>
+<li>Of the 253 reachable muons missed with L1, 145 have an L1 tracker muon but fewer than 2 stations pass the cuts. 104 have no L1 muon at all, and 4 have the L1 tracker muon outside the cone.</li>
+<li>Dropping the L1 seed recovers only 12 of those 104. So the segments or the station cuts are what limits this region.</li>
+<li>At 4 to 5 GeV 27 of 559 reach fewer than 2 stations, and 383 of 532 reachable muons are found with L1.</li>
+</ul>
+<p class="source">Stations reached are the DT and CSC stations with simulated hits of the muon. <span class="nc">Not checked</span>, except the 146 <span class="ck">(checked)</span>.</p>
+<p class="pg">11</p>
+<aside>Source studies/io-match/2026-12-15-barrel-lowpt-hole. The definition of stations reached is still open. A one-station muon category is a possible answer and is not studied.</aside>
+</section>

@@ -1,0 +1,17 @@
+<section id="backup-l1-fixes">
+<p class="topic">Backup, L1 emulator fixes found on the way</p>
+<h2>Two bugs in the barrel stub path of the L1 tracker muons were found and patched in our copy. They affect only the numbers that use L1.</h2>
+<table>
+<tr><th>Issue</th><th>Proposed change</th><th>Effect, L1 tracker muons on BsToMuMu</th></tr>
+<tr><td>barrel stub eta fields hold z and slope</td><td>convert z and slope to eta for the tracker muon stubs</td><td>barrel 742 to 2083 of 3547</td></tr>
+<tr><td>stub bend about 20 times too small</td><td>bend in units of 2π/1024</td><td>on top of the first fix, all 6917 to 6997 of 9353</td></tr>
+</table>
+<ul style="margin-top:26px">
+<li>Both fixes are switches, off by default, in our patch of CMSSW_20_1_0_pre5.</li>
+<li>All numbers with L1 in this deck use both fixes. With the release as it is they would be lower.</li>
+<li>The full list of L1 issues, standalone muons included, is in the deck L1 muon emulator issues 2026-12-15-v6, slides 3 to 22.</li>
+</ul>
+<p class="source">From slide 20 of that deck, Tracker muons, proposed changes. Muons above 2 GeV. One event with 2 muons is missing from these counts, so the totals are 2 below those of slide 6. <span class="ck">Checked</span> by an independent blind recomputation.</p>
+<p class="pg">13</p>
+<aside>Source studies/io-seed/2026-12-15-l1-patch-test.</aside>
+</section>

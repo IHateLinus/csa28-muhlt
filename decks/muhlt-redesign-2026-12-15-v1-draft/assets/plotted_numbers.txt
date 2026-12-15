@@ -1,0 +1,70 @@
+== SIGNAL, prompt truth muons, |eta| < 2.4, pT > 3 GeV. k of n
+sample n track>3 OI IOseeded union_seeded(EI) IO_alltracks IO_alltracks_or_OI | all-tracks vs seeded union: gained lost
+BsToMuMu 7396 7325 3367 5560 5864 5913 6081 | 217 168
+ZMM 1246 1239 1185 1171 1222 1213 1227 | 5 14
+WToMuNu 650 649 617 615 640 636 642 | 2 6
+Upsilon1S 564 562 414 483 513 514 527 | 14 13
+EtaBToJpsiJpsi 462 459 246 352 377 379 392 | 15 13
+ZpToMM_m6000 457 452 418 423 442 439 446 | 4 7
+SingleMuPt1000 844 833 754 799 825 828 829 | 4 1
+check, IO seeded must be a subset of all tracks: 0 muons violate it
+== BsToMuMu efficiency by region and truth pT bin: k/n for seeded union, matching all tracks, track > 3
+barrel trk_pt3 2-3 14/762 | 3-4 828/842 | 4-5 558/559 | 5-10 1052/1056 | 10-40 322/323 | 40-200 7/7
+barrel EI 2-3 0/762 | 3-4 146/842 | 4-5 383/559 | 5-10 1004/1056 | 10-40 315/323 | 40-200 7/7
+barrel U 2-3 0/762 | 3-4 147/842 | 4-5 380/559 | 5-10 992/1056 | 10-40 312/323 | 40-200 7/7
+overlap trk_pt3 2-3 4/342 | 3-4 423/427 | 4-5 257/262 | 5-10 508/515 | 10-40 151/151
+overlap EI 2-3 0/342 | 3-4 128/427 | 4-5 209/262 | 5-10 496/515 | 10-40 150/151
+overlap U 2-3 0/342 | 3-4 112/427 | 4-5 176/262 | 5-10 471/515 | 10-40 146/151
+endcap trk_pt3 2-3 27/855 | 3-4 948/975 | 4-5 653/654 | 5-10 1274/1281 | 10-40 340/340 | 40-200 4/4
+endcap EI 2-3 23/855 | 3-4 827/975 | 4-5 606/654 | 5-10 1250/1281 | 10-40 339/340 | 40-200 4/4
+endcap U 2-3 25/855 | 3-4 915/975 | 4-5 644/654 | 5-10 1268/1281 | 10-40 339/340 | 40-200 4/4
+== BsToMuMu by region, pT > 3: n, seeded union, no-L1 matching, gained, lost
+barrel 2787 1855 1838 32 49
+endcap 3254 3026 3170 156 12
+overlap 1355 983 905 29 107
+== BsToMuMu barrel 3-4 GeV by sim stations reached (tp_nst_dt + tp_nst_csc): n, seeded union, no-L1 matching
+0 stations 303 0 0
+1 station 140 0 0
+>= 2 stations 399 146 147
+reachable (>= 2 stations) misses of the seeded union, by cause: {'in cone, < 2 stations pass, reaches >= 2 in sim': np.int64(145), 'no L1 muon of either kind, reaches >= 2 in sim': np.int64(104), 'tracker muon outside cone': np.int64(4)}
+of these, found by no-L1 matching, by cause: {'no L1 muon of either kind, reaches >= 2 in sim': np.int64(12), 'tracker muon outside cone': np.int64(1)}
+region edges used in the panel titles are the study region labels; counts by region column
+== MINBIAS, 5500 events (PU200 crossings), 55 files. Objects = global tracks above the threshold with >= 2 stations passing
+thr kind objects per_event events_with_>=1 fraction | objects with >=3 stations | barrel |eta|<0.83
+3 all tracks, no L1 6281 1.142 3560 0.6473 | 2577 | 210
+4 all tracks, no L1 2116 0.3847 1676 0.3047 | 917 | 162
+5 all tracks, no L1 927 0.1685 814 0.148 | 410 | 88
+7 all tracks, no L1 269 0.0489 266 0.0484 | 142 | 41
+10 all tracks, no L1 68 0.0124 68 0.0124 | 42 | 7
+15 all tracks, no L1 6 0.0011 6 0.0011 | 6 | 3
+20 all tracks, no L1 5 0.0009 5 0.0009 | 5 | 2
+30 all tracks, no L1 0 0.0 0 0.0 | 0 | 0
+3 same matching with an L1 tracker muon in the cone 1188 0.216 1061 0.1929 | 776 | 166
+4 same matching with an L1 tracker muon in the cone 473 0.086 450 0.0818 | 322 | 134
+5 same matching with an L1 tracker muon in the cone 221 0.0402 219 0.0398 | 165 | 78
+7 same matching with an L1 tracker muon in the cone 81 0.0147 81 0.0147 | 64 | 34
+10 same matching with an L1 tracker muon in the cone 25 0.0045 25 0.0045 | 24 | 7
+15 same matching with an L1 tracker muon in the cone 6 0.0011 6 0.0011 | 6 | 3
+20 same matching with an L1 tracker muon in the cone 5 0.0009 5 0.0009 | 5 | 2
+30 same matching with an L1 tracker muon in the cone 0 0.0 0 0.0 | 0 | 0
+tracks below 3 GeV with >= 2 stations (stored, not counted in any number): 18095
+truth-linked (trk_tp >= 0) among all-track objects above 3 GeV: 2 (README: truth list incomplete, origin not usable)
+all-track objects above 3 GeV by number of stations passing: {2: np.int64(3704), 3: np.int64(1338), 4: np.int64(1239)}
+all-track objects above 3 GeV by region: barrel 210 overlap 115 endcap 5585 |eta|>2.4 371
+all-track objects above 3 GeV with 1.6 < |eta| < 2.4: 5241 of 6281
+tracks above 3 GeV in all events: 365323  share passing: 0.0172
+events with 2 or more all-track objects above 3 GeV: 1717
+L1 tracker muons (fixed, bend fix) per MinBias event: mean 2.63  events with at least one: 5005 of 5500
+station windows, track pT below 15 GeV: dx 28.3 to 47.1 cm, dy 32.8 to 70.8 cm (one station has no dy cut)
+station windows, track pT above 15 GeV: dx 4.1 to 10.6 cm, dy 6.9 to 68.1 cm (one station has no dy cut)
+release standalone muon, 20 event pilot (sa-pilot2-bs20), cpu ms per event: ancientMuonSeed 0.4 standAloneMuons 47.0
+MinBias objects above 3 GeV: outside-in 286  with L1, outside-in or inside-out 1272  no L1 matching or outside-in 6341
+all-track objects above 3 GeV with |eta| < 2.4: 5910
+general tracks per MinBias event: pT > 2 mean 257.5  pT > 3 mean 66.4
+== TIMING, FastTimerService, cpu ms per event (time_thread / events), 300 events per job, 1 thread, AMD EPYC 7763
+bs300-r1 GEM segments 20.25 CSC segments 6.36 CSC rechits 4.20 GEM rechits 4.23 DT segments 3.04 RPC rechits 0.13 DT rechits 0.11 | sum 38.31 | events 300
+bs300-r2 GEM segments 19.58 CSC segments 6.13 CSC rechits 3.99 GEM rechits 3.95 DT segments 2.91 RPC rechits 0.11 DT rechits 0.07 | sum 36.73 | events 300
+ttbar300-r1 GEM segments 20.40 CSC segments 6.24 CSC rechits 4.06 GEM rechits 4.22 DT segments 3.23 RPC rechits 0.12 DT rechits 0.10 | sum 38.36 | events 300
+ttbar300-r2 GEM segments 19.41 CSC segments 5.99 CSC rechits 3.89 GEM rechits 3.95 DT segments 3.14 RPC rechits 0.10 DT rechits 0.08 | sum 36.56 | events 300
+bs300 mean of the 2 passes 19.91 6.25 4.09 4.09 2.97 0.12 0.09 37.52
+ttbar300 mean of the 2 passes 19.90 6.11 3.98 4.08 3.18 0.11 0.09 37.46

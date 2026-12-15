@@ -1,0 +1,20 @@
+<section id="trigger-choice">
+<p class="topic">Trigger choice and rate</p>
+<h2>Which reconstructed muons may fire a muon path is an open question. No rate is measured, and this MinBias sample cannot measure one.</h2>
+<table>
+<tr><th rowspan="2">Requirement on the reconstructed muon</th><th colspan="2">Prompt muons found, above 3 GeV</th><th colspan="4">MinBias events of 5500 with at least one object above</th></tr>
+<tr><th class="num">BsToMuMu, of 7396</th><th class="num">Z, of 1246</th><th class="num">3 GeV</th><th class="num">5 GeV</th><th class="num">10 GeV</th><th class="num">20 GeV</th></tr>
+<tr><td>none, every matched track</td><td class="num">5913, 80%</td><td class="num">1213, 97%</td><td class="num">3560, 65%</td><td class="num">814, 15%</td><td class="num">68, 1.2%</td><td class="num">5 events</td></tr>
+<tr><td>any L1 tracker muon within ΔR &lt; 0.025</td><td class="num">5560, 75%</td><td class="num">1171, 94%</td><td class="num">1061, 19%</td><td class="num">219, 4%</td><td class="num">25, 0.5%</td><td class="num">5 events</td></tr>
+</table>
+<ul style="margin-top:22px">
+<li>The open question is whether a muon path must match the L1 muon that fired its seed, with an HLT threshold at or above the L1 one. This is a proposal and is not decided.</li>
+<li>A match to any L1 muon does not set the rate by itself. About 90% of MinBias events have an L1 tracker muon, 2.6 per event, with both L1 fixes on.</li>
+<li>We expect our object to reject little beyond the L1 muon that fired, since both are a track confirmed in the muon system. This is inference. Isolation is not in our object yet.</li>
+<li>One event of 5500 stands for several kHz of crossings, and today's muon paths are 40 to 1100 Hz. A rate needs a much larger or L1 accepted sample and a defined path.</li>
+<li>The muon rate at HL-LHC is the concern, and it is to be controlled here.</li>
+</ul>
+<p class="source">Same tables as slides 6 and 7, same provisional cuts. The second row is inside-out with the L1 seed. <span class="nc">Not checked</span>, except the 5560 and 1171 <span class="ck">(checked)</span>.</p>
+<p class="pg">8</p>
+<aside>MinBias events with at least one object, of 5500. No L1 3560, 814, 68, 5. With the L1 tracker muon 1061, 219, 25, 5. The kHz per event is inferred from about 30 MHz of filled crossings. Path rates of 40 to 1100 Hz are from arXiv:2211.03684 through the desk study.</aside>
+</section>

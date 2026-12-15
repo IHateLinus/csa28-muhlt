@@ -1,0 +1,75 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+:root { --dark:#14213D; --light:#FBFBF8; --soft:#4A5568; --accent:#C2410C; --line:#D9DCE3; --panel:#F1F2F5; }
+section { padding:128px 128px 160px; background:var(--light); color:var(--dark); font-family:'Inter', Arial, sans-serif; font-size:28px; counter-increment: page; }
+section h1, section h2, section h3 { font-family:'Space Grotesk', Arial, sans-serif; color:var(--dark); margin:0; }
+section h2 { font-size:52px; line-height:1.1; font-weight:600; margin-bottom:40px; }
+section h3 { font-size:28px; font-weight:600; color:var(--accent); margin:0 0 12px 0; }
+section p, section li { font-size:28px; line-height:1.35; color:var(--soft); margin:0 0 12px 0; }
+section ul { margin:0; padding-left:32px; }
+.cols { display:flex; gap:64px; }
+.col { flex:1; display:flex; flex-direction:column; }
+.code { font-family:'Courier New', monospace; font-size:24px; color:var(--dark); background:var(--panel); padding:16px 20px; margin:0 0 16px 0; }
+.source { position:absolute; left:128px; bottom:64px; width:1500px; font-size:24px; color:var(--soft); margin:0; }
+.pg { position:absolute; right:128px; bottom:64px; width:80px; text-align:right; font-size:24px; color:var(--soft); margin:0; }
+.status { font-size:24px; font-weight:600; color:var(--accent); margin:0 0 24px 0; }
+table { border-collapse:collapse; }
+th, td { font-size:24px; padding:8px 18px; border-bottom:1px solid var(--line); text-align:left; color:var(--dark); }
+th { font-weight:600; }
+.cover { background:var(--dark); display:flex; flex-direction:column; justify-content:center; }
+.cover h1 { color:var(--light); font-size:80px; line-height:1.1; font-weight:600; margin-bottom:40px; width:1500px; }
+.cover p { color:#BFC8D9; font-size:32px; width:1500px; }
+.plotrow { display:flex; gap:48px; align-items:flex-start; }
+.plotrow img { flex:none; object-fit:contain; background:#FFFFFF; }
+.plotrow .col li { font-size:26px; }
+.plotcol { display:flex; flex-direction:column; }
+.plotcol img { object-fit:contain; background:#FFFFFF; }
+.plotcol li { font-size:24px; margin-bottom:8px; }
+.plotrow .col .small li { font-size:24px; }
+.small { font-size:24px; }
+.cols3 { display:flex; gap:56px; }
+
+.topic { font-size: 26px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C2410C; margin: 0 0 12px 0; }
+.fine { font-size: 24px; color: #4A5568; }
+
+/* muhlt-redesign additions */
+section { padding:88px 112px 130px; }
+section h2 { font-size:46px; margin-bottom:28px; }
+.source { left:112px; bottom:48px; width:1560px; font-size:22px; }
+.pg { right:112px; bottom:48px; }
+.fine { font-size:23px; line-height:1.35; margin:0 0 8px 0; }
+.status { font-size:23px; margin:0 0 18px 0; }
+.nc { color:#9B2C2C; font-weight:600; }
+.ck { color:#1F7A3F; font-weight:600; }
+.flow { display:flex; gap:26px; align-items:stretch; }
+.stage { flex:1; display:flex; flex-direction:column; gap:18px; }
+.stage > h3 { font-size:23px; margin:0 0 2px 0; text-transform:uppercase; letter-spacing:0.05em; color:var(--soft); }
+.box { background:var(--panel); border-left:6px solid var(--dark); padding:16px 20px; flex:1; }
+.box b { display:block; font-size:26px; color:var(--dark); margin-bottom:6px; }
+.box span { display:block; font-size:22px; line-height:1.3; color:var(--soft); }
+.box .tag { display:inline-block; margin-top:10px; font-size:19px; font-weight:600; padding:3px 10px; background:#FFFFFF; border:1px solid var(--line); color:var(--accent); }
+.box.trig { border-left-color:var(--accent); }
+.arrow { flex:none; width:30px; display:flex; align-items:center; justify-content:center; font-size:40px; color:var(--soft); }
+td.num, th.num { text-align:right; }
+ul.small li { font-size:23px; margin-bottom:6px; }
+</style></head><body><section id="trigger-choice">
+<p class="topic">Trigger choice and rate</p>
+<h2>Which reconstructed muons may fire a muon path is an open question. No rate is measured, and this MinBias sample cannot measure one.</h2>
+<table>
+<tr><th rowspan="2">Requirement on the reconstructed muon</th><th colspan="2">Prompt muons found, above 3 GeV</th><th colspan="4">MinBias events of 5500 with at least one object above</th></tr>
+<tr><th class="num">BsToMuMu, of 7396</th><th class="num">Z, of 1246</th><th class="num">3 GeV</th><th class="num">5 GeV</th><th class="num">10 GeV</th><th class="num">20 GeV</th></tr>
+<tr><td>none, every matched track</td><td class="num">5913, 80%</td><td class="num">1213, 97%</td><td class="num">3560, 65%</td><td class="num">814, 15%</td><td class="num">68, 1.2%</td><td class="num">5 events</td></tr>
+<tr><td>any L1 tracker muon within ΔR &lt; 0.025</td><td class="num">5560, 75%</td><td class="num">1171, 94%</td><td class="num">1061, 19%</td><td class="num">219, 4%</td><td class="num">25, 0.5%</td><td class="num">5 events</td></tr>
+</table>
+<ul style="margin-top:22px">
+<li>The open question is whether a muon path must match the L1 muon that fired its seed, with an HLT threshold at or above the L1 one. This is a proposal and is not decided.</li>
+<li>A match to any L1 muon does not set the rate by itself. About 90% of MinBias events have an L1 tracker muon, 2.6 per event, with both L1 fixes on.</li>
+<li>We expect our object to reject little beyond the L1 muon that fired, since both are a track confirmed in the muon system. This is inference. Isolation is not in our object yet.</li>
+<li>One event of 5500 stands for several kHz of crossings, and today's muon paths are 40 to 1100 Hz. A rate needs a much larger or L1 accepted sample and a defined path.</li>
+<li>The muon rate at HL-LHC is the concern, and it is to be controlled here.</li>
+</ul>
+<p class="source">Same tables as slides 6 and 7, same provisional cuts. The second row is inside-out with the L1 seed. <span class="nc">Not checked</span>, except the 5560 and 1171 <span class="ck">(checked)</span>.</p>
+<p class="pg">8</p>
+<aside>MinBias events with at least one object, of 5500. No L1 3560, 814, 68, 5. With the L1 tracker muon 1061, 219, 25, 5. The kHz per event is inferred from about 30 MHz of filled crossings. Path rates of 40 to 1100 Hz are from arXiv:2211.03684 through the desk study.</aside>
+</section>
+</body></html>
