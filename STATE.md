@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 15 Dec 2026 11:05 PT (session on cgpu-1)
+Last updated: 15 Dec 2026 13:3x PT (session on cgpu-1)
 
 
 ## 15 Dec 2026 session (started 06:44 PT). Read this first, then the 14 Dec handoff below
@@ -408,3 +408,20 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 18:54 PT: L1 patch test on unselected events (agent, NOT CHECKED; unmatched.csv matches its report; validation ALL OK): BsToMuMu 200 ev, MinBias 100 ev, studies/io-seed/2026-12-15-l1-patch-test Part 2. Prompt BsToMuMu found |eta|<2.4: fixed 278/397, + coord2 scale 284 (+6 -0, p 0.03), + ties keep first 281 (+3), + k unwrap 279, all three 285. Barrel 3-4 GeV fixed 4/22, + coord2 scale 8/22 (p 0.12). Unmatched: + coord2 scale BsToMuMu -2, MinBias +1; + ties keep first BsToMuMu +23, MinBias +18 (all new, endcap mostly). No variant loses a muon. A larger run (all copied BsToMuMu and MinBias) would settle coord2 scale; above 10 jobs, needs his go. Plot uses grey bars for all truth muons (against the no-grey rule, to fix).
 - 14 Dec 18:58 PT: release comparison with fake rates (agent, NOT CHECKED; I recounted efficiencies from per_muon_four.csv, all match): studies/io-match/2026-12-14-overall-eff-release-fakes/out/run-20261214-185144 (91 files, MinBias 2200 ev). Reproduces overall-eff byte for byte on the 76 files. Efficiency release (dR<0.05, same at 0.025) / outside-in / inside-out / either: BsToMuMu 1770/1446/2312/2458 of 3123, ZMM 864/1185/1171/1222 of 1246, W 456/617/615/640 of 650, Z' 266/418/423/442 of 457, SingleMuPt1000 618/754/799/825 of 844, Upsilon 341/414/479/510 of 564, EtaB 253/246/349/376 of 462. MinBias objects per event: release 0.148, outside-in 0.047, inside-out 0.214, either 0.228. Release weak in barrel (BsToMuMu 299/1207, ZMM 159/466; the L1 barrel bug). Release seeded by the released L1; inside-out and either by the fixed L1, so release vs either mixes the L1 fix and the reconstruction. Choices in its README. Follow-up after the 06:00 rerun: code/run_all.sh in that folder.
 - 14 Dec 19:08 PT: slide 2 draft v3 (decks/muhlt-strategy-2026-12-14-v3-draft, reader report reader-2026-12-14-v3.md): release column and unmatched objects per event for the four paths; title 'The union finds more muons than the release, with 1.5 times its MinBias objects'. Release and unmatched not checked. Table matches my recount. Open: 'not checked' in title or not; overlap 3-4 GeV no gain over release (55 vs 52 of 192); fraction of MinBias events with >= 1 object; paired bootstrap on the 1.5; SingleMuPt1000 1.69 muons per event (gun pairs?).
+
+## Handoff for the restart, 15 Dec 2026 afternoon (written 13:3x PT)
+His question ~13:30 "is it time to restart?" - yes (session summarized once, clock-stamp rule broken 3 times today).
+Read first: this file's 15 Dec section above, reviews/critical-review-2026-12-15.md, memory muhlt-main-story (the goal: his post-Run-3 HLT rethinking, muons are one slice).
+Running at handoff:
+- Pull/direction scan agent (started 13:16, ~2-3 h): studies/io-match/2026-12-15-pull-direction-scan/. Efficiency vs MinBias objects per pT bin x region, endcap low pT in depth (why endcap 3-4 GeV windows are 32-39 cm when p is 6-20 GeV; windows binned in p). Its report may land only in the repo README; read it there. NOT CHECKED.
+Results so far (NOT CHECKED):
+- Local reco 7 menu modules ~37 ms/ev (1 thread EPYC 7763, BsToMuMu and TTbar, 2 passes), GEM segments ~20 ms. studies/timing/2026-12-15-muon-localreco.
+- Existing standalone fit (standAloneMuons, ancientMuonSeed) 42 ms/ev, 300 BsToMuMu, out/sa-bs300-v2.
+- pT-binned windows: studies/io-match/2026-12-15-ptbinned-windows (validation exact). Odd events: BsToMuMu IO unseeded present/bins/binsxreg 2995/3091/3080 of 3720; MinBias objects/ev 1.14/1.62/1.22; 5-10 GeV 0.165/0.147/0.095; 10-200 GeV 0.011/0.005/0.004. Random-match control impossible on probe-v13 (no chamber id). DT dy windows 48-191 cm not understood.
+Deck: decks/muhlt-redesign-2026-12-15-v1-draft (16 slides; goal slide 2, design approach 4, two-paths timing diagram 6). Preview https://claude.ai/artifact/DzLtG4tV3WmDzmbDnKgFb7 (private, version before the isolation edits to slide 6; re-render with code/render.py and republish). Fresh reader not yet run on slides 2 and 6.
+Waiting on him:
+1. OK on the slide 6 diagram, then timing both chains: same 300 BsToMuMu events, today's chain (HLT_IsoMu24_FromL1TkMuon from the L1 filter, HLTMuonsSequence + HLTPhase2L3MuonGeneralTracksSequence; calo iso and TICL/PF clustering as a separate "dropped" line) and the new chain (unpack + local reco + release track-to-segment matcher on HLT global tracks as stand-in + standAloneMuons as upper bound + cone sums), two jobs at the same time, 1 thread, twice (4 jobs). Configs NOT yet built.
+2. Must a path's HLT muon match the L1 muon that fired the seed?
+3. Blind recompute of the pT-binned window tables (launch only on his word).
+4. Draft choices listed in the deck agent report (order of work on slide 11 puts our own SA last; "upper bound" wording; 3 GeV threshold inherited).
+5. Confirm TOCLUS = the HGCAL towers of his design.
