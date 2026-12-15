@@ -1,0 +1,74 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+:root { --dark:#14213D; --light:#FBFBF8; --soft:#4A5568; --accent:#C2410C; --line:#D9DCE3; --panel:#F1F2F5; }
+section { padding:128px 128px 160px; background:var(--light); color:var(--dark); font-family:'Inter', Arial, sans-serif; font-size:28px; counter-increment: page; }
+section h1, section h2, section h3 { font-family:'Space Grotesk', Arial, sans-serif; color:var(--dark); margin:0; }
+section h2 { font-size:52px; line-height:1.1; font-weight:600; margin-bottom:40px; }
+section h3 { font-size:28px; font-weight:600; color:var(--accent); margin:0 0 12px 0; }
+section p, section li { font-size:28px; line-height:1.35; color:var(--soft); margin:0 0 12px 0; }
+section ul { margin:0; padding-left:32px; }
+.cols { display:flex; gap:64px; }
+.col { flex:1; display:flex; flex-direction:column; }
+.code { font-family:'Courier New', monospace; font-size:24px; color:var(--dark); background:var(--panel); padding:16px 20px; margin:0 0 16px 0; }
+.source { position:absolute; left:128px; bottom:64px; width:1500px; font-size:24px; color:var(--soft); margin:0; }
+.pg { position:absolute; right:128px; bottom:64px; width:80px; text-align:right; font-size:24px; color:var(--soft); margin:0; }
+.status { font-size:24px; font-weight:600; color:var(--accent); margin:0 0 24px 0; }
+table { border-collapse:collapse; }
+th, td { font-size:24px; padding:8px 18px; border-bottom:1px solid var(--line); text-align:left; color:var(--dark); }
+th { font-weight:600; }
+.cover { background:var(--dark); display:flex; flex-direction:column; justify-content:center; }
+.cover h1 { color:var(--light); font-size:80px; line-height:1.1; font-weight:600; margin-bottom:40px; width:1500px; }
+.cover p { color:#BFC8D9; font-size:32px; width:1500px; }
+.plotrow { display:flex; gap:48px; align-items:flex-start; }
+.plotrow img { flex:none; object-fit:contain; background:#FFFFFF; }
+.plotrow .col li { font-size:26px; }
+.plotcol { display:flex; flex-direction:column; }
+.plotcol img { object-fit:contain; background:#FFFFFF; }
+.plotcol li { font-size:24px; margin-bottom:8px; }
+.plotrow .col .small li { font-size:24px; }
+.small { font-size:24px; }
+.cols3 { display:flex; gap:56px; }
+
+.topic { font-size: 26px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C2410C; margin: 0 0 12px 0; }
+.fine { font-size: 24px; color: #4A5568; }
+
+/* muhlt-redesign additions */
+section { padding:88px 112px 130px; }
+section h2 { font-size:46px; margin-bottom:28px; }
+.source { left:112px; bottom:48px; width:1560px; font-size:22px; }
+.pg { right:112px; bottom:48px; }
+.fine { font-size:23px; line-height:1.35; margin:0 0 8px 0; }
+.status { font-size:23px; margin:0 0 18px 0; }
+.nc { color:#9B2C2C; font-weight:600; }
+.ck { color:#1F7A3F; font-weight:600; }
+.flow { display:flex; gap:26px; align-items:stretch; }
+.stage { flex:1; display:flex; flex-direction:column; gap:18px; }
+.stage > h3 { font-size:23px; margin:0 0 2px 0; text-transform:uppercase; letter-spacing:0.05em; color:var(--soft); }
+.box { background:var(--panel); border-left:6px solid var(--dark); padding:16px 20px; flex:1; }
+.box b { display:block; font-size:26px; color:var(--dark); margin-bottom:6px; }
+.box span { display:block; font-size:22px; line-height:1.3; color:var(--soft); }
+.box .tag { display:inline-block; margin-top:10px; font-size:19px; font-weight:600; padding:3px 10px; background:#FFFFFF; border:1px solid var(--line); color:var(--accent); }
+.box.trig { border-left-color:var(--accent); }
+.arrow { flex:none; width:30px; display:flex; align-items:center; justify-content:center; font-size:40px; color:var(--soft); }
+td.num, th.num { text-align:right; }
+ul.small li { font-size:23px; margin-bottom:6px; }
+</style></head><body><section id="localreco-time">
+<p class="topic">Cost of local reconstruction</p>
+<h2>Local reconstruction alone takes about 37 ms on one free CPU thread, above the 30 ms thumb. GEM is 24 ms of it, and the present matching does not read GEM.</h2>
+<div class="plotrow">
+<img src="file:///home/users/yagil/csa28/exchange/muhlt/decks/muhlt-redesign-2026-12-15-v1-draft/assets/localreco_timing.png" alt="CPU time per event of the 7 muon local reconstruction modules for BsToMuMu and TTbar, with the 30 ms budget line" style="width:1040px;height:590px">
+<div class="col">
+<ul class="small">
+<li>This is the weak spot. The first measured step is above the whole muon budget, before unpacking, matching and the standalone muon.</li>
+<li>GEM rechits and segments take 24 ms, the GE0 station included. The present matching reads only DT and CSC, so this time is not used yet. Without GEM the sum is about 14 ms.</li>
+<li>Whether GEM is needed is open, slide 11. The options are to drop it, make it regional or move it to GPU.</li>
+<li>The units differ from the budget. Ours is one job on a nearly free EPYC 7763. The budget numbers are per stream on a fully loaded EPYC 9654 node with a GPU. The factor between them is not measured, so the comparison with 30 ms is rough.</li>
+<li>The time is the same in BsToMuMu and in TTbar. The second pass over the same events is about 4% faster in every module.</li>
+</ul>
+</div>
+</div>
+<p class="source">300 events per sample, first event included, each run twice, menu modules unchanged, input simulated digis so no unpacking. Table on backup slide 14. <span class="nc">Not checked.</span></p>
+<p class="pg">7</p>
+<aside>Source studies/timing/2026-12-15-muon-localreco, FastTimerService. The expectation was much less than 30 ms for all of muons. No GPU or vectorized version exists yet.</aside>
+</section>
+</body></html>

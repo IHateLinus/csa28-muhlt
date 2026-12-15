@@ -9,20 +9,20 @@
 </div>
 <div class="arrow">→</div>
 <div class="stage" style="flex:1.25"><h3>Local reconstruction</h3>
-<div class="box"><b>Rechits and segments</b><span>Per chamber, so it can be offloaded to GPU or vectorized on CPU. The single-thread CPU time is the number to beat.</span><span class="tag">time measured, slide 6</span></div>
+<div class="box"><b>Rechits and segments</b><span>Per chamber, so it can be offloaded to GPU or vectorized on CPU. The single-thread CPU time is the number to beat.</span><span class="tag">time measured, slide 7</span></div>
 </div>
 <div class="arrow">→</div>
 <div class="stage" style="flex:1.45"><h3>All muons, every event, no L1</h3>
-<div class="box"><b>Inside-out</b><span>Every global track above 3 GeV is matched to segments.</span><span class="tag">efficiency and MinBias measured with provisional cuts, slides 7 and 8. Time not measured</span></div>
+<div class="box"><b>Inside-out</b><span>Every global track above 3 GeV is matched to segments.</span><span class="tag">efficiency and MinBias measured with provisional cuts, slides 8 and 9. Time not measured</span></div>
 <div class="box"><b>Our own light standalone muon</b><span>Built from segments. Used outside-in and for muons beyond the tracker.</span><span class="tag">to build</span></div>
 </div>
 <div class="arrow">→</div>
 <div class="stage" style="flex:1.2"><h3>Users</h3>
-<div class="box"><b>Everything</b><span>Particle flow, MET, b-tagging and the HLT stream get all muons. The premise is that muons are rare.</span><span class="tag">premise not yet shown, slide 8</span></div>
-<div class="box trig"><b>Trigger decision, separate</b><span>Chooses which reconstructed muons may fire a muon path, for example by an L1 muon match, pT and quality. The HL-LHC muon rate is to be controlled here.</span><span class="tag">open question, slide 9</span></div>
+<div class="box"><b>Everything</b><span>Particle flow, MET, b-tagging and the HLT stream get all muons. The premise is that muons are rare.</span><span class="tag">premise not yet shown, slide 9</span></div>
+<div class="box trig"><b>Trigger decision, separate</b><span>Chooses which reconstructed muons may fire a muon path, for example by an L1 muon match, pT and quality. The HL-LHC muon rate is to be controlled here.</span><span class="tag">open question, slide 10</span></div>
 </div>
 </div>
-<p class="fine" style="margin-top:20px">Each step gets a measured time against the 30 ms muon budget. The 30 ms is an estimate and the expectation is much less. The first measured step alone is above it, slide 6.</p>
+<p class="fine" style="margin-top:20px">Each step gets a measured time against the 30 ms muon budget. The 30 ms is an estimate and the expectation is much less. The first measured step alone is above it, slide 7.</p>
 <p class="pg">4</p>
 <aside>A. Yagil, 15 Dec 2026, "we do muon reco independent of L1 seeding. but based on hits and tracks", "can do all muons all the time for everything as they are so rare", "my take is we do reco and decide which of these we trigger on", "make our own SA and time that".</aside>
 </section>

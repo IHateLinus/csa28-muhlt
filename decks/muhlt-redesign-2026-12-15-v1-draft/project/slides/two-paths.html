@@ -1,0 +1,48 @@
+<section id="two-paths">
+<p class="topic">Timing, the two paths</p>
+<h2>Today's muon chain builds its own tracks around L1. The new chain reuses the global tracks. Both are timed on the same events.</h2>
+<style>
+#two-paths .row{display:flex;align-items:stretch;gap:10px;margin-bottom:8px}
+#two-paths .lab{flex:none;width:150px;font-size:23px;font-weight:600;color:var(--dark);display:flex;align-items:center}
+#two-paths .b{flex:1;background:var(--panel);border-left:6px solid var(--dark);padding:10px 12px;font-size:19px;line-height:1.25;color:var(--soft)}
+#two-paths .b b{display:block;font-size:21px;color:var(--dark);margin-bottom:4px}
+#two-paths .b.priv{border-left-color:var(--accent)}
+#two-paths .b.shared{border-left-color:#9AA5B1;background:#EEF1F4}
+#two-paths .b.new{border-left-style:dashed}
+#two-paths .a{flex:none;width:16px;display:flex;align-items:center;font-size:28px;color:var(--soft)}
+#two-paths .t{display:inline-block;margin-top:6px;font-size:16px;font-weight:600;padding:1px 7px;background:#fff;border:1px solid var(--line);color:var(--accent)}
+</style>
+<div class="row"><div class="lab">Today<br>HLT_75e33</div>
+<div class="b"><b>Unpack</b>CSC, DT, GEM raw data<span class="t">to time</span></div><div class="a">→</div>
+<div class="b"><b>Local reco</b>rechits, segments, 7 modules<span class="t">37 ms so far</span></div><div class="a">→</div>
+<div class="b priv"><b>L2</b>seeds from L1 tracker muons, standalone fit<span class="t">to time</span></div><div class="a">→</div>
+<div class="b priv"><b>L3 inside-out</b>private pixel tracks and 2 tracking iterations around L1<span class="t">to time</span></div><div class="a">→</div>
+<div class="b priv"><b>L3 outside-in</b>private tracking from L2<span class="t">to time</span></div><div class="a">→</div>
+<div class="b priv"><b>Merge, global fit</b>muons and candidates<span class="t">to time</span></div><div class="a">→</div>
+<div class="b priv"><b>Isolation</b>private general tracks, 3 iterations<span class="t">to time</span></div>
+</div>
+<div class="row"><div class="lab">New</div>
+<div class="b"><b>Unpack</b>same modules<span class="t">to time</span></div><div class="a">→</div>
+<div class="b"><b>Local reco</b>same 7 modules<span class="t">to time</span></div><div class="a">→</div>
+<div class="b shared"><b>Global tracks</b>built once for everyone, counted in tracking time T<span class="t">not counted</span></div><div class="a">→</div>
+<div class="b new"><b>Inside-out</b>all global tracks matched to segments, no L1. Stand-in, the release's track to segment matcher<span class="t">to time, stand-in</span></div><div class="a">→</div>
+<div class="b new"><b>Standalone muon</b>ours to build. Stand-in, the release's standalone fit as an upper bound<span class="t">to time, stand-in</span></div><div class="a">→</div>
+<div class="b new"><b>Isolation</b>from global tracks<span class="t">not timed</span></div>
+</div>
+<div style="display:flex;gap:48px;margin-top:18px">
+<div style="flex:1"><h3 style="margin:0 0 6px 0">How it is timed</h3>
+<ul class="small">
+<li>Same machine, same 300 PU200 events, both jobs at the same time, one thread each, so both see the same load.</li>
+<li>Today's chain as in the menu, modules unchanged, from the L1 filter of HLT_IsoMu24 onward.</li>
+<li>Each job twice, to see the spread. CPU time per module from the framework timer.</li>
+</ul></div>
+<div style="flex:1"><h3 style="margin:0 0 6px 0">What the comparison gives</h3>
+<ul class="small">
+<li>The ratio new to today in one unit, on one machine under one load.</li>
+<li>Where today's time goes, module by module. The budget deck gives only the total.</li>
+<li>Dashed boxes are not our design yet. Their stand-ins give an upper bound.</li>
+</ul></div>
+</div>
+<p class="source">Today's chain from HLTrigger/Configuration/python/HLT_75e33 in CMSSW_20_1_0_pre5 (HLT_IsoMu24_FromL1TkMuon, HLTMuonsSequence). Orange marks muon-private tracking. Plan, no result yet.</p>
+<p class="pg">6</p>
+</section>

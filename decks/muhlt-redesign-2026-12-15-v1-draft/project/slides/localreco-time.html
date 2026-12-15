@@ -7,13 +7,13 @@
 <ul class="small">
 <li>This is the weak spot. The first measured step is above the whole muon budget, before unpacking, matching and the standalone muon.</li>
 <li>GEM rechits and segments take 24 ms, the GE0 station included. The present matching reads only DT and CSC, so this time is not used yet. Without GEM the sum is about 14 ms.</li>
-<li>Whether GEM is needed is open, slide 10. The options are to drop it, make it regional or move it to GPU.</li>
+<li>Whether GEM is needed is open, slide 11. The options are to drop it, make it regional or move it to GPU.</li>
 <li>The units differ from the budget. Ours is one job on a nearly free EPYC 7763. The budget numbers are per stream on a fully loaded EPYC 9654 node with a GPU. The factor between them is not measured, so the comparison with 30 ms is rough.</li>
 <li>The time is the same in BsToMuMu and in TTbar. The second pass over the same events is about 4% faster in every module.</li>
 </ul>
 </div>
 </div>
-<p class="source">300 events per sample, first event included, each run twice, menu modules unchanged, input simulated digis so no unpacking. Table on backup slide 13. <span class="nc">Not checked.</span></p>
-<p class="pg">6</p>
+<p class="source">300 events per sample, first event included, each run twice, menu modules unchanged, input simulated digis so no unpacking. Table on backup slide 14. <span class="nc">Not checked.</span></p>
+<p class="pg">7</p>
 <aside>Source studies/timing/2026-12-15-muon-localreco, FastTimerService. The expectation was much less than 30 ms for all of muons. No GPU or vectorized version exists yet.</aside>
 </section>
