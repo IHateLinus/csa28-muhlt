@@ -1,0 +1,17 @@
+<section id="gmt-dedup-tolerance">
+<h2>In these samples every tolerance gives the same output, and 0.001 rad keeps same-muon stubs together</h2>
+<div class="plotrow">
+<img src="/_blob/90253758704c43b5d841079df8c61701" alt="Change in KMTF SA muons, duplicates, unmatched SA muons and found muons against the tolerance, and the share of stub pairs within each tolerance, three samples" style="width:820px;height:620px">
+<div class="col">
+<ul class="small">
+<li>Top, every tolerance from 0 to pi gives the same output in each sample, so the data set no upper limit. Values other than 0.001 and 0.03 come from a python emulation of the cleaner. Not checked.</li>
+<li>Bottom, same-muon pairs all lie within 0.021 rad. Different stubs in one barrel chamber are 6 to 14% within 0.001 rad and 75 to 90% within 0.03. Different endcap stubs, none within 0.001. Not checked.</li>
+<li>No two muons share a chamber here, so the risk that a wide window merges two muons is not measured.</li>
+<li>0.001 rad is the recommended tolerance.</li>
+</ul>
+</div>
+</div>
+<p class="source">Same events and bypass as the previous slides. interStubDPhiMax is the tolerance, off is the release stub comparison. tps stubs are all stubs of one chamber in bunch crossing 0.</p>
+<p class="pg">17</p>
+<aside>The check confirmed that 0.001, 0.03 and 0.03 with eta and z cuts give identical outputs. The 67-point scan and the stub pair shares are not checked.</aside>
+</section>

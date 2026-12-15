@@ -1,0 +1,49 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+:root { --dark:#14213D; --light:#FBFBF8; --soft:#4A5568; --accent:#C2410C; --line:#D9DCE3; --panel:#F1F2F5; }
+section { padding:128px 128px 160px; background:var(--light); color:var(--dark); font-family:'Inter', Arial, sans-serif; font-size:28px; counter-increment: page; }
+section h1, section h2, section h3 { font-family:'Space Grotesk', Arial, sans-serif; color:var(--dark); margin:0; }
+section h2 { font-size:52px; line-height:1.1; font-weight:600; margin-bottom:40px; }
+section h3 { font-size:28px; font-weight:600; color:var(--accent); margin:0 0 12px 0; }
+section p, section li { font-size:28px; line-height:1.35; color:var(--soft); margin:0 0 12px 0; }
+section ul { margin:0; padding-left:32px; }
+.cols { display:flex; gap:64px; }
+.col { flex:1; display:flex; flex-direction:column; }
+.code { font-family:'Courier New', monospace; font-size:24px; color:var(--dark); background:var(--panel); padding:16px 20px; margin:0 0 16px 0; }
+.source { position:absolute; left:128px; bottom:64px; width:1500px; font-size:24px; color:var(--soft); margin:0; }
+.pg { position:absolute; right:128px; bottom:64px; width:80px; text-align:right; font-size:24px; color:var(--soft); margin:0; }
+.status { font-size:24px; font-weight:600; color:var(--accent); margin:0 0 24px 0; }
+table { border-collapse:collapse; }
+th, td { font-size:24px; padding:8px 18px; border-bottom:1px solid var(--line); text-align:left; color:var(--dark); }
+th { font-weight:600; }
+.cover { background:var(--dark); display:flex; flex-direction:column; justify-content:center; }
+.cover h1 { color:var(--light); font-size:80px; line-height:1.1; font-weight:600; margin-bottom:40px; width:1500px; }
+.cover p { color:#BFC8D9; font-size:32px; width:1500px; }
+.plotrow { display:flex; gap:48px; align-items:flex-start; }
+.plotrow img { flex:none; object-fit:contain; background:#FFFFFF; }
+.plotrow .col li { font-size:26px; }
+.plotcol { display:flex; flex-direction:column; }
+.plotcol img { object-fit:contain; background:#FFFFFF; }
+.plotcol li { font-size:24px; margin-bottom:8px; }
+.plotrow .col .small li { font-size:24px; }
+.small { font-size:24px; }
+.cols3 { display:flex; gap:56px; }
+</style></head><body><section id="tk-stub-eta">
+<h2>The L1 tracker muon matching reads barrel stub z and slope as eta, and misses two thirds of barrel muons</h2>
+<div class="plotrow">
+<img src="file:///home/users/yagil/csa28/exchange/muhlt/decks/l1-emulator-issues-2026-12-15-v6/assets/tkmu_eff_vs_pt_barrel_overlap.png" alt="Fraction of prompt BsToMuMu truth muons found by an L1 tracker muon against truth pT, barrel and overlap, for released L1, fixed L1 and fixed L1 with the coord2 scale" style="width:1040px;height:416px">
+<div class="col">
+<ul class="small">
+<li>The tracker muon builder matches L1 tracks to muon stubs. For barrel stubs it compares the track eta with the two stub eta fields, which hold the DT segment position z in cm and its slope.</li>
+<li>Our fix converts z and slope to eta for this matching only. The standalone muons, which read z and slope on purpose, are untouched.</li>
+<li>Barrel muons found go from 742 to 2083 of 3547, overlap from 983 to 1114 of 1697. The endcap is unchanged, 3723 and 3720 of 4109.</li>
+<li>Unmatched L1 tracker muons fall from 17833 to 15423 in BsToMuMu and rise from 14317 to 14435 in MinBias.</li>
+</ul>
+</div>
+</div>
+<p class="code" style="font-size:22px;margin-top:16px">Phase2L1TGMTStubProducer.cc:89-90 stub.eta1(), stub.eta2() into the tracker-muon stubs, filled with z and slope in L1TPhase2GMTBarrelStubProcessor.cc:177-183</p>
+<p class="source">RelValBsToMuMu 5087 events and RelValMinBias 5479 events, PU200, D128. Prompt truth muons above 2 GeV. Found means an L1 tracker muon within dR 0.025.</p>
+<p class="pg">18</p>
+<aside>Emulator rerun on 45 BsToMuMu and 55 MinBias files. The released rerun reproduces the stored tracker muons. All counts checked by an independent blind recomputation on 15 Dec. The plot also shows the coord2 scale of the next slide.</aside>
+</section>
+</body></html>

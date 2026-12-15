@@ -1,0 +1,19 @@
+<section id="gmt-dedup-effect">
+<h2>Cleaning by stub position removes most KMTF and OMTF duplicates and loses one muon</h2>
+<div class="plotrow">
+<img src="/_blob/eea600344fe7963246c7e96f6741c966" alt="Duplicates, efficiency and unmatched SA muons per event with the stub-position cleaning off and on, three samples" style="width:720px;height:600px">
+<div class="col">
+<ul class="small">
+<li>A tested option counts two stubs in one chamber within 0.001 rad as the same stub.</li>
+<li>Barrel duplicates fall from 27 to 19 of 251 in SingleMuPt10 and from 13 of 114 to 3 of 113 in ZMM.</li>
+<li>Unmatched SA muons per event fall from 0.188 to 0.118 in SingleMuPt10 and from 0.223 to 0.104 in ZMM. One ZMM barrel muon is lost.</li>
+<li>The duplicates that remain pair two SA muons of one track finder, KMTF with KMTF, OMTF with OMTF or EMTF++ with EMTF++, plus one OMTF and EMTF++ pair in the SingleMuPt10 overlap.</li>
+<li>From the independent check, the removed unmatched KMTF SA muons lie within 0.1 in phi of a truth muon, 35 of 35 in SingleMuPt10, 31 with eta of opposite sign. They are KMTF copies of overlap muons with a wrapped eta, issue 5 (inferred).</li>
+<li>Tested, not adopted.</li>
+</ul>
+</div>
+</div>
+<p class="source">Same events and bypass as the previous slide. In the plot, r120bz is that bypass and r120bzd1 adds the option at 0.001 rad (interStubDPhiMax).</p>
+<p class="pg">16</p>
+<aside>All numbers on this slide are checked by an independent recomputation, which agrees on every one. The link to issue 5 is inferred from the eta of these muons.</aside>
+</section>
