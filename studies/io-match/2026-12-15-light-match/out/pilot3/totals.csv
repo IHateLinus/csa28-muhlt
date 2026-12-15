@@ -1,0 +1,33 @@
+quantity,value
+pairs,12596265
+ev,5189
+mu,3720
+mu_full,3054
+mu_light,3105
+mu_both,3024
+gained overlap 3-4,22
+full barrel,965
+light barrel,953
+full overlap,499
+light overlap,535
+full endcap,1590
+light endcap,1617
+gained overlap 5-10,11
+lost barrel 3-4,20
+gained endcap 4-5,4
+gained endcap 5-10,18
+gained overlap 4-5,7
+lost barrel 4-5,5
+gained barrel 5-10,6
+gained endcap 3-4,4
+lost barrel 5-10,1
+gained barrel 10-200,2
+gained endcap 10-200,1
+gained barrel 4-5,3
+lost overlap 3-4,3
+gained barrel 3-4,3
+lost overlap 5-10,1
+mb_ev,50
+mb_full,20
+mb_light,26
+mb_both,20
