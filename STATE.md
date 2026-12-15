@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 17:30 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 17:32 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -300,3 +300,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 17:10 PT: punch-through shower study (agent, not checked; studies/io-match/2026-12-14-punchthrough-shower, out/v1). Endcap 3-10 GeV odd events: best rechit cut keeps 0.94 of real muons and removes 0.25 (11/44, >=2 stations) or 0.21 (5/24, >=3 stations, ratio hits20/hits5) of hadrons. Weak. Hadron truth via seed L1 track tp (hadrons have no tp in ntuple). Only 1 pion file in (copies of pion files 15 GB each, slow). Rerun when more pion files: code/run.sh build out/v2. Open choices 1-7 in README.
 - 14 Dec 17:28 PT: his "yes. replace read and ollow." (17:28). how-ayagil-works replaced in the org library with the never-idle line (section 5). The synced copy on this machine updates at the next sync; until then I follow the line from the source copy ~/csa28/skills-src/how-ayagil-works.
 - 14 Dec 17:30 PT, his words: "yes to look at the events missed / no to more sim hits. seems like punch through is not a big deal / hold off on the slides while we are still investigating. do a refresh when we are done for the day. shortly". [D] agent started on the muons missed by the fixed L1 (studies/io-seed/2026-12-14-l1-fix-misses). [D] no sim hits for all particles. [D] slides on hold; refresh at end of day (shortly).
+- 14 Dec 17:32 PT: his "recompute, agent." Independent recomputation started from the v13 ntuples with own code (studies/io-match/2026-12-14-postfix-recompute): L1 truth efficiency released vs fixed, inside-out found with each, MinBias inside-out per event. Outside-in (L1 SA windows) and the provisional cut values are taken as given (cut table out/cuts-for-recompute/cuts.csv), not recomputed. Production 17:31: 76 ok, 0 failed.
