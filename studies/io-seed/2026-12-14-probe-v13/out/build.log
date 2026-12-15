@@ -1,0 +1,1006 @@
+Mon Dec 14 15:57:44 PST 2026
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+>> Subsystem BigProducts built
+>> Building CMSSW version CMSSW_20_1_0_pre5 ----
+>> Creating project symlinks
+>> Entering Package Muhlt/GmtBypass
+>> Entering Package L1Trigger/Phase2L1GMT
+>> Entering Package Muhlt/Probe
+>> Compiling edm plugin src/Muhlt/GmtBypass/plugins/BypassFwdMuonTranslator.cc
+>> Compiling edm plugin src/Muhlt/GmtBypass/plugins/BypassSAMuonCleaner.cc
+>> Compiling edm plugin src/Muhlt/GmtBypass/plugins/BypassSAMuonGhostCleaner.cc
+>> Compiling edm plugin src/Muhlt/Probe/plugins/MuhltProbeNtuple.cc
+>> Compiling edm plugin src/L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTStubProducer.cc
+>> Compiling edm plugin src/L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTTkMuonProducer.cc
+>> Building shared library tmp/el8_amd64_gcc14/src/L1Trigger/Phase2L1GMT/src/L1TriggerPhase2L1GMT/libL1TriggerPhase2L1GMT.so
+>> Building edm plugin tmp/el8_amd64_gcc14/src/Muhlt/Probe/plugins/MuhltProbePlugins/libMuhltProbePlugins.so
+Leaving library rule at src/Muhlt/Probe/plugins
+In function 'g',
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:21: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  334 |     return lhs(i,0) * rhs(0,j);
+      |                     ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:21: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  334 |     return lhs(i,0) * rhs(0,j);
+      |                     ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:26,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:26,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:26,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:26,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:26,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:951:42:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:21: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  334 |     return lhs(i,0) * rhs(0,j);
+      |                     ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'Similarity' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:739:41,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:925:47:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'Similarity' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:739:41,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:925:47:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'Similarity' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:739:41,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:925:47:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'Similarity' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:739:41,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:925:47:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'Similarity' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:739:41,
+    inlined from 'updateOffline1D' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:925:47:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:21: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix35[1]' [-Warray-bounds=]
+  334 |     return lhs(i,0) * rhs(0,j);
+      |                     ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline1D':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:901:12: note: object 'H' of size 120
+  901 |   Matrix35 H;
+      |            ^
+In function 'g',
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:21: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  334 |     return lhs(i,0) * rhs(0,j);
+      |                     ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:21: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  334 |     return lhs(i,0) * rhs(0,j);
+      |                     ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:27,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:21: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  334 |     return lhs(i,0) * rhs(0,j);
+      |                     ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:26,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:26,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:26,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:26,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:26,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:248:43,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:839:48:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:21: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  334 |     return lhs(i,0) * rhs(0,j);
+      |                     ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'Similarity' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:739:41,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:784:47:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'Similarity' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:739:41,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:784:47:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'Similarity' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:739:41,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:784:47:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'Similarity' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:739:41,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:784:47:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:309:22: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  309 |     return lhs(i, I) * rhs(I , j) +
+      |                      ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+In function 'g',
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'g' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:310:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:363:35,
+    inlined from 'operator()' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/Expression.h:154:16,
+    inlined from 'Evaluate' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/HelperOps.h:61:36,
+    inlined from 'operator=' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:170:36,
+    inlined from '__ct ' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/SMatrix.icc:108:13,
+    inlined from 'Similarity' at /cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:739:41,
+    inlined from 'updateOffline' at src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:784:47:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/include/Math/MatrixFunctions.h:334:21: warning: array subscript 'const struct MatRepStd[0]' is partly outside array bounds of 'struct Matrix45[1]' [-Warray-bounds=]
+  334 |     return lhs(i,0) * rhs(0,j);
+      |                     ^
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc: In member function 'updateOffline':
+src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc:745:12: note: object 'H' of size 160
+  745 |   Matrix45 H;
+      |            ^
+@@@@ Running EDM write config for MuhltProbePlugins
+--- Registered EDM Plugin: MuhltProbePlugins
+>> Leaving Package Muhlt/Probe
+>> Package Muhlt/Probe built
+Copying tmp/el8_amd64_gcc14/src/L1Trigger/Phase2L1GMT/src/L1TriggerPhase2L1GMT/libL1TriggerPhase2L1GMT.so to productstore area:
+Leaving library rule at L1Trigger/Phase2L1GMT
+>> Building edm plugin tmp/el8_amd64_gcc14/src/Muhlt/GmtBypass/plugins/MuhltGmtBypassPlugins/libMuhltGmtBypassPlugins.so
+>> Building edm plugin tmp/el8_amd64_gcc14/src/L1Trigger/Phase2L1GMT/plugins/Phase2L1GMTPlugins/libPhase2L1GMTPlugins.so
+Leaving library rule at src/Muhlt/GmtBypass/plugins
+@@@@ Running EDM write config for MuhltGmtBypassPlugins
+muhltBypassFwdMuonTranslator
+--- Registered EDM Plugin: MuhltGmtBypassPlugins
+>> Leaving Package Muhlt/GmtBypass
+>> Package Muhlt/GmtBypass built
+>> Subsystem Muhlt built
+Leaving library rule at src/L1Trigger/Phase2L1GMT/plugins
+@@@@ Running EDM write config for Phase2L1GMTPlugins
+gmtStubs
+Phase2L1TGMTFwdMuonTranslator
+--- Registered EDM Plugin: Phase2L1GMTPlugins
+>> Leaving Package L1Trigger/Phase2L1GMT
+>> Package L1Trigger/Phase2L1GMT built
+>> Subsystem L1Trigger built
+gmake[1]: Entering directory '/ceph/users/yagil/muhlt/v13/CMSSW_20_1_0_pre5'
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+@@@@ Refreshing Plugins:edmPluginRefresh for lib/el8_amd64_gcc14
+>> Creating project symlinks
+>> Done python_symlink
+>> Compiling python3 modules cfipython/el8_amd64_gcc14
+>> Compiling python3 modules python
+>> Compiling python3 modules src/L1Trigger/Phase2L1GMT/python
+>> Plugins of all types refreshed.
+>> Done generating edm plugin poisoned information
+>> All python modules compiled
+gmake[1]: Leaving directory '/ceph/users/yagil/muhlt/v13/CMSSW_20_1_0_pre5'
+BUILD END rc=0
+Mon Dec 14 15:59:36 PST 2026

@@ -1,0 +1,42 @@
+Mon Dec 14 15:56:56 PST 2026
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+>> Subsystem BigProducts built
+>> Building CMSSW version CMSSW_20_1_0_pre5 ----
+>> Entering Package Muhlt/GmtBypass
+>> Creating project symlinks
+>> Entering Package L1Trigger/Phase2L1GMT
+>> Entering Package Muhlt/Probe
+Entering library rule at L1Trigger/Phase2L1GMT
+Entering library rule at src/L1Trigger/Phase2L1GMT/plugins
+Entering library rule at src/Muhlt/Probe/plugins
+Entering library rule at src/Muhlt/GmtBypass/plugins
+>> Compiling  src/L1Trigger/Phase2L1GMT/src/KMTF.cc
+>> Compiling  src/L1Trigger/Phase2L1GMT/src/KMTFCore.cc
+>> Compiling  src/L1Trigger/Phase2L1GMT/src/L1TPhase2GMTBarrelStubProcessor.cc
+>> Compiling  src/L1Trigger/Phase2L1GMT/src/L1TPhase2GMTEndcapStubProcessor.cc
+>> Compiling  src/L1Trigger/Phase2L1GMT/src/SAMuonCleaner.cc
+>> Compiling  src/L1Trigger/Phase2L1GMT/src/TPS.cc
+>> Compiling  src/L1Trigger/Phase2L1GMT/src/TPSAlgorithm.cc
+>> Compiling  src/L1Trigger/Phase2L1GMT/src/TrackConverter.cc
+>> Compiling edm plugin src/Muhlt/Probe/plugins/MuhltProbeNtuple.cc
+src/Muhlt/Probe/plugins/MuhltProbeNtuple.cc: In constructor 'MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet&)':
+src/Muhlt/Probe/plugins/MuhltProbeNtuple.cc:176:8: error: 'MuhltProbeNtuple::useTkFix_' will be initialized after [-Werror=reorder]
+  176 |   bool useTkFix_ = false;
+      |        ^~~~~~~~~
+src/Muhlt/Probe/plugins/MuhltProbeNtuple.cc:121:43: error:   'edm::EDGetTokenT<std::vector<l1t::io_v1::SAMuon> > MuhltProbeNtuple::kmtfSaTok_' [-Werror=reorder]
+  121 |   edm::EDGetTokenT<l1t::SAMuonCollection> kmtfSaTok_;
+      |                                           ^~~~~~~~~~
+src/Muhlt/Probe/plugins/MuhltProbeNtuple.cc:215:1: error:   when initialized here [-Werror=reorder]
+  215 | MuhltProbeNtuple::MuhltProbeNtuple(const edm::ParameterSet& p)
+      | ^~~~~~~~~~~~~~~~
+>> Compiling edm plugin src/L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTFilter.cc
+>> Compiling edm plugin src/L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTFwdMuonTranslator.cc
+>> Compiling edm plugin src/L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTKMTFProducer.cc
+cc1plus: some warnings being treated as errors
+>> Compiling edm plugin src/L1Trigger/Phase2L1GMT/plugins/Phase2L1TGMTSAMuonGhostCleaner.cc
+gmake: *** [config/SCRAM/GMake/Makefile.rules:1928: tmp/el8_amd64_gcc14/src/Muhlt/Probe/plugins/MuhltProbePlugins/MuhltProbeNtuple.cc.o] Error 1
+gmake: *** Waiting for unfinished jobs....
+gmake: *** [There are compilation/build errors. Please see the detail log above.] Error 2
+BUILD END rc=2
+Mon Dec 14 15:57:28 PST 2026

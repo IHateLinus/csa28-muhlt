@@ -1,0 +1,44 @@
+START Mon Dec 14 16:06:11 PST 2026 CMSSW_BASE /ceph/users/yagil/muhlt/v13/CMSSW_20_1_0_pre5
+muhlt v9 GMT bypass on: emtfRelsMin 120 barrelStubEtaFromZ True omtfMinStubs 2 interStubDPhiMax 0.001
+muhlt v11 inside-out matching on: hltGeneralTracks, |dx| < 50.0 cm only
+muhlt v13 fixed L1 tracker muons on: barrelTpsEtaFromZ True, l1tkfix_* from muhltTkMuonsGmtFix
+14-Dec-2026 16:06:35 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root
+14-Dec-2026 16:06:39 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root
+constructing InputMakerPhase2
+ using Phase2 DT trigger primitives
+Begin processing the 1st record. Run 1, Event 17101, LumiSection 172 on stream 0 at 14-Dec-2026 16:06:51.775 PST
+muon surfaces from geometry: MB2 r = 512.928 cm (60 chambers), MB1 r = 432.955 cm (60 chambers), ME1/2 |z| = 698.877 cm (72), ME2 |z| = 828.457 cm (108)
+Begin processing the 11th record. Run 1, Event 17111, LumiSection 172 on stream 0 at 14-Dec-2026 16:07:28.152 PST
+Begin processing the 21st record. Run 1, Event 17121, LumiSection 172 on stream 0 at 14-Dec-2026 16:07:56.183 PST
+Begin processing the 31st record. Run 1, Event 17131, LumiSection 172 on stream 0 at 14-Dec-2026 16:08:25.238 PST
+Begin processing the 41st record. Run 1, Event 17141, LumiSection 172 on stream 0 at 14-Dec-2026 16:08:58.385 PST
+Begin processing the 51st record. Run 1, Event 17151, LumiSection 172 on stream 0 at 14-Dec-2026 16:09:33.878 PST
+Begin processing the 61st record. Run 1, Event 17161, LumiSection 172 on stream 0 at 14-Dec-2026 16:10:01.351 PST
+Begin processing the 71st record. Run 1, Event 17171, LumiSection 172 on stream 0 at 14-Dec-2026 16:10:30.583 PST
+Begin processing the 81st record. Run 1, Event 17181, LumiSection 172 on stream 0 at 14-Dec-2026 16:11:02.614 PST
+Begin processing the 91st record. Run 1, Event 17191, LumiSection 172 on stream 0 at 14-Dec-2026 16:11:26.595 PST
+14-Dec-2026 16:11:50 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root
+	Command being timed: "cmsRun /home/users/yagil/csa28/exchange/muhlt/code/probe-v13/Muhlt/Probe/test/probe_cfg.py inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root maxEvents=100 outputFile=v13-mb-001505d3-n100.root ioMaxAbsDx=50 nThreads=1"
+	User time (seconds): 225.91
+	System time (seconds): 17.42
+	Percent of CPU this job got: 71%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:40.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2564868
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 155
+	Minor (reclaiming a frame) page faults: 5455688
+	Voluntary context switches: 196251
+	Involuntary context switches: 15285
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 12472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+RUN END rc=0 Mon Dec 14 16:11:51 PST 2026

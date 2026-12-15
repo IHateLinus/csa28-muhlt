@@ -1,0 +1,57 @@
+--- probe-v12/Muhlt/Probe/test/probe_cfg.py	2026-12-14 14:58:13.731759446 -0800
++++ probe-v13/Muhlt/Probe/test/probe_cfg.py	2026-12-14 15:56:26.313762795 -0800
+@@ -14,6 +14,12 @@
+ #   (A. Yagil 14 Dec ~14:04 PT: "these BGs will have a 'shower' of hits not just a segment.. so we may use these.";
+ #   14:50 PT: "finish the shower mesaure"). Reads hltDt1DRecHits (remade below, not in the RAW) and hltCsc2DRecHits
+ #   (stored in the RAW, edmDumpEventContent 14 Dec). Branches io_ch_nrh, io_ch_nrh5/10/20, io_ch_nrhz10.
++# v13 14 Dec 2026: L1 tracker muons rerun with the barrel stub eta fix, stored BESIDE the released ones
++#   (A. Yagil 14 Dec ~15:50 PT: "2. fixed L1. agree to add it in"). The GMT stub producer (patched
++#   L1Trigger/Phase2L1GMT, parameter barrelTpsEtaFromZ, studies/io-seed/2026-12-14-l1-barrel-stub-test/code/patch.diff)
++#   and the GMT tracker-muon producer are rerun from the stored inputs under new labels muhltStubsGmtFix and
++#   muhltTkMuonsGmtFix, as (b) of that test's rerun_tkmu_cfg.py. Branches l1tkfix_*, same content as l1tk_*.
++#   l1tk_* stay the stored released collection (l1tTkMuonsGmt). Switch l1TkFix=0 gives v12 (l1tkfix_* empty).
+ import FWCore.ParameterSet.Config as cms
+ from FWCore.ParameterSet.VarParsing import VarParsing
+ from Configuration.Eras.Era_Phase2C26I13M9_cff import Phase2C26I13M9
+@@ -27,6 +33,7 @@
+ opts.register('bypassInterStubDPhiMax', 0.001, VarParsing.multiplicity.singleton, VarParsing.varType.float, 'v10: inter-TF stub dphi tolerance (rad) in the cleaner, -1 = release')
+ opts.register('ioMaxAbsDx', 3.0, VarParsing.multiplicity.singleton, VarParsing.varType.float, 'v11: segment |dx| cut in cm (release 3)')
+ opts.register('ioMatch', 1, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'v11: 1 = inside-out matching, write io_*')
++opts.register('l1TkFix', 1, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'v13: 1 = rerun L1 tracker muons with barrel stub eta fix, write l1tkfix_*')
+ opts.parseArguments()
+ 
+ process = cms.Process('MUHLTPROBE', Phase2C26I13M9)
+@@ -143,6 +150,19 @@
+ else:
+     print('muhlt v11 inside-out matching off: io_* empty')
+ 
++# v13: L1 tracker muons with the barrel stub eta fix (labels new, so the stored l1tStubsGmt and l1tTkMuonsGmt read above
++# and below stay the released ones). Inputs as in the validated test: release defaults of gmtStubs (stored DT, CSC, RPC
++# trigger primitives) and gmtTkMuons (stored l1tTTTracksFromTrackletEmulation:Level1TTTracks); only srcStubs changes.
++l1TkFixTask = cms.Task()
++if opts.l1TkFix == 1:
++    from L1Trigger.Phase2L1GMT.gmt_cfi import gmtStubs, gmtTkMuons
++    process.muhltStubsGmtFix = gmtStubs.clone(barrelTpsEtaFromZ=cms.bool(True))
++    process.muhltTkMuonsGmtFix = gmtTkMuons.clone(srcStubs=cms.InputTag('muhltStubsGmtFix', 'tps', 'MUHLTPROBE'))
++    l1TkFixTask.add(process.muhltStubsGmtFix, process.muhltTkMuonsGmtFix)
++    print('muhlt v13 fixed L1 tracker muons on: barrelTpsEtaFromZ True, l1tkfix_* from muhltTkMuonsGmtFix')
++else:
++    print('muhlt v13 fixed L1 tracker muons off: l1tkfix_* empty')
++
+ process.probe = cms.EDAnalyzer('MuhltProbeNtuple',
+     ioMuons=cms.InputTag('muhltIoMuons') if opts.ioMatch == 1 else cms.InputTag(''),  # v11
+     dtRecHits=cms.InputTag('hltDt1DRecHits'),  # v12 shower measure, remade in this job
+@@ -152,6 +172,7 @@
+     l2Associator=cms.InputTag('l2MuonAssociatorByHits'),
+     hltMuons=cms.InputTag('hltPhase2L3Muons'),
+     l1TkMuons=cms.InputTag('l1tTkMuonsGmt'),
++    l1TkMuonsFix=cms.InputTag('muhltTkMuonsGmtFix', '', 'MUHLTPROBE') if opts.l1TkFix == 1 else cms.InputTag(''),  # v13
+     l1SaMuonsPrompt=cms.InputTag('l1tSAMuonsGmt', 'prompt'),
+     l1SaMuonsDisplaced=cms.InputTag('l1tSAMuonsGmt', 'displaced'),
+     l1SbMuonsPrompt=cms.InputTag('muhltSaBypass', 'prompt') if opts.saBypass == 1 else cms.InputTag(''),  # v9
+@@ -174,4 +195,4 @@
+     tpPtMin=cms.double(0.5),
+ )
+ process.p = cms.Path(process.hltTPClusterProducer + process.hltTrackAssociatorByHits
+-                     + process.hltDt1DRecHits + process.l2MuonAssociatorByHits + process.muhltKMTF + process.probe, bypassTask, ioTask)
++                     + process.hltDt1DRecHits + process.l2MuonAssociatorByHits + process.muhltKMTF + process.probe, bypassTask, ioTask, l1TkFixTask)

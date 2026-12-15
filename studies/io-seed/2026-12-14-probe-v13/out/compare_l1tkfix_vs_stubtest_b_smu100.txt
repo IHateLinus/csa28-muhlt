@@ -1,0 +1,6 @@
+ntuple /ceph/users/yagil/muhlt/probe-v13-pilot/v13-smu100-02de6b58-n100_numEvent100.root: 100 events
+csv /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-barrel-stub-test/out/SingleMuPt100/SingleMuPt100_tkmu.csv: colls ['a', 'b', 'stored'], csv charge values ['0']
+l1tk vs csv coll stored: events csv 97, ntuple 100, common 97; events with different count 0; objects compared 494, all fields equal 0; failures by field {'pt': 492, 'eta': 469, 'phi': 491}; max |diff| {'pt': 0.365, 'eta': 0.000787, 'phi': 0.0021}
+  total objects: ntuple l1tk 494, csv stored 494
+l1tkfix vs csv coll b: events csv 97, ntuple 100, common 97; events with different count 0; objects compared 453, all fields equal 0; failures by field {'pt': 451, 'eta': 426, 'phi': 450}; max |diff| {'pt': 0.365, 'eta': 0.000909, 'phi': 0.00211}
+  total objects: ntuple l1tkfix 453, csv b 453

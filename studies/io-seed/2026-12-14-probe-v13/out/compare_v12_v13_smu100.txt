@@ -1,0 +1,20 @@
+v12 /ceph/users/yagil/muhlt/probe-v13-pilot/v12-smu100-02de6b58-n100_numEvent100.root: 100 events, 161 branches
+v13 /ceph/users/yagil/muhlt/probe-v13-pilot/v13-smu100-02de6b58-n100_numEvent100.root: 100 events, 173 branches
+only in v12: []
+only in v13: ['l1tkfix_d0', 'l1tkfix_eta', 'l1tkfix_nst', 'l1tkfix_ots_eta', 'l1tkfix_ots_phi', 'l1tkfix_phi', 'l1tkfix_pt', 'l1tkfix_q', 'l1tkfix_qual', 'l1tkfix_tp', 'l1tkfix_tp_pdg', 'l1tkfix_z0']
+common events: 100 (v12 only 0, v13 only 0)
+identical branches: 161 of 161 common
+differing branches: []
+entries (all events) of some branches: l1tk_pt 494, l1sa_pt 359, l1sb_pt 368, trk_pt 185948, io_ch_trk 49763, io_seg_dx 13925, io_ch_nrh 49763, tp_pt 200
+v13 new branch l1tkfix_d0: 453 entries
+v13 new branch l1tkfix_eta: 453 entries
+v13 new branch l1tkfix_nst: 453 entries
+v13 new branch l1tkfix_ots_eta: 453 entries
+v13 new branch l1tkfix_ots_phi: 453 entries
+v13 new branch l1tkfix_phi: 453 entries
+v13 new branch l1tkfix_pt: 453 entries
+v13 new branch l1tkfix_q: 453 entries
+v13 new branch l1tkfix_qual: 453 entries
+v13 new branch l1tkfix_tp: 453 entries
+v13 new branch l1tkfix_tp_pdg: 453 entries
+v13 new branch l1tkfix_z0: 453 entries

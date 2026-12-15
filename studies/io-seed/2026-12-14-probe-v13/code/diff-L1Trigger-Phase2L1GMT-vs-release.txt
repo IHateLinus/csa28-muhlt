@@ -1,0 +1,71 @@
+@@ -1,4 +1,6 @@
+ #include <memory>
++#include <cmath>
++#include "FWCore/MessageLogger/interface/MessageLogger.h"
+ #include "FWCore/Framework/interface/Frameworkfwd.h"
+ #include "FWCore/Framework/interface/stream/EDProducer.h"
+ 
+@@ -43,6 +45,11 @@
+   L1TPhase2GMTBarrelStubProcessor* procBarrel_;
+   L1TMuon::GeometryTranslator* translator_;
+   int verbose_;
++  // l1-barrel-stub-test (muhlt, 14 Dec 2026): if true, the barrel stubs of the "tps" collection (tracker-muon matching)
++  // carry eta in stub eta units (Barrel etaLSB) in eta1 (from z and the station radius) and eta2 (from the slope k).
++  // Default false = released behaviour (DT theta z and k digis in eta1/eta2). The "kmtf" collection is never changed.
++  bool barrelTpsEtaFromZ_;
++  double barrelEtaLSB_;
+ };
+ 
+ Phase2L1TGMTStubProducer::Phase2L1TGMTStubProducer(const edm::ParameterSet& iConfig)
+@@ -54,7 +61,9 @@
+       srcRPC_(consumes<RPCDigiCollection>(iConfig.getParameter<edm::InputTag>("srcRPC"))),
+       procEndcap_(new L1TPhase2GMTEndcapStubProcessor(iConfig.getParameter<edm::ParameterSet>("Endcap"))),
+       procBarrel_(new L1TPhase2GMTBarrelStubProcessor(iConfig.getParameter<edm::ParameterSet>("Barrel"))),
+-      verbose_(iConfig.getParameter<int>("verbose")) {
++      verbose_(iConfig.getParameter<int>("verbose")),
++      barrelTpsEtaFromZ_(iConfig.getParameter<bool>("barrelTpsEtaFromZ")),
++      barrelEtaLSB_(iConfig.getParameter<edm::ParameterSet>("Barrel").getParameter<double>("etaLSB")) {
+   produces<l1t::MuonStubCollection>("kmtf");
+   produces<l1t::MuonStubCollection>("tps");
+   edm::ConsumesCollector consumesColl(consumesCollector());
+@@ -77,6 +86,21 @@
+ //
+ 
+ l1t::MuonStub Phase2L1TGMTStubProducer::convertToHybrid(const l1t::MuonStub& stub) {
++  // convertToHybrid is called only for barrel stubs (produce, loop over stubsBarrel)
++  int hwEta1 = stub.eta1();
++  int hwEta2 = stub.eta2();
++  if (barrelTpsEtaFromZ_) {
++    // l1-barrel-stub-test: offline_eta1 = z in cm, offline_eta2 = k (dz/dr), set in
++    // L1TPhase2GMTBarrelStubProcessor::buildStubwithZandkSlope. Same station radii as there.
++    static constexpr float RadiusStationPhys[] = {445., 526., 635., 730.};
++    const int st = stub.depthRegion();
++    if (st >= 1 && st <= 4) {
++      hwEta1 = int(std::asinh(stub.offline_eta1() / RadiusStationPhys[st - 1]) / barrelEtaLSB_);
++      hwEta2 = int(std::asinh(stub.offline_eta2()) / barrelEtaLSB_);
++    } else {
++      edm::LogWarning("Phase2L1TGMTStubProducer") << "FIXME barrelTpsEtaFromZ: station " << st << " out of range, eta not converted";
++    }
++  }
+   l1t::MuonStub hybrid(stub.etaRegion(),
+                        stub.phiRegion(),
+                        stub.depthRegion(),
+@@ -86,8 +110,8 @@
+                        stub.id(),
+                        stub.bxNum(),
+                        0x3,  //for track matching
+-                       stub.eta1(),
+-                       stub.eta2(),
++                       hwEta1,
++                       hwEta2,
+                        stub.etaQuality(),
+                        stub.type());
+   hybrid.setOfflineQuantities(stub.offline_coord1(), stub.offline_coord2(), stub.offline_eta1(), stub.offline_eta2());
+@@ -148,6 +172,7 @@
+   desc.add<edm::InputTag>("srcDTTheta", edm::InputTag("simDtTriggerPrimitiveDigis"));
+   desc.add<edm::InputTag>("srcDTPairs", edm::InputTag("dtTriggerPhase2PrimitivePairDigis"));
+   desc.add<edm::InputTag>("srcRPC", edm::InputTag("simMuonRPCDigis"));
++  desc.add<bool>("barrelTpsEtaFromZ", false);  // l1-barrel-stub-test, default = released behaviour
+   {
+     edm::ParameterSetDescription psd0;
+     psd0.add<unsigned int>("verbose", 0);

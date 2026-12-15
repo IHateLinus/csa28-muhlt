@@ -1,0 +1,4 @@
+ntuple /ceph/users/yagil/muhlt/probe-v13-pilot/v13-smu100-02de6b58-n100_numEvent100.root: 100 events; EDM /ceph/users/yagil/muhlt/l1test/out/SingleMuPt100-f1-100.root; EDM events not in the ntuple: 0
+l1tkfix_* vs l1tTkMuonsGmtFix (L1TEST): events 100, events with different count 0, objects EDM 453, compared 453, all 8 fields exactly equal 453, failures by field {'pt': 0, 'eta': 0, 'phi': 0, 'q': 0, 'z0': 0, 'd0': 0, 'qual': 0, 'nst': 0}
+l1tk_* vs l1tTkMuonsGmt (HLT): events 100, events with different count 0, objects EDM 494, compared 494, all 8 fields exactly equal 494, failures by field {'pt': 0, 'eta': 0, 'phi': 0, 'q': 0, 'z0': 0, 'd0': 0, 'qual': 0, 'nst': 0}
+l1tk_* vs l1tTkMuonsGmt (L1TEST): events 100, events with different count 0, objects EDM 494, compared 494, all 8 fields exactly equal 494, failures by field {'pt': 0, 'eta': 0, 'phi': 0, 'q': 0, 'z0': 0, 'd0': 0, 'qual': 0, 'nst': 0}

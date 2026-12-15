@@ -1,0 +1,133 @@
+--- probe-v12/Muhlt/Probe/plugins/MuhltProbeNtuple.cc	2026-12-14 14:58:13.461749311 -0800
++++ probe-v13/Muhlt/Probe/plugins/MuhltProbeNtuple.cc	2026-12-14 15:57:25.066964322 -0800
+@@ -29,6 +29,9 @@
+ // the left and right hypotheses, my choice); theta-superlayer (SL2) hits measure the chamber y and are counted in
+ // io_ch_nrhz10 (|y_hit - io_ch_y| < 10 cm). io_ch_nrhz10 is -1 for CSC. A missing collection or a failed geometry
+ // look-up gives a LogWarning and -1 (missing collection) or an uncounted hit (failed look-up).
++// v13 14 Dec 2026: L1 tracker muons rerun with the barrel stub eta fix, stored BESIDE the released ones (A. Yagil 14 Dec
++// ~15:50 PT: "2. fixed L1. agree to add it in"). Second set of branches l1tkfix_* from l1TkMuonsFix, filled by the same
++// code as l1tk_* (fillL1Tk below). l1tk_* stay the stored released collection. Empty when the l1TkMuonsFix tag is empty.
+ 
+ #include <cmath>
+ #include <map>
+@@ -169,6 +172,11 @@
+   std::vector<int> l1tkQ_, l1tkQual_, l1tkNSt_;
+   // truth of the L1 track of the L1 tracker muon: index in tp_ arrays (signal muon) or -1; pdgId of its TP (0: none)
+   std::vector<int> l1tkTp_, l1tkTpPdg_;
++  // v13: the same for the L1 tracker muons with the barrel stub eta fix (l1tkfix_*); not read when the tag is empty
++  bool useTkFix_ = false;
++  edm::EDGetTokenT<l1t::TrackerMuonCollection> l1TkFixTok_;
++  std::vector<float> l1tkfixPt_, l1tkfixEta_, l1tkfixPhi_, l1tkfixZ0_, l1tkfixD0_, l1tkfixOtsEta_, l1tkfixOtsPhi_;
++  std::vector<int> l1tkfixQ_, l1tkfixQual_, l1tkfixNSt_, l1tkfixTp_, l1tkfixTpPdg_;
+   // L1 standalone muons, prompt (kind 0) and displaced (kind 1). tf: l1t::tftype (0 bmtf, 1-2 omtf, 3-4 emtf)
+   std::vector<float> l1saPt_, l1saEta_, l1saPhi_, l1saZ0_, l1saD0_;
+   std::vector<int> l1saQ_, l1saQual_, l1saKind_, l1saTf_, l1saHwPt_, l1saHwEta_, l1saHwPhi_;
+@@ -235,6 +243,11 @@
+     l1SbDisplTok_ = consumes<l1t::SAMuonCollection>(p.getParameter<edm::InputTag>("l1SbMuonsDisplaced"));
+   } else
+     edm::LogWarning("MuhltProbe") << "l1SbMuonsPrompt empty: l1sb_* branches stay empty";
++  useTkFix_ = !p.getParameter<edm::InputTag>("l1TkMuonsFix").label().empty();  // v13
++  if (useTkFix_)
++    l1TkFixTok_ = consumes<l1t::TrackerMuonCollection>(p.getParameter<edm::InputTag>("l1TkMuonsFix"));
++  else  // FIXME none: switch for v12 reproduction
++    edm::LogWarning("MuhltProbe") << "l1TkMuonsFix empty: l1tkfix_* branches stay empty";
+   useIo_ = !p.getParameter<edm::InputTag>("ioMuons").label().empty();
+   if (useIo_)
+     ioTok_ = consumes<reco::MuonCollection>(p.getParameter<edm::InputTag>("ioMuons"));
+@@ -291,6 +304,10 @@
+   B("l1tk_pt", l1tkPt_); B("l1tk_eta", l1tkEta_); B("l1tk_phi", l1tkPhi_); B("l1tk_q", l1tkQ_);
+   B("l1tk_z0", l1tkZ0_); B("l1tk_d0", l1tkD0_); B("l1tk_qual", l1tkQual_); B("l1tk_nst", l1tkNSt_);
+   B("l1tk_ots_eta", l1tkOtsEta_); B("l1tk_ots_phi", l1tkOtsPhi_); B("l1tk_tp", l1tkTp_); B("l1tk_tp_pdg", l1tkTpPdg_);
++  // v13
++  B("l1tkfix_pt", l1tkfixPt_); B("l1tkfix_eta", l1tkfixEta_); B("l1tkfix_phi", l1tkfixPhi_); B("l1tkfix_q", l1tkfixQ_);
++  B("l1tkfix_z0", l1tkfixZ0_); B("l1tkfix_d0", l1tkfixD0_); B("l1tkfix_qual", l1tkfixQual_); B("l1tkfix_nst", l1tkfixNSt_);
++  B("l1tkfix_ots_eta", l1tkfixOtsEta_); B("l1tkfix_ots_phi", l1tkfixOtsPhi_); B("l1tkfix_tp", l1tkfixTp_); B("l1tkfix_tp_pdg", l1tkfixTpPdg_);
+   B("l1sa_pt", l1saPt_); B("l1sa_eta", l1saEta_); B("l1sa_phi", l1saPhi_); B("l1sa_q", l1saQ_);
+   B("l1sa_z0", l1saZ0_); B("l1sa_d0", l1saD0_); B("l1sa_qual", l1saQual_); B("l1sa_kind", l1saKind_);
+   B("l1sa_tf", l1saTf_); B("l1sa_hwpt", l1saHwPt_); B("l1sa_hweta", l1saHwEta_); B("l1sa_hwphi", l1saHwPhi_);
+@@ -397,12 +414,13 @@
+   evt_ = ev.id().event();
+   for (auto* v : {&tpPt_, &tpEta_, &tpPhi_, &tpVx_, &tpVy_, &tpVz_, &tpOtsEta_, &tpOtsPhi_, &tpOtsR_, &tpOtsZ_,
+                   &tpTrkQual_, &tpL1TrkPt_, &trkPt_, &trkEta_, &trkPhi_, &trkDxy_, &trkDz_, &trkOtsEta_, &trkOtsPhi_, &trkOtsR_,
+-                  &trkOtsZ_, &l1tkPt_, &l1tkEta_, &l1tkPhi_, &l1tkZ0_, &l1tkD0_, &l1tkOtsEta_, &l1tkOtsPhi_, &l1saPt_,
++                  &trkOtsZ_, &l1tkPt_, &l1tkEta_, &l1tkPhi_, &l1tkZ0_, &l1tkD0_, &l1tkOtsEta_, &l1tkOtsPhi_, &l1tkfixPt_, &l1tkfixEta_, &l1tkfixPhi_, &l1tkfixZ0_, &l1tkfixD0_,
++                  &l1tkfixOtsEta_, &l1tkfixOtsPhi_, &l1saPt_,
+                   &l1saEta_, &l1saPhi_, &l1saZ0_, &l1saD0_, &l1sbPt_, &l1sbEta_, &l1sbPhi_, &l1sbZ0_, &l1sbD0_, &rsaPhiV_, &rsaPhiM_, &l2Pt_, &l2Eta_, &l2Phi_,
+                   &l2OtsEta_, &l2OtsPhi_, &l2OtsR_, &l2OtsZ_, &l2TpQual_, &l3Pt_, &l3Eta_, &l3Phi_})
+     v->clear();
+   for (auto* v : {&tpQ_, &tpMotherId_, &tpTrk_, &tpNDT_, &tpNCSC_, &tpNRPC_, &tpNGEM_, &tpNME0_, &tpNStDT_,
+-                  &tpNStCSC_, &tpNStRPC_, &tpNStGEM_, &tpNL1Trk_, &trkQ_, &trkNHits_, &trkTp_, &l1tkQ_, &l1tkQual_, &l1tkNSt_, &l1tkTp_, &l1tkTpPdg_, &l1saQ_,
++                  &tpNStCSC_, &tpNStRPC_, &tpNStGEM_, &tpNL1Trk_, &trkQ_, &trkNHits_, &trkTp_, &l1tkQ_, &l1tkQual_, &l1tkNSt_, &l1tkTp_, &l1tkTpPdg_, &l1tkfixQ_, &l1tkfixQual_, &l1tkfixNSt_, &l1tkfixTp_, &l1tkfixTpPdg_, &l1saQ_,
+                   &l1saQual_, &l1saKind_, &l1saTf_, &l1saHwPt_, &l1saHwEta_, &l1saHwPhi_, &l1sbQ_, &l1sbQual_, &l1sbKind_, &l1sbTf_,
+                   &l1sbHwPt_, &l1sbHwEta_, &l1sbHwPhi_, &rsaHwPt_, &rsaHwEta_,
+                   &rsaHwPhi_, &rsaCurvV_, &rsaNStub_, &l2Q_, &l2NHits_, &l2Tp_, &l2TpPdg_, &l3Q_, &l3Type_})
+@@ -650,33 +668,44 @@
+   }
+ 
+   // L1 tracker muons: helix from (0,0,z0) with the L1 kinematics
+-  for (const auto& m : ev.get(l1TkTok_)) {
+-    int l1tp = -1, l1pdg = 0;
+-    if (m.trkPtr().isNonnull()) {
+-      const TrackingParticlePtr& tpp = l1TrkAssoc.findTrackingParticlePtr(m.trkPtr());
+-      if (tpp.isNonnull()) {
+-        l1pdg = tpp->pdgId();
+-        if (tpp.id() == tpH.id())
+-          l1tp = tpIndexOfKey[tpp.key()];
+-        else
+-          edm::LogWarning("MuhltProbe") << "L1 track truth points to another TP collection; l1tk_tp left -1";  // FIXME if seen
++  // v13: the fill code is a lambda, used for l1tk_* (stored, released) and l1tkfix_* (barrel stub eta fix)
++  auto fillL1Tk = [&](const l1t::TrackerMuonCollection& coll, std::vector<float>& vPt, std::vector<float>& vEta,
++                      std::vector<float>& vPhi, std::vector<int>& vQ, std::vector<float>& vZ0, std::vector<float>& vD0,
++                      std::vector<int>& vQual, std::vector<int>& vNSt, std::vector<float>& vOtsEta,
++                      std::vector<float>& vOtsPhi, std::vector<int>& vTp, std::vector<int>& vTpPdg) {
++    for (const auto& m : coll) {
++      int l1tp = -1, l1pdg = 0;
++      if (m.trkPtr().isNonnull()) {
++        const TrackingParticlePtr& tpp = l1TrkAssoc.findTrackingParticlePtr(m.trkPtr());
++        if (tpp.isNonnull()) {
++          l1pdg = tpp->pdgId();
++          if (tpp.id() == tpH.id())
++            l1tp = tpIndexOfKey[tpp.key()];
++          else
++            edm::LogWarning("MuhltProbe") << "L1 track truth points to another TP collection; l1tk_tp left -1";  // FIXME if seen
++        }
+       }
++      vTp.push_back(l1tp);
++      vTpPdg.push_back(l1pdg);
++      vPt.push_back(m.phPt());
++      vEta.push_back(m.phEta());
++      vPhi.push_back(m.phPhi());
++      vQ.push_back(m.phCharge());
++      vZ0.push_back(m.phZ0());
++      vD0.push_back(m.phD0());
++      vQual.push_back(m.hwQual());
++      vNSt.push_back(m.numberOfStations());
++      float e, f, r, z;
++      toOTS(ftsFromKinematics(m.phPt(), m.phEta(), m.phPhi(), m.phCharge(), 0, 0, m.phZ0(), field), prop, e, f, r, z);
++      vOtsEta.push_back(e);
++      vOtsPhi.push_back(f);
+     }
+-    l1tkTp_.push_back(l1tp);
+-    l1tkTpPdg_.push_back(l1pdg);
+-    l1tkPt_.push_back(m.phPt());
+-    l1tkEta_.push_back(m.phEta());
+-    l1tkPhi_.push_back(m.phPhi());
+-    l1tkQ_.push_back(m.phCharge());
+-    l1tkZ0_.push_back(m.phZ0());
+-    l1tkD0_.push_back(m.phD0());
+-    l1tkQual_.push_back(m.hwQual());
+-    l1tkNSt_.push_back(m.numberOfStations());
+-    float e, f, r, z;
+-    toOTS(ftsFromKinematics(m.phPt(), m.phEta(), m.phPhi(), m.phCharge(), 0, 0, m.phZ0(), field), prop, e, f, r, z);
+-    l1tkOtsEta_.push_back(e);
+-    l1tkOtsPhi_.push_back(f);
+-  }
++  };
++  fillL1Tk(ev.get(l1TkTok_), l1tkPt_, l1tkEta_, l1tkPhi_, l1tkQ_, l1tkZ0_, l1tkD0_, l1tkQual_, l1tkNSt_, l1tkOtsEta_,
++           l1tkOtsPhi_, l1tkTp_, l1tkTpPdg_);
++  if (useTkFix_)  // v13
++    fillL1Tk(ev.get(l1TkFixTok_), l1tkfixPt_, l1tkfixEta_, l1tkfixPhi_, l1tkfixQ_, l1tkfixZ0_, l1tkfixD0_, l1tkfixQual_,
++             l1tkfixNSt_, l1tkfixOtsEta_, l1tkfixOtsPhi_, l1tkfixTp_, l1tkfixTpPdg_);
+   // L1 standalone muons, as stored (v7: no swim; barrel phi is at muon station 1)
+   int kind = 0;
+   for (const auto& tok : {l1SaPromptTok_, l1SaDisplTok_}) {

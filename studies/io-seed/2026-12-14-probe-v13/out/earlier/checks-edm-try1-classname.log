@@ -1,0 +1,15 @@
+Mon Dec 14 16:06:45 PST 2026
+Traceback (most recent call last):
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-probe-v13/code/compare_fix_edm.py", line 24, in <module>
+    handles = {k: Handle('std::vector<l1t::TrackerMuon>') for k in colls}
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 65, in __init__
+  File "<string>", line 97, in _resetWrapper
+  File "/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/lib/cppyy/_cpython_cppyy.py", line 146, in __call__
+    return self.__getitem__(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cvmfs/cms.cern.ch/el8_amd64_gcc14/lcg/root/6.40.05-55b66516253969382b8376ecceb14d64/lib/cppyy/_cpython_cppyy.py", line 89, in __getitem__
+    pyclass = _backend.MakeCppTemplateClass(*newargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'edm::Wrapper<std::vector<l1t::TrackerMuon>>' is not a known C++ class
+CHECKS END rc=1 Mon Dec 14 16:06:49 PST 2026
