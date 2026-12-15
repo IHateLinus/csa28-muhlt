@@ -1,0 +1,37 @@
+<section id="barrel-lowpt-background" class="backup">
+<style>
+#barrel-lowpt-background{padding:72px 96px 96px}
+#barrel-lowpt-background h2{margin:0 0 20px}
+#barrel-lowpt-background .row img{width:1060px;height:574px;object-fit:contain;background:#FFFFFF}
+#barrel-lowpt-background li{font-size:23px;line-height:1.28;margin:0 0 8px}
+#barrel-lowpt-background th,#barrel-lowpt-background td{font-size:22px;padding:5px 18px}
+#barrel-lowpt-background .tag{font-size:24px;font-weight:600;color:#9B2C2C;margin:0 0 10px}
+#barrel-lowpt-background .cond{font-size:19px;line-height:1.3;padding-right:48px}
+#barrel-lowpt-background .pg{right:96px;bottom:28px}
+#barrel-lowpt-background h2{font-size:44px}
+</style>
+<h2>The fix recovers barrel muons above 3 GeV at the same MinBias background</h2>
+<div class="row" style="gap:36px">
+<img src="assets/BsToMuMu_eff_vs_pt_barrel.png" alt="BsToMuMu barrel, fraction of muons with an L1 tracker muon versus generated pT">
+<div style="flex:1">
+<p class="tag">Not checked</p>
+<table style="margin-top:0;width:100%">
+<tr><th>BsToMuMu barrel<br>muon pT [GeV]</th><th>released</th><th>fixed</th></tr>
+<tr><td>below 2</td><td>0/13</td><td>0/13</td></tr>
+<tr><td>2 to 3</td><td>0/39</td><td>0/39</td></tr>
+<tr><td>3 to 5</td><td>4/41</td><td>21/41</td></tr>
+<tr><td>5 to 10</td><td>13/40</td><td>39/40</td></tr>
+<tr><td>above 10</td><td>4/14</td><td>12/14</td></tr>
+</table>
+<p style="font-size:22px;margin-top:14px">No barrel muon found by released L1 is lost with the fix.</p>
+</div>
+</div>
+<ul style="margin-top:18px">
+<li>Below 3 GeV nothing changes. These muons stop before the muon stations. In another BsToMuMu sample of 500 events, none of 80 barrel muons of 2 to 3 GeV leaves a hit in any DT station (recomputed independently).</li>
+<li>Half of the 3 to 5 GeV muons are still not found. Why is not yet studied.</li>
+<li>MinBias L1 tracker muons with no generated muon, 2.66 per event in released L1 and 2.68 with the fix. No material difference. Some move from the endcap to the overlap, which rises from 18 to 29 in 200 events.</li>
+</ul>
+<p class="cond">Not checked. CMSSW_20_1_0_pre5, PU200, D128. BsToMuMu and MinBias, 200 events each. Barrel |η| &lt; 0.83 and pT of the generated muon. Found as on the previous slide. In MinBias, L1 tracker muons with no generated muon include real muons from pion and kaon decays and from pileup. MinBias difference +0.025 per event, 68% bootstrap interval 0.000 to 0.055. Released L1 reproduces the stored L1 tracker muons exactly in all four files. In the plot, released rerun is released L1 and patched barrel stub eta is the fix.</p>
+<p class="pg">4</p>
+<aside>The fix recovers barrel muons from 3 GeV up and nothing below, where the muons do not reach the muon stations. Not checked yet. Sources studies/io-seed/2026-12-14-l1-barrel-stub-test-v2 and, for the DT hits, 2026-12-14-barrel-seeding, whose 500-event sample counts muons with a general track and bins them in its pT.</aside>
+</section>

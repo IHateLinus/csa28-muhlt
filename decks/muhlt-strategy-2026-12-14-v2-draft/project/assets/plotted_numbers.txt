@@ -1,0 +1,83 @@
+events per sample {'BsToMuMu': 1649, 'ZMM': 853, 'WToMuNu': 1000, 'Upsilon1S': 309, 'EtaBToJpsiJpsi': 206, 'ZpToMM_m6000': 250, 'SingleMuPt1000': 500}
+files per sample {'BsToMuMu': 15, 'ZMM': 10, 'WToMuNu': 10, 'Upsilon1S': 10, 'EtaBToJpsiJpsi': 10, 'ZpToMM_m6000': 5, 'SingleMuPt1000': 5, 'MinBias': 11}
+plot 1, BsToMuMu, k/n per region and truth pT bin
+  barrel under 3 outside-in 0/241
+  barrel 3-4 outside-in 11/274
+  barrel 4-5 outside-in 46/191
+  barrel 5-10 outside-in 269/354
+  barrel 10-40 outside-in 105/115
+  barrel 40-200 outside-in 2/2
+  barrel over 200 outside-in 0/0
+  barrel under 3 inside-out 0/241
+  barrel 3-4 inside-out 42/274
+  barrel 4-5 inside-out 118/191
+  barrel 5-10 inside-out 317/354
+  barrel 10-40 inside-out 105/115
+  barrel 40-200 inside-out 2/2
+  barrel over 200 inside-out 0/0
+  barrel under 3 either (union) 0/241
+  barrel 3-4 either (union) 48/274
+  barrel 4-5 either (union) 125/191
+  barrel 5-10 either (union) 336/354
+  barrel 10-40 either (union) 112/115
+  barrel 40-200 either (union) 2/2
+  barrel over 200 either (union) 0/0
+  overlap under 3 outside-in 0/97
+  overlap 3-4 outside-in 22/149
+  overlap 4-5 outside-in 46/88
+  overlap 5-10 outside-in 148/170
+  overlap 10-40 outside-in 44/47
+  overlap 40-200 outside-in 0/0
+  overlap over 200 outside-in 0/0
+  overlap under 3 inside-out 0/97
+  overlap 3-4 inside-out 30/149
+  overlap 4-5 inside-out 54/88
+  overlap 5-10 inside-out 148/170
+  overlap 10-40 inside-out 41/47
+  overlap 40-200 inside-out 0/0
+  overlap over 200 inside-out 0/0
+  overlap under 3 either (union) 0/97
+  overlap 3-4 either (union) 46/149
+  overlap 4-5 either (union) 68/88
+  overlap 5-10 either (union) 166/170
+  overlap 10-40 either (union) 47/47
+  overlap 40-200 either (union) 0/0
+  overlap over 200 either (union) 0/0
+  endcap under 3 outside-in 0/273
+  endcap 3-4 outside-in 19/301
+  endcap 4-5 outside-in 38/203
+  endcap 5-10 outside-in 275/428
+  endcap 10-40 outside-in 97/102
+  endcap 40-200 outside-in 2/3
+  endcap over 200 outside-in 0/0
+  endcap under 3 inside-out 4/273
+  endcap 3-4 inside-out 253/301
+  endcap 4-5 inside-out 187/203
+  endcap 5-10 inside-out 402/428
+  endcap 10-40 inside-out 95/102
+  endcap 40-200 inside-out 2/3
+  endcap over 200 inside-out 0/0
+  endcap under 3 either (union) 4/273
+  endcap 3-4 either (union) 257/301
+  endcap 4-5 either (union) 190/203
+  endcap 5-10 either (union) 418/428
+  endcap 10-40 either (union) 102/102
+  endcap 40-200 either (union) 3/3
+  endcap over 200 either (union) 0/0
+plot 2 left, all regions, truth pT > 3: n, outside-in found, recovered by inside-out, neither
+  ZMM n 1246  1185 37 24
+  WToMuNu n 650  617 23 10
+  ZpToMM_m6000 n 457  418 24 15
+  SingleMuPt1000 n 844  754 71 19
+  Upsilon1S n 564  414 96 54
+  EtaBToJpsiJpsi n 462  246 130 86
+  BsToMuMu n 2427  1124 796 507
+plot 2 right, BsToMuMu all regions, muons missed by both, per truth pT bin, by cause group
+  under 3 total 607 groups [7, 0, 0, 0, 600]
+  under 3: no track or track pT <= 3 GeV 600 of 607
+  3-4 total 373 groups [155, 101, 32, 69, 16]
+  4-5 total 99 groups [7, 41, 3, 42, 6]
+  5-10 total 32 groups [1, 13, 1, 8, 9]
+  10-40 total 3 groups [0, 0, 1, 2, 0]
+  40-200 total 0 groups [0, 0, 0, 0, 0]
+  over 200 total 0 groups [0, 0, 0, 0, 0]
