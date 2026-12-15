@@ -58,6 +58,10 @@ def main():
             b64 = base64.b64encode(open(im['png'], 'rb').read()).decode()
             out.append(f'<figure><img src="data:image/png;base64,{b64}" alt="{html.escape(im["caption"])}">'
                        f'<figcaption>{html.escape(im["caption"])}</figcaption></figure>')
+        for tx in it.get('texts', []):  # full text of a report, folded (15 Dec 2026)
+            body = html.escape(open(tx['file']).read())
+            out.append(f'<details><summary>{html.escape(tx["caption"])}</summary>'
+                       f'<pre style="white-space:pre;overflow-x:auto;font-size:13px">{body}</pre></details>')
         out.append('</section>')
     out.append('</body></html>')
     open(sys.argv[2], 'w').write('\n'.join(out))
