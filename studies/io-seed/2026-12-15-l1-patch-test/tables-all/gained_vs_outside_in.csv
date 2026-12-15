@@ -1,0 +1,21 @@
+variant,coll,region,gained,in_overall_eff,found_by_outside_in,new_to_union_upper
+released L1,rel,barrel,15,15,1,14
+released L1,rel,overlap,11,11,6,5
+released L1,rel,endcap,3,3,1,2
+released L1,rel,all,29,29,8,21
+fixed L1 + coord2 scale,c1,barrel,65,65,16,49
+fixed L1 + coord2 scale,c1,overlap,29,29,15,14
+fixed L1 + coord2 scale,c1,endcap,0,0,0,0
+fixed L1 + coord2 scale,c1,all,94,94,31,63
+fixed L1 + ties keep first,c2,barrel,25,25,8,17
+fixed L1 + ties keep first,c2,overlap,14,14,8,6
+fixed L1 + ties keep first,c2,endcap,42,42,5,37
+fixed L1 + ties keep first,c2,all,85,81,21,60
+fixed L1 + k unwrap,c3,barrel,5,5,0,5
+fixed L1 + k unwrap,c3,overlap,11,11,1,10
+fixed L1 + k unwrap,c3,endcap,0,0,0,0
+fixed L1 + k unwrap,c3,all,16,16,1,15
+fixed L1 + all three,c4,barrel,78,78,20,58
+fixed L1 + all three,c4,overlap,44,44,22,22
+fixed L1 + all three,c4,endcap,42,42,5,37
+fixed L1 + all three,c4,all,168,164,47,117
