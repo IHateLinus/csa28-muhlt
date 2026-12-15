@@ -26,3 +26,6 @@ th { font-weight:600; }
 .plotrow .col .small li { font-size:24px; }
 .small { font-size:24px; }
 .cols3 { display:flex; gap:56px; }
+
+.topic { font-size: 26px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C2410C; margin: 0 0 12px 0; }
+.fine { font-size: 24px; color: #4A5568; }
