@@ -1,0 +1,62 @@
+Type                                  Module               Label     Process    
+--------------------------------------------------------------------------------
+ROOT::Math::PositionVector3D<ROOT::Math::Cartesian3D<float>,ROOT::Math::DefaultCoordinateSystemTag>    "genParticles"       "xyz0"    "HLT"      
+float                                 "genParticles"       "t0"      "HLT"      
+vector<int>                           "genParticles"       ""        "HLT"      
+vector<l1t::io_v1::MuonStub>          "l1tStubsGmt"        "kmtf"    "HLT"      
+vector<l1t::io_v1::MuonStub>          "l1tStubsGmt"        "tps"     "HLT"      
+vector<l1t::io_v1::TrackerMuon>       "l1tTkMuonsGmt"      ""        "HLT"      
+vector<reco::io_v1::GenParticle>      "genParticles"       ""        "HLT"      
+edm::TriggerResults                   "TriggerResults"     ""        "L1TEST"   
+vector<l1t::io_v1::MuonStub>          "l1tStubsGmt"        "kmtf"    "L1TEST"   
+vector<l1t::io_v1::MuonStub>          "l1tStubsGmtFix"     "kmtf"    "L1TEST"   
+vector<l1t::io_v1::MuonStub>          "l1tStubsGmt"        "tps"     "L1TEST"   
+vector<l1t::io_v1::MuonStub>          "l1tStubsGmtFix"     "tps"     "L1TEST"   
+vector<l1t::io_v1::TrackerMuon>       "l1tTkMuonsGmt"      ""        "L1TEST"   
+vector<l1t::io_v1::TrackerMuon>       "l1tTkMuonsGmtFix"   ""        "L1TEST"   
+/ceph/users/yagil/muhlt/probe-v13-pilot/v13-smu100-02de6b58-n100_numEvent100.root 100 173
+['evt', 'gt_name', 'gt_pass', 'io_ch_det', 'io_ch_edgex', 'io_ch_edgey', 'io_ch_nrh', 'io_ch_nrh10', 'io_ch_nrh20', 'io_ch_nrh5', 'io_ch_nrhz10', 'io_ch_nseg', 'io_ch_ring', 'io_ch_st', 'io_ch_trk', 'io_ch_x', 'io_ch_xerr', 'io_ch_y', 'io_ch_yerr', 'io_seg_ch', 'io_seg_dx', 'io_seg_dy', 'io_seg_hasphi', 'io_seg_haszed', 'io_seg_mask', 'io_seg_nhit', 'io_seg_nown', 'io_seg_pullx', 'io_seg_pully', 'io_seg_tp', 'l1sa_d0', 'l1sa_eta', 'l1sa_hweta', 'l1sa_hwphi', 'l1sa_hwpt', 'l1sa_kind', 'l1sa_phi', 'l1sa_pt', 'l1sa_q', 'l1sa_qual', 'l1sa_tf', 'l1sa_z0', 'l1sb_d0', 'l1sb_eta', 'l1sb_hweta', 'l1sb_hwphi', 'l1sb_hwpt', 'l1sb_kind', 'l1sb_phi', 'l1sb_pt', 'l1sb_q', 'l1sb_qual', 'l1sb_tf', 'l1sb_z0', 'l1tk_d0', 'l1tk_eta', 'l1tk_nst', 'l1tk_ots_eta', 'l1tk_ots_phi', 'l1tk_phi', 'l1tk_pt', 'l1tk_q', 'l1tk_qual', 'l1tk_tp', 'l1tk_tp_pdg', 'l1tk_z0', 'l1tkfix_d0', 'l1tkfix_eta', 'l1tkfix_nst', 'l1tkfix_ots_eta', 'l1tkfix_ots_phi', 'l1tkfix_phi', 'l1tkfix_pt', 'l1tkfix_q', 'l1tkfix_qual', 'l1tkfix_tp', 'l1tkfix_tp_pdg', 'l1tkfix_z0', 'l2_eta', 'l2_nhits', 'l2_ots_eta', 'l2_ots_phi', 'l2_ots_r', 'l2_ots_z', 'l2_phi', 'l2_pt', 'l2_q', 'l2_tp', 'l2_tp_pdg', 'l2_tp_qual', 'l3_eta', 'l3_phi', 'l3_pt', 'l3_q', 'l3_type', 'lumi', 'rsa_curvv', 'rsa_hweta', 'rsa_hwphi', 'rsa_hwpt', 'rsa_nstub', 'rsa_phim', 'rsa_phiv', 'run', 'tp_csc1_eta', 'tp_csc1_phi', 'tp_csc1_r', 'tp_csc1_z', 'tp_csc2_eta', 'tp_csc2_phi', 'tp_csc2_r', 'tp_csc2_z', 'tp_dt1_eta', 'tp_dt1_phi', 'tp_dt1_r', 'tp_dt1_z', 'tp_dt2_eta', 'tp_dt2_phi', 'tp_dt2_r', 'tp_dt2_z', 'tp_eta', 'tp_l1trk_pt', 'tp_motherId', 'tp_ncsc', 'tp_ndt', 'tp_ngem', 'tp_nl1trk', 'tp_nme0', 'tp_nrpc', 'tp_nst_csc', 'tp_nst_dt', 'tp_nst_gem', 'tp_nst_rpc', 'tp_ots_eta', 'tp_ots_phi', 'tp_ots_r', 'tp_ots_z', 'tp_phi', 'tp_pt', 'tp_q', 'tp_trk', 'tp_trk_qual', 'tp_vx', 'tp_vy', 'tp_vz', 'trk_dxy', 'trk_dz', 'trk_eta', 'trk_mb1_eta', 'trk_mb1_phi', 'trk_mb1_r', 'trk_mb1_z', 'trk_mb2_eta', 'trk_mb2_phi', 'trk_mb2_r', 'trk_mb2_z', 'trk_me1_eta', 'trk_me1_phi', 'trk_me1_r', 'trk_me1_z', 'trk_me2_eta', 'trk_me2_phi', 'trk_me2_r', 'trk_me2_z', 'trk_nhits', 'trk_ots_eta', 'trk_ots_phi', 'trk_ots_r', 'trk_ots_z', 'trk_phi', 'trk_pt', 'trk_q', 'trk_tp']
+run uint32_t
+lumi uint32_t
+evt uint64_t
+l1tk_pt std::vector<float>
+l1tk_eta std::vector<float>
+l1tk_phi std::vector<float>
+l1tk_q std::vector<int32_t>
+l1tk_z0 std::vector<float>
+l1tk_d0 std::vector<float>
+l1tk_qual std::vector<int32_t>
+l1tk_nst std::vector<int32_t>
+l1tk_ots_eta std::vector<float>
+l1tk_ots_phi std::vector<float>
+l1tk_tp std::vector<int32_t>
+l1tk_tp_pdg std::vector<int32_t>
+l1tkfix_pt std::vector<float>
+l1tkfix_eta std::vector<float>
+l1tkfix_phi std::vector<float>
+l1tkfix_q std::vector<int32_t>
+l1tkfix_z0 std::vector<float>
+l1tkfix_d0 std::vector<float>
+l1tkfix_qual std::vector<int32_t>
+l1tkfix_nst std::vector<int32_t>
+l1tkfix_ots_eta std::vector<float>
+l1tkfix_ots_phi std::vector<float>
+l1tkfix_tp std::vector<int32_t>
+l1tkfix_tp_pdg std::vector<int32_t>
+/ceph/users/yagil/muhlt/probe-v13-pilot/v12-smu100-02de6b58-n100_numEvent100.root 100 161
+['evt', 'gt_name', 'gt_pass', 'io_ch_det', 'io_ch_edgex', 'io_ch_edgey', 'io_ch_nrh', 'io_ch_nrh10', 'io_ch_nrh20', 'io_ch_nrh5', 'io_ch_nrhz10', 'io_ch_nseg', 'io_ch_ring', 'io_ch_st', 'io_ch_trk', 'io_ch_x', 'io_ch_xerr', 'io_ch_y', 'io_ch_yerr', 'io_seg_ch', 'io_seg_dx', 'io_seg_dy', 'io_seg_hasphi', 'io_seg_haszed', 'io_seg_mask', 'io_seg_nhit', 'io_seg_nown', 'io_seg_pullx', 'io_seg_pully', 'io_seg_tp', 'l1sa_d0', 'l1sa_eta', 'l1sa_hweta', 'l1sa_hwphi', 'l1sa_hwpt', 'l1sa_kind', 'l1sa_phi', 'l1sa_pt', 'l1sa_q', 'l1sa_qual', 'l1sa_tf', 'l1sa_z0', 'l1sb_d0', 'l1sb_eta', 'l1sb_hweta', 'l1sb_hwphi', 'l1sb_hwpt', 'l1sb_kind', 'l1sb_phi', 'l1sb_pt', 'l1sb_q', 'l1sb_qual', 'l1sb_tf', 'l1sb_z0', 'l1tk_d0', 'l1tk_eta', 'l1tk_nst', 'l1tk_ots_eta', 'l1tk_ots_phi', 'l1tk_phi', 'l1tk_pt', 'l1tk_q', 'l1tk_qual', 'l1tk_tp', 'l1tk_tp_pdg', 'l1tk_z0', 'l2_eta', 'l2_nhits', 'l2_ots_eta', 'l2_ots_phi', 'l2_ots_r', 'l2_ots_z', 'l2_phi', 'l2_pt', 'l2_q', 'l2_tp', 'l2_tp_pdg', 'l2_tp_qual', 'l3_eta', 'l3_phi', 'l3_pt', 'l3_q', 'l3_type', 'lumi', 'rsa_curvv', 'rsa_hweta', 'rsa_hwphi', 'rsa_hwpt', 'rsa_nstub', 'rsa_phim', 'rsa_phiv', 'run', 'tp_csc1_eta', 'tp_csc1_phi', 'tp_csc1_r', 'tp_csc1_z', 'tp_csc2_eta', 'tp_csc2_phi', 'tp_csc2_r', 'tp_csc2_z', 'tp_dt1_eta', 'tp_dt1_phi', 'tp_dt1_r', 'tp_dt1_z', 'tp_dt2_eta', 'tp_dt2_phi', 'tp_dt2_r', 'tp_dt2_z', 'tp_eta', 'tp_l1trk_pt', 'tp_motherId', 'tp_ncsc', 'tp_ndt', 'tp_ngem', 'tp_nl1trk', 'tp_nme0', 'tp_nrpc', 'tp_nst_csc', 'tp_nst_dt', 'tp_nst_gem', 'tp_nst_rpc', 'tp_ots_eta', 'tp_ots_phi', 'tp_ots_r', 'tp_ots_z', 'tp_phi', 'tp_pt', 'tp_q', 'tp_trk', 'tp_trk_qual', 'tp_vx', 'tp_vy', 'tp_vz', 'trk_dxy', 'trk_dz', 'trk_eta', 'trk_mb1_eta', 'trk_mb1_phi', 'trk_mb1_r', 'trk_mb1_z', 'trk_mb2_eta', 'trk_mb2_phi', 'trk_mb2_r', 'trk_mb2_z', 'trk_me1_eta', 'trk_me1_phi', 'trk_me1_r', 'trk_me1_z', 'trk_me2_eta', 'trk_me2_phi', 'trk_me2_r', 'trk_me2_z', 'trk_nhits', 'trk_ots_eta', 'trk_ots_phi', 'trk_ots_r', 'trk_ots_z', 'trk_phi', 'trk_pt', 'trk_q', 'trk_tp']
+run uint32_t
+lumi uint32_t
+evt uint64_t
+l1tk_pt std::vector<float>
+l1tk_eta std::vector<float>
+l1tk_phi std::vector<float>
+l1tk_q std::vector<int32_t>
+l1tk_z0 std::vector<float>
+l1tk_d0 std::vector<float>
+l1tk_qual std::vector<int32_t>
+l1tk_nst std::vector<int32_t>
+l1tk_ots_eta std::vector<float>
+l1tk_ots_phi std::vector<float>
+l1tk_tp std::vector<int32_t>
+l1tk_tp_pdg std::vector<int32_t>

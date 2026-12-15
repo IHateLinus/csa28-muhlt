@@ -1,0 +1,54 @@
+EDM events=100
+=== ntuple l1tkfix_* vs EDM ('l1tTkMuonsGmtFix', '', 'L1TEST'): ntuple events=100 EDM events=100 common=100
+ events with different object count=0 []
+ objects compared=453
+  pt    (std::vector<float>): equal as double=453/453  equal after float32 cast=453/453  max|diff|=0
+  eta   (std::vector<float>): equal as double=453/453  equal after float32 cast=453/453  max|diff|=0
+  phi   (std::vector<float>): equal as double=453/453  equal after float32 cast=453/453  max|diff|=0
+  q     (std::vector<int32_t>): equal as double=453/453  equal after float32 cast=453/453  max|diff|=0
+  z0    (std::vector<float>): equal as double=453/453  equal after float32 cast=453/453  max|diff|=0
+  d0    (std::vector<float>): equal as double=453/453  equal after float32 cast=453/453  max|diff|=0
+  qual  (std::vector<int32_t>): equal as double=453/453  equal after float32 cast=453/453  max|diff|=0
+  nst   (std::vector<int32_t>): equal as double=453/453  equal after float32 cast=453/453  max|diff|=0
+ total objects EDM=453 ntuple=453
+ example (1, 29, 2801): EDM [103.3125, -1.1543205976486206, -2.3861072063446045, -1, 5.200000286102295, 0.0, 15, 3]  ntuple [np.float32(103.3125), np.float32(-1.1543206), np.float32(-2.3861072), np.int32(-1), np.float32(5.2000003), np.float32(0.0), np.int32(15), np.int32(3)]
+=== ntuple l1tk_* vs EDM ('l1tTkMuonsGmt', '', 'HLT'): ntuple events=100 EDM events=100 common=100
+ events with different object count=0 []
+ objects compared=494
+  pt    (std::vector<float>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  eta   (std::vector<float>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  phi   (std::vector<float>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  q     (std::vector<int32_t>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  z0    (std::vector<float>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  d0    (std::vector<float>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  qual  (std::vector<int32_t>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  nst   (std::vector<int32_t>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+ total objects EDM=494 ntuple=494
+ example (1, 29, 2801): EDM [103.3125, -1.1543205976486206, -2.3861072063446045, -1, 5.200000286102295, 0.0, 15, 2]  ntuple [np.float32(103.3125), np.float32(-1.1543206), np.float32(-2.3861072), np.int32(-1), np.float32(5.2000003), np.float32(0.0), np.int32(15), np.int32(2)]
+=== ntuple l1tk_* vs EDM ('l1tTkMuonsGmt', '', 'L1TEST'): ntuple events=100 EDM events=100 common=100
+ events with different object count=0 []
+ objects compared=494
+  pt    (std::vector<float>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  eta   (std::vector<float>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  phi   (std::vector<float>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  q     (std::vector<int32_t>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  z0    (std::vector<float>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  d0    (std::vector<float>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  qual  (std::vector<int32_t>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+  nst   (std::vector<int32_t>): equal as double=494/494  equal after float32 cast=494/494  max|diff|=0
+ total objects EDM=494 ntuple=494
+ example (1, 29, 2801): EDM [103.3125, -1.1543205976486206, -2.3861072063446045, -1, 5.200000286102295, 0.0, 15, 2]  ntuple [np.float32(103.3125), np.float32(-1.1543206), np.float32(-2.3861072), np.int32(-1), np.float32(5.2000003), np.float32(0.0), np.int32(15), np.int32(2)]
+=== ntuple l1tkfix_* vs EDM ('l1tTkMuonsGmt', '', 'HLT'): ntuple events=100 EDM events=100 common=100
+ events with different object count=49 [((1, 29, 2801), 6, 5), ((1, 29, 2802), 4, 3), ((1, 29, 2803), 9, 10), ((1, 29, 2806), 6, 5), ((1, 29, 2808), 4, 5)]
+ objects compared=210
+  pt    (std::vector<float>): equal as double=172/210  equal after float32 cast=172/210  max|diff|=102
+  eta   (std::vector<float>): equal as double=170/210  equal after float32 cast=170/210  max|diff|=4.38
+  phi   (std::vector<float>): equal as double=170/210  equal after float32 cast=170/210  max|diff|=5.78
+  q     (std::vector<int32_t>): equal as double=185/210  equal after float32 cast=185/210  max|diff|=2
+  z0    (std::vector<float>): equal as double=170/210  equal after float32 cast=170/210  max|diff|=19.3
+  d0    (std::vector<float>): equal as double=210/210  equal after float32 cast=210/210  max|diff|=0
+  qual  (std::vector<int32_t>): equal as double=180/210  equal after float32 cast=180/210  max|diff|=14
+  nst   (std::vector<int32_t>): equal as double=176/210  equal after float32 cast=176/210  max|diff|=3
+ total objects EDM=494 ntuple=453
+ example (1, 29, 2801): EDM [103.3125, -1.1543205976486206, -2.3861072063446045, -1, 5.200000286102295, 0.0, 15, 2]  ntuple [np.float32(103.3125), np.float32(-1.1543206), np.float32(-2.3861072), np.int32(-1), np.float32(5.2000003), np.float32(0.0), np.int32(15), np.int32(3)]
+EXIT 0

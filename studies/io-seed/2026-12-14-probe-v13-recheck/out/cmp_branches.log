@@ -1,0 +1,49 @@
+=== smu100 v12(v13-pilot dir) vs v13
+ A=/ceph/users/yagil/muhlt/probe-v13-pilot/v12-smu100-02de6b58-n100_numEvent100.root
+ B=/ceph/users/yagil/muhlt/probe-v13-pilot/v13-smu100-02de6b58-n100_numEvent100.root
+ entries A=100 B=100; branches A=161 B=173 common=161
+ only in A: []
+ only in B: ['l1tkfix_d0', 'l1tkfix_eta', 'l1tkfix_nst', 'l1tkfix_ots_eta', 'l1tkfix_ots_phi', 'l1tkfix_phi', 'l1tkfix_pt', 'l1tkfix_q', 'l1tkfix_qual', 'l1tkfix_tp', 'l1tkfix_tp_pdg', 'l1tkfix_z0']
+ common branches with different type: []
+ unique ids A=100 B=100; same order=True
+ common events=100
+ branches compared=161 identical=161 differing=0 []
+ leaf values compared=6186162 (plus NaN==NaN pairs=0)
+
+=== mb v12(v13-pilot dir) vs v13
+ A=/ceph/users/yagil/muhlt/probe-v13-pilot/v12-mb-001505d3-n100_numEvent100.root
+ B=/ceph/users/yagil/muhlt/probe-v13-pilot/v13-mb-001505d3-n100_numEvent100.root
+ entries A=100 B=100; branches A=161 B=173 common=161
+ only in A: []
+ only in B: ['l1tkfix_d0', 'l1tkfix_eta', 'l1tkfix_nst', 'l1tkfix_ots_eta', 'l1tkfix_ots_phi', 'l1tkfix_phi', 'l1tkfix_pt', 'l1tkfix_q', 'l1tkfix_qual', 'l1tkfix_tp', 'l1tkfix_tp_pdg', 'l1tkfix_z0']
+ common branches with different type: []
+ unique ids A=100 B=100; same order=True
+ common events=100
+ branches compared=161 identical=161 differing=0 []
+ leaf values compared=6165861 (plus NaN==NaN pairs=0)
+
+=== mb v12(v12-pilot dir) vs v13
+ A=/ceph/users/yagil/muhlt/probe-v12-pilot/v12-mb-001505d3-n100_numEvent100.root
+ B=/ceph/users/yagil/muhlt/probe-v13-pilot/v13-mb-001505d3-n100_numEvent100.root
+ entries A=100 B=100; branches A=161 B=173 common=161
+ only in A: []
+ only in B: ['l1tkfix_d0', 'l1tkfix_eta', 'l1tkfix_nst', 'l1tkfix_ots_eta', 'l1tkfix_ots_phi', 'l1tkfix_phi', 'l1tkfix_pt', 'l1tkfix_q', 'l1tkfix_qual', 'l1tkfix_tp', 'l1tkfix_tp_pdg', 'l1tkfix_z0']
+ common branches with different type: []
+ unique ids A=100 B=100; same order=True
+ common events=100
+ branches compared=161 identical=161 differing=0 []
+ leaf values compared=6165861 (plus NaN==NaN pairs=0)
+
+=== mb v12(v12-pilot dir) vs v12(v13-pilot dir)
+ A=/ceph/users/yagil/muhlt/probe-v12-pilot/v12-mb-001505d3-n100_numEvent100.root
+ B=/ceph/users/yagil/muhlt/probe-v13-pilot/v12-mb-001505d3-n100_numEvent100.root
+ entries A=100 B=100; branches A=161 B=161 common=161
+ only in A: []
+ only in B: []
+ common branches with different type: []
+ unique ids A=100 B=100; same order=True
+ common events=100
+ branches compared=161 identical=161 differing=0 []
+ leaf values compared=6165861 (plus NaN==NaN pairs=0)
+
+EXIT 0

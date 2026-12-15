@@ -1,0 +1,11 @@
+smu100-02de6b58 pt events where comparator says l1tk_ != l1tkfix_: 62 / 100
+smu100-02de6b58 nst events where comparator says l1tk_ != l1tkfix_: 64 / 100
+smu100-02de6b58 qual events where comparator says l1tk_ != l1tkfix_: 62 / 100
+smu100-02de6b58 l1tk_d0 nonzero: 0 / 494
+smu100-02de6b58 l1tkfix_d0 nonzero: 0 / 453
+mb-001505d3 pt events where comparator says l1tk_ != l1tkfix_: 19 / 100
+mb-001505d3 nst events where comparator says l1tk_ != l1tkfix_: 17 / 100
+mb-001505d3 qual events where comparator says l1tk_ != l1tkfix_: 17 / 100
+mb-001505d3 l1tk_d0 nonzero: 0 / 254
+mb-001505d3 l1tkfix_d0 nonzero: 0 / 253
+EXIT 0
