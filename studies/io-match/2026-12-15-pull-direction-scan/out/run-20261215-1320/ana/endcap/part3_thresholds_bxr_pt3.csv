@@ -1,0 +1,321 @@
+scheme,q,cell,station,x_cut,y_cut,n_x,n_y,x_src
+bxr_pt3,0.5,3-4|endcap pt3,MB1,17.483,16.023,246,111,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.5,3-4|endcap pt3,MB2,18.843,16.788,158,76,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.5,3-4|endcap pt3,MB3,21.362,34.473,22,10,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.5,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.5,3-4|endcap pt3,ME1,2.2342,2.003,504,252,3-4|endcap pt3
+bxr_pt3,0.5,3-4|endcap pt3,ME2,4.8087,4.7653,456,228,3-4|endcap pt3
+bxr_pt3,0.5,3-4|endcap pt3,ME3,6.7358,6.1915,437,218,3-4|endcap pt3
+bxr_pt3,0.5,3-4|endcap pt3,ME4,7.8092,8.0202,409,204,3-4|endcap pt3
+bxr_pt3,0.5,4-5|endcap,MB1,10.634,7.1798,307,132,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.5,4-5|endcap,MB2,14.282,9.2065,256,113,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.5,4-5|endcap,MB3,16.773,17.249,190,86,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.5,4-5|endcap,MB4,16.186,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.5,4-5|endcap,ME1,1.7821,1.9813,331,168,4-5|endcap
+bxr_pt3,0.5,4-5|endcap,ME2,3.5884,4.2029,313,172,4-5|endcap
+bxr_pt3,0.5,4-5|endcap,ME3,4.6963,5.8632,311,168,4-5|endcap
+bxr_pt3,0.5,4-5|endcap,ME4,5.5891,6.95,288,150,4-5|endcap
+bxr_pt3,0.6,3-4|endcap pt3,MB1,22.018,20.01,246,134,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.6,3-4|endcap pt3,MB2,23.597,21.209,158,90,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.6,3-4|endcap pt3,MB3,26.759,40.329,22,12,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.6,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.6,3-4|endcap pt3,ME1,2.9507,2.898,504,302,3-4|endcap pt3
+bxr_pt3,0.6,3-4|endcap pt3,ME2,5.9913,6.348,456,273,3-4|endcap pt3
+bxr_pt3,0.6,3-4|endcap pt3,ME3,8.0594,8.0658,437,262,3-4|endcap pt3
+bxr_pt3,0.6,3-4|endcap pt3,ME4,10.188,10.464,409,245,3-4|endcap pt3
+bxr_pt3,0.6,4-5|endcap,MB1,12.755,11.157,307,160,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.6,4-5|endcap,MB2,16.657,13.344,256,135,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.6,4-5|endcap,MB3,20.599,22.582,190,104,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.6,4-5|endcap,MB4,20.601,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.6,4-5|endcap,ME1,2.3255,2.503,331,201,4-5|endcap
+bxr_pt3,0.6,4-5|endcap,ME2,4.414,5.1583,313,207,4-5|endcap
+bxr_pt3,0.6,4-5|endcap,ME3,5.8754,6.9605,311,203,4-5|endcap
+bxr_pt3,0.6,4-5|endcap,ME4,6.9481,8.4539,288,182,4-5|endcap
+bxr_pt3,0.7,3-4|endcap pt3,MB1,25.072,23.569,246,157,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.7,3-4|endcap pt3,MB2,28.21,29.191,158,105,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.7,3-4|endcap pt3,MB3,28.693,43.928,22,14,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.7,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.7,3-4|endcap pt3,ME1,3.9197,3.9709,504,353,3-4|endcap pt3
+bxr_pt3,0.7,3-4|endcap pt3,ME2,7.769,7.597,456,319,3-4|endcap pt3
+bxr_pt3,0.7,3-4|endcap pt3,ME3,10.2,10.392,437,306,3-4|endcap pt3
+bxr_pt3,0.7,3-4|endcap pt3,ME4,12.438,12.58,409,286,3-4|endcap pt3
+bxr_pt3,0.7,4-5|endcap,MB1,16.046,13.84,307,190,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.7,4-5|endcap,MB2,21.31,18.669,256,160,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.7,4-5|endcap,MB3,25.527,26.503,190,120,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.7,4-5|endcap,MB4,25.103,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.7,4-5|endcap,ME1,2.9856,3.1732,331,231,4-5|endcap
+bxr_pt3,0.7,4-5|endcap,ME2,5.6757,5.555,313,219,4-5|endcap
+bxr_pt3,0.7,4-5|endcap,ME3,7.8801,7.9555,311,217,4-5|endcap
+bxr_pt3,0.7,4-5|endcap,ME4,9.2155,10.091,288,201,4-5|endcap
+bxr_pt3,0.8,3-4|endcap pt3,MB1,29.966,34.249,246,177,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.8,3-4|endcap pt3,MB2,32.861,42.036,158,120,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.8,3-4|endcap pt3,MB3,30.926,51.687,22,16,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.8,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.8,3-4|endcap pt3,ME1,5.1836,5.5953,504,403,3-4|endcap pt3
+bxr_pt3,0.8,3-4|endcap pt3,ME2,9.9236,11.212,456,364,3-4|endcap pt3
+bxr_pt3,0.8,3-4|endcap pt3,ME3,12.901,14.431,437,349,3-4|endcap pt3
+bxr_pt3,0.8,3-4|endcap pt3,ME4,15.456,17.083,409,327,3-4|endcap pt3
+bxr_pt3,0.8,4-5|endcap,MB1,20.16,19.531,307,220,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.8,4-5|endcap,MB2,25.144,23.776,256,184,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.8,4-5|endcap,MB3,29.198,32.658,190,138,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.8,4-5|endcap,MB4,28.499,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.8,4-5|endcap,ME1,4.0753,4.4164,331,264,4-5|endcap
+bxr_pt3,0.8,4-5|endcap,ME2,7.6223,8.1198,313,250,4-5|endcap
+bxr_pt3,0.8,4-5|endcap,ME3,9.5725,10.768,311,248,4-5|endcap
+bxr_pt3,0.8,4-5|endcap,ME4,12.206,13.416,288,230,4-5|endcap
+bxr_pt3,0.85,3-4|endcap pt3,MB1,32.464,44.448,246,190,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.85,3-4|endcap pt3,MB2,37.491,46.851,158,127,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.85,3-4|endcap pt3,MB3,31.897,52.496,22,17,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.85,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.85,3-4|endcap pt3,ME1,5.9793,7.1394,504,428,3-4|endcap pt3
+bxr_pt3,0.85,3-4|endcap pt3,ME2,12.145,12.592,456,387,3-4|endcap pt3
+bxr_pt3,0.85,3-4|endcap pt3,ME3,15.147,16.691,437,371,3-4|endcap pt3
+bxr_pt3,0.85,3-4|endcap pt3,ME4,17.716,19.919,409,347,3-4|endcap pt3
+bxr_pt3,0.85,4-5|endcap,MB1,23.493,21.303,307,235,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.85,4-5|endcap,MB2,28.335,26.868,256,196,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.85,4-5|endcap,MB3,32.15,37.328,190,146,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.85,4-5|endcap,MB4,30.706,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.85,4-5|endcap,ME1,5.4875,5.5889,331,281,4-5|endcap
+bxr_pt3,0.85,4-5|endcap,ME2,9.4287,10.342,313,266,4-5|endcap
+bxr_pt3,0.85,4-5|endcap,ME3,12.497,12.717,311,264,4-5|endcap
+bxr_pt3,0.85,4-5|endcap,ME4,16.159,16.315,288,244,4-5|endcap
+bxr_pt3,0.9,3-4|endcap pt3,MB1,35.846,53.399,246,200,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.9,3-4|endcap pt3,MB2,39.753,58.965,158,135,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.9,3-4|endcap pt3,MB3,32.171,58.749,22,18,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.9,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.9,3-4|endcap pt3,ME1,8.2895,10.145,504,453,3-4|endcap pt3
+bxr_pt3,0.9,3-4|endcap pt3,ME2,14.102,15.959,456,410,3-4|endcap pt3
+bxr_pt3,0.9,3-4|endcap pt3,ME3,17.447,19.714,437,393,3-4|endcap pt3
+bxr_pt3,0.9,3-4|endcap pt3,ME4,20.66,25.042,409,368,3-4|endcap pt3
+bxr_pt3,0.9,4-5|endcap,MB1,28.101,26.191,307,248,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.9,4-5|endcap,MB2,34.288,31.376,256,209,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.9,4-5|endcap,MB3,35.401,42.158,190,156,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.9,4-5|endcap,MB4,32.088,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.9,4-5|endcap,ME1,6.8503,7.7675,331,297,4-5|endcap
+bxr_pt3,0.9,4-5|endcap,ME2,11.526,12.485,313,281,4-5|endcap
+bxr_pt3,0.9,4-5|endcap,ME3,15.307,17.015,311,279,4-5|endcap
+bxr_pt3,0.9,4-5|endcap,ME4,18.989,21.332,288,259,4-5|endcap
+bxr_pt3,0.92,3-4|endcap pt3,MB1,36.908,59.463,246,205,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.92,3-4|endcap pt3,MB2,41.616,68.86,158,137,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.92,3-4|endcap pt3,MB3,36.755,71.984,22,19,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.92,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.92,3-4|endcap pt3,ME1,9.1855,11.917,504,463,3-4|endcap pt3
+bxr_pt3,0.92,3-4|endcap pt3,ME2,15.157,17.632,456,419,3-4|endcap pt3
+bxr_pt3,0.92,3-4|endcap pt3,ME3,18.942,22.246,437,402,3-4|endcap pt3
+bxr_pt3,0.92,3-4|endcap pt3,ME4,22.373,26.785,409,376,3-4|endcap pt3
+bxr_pt3,0.92,4-5|endcap,MB1,29.961,29.245,307,254,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.92,4-5|endcap,MB2,36.519,34.113,256,214,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.92,4-5|endcap,MB3,38.265,43.889,190,159,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.92,4-5|endcap,MB4,33.839,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.92,4-5|endcap,ME1,8.5555,9.3022,331,304,4-5|endcap
+bxr_pt3,0.92,4-5|endcap,ME2,13.284,13.85,313,288,4-5|endcap
+bxr_pt3,0.92,4-5|endcap,ME3,16.377,18.182,311,286,4-5|endcap
+bxr_pt3,0.92,4-5|endcap,ME4,21.377,23.263,288,265,4-5|endcap
+bxr_pt3,0.94,3-4|endcap pt3,MB1,40.569,64.232,246,210,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.94,3-4|endcap pt3,MB2,42.71,70.132,158,140,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.94,3-4|endcap pt3,MB3,42.749,72.061,22,19,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.94,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.94,3-4|endcap pt3,ME1,10.566,13.046,504,473,3-4|endcap pt3
+bxr_pt3,0.94,3-4|endcap pt3,ME2,16.116,20.8,456,428,3-4|endcap pt3
+bxr_pt3,0.94,3-4|endcap pt3,ME3,21.462,24.468,437,410,3-4|endcap pt3
+bxr_pt3,0.94,3-4|endcap pt3,ME4,24.444,28.358,409,384,3-4|endcap pt3
+bxr_pt3,0.94,4-5|endcap,MB1,32.46,31.188,307,260,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.94,4-5|endcap,MB2,39.101,36.278,256,219,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.94,4-5|endcap,MB3,39.259,47.88,190,163,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.94,4-5|endcap,MB4,38.251,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.94,4-5|endcap,ME1,9.8372,11.003,331,311,4-5|endcap
+bxr_pt3,0.94,4-5|endcap,ME2,14.245,15.501,313,294,4-5|endcap
+bxr_pt3,0.94,4-5|endcap,ME3,19.582,20.881,311,292,4-5|endcap
+bxr_pt3,0.94,4-5|endcap,ME4,23.598,26.349,288,270,4-5|endcap
+bxr_pt3,0.95,3-4|endcap pt3,MB1,42.965,65.761,246,212,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.95,3-4|endcap pt3,MB2,43.348,73.371,158,142,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.95,3-4|endcap pt3,MB3,45.746,72.44,22,19,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.95,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.95,3-4|endcap pt3,ME1,11.802,14.726,504,478,3-4|endcap pt3
+bxr_pt3,0.95,3-4|endcap pt3,ME2,17.144,22.287,456,433,3-4|endcap pt3
+bxr_pt3,0.95,3-4|endcap pt3,ME3,22.856,26.66,437,415,3-4|endcap pt3
+bxr_pt3,0.95,3-4|endcap pt3,ME4,24.655,29.365,409,388,3-4|endcap pt3
+bxr_pt3,0.95,4-5|endcap,MB1,33.118,31.808,307,263,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.95,4-5|endcap,MB2,39.734,39.851,256,222,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.95,4-5|endcap,MB3,39.423,49.098,190,165,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.95,4-5|endcap,MB4,39.3,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.95,4-5|endcap,ME1,10.564,11.78,331,314,4-5|endcap
+bxr_pt3,0.95,4-5|endcap,ME2,16.04,16.411,313,297,4-5|endcap
+bxr_pt3,0.95,4-5|endcap,ME3,20.031,22.442,311,295,4-5|endcap
+bxr_pt3,0.95,4-5|endcap,ME4,24.447,27.458,288,273,4-5|endcap
+bxr_pt3,0.96,3-4|endcap pt3,MB1,44.581,68.107,246,214,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.96,3-4|endcap pt3,MB2,44,74.837,158,143,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.96,3-4|endcap pt3,MB3,46.601,72.945,22,20,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.96,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.96,3-4|endcap pt3,ME1,12.794,16.998,504,483,3-4|endcap pt3
+bxr_pt3,0.96,3-4|endcap pt3,ME2,18.408,23.739,456,437,3-4|endcap pt3
+bxr_pt3,0.96,3-4|endcap pt3,ME3,23.62,29.662,437,419,3-4|endcap pt3
+bxr_pt3,0.96,3-4|endcap pt3,ME4,26.06,31.761,409,392,3-4|endcap pt3
+bxr_pt3,0.96,4-5|endcap,MB1,35.343,38.948,307,266,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.96,4-5|endcap,MB2,40.845,42.982,256,223,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.96,4-5|endcap,MB3,40.991,52.466,190,167,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.96,4-5|endcap,MB4,40.349,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.96,4-5|endcap,ME1,12.06,12.426,331,317,4-5|endcap
+bxr_pt3,0.96,4-5|endcap,ME2,17.209,17.912,313,300,4-5|endcap
+bxr_pt3,0.96,4-5|endcap,ME3,21.262,24.002,311,298,4-5|endcap
+bxr_pt3,0.96,4-5|endcap,ME4,27.27,33.001,288,276,4-5|endcap
+bxr_pt3,0.97,3-4|endcap pt3,MB1,46.757,77.202,246,216,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.97,3-4|endcap pt3,MB2,44.533,79.674,158,145,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.97,3-4|endcap pt3,MB3,46.787,73.632,22,20,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.97,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.97,3-4|endcap pt3,ME1,14.379,17.843,504,488,3-4|endcap pt3
+bxr_pt3,0.97,3-4|endcap pt3,ME2,19.42,26.845,456,442,3-4|endcap pt3
+bxr_pt3,0.97,3-4|endcap pt3,ME3,26.227,34.075,437,423,3-4|endcap pt3
+bxr_pt3,0.97,3-4|endcap pt3,ME4,28.3,36.624,409,396,3-4|endcap pt3
+bxr_pt3,0.97,4-5|endcap,MB1,39.893,47.959,307,269,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.97,4-5|endcap,MB2,41.923,59.113,256,226,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.97,4-5|endcap,MB3,42.273,57.025,190,169,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.97,4-5|endcap,MB4,41.282,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.97,4-5|endcap,ME1,13.21,14.152,331,321,4-5|endcap
+bxr_pt3,0.97,4-5|endcap,ME2,17.94,18.533,313,303,4-5|endcap
+bxr_pt3,0.97,4-5|endcap,ME3,24.712,27.446,311,301,4-5|endcap
+bxr_pt3,0.97,4-5|endcap,ME4,28.897,34.281,288,279,4-5|endcap
+bxr_pt3,0.975,3-4|endcap pt3,MB1,47.122,89.02,246,217,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.975,3-4|endcap pt3,MB2,44.817,83.17,158,146,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.975,3-4|endcap pt3,MB3,46.879,73.975,22,20,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.975,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.975,3-4|endcap pt3,ME1,14.964,18.471,504,491,3-4|endcap pt3
+bxr_pt3,0.975,3-4|endcap pt3,ME2,20.747,29.519,456,444,3-4|endcap pt3
+bxr_pt3,0.975,3-4|endcap pt3,ME3,27.081,34.512,437,426,3-4|endcap pt3
+bxr_pt3,0.975,3-4|endcap pt3,ME4,29.799,37.542,409,398,3-4|endcap pt3
+bxr_pt3,0.975,4-5|endcap,MB1,41.335,72.346,307,271,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.975,4-5|endcap,MB2,42.778,80.57,256,227,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.975,4-5|endcap,MB3,43.007,57.65,190,170,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.975,4-5|endcap,MB4,41.749,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.975,4-5|endcap,ME1,13.62,14.936,331,322,4-5|endcap
+bxr_pt3,0.975,4-5|endcap,ME2,18.774,20.2,313,305,4-5|endcap
+bxr_pt3,0.975,4-5|endcap,ME3,25.29,28.577,311,303,4-5|endcap
+bxr_pt3,0.975,4-5|endcap,ME4,30.824,34.368,288,280,4-5|endcap
+bxr_pt3,0.98,3-4|endcap pt3,MB1,47.274,94.563,246,219,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.98,3-4|endcap pt3,MB2,46.241,86.771,158,146,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.98,3-4|endcap pt3,MB3,46.972,74.318,22,20,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.98,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.98,3-4|endcap pt3,ME1,15.554,19.625,504,493,3-4|endcap pt3
+bxr_pt3,0.98,3-4|endcap pt3,ME2,21.28,36.149,456,446,3-4|endcap pt3
+bxr_pt3,0.98,3-4|endcap pt3,ME3,28.232,39.758,437,428,3-4|endcap pt3
+bxr_pt3,0.98,3-4|endcap pt3,ME4,30.822,41.587,409,400,3-4|endcap pt3
+bxr_pt3,0.98,4-5|endcap,MB1,42.149,86.09,307,272,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.98,4-5|endcap,MB2,45.476,99.754,256,228,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.98,4-5|endcap,MB3,43.981,65.665,190,171,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.98,4-5|endcap,MB4,42.216,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.98,4-5|endcap,ME1,13.884,22.591,331,324,4-5|endcap
+bxr_pt3,0.98,4-5|endcap,ME2,19.827,21.738,313,306,4-5|endcap
+bxr_pt3,0.98,4-5|endcap,ME3,26.081,31.915,311,304,4-5|endcap
+bxr_pt3,0.98,4-5|endcap,ME4,31.464,35.23,288,282,4-5|endcap
+bxr_pt3,0.985,3-4|endcap pt3,MB1,47.763,95.248,246,220,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.985,3-4|endcap pt3,MB2,47.184,89.684,158,147,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.985,3-4|endcap pt3,MB3,47.065,74.661,22,20,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.985,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.985,3-4|endcap pt3,ME1,20.677,25.288,504,496,3-4|endcap pt3
+bxr_pt3,0.985,3-4|endcap pt3,ME2,23.361,39.023,456,449,3-4|endcap pt3
+bxr_pt3,0.985,3-4|endcap pt3,ME3,29.301,48.017,437,430,3-4|endcap pt3
+bxr_pt3,0.985,3-4|endcap pt3,ME4,35.375,43.255,409,402,3-4|endcap pt3
+bxr_pt3,0.985,4-5|endcap,MB1,42.862,102.65,307,274,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.985,4-5|endcap,MB2,46.184,115.98,256,230,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.985,4-5|endcap,MB3,44.433,73.721,190,172,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.985,4-5|endcap,MB4,43.329,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.985,4-5|endcap,ME1,14.791,23.665,331,326,4-5|endcap
+bxr_pt3,0.985,4-5|endcap,ME2,22.464,26.791,313,308,4-5|endcap
+bxr_pt3,0.985,4-5|endcap,ME3,26.921,35.619,311,306,4-5|endcap
+bxr_pt3,0.985,4-5|endcap,ME4,32.199,41.296,288,283,4-5|endcap
+bxr_pt3,0.99,3-4|endcap pt3,MB1,48.536,99.611,246,221,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.99,3-4|endcap pt3,MB2,47.698,92.538,158,148,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.99,3-4|endcap pt3,MB3,47.157,75.005,22,20,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.99,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.99,3-4|endcap pt3,ME1,24.424,29.549,504,498,3-4|endcap pt3
+bxr_pt3,0.99,3-4|endcap pt3,ME2,28.897,44.948,456,451,3-4|endcap pt3
+bxr_pt3,0.99,3-4|endcap pt3,ME3,33.658,57.432,437,432,3-4|endcap pt3
+bxr_pt3,0.99,3-4|endcap pt3,ME4,39.368,51.42,409,404,3-4|endcap pt3
+bxr_pt3,0.99,4-5|endcap,MB1,45.639,126.1,307,275,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.99,4-5|endcap,MB2,47.375,139.25,256,231,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.99,4-5|endcap,MB3,46.362,78.488,190,173,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.99,4-5|endcap,MB4,44.442,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.99,4-5|endcap,ME1,15.552,27.305,331,327,4-5|endcap
+bxr_pt3,0.99,4-5|endcap,ME2,24.043,35.456,313,309,4-5|endcap
+bxr_pt3,0.99,4-5|endcap,ME3,27.677,42.433,311,307,4-5|endcap
+bxr_pt3,0.99,4-5|endcap,ME4,32.453,49.345,288,285,4-5|endcap
+bxr_pt3,0.9925,3-4|endcap pt3,MB1,48.998,119.51,246,222,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.9925,3-4|endcap pt3,MB2,47.821,93.976,158,148,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.9925,3-4|endcap pt3,MB3,47.204,75.176,22,20,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.9925,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.9925,3-4|endcap pt3,ME1,28.679,32.271,504,500,3-4|endcap pt3
+bxr_pt3,0.9925,3-4|endcap pt3,ME2,30.295,50.467,456,452,3-4|endcap pt3
+bxr_pt3,0.9925,3-4|endcap pt3,ME3,38.497,65.614,437,433,3-4|endcap pt3
+bxr_pt3,0.9925,3-4|endcap pt3,ME4,43.831,58.11,409,405,3-4|endcap pt3
+bxr_pt3,0.9925,4-5|endcap,MB1,46.19,141.55,307,276,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.9925,4-5|endcap,MB2,47.848,151.04,256,232,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.9925,4-5|endcap,MB3,46.596,80.185,190,173,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.9925,4-5|endcap,MB4,44.999,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.9925,4-5|endcap,ME1,16.146,28.37,331,328,4-5|endcap
+bxr_pt3,0.9925,4-5|endcap,ME2,24.235,36.106,313,310,4-5|endcap
+bxr_pt3,0.9925,4-5|endcap,ME3,28.09,43.769,311,308,4-5|endcap
+bxr_pt3,0.9925,4-5|endcap,ME4,32.898,55.532,288,285,4-5|endcap
+bxr_pt3,0.995,3-4|endcap pt3,MB1,49.395,149.87,246,222,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.995,3-4|endcap pt3,MB2,48.247,109.41,158,149,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.995,3-4|endcap pt3,MB3,47.25,75.348,22,20,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.995,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.995,3-4|endcap pt3,ME1,31.738,36.406,504,501,3-4|endcap pt3
+bxr_pt3,0.995,3-4|endcap pt3,ME2,33.042,51.932,456,453,3-4|endcap pt3
+bxr_pt3,0.995,3-4|endcap pt3,ME3,40.154,73.596,437,434,3-4|endcap pt3
+bxr_pt3,0.995,3-4|endcap pt3,ME4,44.454,67.297,409,406,3-4|endcap pt3
+bxr_pt3,0.995,4-5|endcap,MB1,46.656,145.36,307,277,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.995,4-5|endcap,MB2,48.023,162.51,256,232,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.995,4-5|endcap,MB3,46.891,102.41,190,174,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.995,4-5|endcap,MB4,45.556,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.995,4-5|endcap,ME1,16.679,29.509,331,329,4-5|endcap
+bxr_pt3,0.995,4-5|endcap,ME2,24.755,36.658,313,311,4-5|endcap
+bxr_pt3,0.995,4-5|endcap,ME3,29.756,45.595,311,309,4-5|endcap
+bxr_pt3,0.995,4-5|endcap,ME4,36.57,58.566,288,286,4-5|endcap
+bxr_pt3,0.9965,3-4|endcap pt3,MB1,49.568,162.87,246,223,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.9965,3-4|endcap pt3,MB2,48.652,122.25,158,149,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.9965,3-4|endcap pt3,MB3,47.278,75.451,22,20,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.9965,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.9965,3-4|endcap pt3,ME1,34.616,38.891,504,502,3-4|endcap pt3
+bxr_pt3,0.9965,3-4|endcap pt3,ME2,34.02,65.519,456,454,3-4|endcap pt3
+bxr_pt3,0.9965,3-4|endcap pt3,ME3,41.216,80.781,437,435,3-4|endcap pt3
+bxr_pt3,0.9965,3-4|endcap pt3,ME4,44.675,71.176,409,407,3-4|endcap pt3
+bxr_pt3,0.9965,4-5|endcap,MB1,46.945,147.57,307,277,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.9965,4-5|endcap,MB2,48.131,174.04,256,233,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.9965,4-5|endcap,MB3,47.341,142.94,190,174,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.9965,4-5|endcap,MB4,45.89,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.9965,4-5|endcap,ME1,16.729,30.472,331,329,4-5|endcap
+bxr_pt3,0.9965,4-5|endcap,ME2,25.274,37.08,313,311,4-5|endcap
+bxr_pt3,0.9965,4-5|endcap,ME3,31.279,46.968,311,309,4-5|endcap
+bxr_pt3,0.9965,4-5|endcap,ME4,39.296,59.974,288,286,4-5|endcap
+bxr_pt3,0.998,3-4|endcap pt3,MB1,49.638,173.68,246,223,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.998,3-4|endcap pt3,MB2,49.057,135.08,158,149,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.998,3-4|endcap pt3,MB3,47.306,75.554,22,20,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.998,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.998,3-4|endcap pt3,ME1,37.767,44.218,504,502,3-4|endcap pt3
+bxr_pt3,0.998,3-4|endcap pt3,ME2,34.926,91.029,456,455,3-4|endcap pt3
+bxr_pt3,0.998,3-4|endcap pt3,ME3,42.453,92.811,437,436,3-4|endcap pt3
+bxr_pt3,0.998,3-4|endcap pt3,ME4,45.036,76.678,409,408,3-4|endcap pt3
+bxr_pt3,0.998,4-5|endcap,MB1,47.036,156.54,307,278,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.998,4-5|endcap,MB2,48.25,189.7,256,233,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.998,4-5|endcap,MB3,47.791,183.47,190,174,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.998,4-5|endcap,MB4,46.224,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.998,4-5|endcap,ME1,18.049,33.077,331,330,4-5|endcap
+bxr_pt3,0.998,4-5|endcap,ME2,26.381,37.9,313,312,4-5|endcap
+bxr_pt3,0.998,4-5|endcap,ME3,33.982,48.934,311,310,4-5|endcap
+bxr_pt3,0.998,4-5|endcap,ME4,39.519,60.408,288,287,4-5|endcap
+bxr_pt3,0.999,3-4|endcap pt3,MB1,49.685,180.88,246,223,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.999,3-4|endcap pt3,MB2,49.327,143.64,158,149,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.999,3-4|endcap pt3,MB3,47.324,75.622,22,20,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.999,3-4|endcap pt3,MB4,inf,inf,0,0,3-4|barrel+3-4|overlap+3-4|endcap pt3
+bxr_pt3,0.999,3-4|endcap pt3,ME1,38.731,44.968,504,503,3-4|endcap pt3
+bxr_pt3,0.999,3-4|endcap pt3,ME2,37.661,122.23,456,455,3-4|endcap pt3
+bxr_pt3,0.999,3-4|endcap pt3,ME3,42.828,111.29,437,436,3-4|endcap pt3
+bxr_pt3,0.999,3-4|endcap pt3,ME4,45.493,82.912,409,408,3-4|endcap pt3
+bxr_pt3,0.999,4-5|endcap,MB1,47.073,162.58,307,278,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.999,4-5|endcap,MB2,48.329,200.14,256,233,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.999,4-5|endcap,MB3,48.092,210.49,190,174,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.999,4-5|endcap,MB4,46.446,inf,51,0,4-5|barrel+4-5|overlap+4-5|endcap
+bxr_pt3,0.999,4-5|endcap,ME1,19.315,35.304,331,330,4-5|endcap
+bxr_pt3,0.999,4-5|endcap,ME2,27.215,38.511,313,312,4-5|endcap
+bxr_pt3,0.999,4-5|endcap,ME3,35.96,50.337,311,310,4-5|endcap
+bxr_pt3,0.999,4-5|endcap,ME4,39.65,60.7,288,287,4-5|endcap

@@ -1,0 +1,9 @@
+1. signal: rows here 900720, ptbinned 900720; differing rows per column {'sample': 0, 'file': 0, 'ev': 0, 'trk': 0, 'det': 0, 'st': 0, 'dx': 0, 'dy': 0, 'measy': 0, 'own': 0, 'cls': 0}  OK
+1. minbias: rows here 523972, ptbinned 523972; differing rows per column {'sample': 0, 'file': 0, 'ev': 0, 'trk': 0, 'det': 0, 'st': 0, 'dx': 0, 'dy': 0, 'measy': 0, 'own': 0, 'cls': 0}  OK
+2. Bs odd muons               here   3720  ptbinned   3720  OK
+2. Bs odd IOu                 here   3080  ptbinned   3080  OK
+2. MinBias odd events         here   2750  ptbinned   2750  OK
+2. MinBias odd IOu objects    here   3366  ptbinned   3366  OK
+2. MinBias odd IOs objects    here    576  ptbinned    576  OK
+3. binsxreg windows re-derived with pdlib.thresholds: 120 cell-stations, 0 differ by > 0.1% (max rel diff 0.00039)  OK
+VALIDATION PASSED
