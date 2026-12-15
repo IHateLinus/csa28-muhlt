@@ -1,0 +1,34 @@
+dup rows by sample,coll: {('BsToMuMu', 'Q'): 182, ('BsToMuMu', 'Z'): 182, ('MinBias', 'Q'): 112, ('MinBias', 'Z'): 112}
+max multiplicity: 2
+dup rows unmatched: {('BsToMuMu', 'Q'): 122, ('BsToMuMu', 'Z'): 122, ('MinBias', 'Q'): 112, ('MinBias', 'Z'): 112}
+dup rows barrel: {('BsToMuMu', 'Q'): 38, ('BsToMuMu', 'Z'): 38, ('MinBias', 'Q'): 16, ('MinBias', 'Z'): 16}
+
+Table 3a deduplicated
+  sample region              D              G              H              Q              Z
+BsToMuMu    all 15423 of 22408 15395 of 22460 15399 of 22466 17175 of 24366 17164 of 24358
+BsToMuMu barrel   1165 of 3248   1134 of 3272   1129 of 3268   1320 of 3487   1311 of 3480
+ MinBias    all 14435 of 14442 14459 of 14466 14466 of 14473 16065 of 16073 16056 of 16064
+ MinBias barrel     867 of 869     871 of 873     870 of 872     989 of 991     981 of 983
+
+Table 3b deduplicated
+  sample region variant  new  gone            p
+BsToMuMu    all       D  146   118 9.638044e-02
+BsToMuMu    all       H   27    23 6.718110e-01
+BsToMuMu    all       Q 1793    13 0.000000e+00
+BsToMuMu    all       Z 1803    34 0.000000e+00
+BsToMuMu barrel       D  101    70 2.150654e-02
+BsToMuMu barrel       H   12    17 4.582583e-01
+BsToMuMu barrel       Q  187     1 9.635020e-55
+BsToMuMu barrel       Z  193    16 9.308329e-40
+ MinBias    all       D   38    62 2.097874e-02
+ MinBias    all       H   25    18 3.603777e-01
+ MinBias    all       Q 1608     2 0.000000e+00
+ MinBias    all       Z 1617    20 0.000000e+00
+ MinBias barrel       D   24    28 6.778086e-01
+ MinBias barrel       H    7     8 1.000000e+00
+ MinBias barrel       Q  118     0 6.018531e-36
+ MinBias barrel       Z  118     8 3.163316e-26
+truth |eta| within 1e-4 of 0.83 : 1  tkmu |phEta| within 1e-4: 0
+truth |eta| within 1e-4 of 1.24 : 2  tkmu |phEta| within 1e-4: 0
+truth |eta| within 1e-4 of 2.4 : 0  tkmu |phEta| within 1e-4: 54
+truth pt exactly at bin edges: 0
