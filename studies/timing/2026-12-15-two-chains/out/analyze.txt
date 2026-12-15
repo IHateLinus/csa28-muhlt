@@ -1,0 +1,26 @@
+
+== today: CPU ms per event, every module on every event, first event left out; then real ms
+  a. muon raw to digi (output not used)                  9.79      9.69  mean     9.74  | real     9.90      9.77
+  b. muon local reco                                    38.12     37.47  mean    37.79  | real    38.45     37.73
+  c. L2                                                  2.29      2.29  mean     2.29  | real     2.31      2.31
+  d. L3 inside-out                                      64.63     63.68  mean    64.15  | real    65.15     64.10
+  e. L3 outside-in                                       0.89      0.86  mean     0.87  | real     0.89      0.87
+  f. merge, global fit, ID                               8.69      8.53  mean     8.61  | real     8.76      8.59
+  g. track isolation with private tracking             218.89    215.48  mean   217.19  | real   220.72    217.06
+  x1. tracker local reco                               157.18    160.24  mean   158.71  | real   158.50    161.74
+  x2. calorimeter raw to digi and local reco           303.41    289.76  mean   296.59  | real   305.83    291.65
+  x3. layer clusters (TICL input) and PF clustering    708.84    694.48  mean   701.66  | real   714.25    698.84
+  x4. calorimeter isolation                             31.62     31.93  mean    31.77  | real    31.93     32.14
+  x5. path begin, L1 filter, end                         0.07      0.08  mean     0.07  | real     0.07      0.08
+  z. framework, input, output                          263.20    266.61  mean   264.91  | real   710.71    658.20
+
+== new: CPU ms per event, every module on every event, first event left out; then real ms
+  b. muon local reco                                    37.68     38.88  mean    38.28  | real    37.92     39.23
+  c. match global tracks pT>2 to segments              152.12    157.94  mean   155.03  | real   153.17    159.48
+  c3. match global tracks pT>3 to segments              49.23     50.54  mean    49.89  | real    49.57     51.00
+  d. standalone muon                                    47.24     48.90  mean    48.07  | real    47.56     49.39
+  z. framework, input, output                           81.58     79.05  mean    80.31  | real   366.80     90.68
+today bs300-r1: events 300, all modules JSON 1544.42 ms, from the per-event log 1544.00 ms (rounding check), same event order as first job: True
+today bs300-r2: events 300, all modules JSON 1514.47 ms, from the per-event log 1514.00 ms (rounding check), same event order as first job: True
+new bs300-r1: events 300, all modules JSON 286.27 ms, from the per-event log 286.27 ms (rounding check), same event order as first job: True
+new bs300-r2: events 300, all modules JSON 296.25 ms, from the per-event log 296.24 ms (rounding check), same event order as first job: True

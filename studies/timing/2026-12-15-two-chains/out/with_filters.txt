@@ -1,0 +1,99 @@
+module where the path stopped (events without the first one): {'hltSingleTkMuon22L1TkMuonFilter': 293, 'hltL3fL1TkSingleMu22L3Filtered24Q': 4, 'hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40': 1} accepted 1
+
+path with filters, all events: 299 events, CPU ms per event
+  a. muon raw to digi (output not used)                  0.20      0.20
+  b. muon local reco                                     0.77      0.77
+  c. L2                                                  0.08      0.08
+  d. L3 inside-out                                       2.03      1.95
+  e. L3 outside-in                                       0.00      0.00
+  f. merge, global fit, ID                               0.38      0.37
+  g. track isolation with private tracking               0.82      0.84
+  x1. tracker local reco                                 2.93      2.87
+  x2. calorimeter raw to digi and local reco             2.36      2.67
+  x3. layer clusters (TICL input) and PF clustering      4.52      4.77
+  x4. calorimeter isolation                              0.24      0.29
+  x5. path begin, L1 filter, end                         0.01      0.01
+
+path with filters, events passing the L1 filter: 6 events, CPU ms per event
+  a. muon raw to digi (output not used)                  9.78      9.87
+  b. muon local reco                                    38.23     38.27
+  c. L2                                                  4.08      4.00
+  d. L3 inside-out                                     101.18     96.95
+  e. L3 outside-in                                       0.00      0.00
+  f. merge, global fit, ID                              18.98     18.60
+  g. track isolation with private tracking              40.67     41.95
+  x1. tracker local reco                               145.83    143.27
+  x2. calorimeter raw to digi and local reco           117.45    133.27
+  x3. layer clusters (TICL input) and PF clustering    225.03    237.63
+  x4. calorimeter isolation                             12.07     14.52
+  x5. path begin, L1 filter, end                         0.02      0.07
+
+path with filters, events passing the L3 pT 24 filter: 2 events, CPU ms per event
+  a. muon raw to digi (output not used)                 10.35     10.85
+  b. muon local reco                                    39.60     40.20
+  c. L2                                                  3.70      3.65
+  d. L3 inside-out                                      94.20     92.30
+  e. L3 outside-in                                       0.00      0.00
+  f. merge, global fit, ID                              14.65     14.15
+  g. track isolation with private tracking             122.00    125.85
+  x1. tracker local reco                               137.35    139.20
+  x2. calorimeter raw to digi and local reco           288.05    332.00
+  x3. layer clusters (TICL input) and PF clustering    675.10    712.90
+  x4. calorimeter isolation                             36.20     43.55
+  x5. path begin, L1 filter, end                         0.00      0.10
+
+no filters, events passing the L1 filter: 6 events, CPU ms per event
+  a. muon raw to digi (output not used)                  9.78      9.87
+  b. muon local reco                                    38.23     38.27
+  c. L2                                                  4.08      4.00
+  d. L3 inside-out                                     101.18     96.95
+  e. L3 outside-in                                       0.00      0.00
+  f. merge, global fit, ID                              18.98     18.60
+  g. track isolation with private tracking             382.60    388.93
+  x1. tracker local reco                               145.83    143.27
+  x2. calorimeter raw to digi and local reco           293.20    299.18
+  x3. layer clusters (TICL input) and PF clustering    688.63    700.75
+  x4. calorimeter isolation                             47.32     51.30
+  x5. path begin, L1 filter, end                         0.02      0.07
+
+no filters, events with an L3 muon: 209 events, CPU ms per event
+  a. muon raw to digi (output not used)                  9.90      9.79
+  b. muon local reco                                    38.15     37.50
+  c. L2                                                  3.19      3.18
+  d. L3 inside-out                                      68.53     67.56
+  e. L3 outside-in                                       1.19      1.15
+  f. merge, global fit, ID                              12.36     12.12
+  g. track isolation with private tracking             311.48    306.68
+  x1. tracker local reco                               157.23    159.83
+  x2. calorimeter raw to digi and local reco           304.46    290.32
+  x3. layer clusters (TICL input) and PF clustering    710.44    695.89
+  x4. calorimeter isolation                             41.08     41.27
+  x5. path begin, L1 filter, end                         0.01      0.01
+
+no filters, events without an L3 muon: 90 events, CPU ms per event
+  a. muon raw to digi (output not used)                  9.54      9.45
+  b. muon local reco                                    38.05     37.36
+  c. L2                                                  0.17      0.19
+  d. L3 inside-out                                      54.95     54.05
+  e. L3 outside-in                                       0.00      0.00
+  f. merge, global fit, ID                               0.01      0.02
+  g. track isolation with private tracking               3.48      3.38
+  x1. tracker local reco                               157.11    161.20
+  x2. calorimeter raw to digi and local reco           301.12    288.49
+  x3. layer clusters (TICL input) and PF clustering    705.17    691.20
+  x4. calorimeter isolation                              9.65     10.20
+  x5. path begin, L1 filter, end                         0.00      0.01
+
+no filters, events with no L1 tracker muon: 3 events, CPU ms per event
+  a. muon raw to digi (output not used)                  7.60      8.17
+  b. muon local reco                                    30.83     30.00
+  c. L2                                                  0.00      0.00
+  d. L3 inside-out                                       2.03      1.87
+  e. L3 outside-in                                       0.00      0.00
+  f. merge, global fit, ID                               0.00      0.00
+  g. track isolation with private tracking               3.47      3.67
+  x1. tracker local reco                               145.30    141.53
+  x2. calorimeter raw to digi and local reco           290.83    277.10
+  x3. layer clusters (TICL input) and PF clustering    693.37    695.87
+  x4. calorimeter isolation                              7.73      7.07
+  x5. path begin, L1 filter, end                         0.03      0.00

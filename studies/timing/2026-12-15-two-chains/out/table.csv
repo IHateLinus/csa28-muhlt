@@ -1,0 +1,20 @@
+step,today_r1,today_r2,today_mean,today_stat,new_r1,new_r2,new_mean,new_stat
+muon local reco (7 modules),38.1,37.5,37.8,0.3,37.7,38.9,38.3,0.3
+L2,2.3,2.3,2.3,0.1,,,,
+"L3 inside-out, private tracking",64.6,63.7,64.2,2.4,,,,
+L3 outside-in,0.9,0.9,0.9,0.2,,,,
+"merge, global fit, ID",8.7,8.5,8.6,0.4,,,,
+match global tracks pT>3 to segments,,,,,49.2,50.5,49.9,0.7
+match global tracks pT>2 to segments (probe setting),,,,,152.1,157.9,155.0,1.7
+standalone muon (stand-in),,,,,47.2,48.9,48.1,1.0
+"SUM muon reconstruction, new with pT>3",114.6,112.8,113.7,2.7,134.2,138.3,136.2,1.5
+"SUM muon reconstruction, new with pT>2",114.6,112.8,113.7,2.7,237.0,245.7,241.4,2.3
+track isolation,218.9,215.5,217.2,11.5,,,,
+"SUM with track isolation, new with pT>3, cone sums not timed",333.5,328.3,330.9,13.3,134.2,138.3,136.2,1.5
+"SUM with track isolation, new with pT>2, cone sums not timed",333.5,328.3,330.9,13.3,237.0,245.7,241.4,2.3
+"muon raw to digi (runs, output not used)",9.8,9.7,9.7,0.1,,,,
+also run: tracker local reco,157.2,160.2,158.7,1.6,,,,
+also run: calorimeter raw to digi and local reco,303.4,289.8,296.6,1.9,,,,
+also run: layer clusters and PF clustering,708.8,694.5,701.7,2.9,,,,
+also run: calorimeter isolation,31.6,31.9,31.8,1.1,,,,
+also run: total,1201.1,1176.4,1188.7,6.1,,,,
