@@ -1,0 +1,37 @@
+<section id="barrel-stub-bug" class="backup">
+<style>
+#barrel-stub-bug{padding:72px 96px 96px}
+#barrel-stub-bug h2{margin:0 0 20px}
+#barrel-stub-bug .plots{display:flex;gap:24px}
+#barrel-stub-bug .plots img{width:852px;height:461px;object-fit:contain;background:#FFFFFF}
+#barrel-stub-bug li{font-size:23px;line-height:1.28;margin:0 0 6px}
+#barrel-stub-bug th,#barrel-stub-bug td{font-size:22px;padding:5px 14px}
+#barrel-stub-bug .cond{font-size:19px;line-height:1.3;padding-right:48px}
+#barrel-stub-bug .pg{right:96px;bottom:28px}
+</style>
+<h2>A barrel stub eta bug loses most barrel L1 tracker muons</h2>
+<div class="plots">
+<img src="assets/SingleMuPt100_eff_vs_abseta.png" alt="SingleMuPt100, fraction of muons with an L1 tracker muon versus generated |eta|">
+<img src="assets/SingleMuPt10_eff_vs_abseta.png" alt="SingleMuPt10, fraction of muons with an L1 tracker muon versus generated |eta|">
+</div>
+<div class="row" style="margin-top:18px;gap:36px">
+<ul style="flex:1">
+<li>The barrel muon stub carries the DT theta position z and slope k in the two fields meant for eta.</li>
+<li>The L1 tracker-muon matching reads these fields as eta and compares them with the L1 track eta. A barrel stub then matches only by chance.</li>
+<li>We reran the L1 muon trigger twice on the same events. Released L1 reproduces the stored L1 tracker muons exactly. Barrel stub eta fixed converts z and k to eta for the tracker-muon matching only.</li>
+<li>With the fix nearly every barrel muon is found. No muon found by released L1 is lost, and the endcap is identical muon by muon.</li>
+<li>Weak spots. Two single-muon samples of 100 events. Each event holds two back-to-back muons, so the two muons of an event are correlated. The fix is a floating point test, not a firmware design.</li>
+</ul>
+<table style="margin-top:0">
+<tr><th></th><th colspan="2" style="text-align:center">SingleMuPt100</th><th colspan="2" style="text-align:center">SingleMuPt10</th></tr>
+<tr><th>muons found</th><th>released</th><th>fixed</th><th>released</th><th>fixed</th></tr>
+<tr><td>barrel</td><td>24/72</td><td>69/72</td><td>20/58</td><td>57/58</td></tr>
+<tr><td>overlap</td><td>19/20</td><td>20/20</td><td>20/22</td><td>22/22</td></tr>
+<tr><td>endcap</td><td>69/72</td><td>69/72</td><td>91/94</td><td>91/94</td></tr>
+<tr><td>fakes per event</td><td>3.81</td><td>2.94</td><td>3.91</td><td>3.18</td></tr>
+</table>
+</div>
+<p class="cond">Recomputed independently. CMSSW_20_1_0_pre5, PU200, D128. Found means an L1 tracker muon within ΔR &lt; 0.02 of the generated muon direction. Barrel |η| &lt; 0.83, overlap 0.83 to 1.24, endcap 1.24 to 2.4, in generated |η|. A fake is an L1 tracker muon with no generated muon within 0.02, so pileup muons count as fakes. In the plots, released rerun is released L1 and patched barrel stub eta is the fix. The plots were made before the recomputation, which agrees with every number here. 68% Clopper-Pearson intervals.</p>
+<p class="pg">3</p>
+<aside>The released tracker-muon matching compares the L1 track eta with DT theta digis, so a barrel muon is found only by chance. The stub eta fields are filled with z and k in L1Trigger/Phase2L1GMT/src/L1TPhase2GMTBarrelStubProcessor.cc lines 177-183 of CMSSW_20_1_0_pre5. Source studies/io-seed/2026-12-14-l1-barrel-stub-test, recomputed in 2026-12-14-l1-barrel-stub-test-recompute.</aside>
+</section>

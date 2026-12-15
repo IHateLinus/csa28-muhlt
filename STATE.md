@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 17:49 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 18:21 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -308,3 +308,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 17:47 PT: overall efficiency (agent, not checked; I recounted the headline): studies/io-match/2026-12-14-overall-eff/out/run-20261214-1743. Either / all prompt muons > 3 GeV: ZMM 1222/1246, W 640/650, Z' 442/457, SingleMuPt1000 825/844, Upsilon 510/564, BsToMuMu 1920/2427, EtaB 376/462. BsToMuMu barrel 3-4 GeV 48/274, 4-5 GeV 125/191. Outside-in misses = missing L1 SA (1185 of 1201 recovered ones). MinBias either 0.224/ev (1100 ev). Causes of 'neither' in causes_neither.csv. Open choices: SA reach R1 dR < 0.1; sim stations tp_nst_dt+tp_nst_csc; cause order. Outside-in recompute running.
 - 14 Dec 17:49 PT: independent recompute of outside-in + inside-out + union (studies/io-match/2026-12-14-outin-recompute) AGREES exactly with the overall-eff study restricted to the same 57 files: e.g. BsToMuMu n 1715, outside-in 783, inside-out 1265, either 1356, missed 932, recovered 573, neither 359; ZMM 994/940/937/972; W 650/617/615/640; barrel BsToMuMu 3-4 GeV 7/24/29 of 196; MinBias 48/194/209 in 900 events. Overall efficiency counts as checked (cause labels not recomputed).
 - 14 Dec 17:49 PT: missed-muon study (agent, not checked; studies/io-seed/2026-12-14-l1-fix-misses, 21 muons in 20 events). Lost by fix 10: 3 no own DT hits (correct), 2 wrong-wheel stub match through wrong eta, 5 removed in GMT cleaning by higher-quality premuon sharing the stub. Missed with >= 2 stations (13 of 52): 6 coord1 window, 5 cleaning (2 ties), 1 no stub, 1 no L1 track. Candidate emulator issues, untested: barrel stub coord2 scale off by about 20 against the propagated coord2 (TPSAlgorithm.cc 381), cleaning ties remove both premuons (767-770). Our fix's eta2 from slope k is wrong in wheels +-2 (k wraps), eta1 carries the match. No station requirement in the emulator (628-631).
+- 14 Dec 18:21 PT: end-of-day slide refresh drafts (agent; reader reports in each folder): decks/muhlt-strategy-2026-12-14-v2-draft (slides 1-3) and decks/muhlt-l1-barrel-backup-2026-12-14-v2-draft (slides 4-6). On the live page. Waiting for his review. Earlier drafts untouched.

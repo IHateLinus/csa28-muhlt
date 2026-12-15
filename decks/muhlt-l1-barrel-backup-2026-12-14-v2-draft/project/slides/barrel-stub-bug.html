@@ -1,0 +1,37 @@
+<section id="barrel-stub-bug" class="backup">
+<style>
+#barrel-stub-bug{padding:64px 96px 96px}
+#barrel-stub-bug h2{margin:0 0 16px}
+#barrel-stub-bug .row img{width:1130px;height:469px;object-fit:contain;background:#FFFFFF}
+#barrel-stub-bug li{font-size:22px;line-height:1.28;margin:0 0 6px}
+#barrel-stub-bug th,#barrel-stub-bug td{font-size:21px;padding:4px 12px}
+#barrel-stub-bug .cond{font-size:18px;line-height:1.3;padding-right:48px}
+#barrel-stub-bug .pg{right:96px;bottom:28px}
+</style>
+<h2>A barrel stub eta bug makes the released L1 miss most barrel muons</h2>
+<div class="row" style="gap:32px">
+<img src="assets/singlemu_eff_vs_abseta.png" alt="SingleMuPt100 and SingleMuPt10, fraction of muons with an L1 tracker muon versus truth |eta|, released and fixed L1">
+<div style="flex:1">
+<table style="margin-top:0;width:100%">
+<tr><th></th><th colspan="2" style="text-align:center">SingleMuPt100</th><th colspan="2" style="text-align:center">SingleMuPt10</th></tr>
+<tr><th>muons found</th><th>released</th><th>fixed</th><th>released</th><th>fixed</th></tr>
+<tr><td>barrel</td><td>25/72</td><td>70/72</td><td>20/58</td><td>57/58</td></tr>
+<tr><td>overlap</td><td>19/20</td><td>20/20</td><td>20/22</td><td>22/22</td></tr>
+<tr><td>endcap</td><td>69/72</td><td>69/72</td><td>91/94</td><td>91/94</td></tr>
+<tr><td>|η| above 2.4</td><td>1/36</td><td>1/36</td><td>2/26</td><td>2/26</td></tr>
+<tr><td>unmatched,<br>100 events</td><td>380</td><td>293</td><td>391</td><td>318</td></tr>
+</table>
+<p style="font-size:19px;color:#9B2C2C;margin-top:10px">Checked at ΔR &lt; 0.02. The change of one SingleMuPt100 barrel muon and one unmatched object at 0.025 is not checked.</p>
+</div>
+</div>
+<ul style="margin-top:16px">
+<li>A barrel stub is the L1 trigger segment of one drift-tube (DT) station. It stores the position z and slope k of the segment along the beam in its two eta fields.</li>
+<li>The L1 tracker-muon matching reads these fields as eta and compares them with the L1 track eta. A barrel stub then matches only when z or k happens to lie near the track eta.</li>
+<li>We ran the L1 tracker muons twice on the same events. Released L1 reproduces the stored L1 tracker muons exactly. Fixed L1 converts z and k to eta, for the tracker-muon matching only.</li>
+<li>With the fix nearly every barrel muon is found. In these two samples no muon found by released L1 is lost, and the endcap is identical muon by muon. Why the fix also removes unmatched L1 tracker muons here, and not in MinBias (slide 5), is not understood yet.</li>
+<li>The samples are small, 100 events with two back-to-back muons each. The two muons of an event are correlated, so the intervals are somewhat too narrow. The fix was tested in the software emulator only. No firmware version exists yet.</li>
+</ul>
+<p class="cond">CMSSW_20_1_0_pre5, PU200, Phase-2 geometry D128. Each event has two muons of fixed pT. Found means an L1 tracker muon within ΔR &lt; 0.025 of the truth muon direction. Barrel |η| &lt; 0.83, overlap 0.83 to 1.24, endcap 1.24 to 2.4, in truth |η|. The plot bins end on these boundaries. Unmatched means an L1 tracker muon with no truth muon within ΔR &lt; 0.025, so it can be a pileup muon. The counts at ΔR &lt; 0.02 were recomputed independently and agree. Going to 0.025 adds one found SingleMuPt100 barrel muon in each version and removes one from each of its unmatched counts.</p>
+<p class="pg">4</p>
+<aside>The released matching compares the L1 track eta with the z and k fields of the barrel stub, filled in L1Trigger/Phase2L1GMT/src/L1TPhase2GMTBarrelStubProcessor.cc lines 177-183 of CMSSW_20_1_0_pre5. The L1 standalone muons read z and k on purpose and are untouched by the fix. Source studies/io-seed/2026-12-14-l1-barrel-stub-test and its independent recomputation.</aside>
+</section>

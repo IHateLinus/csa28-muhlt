@@ -1,0 +1,71 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><base href="file:///home/users/yagil/csa28/exchange/muhlt/decks/muhlt-l1-barrel-backup-2026-12-14-v2-draft/project/"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+section{padding:128px 128px 160px;background:#FBFBF8;color:#14213D;font-family:'Inter',Arial,sans-serif;display:flex;flex-direction:column}
+h1{font-family:'Space Grotesk',Arial,sans-serif;font-size:72px;line-height:1.1;font-weight:700;margin:0 0 32px;color:#14213D}
+h2{font-family:'Space Grotesk',Arial,sans-serif;font-size:52px;line-height:1.1;font-weight:700;margin:0 0 40px;color:#14213D}
+ul{margin:0;padding-left:40px}
+li{font-size:32px;line-height:1.3;margin:0 0 10px;color:#2B3445}
+p{font-size:32px;line-height:1.35;margin:0;color:#2B3445}
+.sub{font-size:32px;color:#4A5568}
+.names{font-size:32px;color:#1F5FAF;margin-top:48px}
+.cond{font-size:24px;color:#4A5568;margin-top:auto}
+.pg{position:absolute;right:128px;bottom:64px;width:200px;text-align:right;font-size:24px;color:#4A5568}
+.cover{background:#14213D;justify-content:center}
+.cover h1{color:#FBFBF8}
+.cover .sub{color:#C9D3E3}
+.cover .names{color:#9EC2F0}
+.bottom{margin-top:32px}
+.row{display:flex;gap:40px;align-items:flex-start}
+.row img{width:1220px;height:686px;object-fit:contain;background:#FFFFFF}
+.side{width:404px}
+.side li{font-size:28px}
+.backup{background:#EEF1F5}
+table{border-collapse:collapse;margin-top:8px}
+th,td{font-size:28px;padding:12px 28px;border-bottom:1px solid #D9DCE3;text-align:right;color:#2B3445}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:#14213D}
+</style></head><body><section id="barrel-lowpt-background" class="backup">
+<style>
+#barrel-lowpt-background{padding:64px 96px 96px}
+#barrel-lowpt-background h2{margin:0 0 14px;font-size:48px}
+#barrel-lowpt-background .row img{width:1080px;height:560px;object-fit:contain;background:#FFFFFF}
+#barrel-lowpt-background li{font-size:21px;line-height:1.25;margin:0 0 4px}
+#barrel-lowpt-background th,#barrel-lowpt-background td{font-size:20px;padding:4px 12px}
+#barrel-lowpt-background .cond{font-size:17px;line-height:1.25;padding-right:60px}
+#barrel-lowpt-background .pg{right:96px;bottom:28px}
+</style>
+<h2>The fix finds most barrel muons above 4 GeV, a third at 3 to 4 GeV</h2>
+<div class="row" style="gap:30px">
+<img src="assets/barrel_eff_vs_pt_samples.png" alt="Barrel, fraction of prompt truth muons with an L1 tracker muon versus truth pT, released and fixed L1, seven signal samples">
+<div style="flex:1">
+<table style="margin-top:0;width:100%">
+<tr><th>BsToMuMu barrel<br>truth pT [GeV]</th><th>released</th><th>fixed</th></tr>
+<tr><td>below 3, not checked</td><td>1/220</td><td>1/220</td></tr>
+<tr><td>3 to 4</td><td>15/196</td><td>61/196</td></tr>
+<tr><td>4 to 5</td><td>41/141</td><td>119/141</td></tr>
+<tr><td>5 to 10</td><td>82/235</td><td>226/235</td></tr>
+<tr><td>10 to 40</td><td>29/82</td><td>76/82</td></tr>
+<tr><td>40 to 200</td><td>0/1</td><td>1/1</td></tr>
+</table>
+<table style="margin-top:20px;width:100%">
+<tr><th>MinBias, L1 tracker muons<br>of any pT, 200 events</th><th>released</th><th>fixed</th></tr>
+<tr><td>barrel</td><td>20</td><td>21</td></tr>
+<tr><td>overlap</td><td>18</td><td>29</td></tr>
+<tr><td>endcap</td><td>483</td><td>476</td></tr>
+<tr><td>|η| above 2.4</td><td>10</td><td>10</td></tr>
+<tr><td>all</td><td>531</td><td>536</td></tr>
+</table>
+</div>
+</div>
+<ul style="margin-top:8px">
+<li>Above 10 GeV the released L1 finds 19 to 35% of barrel muons in each bin of at least 20 muons, the fixed L1 93 to 100%.</li>
+<li>At 3 to 4 GeV the fixed L1 finds a third to two fifths, 61 of 196 in BsToMuMu and 22 of 54 in EtaBToJpsiJpsi. At 4 to 5 GeV it finds 119 of 141 in BsToMuMu. Slide 6 shows what it misses.</li>
+<li>The fix loses 10 muons that the released L1 found, all in BsToMuMu. No other sample loses any. Slide 6 shows why.</li>
+<li>In MinBias the fix makes no material difference, 2.66 L1 tracker muons per event released and 2.68 fixed. The barrel counts, 20 and 21, are too few to see a small change. Why overlap and endcap counts move is not understood yet.</li>
+<li>In a separate test of 200 BsToMuMu events the L1 charge is right for every found muon in all regions, 225 of 225 released and 279 of 279 fixed.</li>
+</ul>
+<p class="cond">CMSSW_20_1_0_pre5, PU200, Phase-2 geometry D128. Signal samples, BsToMuMu 11 files and 1171 events, Upsilon1S 5 files and 152 events, EtaBToJpsiJpsi 10 and 206, ZMM 8 and 685, WToMuNu 10 and 1000, ZpToMM_m6000 3 and 150, SingleMuPt1000 1 and 100. Prompt truth muons are the truth muons of the generated event made within 1 cm of the beam line in the transverse plane. Muons of one event are counted as independent. Barrel means truth |η| &lt; 0.83. Found means an L1 tracker muon within ΔR &lt; 0.025. The signal-sample counts from 3 GeV up and the 10 lost muons were recomputed independently from the ntuples and agree. MinBias and the charge come from a separate test of 200 events each of BsToMuMu and MinBias, recomputed independently, and agree. In MinBias every L1 tracker muon counts, and its region is set by its own |η|. MinBias difference +0.025 per event, 68% bootstrap interval 0.000 to 0.055.</p>
+<p class="pg">5</p>
+<aside>The fix recovers the barrel in every signal sample from 3 GeV up, and below 3 GeV almost no barrel muon is found by either version, 1 of 220 in BsToMuMu. Sources studies/io-seed/2026-12-14-l1-fix-signal-samples (recomputed in studies/io-match/2026-12-14-postfix-recompute) and studies/io-seed/2026-12-14-l1-barrel-stub-test-v2 (recomputed in its -recompute folder).</aside>
+</section>
+</body></html>
