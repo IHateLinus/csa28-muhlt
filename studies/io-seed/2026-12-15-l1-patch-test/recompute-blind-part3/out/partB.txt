@@ -1,0 +1,37 @@
+CHECKS
+per_muon rows 13763; dup (sample,file,evt,tp_index): 0
+tp_pt min 2.0090; max |tp_eta| 2.3998
+trk<0 count 68; trk<0 with any of io,B,in_R,in_K nonzero: 0
+io values [0, 1]
+B values [0, 1]
+in_R values [0, 1]
+in_K values [0, 1]
+same track shared by two truth muons (sample,file,evt,trk>=0): 0
+minbias events 5500; dup (file,ev): 0; dup (file,evt): 0; files 55
+minbias tracks 7927; dup (file,ev,trk): 0
+tracks whose (file,ev,evt) is not in events: 0; track pt min 2.000
+minbias objects K-only 6, R-only 1, sign p 0.125
+
+TABLE 4
+        sample    n  U_R  U_K  gained  lost         p  IO_R  IO_K  IO_gained  IO_lost      IO_p   OI
+      BsToMuMu 7396 5846 5864      23     5 0.0009122  5520  5560         46        6 1.033e-08 3367
+EtaBToJpsiJpsi  462  376  377       1     0         1   349   352          3        0      0.25  246
+SingleMuPt1000  844  825  825       0     0         1   799   799          0        0         1  754
+     Upsilon1S  564  510  513       3     0      0.25   479   483          4        0     0.125  414
+       WToMuNu  650  640  640       0     0         1   615   615          0        0         1  617
+           ZMM 1246 1222 1222       0     0         1  1171  1171          0        0         1 1185
+  ZpToMM_m6000  457  442  442       0     0         1   423   423          0        0         1  418
+
+TABLE 5 BsToMuMu
+ region    pt   n  U_R  U_K  gained  lost       p
+ barrel [3,4) 842  139  146       8     1 0.03906
+ barrel [4,5) 559  377  383       9     3   0.146
+overlap [3,4) 427  126  128       3     1   0.625
+overlap [4,5) 262  208  209       1     0       1
+ endcap [3,4) 975  827  827       0     0       1
+ endcap [4,5) 654  606  606       0     0       1
+
+TABLE 6 MinBias
+input  objects_all  per_event_all  objects_barrel  per_event_barrel  n_events
+    R         1267         0.2304             192           0.03491      5500
+    K         1272         0.2313             196           0.03564      5500
