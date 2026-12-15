@@ -1,0 +1,7 @@
+BsToMuMu-f1-100 probe-v13 rel (469 objects) vs v2 stored (469 objects): events 100, differing 0
+BsToMuMu-f1-100 probe-v13 rel (469 objects) vs v2 a (469 objects): events 100, differing 0
+BsToMuMu-f1-100 probe-v13 fix (465 objects) vs v2 b (465 objects): events 100, differing 0
+BsToMuMu-f2-100 probe-v13 rel (450 objects) vs v2 stored (450 objects): events 98, differing 0
+BsToMuMu-f2-100 probe-v13 rel (450 objects) vs v2 a (450 objects): events 98, differing 0
+BsToMuMu-f2-100 probe-v13 fix (417 objects) vs v2 b (417 objects): events 99, differing 0
+ALL OK

@@ -1,0 +1,6 @@
+B: v11b study 29, v13 rerun 29, only old 0, only new 0
+IOa: v11b study 341, v13 rerun 341, only old 0, only new 0
+IOb: v11b study 21, v13 rerun 21, only old 0, only new 0
+IOab: v11b study 343, v13 rerun 343, only old 0, only new 0
+CHECK OK
+RUN END rc=0

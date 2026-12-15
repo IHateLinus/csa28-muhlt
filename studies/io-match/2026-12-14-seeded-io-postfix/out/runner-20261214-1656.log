@@ -1,0 +1,20 @@
+SKIP (not finished or failed): /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValBsToMuMu_14TeV/15f11709-0cff-4067-8d40-f9a5cb2a6743.log: 14-Dec-2026 16:56:36 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValBsToMuMu_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/15f11709-0cff-4067-8d40-f9a5cb2a6743.root
+SKIP (not finished or failed): /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZMM_14/115eb8a3-85ad-411a-8abd-10b0534c449f.log: Begin processing the 61st record. Run 1, Event 4769, LumiSection 48 on stream 0 at 14-Dec-2026 16:56:15.334 PST
+SKIP (not finished or failed): /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZpToMM_m6000_14TeV/036e99fb-e7c9-478d-a15b-ee7583944987.log: Begin processing the 21st record. Run 1, Event 821, LumiSection 17 on stream 0 at 14-Dec-2026 16:56:37.693 PST
+SKIP (not finished or failed): /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValZpToMM_m6000_14TeV/03c684ac-402a-4302-b0d6-56cbea17826a.log: Begin processing the 11th record. Run 1, Event 1561, LumiSection 32 on stream 0 at 14-Dec-2026 16:56:12.169 PST
+SKIP (not finished or failed): /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValSingleMuPt1000/0647229a-71ad-4ee3-b739-7d21f6329289.log: Begin processing the 41st record. Run 1, Event 8241, LumiSection 83 on stream 0 at 14-Dec-2026 16:56:24.519 PST
+SKIP (not finished or failed): /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValSingleMuPt1000/0730a861-ddfc-49d5-96ca-97a69a13a24f.log: Begin processing the 31st record. Run 1, Event 1731, LumiSection 18 on stream 0 at 14-Dec-2026 16:56:13.124 PST
+SKIP (not finished or failed): /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValSingleMuPt1000/0ac62bbb-82a5-4d93-85cf-67c780c27ea0.log: Begin processing the 31st record. Run 1, Event 3031, LumiSection 31 on stream 0 at 14-Dec-2026 16:56:28.465 PST
+SKIP (not finished or failed): /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValSingleMuPt1000/0b4b661c-5c93-446e-b909-bc446aacf932.log: Begin processing the 31st record. Run 1, Event 1931, LumiSection 20 on stream 0 at 14-Dec-2026 16:56:33.337 PST
+Mon Dec 14 16:56:39 PST 2026 files: 57
+     11 BsToMuMu
+     10 EtaBToJpsiJpsi
+      9 MinBias
+      1 SingleMuPt1000
+      5 Upsilon1S
+     10 WToMuNu
+      8 ZMM
+      3 ZpToMM_m6000
+Mon Dec 14 16:57:13 PST 2026 extract rc signal=0 minbias=0
+Mon Dec 14 16:57:42 PST 2026 analyze rc=0, output out/run-20261214-1656
+RUN END rc=0
