@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+:root { --dark:#14213D; --light:#FBFBF8; --soft:#4A5568; --accent:#C2410C; --line:#D9DCE3; --panel:#F1F2F5; }
+section { padding:128px 128px 160px; background:var(--light); color:var(--dark); font-family:'Inter', Arial, sans-serif; font-size:28px; counter-increment: page; }
+section h1, section h2, section h3 { font-family:'Space Grotesk', Arial, sans-serif; color:var(--dark); margin:0; }
+section h2 { font-size:52px; line-height:1.1; font-weight:600; margin-bottom:40px; }
+section h3 { font-size:28px; font-weight:600; color:var(--accent); margin:0 0 12px 0; }
+section p, section li { font-size:28px; line-height:1.35; color:var(--soft); margin:0 0 12px 0; }
+section ul { margin:0; padding-left:32px; }
+.cols { display:flex; gap:64px; }
+.col { flex:1; display:flex; flex-direction:column; }
+.code { font-family:'Courier New', monospace; font-size:24px; color:var(--dark); background:var(--panel); padding:16px 20px; margin:0 0 16px 0; }
+.source { position:absolute; left:128px; bottom:64px; width:1500px; font-size:24px; color:var(--soft); margin:0; }
+.pg { position:absolute; right:128px; bottom:64px; width:80px; text-align:right; font-size:24px; color:var(--soft); margin:0; }
+.status { font-size:24px; font-weight:600; color:var(--accent); margin:0 0 24px 0; }
+table { border-collapse:collapse; }
+th, td { font-size:24px; padding:8px 18px; border-bottom:1px solid var(--line); text-align:left; color:var(--dark); }
+th { font-weight:600; }
+.cover { background:var(--dark); display:flex; flex-direction:column; justify-content:center; }
+.cover h1 { color:var(--light); font-size:80px; line-height:1.1; font-weight:600; margin-bottom:40px; width:1500px; }
+.cover p { color:#BFC8D9; font-size:32px; width:1500px; }
+.plotrow { display:flex; gap:48px; align-items:flex-start; }
+.plotrow img { flex:none; object-fit:contain; background:#FFFFFF; }
+.plotrow .col li { font-size:26px; }
+.plotcol { display:flex; flex-direction:column; }
+.plotcol img { object-fit:contain; background:#FFFFFF; }
+.plotcol li { font-size:24px; margin-bottom:8px; }
+.plotrow .col .small li { font-size:24px; }
+.small { font-size:24px; }
+.cols3 { display:flex; gap:56px; }
+
+.topic { font-size: 26px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C2410C; margin: 0 0 12px 0; }
+.fine { font-size: 24px; color: #4A5568; }
+</style></head><body><section id="tk-summary">
+<p class="topic">Tracker muons, proposed changes</p>
+<h2>Two fixes in the barrel stub path recover the barrel tracker muons above 5 GeV.</h2>
+<table>
+<tr><th>Issue</th><th>Where</th><th>Proposed change</th><th>Effect, BsToMuMu</th></tr>
+<tr><td>barrel stub eta fields hold z and slope</td><td class="code">L1TPhase2GMTBarrelStubProcessor.cc:177-183<br>Phase2L1TGMTStubProducer.cc:89-90</td><td>convert z and slope to eta for the tracker muon stubs</td><td>barrel 742 to 2083 of 3547</td></tr>
+<tr><td>stub bend about 20 times too small</td><td class="code">Phase2L1TGMTStubProducer.cc:85</td><td>bend in units of 2π/1024</td><td>all 6917 to 6997 of 9353</td></tr>
+</table>
+<p class="fine" style="margin-top:24px">The standalone muon issues are on slides 3 to 17. Both fixes are switches, off by default, in our patch of CMSSW_20_1_0_pre5. The endcap is untouched. The bend fix loses 14 muons in the cleaning, and changing the tie rule or the bend window does not help, slide 22.</p>
+<p class="source">Slides 18 and 19. Checked by an independent blind recomputation.</p>
+<p class="pg">20</p>
+<aside>Patch diffs in studies/io-seed/2026-12-15-l1-patch-test/code/patches. The k unwrap of slide 12 also applies to the tracker muon eta conversion and adds 16 and loses 7 muons, not shown.</aside>
+</section>
+</body></html>
