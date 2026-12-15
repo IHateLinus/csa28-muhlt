@@ -164,3 +164,56 @@ Unmatched tk muons above 5 GeV L1 pT do not change in any variant (BsToMuMu 27, 
 - No larger sample. Running on all copied BsToMuMu and MinBias files would need his go if above 10 jobs.
 - The keep-both ties option and the downstream quality effects of coord2 scale were not studied.
 - No independent recomputation (to be offered).
+
+# Part 4. Two tweaks on top of fixed L1 + coord2 scale (15 Dec 2026, A. Yagil 09:18 "do all") [M, candidate, NOT CHECKED]
+Question: do a wider barrel coord2 window or "keep both" on equal-quality ties keep the coord2 gains without the 14 muons that
+coord2 scale (c1) loses (studies/io-seed/2026-12-15-coord2-losses), and at what fake cost?
+
+## Variants (one job per sample, same events, all paired)
+- fix, c1: as part 3 (references).
+- c1w: c1 + barrel coord2 window cap doubled. The cap is SIGMAMAX = ~ap_uint<BITSSIGMACOORD>(0) = 15 (interface/TPSAlgorithm.h 36),
+  applied in TPSAlgorithm::propagate (`if (s2k >= SIGMAMAX) out.sigma_coord2 = SIGMAMAX;`, src/TPSAlgorithm.cc 402-403 before the
+  change). With trackMatching.barrelCoord2SigmaCap2x the barrel cap is 2*SIGMAMAX = 30 (sigma_coord2 one bit wider to hold it).
+  The resolution formula below the cap and the endcap are unchanged.
+- c1b: c1 + keep both on equal quality in cleanAll (trackMatching.keepBothOnTie: an equal-quality pair is compared with >=, so
+  neither loses the shared stubs). clean() and cleanNeighbor() are unchanged. cleanAll is where the 14 losses happen.
+- c1wb: both.
+Patch code/patches/part4_c1w_c1b_on_top_of_c1c2c3.diff (both switches default false = released). Build out/build log
+/ceph/users/yagil/muhlt/l1test/build-part4.log, no error. Config code/rerun_part4_cfg.py, dumper code/dump_part4.py,
+job code/run_part4.sh (2 jobs, 1 thread, files one after the other), validation code/validate_part4.py, analysis
+code/analyze_part4.py (copy of analyze_all.py with the reference as 4th argument). Same definitions as part 3.
+Outputs /ceph/users/yagil/muhlt/l1test/out-patch/part4/<sample>/, logs .../part4/logs/.
+
+## Validation (tables-part4/validate_*.log), OK
+- fix and c1 tracker muons and tps stubs equal the part-3 dumps row by row in all 45 BsToMuMu and 55 MinBias files
+  (BsToMuMu 22408 / 22460 tracker muons, 77797 stubs; MinBias 14442 / 14466, 49507). fix found flags equal the signal-samples
+  study for 17752 of 17752 BsToMuMu truth muons.
+- Same caveat as part 3: events with no stub and no tracker muon are missing from the event lists (1 BsToMuMu event with 2 muons).
+
+## Found prompt BsToMuMu muons, pT > 2, 5087 events (tables-part4/vs_c1/found.csv). k/n, gained/lost vs c1, sign p
+| region | fix | c1 | c1w | c1b | c1wb |
+|---|---|---|---|---|---|
+| barrel | 2083/3547 | 2138/3547 | 2139 (+6 -5, p 1) | 2158 (+20 -0, p 2e-6) | 2160 (+26 -4, p 6e-5) |
+| barrel 3-5 GeV | 764/1401 | 807/1401 | 808 (+6 -5) | 816 (+9 -0, p 0.004) | 818 (+15 -4, p 0.02) |
+| overlap | 1114/1697 | 1139/1697 | 1140 (+2 -1) | 1155 (+16 -0, p 3e-5) | 1156 (+18 -1) |
+| endcap | 3720/4109 | 3720/4109 | 3720 (0) | 3773 (+53 -0, p 2e-16) | 3773 (+53 -0) |
+| all | 6917/9353 | 6997/9353 | 6999 (+8 -6, p 0.79) | 7086 (+89 -0, p 3e-27) | 7089 (+97 -5, p 4e-23) |
+
+The 14 muons c1 loses (tables-part4/vs_c1/part3_c1_losses_per_variant.csv): c1w recovers 1 (36339), c1b 2 (the two tie cases
+232546 and 230140), c1wb 3. The 11 class-A losses (a higher-quality premuon wins) are recovered by neither tweak.
+
+## Unmatched L1 tracker muons (tables-part4/vs_c1/unmatched.csv), vs c1 (new / gone, sign p)
+| sample | c1 | c1w | c1b | c1wb |
+|---|---|---|---|---|
+| BsToMuMu all | 15395 | 15399 (27 / 23, p 0.67) | 17236 (1821 / 13) | 17225 (1831 / 34) |
+| BsToMuMu barrel | 1134 | 1129 (12 / 17) | 1328 (189 / 1) | 1319 (195 / 16) |
+| MinBias all | 14459 | 14466 (25 / 18, p 0.36) | 16121 (1626 / 2) | 16112 (1635 / 20) |
+| MinBias barrel | 871 | 870 (7 / 8) | 997 (118 / 0) | 989 (118 / 8) |
+
+## Meaning
+- Doubling the barrel coord2 window changes nothing measurable: +8 -6 muons, unmatched +4 and +7. It recovers 1 of the 14.
+- Keep both on ties gains 89 muons and loses none, half of them in the endcap. It costs about 12% more unmatched tracker muons
+  in both BsToMuMu (+1841) and MinBias (+1662), 20 times the muons it gains. It recovers only the 2 tie cases of the 14.
+- Neither tweak removes the 11 losses where a different, higher-quality premuon wins the cleaning. Those are the price of the
+  coord2 quality term as it is.
+- Plot plots/found_prompt_barrel_pt_per_variant_part4.{png,pdf}. NOT CHECKED.

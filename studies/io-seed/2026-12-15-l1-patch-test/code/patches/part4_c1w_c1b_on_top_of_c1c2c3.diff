@@ -1,0 +1,60 @@
+--- /ceph/users/yagil/muhlt/l1test/TPSAlgorithm.h.before-part4	2026-12-15 09:20:37.058940794 -0800
++++ interface/TPSAlgorithm.h	2026-12-15 09:20:37.113940680 -0800
+@@ -40,7 +40,7 @@
+     ap_int<BITSSTUBCOORD> coord1;
+     ap_uint<BITSSIGMACOORD> sigma_coord1;
+     ap_int<BITSSTUBCOORD> coord2;
+-    ap_uint<BITSSIGMACOORD> sigma_coord2;
++    ap_uint<BITSSIGMACOORD + 1> sigma_coord2;  // l1-patch-test part 4: one bit wider so the barrel cap can be doubled (value unchanged by default)
+     ap_int<BITSSTUBETA> eta;
+     ap_uint<BITSSIGMAETA> sigma_eta1;
+     ap_uint<BITSSIGMAETA> sigma_eta2;
+@@ -81,6 +81,11 @@
+     // l1-patch-test c2 (muhlt, 15 Dec 2026): if true, in cleanAll two different premuons of equal quality are treated like
+     // identical ones: the first (lower index) keeps its stubs, the later one loses the shared layers. Default false = released.
+     bool keepFirstOnTie_;
++    // l1-patch-test part 4 (muhlt, 15 Dec 2026), both default false = released:
++    //   keepBothOnTie_: in cleanAll, two premuons of equal quality both keep their shared stubs (>= for that pair).
++    //   barrelCoord2SigmaCap2x_: barrel sigma_coord2 capped at 2*SIGMAMAX (30) in place of SIGMAMAX (15).
++    bool keepBothOnTie_;
++    bool barrelCoord2SigmaCap2x_;
+     propagation_t propagate(const ConvertedTTTrack& track, uint layer) const;
+     ap_uint<BITSSIGMAETA + 1> deltaEta(const ap_int<BITSSTUBETA>& eta1, const ap_int<BITSSTUBETA>& eta2) const;
+     ap_uint<BITSSIGMACOORD + 1> deltaCoord(const ap_int<BITSSTUBCOORD>& phi1, const ap_int<BITSSTUBCOORD>& phi2) const;
+--- /ceph/users/yagil/muhlt/l1test/TPSAlgorithm.cc.before-part4	2026-12-15 09:20:37.054940802 -0800
++++ src/TPSAlgorithm.cc	2026-12-15 09:20:37.163940577 -0800
+@@ -4,7 +4,9 @@
+ 
+ TPSAlgorithm::TPSAlgorithm(const edm::ParameterSet& iConfig)
+     : verbose_(iConfig.getParameter<int>("verbose")),
+-      keepFirstOnTie_(iConfig.getUntrackedParameter<bool>("keepFirstOnTie", false)) {}
++      keepFirstOnTie_(iConfig.getUntrackedParameter<bool>("keepFirstOnTie", false)),
++      keepBothOnTie_(iConfig.getUntrackedParameter<bool>("keepBothOnTie", false)),
++      barrelCoord2SigmaCap2x_(iConfig.getUntrackedParameter<bool>("barrelCoord2SigmaCap2x", false)) {}
+ 
+ std::vector<PreTrackMatchedMuon> TPSAlgorithm::processNonant(const std::vector<ConvertedTTTrack>& convertedTracks,
+                                                              const l1t::MuonStubRefVector& stubs) const {
+@@ -84,6 +86,9 @@
+       // l1-patch-test c2: with keepFirstOnTie_, an equal quality counts as a duplicate (first one survives)
+       bool tie = keepFirstOnTie_ && (muons[i].quality() == muons[j].quality());
+       bool equality = ((muons_equal || tie) && (i < j));
++      // l1-patch-test part 4: keep both on an equal quality (cleanMuon then keeps mu when quality >= other)
++      if (keepBothOnTie_ && (muons[i].quality() == muons[j].quality()))
++        equality = true;
+       mask = mask & cleanMuon(muons[i], muons[j], equality);  //only the first duplicate survives
+     }
+     muons[i].setCleanMask(mask);
+@@ -399,8 +404,11 @@
+   ap_uint<BITSPROPSIGMACOORD_B + BITSTTCURV - 1> s2kFull = res1_coord2 * absK;
+   ap_uint<BITSPROPSIGMACOORD_B + BITSTTCURV - 1 - BITSHIFTRES1> s2k = res0_coord2 + (s2kFull >> BITSHIFTRES1);
+   s2k = s2k >> PHISHIFT;
+-  if (s2k >= SIGMAMAX)
+-    out.sigma_coord2 = SIGMAMAX;
++  // l1-patch-test part 4: barrel cap doubled with barrelCoord2SigmaCap2x_ (default false = released cap SIGMAMAX)
++  const ap_uint<BITSSIGMACOORD + 1> cap2 =
++      (barrelCoord2SigmaCap2x_ && is_barrel) ? ap_uint<BITSSIGMACOORD + 1>(2 * SIGMAMAX) : ap_uint<BITSSIGMACOORD + 1>(SIGMAMAX);
++  if (s2k >= cap2)
++    out.sigma_coord2 = cap2;
+   else if (s2k < SIGMAMIN)
+     out.sigma_coord2 = SIGMAMIN;
+   else

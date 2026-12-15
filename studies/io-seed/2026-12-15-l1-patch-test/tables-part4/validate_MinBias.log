@@ -1,0 +1,10 @@
+MinBias: files 55, collections differing from part 3: 0
+ rows ('stubs', 'c1_tps') 49507
+ rows ('stubs', 'fix_tps') 49507
+ rows ('tkmu', 'c1') 14466
+ rows ('tkmu', 'c1b') 16129
+ rows ('tkmu', 'c1w') 14473
+ rows ('tkmu', 'c1wb') 16120
+ rows ('tkmu', 'fix') 14442
+VALIDATION OK
+rc=0
