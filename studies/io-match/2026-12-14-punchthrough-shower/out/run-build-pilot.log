@@ -1,0 +1,50 @@
+provisional cuts below 15 GeV (|dx|, |dy| cm): {'MB1': (47.13, 70.81), 'MB2': (38.41, 32.78), 'MB3': (36.61, 55.95), 'MB4': (39.2, inf), 'ME1': (30.67, 38.22), 'ME2': (33.36, 59.07), 'ME3': (28.26, 38.26), 'ME4': (38.18, 43.85)}
+Pions: 100 events, 0 muons with track pT>2, 9541 DT/CSC segment rows
+Pions 0178c655-da84-4222-b317-8fa7ebd39fe2.root: 100 events, 224 candidates, 50 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 0, 'diff': 0, 'l1_none': 0}
+MinBias: 100 events, 0 muons with track pT>2, 9713 DT/CSC segment rows
+MinBias 001505d3-c952-49ad-821a-d7f30aced04c.root: 100 events, 228 candidates, 68 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 0, 'diff': 0, 'l1_none': 0}
+BsToMuMu: 100 events, 182 muons with track pT>2, 11107 DT/CSC segment rows
+BsToMuMu 00916ac8-620f-4370-8ab7-ce7fa6aae2a3.root: 100 events, 439 candidates, 200 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 143, 'diff': 0, 'l1_none': 1}
+Upsilon1S: 32 events, 60 muons with track pT>2, 3406 DT/CSC segment rows
+Upsilon1S 04b34a11-ed45-4388-80a5-75d87d299190.root: 32 events, 128 candidates, 64 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 49, 'diff': 0, 'l1_none': 0}
+EtaBToJpsiJpsi: 24 events, 76 muons with track pT>2, 3095 DT/CSC segment rows
+EtaBToJpsiJpsi 007df305-4a25-469e-9946-bbfb66bae7d1.root: 24 events, 135 candidates, 75 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 56, 'diff': 0, 'l1_none': 0}
+sample          cls       region 
+BsToMuMu        dif_main  endcap      1
+                hadron    barrel      2
+                          endcap     40
+                          overlap     1
+                mu_other  barrel      1
+                          endcap     18
+                notruth   endcap      4
+                real      barrel     33
+                          endcap     80
+                          overlap    20
+EtaBToJpsiJpsi  hadron    endcap     14
+                          overlap     1
+                mu_other  barrel      1
+                          endcap      5
+                notruth   endcap      1
+                real      barrel     13
+                          endcap     30
+                          overlap    10
+MinBias         hadron    barrel      1
+                          endcap     39
+                mu_other  barrel      2
+                          endcap     17
+                          overlap     2
+                notruth   endcap      7
+Pions           hadron    barrel      2
+                          endcap     31
+                mu_other  barrel      1
+                          endcap     13
+                notruth   endcap      3
+Upsilon1S       hadron    endcap     11
+                mu_other  endcap      2
+                          overlap     1
+                notruth   endcap      2
+                real      barrel     21
+                          endcap     17
+                          overlap    10
+BUILD END
+RUN END rc=0

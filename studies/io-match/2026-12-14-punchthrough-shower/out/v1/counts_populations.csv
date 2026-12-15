@@ -1,0 +1,10 @@
+pop,region,2-3,3-4,4-5,5-10,>10
+decays in flight,barrel,0,4,7,9,0
+decays in flight,endcap,91,31,8,5,4
+decays in flight,overlap,1,4,0,7,0
+punch-through hadrons,barrel,0,1,5,0,0
+punch-through hadrons,endcap,302,78,16,8,0
+punch-through hadrons,overlap,0,0,1,0,0
+real muons,barrel,0,35,114,317,198
+real muons,endcap,190,221,162,380,160
+real muons,overlap,0,27,49,155,78

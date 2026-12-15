@@ -1,0 +1,32 @@
+region,ptbin,pop,S5,S10,S20,Sz10,Sall,far,ratio,max20,inner20,mean20,nseg
+barrel,3-4,decays in flight,0,3.5,8.5,1.5,24.5,6,4.31,6,3,4.25,2
+barrel,3-4,punch-through hadrons,4,8,12,5,22,8,3,8,4,4,2
+barrel,3-4,real muons,2,6,14,1,24,8,4,8,6,5.5,2
+barrel,4-5,decays in flight,5,10,21,6,36,12,2.21,8,7,6,3
+barrel,4-5,punch-through hadrons,0,4,12,4,24,7,4.67,7,4,4,2
+barrel,4-5,real muons,2.5,7,17,4,34,11,3.88,8,7,5.38,3
+barrel,5-10,decays in flight,8,17,21,8,35,12,2.8,9,8,5.33,3
+barrel,5-10,real muons,5,15,24,7,39,13,3.83,8,8,6,4
+barrel,>10,real muons,17.5,25,27,8,41,8,1.45,8,8,7,4
+endcap,2-3,decays in flight,12,22,34,0,39,19,2.73,19,14,9,6
+endcap,2-3,punch-through hadrons,8,17,27,0,36,18,3.33,15,13,7,5
+endcap,2-3,real muons,12.5,23,31,0,38,18,2.39,14.5,12,8.25,5
+endcap,3-4,decays in flight,19,25,31,0,33,15,2,14,12,8.25,4
+endcap,3-4,punch-through hadrons,11,20,33.5,0,42,22,3,19.5,18,8.38,5
+endcap,3-4,real muons,18,29,35,0,41,18,2.18,18,12,9.25,6
+endcap,4-5,decays in flight,26,32.5,40.5,0,41.5,17,1.89,16,13,10.1,4
+endcap,4-5,punch-through hadrons,9.5,12.5,20,0,33.5,11.5,2.06,12,9.5,5.83,4
+endcap,4-5,real muons,22,29,35,0,41,16,1.86,16,12,8.75,6
+endcap,5-10,decays in flight,26,30,32,0,32,14,1.63,14,14,8,5
+endcap,5-10,punch-through hadrons,6,10,22,0,34.5,19,4.15,12,12,5.5,4
+endcap,5-10,real muons,25,30,35.5,0,41,13.5,1.51,16,12,9.33,6
+endcap,>10,decays in flight,27.5,30,38.5,0,43.5,11,1.34,20.5,20,9.62,6.5
+endcap,>10,real muons,32,36.5,42.5,0,48,10,1.28,19,13.5,11.2,7
+overlap,2-3,decays in flight,0,4,10,0,10,10,10,6,4,3.33,2
+overlap,3-4,decays in flight,4,11.5,13,0,13,8.5,3.83,7,7,5.5,2
+overlap,3-4,real muons,0,4,11,0,18,9,4,6,6,4.33,3
+overlap,4-5,punch-through hadrons,14,22,22,1,30,8,1.57,9,13,5.5,4
+overlap,4-5,real muons,6,12,19,0,28,11,3.67,8,8,5.33,4
+overlap,5-10,decays in flight,0,9,23,0,27,19,9,9,9,6.25,4
+overlap,5-10,real muons,4,13,20,1,28,13,4,8,8,6,4
+overlap,>10,real muons,16.5,21.5,23,4,30,5,1.29,9,8,7,4

@@ -1,0 +1,10 @@
+npass,pop,n,S20,S10,S5,ratio,mean20,eta
+2,decays in flight,1,19,16,7,2.71,4.75,2.31
+2,punch-through hadrons,54,24,14,8.5,2.91,6.25,2.01
+2,real muons,29,23,14,6,4.17,6,1.58
+3,decays in flight,21,28,25,19,2.04,9,1.63
+3,punch-through hadrons,24,24,20,13.5,2.75,6,1.94
+3,real muons,191,34,27,20,1.82,9.5,1.69
+4,decays in flight,22,33,29.5,20.5,1.98,8.25,1.94
+4,punch-through hadrons,24,47.5,22.5,10,3.25,11.9,2.12
+4,real muons,543,36,31,25,1.64,9,1.84

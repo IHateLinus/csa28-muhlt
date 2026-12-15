@@ -1,0 +1,127 @@
+provisional cuts below 15 GeV (|dx|, |dy| cm): {'MB1': (47.13, 70.81), 'MB2': (38.41, 32.78), 'MB3': (36.61, 55.95), 'MB4': (39.2, inf), 'ME1': (30.67, 38.22), 'ME2': (33.36, 59.07), 'ME3': (28.26, 38.26), 'ME4': (38.18, 43.85)}
+Pions: 100 events, 0 muons with track pT>2, 9541 DT/CSC segment rows
+Pions 0178c655-da84-4222-b317-8fa7ebd39fe2.root: 100 events, 224 candidates, 50 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 0, 'diff': 0, 'l1_none': 0}
+MinBias: 100 events, 0 muons with track pT>2, 9713 DT/CSC segment rows
+MinBias 001505d3-c952-49ad-821a-d7f30aced04c.root: 100 events, 228 candidates, 68 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 0, 'diff': 0, 'l1_none': 0}
+MinBias: 100 events, 0 muons with track pT>2, 9507 DT/CSC segment rows
+MinBias 0076f946-f89a-49c7-97e8-5e750152f450.root: 100 events, 255 candidates, 69 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 0, 'diff': 0, 'l1_none': 0}
+MinBias: 100 events, 0 muons with track pT>2, 9014 DT/CSC segment rows
+MinBias 00b88287-5624-4bfb-aa96-132a5b783fb8.root: 100 events, 224 candidates, 60 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 0, 'diff': 0, 'l1_none': 0}
+MinBias: 100 events, 0 muons with track pT>2, 9816 DT/CSC segment rows
+MinBias 00cea687-4097-4b75-807f-d15f58deee6f.root: 100 events, 258 candidates, 77 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 0, 'diff': 0, 'l1_none': 0}
+MinBias: 100 events, 0 muons with track pT>2, 9486 DT/CSC segment rows
+MinBias 00d6030b-6372-4749-a8b1-cecb2211c2e9.root: 100 events, 218 candidates, 71 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 0, 'diff': 0, 'l1_none': 0}
+MinBias: 100 events, 0 muons with track pT>2, 9270 DT/CSC segment rows
+MinBias 01c3232c-1adb-41e9-8925-87b5d830047d.root: 100 events, 229 candidates, 52 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 0, 'diff': 0, 'l1_none': 0}
+MinBias: 100 events, 0 muons with track pT>2, 9001 DT/CSC segment rows
+MinBias 02656011-16ef-4711-9668-2e895524267f.root: 100 events, 217 candidates, 56 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 0, 'diff': 0, 'l1_none': 0}
+MinBias: 100 events, 0 muons with track pT>2, 9071 DT/CSC segment rows
+MinBias 05bd2a24-6494-4da4-9f45-eaa89fce1981.root: 100 events, 211 candidates, 54 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 0, 'diff': 0, 'l1_none': 0}
+MinBias: 100 events, 0 muons with track pT>2, 9562 DT/CSC segment rows
+MinBias 05cd29df-00a9-43d9-a910-ad6c3642b6b7.root: 100 events, 238 candidates, 57 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 0, 'diff': 0, 'l1_none': 0}
+BsToMuMu: 100 events, 182 muons with track pT>2, 11107 DT/CSC segment rows
+BsToMuMu 00916ac8-620f-4370-8ab7-ce7fa6aae2a3.root: 100 events, 439 candidates, 200 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 143, 'diff': 0, 'l1_none': 1}
+BsToMuMu: 115 events, 214 muons with track pT>2, 13005 DT/CSC segment rows
+BsToMuMu 01be2cce-a64f-4fb8-b8a8-2afccad24c73.root: 115 events, 451 candidates, 224 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 156, 'diff': 0, 'l1_none': 0}
+BsToMuMu: 135 events, 250 muons with track pT>2, 14843 DT/CSC segment rows
+BsToMuMu 04ab7075-1035-46b1-8cc6-9ef4d90d2ec1.root: 135 events, 563 candidates, 263 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 184, 'diff': 0, 'l1_none': 1}
+BsToMuMu: 112 events, 205 muons with track pT>2, 12217 DT/CSC segment rows
+BsToMuMu 0b990667-3cfc-45b3-a008-50b4614962ff.root: 112 events, 494 candidates, 229 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 148, 'diff': 0, 'l1_none': 0}
+BsToMuMu: 124 events, 231 muons with track pT>2, 13348 DT/CSC segment rows
+BsToMuMu 0bbc0a64-ddcf-4f04-a787-f61ab6cde008.root: 124 events, 491 candidates, 226 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 172, 'diff': 0, 'l1_none': 0}
+BsToMuMu: 126 events, 231 muons with track pT>2, 13676 DT/CSC segment rows
+BsToMuMu 1016be8b-8f5d-47f5-9754-1112012546cb.root: 126 events, 502 candidates, 250 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 170, 'diff': 0, 'l1_none': 0}
+BsToMuMu: 103 events, 186 muons with track pT>2, 10722 DT/CSC segment rows
+BsToMuMu 1320d35c-349f-4f51-a18d-7d056a0684f3.root: 103 events, 403 candidates, 181 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 131, 'diff': 0, 'l1_none': 0}
+BsToMuMu: 116 events, 216 muons with track pT>2, 12442 DT/CSC segment rows
+BsToMuMu 137ceb36-9620-4e07-aad1-a282555294d4.root: 116 events, 474 candidates, 229 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 156, 'diff': 0, 'l1_none': 0}
+BsToMuMu: 111 events, 202 muons with track pT>2, 11841 DT/CSC segment rows
+BsToMuMu 13808284-c523-4fdc-b398-570d7d53ba07.root: 111 events, 453 candidates, 220 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 153, 'diff': 0, 'l1_none': 0}
+BsToMuMu: 16 events, 28 muons with track pT>2, 1686 DT/CSC segment rows
+BsToMuMu 15687f7a-eff8-4a27-83e3-ef541f3344c9.root: 16 events, 61 candidates, 28 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 22, 'diff': 0, 'l1_none': 0}
+BsToMuMu: 113 events, 204 muons with track pT>2, 11550 DT/CSC segment rows
+BsToMuMu 2beda93e-4da7-414c-a5f4-2eb185974e79.root: 113 events, 446 candidates, 199 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 148, 'diff': 0, 'l1_none': 0}
+Upsilon1S: 32 events, 60 muons with track pT>2, 3406 DT/CSC segment rows
+Upsilon1S 04b34a11-ed45-4388-80a5-75d87d299190.root: 32 events, 128 candidates, 64 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 49, 'diff': 0, 'l1_none': 0}
+Upsilon1S: 28 events, 54 muons with track pT>2, 3242 DT/CSC segment rows
+Upsilon1S 05dfb819-7397-490a-9d3a-dd1722f2ae84.root: 28 events, 127 candidates, 66 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 50, 'diff': 0, 'l1_none': 0}
+Upsilon1S: 27 events, 52 muons with track pT>2, 2981 DT/CSC segment rows
+Upsilon1S 069de68d-220a-4b22-a878-e0e00f3c9647.root: 27 events, 108 candidates, 63 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 43, 'diff': 0, 'l1_none': 0}
+Upsilon1S: 37 events, 73 muons with track pT>2, 4239 DT/CSC segment rows
+Upsilon1S 07aa451d-ed1a-4a86-9edb-e537a9c420aa.root: 37 events, 158 candidates, 83 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 63, 'diff': 0, 'l1_none': 0}
+Upsilon1S: 28 events, 56 muons with track pT>2, 2956 DT/CSC segment rows
+Upsilon1S 09ecab26-5070-46c9-a6f7-6a9d88dd7153.root: 28 events, 133 candidates, 56 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 46, 'diff': 0, 'l1_none': 0}
+Upsilon1S: 30 events, 55 muons with track pT>2, 3089 DT/CSC segment rows
+Upsilon1S 0a2eb1e4-fa4c-4105-b029-48ff422103da.root: 30 events, 122 candidates, 57 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 51, 'diff': 0, 'l1_none': 1}
+EtaBToJpsiJpsi: 24 events, 76 muons with track pT>2, 3095 DT/CSC segment rows
+EtaBToJpsiJpsi 007df305-4a25-469e-9946-bbfb66bae7d1.root: 24 events, 135 candidates, 75 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 56, 'diff': 0, 'l1_none': 0}
+EtaBToJpsiJpsi: 22 events, 61 muons with track pT>2, 2940 DT/CSC segment rows
+EtaBToJpsiJpsi 00b43d41-18d3-4aaf-ba79-941f957f0e62.root: 22 events, 120 candidates, 58 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 51, 'diff': 0, 'l1_none': 0}
+EtaBToJpsiJpsi: 26 events, 74 muons with track pT>2, 2788 DT/CSC segment rows
+EtaBToJpsiJpsi 047ac67b-8741-4be5-b8c2-0b45fc3ebbf3.root: 26 events, 123 candidates, 66 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 49, 'diff': 0, 'l1_none': 0}
+EtaBToJpsiJpsi: 18 events, 55 muons with track pT>2, 2026 DT/CSC segment rows
+EtaBToJpsiJpsi 05b3563e-a14f-4a47-a8a8-2d349a10c785.root: 18 events, 100 candidates, 52 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 44, 'diff': 0, 'l1_none': 0}
+EtaBToJpsiJpsi: 22 events, 63 muons with track pT>2, 3001 DT/CSC segment rows
+EtaBToJpsiJpsi 07d27c2f-fe13-42c7-99e7-48ede29f9ef5.root: 22 events, 125 candidates, 72 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 49, 'diff': 0, 'l1_none': 0}
+EtaBToJpsiJpsi: 19 events, 55 muons with track pT>2, 2394 DT/CSC segment rows
+EtaBToJpsiJpsi 07d89f14-44ef-4fb2-8138-c84c340124e7.root: 19 events, 94 candidates, 48 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 38, 'diff': 0, 'l1_none': 0}
+EtaBToJpsiJpsi: 15 events, 47 muons with track pT>2, 1689 DT/CSC segment rows
+EtaBToJpsiJpsi 098caa2e-3d09-4a61-be68-0ebe2294025b.root: 15 events, 72 candidates, 47 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 35, 'diff': 0, 'l1_none': 0}
+EtaBToJpsiJpsi: 22 events, 65 muons with track pT>2, 2615 DT/CSC segment rows
+EtaBToJpsiJpsi 09f35256-2183-454e-8958-50a6c0e0c2c5.root: 22 events, 114 candidates, 61 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 45, 'diff': 0, 'l1_none': 0}
+EtaBToJpsiJpsi: 22 events, 60 muons with track pT>2, 2733 DT/CSC segment rows
+EtaBToJpsiJpsi 0af182ea-c53a-4329-b3fa-a2c9a875cf1a.root: 22 events, 105 candidates, 44 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 42, 'diff': 0, 'l1_none': 0}
+EtaBToJpsiJpsi: 16 events, 45 muons with track pT>2, 1932 DT/CSC segment rows
+EtaBToJpsiJpsi 0c66f979-af44-4ccd-9aed-5fa3e75bb545.root: 16 events, 76 candidates, 40 selected; seed-truth proxy on tracks with trk_tp >= 0: {'same': 27, 'diff': 0, 'l1_none': 0}
+sample          cls       region 
+BsToMuMu        dif_main  endcap       1
+                hadron    barrel       9
+                          endcap     567
+                          overlap      4
+                mu_other  barrel      23
+                          endcap     174
+                          overlap     14
+                notruth   barrel       3
+                          endcap      35
+                          overlap      1
+                other     endcap       3
+                real      barrel     399
+                          endcap     818
+                          overlap    198
+EtaBToJpsiJpsi  hadron    barrel       2
+                          endcap     119
+                          overlap      2
+                mu_other  barrel       4
+                          endcap      34
+                          overlap      3
+                notruth   endcap      10
+                          overlap      1
+                other     endcap       1
+                real      barrel     136
+                          endcap     186
+                          overlap     65
+MinBias         hadron    barrel       4
+                          endcap     373
+                          overlap      1
+                mu_other  barrel      19
+                          endcap     126
+                          overlap     12
+                notruth   barrel       1
+                          endcap      27
+                other     endcap       1
+Pions           hadron    barrel       2
+                          endcap      31
+                mu_other  barrel       1
+                          endcap      13
+                notruth   endcap       3
+Upsilon1S       dif_main  endcap       1
+                hadron    endcap      68
+                mu_other  barrel       3
+                          endcap      27
+                          overlap      2
+                notruth   endcap       4
+                real      barrel     129
+                          endcap     109
+                          overlap     46
+BUILD END
+RUN END rc=0
