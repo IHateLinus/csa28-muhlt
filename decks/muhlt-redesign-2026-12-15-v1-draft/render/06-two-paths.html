@@ -1,0 +1,103 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+:root { --dark:#14213D; --light:#FBFBF8; --soft:#4A5568; --accent:#C2410C; --line:#D9DCE3; --panel:#F1F2F5; }
+section { padding:128px 128px 160px; background:var(--light); color:var(--dark); font-family:'Inter', Arial, sans-serif; font-size:28px; counter-increment: page; }
+section h1, section h2, section h3 { font-family:'Space Grotesk', Arial, sans-serif; color:var(--dark); margin:0; }
+section h2 { font-size:52px; line-height:1.1; font-weight:600; margin-bottom:40px; }
+section h3 { font-size:28px; font-weight:600; color:var(--accent); margin:0 0 12px 0; }
+section p, section li { font-size:28px; line-height:1.35; color:var(--soft); margin:0 0 12px 0; }
+section ul { margin:0; padding-left:32px; }
+.cols { display:flex; gap:64px; }
+.col { flex:1; display:flex; flex-direction:column; }
+.code { font-family:'Courier New', monospace; font-size:24px; color:var(--dark); background:var(--panel); padding:16px 20px; margin:0 0 16px 0; }
+.source { position:absolute; left:128px; bottom:64px; width:1500px; font-size:24px; color:var(--soft); margin:0; }
+.pg { position:absolute; right:128px; bottom:64px; width:80px; text-align:right; font-size:24px; color:var(--soft); margin:0; }
+.status { font-size:24px; font-weight:600; color:var(--accent); margin:0 0 24px 0; }
+table { border-collapse:collapse; }
+th, td { font-size:24px; padding:8px 18px; border-bottom:1px solid var(--line); text-align:left; color:var(--dark); }
+th { font-weight:600; }
+.cover { background:var(--dark); display:flex; flex-direction:column; justify-content:center; }
+.cover h1 { color:var(--light); font-size:80px; line-height:1.1; font-weight:600; margin-bottom:40px; width:1500px; }
+.cover p { color:#BFC8D9; font-size:32px; width:1500px; }
+.plotrow { display:flex; gap:48px; align-items:flex-start; }
+.plotrow img { flex:none; object-fit:contain; background:#FFFFFF; }
+.plotrow .col li { font-size:26px; }
+.plotcol { display:flex; flex-direction:column; }
+.plotcol img { object-fit:contain; background:#FFFFFF; }
+.plotcol li { font-size:24px; margin-bottom:8px; }
+.plotrow .col .small li { font-size:24px; }
+.small { font-size:24px; }
+.cols3 { display:flex; gap:56px; }
+
+.topic { font-size: 26px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C2410C; margin: 0 0 12px 0; }
+.fine { font-size: 24px; color: #4A5568; }
+
+/* muhlt-redesign additions */
+section { padding:88px 112px 130px; }
+section h2 { font-size:46px; margin-bottom:28px; }
+.source { left:112px; bottom:48px; width:1560px; font-size:22px; }
+.pg { right:112px; bottom:48px; }
+.fine { font-size:23px; line-height:1.35; margin:0 0 8px 0; }
+.status { font-size:23px; margin:0 0 18px 0; }
+.nc { color:#9B2C2C; font-weight:600; }
+.ck { color:#1F7A3F; font-weight:600; }
+.flow { display:flex; gap:26px; align-items:stretch; }
+.stage { flex:1; display:flex; flex-direction:column; gap:18px; }
+.stage > h3 { font-size:23px; margin:0 0 2px 0; text-transform:uppercase; letter-spacing:0.05em; color:var(--soft); }
+.box { background:var(--panel); border-left:6px solid var(--dark); padding:16px 20px; flex:1; }
+.box b { display:block; font-size:26px; color:var(--dark); margin-bottom:6px; }
+.box span { display:block; font-size:22px; line-height:1.3; color:var(--soft); }
+.box .tag { display:inline-block; margin-top:10px; font-size:19px; font-weight:600; padding:3px 10px; background:#FFFFFF; border:1px solid var(--line); color:var(--accent); }
+.box.trig { border-left-color:var(--accent); }
+.arrow { flex:none; width:30px; display:flex; align-items:center; justify-content:center; font-size:40px; color:var(--soft); }
+td.num, th.num { text-align:right; }
+ul.small li { font-size:23px; margin-bottom:6px; }
+</style></head><body><section id="two-paths">
+<p class="topic">Timing, the two paths</p>
+<h2>Today's muon chain builds its own tracks around L1. The new chain reuses the global tracks. Both are timed on the same events.</h2>
+<style>
+#two-paths .row{display:flex;align-items:stretch;gap:10px;margin-bottom:8px}
+#two-paths .lab{flex:none;width:150px;font-size:23px;font-weight:600;color:var(--dark);display:flex;align-items:center}
+#two-paths .b{flex:1;background:var(--panel);border-left:6px solid var(--dark);padding:10px 12px;font-size:19px;line-height:1.25;color:var(--soft)}
+#two-paths .b b{display:block;font-size:21px;color:var(--dark);margin-bottom:4px}
+#two-paths .b.priv{border-left-color:var(--accent)}
+#two-paths .b.shared{border-left-color:#9AA5B1;background:#EEF1F4}
+#two-paths .b.new{border-left-style:dashed}
+#two-paths .a{flex:none;width:16px;display:flex;align-items:center;font-size:28px;color:var(--soft)}
+#two-paths .t{display:inline-block;margin-top:6px;font-size:16px;font-weight:600;padding:1px 7px;background:#fff;border:1px solid var(--line);color:var(--accent)}
+</style>
+<div class="row"><div class="lab">Today<br>HLT_75e33</div>
+<div class="b"><b>Unpack</b>CSC, DT, GEM raw data<span class="t">to time</span></div><div class="a">→</div>
+<div class="b"><b>Local reco</b>rechits, segments, 7 modules<span class="t">37 ms so far</span></div><div class="a">→</div>
+<div class="b priv"><b>L2</b>seeds from L1 tracker muons, standalone fit<span class="t">to time</span></div><div class="a">→</div>
+<div class="b priv"><b>L3 inside-out</b>private pixel tracks and 2 tracking iterations around L1<span class="t">to time</span></div><div class="a">→</div>
+<div class="b priv"><b>L3 outside-in</b>private tracking from L2<span class="t">to time</span></div><div class="a">→</div>
+<div class="b priv"><b>Merge, global fit</b>muons and candidates<span class="t">to time</span></div><div class="a">→</div>
+<div class="b priv"><b>Isolation</b>private general tracks, 3 iterations<span class="t">to time</span></div>
+</div>
+<div class="row"><div class="lab">New</div>
+<div class="b"><b>Unpack</b>same modules<span class="t">to time</span></div><div class="a">→</div>
+<div class="b"><b>Local reco</b>same 7 modules<span class="t">to time</span></div><div class="a">→</div>
+<div class="b shared"><b>Global tracks</b>built once for everyone, counted in tracking time T<span class="t">not counted</span></div><div class="a">→</div>
+<div class="b new"><b>Inside-out</b>all global tracks matched to segments, no L1. Stand-in, the release's track to segment matcher<span class="t">to time, stand-in</span></div><div class="a">→</div>
+<div class="b new"><b>Standalone muon</b>ours to build. Stand-in, the release's standalone fit as an upper bound<span class="t">to time, stand-in</span></div><div class="a">→</div>
+<div class="b new"><b>Isolation</b>from global tracks<span class="t">not timed</span></div>
+</div>
+<div style="display:flex;gap:48px;margin-top:18px">
+<div style="flex:1"><h3 style="margin:0 0 6px 0">How it is timed</h3>
+<ul class="small">
+<li>Same machine, same 300 PU200 events, both jobs at the same time, one thread each, so both see the same load.</li>
+<li>Today's chain as in the menu, modules unchanged, from the L1 filter of HLT_IsoMu24 onward.</li>
+<li>Each job twice, to see the spread. CPU time per module from the framework timer.</li>
+</ul></div>
+<div style="flex:1"><h3 style="margin:0 0 6px 0">What the comparison gives</h3>
+<ul class="small">
+<li>The ratio new to today in one unit, on one machine under one load.</li>
+<li>Where today's time goes, module by module. The budget deck gives only the total.</li>
+<li>Dashed boxes are not our design yet. Their stand-ins give an upper bound.</li>
+</ul></div>
+</div>
+<p class="source">Today's chain from HLTrigger/Configuration/python/HLT_75e33 in CMSSW_20_1_0_pre5 (HLT_IsoMu24_FromL1TkMuon, HLTMuonsSequence). Orange marks muon-private tracking. Plan, no result yet.</p>
+<p class="pg">6</p>
+</section>
+</body></html>

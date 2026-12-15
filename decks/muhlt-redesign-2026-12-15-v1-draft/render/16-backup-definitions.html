@@ -1,0 +1,72 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+:root { --dark:#14213D; --light:#FBFBF8; --soft:#4A5568; --accent:#C2410C; --line:#D9DCE3; --panel:#F1F2F5; }
+section { padding:128px 128px 160px; background:var(--light); color:var(--dark); font-family:'Inter', Arial, sans-serif; font-size:28px; counter-increment: page; }
+section h1, section h2, section h3 { font-family:'Space Grotesk', Arial, sans-serif; color:var(--dark); margin:0; }
+section h2 { font-size:52px; line-height:1.1; font-weight:600; margin-bottom:40px; }
+section h3 { font-size:28px; font-weight:600; color:var(--accent); margin:0 0 12px 0; }
+section p, section li { font-size:28px; line-height:1.35; color:var(--soft); margin:0 0 12px 0; }
+section ul { margin:0; padding-left:32px; }
+.cols { display:flex; gap:64px; }
+.col { flex:1; display:flex; flex-direction:column; }
+.code { font-family:'Courier New', monospace; font-size:24px; color:var(--dark); background:var(--panel); padding:16px 20px; margin:0 0 16px 0; }
+.source { position:absolute; left:128px; bottom:64px; width:1500px; font-size:24px; color:var(--soft); margin:0; }
+.pg { position:absolute; right:128px; bottom:64px; width:80px; text-align:right; font-size:24px; color:var(--soft); margin:0; }
+.status { font-size:24px; font-weight:600; color:var(--accent); margin:0 0 24px 0; }
+table { border-collapse:collapse; }
+th, td { font-size:24px; padding:8px 18px; border-bottom:1px solid var(--line); text-align:left; color:var(--dark); }
+th { font-weight:600; }
+.cover { background:var(--dark); display:flex; flex-direction:column; justify-content:center; }
+.cover h1 { color:var(--light); font-size:80px; line-height:1.1; font-weight:600; margin-bottom:40px; width:1500px; }
+.cover p { color:#BFC8D9; font-size:32px; width:1500px; }
+.plotrow { display:flex; gap:48px; align-items:flex-start; }
+.plotrow img { flex:none; object-fit:contain; background:#FFFFFF; }
+.plotrow .col li { font-size:26px; }
+.plotcol { display:flex; flex-direction:column; }
+.plotcol img { object-fit:contain; background:#FFFFFF; }
+.plotcol li { font-size:24px; margin-bottom:8px; }
+.plotrow .col .small li { font-size:24px; }
+.small { font-size:24px; }
+.cols3 { display:flex; gap:56px; }
+
+.topic { font-size: 26px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C2410C; margin: 0 0 12px 0; }
+.fine { font-size: 24px; color: #4A5568; }
+
+/* muhlt-redesign additions */
+section { padding:88px 112px 130px; }
+section h2 { font-size:46px; margin-bottom:28px; }
+.source { left:112px; bottom:48px; width:1560px; font-size:22px; }
+.pg { right:112px; bottom:48px; }
+.fine { font-size:23px; line-height:1.35; margin:0 0 8px 0; }
+.status { font-size:23px; margin:0 0 18px 0; }
+.nc { color:#9B2C2C; font-weight:600; }
+.ck { color:#1F7A3F; font-weight:600; }
+.flow { display:flex; gap:26px; align-items:stretch; }
+.stage { flex:1; display:flex; flex-direction:column; gap:18px; }
+.stage > h3 { font-size:23px; margin:0 0 2px 0; text-transform:uppercase; letter-spacing:0.05em; color:var(--soft); }
+.box { background:var(--panel); border-left:6px solid var(--dark); padding:16px 20px; flex:1; }
+.box b { display:block; font-size:26px; color:var(--dark); margin-bottom:6px; }
+.box span { display:block; font-size:22px; line-height:1.3; color:var(--soft); }
+.box .tag { display:inline-block; margin-top:10px; font-size:19px; font-weight:600; padding:3px 10px; background:#FFFFFF; border:1px solid var(--line); color:var(--accent); }
+.box.trig { border-left-color:var(--accent); }
+.arrow { flex:none; width:30px; display:flex; align-items:center; justify-content:center; font-size:40px; color:var(--soft); }
+td.num, th.num { text-align:right; }
+ul.small li { font-size:23px; margin-bottom:6px; }
+</style></head><body><section id="backup-definitions">
+<p class="topic">Backup, definitions</p>
+<h2>What is counted on slides 8 to 13.</h2>
+<ul class="small">
+<li>A prompt muon is a truth muon of the signal interaction made within 1 cm of the beam line, with |η| &lt; 2.4. Totals use truth pT above 3 GeV.</li>
+<li>Global tracks are the tracks of the full HLT tracking, called general tracks in the code. A muon is found when its own global track, linked by hit association, is above 3 GeV and passes the requirements of the method below.</li>
+<li>Inside-out asks for segments in at least 2 DT or CSC stations that pass cuts on the track-to-segment distance. The cuts are provisional.</li>
+<li>No L1 means every global track above 3 GeV is tried.</li>
+<li>Inside-out with L1 also asks for an L1 tracker muon within ΔR &lt; 0.025 of the track at the origin.</li>
+<li>Outside-in asks that the track lies in the η and φ windows of an L1 standalone muon at the muon station. It exists only in the numbers with L1.</li>
+<li>A MinBias event is one PU200 crossing. A MinBias object is a global track above the stated pT that passes the requirements. Every object counts, real muons included.</li>
+<li>Checked means an independent blind recomputation from the saved tables agrees. Not checked means this has not been done.</li>
+</ul>
+<p class="source">Samples are RelVal, PU200, D128, CMSSW_20_1_0_pre5. 45 BsToMuMu files, 50 other signal files, 55 MinBias files with 5500 events.</p>
+<p class="pg">16</p>
+<aside>Definitions copied from studies/io-match/2026-12-14-overall-eff/README.md and 2026-12-15-unseeded-io/README.md.</aside>
+</section>
+</body></html>
