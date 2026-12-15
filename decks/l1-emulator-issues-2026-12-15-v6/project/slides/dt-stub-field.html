@@ -1,0 +1,17 @@
+<section id="dt-stub-field">
+<h2>The DT stub eta field holds z in cm, so the 0.3 eta test passes only by accident</h2>
+<div class="plotrow">
+<img src="/_blob/c816b38e147a7aadb11850c2d2abe610" alt="Barrel DT stub eta field against simulated muon eta, left as released, right with eta computed from z" style="width:1060px;height:477px">
+<div class="col">
+<ul>
+<li>OMTF candidates in the release cannot pick up barrel stubs.</li>
+<li>Only 5 of 1166 DT stubs pass the test, all near z = 0, and none of the 236 next to overlap muons. Not checked.</li>
+<li>With eta computed as asinh(z / R) of the station, 1112 of 1166 pass, and 198 of 236. The other 38 of 236 still fail, which we infer are stubs without a theta segment, placed at the chamber centre in z. Not checked.</li>
+<li>Tested against the OMTF candidates themselves, no DT stub passes.</li>
+</ul>
+</div>
+</div>
+<p class="source">RelValSingleMuPt10, 500 events. DT stubs in bunch crossing 0, each paired with the prompt simulated muon nearest in phi within 0.3. The muon eta stands in for the OMTF candidate eta.</p>
+<p class="pg">7</p>
+<aside>The stub counts are new and not checked. The independent check of the issue tested the OMTF candidates and found no DT stub passing.</aside>
+</section>

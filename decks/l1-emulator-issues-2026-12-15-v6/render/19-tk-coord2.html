@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+:root { --dark:#14213D; --light:#FBFBF8; --soft:#4A5568; --accent:#C2410C; --line:#D9DCE3; --panel:#F1F2F5; }
+section { padding:128px 128px 160px; background:var(--light); color:var(--dark); font-family:'Inter', Arial, sans-serif; font-size:28px; counter-increment: page; }
+section h1, section h2, section h3 { font-family:'Space Grotesk', Arial, sans-serif; color:var(--dark); margin:0; }
+section h2 { font-size:52px; line-height:1.1; font-weight:600; margin-bottom:40px; }
+section h3 { font-size:28px; font-weight:600; color:var(--accent); margin:0 0 12px 0; }
+section p, section li { font-size:28px; line-height:1.35; color:var(--soft); margin:0 0 12px 0; }
+section ul { margin:0; padding-left:32px; }
+.cols { display:flex; gap:64px; }
+.col { flex:1; display:flex; flex-direction:column; }
+.code { font-family:'Courier New', monospace; font-size:24px; color:var(--dark); background:var(--panel); padding:16px 20px; margin:0 0 16px 0; }
+.source { position:absolute; left:128px; bottom:64px; width:1500px; font-size:24px; color:var(--soft); margin:0; }
+.pg { position:absolute; right:128px; bottom:64px; width:80px; text-align:right; font-size:24px; color:var(--soft); margin:0; }
+.status { font-size:24px; font-weight:600; color:var(--accent); margin:0 0 24px 0; }
+table { border-collapse:collapse; }
+th, td { font-size:24px; padding:8px 18px; border-bottom:1px solid var(--line); text-align:left; color:var(--dark); }
+th { font-weight:600; }
+.cover { background:var(--dark); display:flex; flex-direction:column; justify-content:center; }
+.cover h1 { color:var(--light); font-size:80px; line-height:1.1; font-weight:600; margin-bottom:40px; width:1500px; }
+.cover p { color:#BFC8D9; font-size:32px; width:1500px; }
+.plotrow { display:flex; gap:48px; align-items:flex-start; }
+.plotrow img { flex:none; object-fit:contain; background:#FFFFFF; }
+.plotrow .col li { font-size:26px; }
+.plotcol { display:flex; flex-direction:column; }
+.plotcol img { object-fit:contain; background:#FFFFFF; }
+.plotcol li { font-size:24px; margin-bottom:8px; }
+.plotrow .col .small li { font-size:24px; }
+.small { font-size:24px; }
+.cols3 { display:flex; gap:56px; }
+</style></head><body><section id="tk-coord2">
+<h2>The barrel stub bend reaches the tracker muon match about 20 times too small</h2>
+<div class="cols">
+<div class="col">
+<h3>What happens</h3>
+<ul>
+<li>The match compares the stub bend, coord2, with the bend propagated from the L1 track, in units of 2π/1024 rad.</li>
+<li>The stub producer divides the DT bend by 256, so the stub value comes out about 20 times smaller than the propagated one. The median ratio is about 23, not checked.</li>
+<li>Our fix writes the bend in the propagated units. It changes coord2 and nothing else.</li>
+</ul>
+<h3>Where</h3>
+<p class="code">Phase2L1TGMTStubProducer.cc:85<br>stub.coord2() / 256, //for track matching was 1024</p>
+</div>
+<div class="col">
+<h3>Effect on top of the stub eta fix</h3>
+<table>
+<tr><th>BsToMuMu prompt muons</th><th>eta fix</th><th>+ coord2</th><th>gained, lost</th></tr>
+<tr><td>all, above 2 GeV</td><td>6917</td><td>6997</td><td>94, 14</td></tr>
+<tr><td>barrel 3 to 4 GeV</td><td>307</td><td>342</td><td>39, 4</td></tr>
+<tr><td>overlap 3 to 5 GeV</td><td>455</td><td>475</td><td>23, 3</td></tr>
+<tr><td>endcap</td><td>3720</td><td>3720</td><td>0, 0</td></tr>
+</table>
+<ul style="margin-top:16px">
+<li>Unmatched L1 tracker muons hardly move, 15423 to 15395 in BsToMuMu and 14435 to 14459 in MinBias.</li>
+<li>In the HLT, outside-in or inside-out, the gain is small. BsToMuMu muons above 3 GeV go from 5846 to 5864 of 7396.</li>
+</ul>
+</div>
+</div>
+<p class="source">Same samples and definitions as the previous slide. Totals of 9353, 842, 689 and 4109 muons.</p>
+<p class="pg">19</p>
+<aside>Checked by an independent blind recomputation on 15 Dec, the HLT union included. The 14 losses are on the next slide.</aside>
+</section>
+</body></html>
