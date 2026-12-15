@@ -1,0 +1,14 @@
+file list given: out/file_list_repro_run-20261214-1743.txt
+Mon Dec 14 18:48:23 PST 2026 files: 76
+     15 BsToMuMu
+     10 EtaBToJpsiJpsi
+     11 MinBias
+      5 SingleMuPt1000
+     10 Upsilon1S
+     10 WToMuNu
+     10 ZMM
+      5 ZpToMM_m6000
+Mon Dec 14 18:49:32 PST 2026 extract rc signal=0 minbias=0
+Mon Dec 14 18:49:46 PST 2026 analyze_overall rc=0
+Mon Dec 14 18:49:49 PST 2026 analyze_release rc=1, output out/run-20261214-184823
+RUN END rc=1

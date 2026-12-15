@@ -1,0 +1,5 @@
+sample,file,ev,evt,tp_pt,tp_eta,tp_phi,motherId,region,trk,trk_pt,nst,io,B,in_l1tk_c020,in_l1tk_c025,dr_l1tk,in_l1tkfix_c020,in_l1tkfix_c025,dr_l1tkfix,tp_index,tp_nst_dt,tp_nst_csc,tp_nl1trk,tp_l1trk_pt,tkfix_linked,tkfix_link_pt,tkfix_link_dr_trk,sa_dr,sa_reach,sa_pt,sa_tf,sa_deta,sa_dphi,sa_surf,sa_win_deta
+MinBias,00d6030b-6372-4749-a8b1-cecb2211c2e9.root,30,69131,2.0062,1.81101,3.09522,411,endcap,1485,1.96714,0,0,0,1,1,0.00500479,1,1,0.00500479,0,0,4,1,2.00541,1,2,0.00500479,inf,0,,,,,,
+MinBias,06f6eea3-805c-40c0-aad3-8231c599fb1f.root,36,27937,2.07031,-2.00037,1.03258,-411,endcap,418,2.07368,4,1,0,1,1,0.00326992,1,1,0.00326992,0,0,4,1,2.13761,1,2.125,0.00326992,,0,,,,,,
+MinBias,0cc273df-590b-4494-a3c6-8f6b8b7665ac.root,73,84874,2.08673,-1.65635,-0.694805,-511,endcap,433,2.05714,1,0,0,0,0,3.72503,0,0,1.97568,0,0,1,1,2.09419,0,,,,0,,,,,,
+MinBias,0cc273df-590b-4494-a3c6-8f6b8b7665ac.root,95,84896,2.02929,-0.0859485,2.55382,411,barrel,805,2.01674,0,0,0,0,0,1.45689,0,0,1.62874,0,0,0,1,1.99954,0,,,,0,,,,,,
