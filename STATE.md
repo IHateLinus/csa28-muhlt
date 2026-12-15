@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 18:50 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 18:54 PT (session on cgpu-1)
 
 
 ## Handoff for the restart, 15 Dec 2026 morning (written 14 Dec 18:40 PT)
@@ -37,6 +37,7 @@ Read this section first. The 13 Dec handoff below is history. Dated lines at the
 - Live page "muhlt live": https://claude.ai/artifact/HkBd8YwgD3k5nHQ4iTr6JL (spec ~/csa28/muhlt/pages/live/spec.json, make_live.py, copies in code/pages/live/).
 
 ### Open, needs his word
+- L1 patch test: larger run of the coord2 scale change on all copied BsToMuMu and MinBias (above 10 jobs, needs his go); "keep both" ties option not run; blind recompute of the patch test.
 - Blind recompute of the cause labels and of the missed-muon classification (needed before slides 3 and 6 lose "not checked").
 - Two verbose logs of 62 and 70 MB pushed by mistake in studies/io-seed/2026-12-14-l1-fix-misses/out/ (lost.log, miss.log). Removing them from history needs a force push (rule broken 17:51, flagged).
 - Overall-eff labelling choices: SA "in reach" dR < 0.1 (0.2 would relabel 123 BsToMuMu misses), sim stations = tp_nst_dt + tp_nst_csc, cause order, MinBias counts all tracks.
@@ -360,3 +361,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 18:43 PT: his "need comparison w DF and also add fake rates to eff table" (about 18:42). Read DF = decays in flight. Agent started: studies/io-match/2026-12-14-overall-eff-dif-fakes (prompt eff reproduced, DIF acceptance per path, objects per event split prompt / DIF / other, combined table with MinBias row). Then into slide 2 draft and live page.
 - 14 Dec 18:44 PT: his "sorry, meant the release" (about 18:44). DF = the release (Phase-2 HLT muon reco hltPhase2L3Muons, ntuple l3_*, seeded by the released L1 tracker muons). Agent redirected: combined table release / outside-in / inside-out / either, efficiency on prompt muons > 3 GeV plus unmatched objects per event in each sample and MinBias. Found rule for the release dR < 0.05 (13 Dec decision), dR < 0.025 shown beside it, his choice. Folder studies/io-match/2026-12-14-overall-eff-release-fakes.
 - 14 Dec 18:50 PT: L1 patch test on the 20 selected events (agent, NOT CHECKED; I matched its report to tables/found.csv, unmatched.csv; validation ALL OK): studies/io-seed/2026-12-15-l1-patch-test. Fixed L1 + coord2 scale: +6 prompt BsToMuMu muons found (13/45 -> 19/45), 0 lost, unmatched -2. + ties keep first: +2 (the 2 ties), unmatched +8 in BsToMuMu, +2 MinBias. + k unwrap: no found muon changes. coord1-window misses unchanged by all. Events selected for misses, so losses and fakes barely tested. Unselected run (BsToMuMu 200 ev, MinBias 100 ev) started as the next step of his 18:37 go. Patched area /ceph/users/yagil/muhlt/l1test/CMSSW_20_1_0_pre5_patch, diffs in code/patches/.
+- 14 Dec 18:54 PT: L1 patch test on unselected events (agent, NOT CHECKED; unmatched.csv matches its report; validation ALL OK): BsToMuMu 200 ev, MinBias 100 ev, studies/io-seed/2026-12-15-l1-patch-test Part 2. Prompt BsToMuMu found |eta|<2.4: fixed 278/397, + coord2 scale 284 (+6 -0, p 0.03), + ties keep first 281 (+3), + k unwrap 279, all three 285. Barrel 3-4 GeV fixed 4/22, + coord2 scale 8/22 (p 0.12). Unmatched: + coord2 scale BsToMuMu -2, MinBias +1; + ties keep first BsToMuMu +23, MinBias +18 (all new, endcap mostly). No variant loses a muon. A larger run (all copied BsToMuMu and MinBias) would settle coord2 scale; above 10 jobs, needs his go. Plot uses grey bars for all truth muons (against the no-grey rule, to fix).

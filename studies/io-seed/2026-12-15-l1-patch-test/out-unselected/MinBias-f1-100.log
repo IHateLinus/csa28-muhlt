@@ -1,0 +1,131 @@
+Mon Dec 14 18:50:47 PST 2026
+CMSSW_BASE /ceph/users/yagil/muhlt/l1test/CMSSW_20_1_0_pre5_patch
+input /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root
+14-Dec-2026 18:51:02 PST  Initiating request to open file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root
+14-Dec-2026 18:51:06 PST  Successfully opened file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root
+Begin processing the 1st record. Run 1, Event 17101, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:33.544 PST
+Begin processing the 2nd record. Run 1, Event 17102, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.777 PST
+Begin processing the 3rd record. Run 1, Event 17103, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.796 PST
+Begin processing the 4th record. Run 1, Event 17104, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.813 PST
+Begin processing the 5th record. Run 1, Event 17105, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.833 PST
+Begin processing the 6th record. Run 1, Event 17106, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.850 PST
+Begin processing the 7th record. Run 1, Event 17107, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.866 PST
+Begin processing the 8th record. Run 1, Event 17108, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.881 PST
+Begin processing the 9th record. Run 1, Event 17109, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.894 PST
+Begin processing the 10th record. Run 1, Event 17110, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.912 PST
+Begin processing the 11th record. Run 1, Event 17111, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.924 PST
+Begin processing the 12th record. Run 1, Event 17112, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.941 PST
+Begin processing the 13th record. Run 1, Event 17113, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.970 PST
+Begin processing the 14th record. Run 1, Event 17114, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:51.987 PST
+Begin processing the 15th record. Run 1, Event 17115, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.002 PST
+Begin processing the 16th record. Run 1, Event 17116, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.030 PST
+Begin processing the 17th record. Run 1, Event 17117, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.051 PST
+Begin processing the 18th record. Run 1, Event 17118, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.069 PST
+Begin processing the 19th record. Run 1, Event 17119, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.084 PST
+Begin processing the 20th record. Run 1, Event 17120, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.103 PST
+Begin processing the 21st record. Run 1, Event 17121, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.115 PST
+Begin processing the 22nd record. Run 1, Event 17122, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.130 PST
+Begin processing the 23rd record. Run 1, Event 17123, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.153 PST
+Begin processing the 24th record. Run 1, Event 17124, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.169 PST
+Begin processing the 25th record. Run 1, Event 17125, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.185 PST
+Begin processing the 26th record. Run 1, Event 17126, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.200 PST
+Begin processing the 27th record. Run 1, Event 17127, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.224 PST
+Begin processing the 28th record. Run 1, Event 17128, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.237 PST
+Begin processing the 29th record. Run 1, Event 17129, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.251 PST
+Begin processing the 30th record. Run 1, Event 17130, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.276 PST
+Begin processing the 31st record. Run 1, Event 17131, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.299 PST
+Begin processing the 32nd record. Run 1, Event 17132, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.323 PST
+Begin processing the 33rd record. Run 1, Event 17133, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.351 PST
+Begin processing the 34th record. Run 1, Event 17134, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.371 PST
+Begin processing the 35th record. Run 1, Event 17135, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.399 PST
+Begin processing the 36th record. Run 1, Event 17136, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.416 PST
+Begin processing the 37th record. Run 1, Event 17137, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.433 PST
+Begin processing the 38th record. Run 1, Event 17138, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.453 PST
+Begin processing the 39th record. Run 1, Event 17139, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.468 PST
+Begin processing the 40th record. Run 1, Event 17140, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.491 PST
+Begin processing the 41st record. Run 1, Event 17141, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.508 PST
+Begin processing the 42nd record. Run 1, Event 17142, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.529 PST
+Begin processing the 43rd record. Run 1, Event 17143, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.543 PST
+Begin processing the 44th record. Run 1, Event 17144, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.559 PST
+Begin processing the 45th record. Run 1, Event 17145, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.594 PST
+Begin processing the 46th record. Run 1, Event 17146, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.609 PST
+Begin processing the 47th record. Run 1, Event 17147, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.631 PST
+Begin processing the 48th record. Run 1, Event 17148, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.659 PST
+Begin processing the 49th record. Run 1, Event 17149, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.680 PST
+Begin processing the 50th record. Run 1, Event 17150, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.699 PST
+Begin processing the 51st record. Run 1, Event 17151, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.731 PST
+Begin processing the 52nd record. Run 1, Event 17152, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.747 PST
+Begin processing the 53rd record. Run 1, Event 17153, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.762 PST
+Begin processing the 54th record. Run 1, Event 17154, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.774 PST
+Begin processing the 55th record. Run 1, Event 17155, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.790 PST
+Begin processing the 56th record. Run 1, Event 17156, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.811 PST
+Begin processing the 57th record. Run 1, Event 17157, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.828 PST
+Begin processing the 58th record. Run 1, Event 17158, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.850 PST
+Begin processing the 59th record. Run 1, Event 17159, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.871 PST
+Begin processing the 60th record. Run 1, Event 17160, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.894 PST
+Begin processing the 61st record. Run 1, Event 17161, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.918 PST
+Begin processing the 62nd record. Run 1, Event 17162, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.936 PST
+Begin processing the 63rd record. Run 1, Event 17163, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.957 PST
+Begin processing the 64th record. Run 1, Event 17164, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.973 PST
+Begin processing the 65th record. Run 1, Event 17165, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:52.997 PST
+Begin processing the 66th record. Run 1, Event 17166, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.020 PST
+Begin processing the 67th record. Run 1, Event 17167, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.040 PST
+Begin processing the 68th record. Run 1, Event 17168, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.065 PST
+Begin processing the 69th record. Run 1, Event 17169, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.083 PST
+Begin processing the 70th record. Run 1, Event 17170, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.108 PST
+Begin processing the 71st record. Run 1, Event 17171, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.135 PST
+Begin processing the 72nd record. Run 1, Event 17172, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.154 PST
+Begin processing the 73rd record. Run 1, Event 17173, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.179 PST
+Begin processing the 74th record. Run 1, Event 17174, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.200 PST
+Begin processing the 75th record. Run 1, Event 17175, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.218 PST
+Begin processing the 76th record. Run 1, Event 17176, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.241 PST
+Begin processing the 77th record. Run 1, Event 17177, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.267 PST
+Begin processing the 78th record. Run 1, Event 17178, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.286 PST
+Begin processing the 79th record. Run 1, Event 17179, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.303 PST
+Begin processing the 80th record. Run 1, Event 17180, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.320 PST
+Begin processing the 81st record. Run 1, Event 17181, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.407 PST
+Begin processing the 82nd record. Run 1, Event 17182, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.426 PST
+Begin processing the 83rd record. Run 1, Event 17183, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.441 PST
+Begin processing the 84th record. Run 1, Event 17184, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.461 PST
+Begin processing the 85th record. Run 1, Event 17185, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.482 PST
+Begin processing the 86th record. Run 1, Event 17186, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.499 PST
+Begin processing the 87th record. Run 1, Event 17187, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.519 PST
+Begin processing the 88th record. Run 1, Event 17188, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.541 PST
+Begin processing the 89th record. Run 1, Event 17189, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.556 PST
+Begin processing the 90th record. Run 1, Event 17190, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.574 PST
+Begin processing the 91st record. Run 1, Event 17191, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.588 PST
+Begin processing the 92nd record. Run 1, Event 17192, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.610 PST
+Begin processing the 93rd record. Run 1, Event 17193, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.633 PST
+Begin processing the 94th record. Run 1, Event 17194, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.661 PST
+Begin processing the 95th record. Run 1, Event 17195, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.682 PST
+Begin processing the 96th record. Run 1, Event 17196, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.702 PST
+Begin processing the 97th record. Run 1, Event 17197, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.726 PST
+Begin processing the 98th record. Run 1, Event 17198, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.742 PST
+Begin processing the 99th record. Run 1, Event 17199, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.764 PST
+Begin processing the 100th record. Run 1, Event 17200, LumiSection 172 on stream 0 at 14-Dec-2026 18:51:53.785 PST
+14-Dec-2026 18:51:53 PST  Closed file file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root
+	Command being timed: "cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-15-l1-patch-test/code/rerun_variants_cfg.py inputFiles=file:/ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/RelValMinBias_14TeV/GEN-SIM-DIGI-RAW/PU_200X_mcRun4_realistic_v1_STD_D128_RegeneratedGS_PU_20261031_202411_RV37-v1/2830000/001505d3-c952-49ad-821a-d7f30aced04c.root maxEvents=100 outputFile=/ceph/users/yagil/muhlt/l1test/out-patch/unselected/MinBias-f1-100/MinBias-f1-100.root"
+	User time (seconds): 15.66
+	System time (seconds): 1.82
+	Percent of CPU this job got: 26%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:07.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1578240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 87
+	Minor (reclaiming a frame) page faults: 109183
+	Voluntary context switches: 17700
+	Involuntary context switches: 1406
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5272
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+RUN END rc=0
+Mon Dec 14 18:51:54 PST 2026

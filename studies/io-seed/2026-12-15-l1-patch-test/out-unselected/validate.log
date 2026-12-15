@@ -1,0 +1,20 @@
+BsToMuMu-f1-100: events here 100, in stub-test-v2 stubs 100, same set True
+BsToMuMu-f1-100 tk muons stored == v2 stored: 469 vs 469 rows, 100 events, events differing 0 -> OK
+BsToMuMu-f1-100 tk muons rel == v2 a: 469 vs 469 rows, 100 events, events differing 0 -> OK
+BsToMuMu-f1-100 tk muons fix == v2 b: 465 vs 465 rows, 100 events, events differing 0 -> OK
+BsToMuMu-f1-100 stubs rel_tps == v2 a_tps: 1614 vs 1614 rows, 100 events, events differing 0 -> OK
+BsToMuMu-f1-100 stubs fix_tps == v2 b_tps: 1614 vs 1614 rows, 100 events, events differing 0 -> OK
+BsToMuMu-f2-100: events here 100, in stub-test-v2 stubs 100, same set True
+BsToMuMu-f2-100 tk muons stored == v2 stored: 450 vs 450 rows, 100 events, events differing 0 -> OK
+BsToMuMu-f2-100 tk muons rel == v2 a: 450 vs 450 rows, 100 events, events differing 0 -> OK
+BsToMuMu-f2-100 tk muons fix == v2 b: 417 vs 417 rows, 100 events, events differing 0 -> OK
+BsToMuMu-f2-100 stubs rel_tps == v2 a_tps: 1429 vs 1429 rows, 100 events, events differing 0 -> OK
+BsToMuMu-f2-100 stubs fix_tps == v2 b_tps: 1429 vs 1429 rows, 100 events, events differing 0 -> OK
+MinBias-f1-100: events here 100, in stub-test-v2 stubs 100, same set True
+MinBias-f1-100 tk muons stored == v2 stored: 254 vs 254 rows, 100 events, events differing 0 -> OK
+MinBias-f1-100 tk muons rel == v2 a: 254 vs 254 rows, 100 events, events differing 0 -> OK
+MinBias-f1-100 tk muons fix == v2 b: 253 vs 253 rows, 100 events, events differing 0 -> OK
+MinBias-f1-100 stubs rel_tps == v2 a_tps: 970 vs 970 rows, 100 events, events differing 0 -> OK
+MinBias-f1-100 stubs fix_tps == v2 b_tps: 970 vs 970 rows, 100 events, events differing 0 -> OK
+ALL OK
+rc=0
