@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+:root { --dark:#14213D; --light:#FBFBF8; --soft:#4A5568; --accent:#C2410C; --line:#D9DCE3; --panel:#F1F2F5; }
+section { padding:128px 128px 160px; background:var(--light); color:var(--dark); font-family:'Inter', Arial, sans-serif; font-size:28px; counter-increment: page; }
+section h1, section h2, section h3 { font-family:'Space Grotesk', Arial, sans-serif; color:var(--dark); margin:0; }
+section h2 { font-size:52px; line-height:1.1; font-weight:600; margin-bottom:40px; }
+section h3 { font-size:28px; font-weight:600; color:var(--accent); margin:0 0 12px 0; }
+section p, section li { font-size:28px; line-height:1.35; color:var(--soft); margin:0 0 12px 0; }
+section ul { margin:0; padding-left:32px; }
+.cols { display:flex; gap:64px; }
+.col { flex:1; display:flex; flex-direction:column; }
+.code { font-family:'Courier New', monospace; font-size:24px; color:var(--dark); background:var(--panel); padding:16px 20px; margin:0 0 16px 0; }
+.source { position:absolute; left:128px; bottom:64px; width:1500px; font-size:24px; color:var(--soft); margin:0; }
+.pg { position:absolute; right:128px; bottom:64px; width:80px; text-align:right; font-size:24px; color:var(--soft); margin:0; }
+.status { font-size:24px; font-weight:600; color:var(--accent); margin:0 0 24px 0; }
+table { border-collapse:collapse; }
+th, td { font-size:24px; padding:8px 18px; border-bottom:1px solid var(--line); text-align:left; color:var(--dark); }
+th { font-weight:600; }
+.cover { background:var(--dark); display:flex; flex-direction:column; justify-content:center; }
+.cover h1 { color:var(--light); font-size:80px; line-height:1.1; font-weight:600; margin-bottom:40px; width:1500px; }
+.cover p { color:#BFC8D9; font-size:32px; width:1500px; }
+.plotrow { display:flex; gap:48px; align-items:flex-start; }
+.plotrow img { flex:none; object-fit:contain; background:#FFFFFF; }
+.plotrow .col li { font-size:26px; }
+.plotcol { display:flex; flex-direction:column; }
+.plotcol img { object-fit:contain; background:#FFFFFF; }
+.plotcol li { font-size:24px; margin-bottom:8px; }
+.plotrow .col .small li { font-size:24px; }
+.small { font-size:24px; }
+.cols3 { display:flex; gap:56px; }
+
+.topic { font-size: 26px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C2410C; margin: 0 0 12px 0; }
+.fine { font-size: 24px; color: #4A5568; }
+</style></head><body><section id="tk-cleaning">
+<p class="topic">Tracker muons, cleaning</p>
+<h2>The bend fix loses 14 muons in the cleaning. A wider window or keeping both on ties does not pay.</h2>
+<div class="cols">
+<div class="col">
+<table>
+<tr><th>BsToMuMu</th><th>found</th><th>gained, lost</th><th>unmatched</th></tr>
+<tr><td>eta and bend fix</td><td>6997</td><td></td><td>15395</td></tr>
+<tr><td>+ window cap 15 to 30</td><td>6999</td><td>8, 6</td><td>15399</td></tr>
+<tr><td>+ keep both on ties</td><td>7086</td><td>89, 0</td><td>17236</td></tr>
+<tr><td>+ both</td><td>7089</td><td>97, 5</td><td>17225</td></tr>
+</table>
+<p class="fine" style="margin-top:16px">Found of 9353 prompt muons above 2 GeV. Gained and lost against the first row. Unmatched in MinBias moves the same way, 14459, 14466, 16121, 16112.</p>
+</div>
+<div class="col">
+<ul class="small">
+<li>All 14 losses are cleaning contests reordered by the bend term. In 11 another candidate sharing a stub now wins, in 2 a tie removes both, in 1 a chain.</li>
+<li>Doubling the window recovers 1 of the 14 and changes nothing else.</li>
+<li>Keeping both on ties gains 89 muons, 53 of them endcap, for about 1800 more unmatched tracker muons, some 20 per muon gained.</li>
+<li>So we propose no change to the cleaning or the window.</li>
+</ul>
+</div>
+</div>
+<p class="fine">Ties lose both candidates at TPSAlgorithm.cc:767. The barrel coord2 window is capped at SIGMAMAX = 15, TPSAlgorithm.h:36. In 4 of the 11 losses the winner starts far away in phi. Those are opposite-charge tracks bending onto the same stub, which is correct.</p>
+<p class="source">Same samples as slide 18, 5087 BsToMuMu and 5479 MinBias events. Not checked.</p>
+<p class="pg">20</p>
+<aside>Keep both applied in cleanAll only. Loss classes from one verbose rerun of the 14 events that reproduces the tracker muons exactly. Studies coord2-losses, far-shared-stubs and l1-patch-test part 4.</aside>
+</section>
+</body></html>
