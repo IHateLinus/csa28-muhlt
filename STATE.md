@@ -457,3 +457,4 @@ Waiting on him:
 - Proposed, not started, needs his word: prototype of our own light track-to-segment matching on stored ntuples.
 - 15 Dec, read 14:38 PT, his words ">3 GeV" (answer to: match tracks above 3 GeV or above 2 GeV). [D] The matching takes global tracks above 3 GeV. New chain before isolation is 136 ms.
 - 15 Dec about 14:37 PT, his words "fix slides. speak like me and dont use silly graphics and styles. simple and clean / run the dir cut as suggested". [D] Deck style is plain, no boxes, no colors, his voice. Direction cut runs by itself when the v14 production ends (studies/io-match/2026-12-15-direction-cut/code/run_full.sh, log out/full.log).
+- 15 Dec, read 14:47 PT, his words "I dont care to quantify it. its a bug. we fixed it and move on." (answer to: rerun today's muon chain with the fixed L1). [D] No rerun of today's chain with the fixed L1. The slides say only that today's 58% has the L1 bugs in.
