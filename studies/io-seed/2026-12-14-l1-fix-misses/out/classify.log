@@ -1,0 +1,38 @@
+Mon Dec 14 17:44:41 PST 2026
+python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-fix-misses/code/classify.py /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-fix-misses/out
+              group     evt  itp    pt    eta  sim_dt_st own_dtseg_st                                                                                cause
+0              lost  166074    0  2.62 -1.432          0                                                        no barrel-propagated match (endcap branch)
+1              lost  166484    0  4.16  0.161          2            1               coord1 window (on 2 eta-compatible stub(s), coord1 delta 19/12, 22/13)
+2              lost  174108    0  2.64 -0.925          0                 cleaning, higher (own q 94 < 122, winner track pt 3.66, a truth muon within 0.05)
+3              lost  174720    0  3.83  0.559          1            1    cleaning, higher (own q 33 < 93, winner track pt 2.59, no truth muon within 0.05)
+4              lost  174720    1  4.24  0.911          2           12  cleaning, higher (own q 127 < 157, winner track pt 3.53, no truth muon within 0.05)
+5              lost   26698    1  5.62  0.917          2           12    cleaning, higher (own q 65 < 93, winner track pt 2.59, no truth muon within 0.05)
+6              lost  119815    0  3.35 -0.809          1            1    cleaning, higher (own q 34 < 35, winner track pt 3.75, no truth muon within 0.05)
+7              lost  103403    0  3.30  0.373          2           12               coord1 window (on 2 eta-compatible stub(s), coord1 delta 21/15, 18/15)
+8              lost  105216    1  2.64  0.349          0                 cleaning, higher (own q 33 < 35, winner track pt 3.53, no truth muon within 0.05)
+9              lost  251701    0  5.51  0.540          4          123    cleaning, higher (own q 95 < 199, winner track pt 9.19, a truth muon within 0.05)
+10  miss2st v2 file  268178    1  3.42 -0.766          2                            coord1 window (on 2 eta-compatible stub(s), coord1 delta 20/15, 20/15)
+11  miss2st v2 file  268666    0  3.89 -0.065          2           12                             cleaning, tie (q 66, 1 equal premuon(s) share its stubs)
+12  miss2st v2 file  179803    2  3.24  0.512          2                 cleaning, higher (own q 34 < 37, winner track pt 6.00, no truth muon within 0.05)
+13  miss2st v2 file  180306    1  3.38  0.429          2           12                             cleaning, tie (q 63, 1 equal premuon(s) share its stubs)
+14  miss2st v2 file  180671    1  3.76  0.407          3          123   cleaning, higher (own q 99 < 128, winner track pt 2.97, no truth muon within 0.05)
+15   miss2st random  121030    0  3.87 -0.334          2            1    cleaning, higher (own q 33 < 34, winner track pt 2.66, no truth muon within 0.05)
+16   miss2st random  121708    2  4.89 -0.522          3          234                                                                          no L1 track
+17   miss2st random  250803    1  3.76 -0.385          3                            coord1 window (on 2 eta-compatible stub(s), coord1 delta 25/14, 29/15)
+18   miss2st random  251788    1  4.24  0.425          2            1               coord1 window (on 2 eta-compatible stub(s), coord1 delta 14/12, 15/12)
+19   miss2st random  252842    0  4.03  0.386          2                            coord1 window (on 2 eta-compatible stub(s), coord1 delta 23/13, 23/13)
+20   miss2st random  252974    0  3.39  0.374          2                                                                                      no stub near
+
+group                                      
+lost             cleaning, higher              7
+                 coord1 window                 2
+                 no barrel-propagated match    1
+miss2st random   coord1 window                 3
+                 cleaning, higher              1
+                 no L1 track                   1
+                 no stub near                  1
+miss2st v2 file  cleaning, tie                 2
+                 cleaning, higher              2
+                 coord1 window                 1
+PY END rc=0
+Mon Dec 14 17:44:43 PST 2026

@@ -1,0 +1,5 @@
+Mon Dec 14 17:41:28 PST 2026
+python3 /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-fix-misses/code/parse_tps_log.py /ceph/users/yagil/muhlt/l1test/out-misses/lost/tps.log /home/users/yagil/csa28/exchange/muhlt/studies/io-seed/2026-12-14-l1-fix-misses/out/lost lost
+parsed /ceph/users/yagil/muhlt/l1test/out-misses/lost/tps.log tracks per (coll, evt): [(('fix', 26698), 126), (('fix', 103403), 112), (('fix', 105216), 152), (('fix', 119815), 142), (('fix', 166074), 130), (('fix', 166484), 162), (('fix', 174108), 171), (('fix', 174720), 147), (('fix', 251701), 168), (('rel', 26698), 126), (('rel', 103403), 112), (('rel', 105216), 152), (('rel', 119815), 142), (('rel', 166074), 130), (('rel', 166484), 162), (('rel', 174108), 171), (('rel', 174720), 147), (('rel', 251701), 168)]
+PY END rc=0
+Mon Dec 14 17:41:30 PST 2026
