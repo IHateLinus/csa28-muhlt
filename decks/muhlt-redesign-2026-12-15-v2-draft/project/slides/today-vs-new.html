@@ -1,18 +1,13 @@
 <section id="today-vs-new">
-<p class="topic">Review of today's menu</p>
-<h2>Today muons are built around L1 seeds with private tracking, in 22 paths. The new design drops the seed and the private tracking.</h2>
+<h2>Today muons start from L1 and do their own tracking. We drop both.</h2>
 <table>
-<tr><th></th><th>Today, menu HLT_75e33</th><th>New design</th></tr>
-<tr><td>Where it runs</td><td>5 muon paths, and 17 other paths because particle flow reads the muons</td><td>every event</td></tr>
-<tr><td>Seed</td><td>every L1 tracker muon above 2 GeV</td><td>none</td></tr>
-<tr><td>Tracks</td><td>5 private track builders, 2 inside-out, 1 outside-in, 2 for isolation</td><td>the global tracks only</td></tr>
-<tr><td>Standalone muon</td><td>fit seeded by the stubs of the L1 tracker muon</td><td>our own light one from segments, to build</td></tr>
-<tr><td>Local reconstruction</td><td>whole muon system</td><td>the same, candidate for GPU or vectorized CPU</td></tr>
-<tr><td>Trigger decision</td><td>filters on the L1 seeded muons</td><td>a reconstructed muon that matches the L1 muon that fired</td></tr>
-<tr><td>Time per event</td><td>114 ms, and 217 ms more if every muon is isolated</td><td>136 ms with existing code, slide 6. Budget 30 ms</td></tr>
+<tr><th></th><th>Today</th><th>New</th></tr>
+<tr><td>Runs in</td><td>5 muon paths and 17 others</td><td>every event</td></tr>
+<tr><td>Starts from</td><td>L1 tracker muons above 2 GeV</td><td>all global tracks above 3 GeV</td></tr>
+<tr><td>Tracking</td><td>5 private track builders</td><td>none of its own</td></tr>
+<tr><td>Standalone muon</td><td>from L1 stubs</td><td>from segments, to build</td></tr>
+<tr><td>L1 is used</td><td>to seed</td><td>to check the muon that fired</td></tr>
 </table>
-<p class="fine" style="margin-top:22px">The 17 other paths are jets, HT, MET, b-tagging, taus and scouting. The fraction of events they cover and the time the L1 seed saves are not measured. An L1 tracker muon is an L1 track matched to muon stubs. An L1 standalone muon uses the muon system only.</p>
-<p class="source">Left column read from the CMSSW code in the muon desk study of 13 Nov 2026 and from the muon design deck of 14 Nov 2026. <span class="nc">Not checked by us.</span></p>
+<p class="source">Today is the HLT_75e33 menu, read from the code. The 17 other paths need muons for particle flow. Not checked.</p>
 <p class="pg">5</p>
-<aside>The five muon paths run after a Global Trigger filter. The other 17 run tracking, the muon sequence and particle flow after their own L1 filter.</aside>
 </section>

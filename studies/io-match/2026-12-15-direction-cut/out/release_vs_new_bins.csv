@@ -1,0 +1,16 @@
+ptbin,region,n_release,found_release,n_new,found_new
+3-4,barrel,402,28,402,97
+3-4,overlap,224,73,224,77
+3-4,endcap,480,322,480,453
+4-5,barrel,278,73,278,213
+4-5,overlap,135,100,135,110
+4-5,endcap,349,317,349,340
+5-10,barrel,512,184,512,480
+5-10,overlap,258,191,258,235
+5-10,endcap,645,613,645,623
+10-200,barrel,185,51,185,175
+10-200,overlap,77,57,77,77
+10-200,endcap,175,167,175,174
+>200,barrel,0,0,0,0
+>200,overlap,0,0,0,0
+>200,endcap,0,0,0,0

@@ -1,24 +1,16 @@
 <section id="trigger-choice">
-<p class="topic">Trigger choice and rate</p>
-<h2>All muons are reconstructed without L1. A muon path fires only on a muon that matches the L1 muon that fired it.</h2>
-<style>
-#trigger-choice table{width:100%;margin-top:26px}
-#trigger-choice th,#trigger-choice td{font-size:30px;padding:22px 18px;vertical-align:top}
-#trigger-choice th{color:var(--soft)}
-#trigger-choice td:first-child{font-weight:600;width:760px}
-#trigger-choice .num{text-align:right;white-space:nowrap}
-</style>
+<h2>We reconstruct muons without L1. A muon path still needs its L1 muon.</h2>
 <table>
-<tr><th>Muons, same cuts</th><th class="num">BsToMuMu muons found</th><th class="num">Objects per MinBias event</th></tr>
-<tr><td>All reconstructed muons</td><td class="num">82.1%</td><td class="num">0.37</td></tr>
-<tr><td>Those near any L1 tracker muon</td><td class="num">76.8%</td><td class="num">0.15</td></tr>
+<tr><th></th><th class="num">Muons found</th><th class="num">Objects per MinBias event</th></tr>
+<tr><td>All muons</td><td class="num">82.1%</td><td class="num">0.37</td></tr>
+<tr><td>Muons near an L1 tracker muon</td><td class="num">76.8%</td><td class="num">0.15</td></tr>
 </table>
-<ul style="margin-top:26px">
-<li>Every other use, such as particle flow, reads all the muons.</li>
-<li>The second row is an upper limit for a path. It accepts any L1 muon, and the path needs the one that fired.</li>
-<li>The trigger rate is not measured. It needs a defined path and a much larger sample.</li>
+<ul>
+<li>A path needs the L1 muon that fired it, so it finds at most the 76.8%.</li>
+<li>The L1 match loses 5 of every 100 muons and removes more than half of the objects.</li>
+<li>The rate is not measured. It needs a much larger sample.</li>
 </ul>
-<p class="source">Muons and tracks above 3 GeV, 3720 muons and 2750 MinBias events at PU200. Near means ΔR below 0.025, with the L1 fixes of backup slide 15. Table <span class="ck">checked</span> by an independent recomputation.</p>
+<p class="source">Same events as slide 9. Near is ΔR below 0.025. L1 has our two fixes, backup slide 15. With the L1 as released it would be lower. Checked.</p>
 <p class="pg">10</p>
-<aside>Counts 3054 and 2857 of 3720 muons, 1015 and 412 objects. The L1 match rule was decided on 15 Dec.</aside>
+<aside>Counts 3054 and 2857 of 3720, objects 1015 and 412.</aside>
 </section>

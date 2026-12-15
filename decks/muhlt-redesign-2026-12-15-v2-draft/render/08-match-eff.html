@@ -1,0 +1,36 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+/* plain style, 15 Dec 2026. Black on white, one font, no boxes, no colors. */
+section { padding:90px 120px 130px; background:#FFFFFF; color:#000000; font-family:Arial, Helvetica, sans-serif; font-size:32px; }
+section h1 { font-size:64px; font-weight:700; line-height:1.15; margin:0 0 36px 0; }
+section h2 { font-size:44px; font-weight:700; line-height:1.15; margin:0 0 40px 0; }
+section p, section li { font-size:32px; line-height:1.35; margin:0 0 16px 0; color:#000000; }
+section ul, section ol { margin:32px 0 0 0; padding-left:40px; }
+table { border-collapse:collapse; width:100%; }
+th, td { font-size:30px; padding:14px 16px; border-bottom:1px solid #BBBBBB; text-align:left; vertical-align:top; color:#000000; }
+th { font-weight:700; }
+.num { text-align:right; white-space:nowrap; }
+.small th, .small td { font-size:26px; padding:9px 14px; }
+ul.small li { font-size:26px; margin-bottom:10px; }
+.fine { font-size:26px; }
+.source { position:absolute; left:120px; bottom:44px; width:1560px; font-size:22px; color:#444444; margin:0; }
+.pg { position:absolute; right:120px; bottom:44px; font-size:22px; color:#444444; margin:0; }
+.cover { display:flex; flex-direction:column; justify-content:center; }
+</style></head><body><section id="match-eff">
+<h2>We find 82% of the BsToMuMu muons. Today's HLT finds 58%.</h2>
+<table>
+<tr><th>Muon pT</th><th class="num">Barrel, today</th><th class="num">new</th><th class="num">Overlap, today</th><th class="num">new</th><th class="num">Endcap, today</th><th class="num">new</th></tr>
+<tr><td>3 to 4 GeV</td><td class="num">7%</td><td class="num">24%</td><td class="num">33%</td><td class="num">34%</td><td class="num">67%</td><td class="num">94%</td></tr>
+<tr><td>4 to 5 GeV</td><td class="num">26%</td><td class="num">77%</td><td class="num">74%</td><td class="num">81%</td><td class="num">91%</td><td class="num">97%</td></tr>
+<tr><td>5 to 10 GeV</td><td class="num">36%</td><td class="num">94%</td><td class="num">74%</td><td class="num">91%</td><td class="num">95%</td><td class="num">97%</td></tr>
+<tr><td>10 to 200 GeV</td><td class="num">28%</td><td class="num">95%</td><td class="num">74%</td><td class="num">100%</td><td class="num">95%</td><td class="num">99%</td></tr>
+</table>
+<ul>
+<li>The big gain is in the barrel. Much of it is a bug in the L1 emulator that today's chain inherits, backup slide 15. With that fixed, a good part of the gap should close.</li>
+<li>The barrel at 3 to 4 GeV stays bad. Half of these muons do not reach 2 stations, backup slide 13.</li>
+</ul>
+<p class="source">3720 prompt muons above 3 GeV, |η| &lt; 2.4, PU200, the same muons for both. Today is the L3 muon of the release within ΔR 0.05 of the true muon. The new total is checked, today's is not.</p>
+<p class="pg">8</p>
+<aside>Counts 2176 and 3054 of 3720.</aside>
+</section>
+</body></html>

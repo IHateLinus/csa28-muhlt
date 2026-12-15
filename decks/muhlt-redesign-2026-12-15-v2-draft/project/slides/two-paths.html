@@ -1,22 +1,17 @@
 <section id="two-paths">
-<p class="topic">Muon chain, today and new</p>
-<h2>The new chain reuses the global tracks. Built from existing CMSSW code it is not faster yet, 136 ms against 114 ms before isolation.</h2>
-<style>
-#two-paths table{width:100%;margin-top:26px}
-#two-paths th,#two-paths td{font-size:28px;padding:16px 18px;vertical-align:top}
-#two-paths th{color:var(--soft)}
-#two-paths td:first-child{font-weight:600;width:330px}
-#two-paths .num{text-align:right;white-space:nowrap}
-</style>
+<h2>With existing code the new chain is slower than today, 136 ms against 114. Both are far above 30 ms.</h2>
 <table>
-<tr><th></th><th>Today</th><th class="num">ms</th><th>New</th><th class="num">ms</th></tr>
-<tr><td>Muon hits and segments</td><td>All chambers</td><td class="num">38</td><td>The same</td><td class="num">38</td></tr>
-<tr><td>Tracks</td><td>Private tracking around each L1 muon</td><td class="num">65</td><td>Global tracks, already there</td><td class="num">0</td></tr>
-<tr><td>Muons</td><td>Standalone fit from L1, global fit, identification</td><td class="num">11</td><td>Match every track above 3 GeV to segments, 50 ms. Standalone muon, 48 ms. No L1.</td><td class="num">98</td></tr>
-<tr><td>Sum before isolation</td><td></td><td class="num"><b>114</b></td><td></td><td class="num"><b>136</b></td></tr>
-<tr><td>Track isolation</td><td>Private tracking again, around every muon</td><td class="num">217</td><td>Sum global tracks in a cone</td><td class="num">not timed</td></tr>
+<tr><th>ms per event</th><th class="num">Today</th><th class="num">New</th></tr>
+<tr><td>Hits and segments</td><td class="num">38</td><td class="num">38</td></tr>
+<tr><td>Private tracking</td><td class="num">65</td><td class="num">0</td></tr>
+<tr><td>Muons</td><td class="num">11</td><td class="num">98</td></tr>
+<tr><td><b>Sum</b></td><td class="num"><b>114</b></td><td class="num"><b>136</b></td></tr>
 </table>
-<p class="source">CPU time per event on one thread of an AMD EPYC 7763, 299 BsToMuMu events at PU200, every step run on every event. The global tracking itself is not in the sum. In the menu, filters let today's isolation run only after a muon above 24 GeV. <span class="nc">Not checked.</span></p>
+<ul>
+<li>The 98 ms is 50 for matching and 48 for the standalone fit. Both use existing code. We have to write light ones.</li>
+<li>Today adds private tracking for isolation, 217 ms when every muon is isolated. The menu does it only above 24 GeV. We just sum global tracks, not timed yet.</li>
+</ul>
+<p class="source">CPU time, one thread of an EPYC 7763, 299 BsToMuMu events at PU200, all steps run on every event. Global tracking is not included. The 30 ms is for a loaded node, so that comparison is rough. Not checked.</p>
 <p class="pg">6</p>
-<aside>The two costs to attack are the matching and the standalone fit. Both are existing CMSSW code standing in for ours. Source studies/timing/2026-12-15-two-chains.</aside>
+<aside>Source studies/timing/2026-12-15-two-chains.</aside>
 </section>

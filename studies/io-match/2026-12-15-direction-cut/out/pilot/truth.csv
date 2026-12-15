@@ -1,0 +1,45 @@
+cut,kind,objects
+pull only,hadron or other,9
+pull only,no particle,2
+pull only,"real muon, r<1 cm",7
+pull only,"real muon, r>1 cm",2
+dir x q=0.95,hadron or other,4
+dir x q=0.95,no particle,2
+dir x q=0.95,"real muon, r<1 cm",7
+dir x q=0.95,"real muon, r>1 cm",2
+dir x q=0.98,hadron or other,4
+dir x q=0.98,no particle,2
+dir x q=0.98,"real muon, r<1 cm",7
+dir x q=0.98,"real muon, r>1 cm",2
+dir x q=0.99,hadron or other,8
+dir x q=0.99,no particle,2
+dir x q=0.99,"real muon, r<1 cm",7
+dir x q=0.99,"real muon, r>1 cm",2
+dir x q=0.995,hadron or other,8
+dir x q=0.995,no particle,2
+dir x q=0.995,"real muon, r<1 cm",7
+dir x q=0.995,"real muon, r>1 cm",2
+dir x q=0.999,hadron or other,8
+dir x q=0.999,no particle,2
+dir x q=0.999,"real muon, r<1 cm",7
+dir x q=0.999,"real muon, r>1 cm",2
+dir x and y q=0.95,hadron or other,3
+dir x and y q=0.95,no particle,2
+dir x and y q=0.95,"real muon, r<1 cm",7
+dir x and y q=0.95,"real muon, r>1 cm",2
+dir x and y q=0.98,hadron or other,3
+dir x and y q=0.98,no particle,2
+dir x and y q=0.98,"real muon, r<1 cm",7
+dir x and y q=0.98,"real muon, r>1 cm",2
+dir x and y q=0.99,hadron or other,6
+dir x and y q=0.99,no particle,2
+dir x and y q=0.99,"real muon, r<1 cm",7
+dir x and y q=0.99,"real muon, r>1 cm",2
+dir x and y q=0.995,hadron or other,6
+dir x and y q=0.995,no particle,2
+dir x and y q=0.995,"real muon, r<1 cm",7
+dir x and y q=0.995,"real muon, r>1 cm",2
+dir x and y q=0.999,hadron or other,7
+dir x and y q=0.999,no particle,2
+dir x and y q=0.999,"real muon, r<1 cm",7
+dir x and y q=0.999,"real muon, r>1 cm",2

@@ -1,0 +1,67 @@
+cut,ptbin,region,objects
+pull only,3-4,overlap,1
+pull only,3-4,endcap,11
+pull only,4-5,endcap,4
+pull only,5-10,barrel,2
+pull only,5-10,endcap,1
+pull only,10-200,endcap,1
+dir x q=0.95,3-4,overlap,1
+dir x q=0.95,3-4,endcap,8
+dir x q=0.95,4-5,endcap,2
+dir x q=0.95,5-10,barrel,2
+dir x q=0.95,5-10,endcap,1
+dir x q=0.95,10-200,endcap,1
+dir x q=0.98,3-4,overlap,1
+dir x q=0.98,3-4,endcap,8
+dir x q=0.98,4-5,endcap,2
+dir x q=0.98,5-10,barrel,2
+dir x q=0.98,5-10,endcap,1
+dir x q=0.98,10-200,endcap,1
+dir x q=0.99,3-4,overlap,1
+dir x q=0.99,3-4,endcap,11
+dir x q=0.99,4-5,endcap,3
+dir x q=0.99,5-10,barrel,2
+dir x q=0.99,5-10,endcap,1
+dir x q=0.99,10-200,endcap,1
+dir x q=0.995,3-4,overlap,1
+dir x q=0.995,3-4,endcap,11
+dir x q=0.995,4-5,endcap,3
+dir x q=0.995,5-10,barrel,2
+dir x q=0.995,5-10,endcap,1
+dir x q=0.995,10-200,endcap,1
+dir x q=0.999,3-4,overlap,1
+dir x q=0.999,3-4,endcap,11
+dir x q=0.999,4-5,endcap,3
+dir x q=0.999,5-10,barrel,2
+dir x q=0.999,5-10,endcap,1
+dir x q=0.999,10-200,endcap,1
+dir x and y q=0.95,3-4,overlap,1
+dir x and y q=0.95,3-4,endcap,7
+dir x and y q=0.95,4-5,endcap,2
+dir x and y q=0.95,5-10,barrel,2
+dir x and y q=0.95,5-10,endcap,1
+dir x and y q=0.95,10-200,endcap,1
+dir x and y q=0.98,3-4,overlap,1
+dir x and y q=0.98,3-4,endcap,7
+dir x and y q=0.98,4-5,endcap,2
+dir x and y q=0.98,5-10,barrel,2
+dir x and y q=0.98,5-10,endcap,1
+dir x and y q=0.98,10-200,endcap,1
+dir x and y q=0.99,3-4,overlap,1
+dir x and y q=0.99,3-4,endcap,9
+dir x and y q=0.99,4-5,endcap,3
+dir x and y q=0.99,5-10,barrel,2
+dir x and y q=0.99,5-10,endcap,1
+dir x and y q=0.99,10-200,endcap,1
+dir x and y q=0.995,3-4,overlap,1
+dir x and y q=0.995,3-4,endcap,9
+dir x and y q=0.995,4-5,endcap,3
+dir x and y q=0.995,5-10,barrel,2
+dir x and y q=0.995,5-10,endcap,1
+dir x and y q=0.995,10-200,endcap,1
+dir x and y q=0.999,3-4,overlap,1
+dir x and y q=0.999,3-4,endcap,10
+dir x and y q=0.999,4-5,endcap,3
+dir x and y q=0.999,5-10,barrel,2
+dir x and y q=0.999,5-10,endcap,1
+dir x and y q=0.999,10-200,endcap,1
