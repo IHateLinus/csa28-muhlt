@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 16:18 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 16:26 PT (session on cgpu-1)
 
 ## Handoff for the next session (13 Dec 2026 14:05 PT)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
@@ -286,3 +286,8 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 16:09 PT: draft backup slides on the L1 bug done (decks/muhlt-l1-barrel-backup-2026-12-14-draft, render/01-barrel-stub-bug.png, 02-barrel-lowpt-background.png; reader report reader-2026-12-14.md). On live page as draft. Open for him: remake plots with slide names; recompute v2 (slide 4 'not checked'); whether reported to GMT developers; add BsToMuMu fakes; placement. My check: single-muon 'fakes' are not near the generated muons (1 within dR 0.1 per sample), so the drop is not muon matching; the single-muon fake level (3.8/ev) above MinBias (2.66/ev) is unexplained.
 - 14 Dec 16:14 PT: probe v13 built and validated by agent (studies/io-seed/2026-12-14-probe-v13, NOT CHECKED independently). I read the compare outputs: 161/161 v12 branches identical in all comparisons, l1tkfix_* equals stub-test fixed collection exactly on 453/453 objects (EDM). Time and memory as v12. Runner code/jobs/probe_v13_prod_v1.sh STARTED 16:14 detached (log /ceph/users/yagil/muhlt/probe-v13-prod-v1.runner.log, output /ceph/users/yagil/muhlt/probe-v13-prod-v1), go file go-probe-v13-prod-v1.txt. Machine when started: yagil 50 GB, btag 9 jobs with 4 threads each.
 - 14 Dec 16:18 PT: his words 16:16 "check charge bug. this is important for right bending direction... / check in more signal samples later". Charge checked: the ntuple l1tk_q uses phCharge()=(-1)^hwCharge and is right; truth-linked L1 tracker muons have the same charge as their truth particle in 630 of 630 (SingleMuPt100 v13 pilot 114, BsToMuMu 4 files 516), 0 opposite. The 0 in the L1 test dump came from charge() of the base candidate, which the TrackerMuon constructor never sets (DataFormats/L1TMuonPhase2/src/TrackerMuon.cc line 9). Open: more signal samples for the L1 fix test (later, his word). His "increas to 0.025": asked which cut.
+- 14 Dec 16:26 PT, his words (about 16:24): "add the charge when can / we start from  GeV and maybe add a bin of 3-4, 4-5 given the steepness / are the 'idle threads harmful? can they be killed?? / indicate on slides that this is post bug fix and refer to backup for details. / wait w finalizing slides / Dr<0.025 cone. / the dz seems more like noise. not sure which is best."
+  - [D] L1 tracker muon match cone dR < 0.025 (was 0.02), for the seeding cone and the truth match of the L1 test. Agent rerunning the L1 test analyses now with 0.025, phCharge and 3-4/4-5 GeV bins. The ntuple studies (seeded-io, minbias-fakes, lowpt-cuts-v1, fakeseeds, barrel-seeding, duplicates) still use A_DR 0.02: plan to rerun them on the v13 ntuples (post fix) with 0.025 once production ends (proposed to him).
+  - [D] strategy slides: say post bug fix, refer to backup. Wait with finalizing slides.
+  - dz rerun 0.01 -> 0.02: event pairs sharing tracks unchanged (e.g. MinBias different files 55 and 55), control 0, so the pileup reuse finding holds. Keep 0.02 (his 15:30 choice) unless he says otherwise.
+  - Open: "we start from  GeV" has the number missing, asked him.
