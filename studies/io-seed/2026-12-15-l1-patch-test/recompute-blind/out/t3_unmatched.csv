@@ -1,0 +1,11 @@
+sample,region,P,R,K,M,T,W
+BsToMuMu,all,693,602,600,625,600,618
+BsToMuMu,barrel,77,51,49,56,50,51
+BsToMuMu,overlap,52,44,44,47,43,44
+BsToMuMu,endcap,556,501,501,516,501,517
+BsToMuMu,out,8,6,6,6,6,6
+MinBias,all,254,253,254,271,253,271
+MinBias,barrel,11,12,12,12,12,12
+MinBias,overlap,8,12,12,14,12,14
+MinBias,endcap,230,224,225,239,224,239
+MinBias,out,5,5,5,6,5,6

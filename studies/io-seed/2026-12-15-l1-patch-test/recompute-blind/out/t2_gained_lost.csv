@@ -1,0 +1,51 @@
+row,variant,gained,lost,p
+barrel 2<pT<=3,P,0,0,1.0
+barrel 2<pT<=3,K,0,0,1.0
+barrel 2<pT<=3,M,0,0,1.0
+barrel 2<pT<=3,T,0,0,1.0
+barrel 2<pT<=3,W,0,0,1.0
+barrel 3<pT<=4,P,0,4,0.125
+barrel 3<pT<=4,K,4,0,0.125
+barrel 3<pT<=4,M,2,0,0.5
+barrel 3<pT<=4,T,1,0,1.0
+barrel 3<pT<=4,W,4,0,0.125
+barrel 4<pT<=5,P,0,13,0.0002
+barrel 4<pT<=5,K,0,0,1.0
+barrel 4<pT<=5,M,0,0,1.0
+barrel 4<pT<=5,T,0,0,1.0
+barrel 4<pT<=5,W,0,0,1.0
+barrel 5<pT<=10,P,0,26,0.0
+barrel 5<pT<=10,K,0,0,1.0
+barrel 5<pT<=10,M,0,0,1.0
+barrel 5<pT<=10,T,0,0,1.0
+barrel 5<pT<=10,W,0,0,1.0
+barrel pT>10,P,0,8,0.0078
+barrel pT>10,K,0,0,1.0
+barrel pT>10,M,0,0,1.0
+barrel pT>10,T,0,0,1.0
+barrel pT>10,W,0,0,1.0
+barrel all pT,P,0,51,0.0
+barrel all pT,K,4,0,0.125
+barrel all pT,M,2,0,0.5
+barrel all pT,T,1,0,1.0
+barrel all pT,W,4,0,0.125
+overlap all pT,P,0,3,0.25
+overlap all pT,K,2,0,0.5
+overlap all pT,M,0,0,1.0
+overlap all pT,T,0,0,1.0
+overlap all pT,W,2,0,0.5
+endcap all pT,P,0,0,1.0
+endcap all pT,K,0,0,1.0
+endcap all pT,M,1,0,1.0
+endcap all pT,T,0,0,1.0
+endcap all pT,W,1,0,1.0
+|eta|<=2.4 3<pT<=5,P,0,18,0.0
+|eta|<=2.4 3<pT<=5,K,5,0,0.0625
+|eta|<=2.4 3<pT<=5,M,2,0,0.5
+|eta|<=2.4 3<pT<=5,T,1,0,1.0
+|eta|<=2.4 3<pT<=5,W,5,0,0.0625
+|eta|<=2.4 all pT,P,0,54,0.0
+|eta|<=2.4 all pT,K,6,0,0.0312
+|eta|<=2.4 all pT,M,3,0,0.25
+|eta|<=2.4 all pT,T,1,0,1.0
+|eta|<=2.4 all pT,W,7,0,0.0156
