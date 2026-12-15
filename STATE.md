@@ -41,7 +41,7 @@ Read this section first. The 13 Dec handoff below is history. Dated lines at the
 - Two verbose logs of 62 and 70 MB pushed by mistake in studies/io-seed/2026-12-14-l1-fix-misses/out/ (lost.log, miss.log). Removing them from history needs a force push (rule broken 17:51, flagged).
 - Overall-eff labelling choices: SA "in reach" dR < 0.1 (0.2 would relabel 123 BsToMuMu misses), sim stations = tp_nst_dt + tp_nst_csc, cause order, MinBias counts all tracks.
 - Older: truth set prompt r < 1 cm, bootstrap over events, hadron label from the seed's L1 track truth, whether the bug goes to the GMT developers.
-- Decays in flight and fake rates in the eff table (his 18:42 request): agent study studies/io-match/2026-12-14-overall-eff-dif-fakes, then slide 2 draft.
+- Release comparison and fake rates in the eff table (his 18:42 request, 18:44 "meant the release"): agent study studies/io-match/2026-12-14-overall-eff-release-fakes, then slide 2 draft. Choice for him: release found rule dR < 0.05 (13 Dec) or 0.025.
 - After the 06:00 rerun: rerun the overall-eff on all files and decide on a recompute of the added files.
 
 ### Lessons of 14 Dec
@@ -358,3 +358,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 18:21 PT: end-of-day slide refresh drafts (agent; reader reports in each folder): decks/muhlt-strategy-2026-12-14-v2-draft (slides 1-3) and decks/muhlt-l1-barrel-backup-2026-12-14-v2-draft (slides 4-6). On the live page. Waiting for his review. Earlier drafts untouched.
 - 14 Dec 18:38 PT: his "yes run the patch test. summarize all and prepare a restart. will do it first thing in morning." (18:37). Patch test started by agent (see handoff). Restart handoff written at the top.
 - 14 Dec 18:43 PT: his "need comparison w DF and also add fake rates to eff table" (about 18:42). Read DF = decays in flight. Agent started: studies/io-match/2026-12-14-overall-eff-dif-fakes (prompt eff reproduced, DIF acceptance per path, objects per event split prompt / DIF / other, combined table with MinBias row). Then into slide 2 draft and live page.
+- 14 Dec 18:44 PT: his "sorry, meant the release" (about 18:44). DF = the release (Phase-2 HLT muon reco hltPhase2L3Muons, ntuple l3_*, seeded by the released L1 tracker muons). Agent redirected: combined table release / outside-in / inside-out / either, efficiency on prompt muons > 3 GeV plus unmatched objects per event in each sample and MinBias. Found rule for the release dR < 0.05 (13 Dec decision), dR < 0.025 shown beside it, his choice. Folder studies/io-match/2026-12-14-overall-eff-release-fakes.
