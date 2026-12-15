@@ -1,8 +1,54 @@
 # muhlt STATE
 
-Last updated: 14 Dec 2026 18:21 PT (session on cgpu-1)
+Last updated: 14 Dec 2026 18:38 PT (session on cgpu-1)
 
-## Handoff for the next session (13 Dec 2026 14:05 PT)
+
+## Handoff for the restart, 15 Dec 2026 morning (written 14 Dec 18:40 PT)
+A. Yagil, 14 Dec 18:37 PT: "yes run the patch test. summarize all and prepare a restart. will do it first thing in morning."
+Read this section first. The 13 Dec handoff below is history. Dated lines at the end of "Decisions" have every step of 14 Dec.
+
+### First thing in the new session
+1. Load how-ayagil-works, performance-comparison-method, code-and-jobs (physics-deck-craft for slides). The synced how-ayagil-works may still be the old 19234-byte copy. The published one (19932 bytes, section 5 line 97, "never stay idle quietly" rule of 14 Dec 16:51) is in ~/csa28/skills-src/how-ayagil-works. Follow the source copy until it syncs.
+2. Check the overnight jobs and the 06:00 rerun (below), report them, then give him the summary below and the open list.
+3. Re-derive any number from the files before using it (numbers here are pointers).
+
+### Metric and definitions (his decisions 14 Dec)
+- Headline metric = overall efficiency of the union (outside-in OR inside-out with fixed L1) on all prompt truth muons > 3 GeV, |eta| < 2.4, made within 1 cm of the beam line, tracking loss included, plus MinBias objects per event (17:39, "construct the overall efficiency and use THAT as a metric ... lets focus on things out-in misses").
+- Merge is a union. Decays in flight and pileup muons are background. Cone dR < 0.025 for seeding and truth (16:24). Low pT starts at 3 GeV (16:30, "yes"). dz 0.02 kept ("the dz seems more like noise"). No sim hits for all particles ("punch through is not a big deal").
+- Outside-in: general tracks in the windows of an L1 standalone muon (kind 0, pT > 0), deta < 0.5 barrel tf 0, 0.1 elsewhere, dphi < 0.08, surface MB1 / ME2 / ME2 with MB1 fallback (code/analysis/sa_choice_v8.py, compare_ab_v1.in_windows).
+- Inside-out: general track pT > 3 within dR < 0.025 of an L1 tracker muon from the fixed L1 (ntuple l1tkfix_*), >= 2 DT/CSC stations with a segment passing overlap.cuts() (table hi for track pT > 15, else lo). Cuts dumped in studies/io-match/2026-12-14-seeded-io-postfix/out/cuts-for-recompute/cuts.csv.
+
+### Results of 14 Dec (status)
+- Barrel L1 stub eta bug and fix (barrelTpsEtaFromZ): CHECKED (l1-barrel-stub-test v2 + recompute; signal samples study + postfix recompute). Fix gains barrel in all 7 signal samples, endcap identical, 10 BsToMuMu muons lost. BsToMuMu barrel 3-4 GeV fixed 61/196, 4-5 GeV 119/141. Charge phCharge correct 1083/1083.
+- probe v13 ntuples (v12 + l1tkfix_*): CHECKED (161/161 branches identical, l1tkfix equals EDM 453/453, blind recheck agrees). /ceph/users/yagil/muhlt/probe-v13-prod-v1/<dataset>/<id>.root.
+- Overall efficiency: studies/io-match/2026-12-14-overall-eff/out/run-20261214-1743 (76 files). Counts CHECKED on the 57-file subset by studies/io-match/2026-12-14-outin-recompute (exact agreement). Cause labels NOT CHECKED. Either / n: ZMM 1222/1246, W 640/650, Z' 442/457, SingleMuPt1000 825/844, Upsilon 510/564, EtaB 376/462, BsToMuMu 1920/2427. Weak spot barrel and overlap below 5 GeV (BsToMuMu barrel 3-4 GeV 48/274). Outside-in misses = no L1 SA in reach (1185 of 1201 recovered). MinBias either 0.224/ev, outside-in 0.053, inside-out 0.206 (mostly endcap 3-4 GeV).
+- What the fixed L1 still misses: studies/io-seed/2026-12-14-l1-fix-misses, NOT CHECKED (21 muons, 20 events). Candidate emulator issues: barrel stub coord2 scale off ~20x vs propagated coord2 (TPSAlgorithm.cc 381), cleaning ties remove both (767-770), no station requirement (628-631). Our fix's eta2 from slope k wrong in wheels +-2 (k wraps).
+- Punch-through shower: weak separation (studies/io-match/2026-12-14-punchthrough-shower/out/v1), not pursued.
+
+### Running overnight (started 14 Dec)
+- Main v13 production code/jobs/probe_v13_prod_v1.sh since 16:13 (91 ok, 0 failed at 18:32).
+- Overnight list code/samples/samples-pre5-lowpt-v3.txt (30 MinBias, 20 BsToMuMu, 10 pions), go file messages/to-cc/go-samples-pre5-lowpt-v3.txt: copies since 17:46 (logs /ceph/users/yagil/samples/relval/CMSSW_20_1_0_pre5/logs/copy-lowpt-v3-*.log), runner code/jobs/probe_v13_prod_v1_lowpt3.sh (log /ceph/users/yagil/muhlt/probe-v13-prod-v1-lowpt3.runner.log).
+- Earlier copies lowpt-v1 (24/40 at 18:32) and lowpt-v2 (23/30).
+- Morning rerun 06:00 PT 15 Dec of the 4 post-fix studies (seeded-io-postfix, l1-fix-signal-samples, punchthrough-shower out/v2, overall-eff): code/jobs/morning_rerun_2026-12-15.sh, log /ceph/users/yagil/muhlt/morning-rerun-2026-12-15.log.
+- L1 patch test (his "yes run the patch test", 18:37): agent, variants fixed L1 + coord2 scale, + ties kept, + eta2 wrap fix, + all, on the same 20 events (+20 MinBias). Own area /ceph/users/yagil/muhlt/l1test/CMSSW_20_1_0_pre5, outputs /ceph/users/yagil/muhlt/l1test/out-patch/, study studies/io-seed/2026-12-15-l1-patch-test/. Its report may not reach the new session: read the study README.
+
+### Drafts waiting for his review (nothing finalized, "hold off on the slides while we are still investigating")
+- Slide refresh v2: decks/muhlt-strategy-2026-12-14-v2-draft (slides 1-3) and decks/muhlt-l1-barrel-backup-2026-12-14-v2-draft (slides 4-6), reader reports in each folder, on the live page. Open choices: (1) "endcap and barrel L1 fixes emulated" on slide 1 unverified, (2) best-candidate text in the union, (3) whether cuts depend on pT, (4) recompute 0.025 change on slide 4 and the 19 files on slide 2, (5) cause labels on slides 3 and 6 not checked, (6) keep the unmatched row on slide 4, (7) small labels on the 7-panel plot of slide 5.
+- Live page "muhlt live": https://claude.ai/artifact/HkBd8YwgD3k5nHQ4iTr6JL (spec ~/csa28/muhlt/pages/live/spec.json, make_live.py, copies in code/pages/live/).
+
+### Open, needs his word
+- Blind recompute of the cause labels and of the missed-muon classification (needed before slides 3 and 6 lose "not checked").
+- Two verbose logs of 62 and 70 MB pushed by mistake in studies/io-seed/2026-12-14-l1-fix-misses/out/ (lost.log, miss.log). Removing them from history needs a force push (rule broken 17:51, flagged).
+- Overall-eff labelling choices: SA "in reach" dR < 0.1 (0.2 would relabel 123 BsToMuMu misses), sim stations = tp_nst_dt + tp_nst_csc, cause order, MinBias counts all tracks.
+- Older: truth set prompt r < 1 cm, bootstrap over events, hadron label from the seed's L1 track truth, whether the bug goes to the GMT developers.
+- After the 06:00 rerun: rerun the overall-eff on all files and decide on a recompute of the added files.
+
+### Lessons of 14 Dec
+- Never end a turn with only "waiting" or a question about work I can start (rule published 16:51).
+- Check file sizes before every push (17:51 slip).
+- Agents' verbose logs go to /ceph, not into the study folder.
+
+## Handoff for the next session (13 Dec 2026 14:05 PT, superseded by the 15 Dec handoff above)
 Read this first. The "Open (needs his word)" list further down is from 12 Dec and mostly answered in Decisions; this section is current.
 
 ### Current focus (14:32 PT)
@@ -309,3 +355,4 @@ Questions put to him on 12 Dec, still open.
 - 14 Dec 17:49 PT: independent recompute of outside-in + inside-out + union (studies/io-match/2026-12-14-outin-recompute) AGREES exactly with the overall-eff study restricted to the same 57 files: e.g. BsToMuMu n 1715, outside-in 783, inside-out 1265, either 1356, missed 932, recovered 573, neither 359; ZMM 994/940/937/972; W 650/617/615/640; barrel BsToMuMu 3-4 GeV 7/24/29 of 196; MinBias 48/194/209 in 900 events. Overall efficiency counts as checked (cause labels not recomputed).
 - 14 Dec 17:49 PT: missed-muon study (agent, not checked; studies/io-seed/2026-12-14-l1-fix-misses, 21 muons in 20 events). Lost by fix 10: 3 no own DT hits (correct), 2 wrong-wheel stub match through wrong eta, 5 removed in GMT cleaning by higher-quality premuon sharing the stub. Missed with >= 2 stations (13 of 52): 6 coord1 window, 5 cleaning (2 ties), 1 no stub, 1 no L1 track. Candidate emulator issues, untested: barrel stub coord2 scale off by about 20 against the propagated coord2 (TPSAlgorithm.cc 381), cleaning ties remove both premuons (767-770). Our fix's eta2 from slope k is wrong in wheels +-2 (k wraps), eta1 carries the match. No station requirement in the emulator (628-631).
 - 14 Dec 18:21 PT: end-of-day slide refresh drafts (agent; reader reports in each folder): decks/muhlt-strategy-2026-12-14-v2-draft (slides 1-3) and decks/muhlt-l1-barrel-backup-2026-12-14-v2-draft (slides 4-6). On the live page. Waiting for his review. Earlier drafts untouched.
+- 14 Dec 18:38 PT: his "yes run the patch test. summarize all and prepare a restart. will do it first thing in morning." (18:37). Patch test started by agent (see handoff). Restart handoff written at the top.
