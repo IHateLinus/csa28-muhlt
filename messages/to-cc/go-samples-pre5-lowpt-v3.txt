@@ -1,0 +1,1 @@
+Go: A. Yagil, 14 Dec 17:46 PT, "yes. do those overnight", for samples-pre5-lowpt-v3 (copy 30 MinBias, 20 BsToMuMu, 10 SinglePiFlatPt0p7To10 RAW files, about 0.9 TB, and run probe v13 on them with code/jobs/probe_v13_prod_v1_lowpt3.sh, at most 10 jobs at once together with the running v13 production), as proposed 17:46 PT

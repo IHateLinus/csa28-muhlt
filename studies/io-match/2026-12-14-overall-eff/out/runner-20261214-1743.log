@@ -1,0 +1,13 @@
+SKIP (not finished or failed): /ceph/users/yagil/muhlt/probe-v13-prod-v1/RelValMinBias_14TeV/06d0098d-3fe8-46c3-aaa7-74ae19ca9823.log:  using Phase2 DT trigger primitives
+Mon Dec 14 17:43:37 PST 2026 files: 76
+     15 BsToMuMu
+     10 EtaBToJpsiJpsi
+     11 MinBias
+      5 SingleMuPt1000
+     10 Upsilon1S
+     10 WToMuNu
+     10 ZMM
+      5 ZpToMM_m6000
+Mon Dec 14 17:44:29 PST 2026 extract rc signal=0 minbias=0
+Mon Dec 14 17:44:43 PST 2026 analyze rc=0, output out/run-20261214-1743
+RUN END rc=0
