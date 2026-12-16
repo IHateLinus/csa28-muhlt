@@ -1,0 +1,71 @@
+A1 MinBias objects 363 with |eta|>2.4: 4 of them fakes 0 max |eta| 2.41255259513855
+A2 MinBias objects 458 with |eta|>2.4: 4 of them fakes 0 max |eta| 2.41255259513855
+B0 MinBias objects 667 with |eta|>2.4: 20 of them fakes 15 max |eta| 2.4720237255096436
+B1 MinBias objects 312 with |eta|>2.4: 5 of them fakes 0 max |eta| 2.4100492000579834
+B2 MinBias objects 364 with |eta|>2.4: 5 of them fakes 0 max |eta| 2.4100492000579834
+('b34', 'even') 440
+('b34', 'odd') 402
+('b34_2dt', 'even') 211
+('b34_2dt', 'odd') 188
+('b34_2st', 'even') 211
+('b34_2st', 'odd') 188
+('l1tk', 'any vertex', 'even', 'by tp index') 393
+('l1tk', 'any vertex', 'even', 0.0, 0.05) 392
+('l1tk', 'any vertex', 'even', 0.0, 0.1) 396
+('l1tk', 'any vertex', 'even', 0.0, 0.2) 402
+('l1tk', 'any vertex', 'even', 2.0, 0.05) 392
+('l1tk', 'any vertex', 'even', 2.0, 0.1) 396
+('l1tk', 'any vertex', 'even', 2.0, 0.2) 402
+('l1tk', 'any vertex', 'odd', 'by tp index') 350
+('l1tk', 'any vertex', 'odd', 0.0, 0.05) 351
+('l1tk', 'any vertex', 'odd', 0.0, 0.1) 352
+('l1tk', 'any vertex', 'odd', 0.0, 0.2) 357
+('l1tk', 'any vertex', 'odd', 2.0, 0.05) 351
+('l1tk', 'any vertex', 'odd', 2.0, 0.1) 352
+('l1tk', 'any vertex', 'odd', 2.0, 0.2) 357
+('l1tk', 'prompt', 'even', 'by tp index') 392
+('l1tk', 'prompt', 'even', 0.0, 0.05) 392
+('l1tk', 'prompt', 'even', 0.0, 0.1) 396
+('l1tk', 'prompt', 'even', 0.0, 0.2) 401
+('l1tk', 'prompt', 'even', 2.0, 0.05) 392
+('l1tk', 'prompt', 'even', 2.0, 0.1) 396
+('l1tk', 'prompt', 'even', 2.0, 0.2) 401
+('l1tk', 'prompt', 'odd', 'by tp index') 350
+('l1tk', 'prompt', 'odd', 0.0, 0.05) 351
+('l1tk', 'prompt', 'odd', 0.0, 0.1) 352
+('l1tk', 'prompt', 'odd', 0.0, 0.2) 357
+('l1tk', 'prompt', 'odd', 2.0, 0.05) 351
+('l1tk', 'prompt', 'odd', 2.0, 0.1) 352
+('l1tk', 'prompt', 'odd', 2.0, 0.2) 357
+('l1tkfix', 'any vertex', 'even', 'by tp index') 1050
+('l1tkfix', 'any vertex', 'even', 0.0, 0.05) 1050
+('l1tkfix', 'any vertex', 'even', 0.0, 0.1) 1053
+('l1tkfix', 'any vertex', 'even', 0.0, 0.2) 1063
+('l1tkfix', 'any vertex', 'even', 2.0, 0.05) 1050
+('l1tkfix', 'any vertex', 'even', 2.0, 0.1) 1053
+('l1tkfix', 'any vertex', 'even', 2.0, 0.2) 1063
+('l1tkfix', 'any vertex', 'odd', 'by tp index') 1034
+('l1tkfix', 'any vertex', 'odd', 0.0, 0.05) 1034
+('l1tkfix', 'any vertex', 'odd', 0.0, 0.1) 1037
+('l1tkfix', 'any vertex', 'odd', 0.0, 0.2) 1047
+('l1tkfix', 'any vertex', 'odd', 2.0, 0.05) 1034
+('l1tkfix', 'any vertex', 'odd', 2.0, 0.1) 1037
+('l1tkfix', 'any vertex', 'odd', 2.0, 0.2) 1047
+('l1tkfix', 'prompt', 'even', 'by tp index') 1050
+('l1tkfix', 'prompt', 'even', 0.0, 0.05) 1050
+('l1tkfix', 'prompt', 'even', 0.0, 0.1) 1053
+('l1tkfix', 'prompt', 'even', 0.0, 0.2) 1061
+('l1tkfix', 'prompt', 'even', 2.0, 0.05) 1050
+('l1tkfix', 'prompt', 'even', 2.0, 0.1) 1053
+('l1tkfix', 'prompt', 'even', 2.0, 0.2) 1061
+('l1tkfix', 'prompt', 'odd', 'by tp index') 1033
+('l1tkfix', 'prompt', 'odd', 0.0, 0.05) 1034
+('l1tkfix', 'prompt', 'odd', 0.0, 0.1) 1036
+('l1tkfix', 'prompt', 'odd', 0.0, 0.2) 1045
+('l1tkfix', 'prompt', 'odd', 2.0, 0.05) 1034
+('l1tkfix', 'prompt', 'odd', 2.0, 0.1) 1036
+('l1tkfix', 'prompt', 'odd', 2.0, 0.2) 1045
+('n', 'any vertex', 'even') 1811
+('n', 'any vertex', 'odd') 1764
+('n', 'prompt', 'even') 1798
+('n', 'prompt', 'odd') 1751

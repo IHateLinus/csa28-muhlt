@@ -1,0 +1,163 @@
+modules in path fix0 64 fix1 64 same order True
+all process objects fix0 290 fix1 290 same keys True
+objects that differ between fix0 and fix1: ['producers_hltIter2Phase2L3FromL1TkMuonPixelSeedsFiltered', 'producers_hltL2MuonSeedsFromL1TkMuon', 'producers_hltPhase2L3FromL1TkMuonPixelTracksTrackingRegions', 'producers_hltPhase2L3MuonFilter']
+    --- 
+    +++ 
+    @@ -2 +2 @@
+    -    L1TkMu = cms.InputTag("l1tTkMuonsGmt"),
+    +    L1TkMu = cms.InputTag("muhltTkMuonsGmtFix","","MURELFIX"),
+    --- 
+    +++ 
+    @@ -7 +7 @@
+    -    inputObjects = cms.InputTag("l1tTkMuonsGmt"),
+    +    inputObjects = cms.InputTag("muhltTkMuonsGmtFix","","MURELFIX"),
+    --- 
+    +++ 
+    @@ -6 +6 @@
+    -        input = cms.InputTag("l1tTkMuonsGmt"),
+    +        input = cms.InputTag("muhltTkMuonsGmtFix","","MURELFIX"),
+    --- 
+    +++ 
+    @@ -10 +10 @@
+    -    l1TkMuons = cms.InputTag("l1tTkMuonsGmt"),
+    +    l1TkMuons = cms.InputTag("muhltTkMuonsGmtFix","","MURELFIX"),
+source same True
+objects of fix0 that differ from the untouched menu: ['services_MessageLogger', 'psets_options', 'psets_maxEvents']
+objects of fix0 not in the untouched menu: ['producers_muhltStubsGmtFix', 'producers_muhltTkMuonsGmtFix', 'outputModules_out']
+    --- 
+    +++ 
+    @@ -5 +5 @@
+    -            reportEvery = cms.untracked.int32(1)
+    +            reportEvery = cms.untracked.int32(10)
+    @@ -87,0 +88 @@
+    +    useContext = cms.untracked.bool(True),
+    --- 
+    +++ 
+    @@ -5 +5 @@
+    -    accelerators = cms.untracked.vstring('*'),
+    +    accelerators = cms.untracked.vstring('cpu'),
+    @@ -25 +25 @@
+    -    numberOfStreams = cms.untracked.uint32(0),
+    +    numberOfStreams = cms.untracked.uint32(1),
+    --- 
+    +++ 
+    @@ -2 +2 @@
+    -    input = cms.optional.untracked.int32,
+    +    input = cms.untracked.int32(-1),
+menu path up to hltPhase2L3Muons: 64 modules, filters left out: ['hltTriggerType', 'hltSingleTkMuon22L1TkMuonFilter']
+kept equals job order: True 62
+after hltPhase2L3Muons in the menu path (not run): ['hltPhase2L3MuonCandidates', 'hltL3fL1TkSingleMu22L3Filtered24Q', 'hltBunchSpacingProducer', 'hltEcalDetIdToBeRecovered', 'hltEcalMultiFitUncalibRecHit', 'hltEcalRecHit', 'hltEcalDetailedTimeRecHit', 'hltHbhereco', 'hltHoreco', 'hltHfprereco', 'hltHfreco', 'hltParticleFlowRecHitECALUnseeded', 'hltParticleFlowRecHitHBHE', 'hltHGCalUncalibRecHit', 'hltHGCalRecHit', 'hltHgcalLayerClustersEE', 'hltHgcalLayerClustersHSci', 'hltHgcalLayerClustersHSi', 'hltMergeLayerClusters', 'hltFixedGridRhoFastjetAllCaloForEGamma', 'hltParticleFlowClusterHBHE', 'hltParticleFlowClusterHCAL', 'hltParticleFlowRecHitHF', 'hltParticleFlowClusterHF', 'hltParticleFlowClusterECALUncorrectedUnseeded', 'hltParticleFlowClusterECALUnseeded', 'hltParticleFlowSuperClusterECALUnseeded', 'hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000', 'hltPhase2L3MuonsHcalIsodR0p3dRVeto0p000', 'hltPhase2L3MuonsHgcalLCIsodR0p2dRVetoEM0p00dRVetoHad0p02minEEM0p00minEHad0p00', 'hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41', 'hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40', 'hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70', 'hltTrackerClusterCheck', 'hltPhase2L3MuonPixelTracksAndHighPtTripletTrackingRegions', 'hltPhase2L3MuonPixelTracksSeedLayers', 'hltPhase2L3MuonPixelTracksHitDoublets', 'hltPhase2L3MuonPixelTracksHitQuadruplets', 'hltPhase2L3MuonPixelTracks', 'hltPhase2L3MuonPixelVertices', 'hltPhase2L3MuonInitialStepSeeds', 'hltPhase2L3MuonInitialStepTrackCandidates', 'hltPhase2L3MuonInitialStepTracks', 'hltPhase2L3MuonInitialStepTrackCutClassifier', 'hltPhase2L3MuonInitialStepTracksSelectionHighPurity', 'hltPhase2L3MuonHighPtTripletStepClusters', 'hltPhase2L3MuonHighPtTripletStepSeedLayers', 'hltPhase2L3MuonHighPtTripletStepHitDoublets', 'hltPhase2L3MuonHighPtTripletStepHitTriplets', 'hltPhase2L3MuonHighPtTripletStepSeeds', 'hltPhase2L3MuonHighPtTripletStepTrackCandidates', 'hltPhase2L3MuonHighPtTripletStepTracks', 'hltPhase2L3MuonHighPtTripletStepTrackCutClassifier', 'hltPhase2L3MuonHighPtTripletStepTracksSelectionHighPurity', 'hltPhase2L3MuonGeneralTracks', 'hltPhase2L3MuonsTrkIsoRegionalNewdR0p3dRVeto0p005dz0p25dr0p20ChisqInfPtMin0p0Cut0p07', 'hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk', 'hltBoolEnd']
+fix0 objects whose text names l1tTkMuonsGmt: ['producers_hltIter2Phase2L3FromL1TkMuonPixelSeedsFiltered', 'producers_hltL2MuonSeedsFromL1TkMuon', 'producers_hltPhase2L3FromL1TkMuonPixelTracksTrackingRegions', 'producers_hltPhase2L3MuonFilter']
+fix0 objects whose text names muhltTkMuonsGmtFix: ['outputModules_out']
+fix0 objects naming l1tStubsGmt / gmtStubs / muhltStubsGmtFix: ['producers_muhltTkMuonsGmtFix']
+fix1 objects whose text names l1tTkMuonsGmt: []
+fix1 objects whose text names muhltTkMuonsGmtFix: ['producers_hltIter2Phase2L3FromL1TkMuonPixelSeedsFiltered', 'producers_hltL2MuonSeedsFromL1TkMuon', 'producers_hltPhase2L3FromL1TkMuonPixelTracksTrackingRegions', 'producers_hltPhase2L3MuonFilter', 'outputModules_out']
+fix1 objects naming l1tStubsGmt / gmtStubs / muhltStubsGmtFix: ['producers_muhltTkMuonsGmtFix']
+--- muhltStubsGmtFix
+cms.EDProducer("Phase2L1TGMTStubProducer",
+    Barrel = cms.PSet(
+        coarseEta_1 = cms.vint32(0, 23, 41),
+        coarseEta_2 = cms.vint32(0, 20, 36),
+        coarseEta_3 = cms.vint32(0, 17, 31),
+        coarseEta_4 = cms.vint32(0, 14, 27),
+        etaLSB = cms.double(0.024586688),
+        eta_1 = cms.vint32(
+            -46, -45, -43, -41, -39,
+            -37, -35, -30, -28, -26,
+            -23, -20, -18, -15, -9,
+            -6, -3, -1, 1, 3,
+            6, 9, 15, 18, 20,
+            23, 26, 28, 30, 35,
+            37, 39, 41, 43, 45,
+            1503
+        ),
+        eta_2 = cms.vint32(
+            -41, -39, -38, -36, -34,
+            -32, -30, -26, -24, -22,
+            -20, -18, -15, -13, -8,
+            -5, -3, -1, 1, 3,
+            5, 8, 13, 15, 18,
+            20, 22, 24, 26, 30,
+            32, 34, 36, 38, 39,
+            1334
+        ),
+        eta_3 = cms.vint32(
+            -35, -34, -32, -31, -29,
+            -27, -26, -22, -20, -19,
+            -17, -15, -13, -11, -6,
+            -4, -2, -1, 1, 2,
+            4, 6, 11, 13, 15,
+            17, 19, 20, 22, 26,
+            27, 29, 31, 32, 34,
+            1148
+        ),
+        maxBX = cms.int32(0),
+        minBX = cms.int32(0),
+        minPhiQuality = cms.int32(0),
+        minThetaQuality = cms.int32(0),
+        phiBDivider = cms.int32(1),
+        phiLSB = cms.double(2.396845e-05),
+        phiOffset = cms.vint32(0, 0, 0, 0),
+        verbose = cms.int32(0)
+    ),
+    Endcap = cms.PSet(
+        coord1LSB = cms.double(0.00613281248),
+        coord2LSB = cms.double(0.00613281248),
+        eta1LSB = cms.double(0.024586688),
+        eta2LSB = cms.double(0.024586688),
+        etaMatch = cms.double(0.1),
+        maxBX = cms.int32(0),
+        minBX = cms.int32(0),
+        phiMatch = cms.double(0.05),
+        verbose = cms.uint32(0)
+    ),
+    barrelTpsEtaFromZ = cms.bool(True),
+    srcCSC = cms.InputTag("simCscTriggerPrimitiveDigis"),
+    srcDT = cms.InputTag("dtTriggerPhase2PrimitiveDigis"),
+    srcDTPairs = cms.InputTag("dtTriggerPhase2PrimitivePairDigis"),
+    srcDTTheta = cms.InputTag("simDtTriggerPrimitiveDigis"),
+    srcRPC = cms.InputTag("simMuonRPCDigis"),
+    verbose = cms.int32(0)
+)
+
+--- muhltTkMuonsGmtFix
+cms.EDProducer("Phase2L1TGMTTkMuonProducer",
+    isolation = cms.PSet(
+        AbsIsoThresholdL = cms.int32(160),
+        AbsIsoThresholdM = cms.int32(120),
+        AbsIsoThresholdT = cms.int32(80),
+        IsodumpForHLS = cms.int32(0),
+        RelIsoThresholdL = cms.double(0.1),
+        RelIsoThresholdM = cms.double(0.05),
+        RelIsoThresholdT = cms.double(0.01),
+        verbose = cms.int32(0)
+    ),
+    minTrackStubs = cms.int32(4),
+    muonBXMax = cms.int32(0),
+    muonBXMin = cms.int32(0),
+    srcStubs = cms.InputTag("muhltStubsGmtFix","tps","MURELFIX"),
+    srcTracks = cms.InputTag("l1tTTTracksFromTrackletEmulation","Level1TTTracks"),
+    tauto3mu = cms.PSet(
+
+    ),
+    trackConverter = cms.PSet(
+        verbose = cms.int32(0)
+    ),
+    trackMatching = cms.PSet(
+        verbose = cms.int32(0)
+    ),
+    verbose = cms.int32(0)
+)
+
+gmtStubs default vs fix:
+    --- 
+    +++ 
+    @@ -57,0 +58 @@
+    +    barrelTpsEtaFromZ = cms.bool(True),
+gmtTkMuons default vs fix:
+    --- 
+    +++ 
+    @@ -15 +15 @@
+    -    srcStubs = cms.InputTag("gmtStubs","tps"),
+    +    srcStubs = cms.InputTag("muhltStubsGmtFix","tps","MURELFIX"),
+menu has l1tStubsGmt / l1tTkMuonsGmt module: {'l1tStubsGmt': False, 'l1tTkMuonsGmt': False}

@@ -1,0 +1,17 @@
+RelValBsToMuMu_14TeV 00916ac8-620f-4370-8ab7-ce7fa6aae2a3 events npz 54 odd ntuple 54 same list True
+   fix0 L3 muons: ntuple 91 job 91 events that differ 0 max abs diff in events with equal count 0.0
+   pilot fix1 equals production npz: True L3 muons fix1 119 fix0 91
+   fix0 job fix array equals fix1 job fix array: True
+RelValMinBias_14TeV 001505d3-c952-49ad-821a-d7f30aced04c events npz 50 odd ntuple 50 same list True
+   fix0 L3 muons: ntuple 19 job 19 events that differ 0 max abs diff in events with equal count 0.0
+   pilot fix1 equals production npz: True L3 muons fix1 19 fix0 19
+   fix0 job fix array equals fix1 job fix array: True
+RelValBsToMuMu_14TeV barrel L1 tracker muons pt>2: released 1298 fixed 1604 released also in fixed (identical) 510 fixed also in released 510
+RelValBsToMuMu_14TeV overlap L1 tracker muons pt>2: released 1206 fixed 1169 released also in fixed (identical) 910 fixed also in released 910
+RelValBsToMuMu_14TeV endcap L1 tracker muons pt>2: released 8963 fixed 8243 released also in fixed (identical) 8162 fixed also in released 8162
+RelValZMM_14 barrel L1 tracker muons pt>2: released 260 fixed 323 released also in fixed (identical) 94 fixed also in released 94
+RelValZMM_14 overlap L1 tracker muons pt>2: released 201 fixed 189 released also in fixed (identical) 129 fixed also in released 129
+RelValZMM_14 endcap L1 tracker muons pt>2: released 1551 fixed 1382 released also in fixed (identical) 1369 fixed also in released 1369
+RelValMinBias_14TeV barrel L1 tracker muons pt>2: released 398 fixed 454 released also in fixed (identical) 120 fixed also in released 120
+RelValMinBias_14TeV overlap L1 tracker muons pt>2: released 404 fixed 531 released also in fixed (identical) 341 fixed also in released 341
+RelValMinBias_14TeV endcap L1 tracker muons pt>2: released 6046 fixed 5917 released also in fixed (identical) 5844 fixed also in released 5844
