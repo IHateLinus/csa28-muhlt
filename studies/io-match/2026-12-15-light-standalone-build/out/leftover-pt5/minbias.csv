@@ -1,0 +1,21 @@
+region,setup,real,real per event,fake,fake per event
+barrel,release HLT,24,0.0087 +- 0.0018,20,0.0073 +- 0.0016
+barrel,track (pull),70,0.0255 +- 0.0030,62,0.0225 +- 0.0029
+barrel,track (pull) + standalone > 5,75,0.0273 +- 0.0031,330,0.1200 +- 0.0066
+barrel,track (pull+dir),68,0.0247 +- 0.0030,44,0.0160 +- 0.0024
+barrel,track (pull+dir) + standalone > 5,73,0.0265 +- 0.0031,313,0.1138 +- 0.0064
+overlap,release HLT,31,0.0113 +- 0.0020,18,0.0065 +- 0.0015
+overlap,track (pull),44,0.0160 +- 0.0024,33,0.0120 +- 0.0021
+overlap,track (pull) + standalone > 5,50,0.0182 +- 0.0026,144,0.0524 +- 0.0044
+overlap,track (pull+dir),42,0.0153 +- 0.0024,24,0.0087 +- 0.0018
+overlap,track (pull+dir) + standalone > 5,50,0.0182 +- 0.0026,135,0.0491 +- 0.0042
+endcap,release HLT,90,0.0327 +- 0.0034,180,0.0655 +- 0.0049
+endcap,track (pull),140,0.0509 +- 0.0043,685,0.2491 +- 0.0095
+endcap,track (pull) + standalone > 5,152,0.0553 +- 0.0045,1109,0.4033 +- 0.0121
+endcap,track (pull+dir),140,0.0509 +- 0.0043,330,0.1200 +- 0.0066
+endcap,track (pull+dir) + standalone > 5,154,0.0560 +- 0.0045,760,0.2764 +- 0.0100
+all,release HLT,145,0.0527 +- 0.0044,218,0.0793 +- 0.0054
+all,track (pull),254,0.0924 +- 0.0058,780,0.2836 +- 0.0102
+all,track (pull) + standalone > 5,277,0.1007 +- 0.0061,1583,0.5756 +- 0.0145
+all,track (pull+dir),250,0.0909 +- 0.0057,398,0.1447 +- 0.0073
+all,track (pull+dir) + standalone > 5,277,0.1007 +- 0.0061,1208,0.4393 +- 0.0126

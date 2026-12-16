@@ -1,0 +1,11 @@
+sample,candidate,candidates > 5 GeV,removed by the 99% window,removed by +-12.5 ns,no time (kept)
+both samples,"real, crossing 0",5,1,0,0
+both samples,muon of another crossing,47,47,47,0
+both samples,crossing -1 or +1,18,18,18,0
+both samples,several crossings in the cone,1,1,1,0
+both samples,no muon,14,11,11,0
+MinBias,"real, crossing 0",0,0,0,0
+MinBias,muon of another crossing,22,22,22,0
+MinBias,crossing -1 or +1,8,8,8,0
+MinBias,several crossings in the cone,1,1,1,0
+MinBias,no muon,4,4,4,0

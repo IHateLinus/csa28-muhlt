@@ -1,5 +1,5 @@
 {
- "updated": "15 Dec 2026 17:34 PT",
+ "updated": "15 Dec 2026 17:36 PT",
  "items": [
   {
    "title": "Where we stand against the release HLT",
@@ -165,6 +165,100 @@
     {
      "file": "/home/users/yagil/csa28/exchange/muhlt/reviews/deep-check-same-l1-2026-12-15/REPORT.md",
      "caption": "Deep check of the trigger table, full report"
+    }
+   ]
+  },
+  {
+   "title": "Standalone muon at 5 GeV, and the segment time",
+   "when": "15 Dec 17:36 PT",
+   "status": "Not checked. The time result is a pilot of 200 events",
+   "bullets": [
+    "Above 5 GeV, from unclaimed segments, the standalone adds 67 BsToMuMu muons, 81% to 83%. It also triples our fakes, because no time cut is applied yet.",
+    "The segments do have a usable time, in both DT and CSC. Each bunch crossing shows up as its own peak, 25 ns apart.",
+    "In the pilot a time window of half a crossing removes all 47 standalone candidates from other crossings, and 11 of the 14 with no muon. It keeps all 144 in-time candidates. The window was set on the same events.",
+    "The fakes with the time cut are not measured yet. That needs the full production with the time in it."
+   ],
+   "tables": [
+    {
+     "caption": "Muons for all downstream modules, odd events, above 3 GeV. Release starts from L1 as released, ours has no L1 and has the direction cut. Standalone above 5 GeV, within dR 0.2 of the true muon, the others within 0.05. No time cut.",
+     "head": [
+      "",
+      "Release",
+      "Our tracks",
+      "Our tracks and standalone"
+     ],
+     "rows": [
+      [
+       "BsToMuMu found, of 3720",
+       "2176 (58%)",
+       "3015 (81%)",
+       "3082 (83%)"
+      ],
+      [
+       "barrel, of 1377",
+       "336",
+       "948",
+       "979"
+      ],
+      [
+       "overlap, of 694",
+       "421",
+       "489",
+       "506"
+      ],
+      [
+       "endcap, of 1649",
+       "1419",
+       "1578",
+       "1597"
+      ],
+      [
+       "Z muons found, of 649",
+       "446 (69%)",
+       "628 (97%)",
+       "641 (99%)"
+      ],
+      [
+       "Fakes per MinBias event",
+       "0.08 (218)",
+       "0.14 (398)",
+       "0.44 (1208)"
+      ],
+      [
+       "barrel",
+       "20",
+       "44",
+       "313"
+      ],
+      [
+       "overlap",
+       "18",
+       "24",
+       "135"
+      ],
+      [
+       "endcap",
+       "180",
+       "330",
+       "760"
+      ]
+     ]
+    }
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-15-probe-v15/out/segment_time.png",
+     "caption": "Time of the muon segments, by the bunch crossing of the true muon. 100 BsToMuMu and 100 MinBias events."
+    }
+   ],
+   "texts": [
+    {
+     "file": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-15-light-standalone-build/out/leftover-pt5/README.md",
+     "caption": "The 5 GeV numbers, full notes"
+    },
+    {
+     "file": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-15-probe-v15/README.md",
+     "caption": "The segment time pilot, full notes"
     }
    ]
   },
