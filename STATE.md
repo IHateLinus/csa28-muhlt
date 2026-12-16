@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 15 Dec 2026 22:28 PT. The section START HERE is current. Everything below it is history.
+Last updated: 16 Dec 2026 07:50 PT. START HERE and the 16 Dec session are current. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -30,6 +30,10 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 **Open choices, his.** Time window of the standalone muon (7 or 12.5 ns), GEM in or out, isolation around which muons, the hook against unequal comparisons (code/compare-gate, not installed).
 
 **Lesson.** A caveat in small print does not repair an unequal comparison. If two columns do different work, give no total and no headline.
+
+## 16 Dec 2026 session (started 07:36 PT). Current
+- Read about 07:40 PT, his words "lets compare the release and ours on the fixed L1 and on the same events and check where we fail and release do better and understand why". Done 07:50, NOT CHECKED, studies/io-match/2026-12-16-release-only. Main cause, the release accepts one matched station and ours needs two. Diagnostic on odd events, one station in barrel and overlap and two in the endcap gives 2974 muons and 178 fakes, release 2927 and 259. OPEN, his choice, the station rule. It needs a test on even events and a blind recompute first.
+- Read about 07:45 PT, his words "caN also launch an agent to look at SA". Agent started about 07:45, release L2 against our standalone muon, studies/io-match/2026-12-16-standalone-vs-release. L2 with the fixed L1 was never stored, the agent may pilot at most 10 jobs, the full 110 need his go.
 
 ## 15 Dec 2026 session (started 06:44 PT). History, then the 14 Dec handoff below
 - Overnight all fine. v13 production 170 ntuples (incl. 20 pion files). Copies lowpt v1-v3 all done. 06:00 rerun of the 4 post-fix studies rc=0, overall-eff now 150 files (all muon and MinBias files, pions not used), run-20261215-0607, committed 7dd0303. BsToMuMu union > 3 GeV 5846/7396 (was 1920/2427), NOT CHECKED for the added files.
