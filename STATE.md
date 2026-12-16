@@ -476,3 +476,6 @@ Waiting on him:
 - 17:20 PT light standalone muon built from segments alone (studies/io-match/2026-12-15-light-standalone-build), NOT CHECKED, blind check running since 17:21 (reviews/check-standalone-2026-12-15).
 - Read 17:23 PT, his words "ok w your recommendation on SA", to: use the unclaimed segments, pT above 5 GeV, and the segment time in the ntuples. [D] The standalone muon uses only segments no matched track has claimed, with pT above 5 GeV. [D] Segment time goes into a new ntuple version. Pilot first, the full production needs his go.
 - Read 17:24 PT, his words "compare always w release #s". [D] Every result table carries the release HLT numbers, same events and rules.
+- 17:33 PT blind check of the standalone muon, every count reproduced (reviews/check-standalone-2026-12-15/REPORT.md). 153 of the 168 added muons have a tracker track above 3 GeV that failed our matching.
+- Same L1, who finds which muon (studies/io-match/2026-12-15-proper-comparison/out/who/who_finds.csv, NOT CHECKED). Only release 134, of these 109 fail our matching. Only ours 133. Likely cause is our two-station rule, the release accepts one station at low pT. Not tested.
+- Open, asked 17:29 PT and again now, rerun of the release muon chain with the fixed L1. His 14:47 decision (no rerun) stands until he says otherwise.

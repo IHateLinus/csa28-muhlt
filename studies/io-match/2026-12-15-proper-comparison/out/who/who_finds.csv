@@ -1,0 +1,57 @@
+region,pt,who,muons
+barrel,3-4,both,21
+barrel,3-4,neither,371
+barrel,3-4,ours only,3
+barrel,3-4,"release only, our direction cut loses it",1
+barrel,3-4,"release only, our matching misses it",6
+barrel,4-5,both,65
+barrel,4-5,neither,201
+barrel,4-5,ours only,4
+barrel,4-5,"release only, our direction cut loses it",2
+barrel,4-5,"release only, our matching misses it",6
+barrel,5-10,both,179
+barrel,5-10,neither,328
+barrel,5-10,"release only, our direction cut loses it",1
+barrel,5-10,"release only, our matching misses it",4
+barrel,>10,both,51
+barrel,>10,neither,134
+endcap,3-4,both,307
+endcap,3-4,neither,75
+endcap,3-4,ours only,83
+endcap,3-4,"release only, our L1 link loses it, L1 muon within 0.2",2
+endcap,3-4,"release only, our direction cut loses it",3
+endcap,3-4,"release only, our matching misses it",10
+endcap,4-5,both,305
+endcap,4-5,neither,30
+endcap,4-5,ours only,2
+endcap,4-5,"release only, our L1 link loses it, L1 muon within 0.2",1
+endcap,4-5,"release only, our L1 link loses it, no L1 muon within 0.2",1
+endcap,4-5,"release only, our direction cut loses it",5
+endcap,4-5,"release only, our matching misses it",5
+endcap,5-10,both,593
+endcap,5-10,neither,25
+endcap,5-10,ours only,7
+endcap,5-10,"release only, our matching misses it",20
+endcap,>10,both,165
+endcap,>10,neither,8
+endcap,>10,"release only, our direction cut loses it",1
+endcap,>10,"release only, our matching misses it",1
+overlap,3-4,both,39
+overlap,3-4,neither,140
+overlap,3-4,ours only,11
+overlap,3-4,"release only, our direction cut loses it",2
+overlap,3-4,"release only, our matching misses it",32
+overlap,4-5,both,86
+overlap,4-5,neither,31
+overlap,4-5,ours only,4
+overlap,4-5,"release only, our direction cut loses it",2
+overlap,4-5,"release only, our matching misses it",12
+overlap,5-10,both,175
+overlap,5-10,neither,53
+overlap,5-10,ours only,14
+overlap,5-10,"release only, our direction cut loses it",3
+overlap,5-10,"release only, our matching misses it",13
+overlap,>10,both,56
+overlap,>10,neither,15
+overlap,>10,ours only,5
+overlap,>10,"release only, our direction cut loses it",1

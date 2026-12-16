@@ -1,0 +1,25 @@
+DT and CSC matches of the tracks found in the ms_ list: 1271323 of 1271323
+true pairs, even events 24158
+pair: true pairs pT>3, cells, bias of 1/pT, spread of 1/pT (5-30 GeV), fraction with chi2 < 10. A pair type with spread above 1 is not used
+MB1-MB2 1584 11 0.002 0.084 0.914
+MB1-MB3 1188 9 -0.002 0.073 0.920
+MB1-MB4 976 8 -0.007 0.077 0.924
+MB1-ME1 232 2 0.015 0.092 0.944
+MB1-ME2 297 2 -0.011 0.101 0.936
+MB1-ME3 132 1 -0.007 0.108 0.947
+MB2-MB3 1190 8 -0.003 0.115 0.892
+MB2-MB4 955 8 -0.002 0.107 0.929
+MB2-ME1 197 2 0.017 0.257 0.944
+MB2-ME2 63 1 -0.053 0.159 0.937
+MB3-MB4 989 8 -0.021 0.235 0.886
+ME1/1-ME2 1526 8 -0.015 0.221 0.880
+ME1/1-ME3 1387 8 0.006 0.230 0.877
+ME1/1-ME4 1391 8 -0.007 0.253 0.883
+ME1-ME2 985 6 -0.009 0.135 0.921
+ME1-ME3 982 5 -0.007 0.126 0.937
+ME1-ME4 963 5 -0.010 0.124 0.950
+ME2-ME3 2349 13 -0.042 0.668 0.882
+ME2-ME4 2147 12 -0.007 0.633 0.876
+ME3-ME4 2140 12 -0.627 1.723 0.798
+done /ceph/users/yagil/muhlt/check-standalone/cands-wq99.npz 150 files 13707 events
+done out/var-wq99

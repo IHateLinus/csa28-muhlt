@@ -1,0 +1,13 @@
+file rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 45, 46]
+stored: files 150 events 13707 cands (73637, 13) mu (1932994, 12)
+files rows identical: True
+cand stored rows (11989, 13) mine (11989, 13) identical True
+  max abs diff 0.0
+mu stored rows (314182, 12) mine (314182, 12) identical True
+  max abs diff 0.0
+const A (35, 25, 3, 3) identical True
+const C1 (35, 25, 3, 3) identical True
+const W (35, 25, 6) identical True
+const N (35, 25) identical True
+const g (9, 25, 3) identical True
+const use (35,) identical True
