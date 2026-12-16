@@ -1,0 +1,56 @@
+cut,kind,objects
+pull only,decay to muon,113
+pull only,hadron or other,598
+pull only,no particle,57
+pull only,"real muon, r<1 cm",227
+pull only,"real muon, r>1 cm",39
+dir x q=0.95,decay to muon,87
+dir x q=0.95,hadron or other,213
+dir x q=0.95,no particle,42
+dir x q=0.95,"real muon, r<1 cm",223
+dir x q=0.95,"real muon, r>1 cm",38
+dir x q=0.98,decay to muon,93
+dir x q=0.98,hadron or other,278
+dir x q=0.98,no particle,45
+dir x q=0.98,"real muon, r<1 cm",226
+dir x q=0.98,"real muon, r>1 cm",38
+dir x q=0.99,decay to muon,93
+dir x q=0.99,hadron or other,330
+dir x q=0.99,no particle,48
+dir x q=0.99,"real muon, r<1 cm",226
+dir x q=0.99,"real muon, r>1 cm",39
+dir x q=0.995,decay to muon,95
+dir x q=0.995,hadron or other,381
+dir x q=0.995,no particle,52
+dir x q=0.995,"real muon, r<1 cm",226
+dir x q=0.995,"real muon, r>1 cm",39
+dir x q=0.999,decay to muon,101
+dir x q=0.999,hadron or other,439
+dir x q=0.999,no particle,54
+dir x q=0.999,"real muon, r<1 cm",226
+dir x q=0.999,"real muon, r>1 cm",39
+dir x and y q=0.95,decay to muon,82
+dir x and y q=0.95,hadron or other,183
+dir x and y q=0.95,no particle,41
+dir x and y q=0.95,"real muon, r<1 cm",221
+dir x and y q=0.95,"real muon, r>1 cm",37
+dir x and y q=0.98,decay to muon,90
+dir x and y q=0.98,hadron or other,251
+dir x and y q=0.98,no particle,45
+dir x and y q=0.98,"real muon, r<1 cm",224
+dir x and y q=0.98,"real muon, r>1 cm",38
+dir x and y q=0.99,decay to muon,91
+dir x and y q=0.99,hadron or other,306
+dir x and y q=0.99,no particle,48
+dir x and y q=0.99,"real muon, r<1 cm",226
+dir x and y q=0.99,"real muon, r>1 cm",39
+dir x and y q=0.995,decay to muon,94
+dir x and y q=0.995,hadron or other,362
+dir x and y q=0.995,no particle,52
+dir x and y q=0.995,"real muon, r<1 cm",226
+dir x and y q=0.995,"real muon, r>1 cm",39
+dir x and y q=0.999,decay to muon,100
+dir x and y q=0.999,hadron or other,421
+dir x and y q=0.999,no particle,54
+dir x and y q=0.999,"real muon, r<1 cm",226
+dir x and y q=0.999,"real muon, r>1 cm",39
