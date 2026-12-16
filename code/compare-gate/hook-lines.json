@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "Stop": [
+      { "hooks": [ { "type": "command", "command": "/usr/bin/python3 /home/users/yagil/csa28/exchange/muhlt/code/compare-gate/compare_gate.py", "timeout": 120 } ] }
+    ],
+    "SubagentStop": [
+      { "hooks": [ { "type": "command", "command": "/usr/bin/python3 /home/users/yagil/csa28/exchange/muhlt/code/compare-gate/compare_gate.py", "timeout": 120 } ] }
+    ]
+  }
+}

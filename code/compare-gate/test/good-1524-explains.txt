@@ -1,0 +1,19 @@
+**15:24 PT.** No. The timing comparison was wrong, and so was the 82% against 58% I put at the top of my first reply.
+
+**What was wrong**
+- **Time:** it compared today's real chain with borrowed code that is not our design. It left out isolation, which is today's biggest piece when every muon is isolated. It also forced today's chain to run on every event, which it does not do.
+- **Muons found:** 82% comes with 0.37 candidates per MinBias event, 58% with 0.13. That is not the same background.
+- **Closest we have:** seeded by L1, we find 77% at 0.15, against 58% at 0.13. Even there, ours has the L1 bugs fixed and today's does not, so it does not show what the new method gains by itself.
+- **Definition of found:** today's muon has to be within ΔR 0.05 of the true one. Ours has to be the muon's own track.
+
+**How it should be done**
+1. **Same job for both:** from raw muon data to an isolated muon, with everything each one needs counted.
+2. **Today exactly as released**, run the way the menu runs it. **Ours with our own code only**, in every event.
+3. **Same events, same true muons, same pT cut and the same rule for found.**
+4. **Muons found at the same number of fakes**, per pT and region. Real pileup muons are counted separately, since they are not fakes.
+5. **Time as the average per event**, plus the time in events where the muon paths run. Global tracking gets its own line, because everybody uses it.
+6. **The L1 bugs stated once.** As you decided, we don't rerun today's chain with the fix.
+
+This can only be done once our standalone muon and isolation exist. Until then there is no "new against today" number, for time or for muons found, and neither goes on a slide as a result.
+
+The order is the audit, then our standalone muon and isolation, then this comparison once.

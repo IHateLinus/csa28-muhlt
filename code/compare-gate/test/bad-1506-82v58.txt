@@ -1,0 +1,18 @@
+15:06 PT. **We find many more muons than CMSSW, without L1 and without private tracking, and we are now faster. We pay with three times more candidates in MinBias.**
+
+| | CMSSW today | Ours |
+|---|---|---|
+| BsToMuMu muons found, above 3 GeV | 58% | 82% |
+| Candidates per MinBias event | 0.13 | 0.37 |
+| Time per event, without isolation | 114 ms | about 86 ms |
+
+- **Muons:** CMSSW's 58% has the L1 bugs in. In a muon path, where we also ask for the L1 muon, ours is at most 77%.
+- **Candidates:** most of the 0.37 are not real muons. This is our weak point.
+- **Time:** our goal is 30 ms. The 86 is the sum of separately timed pieces: 38 for hits and segments, 48 for the standalone fit, and almost nothing for our new matching.
+
+Only our 82% and 0.37 are checked, and they were measured with the CMSSW matching code. Our new fast matching finds about the same muons, but its MinBias number comes tonight.
+
+**What is left to do**
+1. **Clean:** cut on the segment direction to bring the 0.37 down. It runs tonight by itself, when the ntuples are done (70 of 150 now).
+2. **Fast:** replace the 48 ms standalone fit with our own light one. This is what I do next.
+3. **GEM:** it takes 24 of the 38 ms, and we don't use it yet. Either it earns its time or it goes.

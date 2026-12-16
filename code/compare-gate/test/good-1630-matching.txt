@@ -1,0 +1,30 @@
+**16:30 PT.** Both are done. These results are **not checked** by a reviewer yet. They use 3720 BsToMuMu muons and 2750 MinBias events, with no L1 seed.
+
+**1. Our matching is as clean as the release's, so we can keep it.** The only difference between the first two rows is the matching.
+
+| | Muons found | MinBias candidates |
+|---|---|---|
+| Release matching | 3054 | 1034 |
+| Ours, cuts tightened by 10% | 3062 | 1035 |
+| Ours, same cuts as the release | 3105 | 1207 |
+
+Ours finds 26 fewer muons in the barrel, and 34 more in the overlap and endcap. I picked the 10% on these same events, so it needs a check on others.
+
+**2. The direction cut removes more than half of the fakes and costs 1% of the muons.** The only change is the cut, tested with the release matching.
+
+| | Without | With |
+|---|---|---|
+| Muons found | 3054 | 3015 |
+| MinBias candidates | 1034 | 648 |
+| Real muons among them | 266 | 262 |
+| Hadrons that decay to a muon | 113 | 90 |
+| Fakes | 655 | 296 |
+
+That leaves 0.24 candidates per event, of which 0.11 are fakes. This is one of several possible cut values, and the choice is yours. I'd take this one.
+
+The two have not been run together yet.
+
+**Running:** nothing.
+**Next, on your word:** a blind check of both results by a fresh Fable agent, then our matching and the direction cut together.
+
+Should I start the blind check?

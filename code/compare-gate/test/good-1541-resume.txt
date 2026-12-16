@@ -1,0 +1,10 @@
+**15:41 PT.** The ntuple production is running again: 59 files left, 10 jobs at a time. I expect it to end around 16:30, going by this afternoon's pace. I moved the 9 cut-off files aside and deleted nothing.
+
+**The one page:** you're right, drop it. It would have been a shorter copy of rules you already have. No new page and no new rules.
+
+The only new thing would be a hook, which is a script and not more words. It enforces a rule you already have: no result is shown until it has been checked. I won't build it unless you say so.
+
+I added your stop, the audits and this restart to `STATE.md` and pushed it.
+
+**Running:** the production, with a watcher that wakes me if it ends, fails or stalls.
+**Next:** I tell you when it's done. The direction cut and the MinBias test of our matching need these files, and they start only on your word.

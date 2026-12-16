@@ -1,0 +1,26 @@
+**16:53 PT.** Against the release as it is, we find many more muons, but we have almost twice the fakes. Time can't be compared yet. These numbers are **not checked**.
+
+| | Release HLT | Ours |
+|---|---|---|
+| **BsToMuMu muons found** | **58%** | **81%** |
+| barrel | 24% | 69% |
+| overlap | 61% | 70% |
+| endcap | 86% | 96% |
+| **Z muons found** | **69%** | **97%** |
+| **W muons found** | **69%** | **98%** |
+| **Fakes per MinBias event** | **0.08** | **0.14** |
+| barrel and overlap | 0.01 | 0.02 |
+| endcap | 0.07 | 0.12 |
+| **Time** | 114 ms without isolation | not measured |
+
+**Same for both:** events, true muons, pT above 3 GeV, and the rules for "found" and "fake". Pileup is 200.
+
+**Release** is the HLT as shipped, starting from L1. **Ours** uses no L1 and no private tracking, with the direction cut. The table uses the release's matching code, which does as well as our own.
+
+**What to keep in mind**
+- **Most of the muon gain is L1.** When we start from the same L1 as the release, we also find 58%. The release L1 has the barrel bug.
+- **The extra fakes are nearly all in the endcap.**
+- **Time** needs our own chain run as one job on the same events. The standalone muon and isolation are not built yet.
+
+**Running:** nothing.
+**Next, on your word:** a blind check of this table by a fresh agent, or the one-at-a-time comparison, which is already done and saved.

@@ -1,0 +1,21 @@
+15:00 PT. **The matching is solved on time: 0.06 ms per event, where the CMSSW code takes 50.**
+
+There was no reason to step every track through the magnetic field. A small bending table and a straight line to each chamber do the job.
+
+| | CMSSW matching | Ours |
+|---|---|---|
+| ms per event | 50 | 0.06 |
+| BsToMuMu muons found, of 3720 | 3054 | 3105 |
+| Candidates in 50 MinBias events | 20 | 26 |
+
+- **The weak point is MinBias.** Ours lets in a bit more, and 50 events are too few to say how much. The full sample decides it tonight, right after the direction cut.
+- It runs as a real CMSSW module, timed in the same setup as before. It only says which stations match, and does not yet write a muon object.
+- None of this is independently checked yet.
+
+Without isolation, the new chain goes from 136 ms to about 86, against 114 today. What is left is 48 ms for the standalone fit and 38 for hits and segments, 24 of that GEM.
+
+I wrote the rule you asked for: five questions I ask myself before each step. Where are we going, what is the simplest thing that could work, why is it done this way today, does it make physical sense, and what changes with the answer. This matching came from the second and third.
+
+**Running:** the ntuples, 55 of 150 at 15:00, none failed. The direction cut and the MinBias test of the matching follow by themselves.
+
+**Next:** our own light standalone muon, built the same simple way from the segments.
