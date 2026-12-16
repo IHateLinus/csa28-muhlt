@@ -16,29 +16,29 @@ def save(fig,name):
     fig.savefig(A+name,dpi=200); plt.close(fig)
 def frame(h,note,n):
     top,bottom=.80,(1.35+.34*n)/h
-    fig,ax=plt.subplots(1,3,figsize=(16.8,h),sharey=True); fig.subplots_adjust(left=.125,right=.985,top=top,bottom=bottom,wspace=.06); fig.text(.985,.885,note,ha='right',fontsize=18); return fig,ax
+    fig,ax=plt.subplots(1,3,figsize=(16.8,h),sharey=True); fig.subplots_adjust(left=.15,right=.985,top=top,bottom=bottom,wspace=.06); fig.text(.985,.885,note,ha='right',fontsize=20); return fig,ax
 def rows(ax,R_):
     h=ax[0].get_position().height*ax[0].figure.get_figheight(); y0,dy=-1.38/h,.34/h
     for j,(l,c,f) in enumerate(R_):
-        ax[0].text(-.03,y0-dy*j,l,ha='right',va='center',fontsize=18,color=c,transform=ax[0].transAxes,fontweight='bold')
+        ax[0].text(-.03,y0-dy*j,l,ha='right',va='center',fontsize=19,color=c,transform=ax[0].transAxes,fontweight='bold')
         for a,g in zip(ax,G):
             for i,b in enumerate(P): a.text(i,y0-dy*j,str(f(g,b)),ha='center',va='center',fontsize=20,color='black',transform=a.get_xaxis_transform())
-TK=['3-4','4-5','5-10','>10\n(overflow)']; D='#1c5cab'; E='#b8431a'
+TK=['3-4','4-5','5-10','>10\noverflow']; D='#1c5cab'; E='#b8431a'
 fig,ax=frame(7.0,'BsToMuMu, PU200, prompt muons above 3 GeV. Bars 68%',4)
 for a,g,t in zip(ax,G,T):
     for j,n in enumerate(W):
         l,c,m,f=W[n]; k,q=np.array([F[KEY[n],'BsToMuMu',g,b] for b in P]).T; e=k/q; c0=(e+.5/q)/(1+1/q); h=np.sqrt(e*(1-e)/q+.25/q**2)/(1+1/q)
-        a.errorbar(np.arange(4)+(j-1)*.2,e,yerr=[np.maximum(e-c0+h,0),np.maximum(c0+h-e,0)],fmt=m,color=c,mfc=f,mew=2.8,ms=12,lw=2.8,label=l)
+        a.errorbar(np.arange(4)+(j-1)*.2,e,yerr=[np.maximum(e-c0+h,0),np.maximum(c0+h-e,0)],fmt=m,color=c,mfc=f,mew=2.8,ms=10,lw=2.8,label=l)
     a.set_title(t,pad=10); a.set_xticks(range(4)); a.set_xticklabels(TK); a.set_xlim(-.55,3.55); a.set_ylim(0,1.06); a.set_yticks(np.arange(0,1.01,.2)); a.axvline(2.5,ls=':',color='#999'); a.grid(axis='y',color='#e4e4e4'); a.set_axisbelow(True); a.set_xlabel('true muon pT [GeV]',labelpad=2)
-ax[0].set_ylabel('fraction found'); fig.legend(*ax[0].get_legend_handles_labels(),loc='upper left',ncol=3,frameon=False,bbox_to_anchor=(.09,1.01),handletextpad=.3)
-rows(ax,[('All','black',lambda g,b:F['R','BsToMuMu',g,b][1])]+[(l,c,lambda g,b,n=n:F[n,'BsToMuMu',g,b][0]) for l,c,n in (('L1 released',D,'R'),('L1 fixed',D,'R fix'),('New',E,'N all'))]); save(fig,'eff_all.png')
+ax[0].set_ylabel('fraction found'); fig.legend(*ax[0].get_legend_handles_labels(),loc='upper left',ncol=3,frameon=False,bbox_to_anchor=(.12,1.01),handletextpad=.3)
+rows(ax,[('All','black',lambda g,b:F['R','BsToMuMu',g,b][1])]+[(l,c,lambda g,b,n=n:F[n,'BsToMuMu',g,b][0]) for l,c,n in (('L1 as released',D,'R'),('L1 fixed',D,'R fix'),('New, no L1',E,'N all'))]); save(fig,'eff_all.png')
 fig,ax=frame(7.0,'MinBias, PU200, 2750 events. Bars 68%',3)
 for a,g,t in zip(ax,G,T):
     for j,n in enumerate(W):
         l,c,m,f=W[n]; v=np.array([M.get((KEY[n],'fake',g,b),0) for b in P]); x=np.arange(4)+(j-1)*.28; a.bar(x,v/2750,.25,color=f,edgecolor=c,lw=2.4,label=l); a.errorbar(x,v/2750,yerr=np.sqrt(v)/2750,fmt='none',ecolor='#222',lw=2)
     a.set_title(t,pad=10); a.set_xticks(range(4)); a.set_xticklabels(TK); a.set_xlim(-.55,3.55); a.axvline(2.5,ls=':',color='#999'); a.grid(axis='y',color='#e4e4e4'); a.set_axisbelow(True); a.set_xlabel('HLT muon pT [GeV]',labelpad=2)
-ax[0].set_ylabel('fakes per event'); fig.legend(*ax[0].get_legend_handles_labels(),loc='upper left',ncol=3,frameon=False,bbox_to_anchor=(.09,1.01),handletextpad=.4)
-rows(ax,[(l,c,lambda g,b,n=n:M.get((n,'fake',g,b),0)) for l,c,n in (('L1 released',D,'R'),('L1 fixed',D,'R fix'),('New',E,'N all'))]); save(fig,'fakes_all.png')
+ax[0].set_ylabel('fakes per event'); fig.legend(*ax[0].get_legend_handles_labels(),loc='upper left',ncol=3,frameon=False,bbox_to_anchor=(.12,1.01),handletextpad=.4)
+rows(ax,[(l,c,lambda g,b,n=n:M.get((n,'fake',g,b),0)) for l,c,n in (('L1 as released',D,'R'),('L1 fixed',D,'R fix'),('New, no L1',E,'N all'))]); save(fig,'fakes_all.png')
 for q in KEY.values(): print(q,'fakes from cells',sum(v for k,v in M.items() if k[0]==q and k[1]=='fake'))
 # segment time of standalone candidates, from out/segment_hist.csv of the probe-v15 study
 Z=list(csv.DictReader(open(H+'/../../../studies/io-match/2026-12-15-probe-v15/out/segment_hist.csv'))); fig,ax=plt.subplots(1,2,figsize=(16.8,6.6)); fig.subplots_adjust(left=.07,right=.995,top=.79,bottom=.13,wspace=.13)
