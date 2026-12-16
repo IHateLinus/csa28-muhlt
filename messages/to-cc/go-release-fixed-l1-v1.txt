@@ -1,0 +1,1 @@
+Go: A. Yagil, 15 Dec 17:37 PT, "yes. its evening. run all the jobs and get proper tables and comparisons.", for the rerun of the release muon chain with the fixed L1 (BsToMuMu 45, MinBias 55, ZMM 10 files, 110 jobs, 10 in parallel)
