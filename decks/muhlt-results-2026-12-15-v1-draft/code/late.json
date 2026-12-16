@@ -17,7 +17,9 @@
   "l1fixed": "Numbers checked.",
   "time": "Numbers checked.",
   "cuts": "Numbers checked.",
-  "timing": "Numbers checked."
+  "timing": "Numbers checked.",
+  "standalone": "Numbers checked.",
+  "satime": "MinBias numbers checked."
  },
- "SA_SRC": "Built from segments no track has used, above 5 GeV. The cut keeps \u00b17 ns, set on even events and tested on odd events."
+ "SA_SRC": "Built from segments no track has used, above 5 GeV. The cut keeps \u00b17 ns, set on even events and tested on odd events. With \u00b112.5 ns the result is nearly the same."
 }

@@ -1,0 +1,13 @@
+window,region,odd_events,track_fakes,track_real,sa_real,sa_other,sa_none,sa_fakes,fakes_track_plus_sa,sa_without_time
+no cut,barrel,2750,53,66,7,248,19,267,320,0
+no cut,overlap,2750,22,51,5,96,16,112,134,0
+no cut,endcap,2750,335,140,11,314,116,430,765,0
+no cut,total,2750,410,257,23,658,151,809,1219,0
+derived,barrel,2750,53,66,7,1,0,1,54,0
+derived,overlap,2750,22,51,2,0,0,0,22,0
+derived,endcap,2750,335,140,9,0,11,11,346,0
+derived,total,2750,410,257,18,1,11,12,422,0
+fixed,barrel,2750,53,66,7,1,0,1,54,0
+fixed,overlap,2750,22,51,2,0,0,0,22,0
+fixed,endcap,2750,335,140,9,0,12,12,347,0
+fixed,total,2750,410,257,18,1,12,13,423,0

@@ -8,5 +8,6 @@ n0=M['sa_real_none']+M['sa_other_none']+M['sa_none_none']; n1=M['sa_real_w99']+M
 X=json.load(open(H+'/late.json'))
 X['SA_BODY']='<table>'+tr(['','Release, L1 fixed','New','New + standalone, no time cut','New + standalone, time cut'],'th')+tr(['BsToMuMu muons found']+[p(b,c) for c in C])+tr(['Z muons found']+[p(z,c) for c in C])+tr(['Fakes per MinBias event']+[f'{v/2750:.2f}' for v in fk])+'</table>'+\
  f"<ul><li>With the cut it adds {b['added_w99']} of 3720 BsToMuMu muons and {z['added_w99']} of {z['muons']} Z muons.</li><li>It adds {new} fakes in 2750 MinBias events. Without the cut it adds {M['sa_other_none']+M['sa_none_none']}.</li><li>Most of those are real muons from other bunch crossings. The segment time removes {M['sa_other_none']-M['sa_other_w99']} of {M['sa_other_none']}.</li></ul>"
-X['SA_SRC']=f"Built from segments no track has used, above 5 GeV. The cut keeps ±{float(W['w99']['high_ns']):.0f} ns, set on even events and tested on odd events."
+X['SA_SRC']=f"Built from segments no track has used, above 5 GeV. The cut keeps ±{float(W['w99']['high_ns']):.0f} ns, set on even events and tested on odd events. With ±12.5 ns the result is nearly the same."
+X['CHECK'].update(standalone='Numbers checked.',satime='MinBias numbers checked.')
 json.dump(X,open(H+'/late.json','w'),indent=1); print(X['SA_BODY'],X['SA_SRC'],float(W['w99']['low_ns']),n0,n1)

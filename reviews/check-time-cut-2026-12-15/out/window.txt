@@ -1,0 +1,17 @@
+usable segments behind the offsets (even): DT 3981, CSC 5888
+offset DT -0.014 ns, offset CSC -0.174 ns
+even-event candidates: 2475, with a time 2475, without 0
+derived window: -6.845 to 6.778 ns. rms of the candidate time 4.40, 16-84% half width 1.84
+  even candidates from BsToMuMu 1791
+  even candidates from ZMM 589
+  even candidates from MinBias 95
+even candidates of this kind: 2475 (with time 2475). derived window keeps 2449 = 98.95% , cuts 26
+even candidates of this kind: 2475 (with time 2475). fixed window keeps 2462 = 99.47% , cuts 13
+   even BsToMuMu: 1791, derived keeps 1774, fixed keeps 1782
+   even ZMM: 589, derived keeps 581, fixed keeps 586
+   even MinBias: 95, derived keeps 94, fixed keeps 94
+odd candidates of this kind: 2594 (with time 2594). derived window keeps 2569 = 99.04% , cuts 25
+odd candidates of this kind: 2594 (with time 2594). fixed window keeps 2580 = 99.46% , cuts 14
+   odd BsToMuMu: 1870, derived keeps 1851, fixed keeps 1860
+   odd ZMM: 620, derived keeps 614, fixed keeps 616
+   odd MinBias: 104, derived keeps 104, fixed keeps 104

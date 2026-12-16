@@ -1,0 +1,25 @@
+sample,window,region,true_muons,found_track,added_standalone,track_or_standalone,found_standalone_any
+BsToMuMu,no cut,barrel,1377,929,25,954,29
+BsToMuMu,no cut,overlap,694,509,13,522,18
+BsToMuMu,no cut,endcap,1649,1591,14,1605,41
+BsToMuMu,no cut,total,3720,3029,52,3081,88
+BsToMuMu,derived,barrel,1377,929,23,952,27
+BsToMuMu,derived,overlap,694,509,13,522,18
+BsToMuMu,derived,endcap,1649,1591,14,1605,27
+BsToMuMu,derived,total,3720,3029,50,3079,72
+BsToMuMu,fixed,barrel,1377,929,24,953,28
+BsToMuMu,fixed,overlap,694,509,13,522,18
+BsToMuMu,fixed,endcap,1649,1591,14,1605,33
+BsToMuMu,fixed,total,3720,3029,51,3080,79
+ZMM,no cut,barrel,239,231,2,233,5
+ZMM,no cut,overlap,108,102,4,106,5
+ZMM,no cut,endcap,302,301,1,302,9
+ZMM,no cut,total,649,634,7,641,19
+ZMM,derived,barrel,239,231,2,233,5
+ZMM,derived,overlap,108,102,4,106,5
+ZMM,derived,endcap,302,301,1,302,8
+ZMM,derived,total,649,634,7,641,18
+ZMM,fixed,barrel,239,231,2,233,5
+ZMM,fixed,overlap,108,102,4,106,5
+ZMM,fixed,endcap,302,301,1,302,8
+ZMM,fixed,total,649,634,7,641,18
