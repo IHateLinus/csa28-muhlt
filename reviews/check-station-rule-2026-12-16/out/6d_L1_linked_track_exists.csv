@@ -1,0 +1,17 @@
+sample,half,region,true,with L1-linked track pT>3 within 0.05
+BsToMuMu,odd,all,3720,3080
+BsToMuMu,odd,barrel,1377,1030
+BsToMuMu,odd,overlap,694,543
+BsToMuMu,odd,endcap,1649,1507
+BsToMuMu,even,all,3676,3047
+BsToMuMu,even,barrel,1410,1046
+BsToMuMu,even,overlap,661,526
+BsToMuMu,even,endcap,1605,1475
+ZMM,odd,all,649,620
+ZMM,odd,barrel,239,228
+ZMM,odd,overlap,108,102
+ZMM,odd,endcap,302,290
+ZMM,even,all,597,572
+ZMM,even,barrel,227,218
+ZMM,even,overlap,97,96
+ZMM,even,endcap,273,258

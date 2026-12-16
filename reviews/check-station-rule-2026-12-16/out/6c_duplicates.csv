@@ -1,0 +1,19 @@
+method,sample,true muons with more than one muon within 0.05
+M1,BsToMuMu,6
+M1,ZMM,0
+M1,MinBias extra muons within 0.05 of another,2
+P,BsToMuMu,5
+P,ZMM,0
+P,MinBias extra muons within 0.05 of another,1
+Q,BsToMuMu,4
+Q,ZMM,0
+Q,MinBias extra muons within 0.05 of another,1
+R,BsToMuMu,5
+R,ZMM,0
+R,MinBias extra muons within 0.05 of another,1
+S,BsToMuMu,5
+S,ZMM,0
+S,MinBias extra muons within 0.05 of another,1
+T,BsToMuMu,5
+T,ZMM,0
+T,MinBias extra muons within 0.05 of another,1

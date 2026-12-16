@@ -1,0 +1,17 @@
+sample,stations matched,L1-linked tracks with trk_tp>=0,L1-linked tracks with trk_tp<0
+BsToMuMu,0,169,2608
+BsToMuMu,1,389,420
+BsToMuMu,2,894,200
+BsToMuMu,3,1920,264
+BsToMuMu,4,2816,338
+BsToMuMu,5,8,1
+ZMM,0,1,406
+ZMM,1,20,64
+ZMM,2,148,24
+ZMM,3,434,47
+ZMM,4,594,50
+MinBias,0,0,2388
+MinBias,1,1,373
+MinBias,2,2,175
+MinBias,3,0,258
+MinBias,4,1,331

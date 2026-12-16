@@ -1,0 +1,17 @@
+sample,half,true region,true,found P,of these in another track region,found P with true region in station rule,gained,lost,found if cuts also use the true region
+BsToMuMu,odd,all,3720,2974,0,2974,0,0,2974
+BsToMuMu,odd,barrel,1377,987,0,987,0,0,987
+BsToMuMu,odd,overlap,694,514,0,514,0,0,514
+BsToMuMu,odd,endcap,1649,1473,0,1473,0,0,1473
+BsToMuMu,even,all,3676,2945,1,2945,0,0,2945
+BsToMuMu,even,barrel,1410,998,0,998,0,0,998
+BsToMuMu,even,overlap,661,494,1,494,0,0,494
+BsToMuMu,even,endcap,1605,1453,0,1453,0,0,1453
+ZMM,odd,all,649,619,0,619,0,0,619
+ZMM,odd,barrel,239,228,0,228,0,0,228
+ZMM,odd,overlap,108,101,0,101,0,0,101
+ZMM,odd,endcap,302,290,0,290,0,0,290
+ZMM,even,all,597,571,0,571,0,0,571
+ZMM,even,barrel,227,218,0,218,0,0,218
+ZMM,even,overlap,97,96,0,96,0,0,96
+ZMM,even,endcap,273,257,0,257,0,0,257
