@@ -17,3 +17,14 @@ Results, 45 BsToMuMu files, odd events, 3720 muons. MinBias 50 odd events only.
 - The formula was adjusted three times while looking at the odd BsToMuMu events (ME1/1 table, own error).
 - The module writes no muon object. The release matcher does.
 - out/pilot and out/pilot2 are the two earlier versions.
+
+## Large sample, 15 Dec 16:30 PT. NOT CHECKED
+Odd events, 3720 BsToMuMu muons and 2750 MinBias events. All cuts of the formula multiplied by one scale (code/light_match_scale.py, logs out/scale-*.log).
+| | muons found | MinBias candidates |
+|---|---|---|
+| full propagation | 3054 | 1034 |
+| formula, same cuts | 3105 | 1207 |
+| formula, cuts times 0.90 | 3062 | 1035 |
+- At the same number of muons the candidates are the same. By region, full against formula at 0.90. Barrel 965 and 939, overlap 499 and 523, endcap 1590 and 1600.
+- The scale was chosen on the odd events, and the formula was adjusted on them before.
+- 1034 is v14. v13 gave 1015, because v13 dropped some tracks whose segments were won by another track.

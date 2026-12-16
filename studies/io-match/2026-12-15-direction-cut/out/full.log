@@ -1,0 +1,18 @@
+Tue Dec 15 16:24:33 PST 2026 PRODUCTION END ok 150 failed 0
+150 out/full-list.txt
+cells without x cut 0 without y cut 0
+files 150 segments passing base without phi view 0
+threshold source (0 own cell, 1 pT bin, 2 all) {1: 133, 2: 33, 'few': 15, 0: 59}
+['pull only', 3054, 3720, '0.8210', 1034, 2750, '0.3760'] {'hadron or other': 598, 'real muon, r>1 cm': 39, 'no particle': 57, 'real muon, r<1 cm': 227, 'decay to muon': 113}
+['dir x q=0.95', 2974, 3720, '0.7995', 603, 2750, '0.2193'] {'hadron or other': 213, 'real muon, r>1 cm': 38, 'no particle': 42, 'real muon, r<1 cm': 223, 'decay to muon': 87}
+['dir x q=0.98', 3024, 3720, '0.8129', 680, 2750, '0.2473'] {'hadron or other': 278, 'real muon, r>1 cm': 38, 'no particle': 45, 'real muon, r<1 cm': 226, 'decay to muon': 93}
+['dir x q=0.99', 3042, 3720, '0.8177', 736, 2750, '0.2676'] {'hadron or other': 330, 'real muon, r>1 cm': 39, 'no particle': 48, 'real muon, r<1 cm': 226, 'decay to muon': 93}
+['dir x q=0.995', 3046, 3720, '0.8188', 793, 2750, '0.2884'] {'hadron or other': 381, 'real muon, r>1 cm': 39, 'no particle': 52, 'real muon, r<1 cm': 226, 'decay to muon': 95}
+['dir x q=0.999', 3049, 3720, '0.8196', 859, 2750, '0.3124'] {'hadron or other': 439, 'real muon, r>1 cm': 39, 'no particle': 54, 'real muon, r<1 cm': 226, 'decay to muon': 101}
+['dir x and y q=0.95', 2933, 3720, '0.7884', 564, 2750, '0.2051'] {'hadron or other': 183, 'real muon, r>1 cm': 37, 'no particle': 41, 'real muon, r<1 cm': 221, 'decay to muon': 82}
+['dir x and y q=0.98', 3015, 3720, '0.8105', 648, 2750, '0.2356'] {'hadron or other': 251, 'real muon, r>1 cm': 38, 'no particle': 45, 'real muon, r<1 cm': 224, 'decay to muon': 90}
+['dir x and y q=0.99', 3040, 3720, '0.8172', 710, 2750, '0.2582'] {'hadron or other': 306, 'real muon, r>1 cm': 39, 'no particle': 48, 'real muon, r<1 cm': 226, 'decay to muon': 91}
+['dir x and y q=0.995', 3045, 3720, '0.8185', 773, 2750, '0.2811'] {'hadron or other': 362, 'real muon, r>1 cm': 39, 'no particle': 52, 'real muon, r<1 cm': 226, 'decay to muon': 94}
+['dir x and y q=0.999', 3049, 3720, '0.8196', 840, 2750, '0.3055'] {'hadron or other': 421, 'real muon, r>1 cm': 39, 'no particle': 54, 'real muon, r<1 cm': 226, 'decay to muon': 100}
+END ok
+DIRCUT END rc=0
