@@ -40,3 +40,6 @@ One station by pT (code/rule_pt.py, out/rule_pt.txt). Even events are ours only,
 | one station everywhere, pT < 5 | 2913 / 311 | 2955 / 288 |
 | release, fixed L1 | not run | 2927 / 259 |
 MinBias has few tracks above 5 GeV, so the fakes at high pT need a jet sample.
+
+## Later, 12:10 PT. Station rule CHECKED
+Blind recompute with its own matching code, reviews/check-station-rule-2026-12-16. All station rule counts agree, muon by muon, except 2 even muons where my count followed only one of two tracks. Corrected even counts, one station in barrel and overlap at all pT 2945, below 5 GeV 2906, one station everywhere below 5 GeV 2915. The causes and the stop-early numbers were not recomputed. A. Yagil chose one station in barrel and overlap, two in the endcap (16 Dec, "last row makes sense indeed. yes for 1A").

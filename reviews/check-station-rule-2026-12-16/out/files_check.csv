@@ -1,0 +1,4 @@
+sample,files,events,odd,even,M1 events,M1 events not in ntuple,odd events without M1,even events with M1
+BsToMuMu,45,5089,2542,2547,2542,0,0,0
+ZMM,10,853,442,411,442,0,0,0
+MinBias,55,5500,2750,2750,2750,0,0,0

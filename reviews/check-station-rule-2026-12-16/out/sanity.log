@@ -1,0 +1,50 @@
+my crossing minus stored state (cm), tracks linked to a true muon: station, pT, n, dx median, dx half width, dy median, dy half width
+MB1 3-5 1488 -0.22 9.49 0.20 5.38
+MB1 5-10 1451 0.25 6.72 -1.87 3.88
+MB1 >10 1030 -0.10 4.73 8.52 9.63
+MB2 3-5 1223 0.10 6.70 0.51 4.45
+MB2 5-10 1287 0.40 4.63 -1.98 3.37
+MB2 >10 963 -0.09 2.86 6.61 8.03
+MB3 3-5 659 0.16 2.85 0.31 2.36
+MB3 5-10 1106 -0.04 1.36 -0.58 1.06
+MB3 >10 836 0.01 0.49 0.93 1.52
+MB4 3-5 193 -0.90 5.70 0.14 4.82
+MB4 5-10 1039 0.03 1.96 -0.05 1.71
+MB4 >10 792 0.02 0.46 0.16 0.51
+ME1 3-5 4871 0.03 1.90 0.01 0.60
+ME1 5-10 3604 -0.01 0.92 0.03 0.28
+ME1 >10 2570 -0.00 0.27 -0.02 0.17
+ME2 3-5 2437 0.02 2.49 0.01 1.30
+ME2 5-10 1845 0.01 1.42 0.11 1.13
+ME2 >10 1281 0.00 0.48 -0.17 4.04
+ME3 3-5 2220 -0.00 2.43 -0.04 1.26
+ME3 5-10 1723 -0.01 1.46 0.12 0.80
+ME3 >10 1206 0.01 0.48 -0.26 2.01
+ME4 3-5 2032 0.01 2.55 -0.05 1.55
+ME4 5-10 1575 -0.00 1.50 0.06 0.73
+ME4 >10 1101 0.01 0.50 -0.23 0.93
+pairs outside / inside the ok table {'MB1': (4, 3969), 'MB2': (0, 3473), 'MB3': (0, 2601), 'MB4': (0, 2024), 'ME1': (0, 11045), 'ME2': (0, 5563), 'ME3': (1, 5149), 'ME4': (0, 4708)}
+M1 BsToMuMu L1 within 0.025 3680
+M1 BsToMuMu muons 3709
+M1 BsToMuMu that trk pt<=3 17
+M1 BsToMuMu trk within 0.01 3672
+M1 MinBias L1 within 0.025 452
+M1 MinBias muons 458
+M1 MinBias that trk pt<=3 1
+M1 MinBias trk within 0.01 451
+M1 ZMM L1 within 0.025 753
+M1 ZMM muons 755
+M1 ZMM that trk pt<=3 1
+M1 ZMM trk within 0.01 747
+M1 pt / trk pt: 1, 50, 99 percentile [0.98197752 1.00000179 1.04112671] off by >1% 312 of 4870
+fakes M1 odd hadron or other 223
+fakes M1 odd muon bx0 pt>2 2
+fakes M1 odd no link 29
+fakes M1 odd no track 5
+fakes P even hadron or other 144
+fakes P even muon bx0 pt>2 2
+fakes P even no link 40
+fakes P odd hadron or other 141
+fakes P odd muon bx0 pt>2 4
+fakes P odd no link 33
+P muons within 0.05 of a true muon {('BsToMuMu', 'trk_tp>=0'): 5919, ('BsToMuMu', 'trk_tp<0'): 5, ('ZMM', 'trk_tp>=0'): 1190}

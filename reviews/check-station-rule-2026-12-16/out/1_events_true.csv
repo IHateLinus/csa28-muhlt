@@ -1,0 +1,7 @@
+sample,half,events,true all,true barrel,true overlap,true endcap
+BsToMuMu,odd,2542,3720,1377,694,1649
+BsToMuMu,even,2547,3676,1410,661,1605
+ZMM,odd,442,649,239,108,302
+ZMM,even,411,597,227,97,273
+MinBias (same selection),odd,2750,2,1,0,1
+MinBias (same selection),even,2750,1,1,0,0

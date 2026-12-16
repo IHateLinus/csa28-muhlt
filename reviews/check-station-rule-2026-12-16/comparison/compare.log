@@ -1,0 +1,44 @@
+odd 4369 4369 joined 4369 max pt diff 0.0005000000000023874
+M1 different 0
+P different 0
+Q different 0
+R different 0
+S different 0
+T different 0
+even 4273 4273 joined 4273 max pt diff 0.0005000000000023874
+P different 1
+       sample     evt     pt     eta  region  ntrk trk_pt  ours_nst   l1_dr      why  P  P_c
+843  BsToMuMu  227086  3.573  0.0169  barrel     2  3.741         2  0.0419  L1 link  0    1
+Q different 0
+R different 2
+        sample     evt     pt     eta  region  ntrk trk_pt  ours_nst   l1_dr      why  R  R_c
+843   BsToMuMu  227086  3.573  0.0169  barrel     2  3.741         2  0.0419  L1 link  0    1
+2804  BsToMuMu   90096  3.795  2.2436  endcap     2  3.859         4  0.0270  L1 link  0    1
+S different 1
+       sample     evt     pt     eta  region  ntrk trk_pt  ours_nst   l1_dr      why  S  S_c
+843  BsToMuMu  227086  3.573  0.0169  barrel     2  3.741         2  0.0419  L1 link  0    1
+T different 2
+        sample     evt     pt     eta  region  ntrk trk_pt  ours_nst   l1_dr      why  T  T_c
+843   BsToMuMu  227086  3.573  0.0169  barrel     2  3.741         2  0.0419  L1 link  0    1
+2804  BsToMuMu   90096  3.795  2.2436  endcap     2  3.859         4  0.0270  L1 link  0    1
+station pT n | y miss of our table, median, 16-84 half width | our y error, release y error (cm)
+MB1 3-4 683 | 3.6 7.2 | 18.0 32.25
+MB1 4-5 675 | -1.2 3.1 | 18.0 16.71
+MB1 5-10 1338 | -2.4 3.7 | 16.9 9.50
+MB1 10-20 391 | 7.3 5.4 | 16.4 4.27
+MB1 20-1e+09 539 | 14.5 10.1 | 16.4 1.47
+MB2 3-4 514 | 3.2 6.0 | 18.7 39.12
+MB2 4-5 593 | -0.3 2.7 | 17.2 22.34
+MB2 5-10 1169 | -2.4 3.1 | 15.0 12.50
+MB2 10-20 367 | 5.1 4.2 | 12.5 5.57
+MB2 20-1e+09 494 | 11.0 7.4 | 11.2 1.88
+MB3 3-4 97 | -1.3 3.4 | 29.7 42.72
+MB3 4-5 503 | 0.4 1.9 | 25.9 30.67
+MB3 5-10 989 | -0.7 1.0 | 18.1 16.99
+MB3 10-20 311 | 0.4 0.7 | 9.4 7.46
+MB3 20-1e+09 424 | 1.8 1.2 | 4.6 2.47
+MB4 3-4 0 tracks, too few
+MB4 4-5 183 | 0.1 4.3 | 30.3 38.48
+MB4 5-10 921 | -0.1 1.6 | 22.3 22.39
+MB4 10-20 279 | -0.1 0.6 | 11.2 9.44
+MB4 20-1e+09 405 | 0.4 0.5 | 4.1 3.06
