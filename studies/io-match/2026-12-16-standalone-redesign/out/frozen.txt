@@ -1,0 +1,6 @@
+FROZEN Wed Dec 16 12:22:18 PST 2026
+steps: base (candidate time window, linked groups, smallest error), time (segments outside +-12.5 ns dropped before pairing, no valid time kept), sup (pair confirmed by most other stations sets pT and direction). Shown cumulatively. Forms all, free1, free2, freeL (extra), old2 (check).
+bd4a24cb6319e71491a6fe507f25172813824ce8a666edd6b14e68d56fa466dd  code/ana.py
+03d1ab1c2ab216be190f80216d735d4e30268133e6c962b3507ce515adcd114a  code/sa.py
+e13a58ed48a66fc6f799d04ef4184752a6581af71a97a804598d362f98e3b873  code/step3.py
+33dbec7714862c7c6460d09df2b3a7686be6bc4c8f1a907659d663cacc9e94a0  code/steps12.py

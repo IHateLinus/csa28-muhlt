@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 16 Dec 2026 12:13 PT. START HERE and the 16 Dec session are current. Everything below them is history.
+Last updated: 16 Dec 2026 12:29 PT. START HERE and the 16 Dec session are current. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -47,6 +47,9 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - Read 12:13 PT or later, his words "agree w plan", answering the three items of the 12:12 PT reply. [D] (1) standalone keeps chi2 cut 20 in the barrel and today's errors, the corrected errors and the three starts are left out for now. [D] (2) fix the z table of our matching first, refit on even, recount on odd, studies/io-match/2026-12-16-z-table. [D] (3) then the standalone steps, cut out-of-time segments before pairing, stop extra segments from spoiling good muons, rerun on the segments left by the new station rule. The 110 L2 jobs wait until the standalone is final, they still need a Go line with his words.
 - 12:18 PT z table refitted, NOT CHECKED, studies/io-match/2026-12-16-z-table. Miss above 20 GeV in MB1 from 14 cm to 0.1 cm. Odd events, station rule, 2974 to 2981 muons and 178 to 167 fakes with the cut scale as before (0.95), release 2927 and 259. The derivation rule picks scale 0.90 (2969 and 173). OPEN, his choice, the scale, I propose 0.95. Work goes on with 0.95. The CMSSW module still has the old table. Then the standalone steps started, studies/io-match/2026-12-16-standalone-redesign.
 - Read after 12:19 PT, his words ".95 is good". [D] CUT SCALE 0.95 with the new z table (out/tables-scale0.95.npz of 2026-12-16-z-table). Our tracks matched to segments are now, new z table, scale 0.95, one station in barrel and overlap, two in the endcap. Odd 2981 muons and 167 fakes, release 2927 and 259, NOT CHECKED. Next, the CMSSW module gets the new table and rule (needed for the timing rerun).
+- 12:28 PT module version 2 built and equal to python in every track of 600 events, studies/timing/2026-12-16-module-v2. Timing not rerun yet.
+- 12:24 PT standalone steps done by the agent, NOT CHECKED, I compared its tables with its logs, studies/io-match/2026-12-16-standalone-redesign. Time cut before pairing (12.5 ns) and the pair confirmed by most stations take the standalone on all segments from 2869 to 2940 of 3720 (odd), fakes 133 to 131. But with the new station rule and fixed L1 it adds only 21 muons and 0 fakes at pT > 5, 54 muons and 22 fakes at pT > 3, to 2981 and 167. My recommendation, leave the standalone out of the trigger design for prompt muons and drop the 110 jobs. Displaced muons not tested, no such sample used. OPEN, his word.
+- FOUND 12:24 PT, OPEN, his word. The station rule was decided on numbers WITH the L1 match. WITHOUT the L1 match (muons for everybody, PF, MET, b-tag) one station in barrel and overlap gives odd 3293 muons and 857 fakes, two stations 3052 and 416 (new z table). Proposal, one station counts only with an L1 match, two stations without.
 
 ## 15 Dec 2026 session (started 06:44 PT). History, then the 14 Dec handoff below
 - Overnight all fine. v13 production 170 ntuples (incl. 20 pion files). Copies lowpt v1-v3 all done. 06:00 rerun of the 4 post-fix studies rc=0, overall-eff now 150 files (all muon and MinBias files, pions not used), run-20261215-0607, committed 7dd0303. BsToMuMu union > 3 GeV 5846/7396 (was 1920/2427), NOT CHECKED for the added files.

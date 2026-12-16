@@ -1,0 +1,45 @@
+WARNING: In non-interactive mode release checks e.g. deprecated releases, production architectures are disabled.
+WARNING: Release CMSSW_20_1_0_pre5 is not available for architecture el8_amd64_gcc12
+         Developer's area is created for available architecture el8_amd64_gcc14.
+Development area is created without multi-microarchitectures support. Default micro-architecture will be used for build and runtime.
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+>> Subsystem BigProducts built
+>> Building CMSSW version CMSSW_20_1_0_pre5 ----
+>> Entering Package Muhlt/LightMatchV2
+>> Creating project symlinks
+Entering library rule at src/Muhlt/LightMatchV2/plugins
+>> Compiling edm plugin src/Muhlt/LightMatchV2/plugins/MuhltLightMatchV2.cc
+src/Muhlt/LightMatchV2/plugins/MuhltLightMatchV2.cc: In constructor 'MuhltLightMatchV2::MuhltLightMatchV2(const edm::ParameterSet&)':
+src/Muhlt/LightMatchV2/plugins/MuhltLightMatchV2.cc:62:7: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   62 |       for (float& v : c.a) f >> v; for (float& v : c.b) f >> v; for (float& v : c.s) f >> v;
+      |       ^~~
+src/Muhlt/LightMatchV2/plugins/MuhltLightMatchV2.cc:62:36: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   62 |       for (float& v : c.a) f >> v; for (float& v : c.b) f >> v; for (float& v : c.s) f >> v;
+      |                                    ^~~
+src/Muhlt/LightMatchV2/plugins/MuhltLightMatchV2.cc:63:7: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   63 |       for (float& v : c.ad) f >> v; for (float& v : c.bd) f >> v; for (float& v : c.sd) f >> v;
+      |       ^~~
+src/Muhlt/LightMatchV2/plugins/MuhltLightMatchV2.cc:63:37: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   63 |       for (float& v : c.ad) f >> v; for (float& v : c.bd) f >> v; for (float& v : c.sd) f >> v;
+      |                                     ^~~
+>> Building edm plugin tmp/el8_amd64_gcc14/src/Muhlt/LightMatchV2/plugins/MuhltLightMatchV2Plugins/libMuhltLightMatchV2Plugins.so
+Leaving library rule at src/Muhlt/LightMatchV2/plugins
+@@@@ Running EDM write config for MuhltLightMatchV2Plugins
+--- Registered EDM Plugin: MuhltLightMatchV2Plugins
+>> Leaving Package Muhlt/LightMatchV2
+>> Package Muhlt/LightMatchV2 built
+>> Subsystem Muhlt built
+gmake[1]: Entering directory '/ceph/users/yagil/muhlt/two-paths-v2/CMSSW_20_1_0_pre5'
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+@@@@ Refreshing Plugins:edmPluginRefresh for lib/el8_amd64_gcc14
+>> Creating project symlinks
+>> Plugins of all types refreshed.
+>> Done python_symlink
+>> Compiling python3 modules cfipython/el8_amd64_gcc14
+>> Compiling python3 modules python
+>> Done generating edm plugin poisoned information
+>> All python modules compiled
+gmake[1]: Leaving directory '/ceph/users/yagil/muhlt/two-paths-v2/CMSSW_20_1_0_pre5'
+BUILD rc=0
