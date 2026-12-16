@@ -13,6 +13,6 @@ Station rule of A. Yagil, fixed L1. Muons found / fakes in 2750 MinBias events. 
 | new table, scale 0.95 | 2981 | 9, 2 | 167 (-11 +- 3.9) | 2950 | 8, 3 | 180 (-6 +- 2.4) |
 | new table, scale 0.90 | 2969 | 6, 11 | 173 (-5 +- 4.1) | 2934 | 6, 17 | 173 (-13 +- 3.9) |
 ZMM, odd, release 620, all of ours 619 of 649.
-OPEN, his choice, the scale. Proposed 0.95.
+Scale 0.95 chosen by A. Yagil, 16 Dec, ".95 is good".
 Not done. The CMSSW module used for the timing still has the old form. Three |eta| bins (0.85 to 1.0) of the inner CSC ring table have no usable tracks and stay without a z correction.
 Files. code/zfit.py, match.py, derive.py, count.py. out/tables-scale0.95.npz, tables.npz (0.90), count.csv, count.log. Run after source of two-paths-consistent/code/env.sh.
