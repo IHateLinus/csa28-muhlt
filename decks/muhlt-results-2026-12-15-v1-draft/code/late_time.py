@@ -26,7 +26,7 @@ X['TIMING_BODY']=table(['ms per event','Release, MinBias','New, MinBias','Releas
  [['Isolation, private tracking',f(g('R','mb',ISO)),'not built',f(g('R','bs',ISO)),'not built']],' class="small"')
 X['TIMING_BODY']+='<ul class="small"><li>All steps run on every event. In the menu the release chain stops when its L1 filter fails.</li><li>Global tracking is in no column. Our muons need it. The HLT makes it for everybody.</li><li>The two runs agree within 4%.</li></ul>'
 c='Numbers checked.'
-X['CHECK']={k:c for k in ('summary','eff','fakes','trigger','regions','l1fixed','time','cuts','timing')}
+X['CHECK']={k:c for k in ('standalone',)+ ('summary','eff','fakes','trigger','regions','l1fixed','time','cuts','timing')}
 X['OPEN_LINE']='The release with the fixed L1. It is running.'
 json.dump(X,open(H+'/late.json','w'),indent=1)
 print(g('R','mb',SUM),g('N','mb',SUM),g('N','mb',ROWS[5][1]))
