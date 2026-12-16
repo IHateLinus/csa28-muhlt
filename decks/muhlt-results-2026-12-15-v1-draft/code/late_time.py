@@ -20,12 +20,12 @@ def table(head,cols,extra=(),cls=''):
     return f'<table{cls}>'+th(head)+''.join(tr([n]+[cell(p,s,n,k) for p,s in cols]) for n,k in ROWS)+tr(['<b>Sum</b>']+[f'<b>{f(g(p,s,SUM))}</b>' for p,s in cols])+''.join(tr(r) for r in extra)+'</table>'
 X=json.load(open(H+'/late.json'))
 X['TIME_TITLE']='Without private tracking, the muon chain takes half the time.'
-X['TIME_BODY']=table(['ms per MinBias event','Release HLT','New'],[('R','mb'),('N','mb')])+f'<ul><li>We use the global tracks, which the HLT makes for everybody. Their time is not counted here.</li><li>GEM takes {f(g("N","mb",GEM))} ms, half of our time. Our matching does not use GEM.</li></ul>'
+X['TIME_BODY']=table(['ms per MinBias event','Release HLT','New'],[('R','mb'),('N','mb')])+f'<ul><li>We use the global tracks, which the HLT makes for everybody. Their time is not counted here.</li><li>GEM takes {f(g("N","mb",GEM))} ms, half of our time. Our matching does not use GEM.</li><li>All steps run on every event here. In the menu the release chain stops when its L1 filter fails.</li></ul>'
 X['TIME_R']=f(g('R','mb',SUM))+' ms'; X['TIME_N']=f(g('N','mb',SUM))+' ms'
 X['TIMING_BODY']=table(['ms per event','Release, MinBias','New, MinBias','Release, BsToMuMu','New, BsToMuMu'],[('R','mb'),('N','mb'),('R','bs'),('N','bs')],
  [['Isolation, private tracking',f(g('R','mb',ISO)),'not built',f(g('R','bs',ISO)),'not built']],' class="small"')
 X['TIMING_BODY']+='<ul class="small"><li>All steps run on every event. In the menu the release chain stops when its L1 filter fails.</li><li>Global tracking is in no column. Our muons need it. The HLT makes it for everybody.</li><li>The two runs agree within 4%.</li></ul>'
-c='Numbers checked by a blind recompute.'
+c='Numbers checked.'
 X['CHECK']={k:c for k in ('time','cuts','timing')}
 X['OPEN_LINE']='The release with the fixed L1. It is running.'
 json.dump(X,open(H+'/late.json','w'),indent=1)

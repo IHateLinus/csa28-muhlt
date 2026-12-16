@@ -1,15 +1,16 @@
 {
- "updated": "15 Dec 2026 18:21 PT",
+ "updated": "15 Dec 2026 18:30 PT",
  "items": [
   {
    "title": "Results slides, draft v1",
-   "when": "15 Dec 18:21 PT",
+   "when": "15 Dec 18:30 PT",
    "status": "Draft. Times confirmed by a blind recompute. The numbers with the fixed L1 are not checked, a blind recompute is running",
    "bullets": [
-    "New. The release was rerun with the L1 bug fixed. It finds 2927 of 3720 BsToMuMu muons, 79%. Before it found 2176, 58%.",
+    "New. An independent reader went through the deck. The titles of slides 2, 4, 5 and the text of 6, 7, 13, 16 follow its points. Plot text is larger.",
+    "Compared with the release with the fixed L1, our net gain and our extra fakes are both in the endcap at 3 to 4 GeV. There we find 449 against 335 of 480, with 285 fakes against 125. Elsewhere 2580 against 2592 of 3240, with 125 fakes against 134.",
+    "The release was rerun with the L1 bug fixed. It finds 2927 of 3720 BsToMuMu muons, 79%. Before it found 2176, 58%.",
     "We find 3029, 81%, without L1. Matched to the fixed L1 for the trigger we find 2810, 76%.",
-    "Fakes in 2750 MinBias events are 259 for the release with the fixed L1, 410 for ours without L1 and 129 for ours matched to the fixed L1.",
-    "Slide 2 has the main results. Slides 10 to 16 are backup."
+    "Fakes in 2750 MinBias events are 259 for the release with the fixed L1, 410 for ours without L1 and 129 for ours matched to the fixed L1."
    ],
    "images": [
     {
@@ -84,6 +85,10 @@
     }
    ],
    "texts": [
+    {
+     "file": "/home/users/yagil/csa28/exchange/muhlt/reviews/reader-results-deck-2026-12-15/REPORT.md",
+     "caption": "Independent reader, full report"
+    },
     {
      "file": "/home/users/yagil/csa28/exchange/muhlt/reviews/check-two-paths-2026-12-15/REPORT.md",
      "caption": "Blind recompute of the slide numbers, full report"
