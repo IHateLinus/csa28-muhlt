@@ -1,0 +1,67 @@
+MinBias events 5500 | segments | L1 match | cut | events beam pT | events free pT
+all segments | not asked | 3 | 924 833
+all segments | not asked | 5 | 242 263
+all segments | not asked | 10 | 44 61
+all segments | not asked | 20 | 18 39
+all segments | L1 standalone | 3 | 45 42
+all segments | L1 standalone | 5 | 44 40
+all segments | L1 standalone | 10 | 30 21
+all segments | L1 standalone | 20 | 10 7
+left by tracks | not asked | 3 | 310 282
+left by tracks | not asked | 5 | 43 59
+left by tracks | not asked | 10 | 9 23
+left by tracks | not asked | 20 | 3 21
+left by tracks | L1 standalone | 3 | 1 1
+left by tracks | L1 standalone | 5 | 1 1
+left by tracks | L1 standalone | 10 | 0 1
+left by tracks | L1 standalone | 20 | 0 1
+found muons above the cut, beam, free
+prompt d 0 99 true pT 3 5 cut 5 n 1293 171 207
+prompt d 0 99 true pT 3 5 cut 10 n 1293 3 26
+prompt d 0 99 true pT 3 5 cut 20 n 1293 0 18
+prompt d 0 99 true pT 5 10 cut 5 n 1458 1341 1200
+prompt d 0 99 true pT 5 10 cut 10 n 1458 86 189
+prompt d 0 99 true pT 5 10 cut 20 n 1458 6 84
+prompt d 0 99 true pT 10 30 cut 5 n 835 835 787
+prompt d 0 99 true pT 10 30 cut 10 n 835 771 660
+prompt d 0 99 true pT 10 30 cut 20 n 835 260 313
+prompt d 0 99 true pT 30 100 cut 5 n 652 652 605
+prompt d 0 99 true pT 30 100 cut 10 n 652 651 593
+prompt d 0 99 true pT 30 100 cut 20 n 652 643 570
+gun d 0 10 true pT 3 5 cut 5 n 124 36 25
+gun d 0 10 true pT 3 5 cut 10 n 124 4 6
+gun d 0 10 true pT 3 5 cut 20 n 124 1 5
+gun d 0 10 true pT 5 10 cut 5 n 395 374 343
+gun d 0 10 true pT 5 10 cut 10 n 395 73 60
+gun d 0 10 true pT 5 10 cut 20 n 395 7 16
+gun d 0 10 true pT 10 30 cut 5 n 571 568 525
+gun d 0 10 true pT 10 30 cut 10 n 571 520 481
+gun d 0 10 true pT 10 30 cut 20 n 571 275 320
+gun d 0 10 true pT 30 100 cut 5 n 600 600 566
+gun d 0 10 true pT 30 100 cut 10 n 600 586 553
+gun d 0 10 true pT 30 100 cut 20 n 600 534 528
+gun d 10 20 true pT 3 5 cut 5 n 121 28 22
+gun d 10 20 true pT 3 5 cut 10 n 121 6 4
+gun d 10 20 true pT 3 5 cut 20 n 121 2 2
+gun d 10 20 true pT 5 10 cut 5 n 354 312 323
+gun d 10 20 true pT 5 10 cut 10 n 354 92 84
+gun d 10 20 true pT 5 10 cut 20 n 354 33 32
+gun d 10 20 true pT 10 30 cut 5 n 610 587 573
+gun d 10 20 true pT 10 30 cut 10 n 610 462 538
+gun d 10 20 true pT 10 30 cut 20 n 610 214 336
+gun d 10 20 true pT 30 100 cut 5 n 553 540 515
+gun d 10 20 true pT 30 100 cut 10 n 553 466 494
+gun d 10 20 true pT 30 100 cut 20 n 553 330 473
+gun d 20 50 true pT 3 5 cut 5 n 276 82 60
+gun d 20 50 true pT 3 5 cut 10 n 276 24 9
+gun d 20 50 true pT 3 5 cut 20 n 276 9 3
+gun d 20 50 true pT 5 10 cut 5 n 974 749 858
+gun d 20 50 true pT 5 10 cut 10 n 974 268 208
+gun d 20 50 true pT 5 10 cut 20 n 974 106 75
+gun d 20 50 true pT 10 30 cut 5 n 1300 1158 1241
+gun d 20 50 true pT 10 30 cut 10 n 1300 623 1131
+gun d 20 50 true pT 10 30 cut 20 n 1300 265 760
+gun d 20 50 true pT 30 100 cut 5 n 1424 1270 1345
+gun d 20 50 true pT 30 100 cut 10 n 1424 899 1300
+gun d 20 50 true pT 30 100 cut 20 n 1424 221 1227
+END ok

@@ -1,0 +1,65 @@
+what,selection,cut,n,beam,free
+MinBias events,all no L1,3,5500,924,833
+MinBias events,all no L1,5,5500,242,263
+MinBias events,all no L1,10,5500,44,61
+MinBias events,all no L1,20,5500,18,39
+MinBias events,all L1,3,5500,45,42
+MinBias events,all L1,5,5500,44,40
+MinBias events,all L1,10,5500,30,21
+MinBias events,all L1,20,5500,10,7
+MinBias events,left no L1,3,5500,310,282
+MinBias events,left no L1,5,5500,43,59
+MinBias events,left no L1,10,5500,9,23
+MinBias events,left no L1,20,5500,3,21
+MinBias events,left L1,3,5500,1,1
+MinBias events,left L1,5,5500,1,1
+MinBias events,left L1,10,5500,0,1
+MinBias events,left L1,20,5500,0,1
+prompt,d 0-99 pT 3-5,5,1293,171,207
+prompt,d 0-99 pT 3-5,10,1293,3,26
+prompt,d 0-99 pT 3-5,20,1293,0,18
+prompt,d 0-99 pT 5-10,5,1458,1341,1200
+prompt,d 0-99 pT 5-10,10,1458,86,189
+prompt,d 0-99 pT 5-10,20,1458,6,84
+prompt,d 0-99 pT 10-30,5,835,835,787
+prompt,d 0-99 pT 10-30,10,835,771,660
+prompt,d 0-99 pT 10-30,20,835,260,313
+prompt,d 0-99 pT 30-100,5,652,652,605
+prompt,d 0-99 pT 30-100,10,652,651,593
+prompt,d 0-99 pT 30-100,20,652,643,570
+gun,d 0-10 pT 3-5,5,124,36,25
+gun,d 0-10 pT 3-5,10,124,4,6
+gun,d 0-10 pT 3-5,20,124,1,5
+gun,d 0-10 pT 5-10,5,395,374,343
+gun,d 0-10 pT 5-10,10,395,73,60
+gun,d 0-10 pT 5-10,20,395,7,16
+gun,d 0-10 pT 10-30,5,571,568,525
+gun,d 0-10 pT 10-30,10,571,520,481
+gun,d 0-10 pT 10-30,20,571,275,320
+gun,d 0-10 pT 30-100,5,600,600,566
+gun,d 0-10 pT 30-100,10,600,586,553
+gun,d 0-10 pT 30-100,20,600,534,528
+gun,d 10-20 pT 3-5,5,121,28,22
+gun,d 10-20 pT 3-5,10,121,6,4
+gun,d 10-20 pT 3-5,20,121,2,2
+gun,d 10-20 pT 5-10,5,354,312,323
+gun,d 10-20 pT 5-10,10,354,92,84
+gun,d 10-20 pT 5-10,20,354,33,32
+gun,d 10-20 pT 10-30,5,610,587,573
+gun,d 10-20 pT 10-30,10,610,462,538
+gun,d 10-20 pT 10-30,20,610,214,336
+gun,d 10-20 pT 30-100,5,553,540,515
+gun,d 10-20 pT 30-100,10,553,466,494
+gun,d 10-20 pT 30-100,20,553,330,473
+gun,d 20-50 pT 3-5,5,276,82,60
+gun,d 20-50 pT 3-5,10,276,24,9
+gun,d 20-50 pT 3-5,20,276,9,3
+gun,d 20-50 pT 5-10,5,974,749,858
+gun,d 20-50 pT 5-10,10,974,268,208
+gun,d 20-50 pT 5-10,20,974,106,75
+gun,d 20-50 pT 10-30,5,1300,1158,1241
+gun,d 20-50 pT 10-30,10,1300,623,1131
+gun,d 20-50 pT 10-30,20,1300,265,760
+gun,d 20-50 pT 30-100,5,1424,1270,1345
+gun,d 20-50 pT 30-100,10,1424,899,1300
+gun,d 20-50 pT 30-100,20,1424,221,1227
