@@ -1,0 +1,3 @@
+files 95 pairs 34240 muons 5714
+check with derive.csv (even only) (975, 486, 1528 muons, 93.64, 93.42, 99.35%): [(904, np.float64(92.48)), (488, np.float64(91.19)), (1575, np.float64(98.98))]
+END ok

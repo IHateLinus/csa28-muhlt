@@ -1,0 +1,16 @@
+FROZEN Wed Dec 16 12:10:25 PST 2026
+setups for the one run on odd events: today, barrel 20, stored errors + 3 starts with barrel 20, corrected errors + 3 starts with 10/10, the same with the even 99.5% cuts 69.9/25.0
+1a1a1ea3e17d463fccdf51290c71ffb2d00ec9045f3bd44d7c9c8794d3f9f7fc  code/model2.py
+6b2538462591309200acfbec1ede8bfdbaa365dfba88c7cd608765fdd4fa6b0b  code/count_corr.py
+377fba5dc374c48daca274125c13d48ab661db7c4490c6a7c9454286bfc86a9d  code/test_pairs.py
+0c9a2a2381e48be05dc3a08a573248da133d76b53dcfaa8a16ef2a2a42fba48e  out/candidates.json
+553526e85fd343b3610e2f4c7fea992d0f5a390b9c4e28c0292dd663673cd933  /ceph/users/yagil/muhlt/standalone-lowpt-errors-v1/table_corr.npz
+553526e85fd343b3610e2f4c7fea992d0f5a390b9c4e28c0292dd663673cd933  /ceph/users/yagil/muhlt/standalone-lowpt-errors-v1/table_corr_3_starts.npz
+553526e85fd343b3610e2f4c7fea992d0f5a390b9c4e28c0292dd663673cd933  /ceph/users/yagil/muhlt/standalone-lowpt-errors-v1/table_corr_SL.npz
+553526e85fd343b3610e2f4c7fea992d0f5a390b9c4e28c0292dd663673cd933  /ceph/users/yagil/muhlt/standalone-lowpt-errors-v1/table_corr_SL_3_starts.npz
+f169808a0634321c129d535c3765a62f475b272042e7b5e4d7680d96b6440b3e  /ceph/users/yagil/muhlt/standalone-lowpt-errors-v1/table_corr_no_removal.npz
+f169808a0634321c129d535c3765a62f475b272042e7b5e4d7680d96b6440b3e  /ceph/users/yagil/muhlt/standalone-lowpt-errors-v1/table_corr_no_removal_SL_3_starts.npz
+4dce92fb41075d47e097fb0531f69568237bf9055f20593ba116aed2c5e12742  /ceph/users/yagil/muhlt/standalone-lowpt-errors-v1/table_stored.npz
+4dce92fb41075d47e097fb0531f69568237bf9055f20593ba116aed2c5e12742  /ceph/users/yagil/muhlt/standalone-lowpt-errors-v1/table_stored_3_starts.npz
+4dce92fb41075d47e097fb0531f69568237bf9055f20593ba116aed2c5e12742  /ceph/users/yagil/muhlt/standalone-lowpt-errors-v1/table_stored_SL.npz
+b0f24ab3b52bd5bdb2696d32a9f586130e9722b179978d7827dec78b7b02846f  /ceph/users/yagil/muhlt/standalone-lowpt-errors-v1/table_stored_no_removal.npz

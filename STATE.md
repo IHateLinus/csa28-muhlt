@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 16 Dec 2026 12:10 PT. START HERE and the 16 Dec session are current. Everything below them is history.
+Last updated: 16 Dec 2026 12:13 PT. START HERE and the 16 Dec session are current. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -43,6 +43,7 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - 12:06 PT blind recompute of the station rule done, own matching code, reviews/check-station-rule-2026-12-16 (REPORT.md, DEFINITIONS.md, comparison/). Station rule counts now CHECKED. I compared muon by muon. Odd, all 4369 muons and all fakes equal for the release and the five rules. Even, fakes equal, 2 of 4273 muons differ because my count followed one track per muon where two tracks exist. The checker is right, even is 2945 muons (I had 2944) and 186 fakes.
 - FOUND by the checker, confirmed by me (comparison/compare.log). OUR POSITION TABLE IS WRONG IN y (z) FOR MB1 AND MB2. Above 20 GeV it misses the release crossing by 14.5 cm in MB1 and 11 cm in MB2, and our y error is 16 and 11 cm, release 1.5 and 1.9 cm. The fit of Bt in derive.py is unweighted and follows the 3 to 5 GeV tracks. All of ours is touched, the release is not. Effect on muons and fakes NOT KNOWN. OPEN, his word, refit on even events and recount.
 - OPEN, his word, the standalone plan of 12:02 PT (low-pT errors, time cut before pairing, extra segments, rerun on segments left by the new rule, then freeze and the 110 jobs).
+- 12:12 PT low-pT errors agent done, NOT CHECKED, I compared its count and pull tables with its logs and they agree. studies/io-match/2026-12-16-standalone-lowpt-errors. Cause, muons lose 2 to 4 GeV before the stations and our scattering error ignores it. Corrected errors have pulls near 1, but 4% of the barrel and overlap muons stay above 10 (99.5% at 51 and 42, odd), so one cut near 10 does not work. Counts, odd, corrected errors with cut 10 against barrel 20, +10 +- 10 muons and +4 +- 6 fakes, no material difference. Three starts of the fit with barrel 20, +16 +- 5.5 muons, +2 +- 3 fakes, but 50 against 52 added muons in the form as designed. My recommendation, keep barrel 20 and the present errors. OPEN, his word.
 
 ## 15 Dec 2026 session (started 06:44 PT). History, then the 14 Dec handoff below
 - Overnight all fine. v13 production 170 ntuples (incl. 20 pion files). Copies lowpt v1-v3 all done. 06:00 rerun of the 4 post-fix studies rc=0, overall-eff now 150 files (all muon and MinBias files, pions not used), run-20261215-0607, committed 7dd0303. BsToMuMu union > 3 GeV 5846/7396 (was 1920/2427), NOT CHECKED for the added files.
