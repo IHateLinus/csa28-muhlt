@@ -32,6 +32,7 @@ for a,g,t in zip(ax,G,T):
     a.set_title(t,pad=10); a.set_xticks(range(4)); a.set_xticklabels(TK); a.set_xlim(-.55,3.55); a.set_ylim(0,1.06); a.set_yticks(np.arange(0,1.01,.2)); a.axvline(2.5,ls=':',color='#999'); a.grid(axis='y',color='#e4e4e4'); a.set_axisbelow(True); a.set_xlabel('true muon pT [GeV]',labelpad=2)
 ax[0].set_ylabel('fraction found'); fig.legend(*ax[0].get_legend_handles_labels(),loc='upper left',ncol=3,frameon=False,bbox_to_anchor=(.12,1.01),handletextpad=.3)
 rows(ax,[('All','black',lambda g,b:F['R','BsToMuMu',g,b][1])]+[(l,c,lambda g,b,n=n:F[n,'BsToMuMu',g,b][0]) for l,c,n in (('L1 as released',D,'R'),('L1 fixed',D,'R fix'),('New, no L1',E,'N all'))]); save(fig,'eff_all.png')
+T[2]='Endcap, above 1.24'
 fig,ax=frame(7.0,'MinBias, PU200, 2750 events. Bars 68%',3)
 for a,g,t in zip(ax,G,T):
     for j,n in enumerate(W):

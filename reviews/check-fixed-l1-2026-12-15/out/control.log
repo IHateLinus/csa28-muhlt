@@ -1,0 +1,4 @@
+events 54 events where the remake without the fix equals the stored L1 exactly: 54 | where the remake with the fix equals the stored: 23
+stored L1 tracker muons pt>2 in barrel, overlap, endcap: [31, 18, 189]
+off L1 tracker muons pt>2 in barrel, overlap, endcap: [31, 18, 189]
+on L1 tracker muons pt>2 in barrel, overlap, endcap: [42, 24, 176]

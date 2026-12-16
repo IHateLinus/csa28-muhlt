@@ -1,0 +1,17 @@
+dataset,region,difference,odd_events,fakes_A2,fakes_other,diff_count,diff_per_event,paired_err
+RelValMinBias_14TeV,all,B0 minus A2,2750,259,410,151,0.05491,0.00855
+RelValMinBias_14TeV,all,B2 minus A2,2750,259,129,-130,-0.04727,0.00613
+RelValMinBias_14TeV,all,B1 minus A2,2750,259,119,-140,-0.05091,0.00620
+RelValMinBias_14TeV,all,A1 minus A2,2750,259,218,-41,-0.01491,0.00242
+RelValMinBias_14TeV,barrel,B0 minus A2,2750,43,53,10,0.00364,0.00304
+RelValMinBias_14TeV,barrel,B2 minus A2,2750,43,17,-26,-0.00945,0.00211
+RelValMinBias_14TeV,barrel,B1 minus A2,2750,43,7,-36,-0.01309,0.00234
+RelValMinBias_14TeV,barrel,A1 minus A2,2750,43,20,-23,-0.00836,0.00181
+RelValMinBias_14TeV,overlap,B0 minus A2,2750,27,22,-5,-0.00182,0.00215
+RelValMinBias_14TeV,overlap,B2 minus A2,2750,27,8,-19,-0.00691,0.00166
+RelValMinBias_14TeV,overlap,B1 minus A2,2750,27,8,-19,-0.00691,0.00166
+RelValMinBias_14TeV,overlap,A1 minus A2,2750,27,18,-9,-0.00327,0.00109
+RelValMinBias_14TeV,endcap,B0 minus A2,2750,189,335,146,0.05309,0.00773
+RelValMinBias_14TeV,endcap,B2 minus A2,2750,189,104,-85,-0.03091,0.00535
+RelValMinBias_14TeV,endcap,B1 minus A2,2750,189,104,-85,-0.03091,0.00535
+RelValMinBias_14TeV,endcap,A1 minus A2,2750,189,180,-9,-0.00327,0.00109

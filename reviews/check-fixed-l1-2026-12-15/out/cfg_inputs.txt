@@ -1,0 +1,23 @@
+path as scheduled equals fix modules + chain: False cms.Schedule(*[ process.muonChain, process.outPath ])
+
+labels read by the chain that are not made in the chain (from the input file, or never used):
+   Notused <- ['hltPhase2L3GlbMuon', 'hltPhase2L3MuonsNoID', 'hltPhase2L3OIMuonTrackCutClassifier']
+   dt2DSegments <- ['hltDt4DSegments']
+   dtTriggerPhase2PrimitiveDigis <- ['muhltStubsGmtFix']
+   dtTriggerPhase2PrimitivePairDigis <- ['muhltStubsGmtFix']
+   hltESPMeasurementTracker <- ['hltPhase2L3GlbMuon']
+   hltESPPhase2StripCPE <- ['hltSiPhase2RecHits']
+   hltMe0Segments <- ['hltPhase2L3MuonsNoID']
+   l1tTTTracksFromTrackletEmulation <- ['muhltTkMuonsGmtFix']
+   listfeds <- ['hltEcalDigis']
+   mix <- ['hltSiPhase2Clusters']
+   notUsed <- ['hltPhase2L3FromL1TkMuonPixelTracksTrackingRegions']
+   rawDataCollector <- ['hltEcalDigis', 'hltHcalDigis', 'hltMuonCSCDigis', 'hltMuonDTDigis']
+   simCscTriggerPrimitiveDigis <- ['muhltStubsGmtFix']
+   simDtTriggerPrimitiveDigis <- ['muhltStubsGmtFix']
+   simHGCalUnsuppressedDigis <- ['hltHgcalDigis']
+   simMuonCSCDigis <- ['hltCsc2DRecHits']
+   simMuonDTDigis <- ['hltDt1DRecHits']
+   simMuonGEMDigis <- ['hltGemRecHits']
+   simMuonRPCDigis <- ['hltRpcRecHits', 'muhltStubsGmtFix']
+filters named anywhere in chain text: []

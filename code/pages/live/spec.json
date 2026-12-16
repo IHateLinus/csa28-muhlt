@@ -1,10 +1,10 @@
 {
- "updated": "15 Dec 2026 18:30 PT",
+ "updated": "15 Dec 2026 18:34 PT",
  "items": [
   {
    "title": "Results slides, draft v1",
-   "when": "15 Dec 18:30 PT",
-   "status": "Draft. Times confirmed by a blind recompute. The numbers with the fixed L1 are not checked, a blind recompute is running",
+   "when": "15 Dec 18:34 PT",
+   "status": "Draft. Numbers on slides 2, 4 to 7, 10, 11, 13 and 14 confirmed by blind recomputes. Slides 8, 12 and 15 are not checked",
    "bullets": [
     "New. An independent reader went through the deck. The titles of slides 2, 4, 5 and the text of 6, 7, 13, 16 follow its points. Plot text is larger.",
     "Compared with the release with the fixed L1, our net gain and our extra fakes are both in the endcap at 3 to 4 GeV. There we find 449 against 335 of 480, with 285 fakes against 125. Elsewhere 2580 against 2592 of 3240, with 125 fakes against 134.",
@@ -85,6 +85,10 @@
     }
    ],
    "texts": [
+    {
+     "file": "/home/users/yagil/csa28/exchange/muhlt/reviews/check-fixed-l1-2026-12-15/REPORT.md",
+     "caption": "Blind recompute with the fixed L1, full report"
+    },
     {
      "file": "/home/users/yagil/csa28/exchange/muhlt/reviews/reader-results-deck-2026-12-15/REPORT.md",
      "caption": "Independent reader, full report"
