@@ -41,6 +41,12 @@ for nm, sel in (('both samples', ('BsToMuMu', 'MinBias')), ('MinBias', ('MinBias
     for kind, f in (('real, crossing 0', lambda b: b == 0), ('muon of another crossing', lambda b: b in (-3, -2, -1, 1, 2, 3)), ('crossing -1 or +1', lambda b: b in (-1, 1)), ('several crossings in the cone', lambda b: b == 98), ('no muon', lambda b: b == 99)):
         x = [r for r in R if r[1] == 1 and r[2] > 5 and r[0] in sel and f(r[4])]; c = np.array([ct(r) for r in x]); rows.append([nm, kind, len(x), int(((c < lo) | (c > hi)).sum()), int((np.abs(c) > 12.5).sum()), int(np.isnan(c).sum())])
 table('window_on_unclaimed_above5', ['sample', 'candidate', 'candidates > 5 GeV', 'removed by the 99% window', 'removed by +-12.5 ns', 'no time (kept)'], rows)
+_e = np.arange(-100, 101, 5); _g = {'0': (0,), '-1': (-1,), '+1': (1,), 'other': (-3, -2, 2, 3)}; _r = []
+for d in (True, False):
+    for k, bs in _g.items():
+        v = np.concatenate([tms[d, b] for b in bs]); h = np.histogram(v, _e)[0]
+        _r += [['DT' if d else 'CSC', k, 'under', '', int((v < -100).sum())]] + [['DT' if d else 'CSC', k, int(_e[i]), int(_e[i + 1]), int(h[i])] for i in range(len(h))] + [['DT' if d else 'CSC', k, 'over', '', int((v > 100).sum())]]
+w = csv.writer(open(f'{out}/segment_hist.csv', 'w')); w.writerow(['detector', 'crossing', 'lo_ns', 'hi_ns', 'segments']); w.writerows(_r)
 fig, ax = plt.subplots(2, 1, figsize=(10, 8.4)); L, U, BW = -100, 100, 5; e = np.arange(L, U + 1, BW); COL = {0: '#2a78d6', -1: '#eb6834', 1: '#1baf7a', 9: '#8a8983'}
 for a, d in zip(ax, (True, False)):
     g = {0: tms[d, 0], -1: tms[d, -1], 1: tms[d, 1], 9: np.concatenate([tms[d, b] for b in (-3, -2, 2, 3)])}
