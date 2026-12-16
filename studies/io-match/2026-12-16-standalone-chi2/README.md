@@ -18,3 +18,8 @@ At 3 to 4 GeV cut 10 keeps 79% in the barrel and 73% in the overlap. A correct c
 As designed (unclaimed segments, pT > 5), muons added to the tracks on odd events 50 with cut 10, 54 with 99.5%, fakes 12 and 13.
 Of the 16 chi2 losses of the pilot 8 are found with the 99.5% cut. New cut only for pairs below 10 GeV, |eta| cells 0-0.8 and 0.8-1.2.
 Files. out/run.log, derive.csv, count.csv, minchi2_even.npy.
+
+## Chosen setup, 20 in the barrel only. 11:55 PT. NOT CHECKED
+His words, "agree w 20 in barrel." Read as the barrel only, the overlap and endcap stay at 10. Pairs below 10 GeV, |eta| cell 0-0.8. code/barrel20.py, out/barrel20.log, out/barrel20.csv.
+All segments, time window on. Odd 2837 to 2869 muons of 3720 (35 gained, 3 lost), fakes 129 to 133. Even 2810 to 2827 of 3676 (27 gained, 10 lost), fakes 151 to 157.
+As designed (unclaimed segments, pT > 5), muons added to the tracks, odd 50 to 52 with 12 fakes in both, even 43 to 46 with 18 in both.
