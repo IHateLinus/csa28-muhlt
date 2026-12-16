@@ -41,12 +41,12 @@ for a,g,t in zip(ax,G,T):
 ax[0].set_ylabel('fakes per event'); fig.legend(*ax[0].get_legend_handles_labels(),loc='upper left',ncol=3,frameon=False,bbox_to_anchor=(.12,1.01),handletextpad=.4)
 rows(ax,[(l,c,lambda g,b,n=n:M.get((n,'fake',g,b),0)) for l,c,n in (('L1 as released',D,'R'),('L1 fixed',D,'R fix'),('New, no L1',E,'N all'))]); save(fig,'fakes_all.png')
 for q in KEY.values(): print(q,'fakes from cells',sum(v for k,v in M.items() if k[0]==q and k[1]=='fake'))
-# segment time of standalone candidates, from out/segment_hist.csv of the probe-v15 study
-Z=list(csv.DictReader(open(H+'/../../../studies/io-match/2026-12-15-probe-v15/out/segment_hist.csv'))); fig,ax=plt.subplots(1,2,figsize=(16.8,6.6)); fig.subplots_adjust(left=.07,right=.995,top=.79,bottom=.13,wspace=.13)
-for a,d,t in zip(ax,('DT','CSC'),('DT segments','CSC segments')):
-    for k,l,c,ls in (('0','this crossing','#2a78d6','-'),('-1','one before','#eb6834','-'),('+1','one after','#14804f','-'),('other','2 or 3 away','#555',':')):
-        h=[int(r['segments']) for r in Z if r['detector']==d and r['crossing']==k]; a.stairs(h,np.r_[-110,np.arange(-100,101,5),110],color=c,lw=3,ls=ls,label=l); print(d,k,'segments',sum(h),'under',h[0],'over',h[-1])
-        assert h[0]==h[-1]==0
-    for x in(-100,100): a.axvline(x,ls=':',color='#999')
-    a.set_title(t+', under and overflow 0',pad=10); a.set_xlim(-110,110); a.set_xticks([-100,-50,0,50,100]); a.set_ylim(0); a.set_xlabel('segment time [ns]')
-ax[0].set_ylabel('segments per 5 ns'); fig.legend(*ax[0].get_legend_handles_labels(),loc='upper left',ncol=4,frameon=False,bbox_to_anchor=(.06,1.01)); save(fig,'segment_time.png')
+# time of the standalone candidates, from out/candidates_odd.csv and window.csv of the standalone-time-cut study
+Q=H+'/../../../studies/io-match/2026-12-15-standalone-time-cut/out/'; Z=list(csv.DictReader(open(Q+'candidates_odd.csv'))); w=[r for r in csv.DictReader(open(Q+'window.csv')) if r['name']=='w99'][0]; lo,hi=float(w['low_ns']),float(w['high_ns'])
+fig,ax=plt.subplots(1,2,figsize=(16.8,6.8)); fig.subplots_adjust(left=.07,right=.985,top=.79,bottom=.14,wspace=.16); e=np.arange(-110,111,5)  # the first and last bin are under and overflow, beyond 105 ns
+for a,d,t in zip(ax,('BsToMuMu','MinBias'),('BsToMuMu, PU200','MinBias, PU200, 2750 events')):
+    a.axvspan(lo,hi,color='#dcdcdc',zorder=0); b=np.zeros(len(e)-1); tot=0
+    for k,l,c in (('real','muon of this crossing','#2a78d6'),('other','muon of another crossing','#eb6834'),('none','no true muon','#444')):
+        v=np.array([float(r['time_ns']) for r in Z if r['sample']==d and r['kind']==k and r['time_ns']]); out_=int((np.abs(v)>105).sum()); h=np.histogram(np.clip(v,-107,107),e)[0]; assert h.sum()==len(v)==sum(r['sample']==d and r['kind']==k for r in Z); a.bar(e[:-1]+2.5,h,4.4,bottom=b,color=c,label=l,zorder=2); b+=h; tot+=len(v); print(d,k,len(v),'in band',((v>=lo)&(v<=hi)).sum(),'under or over',out_)
+    a.set_title(f'{t}, {tot} candidates',pad=10); a.set_xlim(-110,110); [a.axvline(x_,ls=':',color='#999') for x_ in(-105,105)]; a.set_xticks([-100,-75,-50,-25,0,25,50,75,100]); a.set_ylim(0,b.max()*1.08); a.set_yticks(np.arange(0,b.max()*1.08,20)); a.grid(axis='y',color='#e4e4e4',zorder=1); a.set_axisbelow(True); a.set_xlabel('candidate time [ns], end bins under and overflow')
+ax[0].set_ylabel('candidates per 5 ns'); fig.legend(*ax[0].get_legend_handles_labels(),loc='upper left',ncol=3,frameon=False,bbox_to_anchor=(.06,1.01)); save(fig,'segment_time.png')
