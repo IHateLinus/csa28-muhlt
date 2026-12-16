@@ -1,0 +1,72 @@
+simulated DT+CSC stations against cause
+reach                                                1   2   3   4  All
+why                                                                    
+L1 link                                              0   0   1   4    5
+direction cut                                        0  10  14   8   32
+no own segment in window                             3   8   2   1   14
+no track above 3 GeV (no track)                      0   1   5   5   11
+no track above 3 GeV (track exists below 3 or a...   0   0   0   3    3
+one station with own segment                        20  54  21   8  103
+position cut                                         0  14  21  22   57
+All                                                 23  87  64  51  225
+reach          1   2   3
+region  ptbin           
+barrel  3-4    9  37   8
+        4-5    3  18  20
+        5-10   4   9  13
+        >10    2   4   1
+endcap  3-4    0   2  15
+        4-5    0   0   8
+        5-10   0   0  13
+        >10    0   0   3
+overlap 3-4    5  12  14
+        4-5    0   2   9
+        5-10   0   2  11
+        >10    0   1   0
+|eta| of these
+eta
+(0.0, 0.1]      6
+(0.1, 0.2]     11
+(0.2, 0.3]     16
+(0.3, 0.4]      5
+(0.4, 0.6]     18
+(0.6, 0.8]     21
+(0.8, 0.9]     10
+(0.9, 1.0]     12
+(1.0, 1.1]      7
+(1.1, 1.24]     9
+(1.24, 2.4]     2
+Name: count, dtype: int64
+reach   1   2   3  4
+rpc                 
+0       0   1   0  0
+1      14   4   1  0
+2       8  50   8  2
+3       1   7  14  3
+4       0   0   0  4
+lost own segments, would pass position cuts with the release propagation
+release_passes                         0   1
+why                          region         
+direction cut                barrel    4  13
+                             endcap    3  12
+                             overlap   2  11
+one station with own segment barrel    6  19
+                             overlap   4  10
+position cut                 barrel   14  19
+                             endcap   55   9
+                             overlap  12   3
+muons that reach 2 stations (all cuts as ours, position from release propagation)
+tot                           False  True 
+why                                       
+direction cut                     3     26
+one station with own segment     23      3
+position cut                     34     23
+worst position value over cut, quantiles {0.1: 1.03, 0.25: 1.0675000000000001, 0.5: 1.15, 0.75: 1.2525, 0.9: 1.37}
+direction over cut {0.1: 0.618, 0.25: 1.01, 0.5: 1.13, 0.75: 1.49, 0.9: 1.8840000000000001}
+
+DIAGNOSTIC, odd events. Ours with fixed L1, two stations against one station. fakes in 2750 MinBias events
+barrel n 1377 | release 1000 43 | two stations 876 17 | one station 987 41 | still release only 30 ours only 17
+overlap n 694 | release 495 27 | two stations 461 8 | one station 514 33 | still release only 18 ours only 37
+endcap n 1649 | release 1432 189 | two stations 1473 104 | one station 1501 223 | still release only 15 ours only 84
+ZMM 649 620 612 619
+END ok
