@@ -475,3 +475,4 @@ Waiting on him:
 - 17:16 PT deep check of the same-L1 comparison. Counts exact. Conditions not equal in one point, the release also needs an L2 muon in the event. As complete paths the totals stand.
 - 17:20 PT light standalone muon built from segments alone (studies/io-match/2026-12-15-light-standalone-build), NOT CHECKED, blind check running since 17:21 (reviews/check-standalone-2026-12-15).
 - Read 17:23 PT, his words "ok w your recommendation on SA", to: use the unclaimed segments, pT above 5 GeV, and the segment time in the ntuples. [D] The standalone muon uses only segments no matched track has claimed, with pT above 5 GeV. [D] Segment time goes into a new ntuple version. Pilot first, the full production needs his go.
+- Read 17:24 PT, his words "compare always w release #s". [D] Every result table carries the release HLT numbers, same events and rules.
