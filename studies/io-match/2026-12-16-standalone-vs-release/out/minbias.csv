@@ -1,0 +1,61 @@
+what,pT above,region,objects,real,fake,of these other crossing,real per event,fake per event
+"ours, all segments, no time cut",3,barrel,757,80,677,460,0.0291+-0.0033,0.2462+-0.0095
+"ours, all segments, no time cut",3,overlap,309,35,274,196,0.0127+-0.0022,0.0996+-0.0060
+"ours, all segments, no time cut",3,endcap,2240,222,2018,1368,0.0807+-0.0054,0.7338+-0.0163
+"ours, all segments, no time cut",3,all,3306,337,2969,2024,0.1225+-0.0067,1.0796+-0.0198
+"ours, all segments, no time cut",5,barrel,316,43,273,251,0.0156+-0.0024,0.0993+-0.0060
+"ours, all segments, no time cut",5,overlap,130,17,113,97,0.0062+-0.0015,0.0411+-0.0039
+"ours, all segments, no time cut",5,endcap,505,56,449,323,0.0204+-0.0027,0.1633+-0.0077
+"ours, all segments, no time cut",5,all,951,116,835,671,0.0422+-0.0039,0.3036+-0.0105
+"ours, all segments, no time cut",10,barrel,35,6,29,29,0.0022+-0.0009,0.0105+-0.0020
+"ours, all segments, no time cut",10,overlap,12,1,11,4,0.0004+-0.0004,0.0040+-0.0012
+"ours, all segments, no time cut",10,endcap,124,9,115,55,0.0033+-0.0011,0.0418+-0.0039
+"ours, all segments, no time cut",10,all,171,16,155,88,0.0058+-0.0015,0.0564+-0.0045
+"ours, all segments, time cut",3,barrel,112,76,36,3,0.0276+-0.0032,0.0131+-0.0022
+"ours, all segments, time cut",3,overlap,40,30,10,0,0.0109+-0.0020,0.0036+-0.0011
+"ours, all segments, time cut",3,endcap,301,218,83,3,0.0793+-0.0054,0.0302+-0.0033
+"ours, all segments, time cut",3,all,453,324,129,6,0.1178+-0.0065,0.0469+-0.0041
+"ours, all segments, time cut",5,barrel,45,43,2,1,0.0156+-0.0024,0.0007+-0.0005
+"ours, all segments, time cut",5,overlap,14,14,0,0,0.0051+-0.0014,0.0000+-0.0000
+"ours, all segments, time cut",5,endcap,69,54,15,0,0.0196+-0.0027,0.0055+-0.0014
+"ours, all segments, time cut",5,all,128,111,17,1,0.0404+-0.0038,0.0062+-0.0015
+"ours, all segments, time cut",10,barrel,6,6,0,0,0.0022+-0.0009,0.0000+-0.0000
+"ours, all segments, time cut",10,overlap,1,1,0,0,0.0004+-0.0004,0.0000+-0.0000
+"ours, all segments, time cut",10,endcap,16,9,7,0,0.0033+-0.0011,0.0025+-0.0010
+"ours, all segments, time cut",10,all,23,16,7,0,0.0058+-0.0015,0.0025+-0.0010
+"ours, all segments, time cut, fixed L1 above 2 GeV within 0.2",3,barrel,75,57,18,0,0.0207+-0.0027,0.0065+-0.0015
+"ours, all segments, time cut, fixed L1 above 2 GeV within 0.2",3,overlap,28,26,2,0,0.0095+-0.0019,0.0007+-0.0005
+"ours, all segments, time cut, fixed L1 above 2 GeV within 0.2",3,endcap,232,195,37,0,0.0709+-0.0051,0.0135+-0.0022
+"ours, all segments, time cut, fixed L1 above 2 GeV within 0.2",3,all,335,278,57,0,0.1011+-0.0061,0.0207+-0.0027
+"ours, all segments, time cut, fixed L1 above 2 GeV within 0.2",5,barrel,37,36,1,0,0.0131+-0.0022,0.0004+-0.0004
+"ours, all segments, time cut, fixed L1 above 2 GeV within 0.2",5,overlap,13,13,0,0,0.0047+-0.0013,0.0000+-0.0000
+"ours, all segments, time cut, fixed L1 above 2 GeV within 0.2",5,endcap,51,50,1,0,0.0182+-0.0026,0.0004+-0.0004
+"ours, all segments, time cut, fixed L1 above 2 GeV within 0.2",5,all,101,99,2,0,0.0360+-0.0036,0.0007+-0.0005
+"ours, all segments, time cut, fixed L1 above 2 GeV within 0.2",10,barrel,6,6,0,0,0.0022+-0.0009,0.0000+-0.0000
+"ours, all segments, time cut, fixed L1 above 2 GeV within 0.2",10,overlap,1,1,0,0,0.0004+-0.0004,0.0000+-0.0000
+"ours, all segments, time cut, fixed L1 above 2 GeV within 0.2",10,endcap,7,7,0,0,0.0025+-0.0010,0.0000+-0.0000
+"ours, all segments, time cut, fixed L1 above 2 GeV within 0.2",10,all,14,14,0,0,0.0051+-0.0014,0.0000+-0.0000
+"ours as designed, leftover segments, time cut",3,barrel,37,15,22,3,0.0055+-0.0014,0.0080+-0.0017
+"ours as designed, leftover segments, time cut",3,overlap,11,8,3,0,0.0029+-0.0010,0.0011+-0.0006
+"ours as designed, leftover segments, time cut",3,endcap,113,66,47,3,0.0240+-0.0030,0.0171+-0.0025
+"ours as designed, leftover segments, time cut",3,all,161,89,72,6,0.0324+-0.0034,0.0262+-0.0031
+"ours as designed, leftover segments, time cut",5,barrel,8,7,1,1,0.0025+-0.0010,0.0004+-0.0004
+"ours as designed, leftover segments, time cut",5,overlap,2,2,0,0,0.0007+-0.0005,0.0000+-0.0000
+"ours as designed, leftover segments, time cut",5,endcap,20,9,11,0,0.0033+-0.0011,0.0040+-0.0012
+"ours as designed, leftover segments, time cut",5,all,30,18,12,1,0.0065+-0.0015,0.0044+-0.0013
+"ours as designed, leftover segments, time cut",10,barrel,0,0,0,0,0.0000+-0.0000,0.0000+-0.0000
+"ours as designed, leftover segments, time cut",10,overlap,0,0,0,0,0.0000+-0.0000,0.0000+-0.0000
+"ours as designed, leftover segments, time cut",10,endcap,6,3,3,0,0.0011+-0.0006,0.0011+-0.0006
+"ours as designed, leftover segments, time cut",10,all,6,3,3,0,0.0011+-0.0006,0.0011+-0.0006
+"release L2, RELEASED L1, not the asked comparison",3,barrel,47,22,25,2,0.0080+-0.0017,0.0091+-0.0018
+"release L2, RELEASED L1, not the asked comparison",3,overlap,52,25,27,1,0.0091+-0.0018,0.0098+-0.0019
+"release L2, RELEASED L1, not the asked comparison",3,endcap,343,104,239,3,0.0378+-0.0037,0.0869+-0.0056
+"release L2, RELEASED L1, not the asked comparison",3,all,442,151,291,6,0.0549+-0.0045,0.1058+-0.0062
+"release L2, RELEASED L1, not the asked comparison",5,barrel,38,16,22,1,0.0058+-0.0015,0.0080+-0.0017
+"release L2, RELEASED L1, not the asked comparison",5,overlap,36,14,22,1,0.0051+-0.0014,0.0080+-0.0017
+"release L2, RELEASED L1, not the asked comparison",5,endcap,163,40,123,2,0.0145+-0.0023,0.0447+-0.0040
+"release L2, RELEASED L1, not the asked comparison",5,all,237,70,167,4,0.0255+-0.0030,0.0607+-0.0047
+"release L2, RELEASED L1, not the asked comparison",10,barrel,6,3,3,0,0.0011+-0.0006,0.0011+-0.0006
+"release L2, RELEASED L1, not the asked comparison",10,overlap,3,0,3,0,0.0000+-0.0000,0.0011+-0.0006
+"release L2, RELEASED L1, not the asked comparison",10,endcap,28,6,22,1,0.0022+-0.0009,0.0080+-0.0017
+"release L2, RELEASED L1, not the asked comparison",10,all,37,9,28,1,0.0033+-0.0011,0.0102+-0.0019

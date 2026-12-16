@@ -1,0 +1,13 @@
+what,pT above,objects,real,fake,fakes per event
+"L2, fixed L1",3,651,589,62,0.1223+-0.0155
+"L2, fixed L1",5,425,387,38,0.0750+-0.0122
+"L2, fixed L1",10,95,82,13,0.0256+-0.0071
+"ours, all segments",3,1270,699,571,1.1262+-0.0471
+"ours, all segments",5,551,398,153,0.3018+-0.0244
+"ours, all segments",10,124,88,36,0.0710+-0.0118
+"ours, time cut",3,730,676,54,0.1065+-0.0145
+"ours, time cut",5,414,394,20,0.0394+-0.0088
+"ours, time cut",10,95,88,7,0.0138+-0.0052
+"ours, time cut, fixed L1 within 0.2",3,638,626,12,0.0237+-0.0068
+"ours, time cut, fixed L1 within 0.2",5,380,377,3,0.0059+-0.0034
+"ours, time cut, fixed L1 within 0.2",10,82,82,0,0.0000+-0.0000

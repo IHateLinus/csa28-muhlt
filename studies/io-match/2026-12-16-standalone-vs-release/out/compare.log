@@ -1,0 +1,232 @@
+files 9 odd events 507 muons 740 | ours 587 with time cut 574 | L2 at vertex 540 L2 as fitted 490 | linked to fixed L1 624 ours and linked 543 L2 and not linked 11 | ours of all BsToMuMu: 2898 of 3720
+
+paired_pilot
+true muons | region | pt | muons | both | L2 only | ours only | neither | L2 | ours | ours minus L2 | error | L2 as fitted | ours with time cut
+all | barrel | 3-4 | 72 | 3 | 5 | 9 | 55 | 8 | 12 | 4 | 3.7 | 3 | 11
+all | barrel | 4-5 | 58 | 33 | 8 | 9 | 8 | 41 | 42 | 1 | 4.1 | 27 | 38
+all | barrel | 5-10 | 106 | 95 | 7 | 2 | 2 | 102 | 97 | -5 | 3.0 | 92 | 96
+all | barrel | >10 | 36 | 32 | 2 | 2 | 0 | 34 | 34 | 0 | 2.0 | 33 | 34
+all | barrel | all | 272 | 163 | 22 | 22 | 65 | 185 | 185 | 0 | 6.6 | 155 | 179
+all | overlap | 3-4 | 40 | 6 | 2 | 5 | 27 | 8 | 11 | 3 | 2.6 | 8 | 11
+all | overlap | 4-5 | 28 | 18 | 4 | 4 | 2 | 22 | 22 | 0 | 2.8 | 19 | 22
+all | overlap | 5-10 | 54 | 45 | 4 | 5 | 0 | 49 | 50 | 1 | 3.0 | 45 | 50
+all | overlap | >10 | 16 | 13 | 1 | 2 | 0 | 14 | 15 | 1 | 1.7 | 14 | 15
+all | overlap | all | 138 | 82 | 11 | 16 | 29 | 93 | 98 | 5 | 5.2 | 86 | 98
+all | endcap | 3-4 | 96 | 47 | 2 | 34 | 13 | 49 | 81 | 32 | 6.0 | 46 | 77
+all | endcap | 4-5 | 57 | 48 | 0 | 6 | 3 | 48 | 54 | 6 | 2.4 | 43 | 53
+all | endcap | 5-10 | 146 | 131 | 5 | 8 | 2 | 136 | 139 | 3 | 3.6 | 131 | 137
+all | endcap | >10 | 31 | 28 | 1 | 2 | 0 | 29 | 30 | 1 | 1.7 | 29 | 30
+all | endcap | all | 330 | 254 | 8 | 50 | 18 | 262 | 304 | 42 | 7.6 | 249 | 297
+all | all | 3-4 | 208 | 56 | 9 | 48 | 95 | 65 | 104 | 39 | 7.5 | 57 | 99
+all | all | 4-5 | 143 | 99 | 12 | 19 | 13 | 111 | 118 | 7 | 5.6 | 89 | 113
+all | all | 5-10 | 306 | 271 | 16 | 15 | 4 | 287 | 286 | -1 | 5.6 | 268 | 283
+all | all | >10 | 83 | 73 | 4 | 6 | 0 | 77 | 79 | 2 | 3.2 | 76 | 79
+all | all | all | 740 | 499 | 41 | 88 | 112 | 540 | 587 | 47 | 11.4 | 490 | 574
+linked | barrel | 3-4 | 19 | 3 | 5 | 5 | 6 | 8 | 8 | 0 | 3.2 | 3 | 7
+linked | barrel | 4-5 | 51 | 33 | 8 | 5 | 5 | 41 | 38 | -3 | 3.6 | 27 | 35
+linked | barrel | 5-10 | 102 | 93 | 7 | 0 | 2 | 100 | 93 | -7 | 2.6 | 92 | 92
+linked | barrel | >10 | 33 | 30 | 2 | 1 | 0 | 32 | 31 | -1 | 1.7 | 32 | 31
+linked | barrel | all | 205 | 159 | 22 | 11 | 13 | 181 | 170 | -11 | 5.7 | 154 | 165
+linked | overlap | 3-4 | 23 | 6 | 2 | 3 | 12 | 8 | 9 | 1 | 2.2 | 8 | 9
+linked | overlap | 4-5 | 21 | 17 | 3 | 1 | 0 | 20 | 18 | -2 | 2.0 | 18 | 18
+linked | overlap | 5-10 | 50 | 44 | 4 | 2 | 0 | 48 | 46 | -2 | 2.4 | 45 | 46
+linked | overlap | >10 | 16 | 13 | 1 | 2 | 0 | 14 | 15 | 1 | 1.7 | 14 | 15
+linked | overlap | all | 110 | 80 | 10 | 8 | 12 | 90 | 88 | -2 | 4.2 | 85 | 88
+linked | endcap | 3-4 | 83 | 44 | 2 | 26 | 11 | 46 | 70 | 24 | 5.3 | 44 | 67
+linked | endcap | 4-5 | 55 | 47 | 0 | 5 | 3 | 47 | 52 | 5 | 2.2 | 42 | 51
+linked | endcap | 5-10 | 141 | 131 | 5 | 3 | 2 | 136 | 134 | -2 | 2.8 | 131 | 132
+linked | endcap | >10 | 30 | 28 | 1 | 1 | 0 | 29 | 29 | 0 | 1.4 | 29 | 29
+linked | endcap | all | 309 | 250 | 8 | 35 | 16 | 258 | 285 | 27 | 6.6 | 246 | 279
+linked | all | 3-4 | 125 | 53 | 9 | 34 | 29 | 62 | 87 | 25 | 6.6 | 55 | 83
+linked | all | 4-5 | 127 | 97 | 11 | 11 | 8 | 108 | 108 | 0 | 4.7 | 87 | 104
+linked | all | 5-10 | 293 | 268 | 16 | 5 | 4 | 284 | 273 | -11 | 4.6 | 268 | 270
+linked | all | >10 | 79 | 71 | 4 | 4 | 0 | 75 | 75 | 0 | 2.8 | 75 | 75
+linked | all | all | 624 | 489 | 40 | 54 | 41 | 529 | 543 | 14 | 9.7 | 485 | 532
+
+why_L2_only_pilot
+region | pt | L2 only | no own segment | one station | no table | windows | chi2 | pT under 3 | direction
+barrel | 3-4 | 5 | 0 | 1 | 0 | 2 | 1 | 1 | 0
+barrel | 4-5 | 8 | 0 | 1 | 0 | 3 | 4 | 0 | 0
+barrel | 5-10 | 7 | 0 | 1 | 0 | 0 | 3 | 0 | 3
+barrel | >10 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0
+barrel | all | 22 | 0 | 5 | 0 | 5 | 8 | 1 | 3
+overlap | 3-4 | 2 | 0 | 0 | 0 | 0 | 2 | 0 | 0
+overlap | 4-5 | 4 | 0 | 0 | 0 | 0 | 3 | 0 | 1
+overlap | 5-10 | 4 | 0 | 1 | 0 | 0 | 2 | 0 | 1
+overlap | >10 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0
+overlap | all | 11 | 0 | 1 | 0 | 0 | 8 | 0 | 2
+endcap | 3-4 | 2 | 0 | 0 | 0 | 0 | 0 | 1 | 1
+endcap | 4-5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+endcap | 5-10 | 5 | 0 | 0 | 0 | 0 | 0 | 2 | 3
+endcap | >10 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0
+endcap | all | 8 | 0 | 0 | 0 | 0 | 0 | 4 | 4
+all | all | 41 | 0 | 6 | 0 | 5 | 16 | 5 | 9
+L2 hits 4252 DT, CSC, RPC, GEM [662, 1474, 2095, 21] | DT and CSC hits found in the segment list 2136 of 2136
+L2 at vertex linked to L2 as fitted by hits and chi2 729 of 729 more than one 0
+
+L2_only_muons_pilot
+region | true pt | true eta | step | own stations with segment | sim DT+CSC stations | sim RPC stations | sim GEM stations | L2 pt | L2 dR | L2 stations | n L2 stations | of these own | of these with phi | L2 RPC hits | L2 GEM hits | linked | cand pt | cand dR | own pair pt | own pair dR | smallest chi2 | window ratio | window | L2 segment times
+overlap | 5.09 | -1.11 | chi2 | 2 | 2 | 2 | 0 | 4.82 | 0.047 | ME2+ME3 | 2 | 2 | 2 | 3 | 0 | 1 | nan | nan | nan | nan | 160.0 | nan |  | -3;-3
+barrel | 4.33 | -0.24 | windows | 2 | 2 | 3 | 0 | 4.79 | 0.075 | MB1 | 1 | 1 | 1 | 3 | 0 | 1 | nan | nan | nan | nan | nan | 1.16 | ba | -4
+barrel | 6.54 | 0.80 | direction | 4 | 4 | 4 | 0 | 7.14 | 0.024 | MB1+MB2+MB3 | 3 | 3 | 3 | 4 | 0 | 1 | 7.68 | 0.212 | 7.68 | 0.212 | 0.0 | nan |  | 0;2;2
+barrel | 5.73 | -0.28 | direction | 3 | 4 | 4 | 0 | 5.75 | 0.038 | MB1+MB2+MB3+MB4 | 4 | 3 | 4 | 3 | 0 | 1 | 5.73 | 0.283 | 6.48 | 0.050 | 0.6 | nan |  | 10;2;5;4
+overlap | 5.95 | 1.20 | chi2 | 4 | 4 | 2 | 0 | 5.28 | 0.047 | ME1+ME2+ME3+ME4 | 4 | 4 | 4 | 1 | 0 | 1 | nan | nan | nan | nan | 24.9 | nan |  | 13;9;-3;4
+endcap | 5.02 | 1.67 | direction | 3 | 3 | 2 | 2 | 4.61 | 0.017 | ME1+ME2+ME4 | 3 | 3 | 3 | 2 | 0 | 1 | 3.37 | 0.352 | 4.47 | 0.042 | 0.2 | 2.27 | deta | 2;2;3
+endcap | 3.47 | 1.76 | pT under 3 | 3 | 3 | 1 | 2 | 3.18 | 0.074 | ME1+ME2+ME3 | 3 | 3 | 3 | 1 | 0 | 1 | 2.17 | 0.219 | 3.83 | 0.081 | 0.8 | nan |  | -5;-3;-1
+endcap | 15.29 | -2.11 | pT under 3 | 4 | 4 | 2 | 3 | 14.24 | 0.008 | ME1+ME2+ME3+ME4 | 4 | 4 | 4 | 2 | 0 | 1 | 2.81 | 0.452 | 11.12 | 0.022 | 0.1 | nan |  | 0;12;-9;-2
+overlap | 3.83 | -1.14 | chi2 | 2 | 3 | 3 | 0 | 3.55 | 0.108 | ME1+ME2+ME3 | 3 | 2 | 3 | 3 | 0 | 1 | nan | nan | nan | nan | 15.3 | nan |  | 9;1;-3;1
+endcap | 6.44 | 1.84 | pT under 3 | 4 | 4 | 2 | 2 | 5.97 | 0.047 | ME1+ME2+ME3+ME4 | 4 | 4 | 4 | 2 | 0 | 1 | 2.69 | 0.240 | 4.60 | 0.064 | 0.9 | nan |  | 11;2;5;-3
+endcap | 3.52 | 1.58 | direction | 3 | 3 | 4 | 0 | 3.87 | 0.026 | ME1+ME3+ME4 | 3 | 3 | 3 | 4 | 0 | 1 | 6.20 | 0.266 | 3.76 | 0.037 | 0.4 | nan |  | -2;1;-2
+overlap | 9.61 | -1.11 | one station | 1 | 3 | 2 | 0 | 8.28 | 0.041 | ME2 | 1 | 1 | 1 | 3 | 0 | 1 | nan | nan | nan | nan | nan | nan |  | 0
+barrel | 5.40 | 0.77 | chi2 | 3 | 3 | 4 | 0 | 6.49 | 0.095 | MB2+MB3 | 2 | 2 | 2 | 4 | 0 | 1 | nan | nan | nan | nan | 20.4 | 1.78 | deta | -1;-1
+barrel | 7.17 | -0.70 | direction | 2 | 2 | 2 | 0 | 9.52 | 0.154 | MB4 | 1 | 1 | 1 | 1 | 0 | 1 | 7.54 | 0.209 | 7.54 | 0.209 | 4.0 | nan |  | 3
+barrel | 6.15 | 0.42 | chi2 | 4 | 4 | 3 | 0 | 5.46 | 0.028 | MB1+MB2+MB3 | 3 | 3 | 3 | 4 | 0 | 1 | nan | nan | nan | nan | 12.6 | nan |  | -2;-4;-3
+barrel | 4.06 | 0.12 | windows | 3 | 3 | 3 | 0 | 5.05 | 0.117 | MB2+MB3 | 2 | 2 | 2 | 5 | 0 | 1 | nan | nan | nan | nan | nan | 1.07 | dphi | -2;3
+overlap | 4.97 | 1.01 | direction | 3 | 4 | 2 | 0 | 4.45 | 0.042 | MB1+ME1 | 2 | 2 | 2 | 4 | 0 | 1 | 3.91 | 0.239 | 3.91 | 0.239 | 2.7 | nan |  | -8;6
+overlap | 4.52 | 0.93 | chi2 | 3 | 3 | 2 | 0 | 4.94 | 0.047 | MB1+MB2+ME2 | 3 | 3 | 3 | 6 | 0 | 1 | nan | nan | nan | nan | 10.0 | nan |  | -1;-2;-3
+overlap | 6.15 | -1.13 | direction | 2 | 2 | 2 | 0 | 5.67 | 0.074 | ME2+ME3 | 2 | 2 | 2 | 2 | 0 | 1 | 4.41 | 0.219 | 4.41 | 0.219 | 1.1 | nan |  | 1;1
+endcap | 7.24 | -1.86 | pT under 3 | 4 | 4 | 2 | 2 | 6.91 | 0.005 | ME1+ME2+ME4 | 3 | 3 | 3 | 2 | 0 | 1 | 2.48 | 0.409 | 2.48 | 0.409 | 0.1 | nan |  | 2;2;-3
+overlap | 4.45 | -0.88 | chi2 | 2 | 2 | 2 | 0 | 4.24 | 0.180 | MB2 | 1 | 1 | 1 | 4 | 0 | 1 | nan | nan | nan | nan | 12.6 | nan |  | -2
+barrel | 3.95 | 0.09 | windows | 2 | 2 | 2 | 0 | 4.82 | 0.198 |  | 0 | 0 | 0 | 0 | 0 | 1 | nan | nan | nan | nan | nan | 1.18 | bb | 
+endcap | 5.76 | 1.32 | direction | 4 | 4 | 4 | 0 | 5.04 | 0.027 | ME1+ME2+ME3+ME4 | 4 | 4 | 4 | 3 | 0 | 1 | 6.51 | 0.222 | 5.79 | 0.036 | 0.7 | nan |  | -2;-4;-2;-0
+barrel | 4.29 | -0.23 | one station | 1 | 2 | 3 | 0 | 4.81 | 0.121 | MB1 | 1 | 1 | 1 | 3 | 0 | 1 | nan | nan | nan | nan | nan | nan |  | -1
+barrel | 3.53 | -0.47 | windows | 2 | 2 | 2 | 0 | 4.66 | 0.165 | MB1+MB2 | 2 | 2 | 2 | 4 | 0 | 1 | nan | nan | nan | nan | nan | 1.17 | bb | -5;-2
+barrel | 6.23 | 0.21 | chi2 | 2 | 2 | 3 | 0 | 7.16 | 0.056 | MB1 | 1 | 1 | 1 | 3 | 0 | 1 | nan | nan | nan | nan | 11.9 | nan |  | -5
+barrel | 3.75 | -0.34 | one station | 1 | 2 | 2 | 0 | 4.48 | 0.193 | MB1 | 1 | 1 | 1 | 3 | 0 | 1 | nan | nan | nan | nan | nan | nan |  | -7
+barrel | 4.00 | 0.47 | chi2 | 2 | 3 | 3 | 0 | 4.31 | 0.090 | MB2 | 1 | 1 | 1 | 3 | 0 | 1 | nan | nan | nan | nan | 61.0 | nan |  | 2
+barrel | 4.27 | -0.77 | chi2 | 2 | 3 | 3 | 0 | 4.59 | 0.011 | MB1+MB2+MB3 | 3 | 2 | 3 | 4 | 0 | 1 | nan | nan | nan | nan | 29.5 | nan |  | 8;-4;-0
+overlap | 4.46 | 1.02 | chi2 | 3 | 3 | 2 | 0 | 3.55 | 0.111 | MB1+ME1+ME2 | 3 | 3 | 3 | 5 | 0 | 0 | nan | nan | nan | nan | 13.9 | nan |  | -2;-2;1
+barrel | 4.10 | -0.76 | chi2 | 3 | 4 | 3 | 0 | 4.89 | 0.129 | MB1+MB3 | 2 | 2 | 2 | 4 | 0 | 1 | nan | nan | nan | nan | 38.0 | 1.09 | bb | -2;-2
+overlap | 3.67 | -1.09 | chi2 | 3 | 3 | 3 | 0 | 3.88 | 0.013 | ME1+ME2 | 2 | 2 | 2 | 2 | 0 | 1 | nan | nan | nan | nan | 15.6 | 1.35 | ba | -5;2
+barrel | 5.37 | -0.23 | one station | 1 | 2 | 2 | 0 | 7.39 | 0.176 | MB2 | 1 | 1 | 1 | 2 | 0 | 1 | nan | nan | nan | nan | nan | nan |  | -6
+barrel | 4.00 | 0.18 | chi2 | 2 | 2 | 2 | 0 | 4.51 | 0.200 |  | 0 | 0 | 0 | 0 | 0 | 1 | nan | nan | nan | nan | 14.3 | nan |  | 
+overlap | 10.01 | 0.95 | chi2 | 2 | 2 | 1 | 0 | 9.93 | 0.015 | MB1+ME1 | 2 | 2 | 2 | 3 | 0 | 1 | nan | nan | nan | nan | 11.8 | nan |  | -2;-1
+barrel | 14.99 | 0.79 | one station | 1 | 1 | 2 | 0 | 13.23 | 0.025 | MB2 | 1 | 1 | 1 | 3 | 0 | 1 | nan | nan | nan | nan | nan | nan |  | 0
+barrel | 3.95 | -0.71 | pT under 3 | 3 | 3 | 3 | 0 | 4.83 | 0.144 | MB1+MB2 | 2 | 2 | 2 | 1 | 0 | 1 | 2.77 | 0.583 | 2.77 | 0.583 | 8.9 | 1.23 | bb | 4;-8
+barrel | 13.09 | 0.60 | one station | 1 | 2 | 1 | 0 | 13.43 | 0.014 | MB2 | 1 | 1 | 1 | 2 | 0 | 1 | nan | nan | nan | nan | nan | nan |  | 2
+barrel | 4.13 | -0.78 | chi2 | 2 | 3 | 3 | 0 | 4.46 | 0.143 |  | 0 | 0 | 0 | 0 | 0 | 1 | nan | nan | nan | nan | 48.7 | nan |  | 
+endcap | 8.56 | 2.37 | direction | 4 | 4 | 2 | 2 | 6.57 | 0.023 | ME1+ME2+ME3 | 3 | 3 | 3 | 2 | 0 | 1 | 11.30 | 0.224 | 7.22 | 0.019 | 1.9 | 1.07 | bb | 1;5;-7
+barrel | 4.28 | -0.76 | windows | 2 | 2 | 2 | 0 | 4.51 | 0.029 | MB1+MB2 | 2 | 2 | 2 | 3 | 0 | 1 | nan | nan | nan | nan | nan | 1.11 | bb | -27;-8
+L2-only muons with own segments in fewer than two stations: 6 | L2 uses segments in two or more stations 0 | L2 in one station plus RPC or GEM hits 6 | one station, no RPC or GEM 0
+
+paired_timecut_pilot
+true muons | region | pt | muons | both | L2 only | ours only | neither | ours minus L2 | error
+all | barrel | 3-4 | 72 | 3 | 5 | 8 | 56 | 3 | 3.6
+all | barrel | 4-5 | 58 | 31 | 10 | 7 | 10 | -3 | 4.1
+all | barrel | 5-10 | 106 | 94 | 8 | 2 | 2 | -6 | 3.2
+all | barrel | >10 | 36 | 32 | 2 | 2 | 0 | 0 | 2.0
+all | barrel | all | 272 | 160 | 25 | 19 | 68 | -6 | 6.6
+all | overlap | 3-4 | 40 | 6 | 2 | 5 | 27 | 3 | 2.6
+all | overlap | 4-5 | 28 | 18 | 4 | 4 | 2 | 0 | 2.8
+all | overlap | 5-10 | 54 | 45 | 4 | 5 | 0 | 1 | 3.0
+all | overlap | >10 | 16 | 13 | 1 | 2 | 0 | 1 | 1.7
+all | overlap | all | 138 | 82 | 11 | 16 | 29 | 5 | 5.2
+all | endcap | 3-4 | 96 | 46 | 3 | 31 | 16 | 28 | 5.8
+all | endcap | 4-5 | 57 | 47 | 1 | 6 | 3 | 5 | 2.6
+all | endcap | 5-10 | 146 | 130 | 6 | 7 | 3 | 1 | 3.6
+all | endcap | >10 | 31 | 28 | 1 | 2 | 0 | 1 | 1.7
+all | endcap | all | 330 | 251 | 11 | 46 | 22 | 35 | 7.5
+all | all | 3-4 | 208 | 55 | 10 | 44 | 99 | 34 | 7.3
+all | all | 4-5 | 143 | 96 | 15 | 17 | 15 | 2 | 5.7
+all | all | 5-10 | 306 | 269 | 18 | 14 | 5 | -4 | 5.7
+all | all | >10 | 83 | 73 | 4 | 6 | 0 | 2 | 3.2
+all | all | all | 740 | 493 | 47 | 81 | 119 | 34 | 11.3
+linked | barrel | 3-4 | 19 | 3 | 5 | 4 | 7 | -1 | 3.0
+linked | barrel | 4-5 | 51 | 31 | 10 | 4 | 6 | -6 | 3.7
+linked | barrel | 5-10 | 102 | 92 | 8 | 0 | 2 | -8 | 2.8
+linked | barrel | >10 | 33 | 30 | 2 | 1 | 0 | -1 | 1.7
+linked | barrel | all | 205 | 156 | 25 | 9 | 15 | -16 | 5.8
+linked | overlap | 3-4 | 23 | 6 | 2 | 3 | 12 | 1 | 2.2
+linked | overlap | 4-5 | 21 | 17 | 3 | 1 | 0 | -2 | 2.0
+linked | overlap | 5-10 | 50 | 44 | 4 | 2 | 0 | -2 | 2.4
+linked | overlap | >10 | 16 | 13 | 1 | 2 | 0 | 1 | 1.7
+linked | overlap | all | 110 | 80 | 10 | 8 | 12 | -2 | 4.2
+linked | endcap | 3-4 | 83 | 43 | 3 | 24 | 13 | 21 | 5.2
+linked | endcap | 4-5 | 55 | 46 | 1 | 5 | 3 | 4 | 2.4
+linked | endcap | 5-10 | 141 | 130 | 6 | 2 | 3 | -4 | 2.8
+linked | endcap | >10 | 30 | 28 | 1 | 1 | 0 | 0 | 1.4
+linked | endcap | all | 309 | 247 | 11 | 32 | 19 | 21 | 6.6
+linked | all | 3-4 | 125 | 52 | 10 | 31 | 32 | 21 | 6.4
+linked | all | 4-5 | 127 | 94 | 14 | 10 | 9 | -4 | 4.9
+linked | all | 5-10 | 293 | 266 | 18 | 4 | 5 | -14 | 4.7
+linked | all | >10 | 79 | 71 | 4 | 4 | 0 | 0 | 2.8
+linked | all | all | 624 | 483 | 46 | 49 | 46 | 3 | 9.7
+L2 only, linked: 40 by step {'no own segment': 0, 'one station': 6, 'no table': 0, 'windows': 5, 'chi2': 15, 'pT under 3': 5, 'direction': 9} | L2 found, ours lost only by the time cut 6
+
+pulled_pilot
+region | true pt | true eta | step | own pair right | own pair pt | own pair dR | cand pt | own segments | other segments | of these |t| > 12.5 ns | times of the others
+barrel | 6.54 | 0.80 | direction | 0 | 7.68 | 0.212 | 7.68 | 4 | 0 | 0 | 
+barrel | 5.73 | -0.28 | direction | 1 | 6.48 | 0.050 | 5.73 | 3 | 1 | 0 | 4
+endcap | 5.02 | 1.67 | direction | 1 | 4.47 | 0.042 | 3.37 | 5 | 6 | 4 | 12;-54;-52;4;-48;-38
+endcap | 3.47 | 1.76 | pT under 3 | 1 | 3.83 | 0.081 | 2.17 | 3 | 2 | 0 | -12;-8
+endcap | 15.29 | -2.11 | pT under 3 | 1 | 11.12 | 0.022 | 2.81 | 4 | 1 | 1 | -28
+endcap | 6.44 | 1.84 | pT under 3 | 1 | 4.60 | 0.064 | 2.69 | 4 | 2 | 0 | -4;0
+endcap | 3.52 | 1.58 | direction | 1 | 3.76 | 0.037 | 6.20 | 3 | 1 | 1 | -14
+barrel | 7.17 | -0.70 | direction | 0 | 7.54 | 0.209 | 7.54 | 2 | 0 | 0 | 
+overlap | 4.97 | 1.01 | direction | 0 | 3.91 | 0.239 | 3.91 | 4 | 0 | 0 | 
+overlap | 6.15 | -1.13 | direction | 0 | 4.41 | 0.219 | 4.41 | 2 | 0 | 0 | 
+endcap | 7.24 | -1.86 | pT under 3 | 0 | 2.48 | 0.409 | 2.48 | 5 | 0 | 0 | 
+endcap | 5.76 | 1.32 | direction | 1 | 5.79 | 0.036 | 6.51 | 4 | 1 | 0 | -1
+barrel | 3.95 | -0.71 | pT under 3 | 0 | 2.77 | 0.583 | 2.77 | 2 | 0 | 0 | 
+endcap | 8.56 | 2.37 | direction | 1 | 7.22 | 0.019 | 11.30 | 2 | 2 | 0 | 9;2
+
+l2_released_vs_fixed_pilot
+region | L2 fixed L1 | L2 released L1 | same muon in both
+barrel | 225 | 77 | 70
+overlap | 122 | 88 | 69
+endcap | 386 | 386 | 386
+
+why_ours_only_pilot
+region | ours only | no fixed L1 muon above 2 GeV | L1 muon under 3.5 GeV | L1 muon, no seed | seed, no L2 within 0.2 | L2 pT under 3
+barrel | 22 | 11 | 3 | 8 | 0 | 0
+overlap | 16 | 8 | 2 | 6 | 0 | 0
+endcap | 50 | 15 | 20 | 15 | 0 | 0
+all | 88 | 34 | 25 | 29 | 0 | 0
+
+quality_pilot
+region | pt | both found | L2 pT bias | L2 pT width | L2 phi width mrad | L2 eta width e-3 | L2 wrong charge | ours pT bias | ours pT width | ours phi width mrad | ours eta width e-3 | ours wrong charge
+barrel | 3-4 | 3 | few | few | few | few | few | few | few | few | few | few
+barrel | 4-5 | 33 | 0.073+-0.024 | 0.068+-0.019 | 46+-13 | 41+-9 | 0 | 0.011+-0.017 | 0.060+-0.019 | 62+-9 | 55+-9 | 0
+barrel | 5-10 | 95 | 0.031+-0.009 | 0.083+-0.011 | 23+-4 | 16+-2 | 1 | 0.019+-0.009 | 0.076+-0.007 | 31+-4 | 22+-2 | 0
+barrel | >10 | 32 | -0.001+-0.022 | 0.105+-0.020 | 9+-5 | 12+-2 | 1 | 0.003+-0.013 | 0.069+-0.011 | 7+-1 | 11+-2 | 0
+overlap | 3-4 | 6 | few | few | few | few | few | few | few | few | few | few
+overlap | 4-5 | 18 | 0.007+-0.031 | 0.071+-0.026 | 44+-12 | 27+-6 | 0 | -0.008+-0.024 | 0.083+-0.025 | 48+-16 | 44+-9 | 0
+overlap | 5-10 | 45 | -0.010+-0.013 | 0.097+-0.017 | 23+-8 | 11+-4 | 0 | -0.002+-0.017 | 0.065+-0.015 | 22+-4 | 28+-6 | 0
+overlap | >10 | 13 | -0.009+-0.042 | 0.113+-0.029 | 15+-3 | 5+-3 | 0 | 0.006+-0.038 | 0.105+-0.095 | 17+-23 | 9+-6 | 0
+endcap | 3-4 | 47 | 0.023+-0.018 | 0.115+-0.018 | 40+-6 | 24+-6 | 0 | 0.040+-0.022 | 0.115+-0.023 | 44+-7 | 46+-9 | 0
+endcap | 4-5 | 48 | 0.016+-0.031 | 0.159+-0.034 | 29+-7 | 20+-3 | 1 | -0.003+-0.021 | 0.133+-0.021 | 30+-7 | 27+-4 | 0
+endcap | 5-10 | 131 | -0.003+-0.021 | 0.153+-0.017 | 25+-2 | 12+-1 | 1 | 0.021+-0.016 | 0.167+-0.018 | 30+-3 | 19+-2 | 1
+endcap | >10 | 28 | -0.006+-0.031 | 0.185+-0.050 | 16+-5 | 7+-2 | 0 | 0.076+-0.055 | 0.240+-0.109 | 22+-5 | 9+-2 | 1
+
+fakes_signal_events_pilot
+what | pT above | objects | real | fake | fakes per event
+L2, fixed L1 | 3 | 651 | 589 | 62 | 0.1223+-0.0155
+L2, fixed L1 | 5 | 425 | 387 | 38 | 0.0750+-0.0122
+L2, fixed L1 | 10 | 95 | 82 | 13 | 0.0256+-0.0071
+ours, all segments | 3 | 1270 | 699 | 571 | 1.1262+-0.0471
+ours, all segments | 5 | 551 | 398 | 153 | 0.3018+-0.0244
+ours, all segments | 10 | 124 | 88 | 36 | 0.0710+-0.0118
+ours, time cut | 3 | 730 | 676 | 54 | 0.1065+-0.0145
+ours, time cut | 5 | 414 | 394 | 20 | 0.0394+-0.0088
+ours, time cut | 10 | 95 | 88 | 7 | 0.0138+-0.0052
+ours, time cut, fixed L1 within 0.2 | 3 | 638 | 626 | 12 | 0.0237+-0.0068
+ours, time cut, fixed L1 within 0.2 | 5 | 380 | 377 | 3 | 0.0059+-0.0034
+ours, time cut, fixed L1 within 0.2 | 10 | 82 | 82 | 0 | 0.0000+-0.0000
+END ok
+chi2 losses 16 smallest chi2 sorted [10.0, 11.8, 11.9, 12.6, 12.6, 13.9, 14.3, 15.3, 15.6, 20.4, 24.9, 29.5, 38.0, 48.7, 61.0, 160.0] | L2 uses fewer of the own stations than there are 9 | only two own stations 9
+window losses 5 ratio to the window [1.07, 1.11, 1.16, 1.17, 1.18] ['ba', 'dphi', 'bb', 'bb', 'bb']
+all L2 only: L2 stations with DT or CSC segment [3, 11, 11, 11, 5] RPC hits >= 1 in 38 GEM hits >= 1 in 0 of 41
+all L2 found muons: L2 stations [6, 31, 74, 186, 243]
+fewer than two own stations, L2 stations ['ME2', 'MB1', 'MB1', 'MB2', 'MB2', 'MB2'] RPC hits [3, 3, 3, 2, 3, 2] GEM [0, 0, 0, 0, 0, 0] true pT ['9.61', '4.29', '3.75', '5.37', '14.99', '13.09'] L2 pT ['8.28', '4.81', '4.48', '7.39', '13.23', '13.43'] sim stations [3, 2, 2, 2, 1, 2]
+own stations 0 muons 51 linked 9 L1 above 3.5 4 L2 found 4 ours found 5
+own stations 1 muons 51 linked 29 L1 above 3.5 23 L2 found 17 ours found 16
+END2
+
+L2_by_stations_pilot
+L2 | found muons | of these L2 only | no valid hit | three or fewer valid hits | median |L2 pT / L1 pT - 1| | median |L2 pT / true pT - 1| | median L2 pT / true pT - 1
+L2 without DT or CSC segment | 6 | 3 | 5 | 5 | 0.142 | 0.123 | 0.123
+one station | 28 | 11 | 0 | 0 | 0.132 | 0.137 | 0.114
+two | 73 | 11 | 0 | 0 | 0.084 | 0.078 | 0.043
+three or four | 421 | 15 | 0 | 0 | 0.088 | 0.081 | 0.002
+L2 without segment: true pT, L1 pT, L2 pT, valid hits, RPC hits [(np.float64(8.62), np.float64(8.5), np.float64(8.6), 0, 0), (np.float64(4.35), np.float64(4.34), np.float64(4.87), 0, 0), (np.float64(3.95), np.float64(3.97), np.float64(4.82), 0, 0), (np.float64(4.0), np.float64(3.88), np.float64(4.51), 0, 0), (np.float64(4.69), np.float64(4.31), np.float64(8.05), 7, 2), (np.float64(4.13), np.float64(4.12), np.float64(4.46), 0, 0)]
+END3

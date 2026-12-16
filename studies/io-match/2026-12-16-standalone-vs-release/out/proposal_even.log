@@ -1,0 +1,8 @@
+
+proposal_even
+variant | BsToMuMu barrel | BsToMuMu overlap | BsToMuMu endcap | BsToMuMu all | ZMM barrel | ZMM overlap | ZMM endcap | ZMM all | MinBias events | real | fake | fake per event
+base | 940 of 1410 | 460 of 661 | 1410 of 1605 | 2810 of 3676 | 213 of 227 | 93 of 97 | 263 of 273 | 569 of 597 | 2750 | 382 | 151 | 0.0549+-0.0045
+time first | 938 of 1410 | 462 of 661 | 1433 of 1605 | 2833 of 3676 | 214 of 227 | 94 of 97 | 268 of 273 | 576 of 597 | 2750 | 389 | 134 | 0.0487+-0.0042
+chi2 20 | 960 of 1410 | 463 of 661 | 1400 of 1605 | 2823 of 3676 | 213 of 227 | 92 of 97 | 262 of 273 | 567 of 597 | 2750 | 383 | 179 | 0.0651+-0.0049
+time first, chi2 20 | 960 of 1410 | 465 of 661 | 1424 of 1605 | 2849 of 3676 | 214 of 227 | 94 of 97 | 268 of 273 | 576 of 597 | 2750 | 392 | 158 | 0.0575+-0.0046
+END ok

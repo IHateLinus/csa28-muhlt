@@ -1,0 +1,5 @@
+L2,found muons,of these L2 only,no valid hit,three or fewer valid hits,median |L2 pT / L1 pT - 1|,median |L2 pT / true pT - 1|,median L2 pT / true pT - 1
+L2 without DT or CSC segment,6,3,5,5,0.142,0.123,0.123
+one station,28,11,0,0,0.132,0.137,0.114
+two,73,11,0,0,0.084,0.078,0.043
+three or four,421,15,0,0,0.088,0.081,0.002

@@ -1,0 +1,42 @@
+region,true pt,true eta,step,own stations with segment,sim DT+CSC stations,sim RPC stations,sim GEM stations,L2 pt,L2 dR,L2 stations,n L2 stations,of these own,of these with phi,L2 RPC hits,L2 GEM hits,linked,cand pt,cand dR,own pair pt,own pair dR,smallest chi2,window ratio,window,L2 segment times
+overlap,5.09,-1.11,chi2,2,2,2,0,4.82,0.047,ME2+ME3,2,2,2,3,0,1,nan,nan,nan,nan,160.0,nan,,-3;-3
+barrel,4.33,-0.24,windows,2,2,3,0,4.79,0.075,MB1,1,1,1,3,0,1,nan,nan,nan,nan,nan,1.16,ba,-4
+barrel,6.54,0.80,direction,4,4,4,0,7.14,0.024,MB1+MB2+MB3,3,3,3,4,0,1,7.68,0.212,7.68,0.212,0.0,nan,,0;2;2
+barrel,5.73,-0.28,direction,3,4,4,0,5.75,0.038,MB1+MB2+MB3+MB4,4,3,4,3,0,1,5.73,0.283,6.48,0.050,0.6,nan,,10;2;5;4
+overlap,5.95,1.20,chi2,4,4,2,0,5.28,0.047,ME1+ME2+ME3+ME4,4,4,4,1,0,1,nan,nan,nan,nan,24.9,nan,,13;9;-3;4
+endcap,5.02,1.67,direction,3,3,2,2,4.61,0.017,ME1+ME2+ME4,3,3,3,2,0,1,3.37,0.352,4.47,0.042,0.2,2.27,deta,2;2;3
+endcap,3.47,1.76,pT under 3,3,3,1,2,3.18,0.074,ME1+ME2+ME3,3,3,3,1,0,1,2.17,0.219,3.83,0.081,0.8,nan,,-5;-3;-1
+endcap,15.29,-2.11,pT under 3,4,4,2,3,14.24,0.008,ME1+ME2+ME3+ME4,4,4,4,2,0,1,2.81,0.452,11.12,0.022,0.1,nan,,0;12;-9;-2
+overlap,3.83,-1.14,chi2,2,3,3,0,3.55,0.108,ME1+ME2+ME3,3,2,3,3,0,1,nan,nan,nan,nan,15.3,nan,,9;1;-3;1
+endcap,6.44,1.84,pT under 3,4,4,2,2,5.97,0.047,ME1+ME2+ME3+ME4,4,4,4,2,0,1,2.69,0.240,4.60,0.064,0.9,nan,,11;2;5;-3
+endcap,3.52,1.58,direction,3,3,4,0,3.87,0.026,ME1+ME3+ME4,3,3,3,4,0,1,6.20,0.266,3.76,0.037,0.4,nan,,-2;1;-2
+overlap,9.61,-1.11,one station,1,3,2,0,8.28,0.041,ME2,1,1,1,3,0,1,nan,nan,nan,nan,nan,nan,,0
+barrel,5.40,0.77,chi2,3,3,4,0,6.49,0.095,MB2+MB3,2,2,2,4,0,1,nan,nan,nan,nan,20.4,1.78,deta,-1;-1
+barrel,7.17,-0.70,direction,2,2,2,0,9.52,0.154,MB4,1,1,1,1,0,1,7.54,0.209,7.54,0.209,4.0,nan,,3
+barrel,6.15,0.42,chi2,4,4,3,0,5.46,0.028,MB1+MB2+MB3,3,3,3,4,0,1,nan,nan,nan,nan,12.6,nan,,-2;-4;-3
+barrel,4.06,0.12,windows,3,3,3,0,5.05,0.117,MB2+MB3,2,2,2,5,0,1,nan,nan,nan,nan,nan,1.07,dphi,-2;3
+overlap,4.97,1.01,direction,3,4,2,0,4.45,0.042,MB1+ME1,2,2,2,4,0,1,3.91,0.239,3.91,0.239,2.7,nan,,-8;6
+overlap,4.52,0.93,chi2,3,3,2,0,4.94,0.047,MB1+MB2+ME2,3,3,3,6,0,1,nan,nan,nan,nan,10.0,nan,,-1;-2;-3
+overlap,6.15,-1.13,direction,2,2,2,0,5.67,0.074,ME2+ME3,2,2,2,2,0,1,4.41,0.219,4.41,0.219,1.1,nan,,1;1
+endcap,7.24,-1.86,pT under 3,4,4,2,2,6.91,0.005,ME1+ME2+ME4,3,3,3,2,0,1,2.48,0.409,2.48,0.409,0.1,nan,,2;2;-3
+overlap,4.45,-0.88,chi2,2,2,2,0,4.24,0.180,MB2,1,1,1,4,0,1,nan,nan,nan,nan,12.6,nan,,-2
+barrel,3.95,0.09,windows,2,2,2,0,4.82,0.198,,0,0,0,0,0,1,nan,nan,nan,nan,nan,1.18,bb,
+endcap,5.76,1.32,direction,4,4,4,0,5.04,0.027,ME1+ME2+ME3+ME4,4,4,4,3,0,1,6.51,0.222,5.79,0.036,0.7,nan,,-2;-4;-2;-0
+barrel,4.29,-0.23,one station,1,2,3,0,4.81,0.121,MB1,1,1,1,3,0,1,nan,nan,nan,nan,nan,nan,,-1
+barrel,3.53,-0.47,windows,2,2,2,0,4.66,0.165,MB1+MB2,2,2,2,4,0,1,nan,nan,nan,nan,nan,1.17,bb,-5;-2
+barrel,6.23,0.21,chi2,2,2,3,0,7.16,0.056,MB1,1,1,1,3,0,1,nan,nan,nan,nan,11.9,nan,,-5
+barrel,3.75,-0.34,one station,1,2,2,0,4.48,0.193,MB1,1,1,1,3,0,1,nan,nan,nan,nan,nan,nan,,-7
+barrel,4.00,0.47,chi2,2,3,3,0,4.31,0.090,MB2,1,1,1,3,0,1,nan,nan,nan,nan,61.0,nan,,2
+barrel,4.27,-0.77,chi2,2,3,3,0,4.59,0.011,MB1+MB2+MB3,3,2,3,4,0,1,nan,nan,nan,nan,29.5,nan,,8;-4;-0
+overlap,4.46,1.02,chi2,3,3,2,0,3.55,0.111,MB1+ME1+ME2,3,3,3,5,0,0,nan,nan,nan,nan,13.9,nan,,-2;-2;1
+barrel,4.10,-0.76,chi2,3,4,3,0,4.89,0.129,MB1+MB3,2,2,2,4,0,1,nan,nan,nan,nan,38.0,1.09,bb,-2;-2
+overlap,3.67,-1.09,chi2,3,3,3,0,3.88,0.013,ME1+ME2,2,2,2,2,0,1,nan,nan,nan,nan,15.6,1.35,ba,-5;2
+barrel,5.37,-0.23,one station,1,2,2,0,7.39,0.176,MB2,1,1,1,2,0,1,nan,nan,nan,nan,nan,nan,,-6
+barrel,4.00,0.18,chi2,2,2,2,0,4.51,0.200,,0,0,0,0,0,1,nan,nan,nan,nan,14.3,nan,,
+overlap,10.01,0.95,chi2,2,2,1,0,9.93,0.015,MB1+ME1,2,2,2,3,0,1,nan,nan,nan,nan,11.8,nan,,-2;-1
+barrel,14.99,0.79,one station,1,1,2,0,13.23,0.025,MB2,1,1,1,3,0,1,nan,nan,nan,nan,nan,nan,,0
+barrel,3.95,-0.71,pT under 3,3,3,3,0,4.83,0.144,MB1+MB2,2,2,2,1,0,1,2.77,0.583,2.77,0.583,8.9,1.23,bb,4;-8
+barrel,13.09,0.60,one station,1,2,1,0,13.43,0.014,MB2,1,1,1,2,0,1,nan,nan,nan,nan,nan,nan,,2
+barrel,4.13,-0.78,chi2,2,3,3,0,4.46,0.143,,0,0,0,0,0,1,nan,nan,nan,nan,48.7,nan,,
+endcap,8.56,2.37,direction,4,4,2,2,6.57,0.023,ME1+ME2+ME3,3,3,3,2,0,1,11.30,0.224,7.22,0.019,1.9,1.07,bb,1;5;-7
+barrel,4.28,-0.76,windows,2,2,2,0,4.51,0.029,MB1+MB2,2,2,2,3,0,1,nan,nan,nan,nan,nan,1.11,bb,-27;-8

@@ -1,0 +1,5 @@
+region,ours only,no fixed L1 muon above 2 GeV,L1 muon under 3.5 GeV,"L1 muon, no seed","seed, no L2 within 0.2",L2 pT under 3
+barrel,22,11,3,8,0,0
+overlap,16,8,2,6,0,0
+endcap,50,15,20,15,0,0
+all,88,34,25,29,0,0
