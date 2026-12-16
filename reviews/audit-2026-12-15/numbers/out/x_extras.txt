@@ -1,0 +1,4 @@
+MinBias odd events 2750 L3 > 3 GeV 363 {('barrel', '3-4'): 15, ('barrel', '4-5'): 17, ('barrel', '>5'): 12, ('endcap', '3-4'): 159, ('endcap', '4-5'): 65, ('endcap', '>5'): 46, ('overlap', '3-4'): 19, ('overlap', '4-5'): 16, ('overlap', '>5'): 14}
+barrel 3-4 GeV: muons 402 reach >= 2 sim stations 188 found 97 found among reaching 97
+overlap 3-4 GeV: muons 224 reach >= 2 sim stations 144 found 77 found among reaching 77
+endcap 3-4 GeV: muons 480 reach >= 2 sim stations 480 found 453 found among reaching 453

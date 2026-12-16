@@ -1,0 +1,2 @@
+prod-mb events 100 pull objects with |dx|<50: 45 without: 45 {'hadron or other': 25, 'no particle': 4, 'real muon': 13, 'decay to muon': 3} | in-time pileup muons pT>3 |eta|<2.4: 31 within 1 cm: 17
+prod-bs events 100 pull objects with |dx|<50: 166 without: 166 {'real muon': 135, 'no particle': 3, 'hadron or other': 23, 'decay to muon': 5} | in-time pileup muons pT>3 |eta|<2.4: 27 within 1 cm: 11

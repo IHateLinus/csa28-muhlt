@@ -1,0 +1,22 @@
+today bs300-r1 events 300 job total cpu/ev 1807.06 modules excl. framework incl. first event 1543.85 excl. first event 1544.42 modules 131 modules run on fewer events: [('hltL3fL1TkSingleMu22L3Filtered24Q', 6), ('hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41', 2), ('hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40', 2), ('hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70', 1), ('hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk', 1), ('hltBoolEnd', 1)]
+today bs300-r2 events 300 job total cpu/ev 1780.85 modules excl. framework incl. first event 1514.24 excl. first event 1514.47 modules 131 modules run on fewer events: [('hltL3fL1TkSingleMu22L3Filtered24Q', 6), ('hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41', 2), ('hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40', 2), ('hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70', 1), ('hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk', 1), ('hltBoolEnd', 1)]
+new bs300-r1 events 300 job total cpu/ev 367.91 modules excl. framework incl. first event 286.33 excl. first event 286.27 modules 19 modules run on fewer events: []
+new bs300-r2 events 300 job total cpu/ev 375.3 modules excl. framework incl. first event 296.25 excl. first event 296.25 modules 19 modules run on fewer events: []
+today  framework/input/output                        263.20    266.61    264.07    267.49  mean    265.78
+today  path begin/L1 filter/end                        0.07      0.08      0.07      0.08  mean      0.07
+today  calo digis and local reco                     303.66    289.97    303.41    289.76  mean    296.59
+today  muon digis (unpack)                             9.80      9.71      9.79      9.69  mean      9.74
+today  tracker local reco                            157.20    160.44    157.18    160.24  mean    158.71
+today  L3 inside-out                                  64.54     63.61     64.63     63.68  mean     64.15
+today  muon local reco                                38.14     37.49     38.12     37.47  mean     37.79
+today  L2 muon                                         2.28      2.28      2.29      2.29  mean      2.29
+today  L3 outside-in                                   0.88      0.86      0.89      0.86  mean      0.87
+today  L3 merge/global/ID/filter                       8.67      8.50      8.69      8.53  mean      8.61
+today  clusters / PF                                 708.87    694.64    708.84    694.48  mean    701.66
+today  L3 isolation: calorimeter                      31.57     31.88     31.62     31.93  mean     31.77
+today  L3 isolation: tracking                        218.17    214.78    218.89    215.48  mean    217.19
+new    framework/input/output                         81.58     79.05     81.82     79.29  mean     80.55
+new    muon local reco                                37.70     38.90     37.68     38.88  mean     38.28
+new    new: track-segment match pT>2                 152.17    157.94    152.12    157.94  mean    155.03
+new    new: standalone muon                           47.20     48.85     47.24     48.90  mean     48.07
+new    new: track-segment match pT>3 (extra)          49.26     50.56     49.23     50.54  mean     49.89

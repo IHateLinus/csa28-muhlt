@@ -1,0 +1,40 @@
+complete v14 BsToMuMu files 45
+fit rows (even events, track pT > 3) 466178
+first coefficient a1, mine/theirs(pilot3) - 1: median 0.0000, 16-84% -0.0007 0.0014, cells both defined 212, only mine 0, only theirs 0
+odd muons 3720
+F_nfull          3071
+F_nfull50        3054
+F_nl_theirs      3105
+F_nl_mine        3103
+both_theirs      3024
+lost_theirs        30
+gained_theirs      81
+both_mine        3022
+lost_mine          32
+gained_mine        81
+by truth region
+            n  F_nfull  F_nfull50  F_nl_theirs  F_nl_mine  both_theirs  lost_theirs  gained_theirs  both_mine  lost_mine  gained_mine
+barrel   1377      976        965          953        953          939           26             14        938         27           15
+overlap   694      505        499          535        533          495            4             40        494          5           39
+endcap   1649     1590       1590         1617       1617         1590            0             27       1590          0           27
+by track region (muons with a track)
+         F_nfull  F_nfull50  F_nl_theirs  F_nl_mine  both_theirs  lost_theirs  gained_theirs  both_mine  lost_mine  gained_mine
+barrel       976        965          953        953          939           26             14        938         27           15
+overlap      505        499          535        533          495            4             40        494          5           39
+endcap      1590       1590         1617       1617         1590            0             27       1590          0           27
+           n  F_nfull  F_nfull50  F_nl_theirs  F_nl_mine  both_theirs  lost_theirs  gained_theirs  both_mine  lost_mine  gained_mine
+tb treg                                                                                                                             
+0  0     402      105         97           80         79           77           20              3         76         21            3
+   1     224       82         77           96         94           74            3             22         73          4           21
+   2     480      453        453          457        457          453            0              4        453          0            4
+1  0     278      215        213          211        212          208            5              3        208          5            4
+   1     135      111        110          117        117          110            0              7        110          0            7
+   2     349      340        340          345        345          340            0              5        340          0            5
+2  0     512      481        480          485        485          479            1              6        479          1            6
+   1     258      235        235          245        245          234            1             11        234          1           11
+   2     645      623        623          640        640          623            0             17        623          0           17
+3  0     185      175        175          177        177          175            0              2        175          0            2
+   1      77       77         77           77         77           77            0              0         77          0            0
+   2     175      174        174          175        175          174            0              1        174          0            1
+END ok
+RUN END rc=0

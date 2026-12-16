@@ -1,0 +1,3 @@
+files 150 {'MinBias': 55, 'BsToMuMu': 45, 'ZMM': 10, 'WToMuNu': 10, 'Upsilon1S': 10, 'EtaBToJpsiJpsi': 10, 'ZpToMM_m6000': 5, 'SingleMuPt1000': 5}
+END ok
+RUN END rc=0

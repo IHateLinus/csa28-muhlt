@@ -1,0 +1,6 @@
+BsToMuMu odd: seeded found 2857 of 3720
+b       0              1              2              3         
+r       0    1    2    0    1    2    0    1    2    0   1    2
+sum    82   61  393  205  101  315  468  224  600  168  74  166
+size  402  224  480  278  135  349  512  258  645  185  77  175
+MinBias odd events 2750 seeded objects 412 per event 0.1498 +- 0.0073

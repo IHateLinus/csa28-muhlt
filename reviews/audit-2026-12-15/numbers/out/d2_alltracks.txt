@@ -1,0 +1,5 @@
+00916ac8-620f-4370-8ab7-ce7fa6aae2a3 {'events': 100, 'tracks': 6984, 'segments': 10516, 'pairs_all': 731096, 'pairs_used': 240990, 'light': 177, 'full50': np.int64(166), 'both': np.int64(163)}
+01be2cce-a64f-4fb8-b8a8-2afccad24c73 {'events': 115, 'tracks': 8061, 'segments': 12358, 'pairs_all': 878327, 'pairs_used': 283583, 'light': 231, 'full50': np.int64(214), 'both': np.int64(212)}
+04ab7075-1035-46b1-8cc6-9ef4d90d2ec1 {'events': 135, 'tracks': 9482, 'segments': 14449, 'pairs_all': 1017899, 'pairs_used': 329359, 'light': 239, 'full50': np.int64(227), 'both': np.int64(222)}
+timing files, all events {'events': 350, 'tracks': 24527, 'segments': 37323, 'pairs_all': 2627322, 'pairs_used': 853932, 'light': 647, 'full50': np.int64(607), 'both': np.int64(597)}
+pilot MinBias, odd events {'events': 50, 'tracks': 3397, 'segments': 5168, 'pairs_all': 348647, 'pairs_used': 109977, 'light': 26, 'full50': np.int64(20), 'both': np.int64(20)}

@@ -1,0 +1,16 @@
+pairs 2058335
+ev 853
+mu 649
+mu_full 631
+mu_light 634
+mu_both 627
+lost overlap 10-200 2
+gained barrel 10-200 3
+gained endcap 10-200 4
+full barrel 230
+light barrel 231
+full overlap 104
+light overlap 102
+full endcap 297
+light endcap 301
+lost barrel 10-200 2
