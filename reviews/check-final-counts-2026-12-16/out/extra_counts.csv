@@ -1,0 +1,32 @@
+count,value
+BsToMuMu both,6521
+BsToMuMu found U by dR,6522
+BsToMuMu found U by the stored link trk_tp,6521
+BsToMuMu found U with the +-12.5 ns window also for tracks,6488
+BsToMuMu true,7396
+U fakes,1762
+U real with trk_tp>=0,4
+U tracks,2351
+U tracks within 0.02 of another U track,2
+ZMM both,1235
+ZMM found U by dR,1235
+ZMM found U by the stored link trk_tp,1235
+ZMM found U with the +-12.5 ns window also for tracks,1235
+ZMM true,1246
+"barrel U fake with the +-12.5 ns window also for tracks, even",81
+"barrel U fake with the +-12.5 ns window also for tracks, odd",92
+"barrel U fake, even",210
+"barrel U fake, odd",226
+"endcap U fake with the +-12.5 ns window also for tracks, even",165
+"endcap U fake with the +-12.5 ns window also for tracks, odd",124
+"endcap U fake, even",359
+"endcap U fake, odd",337
+"overlap U fake with the +-12.5 ns window also for tracks, even",80
+"overlap U fake with the +-12.5 ns window also for tracks, odd",72
+"overlap U fake, even",336
+"overlap U fake, odd",294
+standalone All pT>3,999
+standalone real by chance (truth turned by pi/2),2
+standalone real with dR<0.1,513
+standalone real with dR<0.2,728
+standalone real with dR<0.3,834

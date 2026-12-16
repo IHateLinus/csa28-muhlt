@@ -1,0 +1,94 @@
+true pairs, even, |dz1 - dz2| 50, 90, 99, 99.5, 99.9% [0.029 0.195 0.605 0.713 0.853] n 1285 cut 0.713
+half | cut | option | Bs pairs | Bs found | Z pairs | Z found | MinBias events | MinBias events with a pair | same, lower pT > 4 | error of MinBias events
+odd | both muons, no cut | release | 1365 | 910 | 254 | 237 | 2750 | 61 | 15 | 7.8
+odd | both muons, no cut | both L1 | 1365 | 883 | 254 | 235 | 2750 | 25 | 2 | 5.0
+odd | both muons, no cut | one L1 | 1365 | 1022 | 254 | 250 | 2750 | 78 | 6 | 8.8
+odd | both muons, no cut | loose | 1365 | 1072 | 254 | 250 | 2750 | 130 | 13 | 11.4
+odd | both muons, no cut | both L1 T | 1365 | 881 | 254 | 235 | 2750 | 24 | 2 | 4.9
+odd | both muons, no cut | one L1 T | 1365 | 1014 | 254 | 250 | 2750 | 43 | 2 | 6.6
+odd | both muons, no cut | loose T | 1365 | 1065 | 254 | 250 | 2750 | 63 | 8 | 7.9
+odd | opposite charge | release | 1365 | 910 | 254 | 237 | 2750 | 37 | 10 | 6.1
+odd | opposite charge | both L1 | 1365 | 883 | 254 | 235 | 2750 | 13 | 2 | 3.6
+odd | opposite charge | one L1 | 1365 | 1022 | 254 | 250 | 2750 | 41 | 6 | 6.4
+odd | opposite charge | loose | 1365 | 1072 | 254 | 250 | 2750 | 75 | 9 | 8.7
+odd | opposite charge | both L1 T | 1365 | 881 | 254 | 235 | 2750 | 12 | 2 | 3.5
+odd | opposite charge | one L1 T | 1365 | 1014 | 254 | 250 | 2750 | 21 | 2 | 4.6
+odd | opposite charge | loose T | 1365 | 1065 | 254 | 250 | 2750 | 35 | 4 | 5.9
+odd | + dz | release | 1365 | 902 | 254 | 237 | 2750 | 7 | 1 | 2.6
+odd | + dz | both L1 | 1365 | 876 | 254 | 235 | 2750 | 3 | 1 | 1.7
+odd | + dz | one L1 | 1365 | 1014 | 254 | 250 | 2750 | 12 | 3 | 3.5
+odd | + dz | loose | 1365 | 1064 | 254 | 250 | 2750 | 17 | 3 | 4.1
+odd | + dz | both L1 T | 1365 | 874 | 254 | 235 | 2750 | 3 | 1 | 1.7
+odd | + dz | one L1 T | 1365 | 1006 | 254 | 250 | 2750 | 7 | 1 | 2.6
+odd | + dz | loose T | 1365 | 1057 | 254 | 250 | 2750 | 7 | 1 | 2.6
+odd | + mass > 1 | release | 1365 | 902 | 254 | 237 | 2750 | 7 | 1 | 2.6
+odd | + mass > 1 | both L1 | 1365 | 876 | 254 | 235 | 2750 | 3 | 1 | 1.7
+odd | + mass > 1 | one L1 | 1365 | 1014 | 254 | 250 | 2750 | 10 | 1 | 3.2
+odd | + mass > 1 | loose | 1365 | 1064 | 254 | 250 | 2750 | 15 | 1 | 3.9
+odd | + mass > 1 | both L1 T | 1365 | 874 | 254 | 235 | 2750 | 3 | 1 | 1.7
+odd | + mass > 1 | one L1 T | 1365 | 1006 | 254 | 250 | 2750 | 7 | 1 | 2.6
+odd | + mass > 1 | loose T | 1365 | 1057 | 254 | 250 | 2750 | 7 | 1 | 2.6
+odd | + mass 4.5-6.5 | release | 1365 | 894 | 254 | 0 | 2750 | 0 | 0 | 0.0
+odd | + mass 4.5-6.5 | both L1 | 1365 | 868 | 254 | 0 | 2750 | 0 | 0 | 0.0
+odd | + mass 4.5-6.5 | one L1 | 1365 | 1003 | 254 | 0 | 2750 | 0 | 0 | 0.0
+odd | + mass 4.5-6.5 | loose | 1365 | 1052 | 254 | 0 | 2750 | 1 | 0 | 1.0
+odd | + mass 4.5-6.5 | both L1 T | 1365 | 866 | 254 | 0 | 2750 | 0 | 0 | 0.0
+odd | + mass 4.5-6.5 | one L1 T | 1365 | 995 | 254 | 0 | 2750 | 0 | 0 | 0.0
+odd | + mass 4.5-6.5 | loose T | 1365 | 1045 | 254 | 0 | 2750 | 0 | 0 | 0.0
+odd | + mass > 12 | release | 1365 | 1 | 254 | 237 | 2750 | 4 | 0 | 2.0
+odd | + mass > 12 | both L1 | 1365 | 1 | 254 | 235 | 2750 | 1 | 0 | 1.0
+odd | + mass > 12 | one L1 | 1365 | 1 | 254 | 250 | 2750 | 1 | 0 | 1.0
+odd | + mass > 12 | loose | 1365 | 1 | 254 | 250 | 2750 | 4 | 0 | 2.0
+odd | + mass > 12 | both L1 T | 1365 | 1 | 254 | 235 | 2750 | 1 | 0 | 1.0
+odd | + mass > 12 | one L1 T | 1365 | 1 | 254 | 250 | 2750 | 1 | 0 | 1.0
+odd | + mass > 12 | loose T | 1365 | 1 | 254 | 250 | 2750 | 1 | 0 | 1.0
+odd | dz only, same charge | release | 1365 | 0 | 254 | 0 | 2750 | 2 | 0 | 1.4
+odd | dz only, same charge | both L1 | 1365 | 0 | 254 | 0 | 2750 | 1 | 0 | 1.0
+odd | dz only, same charge | one L1 | 1365 | 0 | 254 | 0 | 2750 | 6 | 0 | 2.4
+odd | dz only, same charge | loose | 1365 | 0 | 254 | 0 | 2750 | 10 | 1 | 3.2
+odd | dz only, same charge | both L1 T | 1365 | 0 | 254 | 0 | 2750 | 0 | 0 | 0.0
+odd | dz only, same charge | one L1 T | 1365 | 0 | 254 | 0 | 2750 | 2 | 0 | 1.4
+odd | dz only, same charge | loose T | 1365 | 0 | 254 | 0 | 2750 | 5 | 1 | 2.2
+even | both muons, no cut | both L1 | 1371 | 882 | 228 | 209 | 2750 | 32 | 7 | 5.7
+even | both muons, no cut | one L1 | 1371 | 1010 | 228 | 222 | 2750 | 73 | 11 | 8.5
+even | both muons, no cut | loose | 1371 | 1062 | 228 | 223 | 2750 | 125 | 14 | 11.2
+even | both muons, no cut | both L1 T | 1371 | 875 | 228 | 209 | 2750 | 32 | 7 | 5.7
+even | both muons, no cut | one L1 T | 1371 | 995 | 228 | 222 | 2750 | 48 | 10 | 6.9
+even | both muons, no cut | loose T | 1371 | 1050 | 228 | 223 | 2750 | 68 | 11 | 8.2
+even | opposite charge | both L1 | 1371 | 882 | 228 | 209 | 2750 | 20 | 3 | 4.5
+even | opposite charge | one L1 | 1371 | 1010 | 228 | 222 | 2750 | 44 | 6 | 6.6
+even | opposite charge | loose | 1371 | 1062 | 228 | 223 | 2750 | 79 | 7 | 8.9
+even | opposite charge | both L1 T | 1371 | 875 | 228 | 209 | 2750 | 20 | 3 | 4.5
+even | opposite charge | one L1 T | 1371 | 995 | 228 | 222 | 2750 | 28 | 6 | 5.3
+even | opposite charge | loose T | 1371 | 1050 | 228 | 223 | 2750 | 39 | 7 | 6.2
+even | + dz | both L1 | 1371 | 877 | 228 | 209 | 2750 | 6 | 0 | 2.4
+even | + dz | one L1 | 1371 | 1003 | 228 | 222 | 2750 | 7 | 0 | 2.6
+even | + dz | loose | 1371 | 1055 | 228 | 223 | 2750 | 11 | 1 | 3.3
+even | + dz | both L1 T | 1371 | 870 | 228 | 209 | 2750 | 6 | 0 | 2.4
+even | + dz | one L1 T | 1371 | 988 | 228 | 222 | 2750 | 7 | 0 | 2.6
+even | + dz | loose T | 1371 | 1043 | 228 | 223 | 2750 | 8 | 1 | 2.8
+even | + mass > 1 | both L1 | 1371 | 877 | 228 | 209 | 2750 | 6 | 0 | 2.4
+even | + mass > 1 | one L1 | 1371 | 1003 | 228 | 222 | 2750 | 7 | 0 | 2.6
+even | + mass > 1 | loose | 1371 | 1055 | 228 | 223 | 2750 | 11 | 1 | 3.3
+even | + mass > 1 | both L1 T | 1371 | 870 | 228 | 209 | 2750 | 6 | 0 | 2.4
+even | + mass > 1 | one L1 T | 1371 | 988 | 228 | 222 | 2750 | 7 | 0 | 2.6
+even | + mass > 1 | loose T | 1371 | 1043 | 228 | 223 | 2750 | 8 | 1 | 2.8
+even | + mass 4.5-6.5 | both L1 | 1371 | 866 | 228 | 0 | 2750 | 0 | 0 | 0.0
+even | + mass 4.5-6.5 | one L1 | 1371 | 987 | 228 | 0 | 2750 | 0 | 0 | 0.0
+even | + mass 4.5-6.5 | loose | 1371 | 1039 | 228 | 0 | 2750 | 1 | 1 | 1.0
+even | + mass 4.5-6.5 | both L1 T | 1371 | 859 | 228 | 0 | 2750 | 0 | 0 | 0.0
+even | + mass 4.5-6.5 | one L1 T | 1371 | 972 | 228 | 0 | 2750 | 0 | 0 | 0.0
+even | + mass 4.5-6.5 | loose T | 1371 | 1027 | 228 | 0 | 2750 | 1 | 1 | 1.0
+even | + mass > 12 | both L1 | 1371 | 1 | 228 | 209 | 2750 | 1 | 0 | 1.0
+even | + mass > 12 | one L1 | 1371 | 1 | 228 | 222 | 2750 | 1 | 0 | 1.0
+even | + mass > 12 | loose | 1371 | 1 | 228 | 223 | 2750 | 2 | 0 | 1.4
+even | + mass > 12 | both L1 T | 1371 | 1 | 228 | 209 | 2750 | 1 | 0 | 1.0
+even | + mass > 12 | one L1 T | 1371 | 1 | 228 | 222 | 2750 | 1 | 0 | 1.0
+even | + mass > 12 | loose T | 1371 | 1 | 228 | 223 | 2750 | 1 | 0 | 1.0
+even | dz only, same charge | both L1 | 1371 | 0 | 228 | 0 | 2750 | 1 | 0 | 1.0
+even | dz only, same charge | one L1 | 1371 | 0 | 228 | 0 | 2750 | 6 | 0 | 2.4
+even | dz only, same charge | loose | 1371 | 0 | 228 | 0 | 2750 | 10 | 0 | 3.2
+even | dz only, same charge | both L1 T | 1371 | 0 | 228 | 0 | 2750 | 0 | 0 | 0.0
+even | dz only, same charge | one L1 T | 1371 | 0 | 228 | 0 | 2750 | 3 | 0 | 1.7
+even | dz only, same charge | loose T | 1371 | 0 | 228 | 0 | 2750 | 4 | 0 | 2.0
+END ok

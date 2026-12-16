@@ -1,0 +1,17 @@
+sample,half,region,found
+BsToMuMu,odd,barrel,947 / 1377 = 68.77 +- 1.25%
+BsToMuMu,odd,overlap,481 / 694 = 69.31 +- 1.75%
+BsToMuMu,odd,endcap,1512 / 1649 = 91.69 +- 0.68%
+BsToMuMu,odd,all,2940 / 3720 = 79.03 +- 0.67%
+BsToMuMu,even,barrel,981 / 1410 = 69.57 +- 1.23%
+BsToMuMu,even,overlap,472 / 661 = 71.41 +- 1.76%
+BsToMuMu,even,endcap,1472 / 1605 = 91.71 +- 0.69%
+BsToMuMu,even,all,2925 / 3676 = 79.57 +- 0.66%
+ZMM,odd,barrel,229 / 239 = 95.82 +- 1.30%
+ZMM,odd,overlap,103 / 108 = 95.37 +- 2.02%
+ZMM,odd,endcap,299 / 302 = 99.01 +- 0.57%
+ZMM,odd,all,631 / 649 = 97.23 +- 0.64%
+ZMM,even,barrel,218 / 227 = 96.04 +- 1.30%
+ZMM,even,overlap,94 / 97 = 96.91 +- 1.76%
+ZMM,even,endcap,269 / 273 = 98.53 +- 0.73%
+ZMM,even,all,581 / 597 = 97.32 +- 0.66%
