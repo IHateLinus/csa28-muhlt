@@ -1,0 +1,40 @@
+['i', 'sample', 'run', 'lumi', 'evt', 'pt', 'eta', 'phi', 'region', 'ptbin', 'release', 'ours', 'ours_noL1', 'why', 'rel_global', 'rel_nst', 'rel_pt', 'ntrk', 'trk_pt', 'ours_nst', 'l1_dr', 'tp_trk', 'own_st', 'pos_st', 'all_st', 'own_failed', 'dt', 'csc', 'rpc', 'gem', 'reach']
+join, largest distance 0.0005024735561106163 unique True
+missed by ours 718 found by the release 63 | found by the release, all 2927
+
+no global track: missed 30, release finds 7 (barrel, overlap, endcap [1, 2, 4] of [11, 5, 14])
+  true pT 3-4 4-5 5-10 >10, missed [25, 4, 1, 0] release [4, 2, 1, 0]
+  release objects by (global fit, matched stations) {(0, 3): 2, (0, 4): 2, (1, 2): 2, (1, 3): 1}
+  nearest fixed L1 dR, <0.025, 0.025-0.05, 0.05-0.2, beyond: missed [15, 0, 2, 13] release found [7, 0, 0, 0]
+  DT/CSC stations crossed in simulation: missed {0: 8, 1: 2, 2: 2, 3: 3, 4: 14, 5: 1} release found {2: 1, 4: 6}
+
+no segment in path: missed 286, release finds 10 (barrel, overlap, endcap [7, 3, 0] of [222, 63, 1])
+  true pT 3-4 4-5 5-10 >10, missed [262, 20, 4, 0] release [9, 1, 0, 0]
+  release objects by (global fit, matched stations) {(0, 1): 4, (0, 2): 1, (1, 1): 3, (1, 2): 2}
+  nearest fixed L1 dR, <0.025, 0.025-0.05, 0.05-0.2, beyond: missed [34, 0, 1, 251] release found [10, 0, 0, 0]
+  DT/CSC stations crossed in simulation: missed {0: 160, 1: 61, 2: 46, 3: 15, 4: 4} release found {1: 2, 2: 6, 3: 2}
+
+segments near, none own: missed 12, release finds 1 (barrel, overlap, endcap [1, 0, 0] of [7, 4, 1])
+  true pT 3-4 4-5 5-10 >10, missed [10, 2, 0, 0] release [1, 0, 0, 0]
+  release objects by (global fit, matched stations) {(1, 2): 1}
+  nearest fixed L1 dR, <0.025, 0.025-0.05, 0.05-0.2, beyond: missed [6, 0, 0, 6] release found [1, 0, 0, 0]
+  DT/CSC stations crossed in simulation: missed {0: 4, 1: 2, 2: 4, 3: 1, 4: 1} release found {2: 1}
+
+own segment fails a cut: missed 58, release finds 24 (barrel, overlap, endcap [14, 7, 3] of [30, 20, 8])
+  true pT 3-4 4-5 5-10 >10, missed [36, 6, 14, 2] release [16, 3, 5, 0]
+  release objects by (global fit, matched stations) {(0, 1): 2, (0, 2): 3, (0, 3): 1, (1, 1): 11, (1, 2): 5, (1, 4): 2}
+  nearest fixed L1 dR, <0.025, 0.025-0.05, 0.05-0.2, beyond: missed [28, 0, 2, 28] release found [24, 0, 0, 0]
+  DT/CSC stations crossed in simulation: missed {1: 6, 2: 27, 3: 15, 4: 10} release found {1: 2, 2: 11, 3: 7, 4: 4}
+
+endcap, one station: missed 20, release finds 16 (barrel, overlap, endcap [0, 0, 16] of [0, 0, 20])
+  true pT 3-4 4-5 5-10 >10, missed [10, 7, 3, 0] release [9, 4, 3, 0]
+  release objects by (global fit, matched stations) {(0, 1): 2, (0, 2): 2, (0, 4): 2, (1, 1): 1, (1, 2): 1, (1, 3): 3, (1, 4): 5}
+  nearest fixed L1 dR, <0.025, 0.025-0.05, 0.05-0.2, beyond: missed [17, 0, 1, 2] release found [16, 0, 0, 0]
+  DT/CSC stations crossed in simulation: missed {2: 2, 3: 4, 4: 14} release found {2: 2, 3: 3, 4: 11}
+
+track passes, no L1 match: missed 312, release finds 5 (barrel, overlap, endcap [0, 0, 5] of [113, 81, 118])
+  true pT 3-4 4-5 5-10 >10, missed [162, 73, 56, 21] release [2, 2, 0, 1]
+  release objects by (global fit, matched stations) {(0, 4): 1, (1, 3): 1, (1, 4): 3}
+  nearest fixed L1 dR, <0.025, 0.025-0.05, 0.05-0.2, beyond: missed [0, 2, 33, 277] release found [0, 2, 1, 2]
+  DT/CSC stations crossed in simulation: missed {0: 2, 1: 35, 2: 75, 3: 76, 4: 123, 5: 1} release found {3: 1, 4: 4}
+END ok

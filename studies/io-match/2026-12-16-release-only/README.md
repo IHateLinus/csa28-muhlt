@@ -43,3 +43,9 @@ MinBias has few tracks above 5 GeV, so the fakes at high pT need a jet sample.
 
 ## Later, 12:10 PT. Station rule CHECKED
 Blind recompute with its own matching code, reviews/check-station-rule-2026-12-16. All station rule counts agree, muon by muon, except 2 even muons where my count followed only one of two tracks. Corrected even counts, one station in barrel and overlap at all pT 2945, below 5 GeV 2906, one station everywhere below 5 GeV 2915. The causes and the stop-early numbers were not recomputed. A. Yagil chose one station in barrel and overlap, two in the endcap (16 Dec, "last row makes sense indeed. yes for 1A").
+
+## Later, 13:00 PT. Does the release find the muons we still miss? NOT CHECKED
+His question, "how does the current release find these" (the 312 without L1 match and the 286 with no segment in the path). code/missed_vs_release.py, out/missed_vs_release.txt. Odd BsToMuMu, new z table, station rule, standalone pT > 5, fixed L1.
+Mostly it does not. Of our 718 missed muons it finds 63. 5 of the 312, 10 of the 286, 24 of 58 whose own segment fails a cut, 16 of 20 endcap tracks with one station, 7 of 30 without a global track, 1 of 12 other.
+Reason for the 312. Its track search starts from the same L1 muons. Reason for the 286. 160 cross no DT or CSC station in simulation, 251 have no fixed L1 muon within 0.2.
+How it gets the few it finds was not traced.
