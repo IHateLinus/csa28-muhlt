@@ -1,0 +1,589 @@
+setup,sample,region,pt,found,muons
+today,BsToMuMu,barrel,3-4,28,402
+today,BsToMuMu,barrel,4-5,73,278
+today,BsToMuMu,barrel,5-10,184,512
+today,BsToMuMu,barrel,>10,51,185
+today,BsToMuMu,overlap,3-4,73,224
+today,BsToMuMu,overlap,4-5,100,135
+today,BsToMuMu,overlap,5-10,191,258
+today,BsToMuMu,overlap,>10,57,77
+today,BsToMuMu,endcap,3-4,322,480
+today,BsToMuMu,endcap,4-5,317,349
+today,BsToMuMu,endcap,5-10,613,645
+today,BsToMuMu,endcap,>10,167,175
+today,EtaBToJpsiJpsi,barrel,3-4,2,25
+today,EtaBToJpsiJpsi,barrel,4-5,4,14
+today,EtaBToJpsiJpsi,barrel,5-10,12,38
+today,EtaBToJpsiJpsi,barrel,>10,8,26
+today,EtaBToJpsiJpsi,overlap,3-4,5,13
+today,EtaBToJpsiJpsi,overlap,4-5,2,7
+today,EtaBToJpsiJpsi,overlap,5-10,8,10
+today,EtaBToJpsiJpsi,overlap,>10,11,15
+today,EtaBToJpsiJpsi,endcap,3-4,13,16
+today,EtaBToJpsiJpsi,endcap,4-5,11,12
+today,EtaBToJpsiJpsi,endcap,5-10,28,31
+today,EtaBToJpsiJpsi,endcap,>10,24,26
+today,SingleMuPt1000,barrel,3-4,0,0
+today,SingleMuPt1000,barrel,4-5,0,0
+today,SingleMuPt1000,barrel,5-10,0,0
+today,SingleMuPt1000,barrel,>10,57,134
+today,SingleMuPt1000,overlap,3-4,0,0
+today,SingleMuPt1000,overlap,4-5,0,0
+today,SingleMuPt1000,overlap,5-10,0,0
+today,SingleMuPt1000,overlap,>10,58,74
+today,SingleMuPt1000,endcap,3-4,0,0
+today,SingleMuPt1000,endcap,4-5,0,0
+today,SingleMuPt1000,endcap,5-10,0,0
+today,SingleMuPt1000,endcap,>10,219,230
+today,Upsilon1S,barrel,3-4,2,12
+today,Upsilon1S,barrel,4-5,2,7
+today,Upsilon1S,barrel,5-10,11,38
+today,Upsilon1S,barrel,>10,12,56
+today,Upsilon1S,overlap,3-4,3,5
+today,Upsilon1S,overlap,4-5,4,10
+today,Upsilon1S,overlap,5-10,15,19
+today,Upsilon1S,overlap,>10,24,30
+today,Upsilon1S,endcap,3-4,9,14
+today,Upsilon1S,endcap,4-5,12,13
+today,Upsilon1S,endcap,5-10,28,31
+today,Upsilon1S,endcap,>10,59,63
+today,WToMuNu,barrel,3-4,0,1
+today,WToMuNu,barrel,4-5,0,0
+today,WToMuNu,barrel,5-10,3,6
+today,WToMuNu,barrel,>10,33,109
+today,WToMuNu,overlap,3-4,0,0
+today,WToMuNu,overlap,4-5,0,0
+today,WToMuNu,overlap,5-10,3,4
+today,WToMuNu,overlap,>10,48,59
+today,WToMuNu,endcap,3-4,0,0
+today,WToMuNu,endcap,4-5,0,1
+today,WToMuNu,endcap,5-10,7,9
+today,WToMuNu,endcap,>10,133,140
+today,ZMM,barrel,3-4,0,1
+today,ZMM,barrel,4-5,0,0
+today,ZMM,barrel,5-10,1,4
+today,ZMM,barrel,>10,75,234
+today,ZMM,overlap,3-4,0,1
+today,ZMM,overlap,4-5,0,0
+today,ZMM,overlap,5-10,0,0
+today,ZMM,overlap,>10,80,107
+today,ZMM,endcap,3-4,2,2
+today,ZMM,endcap,4-5,1,1
+today,ZMM,endcap,5-10,6,6
+today,ZMM,endcap,>10,281,293
+today,ZpToMM_m6000,barrel,3-4,0,0
+today,ZpToMM_m6000,barrel,4-5,0,0
+today,ZpToMM_m6000,barrel,5-10,0,0
+today,ZpToMM_m6000,barrel,>10,33,114
+today,ZpToMM_m6000,overlap,3-4,0,0
+today,ZpToMM_m6000,overlap,4-5,0,0
+today,ZpToMM_m6000,overlap,5-10,0,0
+today,ZpToMM_m6000,overlap,>10,36,45
+today,ZpToMM_m6000,endcap,3-4,0,0
+today,ZpToMM_m6000,endcap,4-5,0,0
+today,ZpToMM_m6000,endcap,5-10,1,1
+today,ZpToMM_m6000,endcap,>10,57,63
+new l1tk nodir,BsToMuMu,barrel,3-4,25,402
+new l1tk nodir,BsToMuMu,barrel,4-5,71,278
+new l1tk nodir,BsToMuMu,barrel,5-10,180,512
+new l1tk nodir,BsToMuMu,barrel,>10,51,185
+new l1tk nodir,BsToMuMu,overlap,3-4,52,224
+new l1tk nodir,BsToMuMu,overlap,4-5,92,135
+new l1tk nodir,BsToMuMu,overlap,5-10,193,258
+new l1tk nodir,BsToMuMu,overlap,>10,62,77
+new l1tk nodir,BsToMuMu,endcap,3-4,394,480
+new l1tk nodir,BsToMuMu,endcap,4-5,313,349
+new l1tk nodir,BsToMuMu,endcap,5-10,600,645
+new l1tk nodir,BsToMuMu,endcap,>10,166,175
+new l1tk nodir,EtaBToJpsiJpsi,barrel,3-4,2,25
+new l1tk nodir,EtaBToJpsiJpsi,barrel,4-5,4,14
+new l1tk nodir,EtaBToJpsiJpsi,barrel,5-10,12,38
+new l1tk nodir,EtaBToJpsiJpsi,barrel,>10,7,26
+new l1tk nodir,EtaBToJpsiJpsi,overlap,3-4,5,13
+new l1tk nodir,EtaBToJpsiJpsi,overlap,4-5,4,7
+new l1tk nodir,EtaBToJpsiJpsi,overlap,5-10,9,10
+new l1tk nodir,EtaBToJpsiJpsi,overlap,>10,11,15
+new l1tk nodir,EtaBToJpsiJpsi,endcap,3-4,13,16
+new l1tk nodir,EtaBToJpsiJpsi,endcap,4-5,10,12
+new l1tk nodir,EtaBToJpsiJpsi,endcap,5-10,28,31
+new l1tk nodir,EtaBToJpsiJpsi,endcap,>10,24,26
+new l1tk nodir,SingleMuPt1000,barrel,3-4,0,0
+new l1tk nodir,SingleMuPt1000,barrel,4-5,0,0
+new l1tk nodir,SingleMuPt1000,barrel,5-10,0,0
+new l1tk nodir,SingleMuPt1000,barrel,>10,56,134
+new l1tk nodir,SingleMuPt1000,overlap,3-4,0,0
+new l1tk nodir,SingleMuPt1000,overlap,4-5,0,0
+new l1tk nodir,SingleMuPt1000,overlap,5-10,0,0
+new l1tk nodir,SingleMuPt1000,overlap,>10,57,74
+new l1tk nodir,SingleMuPt1000,endcap,3-4,0,0
+new l1tk nodir,SingleMuPt1000,endcap,4-5,0,0
+new l1tk nodir,SingleMuPt1000,endcap,5-10,0,0
+new l1tk nodir,SingleMuPt1000,endcap,>10,220,230
+new l1tk nodir,Upsilon1S,barrel,3-4,2,12
+new l1tk nodir,Upsilon1S,barrel,4-5,2,7
+new l1tk nodir,Upsilon1S,barrel,5-10,11,38
+new l1tk nodir,Upsilon1S,barrel,>10,13,56
+new l1tk nodir,Upsilon1S,overlap,3-4,2,5
+new l1tk nodir,Upsilon1S,overlap,4-5,2,10
+new l1tk nodir,Upsilon1S,overlap,5-10,15,19
+new l1tk nodir,Upsilon1S,overlap,>10,24,30
+new l1tk nodir,Upsilon1S,endcap,3-4,12,14
+new l1tk nodir,Upsilon1S,endcap,4-5,12,13
+new l1tk nodir,Upsilon1S,endcap,5-10,29,31
+new l1tk nodir,Upsilon1S,endcap,>10,59,63
+new l1tk nodir,WToMuNu,barrel,3-4,0,1
+new l1tk nodir,WToMuNu,barrel,4-5,0,0
+new l1tk nodir,WToMuNu,barrel,5-10,3,6
+new l1tk nodir,WToMuNu,barrel,>10,33,109
+new l1tk nodir,WToMuNu,overlap,3-4,0,0
+new l1tk nodir,WToMuNu,overlap,4-5,0,0
+new l1tk nodir,WToMuNu,overlap,5-10,3,4
+new l1tk nodir,WToMuNu,overlap,>10,52,59
+new l1tk nodir,WToMuNu,endcap,3-4,0,0
+new l1tk nodir,WToMuNu,endcap,4-5,0,1
+new l1tk nodir,WToMuNu,endcap,5-10,7,9
+new l1tk nodir,WToMuNu,endcap,>10,132,140
+new l1tk nodir,ZMM,barrel,3-4,0,1
+new l1tk nodir,ZMM,barrel,4-5,0,0
+new l1tk nodir,ZMM,barrel,5-10,1,4
+new l1tk nodir,ZMM,barrel,>10,75,234
+new l1tk nodir,ZMM,overlap,3-4,0,1
+new l1tk nodir,ZMM,overlap,4-5,0,0
+new l1tk nodir,ZMM,overlap,5-10,0,0
+new l1tk nodir,ZMM,overlap,>10,81,107
+new l1tk nodir,ZMM,endcap,3-4,2,2
+new l1tk nodir,ZMM,endcap,4-5,1,1
+new l1tk nodir,ZMM,endcap,5-10,6,6
+new l1tk nodir,ZMM,endcap,>10,277,293
+new l1tk nodir,ZpToMM_m6000,barrel,3-4,0,0
+new l1tk nodir,ZpToMM_m6000,barrel,4-5,0,0
+new l1tk nodir,ZpToMM_m6000,barrel,5-10,0,0
+new l1tk nodir,ZpToMM_m6000,barrel,>10,31,114
+new l1tk nodir,ZpToMM_m6000,overlap,3-4,0,0
+new l1tk nodir,ZpToMM_m6000,overlap,4-5,0,0
+new l1tk nodir,ZpToMM_m6000,overlap,5-10,0,0
+new l1tk nodir,ZpToMM_m6000,overlap,>10,36,45
+new l1tk nodir,ZpToMM_m6000,endcap,3-4,0,0
+new l1tk nodir,ZpToMM_m6000,endcap,4-5,0,0
+new l1tk nodir,ZpToMM_m6000,endcap,5-10,1,1
+new l1tk nodir,ZpToMM_m6000,endcap,>10,55,63
+new l1tkfix nodir,BsToMuMu,barrel,3-4,73,402
+new l1tkfix nodir,BsToMuMu,barrel,4-5,199,278
+new l1tkfix nodir,BsToMuMu,barrel,5-10,465,512
+new l1tkfix nodir,BsToMuMu,barrel,>10,168,185
+new l1tkfix nodir,BsToMuMu,overlap,3-4,59,224
+new l1tkfix nodir,BsToMuMu,overlap,4-5,97,135
+new l1tkfix nodir,BsToMuMu,overlap,5-10,223,258
+new l1tkfix nodir,BsToMuMu,overlap,>10,73,77
+new l1tkfix nodir,BsToMuMu,endcap,3-4,394,480
+new l1tkfix nodir,BsToMuMu,endcap,4-5,313,349
+new l1tkfix nodir,BsToMuMu,endcap,5-10,599,645
+new l1tkfix nodir,BsToMuMu,endcap,>10,166,175
+new l1tkfix nodir,EtaBToJpsiJpsi,barrel,3-4,4,25
+new l1tkfix nodir,EtaBToJpsiJpsi,barrel,4-5,10,14
+new l1tkfix nodir,EtaBToJpsiJpsi,barrel,5-10,32,38
+new l1tkfix nodir,EtaBToJpsiJpsi,barrel,>10,24,26
+new l1tkfix nodir,EtaBToJpsiJpsi,overlap,3-4,5,13
+new l1tkfix nodir,EtaBToJpsiJpsi,overlap,4-5,5,7
+new l1tkfix nodir,EtaBToJpsiJpsi,overlap,5-10,9,10
+new l1tkfix nodir,EtaBToJpsiJpsi,overlap,>10,15,15
+new l1tkfix nodir,EtaBToJpsiJpsi,endcap,3-4,13,16
+new l1tkfix nodir,EtaBToJpsiJpsi,endcap,4-5,10,12
+new l1tkfix nodir,EtaBToJpsiJpsi,endcap,5-10,28,31
+new l1tkfix nodir,EtaBToJpsiJpsi,endcap,>10,24,26
+new l1tkfix nodir,SingleMuPt1000,barrel,3-4,0,0
+new l1tkfix nodir,SingleMuPt1000,barrel,4-5,0,0
+new l1tkfix nodir,SingleMuPt1000,barrel,5-10,0,0
+new l1tkfix nodir,SingleMuPt1000,barrel,>10,130,134
+new l1tkfix nodir,SingleMuPt1000,overlap,3-4,0,0
+new l1tkfix nodir,SingleMuPt1000,overlap,4-5,0,0
+new l1tkfix nodir,SingleMuPt1000,overlap,5-10,0,0
+new l1tkfix nodir,SingleMuPt1000,overlap,>10,66,74
+new l1tkfix nodir,SingleMuPt1000,endcap,3-4,0,0
+new l1tkfix nodir,SingleMuPt1000,endcap,4-5,0,0
+new l1tkfix nodir,SingleMuPt1000,endcap,5-10,0,0
+new l1tkfix nodir,SingleMuPt1000,endcap,>10,220,230
+new l1tkfix nodir,Upsilon1S,barrel,3-4,3,12
+new l1tkfix nodir,Upsilon1S,barrel,4-5,6,7
+new l1tkfix nodir,Upsilon1S,barrel,5-10,34,38
+new l1tkfix nodir,Upsilon1S,barrel,>10,55,56
+new l1tkfix nodir,Upsilon1S,overlap,3-4,2,5
+new l1tkfix nodir,Upsilon1S,overlap,4-5,3,10
+new l1tkfix nodir,Upsilon1S,overlap,5-10,15,19
+new l1tkfix nodir,Upsilon1S,overlap,>10,27,30
+new l1tkfix nodir,Upsilon1S,endcap,3-4,12,14
+new l1tkfix nodir,Upsilon1S,endcap,4-5,12,13
+new l1tkfix nodir,Upsilon1S,endcap,5-10,29,31
+new l1tkfix nodir,Upsilon1S,endcap,>10,59,63
+new l1tkfix nodir,WToMuNu,barrel,3-4,0,1
+new l1tkfix nodir,WToMuNu,barrel,4-5,0,0
+new l1tkfix nodir,WToMuNu,barrel,5-10,6,6
+new l1tkfix nodir,WToMuNu,barrel,>10,107,109
+new l1tkfix nodir,WToMuNu,overlap,3-4,0,0
+new l1tkfix nodir,WToMuNu,overlap,4-5,0,0
+new l1tkfix nodir,WToMuNu,overlap,5-10,4,4
+new l1tkfix nodir,WToMuNu,overlap,>10,56,59
+new l1tkfix nodir,WToMuNu,endcap,3-4,0,0
+new l1tkfix nodir,WToMuNu,endcap,4-5,0,1
+new l1tkfix nodir,WToMuNu,endcap,5-10,7,9
+new l1tkfix nodir,WToMuNu,endcap,>10,132,140
+new l1tkfix nodir,ZMM,barrel,3-4,1,1
+new l1tkfix nodir,ZMM,barrel,4-5,0,0
+new l1tkfix nodir,ZMM,barrel,5-10,3,4
+new l1tkfix nodir,ZMM,barrel,>10,219,234
+new l1tkfix nodir,ZMM,overlap,3-4,0,1
+new l1tkfix nodir,ZMM,overlap,4-5,0,0
+new l1tkfix nodir,ZMM,overlap,5-10,0,0
+new l1tkfix nodir,ZMM,overlap,>10,101,107
+new l1tkfix nodir,ZMM,endcap,3-4,2,2
+new l1tkfix nodir,ZMM,endcap,4-5,1,1
+new l1tkfix nodir,ZMM,endcap,5-10,6,6
+new l1tkfix nodir,ZMM,endcap,>10,277,293
+new l1tkfix nodir,ZpToMM_m6000,barrel,3-4,0,0
+new l1tkfix nodir,ZpToMM_m6000,barrel,4-5,0,0
+new l1tkfix nodir,ZpToMM_m6000,barrel,5-10,0,0
+new l1tkfix nodir,ZpToMM_m6000,barrel,>10,105,114
+new l1tkfix nodir,ZpToMM_m6000,overlap,3-4,0,0
+new l1tkfix nodir,ZpToMM_m6000,overlap,4-5,0,0
+new l1tkfix nodir,ZpToMM_m6000,overlap,5-10,0,0
+new l1tkfix nodir,ZpToMM_m6000,overlap,>10,40,45
+new l1tkfix nodir,ZpToMM_m6000,endcap,3-4,0,0
+new l1tkfix nodir,ZpToMM_m6000,endcap,4-5,0,0
+new l1tkfix nodir,ZpToMM_m6000,endcap,5-10,1,1
+new l1tkfix nodir,ZpToMM_m6000,endcap,>10,55,63
+new noL1 nodir,BsToMuMu,barrel,3-4,97,402
+new noL1 nodir,BsToMuMu,barrel,4-5,213,278
+new noL1 nodir,BsToMuMu,barrel,5-10,480,512
+new noL1 nodir,BsToMuMu,barrel,>10,175,185
+new noL1 nodir,BsToMuMu,overlap,3-4,77,224
+new noL1 nodir,BsToMuMu,overlap,4-5,110,135
+new noL1 nodir,BsToMuMu,overlap,5-10,235,258
+new noL1 nodir,BsToMuMu,overlap,>10,77,77
+new noL1 nodir,BsToMuMu,endcap,3-4,453,480
+new noL1 nodir,BsToMuMu,endcap,4-5,340,349
+new noL1 nodir,BsToMuMu,endcap,5-10,623,645
+new noL1 nodir,BsToMuMu,endcap,>10,174,175
+new noL1 nodir,EtaBToJpsiJpsi,barrel,3-4,6,25
+new noL1 nodir,EtaBToJpsiJpsi,barrel,4-5,11,14
+new noL1 nodir,EtaBToJpsiJpsi,barrel,5-10,35,38
+new noL1 nodir,EtaBToJpsiJpsi,barrel,>10,24,26
+new noL1 nodir,EtaBToJpsiJpsi,overlap,3-4,6,13
+new noL1 nodir,EtaBToJpsiJpsi,overlap,4-5,6,7
+new noL1 nodir,EtaBToJpsiJpsi,overlap,5-10,10,10
+new noL1 nodir,EtaBToJpsiJpsi,overlap,>10,15,15
+new noL1 nodir,EtaBToJpsiJpsi,endcap,3-4,15,16
+new noL1 nodir,EtaBToJpsiJpsi,endcap,4-5,11,12
+new noL1 nodir,EtaBToJpsiJpsi,endcap,5-10,31,31
+new noL1 nodir,EtaBToJpsiJpsi,endcap,>10,26,26
+new noL1 nodir,SingleMuPt1000,barrel,3-4,0,0
+new noL1 nodir,SingleMuPt1000,barrel,4-5,0,0
+new noL1 nodir,SingleMuPt1000,barrel,5-10,0,0
+new noL1 nodir,SingleMuPt1000,barrel,>10,132,134
+new noL1 nodir,SingleMuPt1000,overlap,3-4,0,0
+new noL1 nodir,SingleMuPt1000,overlap,4-5,0,0
+new noL1 nodir,SingleMuPt1000,overlap,5-10,0,0
+new noL1 nodir,SingleMuPt1000,overlap,>10,68,74
+new noL1 nodir,SingleMuPt1000,endcap,3-4,0,0
+new noL1 nodir,SingleMuPt1000,endcap,4-5,0,0
+new noL1 nodir,SingleMuPt1000,endcap,5-10,0,0
+new noL1 nodir,SingleMuPt1000,endcap,>10,229,230
+new noL1 nodir,Upsilon1S,barrel,3-4,3,12
+new noL1 nodir,Upsilon1S,barrel,4-5,6,7
+new noL1 nodir,Upsilon1S,barrel,5-10,37,38
+new noL1 nodir,Upsilon1S,barrel,>10,56,56
+new noL1 nodir,Upsilon1S,overlap,3-4,2,5
+new noL1 nodir,Upsilon1S,overlap,4-5,7,10
+new noL1 nodir,Upsilon1S,overlap,5-10,16,19
+new noL1 nodir,Upsilon1S,overlap,>10,29,30
+new noL1 nodir,Upsilon1S,endcap,3-4,13,14
+new noL1 nodir,Upsilon1S,endcap,4-5,13,13
+new noL1 nodir,Upsilon1S,endcap,5-10,31,31
+new noL1 nodir,Upsilon1S,endcap,>10,63,63
+new noL1 nodir,WToMuNu,barrel,3-4,0,1
+new noL1 nodir,WToMuNu,barrel,4-5,0,0
+new noL1 nodir,WToMuNu,barrel,5-10,6,6
+new noL1 nodir,WToMuNu,barrel,>10,108,109
+new noL1 nodir,WToMuNu,overlap,3-4,0,0
+new noL1 nodir,WToMuNu,overlap,4-5,0,0
+new noL1 nodir,WToMuNu,overlap,5-10,4,4
+new noL1 nodir,WToMuNu,overlap,>10,58,59
+new noL1 nodir,WToMuNu,endcap,3-4,0,0
+new noL1 nodir,WToMuNu,endcap,4-5,1,1
+new noL1 nodir,WToMuNu,endcap,5-10,9,9
+new noL1 nodir,WToMuNu,endcap,>10,140,140
+new noL1 nodir,ZMM,barrel,3-4,1,1
+new noL1 nodir,ZMM,barrel,4-5,0,0
+new noL1 nodir,ZMM,barrel,5-10,4,4
+new noL1 nodir,ZMM,barrel,>10,225,234
+new noL1 nodir,ZMM,overlap,3-4,0,1
+new noL1 nodir,ZMM,overlap,4-5,0,0
+new noL1 nodir,ZMM,overlap,5-10,0,0
+new noL1 nodir,ZMM,overlap,>10,104,107
+new noL1 nodir,ZMM,endcap,3-4,2,2
+new noL1 nodir,ZMM,endcap,4-5,1,1
+new noL1 nodir,ZMM,endcap,5-10,6,6
+new noL1 nodir,ZMM,endcap,>10,288,293
+new noL1 nodir,ZpToMM_m6000,barrel,3-4,0,0
+new noL1 nodir,ZpToMM_m6000,barrel,4-5,0,0
+new noL1 nodir,ZpToMM_m6000,barrel,5-10,0,0
+new noL1 nodir,ZpToMM_m6000,barrel,>10,108,114
+new noL1 nodir,ZpToMM_m6000,overlap,3-4,0,0
+new noL1 nodir,ZpToMM_m6000,overlap,4-5,0,0
+new noL1 nodir,ZpToMM_m6000,overlap,5-10,0,0
+new noL1 nodir,ZpToMM_m6000,overlap,>10,41,45
+new noL1 nodir,ZpToMM_m6000,endcap,3-4,0,0
+new noL1 nodir,ZpToMM_m6000,endcap,4-5,0,0
+new noL1 nodir,ZpToMM_m6000,endcap,5-10,1,1
+new noL1 nodir,ZpToMM_m6000,endcap,>10,60,63
+new l1tk dir,BsToMuMu,barrel,3-4,24,402
+new l1tk dir,BsToMuMu,barrel,4-5,69,278
+new l1tk dir,BsToMuMu,barrel,5-10,179,512
+new l1tk dir,BsToMuMu,barrel,>10,51,185
+new l1tk dir,BsToMuMu,overlap,3-4,50,224
+new l1tk dir,BsToMuMu,overlap,4-5,90,135
+new l1tk dir,BsToMuMu,overlap,5-10,189,258
+new l1tk dir,BsToMuMu,overlap,>10,61,77
+new l1tk dir,BsToMuMu,endcap,3-4,390,480
+new l1tk dir,BsToMuMu,endcap,4-5,307,349
+new l1tk dir,BsToMuMu,endcap,5-10,600,645
+new l1tk dir,BsToMuMu,endcap,>10,165,175
+new l1tk dir,EtaBToJpsiJpsi,barrel,3-4,2,25
+new l1tk dir,EtaBToJpsiJpsi,barrel,4-5,4,14
+new l1tk dir,EtaBToJpsiJpsi,barrel,5-10,12,38
+new l1tk dir,EtaBToJpsiJpsi,barrel,>10,7,26
+new l1tk dir,EtaBToJpsiJpsi,overlap,3-4,5,13
+new l1tk dir,EtaBToJpsiJpsi,overlap,4-5,4,7
+new l1tk dir,EtaBToJpsiJpsi,overlap,5-10,9,10
+new l1tk dir,EtaBToJpsiJpsi,overlap,>10,10,15
+new l1tk dir,EtaBToJpsiJpsi,endcap,3-4,12,16
+new l1tk dir,EtaBToJpsiJpsi,endcap,4-5,10,12
+new l1tk dir,EtaBToJpsiJpsi,endcap,5-10,28,31
+new l1tk dir,EtaBToJpsiJpsi,endcap,>10,24,26
+new l1tk dir,SingleMuPt1000,barrel,3-4,0,0
+new l1tk dir,SingleMuPt1000,barrel,4-5,0,0
+new l1tk dir,SingleMuPt1000,barrel,5-10,0,0
+new l1tk dir,SingleMuPt1000,barrel,>10,56,134
+new l1tk dir,SingleMuPt1000,overlap,3-4,0,0
+new l1tk dir,SingleMuPt1000,overlap,4-5,0,0
+new l1tk dir,SingleMuPt1000,overlap,5-10,0,0
+new l1tk dir,SingleMuPt1000,overlap,>10,57,74
+new l1tk dir,SingleMuPt1000,endcap,3-4,0,0
+new l1tk dir,SingleMuPt1000,endcap,4-5,0,0
+new l1tk dir,SingleMuPt1000,endcap,5-10,0,0
+new l1tk dir,SingleMuPt1000,endcap,>10,219,230
+new l1tk dir,Upsilon1S,barrel,3-4,2,12
+new l1tk dir,Upsilon1S,barrel,4-5,2,7
+new l1tk dir,Upsilon1S,barrel,5-10,11,38
+new l1tk dir,Upsilon1S,barrel,>10,13,56
+new l1tk dir,Upsilon1S,overlap,3-4,2,5
+new l1tk dir,Upsilon1S,overlap,4-5,2,10
+new l1tk dir,Upsilon1S,overlap,5-10,15,19
+new l1tk dir,Upsilon1S,overlap,>10,24,30
+new l1tk dir,Upsilon1S,endcap,3-4,12,14
+new l1tk dir,Upsilon1S,endcap,4-5,11,13
+new l1tk dir,Upsilon1S,endcap,5-10,29,31
+new l1tk dir,Upsilon1S,endcap,>10,59,63
+new l1tk dir,WToMuNu,barrel,3-4,0,1
+new l1tk dir,WToMuNu,barrel,4-5,0,0
+new l1tk dir,WToMuNu,barrel,5-10,3,6
+new l1tk dir,WToMuNu,barrel,>10,33,109
+new l1tk dir,WToMuNu,overlap,3-4,0,0
+new l1tk dir,WToMuNu,overlap,4-5,0,0
+new l1tk dir,WToMuNu,overlap,5-10,3,4
+new l1tk dir,WToMuNu,overlap,>10,51,59
+new l1tk dir,WToMuNu,endcap,3-4,0,0
+new l1tk dir,WToMuNu,endcap,4-5,0,1
+new l1tk dir,WToMuNu,endcap,5-10,7,9
+new l1tk dir,WToMuNu,endcap,>10,131,140
+new l1tk dir,ZMM,barrel,3-4,0,1
+new l1tk dir,ZMM,barrel,4-5,0,0
+new l1tk dir,ZMM,barrel,5-10,1,4
+new l1tk dir,ZMM,barrel,>10,75,234
+new l1tk dir,ZMM,overlap,3-4,0,1
+new l1tk dir,ZMM,overlap,4-5,0,0
+new l1tk dir,ZMM,overlap,5-10,0,0
+new l1tk dir,ZMM,overlap,>10,81,107
+new l1tk dir,ZMM,endcap,3-4,2,2
+new l1tk dir,ZMM,endcap,4-5,1,1
+new l1tk dir,ZMM,endcap,5-10,6,6
+new l1tk dir,ZMM,endcap,>10,277,293
+new l1tk dir,ZpToMM_m6000,barrel,3-4,0,0
+new l1tk dir,ZpToMM_m6000,barrel,4-5,0,0
+new l1tk dir,ZpToMM_m6000,barrel,5-10,0,0
+new l1tk dir,ZpToMM_m6000,barrel,>10,31,114
+new l1tk dir,ZpToMM_m6000,overlap,3-4,0,0
+new l1tk dir,ZpToMM_m6000,overlap,4-5,0,0
+new l1tk dir,ZpToMM_m6000,overlap,5-10,0,0
+new l1tk dir,ZpToMM_m6000,overlap,>10,35,45
+new l1tk dir,ZpToMM_m6000,endcap,3-4,0,0
+new l1tk dir,ZpToMM_m6000,endcap,4-5,0,0
+new l1tk dir,ZpToMM_m6000,endcap,5-10,1,1
+new l1tk dir,ZpToMM_m6000,endcap,>10,55,63
+new l1tkfix dir,BsToMuMu,barrel,3-4,72,402
+new l1tkfix dir,BsToMuMu,barrel,4-5,193,278
+new l1tkfix dir,BsToMuMu,barrel,5-10,457,512
+new l1tkfix dir,BsToMuMu,barrel,>10,168,185
+new l1tkfix dir,BsToMuMu,overlap,3-4,57,224
+new l1tkfix dir,BsToMuMu,overlap,4-5,95,135
+new l1tkfix dir,BsToMuMu,overlap,5-10,219,258
+new l1tkfix dir,BsToMuMu,overlap,>10,72,77
+new l1tkfix dir,BsToMuMu,endcap,3-4,390,480
+new l1tkfix dir,BsToMuMu,endcap,4-5,307,349
+new l1tkfix dir,BsToMuMu,endcap,5-10,599,645
+new l1tkfix dir,BsToMuMu,endcap,>10,165,175
+new l1tkfix dir,EtaBToJpsiJpsi,barrel,3-4,4,25
+new l1tkfix dir,EtaBToJpsiJpsi,barrel,4-5,9,14
+new l1tkfix dir,EtaBToJpsiJpsi,barrel,5-10,32,38
+new l1tkfix dir,EtaBToJpsiJpsi,barrel,>10,24,26
+new l1tkfix dir,EtaBToJpsiJpsi,overlap,3-4,5,13
+new l1tkfix dir,EtaBToJpsiJpsi,overlap,4-5,5,7
+new l1tkfix dir,EtaBToJpsiJpsi,overlap,5-10,9,10
+new l1tkfix dir,EtaBToJpsiJpsi,overlap,>10,14,15
+new l1tkfix dir,EtaBToJpsiJpsi,endcap,3-4,12,16
+new l1tkfix dir,EtaBToJpsiJpsi,endcap,4-5,10,12
+new l1tkfix dir,EtaBToJpsiJpsi,endcap,5-10,28,31
+new l1tkfix dir,EtaBToJpsiJpsi,endcap,>10,24,26
+new l1tkfix dir,SingleMuPt1000,barrel,3-4,0,0
+new l1tkfix dir,SingleMuPt1000,barrel,4-5,0,0
+new l1tkfix dir,SingleMuPt1000,barrel,5-10,0,0
+new l1tkfix dir,SingleMuPt1000,barrel,>10,127,134
+new l1tkfix dir,SingleMuPt1000,overlap,3-4,0,0
+new l1tkfix dir,SingleMuPt1000,overlap,4-5,0,0
+new l1tkfix dir,SingleMuPt1000,overlap,5-10,0,0
+new l1tkfix dir,SingleMuPt1000,overlap,>10,66,74
+new l1tkfix dir,SingleMuPt1000,endcap,3-4,0,0
+new l1tkfix dir,SingleMuPt1000,endcap,4-5,0,0
+new l1tkfix dir,SingleMuPt1000,endcap,5-10,0,0
+new l1tkfix dir,SingleMuPt1000,endcap,>10,219,230
+new l1tkfix dir,Upsilon1S,barrel,3-4,3,12
+new l1tkfix dir,Upsilon1S,barrel,4-5,6,7
+new l1tkfix dir,Upsilon1S,barrel,5-10,34,38
+new l1tkfix dir,Upsilon1S,barrel,>10,54,56
+new l1tkfix dir,Upsilon1S,overlap,3-4,2,5
+new l1tkfix dir,Upsilon1S,overlap,4-5,3,10
+new l1tkfix dir,Upsilon1S,overlap,5-10,15,19
+new l1tkfix dir,Upsilon1S,overlap,>10,27,30
+new l1tkfix dir,Upsilon1S,endcap,3-4,12,14
+new l1tkfix dir,Upsilon1S,endcap,4-5,11,13
+new l1tkfix dir,Upsilon1S,endcap,5-10,29,31
+new l1tkfix dir,Upsilon1S,endcap,>10,59,63
+new l1tkfix dir,WToMuNu,barrel,3-4,0,1
+new l1tkfix dir,WToMuNu,barrel,4-5,0,0
+new l1tkfix dir,WToMuNu,barrel,5-10,6,6
+new l1tkfix dir,WToMuNu,barrel,>10,107,109
+new l1tkfix dir,WToMuNu,overlap,3-4,0,0
+new l1tkfix dir,WToMuNu,overlap,4-5,0,0
+new l1tkfix dir,WToMuNu,overlap,5-10,4,4
+new l1tkfix dir,WToMuNu,overlap,>10,55,59
+new l1tkfix dir,WToMuNu,endcap,3-4,0,0
+new l1tkfix dir,WToMuNu,endcap,4-5,0,1
+new l1tkfix dir,WToMuNu,endcap,5-10,7,9
+new l1tkfix dir,WToMuNu,endcap,>10,131,140
+new l1tkfix dir,ZMM,barrel,3-4,1,1
+new l1tkfix dir,ZMM,barrel,4-5,0,0
+new l1tkfix dir,ZMM,barrel,5-10,3,4
+new l1tkfix dir,ZMM,barrel,>10,216,234
+new l1tkfix dir,ZMM,overlap,3-4,0,1
+new l1tkfix dir,ZMM,overlap,4-5,0,0
+new l1tkfix dir,ZMM,overlap,5-10,0,0
+new l1tkfix dir,ZMM,overlap,>10,101,107
+new l1tkfix dir,ZMM,endcap,3-4,2,2
+new l1tkfix dir,ZMM,endcap,4-5,1,1
+new l1tkfix dir,ZMM,endcap,5-10,6,6
+new l1tkfix dir,ZMM,endcap,>10,277,293
+new l1tkfix dir,ZpToMM_m6000,barrel,3-4,0,0
+new l1tkfix dir,ZpToMM_m6000,barrel,4-5,0,0
+new l1tkfix dir,ZpToMM_m6000,barrel,5-10,0,0
+new l1tkfix dir,ZpToMM_m6000,barrel,>10,105,114
+new l1tkfix dir,ZpToMM_m6000,overlap,3-4,0,0
+new l1tkfix dir,ZpToMM_m6000,overlap,4-5,0,0
+new l1tkfix dir,ZpToMM_m6000,overlap,5-10,0,0
+new l1tkfix dir,ZpToMM_m6000,overlap,>10,38,45
+new l1tkfix dir,ZpToMM_m6000,endcap,3-4,0,0
+new l1tkfix dir,ZpToMM_m6000,endcap,4-5,0,0
+new l1tkfix dir,ZpToMM_m6000,endcap,5-10,1,1
+new l1tkfix dir,ZpToMM_m6000,endcap,>10,55,63
+new noL1 dir,BsToMuMu,barrel,3-4,95,402
+new noL1 dir,BsToMuMu,barrel,4-5,207,278
+new noL1 dir,BsToMuMu,barrel,5-10,472,512
+new noL1 dir,BsToMuMu,barrel,>10,174,185
+new noL1 dir,BsToMuMu,overlap,3-4,75,224
+new noL1 dir,BsToMuMu,overlap,4-5,108,135
+new noL1 dir,BsToMuMu,overlap,5-10,230,258
+new noL1 dir,BsToMuMu,overlap,>10,76,77
+new noL1 dir,BsToMuMu,endcap,3-4,449,480
+new noL1 dir,BsToMuMu,endcap,4-5,334,349
+new noL1 dir,BsToMuMu,endcap,5-10,622,645
+new noL1 dir,BsToMuMu,endcap,>10,173,175
+new noL1 dir,EtaBToJpsiJpsi,barrel,3-4,6,25
+new noL1 dir,EtaBToJpsiJpsi,barrel,4-5,10,14
+new noL1 dir,EtaBToJpsiJpsi,barrel,5-10,34,38
+new noL1 dir,EtaBToJpsiJpsi,barrel,>10,24,26
+new noL1 dir,EtaBToJpsiJpsi,overlap,3-4,6,13
+new noL1 dir,EtaBToJpsiJpsi,overlap,4-5,6,7
+new noL1 dir,EtaBToJpsiJpsi,overlap,5-10,10,10
+new noL1 dir,EtaBToJpsiJpsi,overlap,>10,14,15
+new noL1 dir,EtaBToJpsiJpsi,endcap,3-4,14,16
+new noL1 dir,EtaBToJpsiJpsi,endcap,4-5,11,12
+new noL1 dir,EtaBToJpsiJpsi,endcap,5-10,31,31
+new noL1 dir,EtaBToJpsiJpsi,endcap,>10,26,26
+new noL1 dir,SingleMuPt1000,barrel,3-4,0,0
+new noL1 dir,SingleMuPt1000,barrel,4-5,0,0
+new noL1 dir,SingleMuPt1000,barrel,5-10,0,0
+new noL1 dir,SingleMuPt1000,barrel,>10,129,134
+new noL1 dir,SingleMuPt1000,overlap,3-4,0,0
+new noL1 dir,SingleMuPt1000,overlap,4-5,0,0
+new noL1 dir,SingleMuPt1000,overlap,5-10,0,0
+new noL1 dir,SingleMuPt1000,overlap,>10,68,74
+new noL1 dir,SingleMuPt1000,endcap,3-4,0,0
+new noL1 dir,SingleMuPt1000,endcap,4-5,0,0
+new noL1 dir,SingleMuPt1000,endcap,5-10,0,0
+new noL1 dir,SingleMuPt1000,endcap,>10,228,230
+new noL1 dir,Upsilon1S,barrel,3-4,3,12
+new noL1 dir,Upsilon1S,barrel,4-5,6,7
+new noL1 dir,Upsilon1S,barrel,5-10,37,38
+new noL1 dir,Upsilon1S,barrel,>10,55,56
+new noL1 dir,Upsilon1S,overlap,3-4,2,5
+new noL1 dir,Upsilon1S,overlap,4-5,7,10
+new noL1 dir,Upsilon1S,overlap,5-10,16,19
+new noL1 dir,Upsilon1S,overlap,>10,29,30
+new noL1 dir,Upsilon1S,endcap,3-4,12,14
+new noL1 dir,Upsilon1S,endcap,4-5,11,13
+new noL1 dir,Upsilon1S,endcap,5-10,31,31
+new noL1 dir,Upsilon1S,endcap,>10,63,63
+new noL1 dir,WToMuNu,barrel,3-4,0,1
+new noL1 dir,WToMuNu,barrel,4-5,0,0
+new noL1 dir,WToMuNu,barrel,5-10,6,6
+new noL1 dir,WToMuNu,barrel,>10,108,109
+new noL1 dir,WToMuNu,overlap,3-4,0,0
+new noL1 dir,WToMuNu,overlap,4-5,0,0
+new noL1 dir,WToMuNu,overlap,5-10,4,4
+new noL1 dir,WToMuNu,overlap,>10,57,59
+new noL1 dir,WToMuNu,endcap,3-4,0,0
+new noL1 dir,WToMuNu,endcap,4-5,1,1
+new noL1 dir,WToMuNu,endcap,5-10,9,9
+new noL1 dir,WToMuNu,endcap,>10,139,140
+new noL1 dir,ZMM,barrel,3-4,1,1
+new noL1 dir,ZMM,barrel,4-5,0,0
+new noL1 dir,ZMM,barrel,5-10,4,4
+new noL1 dir,ZMM,barrel,>10,222,234
+new noL1 dir,ZMM,overlap,3-4,0,1
+new noL1 dir,ZMM,overlap,4-5,0,0
+new noL1 dir,ZMM,overlap,5-10,0,0
+new noL1 dir,ZMM,overlap,>10,104,107
+new noL1 dir,ZMM,endcap,3-4,2,2
+new noL1 dir,ZMM,endcap,4-5,1,1
+new noL1 dir,ZMM,endcap,5-10,6,6
+new noL1 dir,ZMM,endcap,>10,288,293
+new noL1 dir,ZpToMM_m6000,barrel,3-4,0,0
+new noL1 dir,ZpToMM_m6000,barrel,4-5,0,0
+new noL1 dir,ZpToMM_m6000,barrel,5-10,0,0
+new noL1 dir,ZpToMM_m6000,barrel,>10,107,114
+new noL1 dir,ZpToMM_m6000,overlap,3-4,0,0
+new noL1 dir,ZpToMM_m6000,overlap,4-5,0,0
+new noL1 dir,ZpToMM_m6000,overlap,5-10,0,0
+new noL1 dir,ZpToMM_m6000,overlap,>10,39,45
+new noL1 dir,ZpToMM_m6000,endcap,3-4,0,0
+new noL1 dir,ZpToMM_m6000,endcap,4-5,0,0
+new noL1 dir,ZpToMM_m6000,endcap,5-10,1,1
+new noL1 dir,ZpToMM_m6000,endcap,>10,59,63
