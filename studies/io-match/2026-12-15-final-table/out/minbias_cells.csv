@@ -1,0 +1,104 @@
+path,kind,region,pt,objects
+N all,fake,barrel,3-4,19
+N all,fake,barrel,4-5,21
+N all,fake,barrel,5-10,13
+N all,fake,endcap,3-4,285
+N all,fake,endcap,4-5,36
+N all,fake,endcap,5-10,12
+N all,fake,endcap,>10,2
+N all,fake,overlap,3-4,10
+N all,fake,overlap,4-5,9
+N all,fake,overlap,5-10,3
+N all,real,barrel,3-4,10
+N all,real,barrel,4-5,21
+N all,real,barrel,5-10,34
+N all,real,barrel,>10,1
+N all,real,endcap,3-4,87
+N all,real,endcap,4-5,20
+N all,real,endcap,5-10,27
+N all,real,endcap,>10,6
+N all,real,overlap,3-4,31
+N all,real,overlap,4-5,5
+N all,real,overlap,5-10,13
+N all,real,overlap,>10,2
+N trigger,fake,barrel,3-4,2
+N trigger,fake,barrel,4-5,4
+N trigger,fake,barrel,5-10,1
+N trigger,fake,endcap,3-4,88
+N trigger,fake,endcap,4-5,11
+N trigger,fake,endcap,5-10,5
+N trigger,fake,overlap,3-4,2
+N trigger,fake,overlap,4-5,4
+N trigger,fake,overlap,5-10,2
+N trigger,real,barrel,3-4,4
+N trigger,real,barrel,4-5,10
+N trigger,real,barrel,5-10,11
+N trigger,real,endcap,3-4,79
+N trigger,real,endcap,4-5,18
+N trigger,real,endcap,5-10,26
+N trigger,real,endcap,>10,6
+N trigger,real,overlap,3-4,21
+N trigger,real,overlap,4-5,5
+N trigger,real,overlap,5-10,12
+N trigger,real,overlap,>10,1
+N trigger fix,fake,barrel,3-4,4
+N trigger fix,fake,barrel,4-5,10
+N trigger fix,fake,barrel,5-10,3
+N trigger fix,fake,endcap,3-4,88
+N trigger fix,fake,endcap,4-5,11
+N trigger fix,fake,endcap,5-10,5
+N trigger fix,fake,overlap,3-4,2
+N trigger fix,fake,overlap,4-5,4
+N trigger fix,fake,overlap,5-10,2
+N trigger fix,real,barrel,3-4,9
+N trigger fix,real,barrel,4-5,21
+N trigger fix,real,barrel,5-10,33
+N trigger fix,real,barrel,>10,1
+N trigger fix,real,endcap,3-4,79
+N trigger fix,real,endcap,4-5,18
+N trigger fix,real,endcap,5-10,26
+N trigger fix,real,endcap,>10,6
+N trigger fix,real,overlap,3-4,23
+N trigger fix,real,overlap,4-5,5
+N trigger fix,real,overlap,5-10,12
+N trigger fix,real,overlap,>10,2
+R,fake,barrel,3-4,10
+R,fake,barrel,4-5,8
+R,fake,barrel,5-10,2
+R,fake,endcap,3-4,119
+R,fake,endcap,4-5,46
+R,fake,endcap,5-10,15
+R,fake,overlap,3-4,6
+R,fake,overlap,4-5,9
+R,fake,overlap,5-10,3
+R,real,barrel,3-4,5
+R,real,barrel,4-5,9
+R,real,barrel,5-10,10
+R,real,endcap,3-4,40
+R,real,endcap,4-5,19
+R,real,endcap,5-10,25
+R,real,endcap,>10,6
+R,real,overlap,3-4,13
+R,real,overlap,4-5,7
+R,real,overlap,5-10,11
+R fix,fake,barrel,3-4,18
+R fix,fake,barrel,4-5,19
+R fix,fake,barrel,5-10,6
+R fix,fake,endcap,3-4,125
+R fix,fake,endcap,4-5,49
+R fix,fake,endcap,5-10,15
+R fix,fake,overlap,3-4,10
+R fix,fake,overlap,4-5,13
+R fix,fake,overlap,5-10,4
+R fix,real,barrel,3-4,11
+R fix,real,barrel,4-5,23
+R fix,real,barrel,5-10,36
+R fix,real,barrel,>10,1
+R fix,real,endcap,3-4,42
+R fix,real,endcap,4-5,19
+R fix,real,endcap,5-10,25
+R fix,real,endcap,>10,6
+R fix,real,overlap,3-4,18
+R fix,real,overlap,4-5,6
+R fix,real,overlap,5-10,11
+R fix,real,overlap,>10,1

@@ -1,0 +1,11 @@
+path,events,quantity,count,per_event,error
+R,2750,real objects,145,0.0527,0.0044
+R,2750,fake objects,218,0.0793,0.006
+R fix,2750,real objects,199,0.0724,0.0051
+R fix,2750,fake objects,259,0.0942,0.0064
+N all,2750,real objects,257,0.0935,0.0058
+N all,2750,fake objects,410,0.1491,0.0074
+N trigger,2750,real objects,193,0.0702,0.0051
+N trigger,2750,fake objects,119,0.0433,0.004
+N trigger fix,2750,real objects,235,0.0855,0.0055
+N trigger fix,2750,fake objects,129,0.0469,0.0042
