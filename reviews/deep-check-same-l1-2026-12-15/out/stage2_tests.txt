@@ -1,0 +1,107 @@
+columns: name | Bs A | Bs B | Z A | Z B | fakes | paired difference | events with >= 1 fake
+== 0 baseline (odd events)
+baseline | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+  paired bootstrap over events of (A-B) fakes per event: 16-84% 0.0305 0.0422, 2.5-97.5% 0.0251 0.0476
+  barrel: fakes A 20 B 5, A-B per event 0.0055 +- 0.0016
+  overlap: fakes A 18 B 8, A-B per event 0.0036 +- 0.0014
+  endcap: fakes A 180 B 105, A-B per event 0.0273 +- 0.0052
+  fakes common to A and B (dR<0.01): A side 63 of 218, B side 63 of 118; A only 155, B only 55
+  A fakes: nearest general track (pt>2) within 0.01: 213 ; that track has >=2 stations after pull cut: 94 ; after pull and direction: 66 ; A fake within 0.025 of an L1: 212 ; within 0.05: 217
+  A fakes by type bits (global=2, tracker=4, standalone=8): {np.int64(4): np.int64(61), np.int64(12): np.int64(43), np.int64(14): np.int64(114)}  |eta|>2.4: 0  B fakes |eta|>2.4: 0
+  A fakes pt 3-4/4-5/5-10/>10: [135  63  20   0]  B fakes: [94 19  5  0]
+  B fakes by hit truth: muon 2 decay to muon 61 no particle 28 other 27
+  A fakes by hit truth of the nearest general track (those with one): muon 1 decay to muon 56 no particle 25 other 131
+== 1 L1 requirement
+  BsToMuMu: L1 tracker muons 23350, pt exactly <= 2.0: 366, min pt 2.0, quality values {np.int64(1): np.int64(14268), np.int64(3): np.int64(755), np.int64(7): np.int64(1736), np.int64(15): np.int64(6591)}
+  BsToMuMu: A objects pt>3 odd 2819: within 0.025 of an L1 2788, within 0.02 2785, in the window |deta|<0.035,|dphi|<0.02 2796, beyond 0.05 11, beyond 0.3 1
+  BsToMuMu: odd events with no L2 muon 773 of 2542; A objects (any pt) in them 0; L1 tracker muons in them 2865; B objects in them 165; A pt>3 objects in events with L2 2819
+  MinBias: L1 tracker muons 14322, pt exactly <= 2.0: 344, min pt 2.0, quality values {np.int64(1): np.int64(11001), np.int64(3): np.int64(266), np.int64(7): np.int64(1046), np.int64(15): np.int64(2009)}
+  MinBias: A objects pt>3 odd 363: within 0.025 of an L1 356, within 0.02 355, in the window |deta|<0.035,|dphi|<0.02 359, beyond 0.05 1, beyond 0.3 0
+  MinBias: odd events with no L2 muon 2264 of 2750; A objects (any pt) in them 0; L1 tracker muons in them 5185; B objects in them 104; A pt>3 objects in events with L2 363
+A restricted to dR<0.025 of an L1 | 2171/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 212 B 118 of 2750 ev | A-B per event 0.0342 +- 0.0056 | events with fake A 183 B 114
+B with the window |deta|<0.035,|dphi|<0.02 in place of dR | 2176/3720 | 2176/3720 | 446/649 | 443/649 | fakes A 218 B 120 of 2750 ev | A-B per event 0.0356 +- 0.0057 | events with fake A 187 B 116
+B only in events with >= 1 L2 muon | 2176/3720 | 2060/3720 | 446/649 | 441/649 | fakes A 218 B 67 of 2750 ev | A-B per event 0.0549 +- 0.0050 | events with fake A 187 B 64
+B with |dxy| < 0.2 cm | 2176/3720 | 2165/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+B L1 dR < 0.01 | 2176/3720 | 2160/3720 | 446/649 | 443/649 | fakes A 218 B 116 of 2750 ev | A-B per event 0.0371 +- 0.0058 | events with fake A 187 B 112
+B L1 dR < 0.015 | 2176/3720 | 2174/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+B L1 dR < 0.02 | 2176/3720 | 2174/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+B L1 dR < 0.03 | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 218 B 121 of 2750 ev | A-B per event 0.0353 +- 0.0057 | events with fake A 187 B 117
+B L1 dR < 0.04 | 2176/3720 | 2176/3720 | 446/649 | 443/649 | fakes A 218 B 123 of 2750 ev | A-B per event 0.0345 +- 0.0057 | events with fake A 187 B 119
+B L1 dR < 0.05 | 2176/3720 | 2177/3720 | 446/649 | 443/649 | fakes A 218 B 123 of 2750 ev | A-B per event 0.0345 +- 0.0057 | events with fake A 187 B 119
+B L1 dR < 0.1 | 2176/3720 | 2182/3720 | 446/649 | 443/649 | fakes A 218 B 128 of 2750 ev | A-B per event 0.0327 +- 0.0058 | events with fake A 187 B 123
+B L1 dR < 0.3 | 2176/3720 | 2228/3720 | 446/649 | 443/649 | fakes A 218 B 146 of 2750 ev | A-B per event 0.0262 +- 0.0060 | events with fake A 187 B 138
+B L1 dR < None | 2176/3720 | 3015/3720 | 446/649 | 628/649 | fakes A 218 B 398 of 2750 ev | A-B per event -0.0655 +- 0.0083 | events with fake A 187 B 364
+== 2 tuning: direction quantile and L1 dR, odd and even events
+B ns_pull | 2176/3720 | 2199/3720 | 446/649 | 443/649 | fakes A 218 B 170 of 2750 ev | A-B per event 0.0175 +- 0.0056 | events with fake A 187 B 166
+B ns_q0.999 | 2176/3720 | 2195/3720 | 446/649 | 443/649 | fakes A 218 B 141 of 2750 ev | A-B per event 0.0280 +- 0.0055 | events with fake A 187 B 137
+B ns_q0.995 | 2176/3720 | 2193/3720 | 446/649 | 443/649 | fakes A 218 B 132 of 2750 ev | A-B per event 0.0313 +- 0.0056 | events with fake A 187 B 128
+B ns_q0.99 | 2176/3720 | 2189/3720 | 446/649 | 443/649 | fakes A 218 B 120 of 2750 ev | A-B per event 0.0356 +- 0.0057 | events with fake A 187 B 116
+B ns_q0.98 | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+B ns_q0.95 | 2176/3720 | 2133/3720 | 446/649 | 437/649 | fakes A 218 B 102 of 2750 ev | A-B per event 0.0422 +- 0.0057 | events with fake A 187 B 98
+B ns_q0.98_oddderived | 2176/3720 | 2182/3720 | 446/649 | 442/649 | fakes A 218 B 117 of 2750 ev | A-B per event 0.0367 +- 0.0057 | events with fake A 187 B 113
+  even events (MinBias even events were used in no derivation; signal even events derived the cuts)
+baseline on EVEN events | 2122/3676 | 2171/3676 | 418/597 | 416/597 | fakes A 262 B 129 of 2750 ev | A-B per event 0.0484 +- 0.0061 | events with fake A 225 B 124
+EVEN events, direction cut derived on odd | 2122/3676 | 2176/3676 | 418/597 | 418/597 | fakes A 262 B 128 of 2750 ev | A-B per event 0.0487 +- 0.0061 | events with fake A 225 B 124
+== 3 found rule
+found dR < 0.01 | 2174/3720 | 2171/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+found dR < 0.02 | 2175/3720 | 2173/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+found dR < 0.03 | 2176/3720 | 2174/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+found dR < 0.1 | 2178/3720 | 2176/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+found one object per muon (one to one) | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+  BsToMuMu: B objects with hit truth = signal muon (trk_tp>=0): 2198 of 2557; true muons found by dR 2175
+  BsToMuMu A: objects 2819, within 0.05 of a true muon 2182, true muons with 2 or more objects 6, extra objects 6
+  BsToMuMu B: objects 2557, within 0.05 of a true muon 2176, true muons with 2 or more objects 1, extra objects 1
+  ZMM: B objects with hit truth = signal muon (trk_tp>=0): 443 of 499; true muons found by dR 443
+  ZMM A: objects 556, within 0.05 of a true muon 446, true muons with 2 or more objects 0, extra objects 0
+  ZMM B: objects 499, within 0.05 of a true muon 443, true muons with 2 or more objects 0, extra objects 0
+== 4 fake rule
+truth pt > 0.5, in-time | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 215 B 118 of 2750 ev | A-B per event 0.0353 +- 0.0057 | events with fake A 185 B 114
+truth pt > 2, all bunch crossings | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+truth pt > 3, in-time | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 220 B 122 of 2750 ev | A-B per event 0.0356 +- 0.0058 | events with fake A 188 B 117
+truth prompt only (r < 1 cm), pt > 2: decays in flight are fakes | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 226 B 136 of 2750 ev | A-B per event 0.0327 +- 0.0059 | events with fake A 194 B 131
+truth r < 100 cm, pt > 2 | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+fake dR 0.02 | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 225 B 132 of 2750 ev | A-B per event 0.0338 +- 0.0059 | events with fake A 193 B 127
+fake dR 0.1 | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 208 B 106 of 2750 ev | A-B per event 0.0371 +- 0.0057 | events with fake A 180 B 103
+all objects count (no truth) | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 363 B 310 of 2750 ev | A-B per event 0.0193 +- 0.0067 | events with fake A 305 B 288
+objects |eta| < 2.4 only | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 218 B 118 of 2750 ev | A-B per event 0.0364 +- 0.0057 | events with fake A 187 B 114
+objects and true muons pt > 4 | 1745/2614 | 1704/2614 | 444/645 | 441/645 | fakes A 83 B 24 of 2750 ev | A-B per event 0.0215 +- 0.0029 | events with fake A 78 B 24
+objects and true muons pt > 5 | 1252/1852 | 1234/1852 | 443/644 | 440/644 | fakes A 20 B 5 of 2750 ev | A-B per event 0.0055 +- 0.0014 | events with fake A 20 B 5
+objects and true muons pt > 8 | 467/718 | 468/718 | 437/637 | 434/637 | fakes A 2 B 0 of 2750 ev | A-B per event 0.0007 +- 0.0005 | events with fake A 2 B 0
+objects closer than 0.05 to a higher-pt object of the same method removed | 2176/3720 | 2175/3720 | 446/649 | 443/649 | fakes A 216 B 118 of 2750 ev | A-B per event 0.0356 +- 0.0057 | events with fake A 187 B 114
+  BsToMuMu A: objects 2819, removed as duplicates within 0.05: 7, within 0.01: 0
+  BsToMuMu B: objects 2557, removed as duplicates within 0.05: 1, within 0.01: 1
+  MinBias A: objects 363, removed as duplicates within 0.05: 3, within 0.01: 0
+  MinBias B: objects 310, removed as duplicates within 0.05: 1, within 0.01: 0
+== 5 pT definition: A object against its nearest general track (dR < 0.01), odd events, BsToMuMu and MinBias
+  BsToMuMu: A objects (pt>2) 4521, with a general track pt>2 within 0.01: 4411; ratio track pt / A pt: median 1.0000, 16-84% 0.9967 1.0027, |ratio-1|>0.05: 60
+    A pt>3 with that track pt<=3: 13; A pt<=3 with that track pt>3: 5; A pt>3 with no general track (pt>2) within 0.01: 34 of 2819
+  MinBias: A objects (pt>2) 763, with a general track pt>2 within 0.01: 737; ratio track pt / A pt: median 1.0000, 16-84% 0.9960 1.0039, |ratio-1|>0.05: 21
+    A pt>3 with that track pt<=3: 1; A pt<=3 with that track pt>3: 2; A pt>3 with no general track (pt>2) within 0.01: 8 of 363
+== 6 per region and pT, BsToMuMu odd: found A, B, of N; A only, B only
+  barrel pt 3-4: A 28 B 24 of 402; A only 7, B only 3; B-A = -0.010 +- 0.008
+  barrel pt 4-5: A 73 B 69 of 278; A only 8, B only 4; B-A = -0.014 +- 0.012
+  barrel pt 5-10: A 184 B 179 of 512; A only 5, B only 0; B-A = -0.010 +- 0.004
+  barrel pt 10-1000000000.0: A 51 B 51 of 185; A only 0, B only 0; B-A = +0.000 +- 0.000
+  barrel pt 3-1000000000.0: A 336 B 323 of 1377; A only 20, B only 7; B-A = -0.009 +- 0.004
+  overlap pt 3-4: A 73 B 50 of 224; A only 34, B only 11; B-A = -0.103 +- 0.029
+  overlap pt 4-5: A 100 B 90 of 135; A only 14, B only 4; B-A = -0.074 +- 0.031
+  overlap pt 5-10: A 191 B 189 of 258; A only 16, B only 14; B-A = -0.008 +- 0.021
+  overlap pt 10-1000000000.0: A 57 B 61 of 77; A only 1, B only 5; B-A = +0.052 +- 0.031
+  overlap pt 3-1000000000.0: A 421 B 390 of 694; A only 65, B only 34; B-A = -0.045 +- 0.014
+  endcap pt 3-4: A 322 B 390 of 480; A only 15, B only 83; B-A = +0.142 +- 0.020
+  endcap pt 4-5: A 317 B 307 of 349; A only 12, B only 2; B-A = -0.029 +- 0.011
+  endcap pt 5-10: A 613 B 600 of 645; A only 20, B only 7; B-A = -0.020 +- 0.008
+  endcap pt 10-1000000000.0: A 167 B 165 of 175; A only 2, B only 0; B-A = -0.011 +- 0.008
+  endcap pt 3-1000000000.0: A 1419 B 1462 of 1649; A only 49, B only 92; B-A = +0.026 +- 0.007
+  BsToMuMu all: A 2176 B 2175 of 3720; A only 134, B only 133; B-A = -0.0003 +- 0.0044
+  ZMM all: A 446 B 443 of 649; A only 7, B only 4; B-A = -0.0046 +- 0.0051
+== 7 equal operating point per region: B scan of the L1 dR, found in BsToMuMu and fakes in that region (objects by their own eta)
+  barrel: A found 336, fakes 20
+    B ns_q0.98 found/fakes by L1 dR: 0.015: 323/5, 0.02: 323/5, 0.025: 323/5, 0.03: 323/5, 0.04: 323/5, 0.05: 323/5, 0.1: 324/5, 0.3: 329/5, None: 948/44
+    B ns_pull found/fakes by L1 dR: 0.015: 327/8, 0.02: 327/8, 0.025: 327/8, 0.03: 327/8, 0.04: 327/8, 0.05: 327/8, 0.1: 328/8, 0.3: 333/10, None: 965/62
+  overlap: A found 421, fakes 18
+    B ns_q0.98 found/fakes by L1 dR: 0.015: 390/8, 0.02: 390/8, 0.025: 390/8, 0.03: 390/8, 0.04: 390/9, 0.05: 390/9, 0.1: 390/9, 0.3: 395/9, None: 489/24
+    B ns_pull found/fakes by L1 dR: 0.015: 399/8, 0.02: 399/8, 0.025: 399/8, 0.03: 399/8, 0.04: 399/9, 0.05: 399/9, 0.1: 399/9, 0.3: 404/9, None: 499/33
+  endcap: A found 1419, fakes 180
+    B ns_q0.98 found/fakes by L1 dR: 0.015: 1461/105, 0.02: 1461/105, 0.025: 1462/105, 0.03: 1462/108, 0.04: 1463/109, 0.05: 1464/109, 0.1: 1468/114, 0.3: 1504/132, None: 1578/330
+    B ns_pull found/fakes by L1 dR: 0.015: 1472/154, 0.02: 1472/154, 0.025: 1473/154, 0.03: 1473/157, 0.04: 1474/158, 0.05: 1475/158, 0.1: 1479/168, 0.3: 1515/206, None: 1590/685

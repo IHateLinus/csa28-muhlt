@@ -1,0 +1,19 @@
+chain,group,cpu_incl_first_r1,cpu_incl_first_r2,cpu_excl_first_r1,cpu_excl_first_r2,mean_excl_first
+today,framework/input/output,263.204,266.613,264.073,267.491,265.782
+today,path begin/L1 filter/end,0.070,0.080,0.069,0.077,0.073
+today,calo digis and local reco,303.658,289.970,303.412,289.761,296.586
+today,muon digis (unpack),9.802,9.705,9.791,9.689,9.740
+today,tracker local reco,157.196,160.439,157.180,160.239,158.710
+today,L3 inside-out,64.538,63.606,64.625,63.678,64.152
+today,muon local reco,38.138,37.492,38.121,37.468,37.795
+today,L2 muon,2.283,2.284,2.287,2.289,2.288
+today,L3 outside-in,0.883,0.857,0.886,0.860,0.873
+today,L3 merge/global/ID/filter,8.667,8.503,8.694,8.529,8.611
+today,clusters / PF,708.875,694.638,708.843,694.481,701.662
+today,L3 isolation: calorimeter,31.570,31.884,31.624,31.926,31.775
+today,L3 isolation: tracking,218.174,214.783,218.892,215.478,217.185
+new,framework/input/output,81.577,79.050,81.822,79.287,80.554
+new,muon local reco,37.696,38.896,37.678,38.878,38.278
+new,new: track-segment match pT>2,152.167,157.938,152.123,157.935,155.029
+new,new: standalone muon,47.204,48.852,47.242,48.898,48.070
+new,new: track-segment match pT>3 (extra),49.261,50.562,49.232,50.543,49.887

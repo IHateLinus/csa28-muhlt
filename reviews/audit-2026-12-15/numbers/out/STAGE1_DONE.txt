@@ -1,0 +1,29 @@
+Tue Dec 15 15:29:31 PST 2026
+total 1040
+drwxrwxr-x 2 yagil yagil   4096 Dec 15 15:29 .
+drwxrwxr-x 4 yagil yagil    101 Dec 15 15:28 ..
+-rw-rw-r-- 1 yagil yagil   5064 Dec 15 15:23 ab_muons_v13.csv
+-rw-rw-r-- 1 yagil yagil   4502 Dec 15 15:23 ab_muons_v14.csv
+-rw-rw-r-- 1 yagil yagil  11485 Dec 15 15:23 a_cuts_check.csv
+-rw-rw-r-- 1 yagil yagil  11523 Dec 15 15:23 a_cuts_check_dropundef_x.csv
+-rw-rw-r-- 1 yagil yagil    763 Dec 15 15:23 a_cuts_check_dropundef_x.txt
+-rw-rw-r-- 1 yagil yagil  11523 Dec 15 15:23 a_cuts_check_dropundef_xy.csv
+-rw-rw-r-- 1 yagil yagil    763 Dec 15 15:23 a_cuts_check_dropundef_xy.txt
+-rw-rw-r-- 1 yagil yagil   2180 Dec 15 15:23 a_cuts_check.txt
+-rw-rw-r-- 1 yagil yagil   5791 Dec 15 15:23 a_tables.txt
+-rw-rw-r-- 1 yagil yagil    280 Dec 15 15:23 c_minbias_cells_v13.csv
+-rw-rw-r-- 1 yagil yagil    432 Dec 15 15:23 c_minbias_v13.csv
+-rw-rw-r-- 1 yagil yagil    590 Dec 15 15:26 d_by_bin_region.csv
+-rw-rw-r-- 1 yagil yagil    243 Dec 15 15:26 d_by_track_region.csv
+-rw-rw-r-- 1 yagil yagil    259 Dec 15 15:26 d_by_truth_region.csv
+-rw-rw-r-- 1 yagil yagil 180942 Dec 15 15:26 d_muons.csv.gz
+-rw-rw-r-- 1 yagil yagil  38166 Dec 15 15:25 d_my_tables.npz
+-rw-rw-r-- 1 yagil yagil 674729 Dec 15 15:28 e_muons.csv.gz
+-rw-rw-r-- 1 yagil yagil    993 Dec 15 15:28 e_sa_pt_mine.csv
+-rw-rw-r-- 1 yagil yagil   1234 Dec 15 15:24 f_groups.csv
+-rw-rw-r-- 1 yagil yagil  34074 Dec 15 15:24 f_modules.csv
+-rw-rw-r-- 1 yagil yagil   3243 Dec 15 15:24 f_timing.txt
+-rw-rw-r-- 1 yagil yagil    305 Dec 15 15:22 run_a.log
+-rw-rw-r-- 1 yagil yagil   3429 Dec 15 15:26 run_d.log
+-rw-rw-r-- 1 yagil yagil   1836 Dec 15 15:28 run_e.log
+-rw-rw-r-- 1 yagil yagil     29 Dec 15 15:29 STAGE1_DONE.txt

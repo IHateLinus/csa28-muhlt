@@ -1,0 +1,19 @@
+muons with,sample,region,muons,all: found,fraction,all: found pT>3,matched track,leftover: found,leftover: found pT>3,of these without matched track,matched track or leftover pT>3
+no global track,BsToMuMu,barrel,3,2,0.667,2,0,2,2,2,2
+no global track,BsToMuMu,overlap,8,7,0.875,7,0,7,7,7,7
+no global track,BsToMuMu,endcap,4,4,1.000,3,0,4,3,3,3
+no global track,ZMM,barrel,2,1,0.500,1,0,1,1,1,1
+no global track,ZMM,overlap,3,3,1.000,3,0,3,3,3,3
+no global track,ZMM,endcap,1,1,1.000,1,0,1,1,1,1
+no global track,BsToMuMu+ZMM+Upsilon+EtaB+W,barrel,6,4,0.667,4,0,4,4,4,4
+no global track,BsToMuMu+ZMM+Upsilon+EtaB+W,overlap,11,10,0.909,10,0,10,10,10,10
+no global track,BsToMuMu+ZMM+Upsilon+EtaB+W,endcap,5,5,1.000,4,0,5,4,4,4
+no global track above 3 GeV,BsToMuMu,barrel,11,3,0.273,3,0,2,2,2,2
+no global track above 3 GeV,BsToMuMu,overlap,9,7,0.778,7,0,7,7,7,7
+no global track above 3 GeV,BsToMuMu,endcap,15,13,0.867,6,0,13,6,6,6
+no global track above 3 GeV,ZMM,barrel,2,1,0.500,1,0,1,1,1,1
+no global track above 3 GeV,ZMM,overlap,3,3,1.000,3,0,3,3,3,3
+no global track above 3 GeV,ZMM,endcap,1,1,1.000,1,0,1,1,1,1
+no global track above 3 GeV,BsToMuMu+ZMM+Upsilon+EtaB+W,barrel,16,5,0.312,5,0,4,4,4,4
+no global track above 3 GeV,BsToMuMu+ZMM+Upsilon+EtaB+W,overlap,12,10,0.833,10,0,10,10,10,10
+no global track above 3 GeV,BsToMuMu+ZMM+Upsilon+EtaB+W,endcap,17,15,0.882,7,0,15,7,7,7

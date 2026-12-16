@@ -1,0 +1,30 @@
+== other samples, odd events: found A, B of N (A only, B only)
+  BsToMuMu: A 2176 B 2175 of 3720 (A only 134, B only 133)
+  EtaBToJpsiJpsi: A 128 B 127 of 233 (A only 6, B only 5)
+  SingleMuPt1000: A 334 B 332 of 438 (A only 6, B only 4)
+  Upsilon1S: A 181 B 182 of 298 (A only 6, B only 7)
+  WToMuNu: A 227 B 228 of 329 (A only 3, B only 4)
+  ZMM: A 446 B 443 of 649 (A only 7, B only 4)
+  ZpToMM_m6000: A 127 B 122 of 223 (A only 7, B only 2)
+== L2 gate: true muons (BsToMuMu, odd) in events without any L2 muon, and found by A and B there and elsewhere
+  barrel: muons 1377, in events without L2 565: found there A 0 B 5; in events with L2 (812): A 336 B 318, A only 20, B only 2
+  overlap: muons 694, in events without L2 144: found there A 0 B 22; in events with L2 (550): A 421 B 368, A only 65, B only 12
+  endcap: muons 1649, in events without L2 128: found there A 0 B 88; in events with L2 (1521): A 1419 B 1374, A only 49, B only 4
+  all: muons 3720, in events without L2 837: found there A 0 B 115; in events with L2 (2883): A 2176 B 2060, A only 134, B only 18
+  MinBias odd: B fakes in events without L2 51 by region [0, 1, 50] ; with L2 67 by region [5, 7, 55]
+  events with L2 only: fakes A 218 B 67, A-B per event (of all 2750) 0.0549 +- 0.0050
+== B loosened towards the fake rate of A (odd): found in BsToMuMu / fakes
+  B ns_q0.98 L1 dR<0.025: found 2175/3720, fakes 118
+  B ns_q0.98 L1 dR<0.1: found 2182/3720, fakes 128
+  B ns_q0.98 L1 dR<0.2: found 2201/3720, fakes 137
+  B ns_q0.98 L1 dR<0.3: found 2228/3720, fakes 146
+  B ns_q0.98 L1 dR<0.4: found 2258/3720, fakes 154
+  B ns_q0.98 L1 dR<0.5: found 2292/3720, fakes 161
+  B ns_pull L1 dR<0.025: found 2199/3720, fakes 170
+  B ns_pull L1 dR<0.1: found 2206/3720, fakes 185
+  B ns_pull L1 dR<0.2: found 2225/3720, fakes 207
+  B ns_pull L1 dR<0.3: found 2252/3720, fakes 225
+  B ns_pull L1 dR<0.4: found 2282/3720, fakes 245
+  B ns_pull L1 dR<0.5: found 2316/3720, fakes 263
+== fakes by the hit truth of the track (odd MinBias): decay in flight to a muon counted as real
+  A fakes 218: track is a muon or a hadron decaying to a muon 57, no general track 5, rest 156. B fakes 118: muon or decay 63, rest 55

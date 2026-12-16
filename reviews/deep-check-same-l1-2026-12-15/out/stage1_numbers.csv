@@ -1,0 +1,41 @@
+sample,region,method,quantity,count,denominator,value,stat_err
+BsToMuMu,barrel,A,muons found,336,1377,0.2440,0.0116
+BsToMuMu,barrel,B,muons found,323,1377,0.2346,0.0114
+BsToMuMu,barrel,A only / B only,muons,20,7,,
+BsToMuMu,overlap,A,muons found,421,694,0.6066,0.0185
+BsToMuMu,overlap,B,muons found,390,694,0.5620,0.0188
+BsToMuMu,overlap,A only / B only,muons,65,34,,
+BsToMuMu,endcap,A,muons found,1419,1649,0.8605,0.0085
+BsToMuMu,endcap,B,muons found,1462,1649,0.8866,0.0078
+BsToMuMu,endcap,A only / B only,muons,49,92,,
+BsToMuMu,all,A,muons found,2176,3720,0.5849,0.0081
+BsToMuMu,all,B,muons found,2175,3720,0.5847,0.0081
+BsToMuMu,all,A only / B only,muons,134,133,,
+ZMM,barrel,A,muons found,76,239,0.3180,0.0301
+ZMM,barrel,B,muons found,76,239,0.3180,0.0301
+ZMM,barrel,A only / B only,muons,0,0,,
+ZMM,overlap,A,muons found,80,108,0.7407,0.0422
+ZMM,overlap,B,muons found,81,108,0.7500,0.0417
+ZMM,overlap,A only / B only,muons,2,3,,
+ZMM,endcap,A,muons found,290,302,0.9603,0.0112
+ZMM,endcap,B,muons found,286,302,0.9470,0.0129
+ZMM,endcap,A only / B only,muons,5,1,,
+ZMM,all,A,muons found,446,649,0.6872,0.0182
+ZMM,all,B,muons found,443,649,0.6826,0.0183
+ZMM,all,A only / B only,muons,7,4,,
+MinBias,barrel,A,fakes per event,20,2750,0.00727,0.00178
+MinBias,barrel,A,all objects per event,44,2750,0.01600,0.00241
+MinBias,barrel,B,fakes per event,5,2750,0.00182,0.00081
+MinBias,barrel,B,all objects per event,33,2750,0.01200,0.00209
+MinBias,overlap,A,fakes per event,18,2750,0.00655,0.00154
+MinBias,overlap,A,all objects per event,49,2750,0.01782,0.00255
+MinBias,overlap,B,fakes per event,8,2750,0.00291,0.00103
+MinBias,overlap,B,all objects per event,43,2750,0.01564,0.00238
+MinBias,endcap,A,fakes per event,180,2750,0.06545,0.00554
+MinBias,endcap,A,all objects per event,270,2750,0.09818,0.00598
+MinBias,endcap,B,fakes per event,105,2750,0.03818,0.00387
+MinBias,endcap,B,all objects per event,234,2750,0.08509,0.00556
+MinBias,all,A,fakes per event,218,2750,0.07927,0.00619
+MinBias,all,A,all objects per event,363,2750,0.13200,0.00693
+MinBias,all,B,fakes per event,118,2750,0.04291,0.00408
+MinBias,all,B,all objects per event,310,2750,0.11273,0.00640
