@@ -13,15 +13,15 @@ th { font-weight:700; }
 .small th, .small td { font-size:26px; padding:9px 14px; }
 ul.small li { font-size:26px; margin-bottom:10px; }
 .fine { font-size:26px; }
-.source { position:absolute; left:120px; bottom:44px; width:1560px; font-size:22px; color:#444444; margin:0; }
-.pg { position:absolute; right:120px; bottom:44px; font-size:22px; color:#444444; margin:0; }
+.source { position:absolute; left:120px; bottom:44px; width:1560px; font-size:24px; color:#444444; margin:0; }
+.pg { position:absolute; right:120px; bottom:44px; font-size:24px; color:#444444; margin:0; }
 .cover { display:flex; flex-direction:column; justify-content:center; }
 .lft { text-align:left; }
 section p.topic { font-size:28px; color:#444444; margin:0 0 10px 0; }
 </style></head><body><section id="time">
 <p class="topic">Time</p>
-<h2>Time of the two paths.</h2>
-Running.
-<p class="source">CPU time per MinBias event, one thread. All steps run on every event. Global tracking is in neither column. Isolation is left out. Details on backup slide 14. Not checked.</p>
+<h2>We take about half the time of the release. Our standalone muon is not in yet.</h2>
+<table><tr><th>ms per MinBias event</th><th class=num>Release HLT</th><th class=num>New</th></tr><tr><td>Unpacking</td><td class=num>9</td><td class=num>9</td></tr><tr><td>CSC, DT and RPC hits and segments</td><td class=num>12</td><td class=num>11</td></tr><tr><td>GEM hits and segments</td><td class=num>23</td><td class=num>23</td></tr><tr><td>Standalone muon</td><td class=num>0.6</td><td class=num>not in yet</td></tr><tr><td>Private tracking</td><td class=num>37</td><td class=num>0</td></tr><tr><td>Matching, fits and muon ID</td><td class=num>1.7</td><td class=num>0.1</td></tr><tr><td><b>Sum</b></td><td class=num><b>84</b></td><td class=num><b>44</b></td></tr></table><ul><li>Our matching takes less than 0.1 ms.</li><li>GEM takes 23 ms, half of our time. Our matching does not use GEM.</li></ul>
+<p class="source">CPU time per MinBias event, one thread. All steps run on every event. Global tracking and isolation are left out. Details on backup slide 14. Not checked.</p>
 <p class="pg">7</p>
 </section></body></html>

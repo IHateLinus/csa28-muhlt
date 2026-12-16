@@ -1,0 +1,217 @@
+events seen twice 0
+R BsToMuMu barrel 3-4 28/402 = 0.070 +- 0.013
+R BsToMuMu barrel 4-5 73/278 = 0.263 +- 0.026
+R BsToMuMu barrel 5-10 184/512 = 0.359 +- 0.021
+R BsToMuMu barrel >10 51/185 = 0.276 +- 0.033
+R BsToMuMu barrel all 336/1377 = 0.244 +- 0.012
+R BsToMuMu overlap 3-4 73/224 = 0.326 +- 0.031
+R BsToMuMu overlap 4-5 100/135 = 0.741 +- 0.038
+R BsToMuMu overlap 5-10 191/258 = 0.740 +- 0.027
+R BsToMuMu overlap >10 57/77 = 0.740 +- 0.050
+R BsToMuMu overlap all 421/694 = 0.607 +- 0.019
+R BsToMuMu endcap 3-4 322/480 = 0.671 +- 0.021
+R BsToMuMu endcap 4-5 317/349 = 0.908 +- 0.015
+R BsToMuMu endcap 5-10 613/645 = 0.950 +- 0.009
+R BsToMuMu endcap >10 167/175 = 0.954 +- 0.016
+R BsToMuMu endcap all 1419/1649 = 0.861 +- 0.009
+R BsToMuMu all 3-4 423/1106 = 0.382 +- 0.015
+R BsToMuMu all 4-5 490/762 = 0.643 +- 0.017
+R BsToMuMu all 5-10 988/1415 = 0.698 +- 0.012
+R BsToMuMu all >10 275/437 = 0.629 +- 0.023
+R BsToMuMu all all 2176/3720 = 0.585 +- 0.008
+R EtaBToJpsiJpsi 128 233
+R SingleMuPt1000 334 438
+R Upsilon1S 181 298
+R WToMuNu 227 329
+R ZMM barrel 3-4 0/1 = 0.000 +- 0.000
+R ZMM barrel 4-5 0/1 = 0.000 +- 0.000
+R ZMM barrel 5-10 1/4 = 0.250 +- 0.217
+R ZMM barrel >10 75/234 = 0.321 +- 0.031
+R ZMM barrel all 76/239 = 0.318 +- 0.030
+R ZMM overlap 3-4 0/1 = 0.000 +- 0.000
+R ZMM overlap 4-5 0/1 = 0.000 +- 0.000
+R ZMM overlap 5-10 0/1 = 0.000 +- 0.000
+R ZMM overlap >10 80/107 = 0.748 +- 0.042
+R ZMM overlap all 80/108 = 0.741 +- 0.042
+R ZMM endcap 3-4 2/2 = 1.000 +- 0.000
+R ZMM endcap 4-5 1/1 = 1.000 +- 0.000
+R ZMM endcap 5-10 6/6 = 1.000 +- 0.000
+R ZMM endcap >10 281/293 = 0.959 +- 0.012
+R ZMM endcap all 290/302 = 0.960 +- 0.011
+R ZMM all 3-4 2/4 = 0.500 +- 0.250
+R ZMM all 4-5 1/1 = 1.000 +- 0.000
+R ZMM all 5-10 7/10 = 0.700 +- 0.145
+R ZMM all >10 436/634 = 0.688 +- 0.018
+R ZMM all all 446/649 = 0.687 +- 0.018
+R ZpToMM_m6000 127 223
+N all BsToMuMu barrel 3-4 76/402 = 0.189 +- 0.020
+N all BsToMuMu barrel 4-5 202/278 = 0.727 +- 0.027
+N all BsToMuMu barrel 5-10 477/512 = 0.932 +- 0.011
+N all BsToMuMu barrel >10 174/185 = 0.941 +- 0.017
+N all BsToMuMu barrel all 929/1377 = 0.675 +- 0.013
+N all BsToMuMu overlap 3-4 83/224 = 0.371 +- 0.032
+N all BsToMuMu overlap 4-5 111/135 = 0.822 +- 0.033
+N all BsToMuMu overlap 5-10 239/258 = 0.926 +- 0.016
+N all BsToMuMu overlap >10 76/77 = 0.987 +- 0.013
+N all BsToMuMu overlap all 509/694 = 0.733 +- 0.017
+N all BsToMuMu endcap 3-4 449/480 = 0.935 +- 0.011
+N all BsToMuMu endcap 4-5 339/349 = 0.971 +- 0.009
+N all BsToMuMu endcap 5-10 630/645 = 0.977 +- 0.006
+N all BsToMuMu endcap >10 173/175 = 0.989 +- 0.008
+N all BsToMuMu endcap all 1591/1649 = 0.965 +- 0.005
+N all BsToMuMu all 3-4 608/1106 = 0.550 +- 0.015
+N all BsToMuMu all 4-5 652/762 = 0.856 +- 0.013
+N all BsToMuMu all 5-10 1346/1415 = 0.951 +- 0.006
+N all BsToMuMu all >10 423/437 = 0.968 +- 0.008
+N all BsToMuMu all all 3029/3720 = 0.814 +- 0.006
+N all EtaBToJpsiJpsi 190 233
+N all SingleMuPt1000 427 438
+N all Upsilon1S 277 298
+N all WToMuNu 326 329
+N all ZMM barrel 3-4 1/1 = 1.000 +- 0.000
+N all ZMM barrel 4-5 0/1 = 0.000 +- 0.000
+N all ZMM barrel 5-10 4/4 = 1.000 +- 0.000
+N all ZMM barrel >10 226/234 = 0.966 +- 0.012
+N all ZMM barrel all 231/239 = 0.967 +- 0.012
+N all ZMM overlap 3-4 0/1 = 0.000 +- 0.000
+N all ZMM overlap 4-5 0/1 = 0.000 +- 0.000
+N all ZMM overlap 5-10 0/1 = 0.000 +- 0.000
+N all ZMM overlap >10 102/107 = 0.953 +- 0.020
+N all ZMM overlap all 102/108 = 0.944 +- 0.022
+N all ZMM endcap 3-4 2/2 = 1.000 +- 0.000
+N all ZMM endcap 4-5 1/1 = 1.000 +- 0.000
+N all ZMM endcap 5-10 6/6 = 1.000 +- 0.000
+N all ZMM endcap >10 292/293 = 0.997 +- 0.003
+N all ZMM endcap all 301/302 = 0.997 +- 0.003
+N all ZMM all 3-4 3/4 = 0.750 +- 0.217
+N all ZMM all 4-5 1/1 = 1.000 +- 0.000
+N all ZMM all 5-10 10/10 = 1.000 +- 0.000
+N all ZMM all >10 620/634 = 0.978 +- 0.006
+N all ZMM all all 634/649 = 0.977 +- 0.006
+N all ZpToMM_m6000 211 223
+N trigger BsToMuMu barrel 3-4 19/402 = 0.047 +- 0.011
+N trigger BsToMuMu barrel 4-5 70/278 = 0.252 +- 0.026
+N trigger BsToMuMu barrel 5-10 180/512 = 0.352 +- 0.021
+N trigger BsToMuMu barrel >10 51/185 = 0.276 +- 0.033
+N trigger BsToMuMu barrel all 320/1377 = 0.232 +- 0.011
+N trigger BsToMuMu overlap 3-4 58/224 = 0.259 +- 0.029
+N trigger BsToMuMu overlap 4-5 94/135 = 0.696 +- 0.040
+N trigger BsToMuMu overlap 5-10 196/258 = 0.760 +- 0.027
+N trigger BsToMuMu overlap >10 61/77 = 0.792 +- 0.046
+N trigger BsToMuMu overlap all 409/694 = 0.589 +- 0.019
+N trigger BsToMuMu endcap 3-4 390/480 = 0.812 +- 0.018
+N trigger BsToMuMu endcap 4-5 312/349 = 0.894 +- 0.016
+N trigger BsToMuMu endcap 5-10 607/645 = 0.941 +- 0.009
+N trigger BsToMuMu endcap >10 165/175 = 0.943 +- 0.018
+N trigger BsToMuMu endcap all 1474/1649 = 0.894 +- 0.008
+N trigger BsToMuMu all 3-4 467/1106 = 0.422 +- 0.015
+N trigger BsToMuMu all 4-5 476/762 = 0.625 +- 0.018
+N trigger BsToMuMu all 5-10 983/1415 = 0.695 +- 0.012
+N trigger BsToMuMu all >10 277/437 = 0.634 +- 0.023
+N trigger BsToMuMu all all 2203/3720 = 0.592 +- 0.008
+N trigger EtaBToJpsiJpsi 128 233
+N trigger SingleMuPt1000 332 438
+N trigger Upsilon1S 185 298
+N trigger WToMuNu 230 329
+N trigger ZMM barrel 3-4 0/1 = 0.000 +- 0.000
+N trigger ZMM barrel 4-5 0/1 = 0.000 +- 0.000
+N trigger ZMM barrel 5-10 1/4 = 0.250 +- 0.217
+N trigger ZMM barrel >10 76/234 = 0.325 +- 0.031
+N trigger ZMM barrel all 77/239 = 0.322 +- 0.030
+N trigger ZMM overlap 3-4 0/1 = 0.000 +- 0.000
+N trigger ZMM overlap 4-5 0/1 = 0.000 +- 0.000
+N trigger ZMM overlap 5-10 0/1 = 0.000 +- 0.000
+N trigger ZMM overlap >10 79/107 = 0.738 +- 0.042
+N trigger ZMM overlap all 79/108 = 0.731 +- 0.043
+N trigger ZMM endcap 3-4 2/2 = 1.000 +- 0.000
+N trigger ZMM endcap 4-5 1/1 = 1.000 +- 0.000
+N trigger ZMM endcap 5-10 6/6 = 1.000 +- 0.000
+N trigger ZMM endcap >10 281/293 = 0.959 +- 0.012
+N trigger ZMM endcap all 290/302 = 0.960 +- 0.011
+N trigger ZMM all 3-4 2/4 = 0.500 +- 0.250
+N trigger ZMM all 4-5 1/1 = 1.000 +- 0.000
+N trigger ZMM all 5-10 7/10 = 0.700 +- 0.145
+N trigger ZMM all >10 436/634 = 0.688 +- 0.018
+N trigger ZMM all all 446/649 = 0.687 +- 0.018
+N trigger ZpToMM_m6000 124 223
+N all, no dir BsToMuMu barrel 3-4 78/402 = 0.194 +- 0.020
+N all, no dir BsToMuMu barrel 4-5 209/278 = 0.752 +- 0.026
+N all, no dir BsToMuMu barrel 5-10 482/512 = 0.941 +- 0.010
+N all, no dir BsToMuMu barrel >10 176/185 = 0.951 +- 0.016
+N all, no dir BsToMuMu barrel all 945/1377 = 0.686 +- 0.013
+N all, no dir BsToMuMu overlap 3-4 92/224 = 0.411 +- 0.033
+N all, no dir BsToMuMu overlap 4-5 115/135 = 0.852 +- 0.031
+N all, no dir BsToMuMu overlap 5-10 240/258 = 0.930 +- 0.016
+N all, no dir BsToMuMu overlap >10 77/77 = 1.000 +- 0.000
+N all, no dir BsToMuMu overlap all 524/694 = 0.755 +- 0.016
+N all, no dir BsToMuMu endcap 3-4 453/480 = 0.944 +- 0.011
+N all, no dir BsToMuMu endcap 4-5 342/349 = 0.980 +- 0.008
+N all, no dir BsToMuMu endcap 5-10 630/645 = 0.977 +- 0.006
+N all, no dir BsToMuMu endcap >10 174/175 = 0.994 +- 0.006
+N all, no dir BsToMuMu endcap all 1599/1649 = 0.970 +- 0.004
+N all, no dir BsToMuMu all 3-4 623/1106 = 0.563 +- 0.015
+N all, no dir BsToMuMu all 4-5 666/762 = 0.874 +- 0.012
+N all, no dir BsToMuMu all 5-10 1352/1415 = 0.955 +- 0.005
+N all, no dir BsToMuMu all >10 427/437 = 0.977 +- 0.007
+N all, no dir BsToMuMu all all 3068/3720 = 0.825 +- 0.006
+N all, no dir EtaBToJpsiJpsi 194 233
+N all, no dir SingleMuPt1000 429 438
+N all, no dir Upsilon1S 281 298
+N all, no dir WToMuNu 327 329
+N all, no dir ZMM barrel 3-4 1/1 = 1.000 +- 0.000
+N all, no dir ZMM barrel 4-5 0/1 = 0.000 +- 0.000
+N all, no dir ZMM barrel 5-10 4/4 = 1.000 +- 0.000
+N all, no dir ZMM barrel >10 228/234 = 0.974 +- 0.010
+N all, no dir ZMM barrel all 233/239 = 0.975 +- 0.010
+N all, no dir ZMM overlap 3-4 0/1 = 0.000 +- 0.000
+N all, no dir ZMM overlap 4-5 0/1 = 0.000 +- 0.000
+N all, no dir ZMM overlap 5-10 0/1 = 0.000 +- 0.000
+N all, no dir ZMM overlap >10 102/107 = 0.953 +- 0.020
+N all, no dir ZMM overlap all 102/108 = 0.944 +- 0.022
+N all, no dir ZMM endcap 3-4 2/2 = 1.000 +- 0.000
+N all, no dir ZMM endcap 4-5 1/1 = 1.000 +- 0.000
+N all, no dir ZMM endcap 5-10 6/6 = 1.000 +- 0.000
+N all, no dir ZMM endcap >10 292/293 = 0.997 +- 0.003
+N all, no dir ZMM endcap all 301/302 = 0.997 +- 0.003
+N all, no dir ZMM all 3-4 3/4 = 0.750 +- 0.217
+N all, no dir ZMM all 4-5 1/1 = 1.000 +- 0.000
+N all, no dir ZMM all 5-10 10/10 = 1.000 +- 0.000
+N all, no dir ZMM all >10 622/634 = 0.981 +- 0.005
+N all, no dir ZMM all all 636/649 = 0.980 +- 0.005
+N all, no dir ZpToMM_m6000 214 223
+both R and N all BsToMuMu barrel all 314/1377 = 0.228 +- 0.011
+both R and N all BsToMuMu overlap all 372/694 = 0.536 +- 0.019
+both R and N all BsToMuMu endcap all 1385/1649 = 0.840 +- 0.009
+both R and N all BsToMuMu all all 2071/3720 = 0.557 +- 0.008
+both R and N all EtaBToJpsiJpsi 124 233
+both R and N all SingleMuPt1000 328 438
+both R and N all Upsilon1S 178 298
+R 2750 real objects 145 0.0527 0.0044
+R 2750 fake objects 218 0.0793 0.006
+R 2750 distinct true muons 144 0.0524 0.0044
+N all 2750 real objects 257 0.0935 0.0058
+N all 2750 fake objects 410 0.1491 0.0074
+N all 2750 distinct true muons 256 0.0931 0.0058
+N trigger 2750 real objects 193 0.0702 0.0051
+N trigger 2750 fake objects 119 0.0433 0.004
+N trigger 2750 distinct true muons 192 0.0698 0.005
+N all, no dir 2750 real objects 261 0.0949 0.0059
+N all, no dir 2750 fake objects 820 0.2982 0.0106
+N all, no dir 2750 distinct true muons 260 0.0945 0.0058
+R 3 305 139 2750 0.11091 0.10506 0.11704
+R 5 72 52 2750 0.02618 0.0233 0.0294
+R 10 6 6 2750 0.00218 0.00145 0.00327
+R 20 1 1 2750 0.00036 0.00014 0.00095
+N all 3 575 245 2750 0.20909 0.20144 0.21695
+N all 5 110 83 2750 0.04 0.03643 0.04391
+N all 10 11 9 2750 0.004 0.00296 0.0054
+N all 20 1 1 2750 0.00036 0.00014 0.00095
+N trigger 3 290 185 2750 0.10545 0.09974 0.11146
+N trigger 5 64 56 2750 0.02327 0.02057 0.02633
+N trigger 10 7 7 2750 0.00255 0.00175 0.0037
+N trigger 20 1 1 2750 0.00036 0.00014 0.00095
+N all, no dir 3 866 249 2750 0.31491 0.30612 0.32383
+N all, no dir 5 127 83 2750 0.04618 0.04234 0.05035
+N all, no dir 10 14 9 2750 0.00509 0.0039 0.00664
+N all, no dir 20 3 1 2750 0.00109 0.00062 0.00193
+END ok

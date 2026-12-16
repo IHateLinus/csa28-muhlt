@@ -24,7 +24,7 @@ SL=[]
 def slide(i,title,body,src,refs=''): SL.append((i,title,body,src,refs))
 slide('summary','We find 81% of the muons without L1. The release finds 58%. For the trigger we match it with half the fakes.',
  tab(['','Release HLT','New'],[['<b>Muons for everybody</b>','starts from L1','no L1'],['BsToMuMu muons found',pc('R','BsToMuMu'),pc('N all','BsToMuMu')],['Z muons found',pc('R','ZMM'),pc('N all','ZMM')],['Fakes per MinBias event',fe('R'),fe('N all')],
-  ['<b>Muons for the trigger decision</b>','starts from L1','matched to L1'],['BsToMuMu muons found',pc('R','BsToMuMu'),pc('N trigger','BsToMuMu')],['Fakes per MinBias event',fe('R'),fe('N trigger')],['<b>CPU time per event</b>',w2('TIME_R'),w2('TIME_N')]]),
+  ['<b>Muons for the trigger decision</b>','starts from L1','matched to L1'],['BsToMuMu muons found',pc('R','BsToMuMu'),pc('N trigger','BsToMuMu')],['Fakes per MinBias event',fe('R'),fe('N trigger')],['<b>CPU time per MinBias event</b>',w2('TIME_R'),w2('TIME_N')]]),
  'Muons above 3 GeV, |η| &lt; 2.4. PU200, CMSSW_20_1_0_pre5. L1 as released, with its barrel bug.','regions,definitions')
 slide('design','One set of muons in every event. It serves everybody and the trigger.',
  tab(['','Release HLT','New'],[['Starts from','L1 muons','all global tracks above 3 GeV'],['Tracking','its own','none'],['Muon for everybody','the same L1 muons','every track with segments in 2 stations'],['Muon for the trigger','the same L1 muons','one of these, matched to an L1 muon'],['Muons the tracker misses','a fit seeded by L1','our own standalone muon']]).replace('class=num','class=lft'),
@@ -34,7 +34,7 @@ slide('fakes','The price is more fakes, mostly in the endcap at 3 to 4 GeV.','<i
 slide('trigger','For the trigger, we find the same number of muons with half the fakes.',
  tab(['L1 as released','Release HLT','New'],[['BsToMuMu muons found']+[f"{n(p,'BsToMuMu')} of 3720" for p in('R','N trigger')]]+[[f'&nbsp;&nbsp;&nbsp;{g}']+[pc(p,'BsToMuMu',g) for p in('R','N trigger')] for g in G]+[['Z muons found']+[pc(p,'ZMM') for p in('R','N trigger')],['Fakes per MinBias event',fe('R'),fe('N trigger')]])
  +ul('Both are limited by the L1 bug in the barrel.'),'This is not a trigger rate. No trigger threshold is applied.','l1fixed,regions')
-slide('time','TIME_TITLE','TIME_BODY','CPU time per MinBias event, one thread. All steps run on every event. Global tracking is in neither column. Isolation is left out.','timing')
+slide('time','TIME_TITLE','TIME_BODY','CPU time per MinBias event, one thread. All steps run on every event. Global tracking and isolation are left out.','timing')
 slide('standalone','Our standalone muon adds a little. It needs a time cut first.','SA_BODY','Built from segments no track has used, above 5 GeV. The time test is a pilot of 200 events.','satime')
 slide('open','What is still missing.',ul('Trigger rates. They need a trigger threshold and a much larger sample.','Isolation, for both chains.','The fakes at 3 to 4 GeV in the endcap.','The standalone muon with a time cut on the full sample. It needs new ntuples.','OPEN_LINE'),'','')
 BK=''
@@ -43,7 +43,7 @@ slide('cuts',BK+'The direction cut halves our fakes and costs about 1% of the mu
 slide('l1bug',BK+'The L1 tracker muon has a bug in the barrel.',ul('The barrel stubs carry z and slope. The L1 muon code reads them as η.','We fixed it in our copy. L1 then finds 2083 of 3547 barrel muons. Before it found 742.','The release numbers in this deck use the L1 as released, unless the slide says fixed.'),'BsToMuMu muons above 2 GeV. Full list of L1 issues in the deck muhlt L1 muon emulator issues 2026-12-15-v6, slides 18 to 22.','')
 slide('l1fixed',BK+'FIX_TITLE','FIX_BODY','The release muon chain was rerun with the fixed L1. Nothing else was changed.','l1bug')
 slide('timing',BK+'Where the time goes.','TIMING_BODY','CPU ms per event, 300 events each, mean of two runs, AMD EPYC 7763, one thread.','')
-slide('satime',BK+'The segment time separates the bunch crossings.','<img src="assets/segment_time.png" style="height:800px;display:block;margin:auto">','Pilot, 100 BsToMuMu and 100 MinBias events.','')
+slide('satime',BK+'The segment time separates the bunch crossings.','<img src="assets/segment_time.png" style="height:730px;display:block;margin:auto">','Pilot, 100 BsToMuMu and 100 MinBias events.','')
 slide('definitions',BK+'What we count.','<ul class="small">'+''.join(f'<li>{x}</li>' for x in ('True muon. From the signal collision, made within 1 cm of the beam line, above 3 GeV, |η| &lt; 2.4.','Found. An HLT muon above 3 GeV within ΔR 0.05 of the true muon. For the standalone muon ΔR 0.2.','Fake. An HLT muon above 3 GeV in MinBias with no true muon above 2 GeV of the same crossing within ΔR 0.05.','MinBias. One PU200 crossing with no signal collision added.','Release HLT. The L3 muons of the HLT_75e33 menu as stored in the samples. They start from L1 muons above 2 GeV.','New, trigger. Our muon within ΔR 0.025 of an L1 tracker muon above 2 GeV.','Samples. RelVal, PU200, geometry D128, CMSSW_20_1_0_pre5. BsToMuMu 45 files, MinBias 55 files, ZMM 10 files. Only odd events are counted.','Barrel |η| below 0.83. Overlap 0.83 to 1.24. Endcap 1.24 to 2.4.'))+'</ul>','','')
 # ---- parts that wait for running jobs
 X=json.load(open(H+'/late.json')) if os.path.exists(H+'/late.json') else {}
