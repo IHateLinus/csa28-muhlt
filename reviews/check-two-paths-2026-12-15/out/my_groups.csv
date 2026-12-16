@@ -1,0 +1,17 @@
+group,A bs,B bs,A mb,B mb
+1 unpacking,9.38,9.44,9.09,8.94
+2 CSC DT RPC local,13.32,13.38,11.78,11.39
+3 GEM local,23.03,23.69,22.96,23.12
+4 standalone (L2),2.20,0.00,0.59,0.00
+5 tracking made for muons,62.38,0.00,37.45,0.00
+"6 matching, fits, muon ID",8.31,0.08,1.66,0.07
+7 tracker local reconstruction,140.12,0.00,140.80,0.00
+8a isolation tracking,207.36,0.00,43.09,0.00
+"8b isolation, calorimeter and sums",973.72,0.00,950.53,0.00
+9 filters and small,0.05,0.00,0.05,0.00
+z framework (not in sums),246.19,60.45,245.24,58.28
+"SUM groups 1-6 (muon chain, no tracker local, no isolation)",118.64,46.59,83.54,43.52
+"  same, repeat r1",119.54,47.44,84.41,43.90
+"  same, repeat r2",117.73,45.74,82.67,43.14
+SUM groups 1-7 (with tracker local reconstruction),258.76,46.59,224.34,43.52
+SUM all modules but framework,1439.88,46.59,1218.00,43.52
