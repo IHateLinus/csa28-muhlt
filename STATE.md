@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 16 Dec 2026 09:24 PT. START HERE and the 16 Dec session are current. Everything below them is history.
+Last updated: 16 Dec 2026 09:26 PT. START HERE and the 16 Dec session are current. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -36,6 +36,7 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - Read about 07:45 PT, his words "caN also launch an agent to look at SA". Agent started about 07:45, release L2 against our standalone muon, studies/io-match/2026-12-16-standalone-vs-release. L2 with the fixed L1 was never stored, the agent may pilot at most 10 jobs, the full 110 need his go.
 - 08:05 PT standalone agent done, NOT CHECKED, I compared its tables with its report and they agree. studies/io-match/2026-12-16-standalone-vs-release. PILOT, 9 of 45 BsToMuMu files, 740 muons, release L2 on the fixed L1. With the same L1 and our time cut 529 found by L2, 532 by ours of 624. Only L2 has 41 muons, main cause our chi2 cut (16). OPEN, his word: the 110 jobs for L2 on the fixed L1 (BsToMuMu, ZMM, MinBias), and the test on odd events of cutting out-of-time segments before pairing.
 - 09:22 PT his questions "could it be bc they stop earlier?" and "should we allow for 1 station IFF pT is low?". Measured, NOT CHECKED, README of 2026-12-16-release-only. Partly yes below 4 GeV. The even events confirm the one-station rule for ours (2770 to 2944 muons, 146 to 186 fakes). Above 5 GeV it adds 39 muons and 2 fakes, so the low-pT limit gains nothing. My recommendation, one station in barrel and overlap at all pT, two in the endcap. OPEN, his decision.
+- 09:24 PT his words "reevaluate cut value to allow 99.5% eff at this pT range." (chi2 of our standalone). Done, NOT CHECKED, studies/io-match/2026-12-16-standalone-chi2. 99.5% is at 90 in the barrel and 44 in the overlap. Odd events 2837 to 2874 muons, 129 to 136 fakes. Nearly all of it comes with a cut of 20. Likely cause, errors too small at low pT. OPEN, his choice, the cut, or correcting the errors.
 
 ## 15 Dec 2026 session (started 06:44 PT). History, then the 14 Dec handoff below
 - Overnight all fine. v13 production 170 ntuples (incl. 20 pion files). Copies lowpt v1-v3 all done. 06:00 rerun of the 4 post-fix studies rc=0, overall-eff now 150 files (all muon and MinBias files, pions not used), run-20261215-0607, committed 7dd0303. BsToMuMu union > 3 GeV 5846/7396 (was 1920/2427), NOT CHECKED for the added files.

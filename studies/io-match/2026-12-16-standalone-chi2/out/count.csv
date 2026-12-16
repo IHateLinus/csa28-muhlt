@@ -1,0 +1,81 @@
+half,cut,segments,region,Bs found (free: added to tracks),Bs muons,Bs found 3-10,Bs muons 3-10,ZMM found,ZMM muons,MinBias real,MinBias fake
+odd,cut 10,all,all,2837,3720,2427,3283,612,649,324,129
+odd,cut 10,all,barrel,900,1377,727,1192,224,239,76,36
+odd,cut 10,all,overlap,477,694,406,617,101,108,30,10
+odd,cut 10,all,endcap,1460,1649,1294,1474,287,302,218,83
+odd,cut 10,free,all,50,3720,44,3283,7,649,18,12
+odd,cut 10,free,barrel,23,1377,19,1192,2,239,7,1
+odd,cut 10,free,overlap,13,694,13,617,4,108,2,0
+odd,cut 10,free,endcap,14,1649,12,1474,1,302,9,11
+odd,flat 15,all,all,2867,3720,2457,3283,612,649,330,129
+odd,flat 15,all,barrel,928,1377,755,1192,224,239,78,39
+odd,flat 15,all,overlap,479,694,408,617,101,108,34,7
+odd,flat 15,all,endcap,1460,1649,1294,1474,287,302,218,83
+odd,flat 15,free,all,54,3720,48,3283,7,649,18,13
+odd,flat 15,free,barrel,26,1377,22,1192,2,239,7,1
+odd,flat 15,free,overlap,14,694,14,617,4,108,2,1
+odd,flat 15,free,endcap,14,1649,12,1474,1,302,9,11
+odd,flat 20,all,all,2872,3720,2461,3283,613,649,331,130
+odd,flat 20,all,barrel,936,1377,763,1192,225,239,78,40
+odd,flat 20,all,overlap,476,694,404,617,101,108,35,7
+odd,flat 20,all,endcap,1460,1649,1294,1474,287,302,218,83
+odd,flat 20,free,all,53,3720,47,3283,7,649,19,13
+odd,flat 20,free,barrel,26,1377,22,1192,2,239,7,1
+odd,flat 20,free,overlap,13,694,13,617,4,108,3,1
+odd,flat 20,free,endcap,14,1649,12,1474,1,302,9,11
+odd,99%,all,all,2879,3720,2469,3283,613,649,332,135
+odd,99%,all,barrel,942,1377,770,1192,225,239,80,40
+odd,99%,all,overlap,477,694,405,617,101,108,34,12
+odd,99%,all,endcap,1460,1649,1294,1474,287,302,218,83
+odd,99%,free,all,54,3720,48,3283,7,649,19,13
+odd,99%,free,barrel,27,1377,23,1192,2,239,7,1
+odd,99%,free,overlap,13,694,13,617,4,108,3,1
+odd,99%,free,endcap,14,1649,12,1474,1,302,9,11
+odd,99.5%,all,all,2874,3720,2467,3283,612,649,334,136
+odd,99.5%,all,barrel,939,1377,770,1192,224,239,82,41
+odd,99.5%,all,overlap,475,694,403,617,101,108,34,12
+odd,99.5%,all,endcap,1460,1649,1294,1474,287,302,218,83
+odd,99.5%,free,all,54,3720,48,3283,7,649,19,13
+odd,99.5%,free,barrel,27,1377,23,1192,2,239,7,1
+odd,99.5%,free,overlap,13,694,13,617,4,108,3,1
+odd,99.5%,free,endcap,14,1649,12,1474,1,302,9,11
+even,cut 10,all,all,2810,3676,2440,3288,569,597,382,151
+even,cut 10,all,barrel,940,1410,801,1265,213,227,67,34
+even,cut 10,all,overlap,460,661,390,587,93,97,52,13
+even,cut 10,all,endcap,1410,1605,1249,1436,263,273,263,104
+even,cut 10,free,all,43,3676,41,3288,9,597,11,18
+even,cut 10,free,barrel,25,1410,23,1265,6,227,3,2
+even,cut 10,free,overlap,8,661,8,587,3,97,5,2
+even,cut 10,free,endcap,10,1605,10,1436,0,273,3,14
+even,flat 15,all,all,2830,3676,2461,3288,569,597,382,158
+even,flat 15,all,barrel,953,1410,815,1265,213,227,71,39
+even,flat 15,all,overlap,467,661,397,587,93,97,48,15
+even,flat 15,all,endcap,1410,1605,1249,1436,263,273,263,104
+even,flat 15,free,all,46,3676,44,3288,9,597,11,18
+even,flat 15,free,barrel,27,1410,25,1265,6,227,3,2
+even,flat 15,free,overlap,9,661,9,587,3,97,5,2
+even,flat 15,free,endcap,10,1605,10,1436,0,273,3,14
+even,flat 20,all,all,2834,3676,2465,3288,568,597,383,161
+even,flat 20,all,barrel,960,1410,822,1265,213,227,72,40
+even,flat 20,all,overlap,464,661,394,587,92,97,48,17
+even,flat 20,all,endcap,1410,1605,1249,1436,263,273,263,104
+even,flat 20,free,all,47,3676,45,3288,9,597,11,19
+even,flat 20,free,barrel,28,1410,26,1265,6,227,3,2
+even,flat 20,free,overlap,9,661,9,587,3,97,5,3
+even,flat 20,free,endcap,10,1605,10,1436,0,273,3,14
+even,99%,all,all,2841,3676,2473,3288,568,597,386,163
+even,99%,all,barrel,971,1410,834,1265,213,227,74,40
+even,99%,all,overlap,460,661,390,587,92,97,49,19
+even,99%,all,endcap,1410,1605,1249,1436,263,273,263,104
+even,99%,free,all,49,3676,47,3288,9,597,11,19
+even,99%,free,barrel,30,1410,28,1265,6,227,3,2
+even,99%,free,overlap,9,661,9,587,3,97,5,3
+even,99%,free,endcap,10,1605,10,1436,0,273,3,14
+even,99.5%,all,all,2839,3676,2472,3288,567,597,385,164
+even,99.5%,all,barrel,970,1410,834,1265,212,227,73,41
+even,99.5%,all,overlap,459,661,389,587,92,97,49,19
+even,99.5%,all,endcap,1410,1605,1249,1436,263,273,263,104
+even,99.5%,free,all,50,3676,48,3288,9,597,11,19
+even,99.5%,free,barrel,31,1410,29,1265,6,227,3,2
+even,99.5%,free,overlap,9,661,9,587,3,97,5,3
+even,99.5%,free,endcap,10,1605,10,1436,0,273,3,14
