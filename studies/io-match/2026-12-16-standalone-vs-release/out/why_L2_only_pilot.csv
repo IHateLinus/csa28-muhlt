@@ -1,0 +1,17 @@
+region,pt,L2 only,no own segment,one station,no table,windows,chi2,pT under 3,direction
+barrel,3-4,5,0,1,0,2,1,1,0
+barrel,4-5,8,0,1,0,3,4,0,0
+barrel,5-10,7,0,1,0,0,3,0,3
+barrel,>10,2,0,2,0,0,0,0,0
+barrel,all,22,0,5,0,5,8,1,3
+overlap,3-4,2,0,0,0,0,2,0,0
+overlap,4-5,4,0,0,0,0,3,0,1
+overlap,5-10,4,0,1,0,0,2,0,1
+overlap,>10,1,0,0,0,0,1,0,0
+overlap,all,11,0,1,0,0,8,0,2
+endcap,3-4,2,0,0,0,0,0,1,1
+endcap,4-5,0,0,0,0,0,0,0,0
+endcap,5-10,5,0,0,0,0,0,2,3
+endcap,>10,1,0,0,0,0,0,1,0
+endcap,all,8,0,0,0,0,0,4,4
+all,all,41,0,6,0,5,16,5,9

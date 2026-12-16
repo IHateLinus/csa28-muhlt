@@ -1,0 +1,46 @@
+
+steps_BsToMuMu
+sample | region | pt | muons | no own segment | one station | no table | windows | chi2 | pT under 3 | direction | found
+BsToMuMu | barrel | 3-4 | 402 | 191 | 72 | 0 | 33 | 26 | 2 | 5 | 73
+BsToMuMu | barrel | 4-5 | 278 | 7 | 19 | 1 | 20 | 26 | 0 | 3 | 202
+BsToMuMu | barrel | 5-10 | 512 | 1 | 8 | 0 | 2 | 6 | 1 | 15 | 479
+BsToMuMu | barrel | >10 | 185 | 0 | 5 | 0 | 0 | 0 | 0 | 5 | 175
+BsToMuMu | barrel | all | 1377 | 199 | 104 | 1 | 55 | 58 | 3 | 28 | 929
+BsToMuMu | overlap | 3-4 | 224 | 49 | 64 | 2 | 18 | 15 | 4 | 6 | 66
+BsToMuMu | overlap | 4-5 | 135 | 3 | 4 | 0 | 2 | 8 | 0 | 8 | 110
+BsToMuMu | overlap | 5-10 | 258 | 0 | 2 | 1 | 1 | 6 | 0 | 9 | 239
+BsToMuMu | overlap | >10 | 77 | 0 | 0 | 0 | 0 | 3 | 0 | 2 | 72
+BsToMuMu | overlap | all | 694 | 52 | 70 | 3 | 21 | 32 | 4 | 25 | 487
+BsToMuMu | endcap | 3-4 | 480 | 1 | 1 | 3 | 12 | 9 | 66 | 13 | 375
+BsToMuMu | endcap | 4-5 | 349 | 0 | 0 | 2 | 0 | 2 | 11 | 7 | 327
+BsToMuMu | endcap | 5-10 | 645 | 0 | 1 | 2 | 0 | 2 | 17 | 12 | 611
+BsToMuMu | endcap | >10 | 175 | 0 | 0 | 0 | 0 | 0 | 2 | 4 | 169
+BsToMuMu | endcap | all | 1649 | 1 | 2 | 7 | 12 | 13 | 96 | 36 | 1482
+BsToMuMu | all | all | 3720 | 252 | 176 | 11 | 88 | 103 | 103 | 89 | 2898
+windows, worst variable (ba, bb, dphi, deta, ta, tb) [17 33 26  7  1  4] ratio quantiles [1.01 1.15 1.75]
+pT under 3 103 own pair right 25
+direction 89 own pair right 35
+pT under 3: own-pair pT / true [0.61 0.85 1.  ] candidate pT [2.12 2.71 2.94] of these dR < 0.2: 65
+
+steps_ZMM
+sample | region | pt | muons | no own segment | one station | no table | windows | chi2 | pT under 3 | direction | found
+ZMM | barrel | 3-4 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0
+ZMM | barrel | 4-5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+ZMM | barrel | 5-10 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 3
+ZMM | barrel | >10 | 234 | 1 | 4 | 1 | 1 | 1 | 0 | 4 | 222
+ZMM | barrel | all | 239 | 1 | 4 | 1 | 1 | 2 | 0 | 5 | 225
+ZMM | overlap | 3-4 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0
+ZMM | overlap | 4-5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+ZMM | overlap | 5-10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+ZMM | overlap | >10 | 107 | 0 | 0 | 2 | 1 | 0 | 0 | 1 | 103
+ZMM | overlap | all | 108 | 0 | 1 | 2 | 1 | 0 | 0 | 1 | 103
+ZMM | endcap | 3-4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2
+ZMM | endcap | 4-5 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1
+ZMM | endcap | 5-10 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6
+ZMM | endcap | >10 | 293 | 0 | 0 | 0 | 0 | 1 | 0 | 11 | 281
+ZMM | endcap | all | 302 | 0 | 0 | 0 | 0 | 1 | 0 | 11 | 290
+ZMM | all | all | 649 | 1 | 5 | 3 | 2 | 3 | 0 | 17 | 618
+windows, worst variable (ba, bb, dphi, deta, ta, tb) [0 0 0 0 2 0] ratio quantiles [4.43 4.89 5.34]
+pT under 3 0 own pair right 0
+direction 17 own pair right 8
+pT under 3: own-pair pT / true  candidate pT  of these dR < 0.2: 0
