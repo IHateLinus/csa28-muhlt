@@ -1,0 +1,21 @@
+{
+ "title": "muhlt results 2026-12-15-v1-draft",
+ "order": [
+  "cover",
+  "summary",
+  "design",
+  "eff",
+  "fakes",
+  "trigger",
+  "time",
+  "standalone",
+  "open",
+  "regions",
+  "cuts",
+  "l1bug",
+  "l1fixed",
+  "timing",
+  "satime",
+  "definitions"
+ ]
+}

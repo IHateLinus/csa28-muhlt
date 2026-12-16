@@ -1,0 +1,93 @@
+compared with found.csv and minbias.csv of two-paths-consistent: 284 numbers, different 0
+
+found
+sample | region | true pT | true muons | release HLT | track (own matching) | added by standalone > 5 | track or standalone
+BsToMuMu | barrel | 3-4 | 402 | 28 | 76 | 0 | 76
+BsToMuMu | barrel | 4-5 | 278 | 73 | 202 | 5 | 207
+BsToMuMu | barrel | 5-7 | 310 | 118 | 284 | 10 | 294
+BsToMuMu | barrel | 7-10 | 202 | 66 | 193 | 6 | 199
+BsToMuMu | barrel | 10-20 | 162 | 46 | 151 | 4 | 155
+BsToMuMu | barrel | 20-30 | 14 | 2 | 14 | 0 | 14
+BsToMuMu | barrel | >30 | 9 | 3 | 9 | 0 | 9
+BsToMuMu | barrel | all > 3 | 1377 | 336 | 929 | 25 | 954
+BsToMuMu | overlap | 3-4 | 224 | 73 | 83 | 0 | 83
+BsToMuMu | overlap | 4-5 | 135 | 100 | 111 | 1 | 112
+BsToMuMu | overlap | 5-7 | 154 | 115 | 140 | 8 | 148
+BsToMuMu | overlap | 7-10 | 104 | 76 | 99 | 4 | 103
+BsToMuMu | overlap | 10-20 | 71 | 53 | 70 | 0 | 70
+BsToMuMu | overlap | 20-30 | 5 | 4 | 5 | 0 | 5
+BsToMuMu | overlap | >30 | 1 | 0 | 1 | 0 | 1
+BsToMuMu | overlap | all > 3 | 694 | 421 | 509 | 13 | 522
+BsToMuMu | endcap | 3-4 | 480 | 322 | 449 | 1 | 450
+BsToMuMu | endcap | 4-5 | 349 | 317 | 339 | 1 | 340
+BsToMuMu | endcap | 5-7 | 407 | 386 | 395 | 8 | 403
+BsToMuMu | endcap | 7-10 | 238 | 227 | 235 | 2 | 237
+BsToMuMu | endcap | 10-20 | 154 | 147 | 153 | 1 | 154
+BsToMuMu | endcap | 20-30 | 18 | 17 | 18 | 0 | 18
+BsToMuMu | endcap | >30 | 3 | 3 | 2 | 1 | 3
+BsToMuMu | endcap | all > 3 | 1649 | 1419 | 1591 | 14 | 1605
+BsToMuMu | all | 3-4 | 1106 | 423 | 608 | 1 | 609
+BsToMuMu | all | 4-5 | 762 | 490 | 652 | 7 | 659
+BsToMuMu | all | 5-7 | 871 | 619 | 819 | 26 | 845
+BsToMuMu | all | 7-10 | 544 | 369 | 527 | 12 | 539
+BsToMuMu | all | 10-20 | 387 | 246 | 374 | 5 | 379
+BsToMuMu | all | 20-30 | 37 | 23 | 37 | 0 | 37
+BsToMuMu | all | >30 | 13 | 6 | 12 | 1 | 13
+BsToMuMu | all | all > 3 | 3720 | 2176 | 3029 | 52 | 3081
+ZMM | barrel | 3-4 | 1 | 0 | 1 | 0 | 1
+ZMM | barrel | 4-5 | 0 | 0 | 0 | 0 | 0
+ZMM | barrel | 5-7 | 1 | 1 | 1 | 0 | 1
+ZMM | barrel | 7-10 | 3 | 0 | 3 | 0 | 3
+ZMM | barrel | 10-20 | 24 | 7 | 21 | 1 | 22
+ZMM | barrel | 20-30 | 46 | 18 | 45 | 1 | 46
+ZMM | barrel | >30 | 164 | 50 | 160 | 0 | 160
+ZMM | barrel | all > 3 | 239 | 76 | 231 | 2 | 233
+ZMM | overlap | 3-4 | 1 | 0 | 0 | 0 | 0
+ZMM | overlap | 4-5 | 0 | 0 | 0 | 0 | 0
+ZMM | overlap | 5-7 | 0 | 0 | 0 | 0 | 0
+ZMM | overlap | 7-10 | 0 | 0 | 0 | 0 | 0
+ZMM | overlap | 10-20 | 10 | 8 | 9 | 1 | 10
+ZMM | overlap | 20-30 | 17 | 7 | 16 | 1 | 17
+ZMM | overlap | >30 | 80 | 65 | 77 | 2 | 79
+ZMM | overlap | all > 3 | 108 | 80 | 102 | 4 | 106
+ZMM | endcap | 3-4 | 2 | 2 | 2 | 0 | 2
+ZMM | endcap | 4-5 | 1 | 1 | 1 | 0 | 1
+ZMM | endcap | 5-7 | 4 | 4 | 4 | 0 | 4
+ZMM | endcap | 7-10 | 2 | 2 | 2 | 0 | 2
+ZMM | endcap | 10-20 | 21 | 21 | 21 | 0 | 21
+ZMM | endcap | 20-30 | 50 | 45 | 50 | 0 | 50
+ZMM | endcap | >30 | 222 | 215 | 221 | 1 | 222
+ZMM | endcap | all > 3 | 302 | 290 | 301 | 1 | 302
+ZMM | all | 3-4 | 4 | 2 | 3 | 0 | 3
+ZMM | all | 4-5 | 1 | 1 | 1 | 0 | 1
+ZMM | all | 5-7 | 5 | 5 | 5 | 0 | 5
+ZMM | all | 7-10 | 5 | 2 | 5 | 0 | 5
+ZMM | all | 10-20 | 55 | 36 | 51 | 2 | 53
+ZMM | all | 20-30 | 113 | 70 | 111 | 2 | 113
+ZMM | all | >30 | 466 | 330 | 458 | 3 | 461
+ZMM | all | all > 3 | 649 | 446 | 634 | 7 | 641
+added by chance, true phi turned by 90 degrees: {'BsToMuMu': 1, 'ZMM': 0, 'WToMuNu': 0, 'Upsilon1S': 0, 'EtaBToJpsiJpsi': 0, 'ZpToMM_m6000': 0, 'SingleMuPt1000': 0}
+
+minbias
+region | setup | real | real per event | fake | fake per event
+barrel | release HLT | 24 | 0.0087 +- 0.0018 | 20 | 0.0073 +- 0.0016
+barrel | track (own matching) | 66 | 0.0240 +- 0.0030 | 53 | 0.0193 +- 0.0026
+barrel | track (own matching) + standalone > 5 | 73 | 0.0265 +- 0.0031 | 320 | 0.1164 +- 0.0065
+overlap | release HLT | 31 | 0.0113 +- 0.0020 | 18 | 0.0065 +- 0.0015
+overlap | track (own matching) | 51 | 0.0185 +- 0.0026 | 22 | 0.0080 +- 0.0017
+overlap | track (own matching) + standalone > 5 | 56 | 0.0204 +- 0.0027 | 134 | 0.0487 +- 0.0042
+endcap | release HLT | 90 | 0.0327 +- 0.0034 | 180 | 0.0655 +- 0.0049
+endcap | track (own matching) | 140 | 0.0509 +- 0.0043 | 335 | 0.1218 +- 0.0067
+endcap | track (own matching) + standalone > 5 | 151 | 0.0549 +- 0.0045 | 765 | 0.2782 +- 0.0101
+all | release HLT | 145 | 0.0527 +- 0.0044 | 218 | 0.0793 +- 0.0054
+all | track (own matching) | 257 | 0.0935 +- 0.0058 | 410 | 0.1491 +- 0.0074
+all | track (own matching) + standalone > 5 | 280 | 0.1018 +- 0.0061 | 1219 | 0.4433 +- 0.0127
+MinBias odd events 2750 | real standalone candidates within 0.2 of a matched track: 4
+
+minbias_standalone
+region | claimed by | candidates > 5 | per event | real, same crossing | real muon of another crossing | no muon
+barrel | own matching | 274 | 0.0996 +- 0.0060 | 7, 0.0025 +- 0.0010 | 248, 0.0902 +- 0.0057 | 19, 0.0069 +- 0.0016
+overlap | own matching | 117 | 0.0425 +- 0.0039 | 5, 0.0018 +- 0.0008 | 96, 0.0349 +- 0.0036 | 16, 0.0058 +- 0.0015
+endcap | own matching | 441 | 0.1604 +- 0.0076 | 11, 0.0040 +- 0.0012 | 314, 0.1142 +- 0.0064 | 116, 0.0422 +- 0.0039
+all | own matching | 832 | 0.3025 +- 0.0105 | 23, 0.0084 +- 0.0017 | 658, 0.2393 +- 0.0093 | 151, 0.0549 +- 0.0045
+END ok

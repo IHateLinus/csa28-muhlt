@@ -1,0 +1,13 @@
+region,setup,real,real per event,fake,fake per event
+barrel,release HLT,24,0.0087 +- 0.0018,20,0.0073 +- 0.0016
+barrel,track (own matching),66,0.0240 +- 0.0030,53,0.0193 +- 0.0026
+barrel,track (own matching) + standalone > 5,73,0.0265 +- 0.0031,320,0.1164 +- 0.0065
+overlap,release HLT,31,0.0113 +- 0.0020,18,0.0065 +- 0.0015
+overlap,track (own matching),51,0.0185 +- 0.0026,22,0.0080 +- 0.0017
+overlap,track (own matching) + standalone > 5,56,0.0204 +- 0.0027,134,0.0487 +- 0.0042
+endcap,release HLT,90,0.0327 +- 0.0034,180,0.0655 +- 0.0049
+endcap,track (own matching),140,0.0509 +- 0.0043,335,0.1218 +- 0.0067
+endcap,track (own matching) + standalone > 5,151,0.0549 +- 0.0045,765,0.2782 +- 0.0101
+all,release HLT,145,0.0527 +- 0.0044,218,0.0793 +- 0.0054
+all,track (own matching),257,0.0935 +- 0.0058,410,0.1491 +- 0.0074
+all,track (own matching) + standalone > 5,280,0.1018 +- 0.0061,1219,0.4433 +- 0.0127

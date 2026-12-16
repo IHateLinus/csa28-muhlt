@@ -1,10 +1,85 @@
 {
- "updated": "15 Dec 2026 17:36 PT",
+ "updated": "15 Dec 2026 17:42 PT",
  "items": [
+  {
+   "title": "Results slides, draft v1",
+   "when": "15 Dec 17:42 PT",
+   "status": "Draft, not checked. Time and the fixed-L1 slide wait for tonight's jobs",
+   "bullets": [
+    "Slide 2 has the main results. Slides 10 to 16 are backup.",
+    "All numbers of both uses come from one run with our own matching, same events and rules as the release."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/01-cover.png",
+     "caption": "Slide 1"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/02-summary.png",
+     "caption": "Slide 2"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/03-design.png",
+     "caption": "Slide 3"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/04-eff.png",
+     "caption": "Slide 4"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/05-fakes.png",
+     "caption": "Slide 5"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/06-trigger.png",
+     "caption": "Slide 6"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/07-time.png",
+     "caption": "Slide 7"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/08-standalone.png",
+     "caption": "Slide 8"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/09-open.png",
+     "caption": "Slide 9"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/10-regions.png",
+     "caption": "Slide 10"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/11-cuts.png",
+     "caption": "Slide 11"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/12-l1bug.png",
+     "caption": "Slide 12"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/13-l1fixed.png",
+     "caption": "Slide 13"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/14-timing.png",
+     "caption": "Slide 14"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/15-satime.png",
+     "caption": "Slide 15"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/16-definitions.png",
+     "caption": "Slide 16"
+    }
+   ]
+  },
   {
    "title": "Where we stand against the release HLT",
    "when": "15 Dec 17:27 PT",
-   "status": "Not checked, except the trigger table, whose counts a blind recompute confirmed",
+   "status": "Replaced by the slides above, which use our own matching. Same conclusions",
    "bullets": [
     "For all downstream modules we find many more muons, 81% against 58%, because we do not need L1. We have more fakes, nearly all of the extra ones in the endcap.",
     "For the trigger decision, with the same L1, we find as many muons as the release with half the fakes.",
