@@ -29,6 +29,8 @@ ul{margin:6px 0 10px;padding-left:22px}
 figure{margin:12px 0}
 img{width:100%;height:auto;background:#fff;border-radius:4px}
 figcaption{font-size:14px;color:var(--mut)}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:6px 14px 6px 0;text-align:left;border-bottom:1px solid var(--mut)}
 """
 
 
@@ -52,6 +54,10 @@ def main():
                    f'<div class="when">{html.escape(it.get("when", ""))} <span class="{cls}">{html.escape(st)}</span></div>')
         if it.get('bullets'):
             out.append('<ul>' + ''.join(f'<li>{html.escape(b)}</li>' for b in it['bullets']) + '</ul>')
+        for tb in it.get('tables', []):  # {"caption", "head", "rows"} (15 Dec 2026)
+            row = lambda r, t: '<tr>' + ''.join(f'<{t}>{html.escape(str(c))}</{t}>' for c in r) + '</tr>'
+            out.append(f'<figure><div style="overflow-x:auto"><table>{row(tb["head"], "th")}{"".join(row(r, "td") for r in tb["rows"])}</table></div>'
+                       f'<figcaption>{html.escape(tb["caption"])}</figcaption></figure>')
         for lk in it.get('links', []):
             out.append(f'<p><a href="{html.escape(lk["url"])}">{html.escape(lk["text"])}</a></p>')
         for im in it.get('images', []):
