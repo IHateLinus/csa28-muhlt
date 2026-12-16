@@ -1,10 +1,10 @@
 {
- "updated": "15 Dec 2026 17:51 PT",
+ "updated": "15 Dec 2026 18:05 PT",
  "items": [
   {
    "title": "Results slides, draft v1",
-   "when": "15 Dec 17:51 PT",
-   "status": "Draft, not checked. The fixed-L1 slide and the full time cut wait for jobs",
+   "when": "15 Dec 18:05 PT",
+   "status": "Draft. Muon counts, fakes and times confirmed by a blind recompute. The standalone and fixed-L1 slides are not checked",
    "bullets": [
     "Slide 2 has the main results. Slides 10 to 16 are backup.",
     "All numbers of both uses come from one run with our own matching, same events and rules as the release.",
@@ -80,6 +80,12 @@
     {
      "text": "Open the slide deck",
      "url": "https://claude.ai/artifact/2Rm4jYZBN1mJLeks1Vcawz"
+    }
+   ],
+   "texts": [
+    {
+     "file": "/home/users/yagil/csa28/exchange/muhlt/reviews/check-two-paths-2026-12-15/REPORT.md",
+     "caption": "Blind recompute of the slide numbers, full report"
     }
    ]
   },

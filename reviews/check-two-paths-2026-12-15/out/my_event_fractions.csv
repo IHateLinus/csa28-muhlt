@@ -1,0 +1,13 @@
+method,pt_above,events_with_object,of_them_with_real_object_above,events
+R,3,305,139,2750
+R,5,72,52,2750
+R,10,6,6,2750
+R,20,1,1,2750
+N all,3,575,245,2750
+N all,5,110,83,2750
+N all,10,11,9,2750
+N all,20,1,1,2750
+N trigger,3,290,185,2750
+N trigger,5,64,56,2750
+N trigger,10,7,7,2750
+N trigger,20,1,1,2750

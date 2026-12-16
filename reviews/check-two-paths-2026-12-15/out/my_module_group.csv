@@ -1,0 +1,301 @@
+path,sample,module,type:events,mean_ms,group
+R,bs,hltHgcalLayerClustersEE,HGCalLayerClusterProducer:300,332.1296,"8b isolation, calorimeter and sums"
+R,bs,hltParticleFlowClusterHBHE,PFClusterProducer:300,168.4849,"8b isolation, calorimeter and sums"
+R,bs,source,PoolSource:300,138.1378,z framework (not in sums)
+R,bs,hltEcalMultiFitUncalibRecHit,EcalUncalibRecHitProducer:300,107.8180,"8b isolation, calorimeter and sums"
+R,bs,hltPhase2L3MuonHighPtTripletStepTrackCandidates,CkfTrackCandidateMaker:300,91.4515,8a isolation tracking
+R,bs,hltParticleFlowClusterHCAL,PFMultiDepthClusterProducer:300,86.7582,"8b isolation, calorimeter and sums"
+R,bs,hltHbhereco,HBHEPhase1Reconstructor:300,72.2984,"8b isolation, calorimeter and sums"
+R,bs,other,other:300,57.7374,z framework (not in sums)
+R,bs,hltPhase2SiPixelClustersSoA,SiPixelPhase2DigiToCluster@alpaka:300,52.1647,7 tracker local reconstruction
+R,bs,hltHGCalUncalibRecHit,HGCalUncalibRecHitProducer:300,44.7064,"8b isolation, calorimeter and sums"
+R,bs,hltIter2Phase2L3FromL1TkMuonPixelSeedsFiltered,MuonHLTSeedMVAClassifierPhase2:300,37.9240,5 tracking made for muons
+R,bs,hltPhase2L3MuonHighPtTripletStepHitTriplets,CAHitTripletEDProducer:300,31.6990,8a isolation tracking
+R,bs,cleanup,cleanup:300,29.0071,z framework (not in sums)
+R,bs,hltHgcalDigis,HGCalRawToDigiFake:300,28.8119,"8b isolation, calorimeter and sums"
+R,bs,hltPhase2L3MuonsHgcalLCIsodR0p2dRVetoEM0p00dRVetoHad0p02minEEM0p00minEHad0p00,MuonHLTHGCalLayerClusterIsolationProducer:300,28.1139,"8b isolation, calorimeter and sums"
+R,bs,hltSiPixelClusters,SiPixelDigisClustersFromSoAAlpakaPhase2:300,27.5972,7 tracker local reconstruction
+R,bs,hltPhase2L3MuonHighPtTripletStepTracks,TrackProducer:300,23.2860,8a isolation tracking
+R,bs,hltParticleFlowClusterHF,PFClusterProducer:300,21.3410,"8b isolation, calorimeter and sums"
+R,bs,hltHgcalLayerClustersHSi,HGCalLayerClusterProducer:300,21.3258,"8b isolation, calorimeter and sums"
+R,bs,eventsetup,eventsetup:300,19.9754,z framework (not in sums)
+R,bs,hltSiPhase2RecHits,Phase2TrackerRecHits:300,19.0929,7 tracker local reconstruction
+R,bs,hltGemSegments,GEMSegmentProducer:300,18.7717,3 GEM local
+R,bs,hltHGCalRecHit,HGCalRecHitProducer:300,18.6663,"8b isolation, calorimeter and sums"
+R,bs,hltSiPixelClusterShapeCache,SiPixelClusterShapeCacheProducer:300,18.5755,7 tracker local reconstruction
+R,bs,hltPhase2L3MuonPixelTracksHitQuadruplets,CAHitQuadrupletEDProducer:300,15.6549,8a isolation tracking
+R,bs,hltPhase2SiPixelRecHitsSoA,SiPixelRecHitAlpakaPhase2@alpaka:300,14.4411,7 tracker local reconstruction
+R,bs,hltMergeLayerClusters,MergeClusterProducer:300,11.4857,"8b isolation, calorimeter and sums"
+R,bs,hltPhase2L3MuonHighPtTripletStepSeeds,SeedCreatorFromRegionConsecutiveHitsEDProducer:300,10.8333,8a isolation tracking
+R,bs,hltPhase2L3MuonInitialStepTrackCandidates,CkfTrackCandidateMaker:300,9.7564,8a isolation tracking
+R,bs,hltPhase2L3MuonHighPtTripletStepHitDoublets,HitPairEDProducer:300,8.7268,8a isolation tracking
+R,bs,hltPhase2L3MuonPixelTracksHitDoublets,HitPairEDProducer:300,7.1824,8a isolation tracking
+R,bs,hltPhase2L3MuonsNoID,MuonIdProducer:300,6.8472,"6 matching, fits, muon ID"
+R,bs,hltParticleFlowSuperClusterECALUnseeded,PFECALSuperClusterProducer:300,6.4335,"8b isolation, calorimeter and sums"
+R,bs,hltCscSegments,CSCSegmentProducer:300,5.9758,2 CSC DT RPC local
+R,bs,hltMuonCSCDigis,CSCDCCUnpacker:300,5.7568,1 unpacking
+R,bs,hltParticleFlowRecHitHBHE,PFRecHitProducer:300,5.6136,"8b isolation, calorimeter and sums"
+R,bs,hltParticleFlowClusterECALUnseeded,CorrectedECALPFClusterProducer:300,5.4752,"8b isolation, calorimeter and sums"
+R,bs,hltSiPixelRecHits,SiPixelRecHitFromSoAAlpaka:300,4.5181,7 tracker local reconstruction
+R,bs,hltPhase2L3MuonInitialStepTracks,TrackProducer:300,4.4755,8a isolation tracking
+R,bs,hltGemRecHits,GEMRecHitProducer:300,4.2620,3 GEM local
+R,bs,hltCsc2DRecHits,CSCRecHitDProducer:300,4.2025,2 CSC DT RPC local
+R,bs,hltIter2Phase2L3FromL1TkMuonPixelHitDoublets,HitPairEDProducer:300,4.0644,5 tracking made for muons
+R,bs,hltIter2Phase2L3FromL1TkMuonCkfTrackCandidates,CkfTrackCandidateMaker:300,3.8206,5 tracking made for muons
+R,bs,hltPhase2L3FromL1TkMuonPixelTracksHitDoublets,HitPairEDProducer:300,3.6507,5 tracking made for muons
+R,bs,hltIter2Phase2L3FromL1TkMuonPixelSeeds,SeedCreatorFromRegionConsecutiveHitsTripletOnlyEDProducer:300,3.5742,5 tracking made for muons
+R,bs,hltSiPhase2Clusters,Phase2TrackerClusterizer:300,3.5117,7 tracker local reconstruction
+R,bs,hltMuonGEMDigis,GEMRawToDigiModule:300,3.5108,1 unpacking
+R,bs,hltIter0Phase2L3FromL1TkMuonCkfTrackCandidates,CkfTrackCandidateMaker:300,3.1128,5 tracking made for muons
+R,bs,hltDt4DSegments,DTRecSegment4DProducer:300,2.8610,2 CSC DT RPC local
+R,bs,hltPhase2L3MuonHighPtTripletStepSeedLayers,SeedingLayersEDProducer:300,2.0612,8a isolation tracking
+R,bs,hltL2MuonsFromL1TkMuon,L2MuonProducer:300,2.0453,4 standalone (L2)
+R,bs,hltEcalRecHit,EcalRecHitProducer:300,1.9594,"8b isolation, calorimeter and sums"
+R,bs,hltFixedGridRhoFastjetAllCaloForEGamma,FixedGridRhoProducerFastjetFromRecHit:300,1.9200,"8b isolation, calorimeter and sums"
+R,bs,hltHcalDigis,HcalRawToDigi:300,1.6172,"8b isolation, calorimeter and sums"
+R,bs,hltPhase2L3GlbMuon,L3MuonProducer:300,1.4492,"6 matching, fits, muon ID"
+R,bs,hltEcalDigis,EcalRawToDigi:300,1.4163,"8b isolation, calorimeter and sums"
+R,bs,hltIter2Phase2L3FromL1TkMuonPixelHitTriplets,CAHitTripletEDProducer:300,1.2556,5 tracking made for muons
+R,bs,hltEcalDetailedTimeRecHit,EcalDetailedTimeRecHitProducer:300,1.1575,"8b isolation, calorimeter and sums"
+R,bs,hltParticleFlowRecHitHF,PFRecHitProducer:300,1.1490,"8b isolation, calorimeter and sums"
+R,bs,hltParticleFlowClusterECALUncorrectedUnseeded,PFClusterProducer:300,1.0619,"8b isolation, calorimeter and sums"
+R,bs,out,PoolOutputModule:300,1.0171,z framework (not in sums)
+R,bs,hltHfreco,HFPhase1Reconstructor:300,0.9959,"8b isolation, calorimeter and sums"
+R,bs,hltParticleFlowRecHitECALUnseeded,PFRecHitProducer:300,0.9837,"8b isolation, calorimeter and sums"
+R,bs,hltIter2Phase2L3FromL1TkMuonPixelLayerTriplets,SeedingLayersEDProducer:300,0.9716,5 tracking made for muons
+R,bs,hltPhase2L3MuonPixelTracks,PixelTrackProducer:300,0.8613,8a isolation tracking
+R,bs,hltIter2Phase2L3FromL1TkMuonCtfWithMaterialTracks,TrackProducer:300,0.8002,5 tracking made for muons
+R,bs,hltPhase2L3OITrackCandidates,CkfTrackCandidateMaker:300,0.7669,5 tracking made for muons
+R,bs,hltHgcalLayerClustersHSci,HGCalLayerClusterProducer:300,0.7252,"8b isolation, calorimeter and sums"
+R,bs,hltHfprereco,HFPreReconstructor:300,0.6955,"8b isolation, calorimeter and sums"
+R,bs,hltPhase2L3FromL1TkMuonPixelTracksHitQuadruplets,CAHitQuadrupletEDProducer:300,0.6608,5 tracking made for muons
+R,bs,hltIter2Phase2L3FromL1TkMuonMaskedMeasurementTrackerEvent,MaskedMeasurementTrackerEventProducer:300,0.6551,5 tracking made for muons
+R,bs,hltPhase2L3MuonPixelTracksSeedLayers,SeedingLayersEDProducer:300,0.5725,8a isolation tracking
+R,bs,hltIter0Phase2L3FromL1TkMuonCtfWithMaterialTracks,TrackProducer:300,0.4493,5 tracking made for muons
+R,bs,hltPhase2L3MuonInitialStepSeeds,SeedGeneratorFromProtoTracksEDProducer:300,0.3332,8a isolation tracking
+R,bs,idle,idle:300,0.3068,z framework (not in sums)
+R,bs,hltPhase2L3FromL1TkMuonPixelLayerQuadruplets,SeedingLayersEDProducer:300,0.2295,5 tracking made for muons
+R,bs,hltMeasurementTrackerEvent,MeasurementTrackerEventProducer:300,0.1900,7 tracker local reconstruction
+R,bs,hltHoreco,HcalHitReconstructor:300,0.1791,"8b isolation, calorimeter and sums"
+R,bs,hltPhase2L3MuonGeneralTracks,TrackListMerger:300,0.1638,8a isolation tracking
+R,bs,hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000,MuonHLTEcalPFClusterIsolationProducer:300,0.1599,"8b isolation, calorimeter and sums"
+R,bs,hltL2MuonSeedsFromL1TkMuon,Phase2L2MuonSeedCreator:300,0.1569,4 standalone (L2)
+R,bs,hltDt1DRecHits,DTRecHitProducer:300,0.1468,2 CSC DT RPC local
+R,bs,hltRpcRecHits,RPCRecHitProducer:300,0.1372,2 CSC DT RPC local
+R,bs,hltPhase2L3MuonsHcalIsodR0p3dRVeto0p000,MuonHLTHcalPFClusterIsolationProducer:300,0.1159,"8b isolation, calorimeter and sums"
+R,bs,hltMuonDTDigis,DTuROSRawToDigi:300,0.1153,1 unpacking
+R,bs,hltEcalDetIdToBeRecovered,EcalDetIdToBeRecoveredProducer:300,0.0799,"8b isolation, calorimeter and sums"
+R,bs,hltIter0Phase2L3FromL1TkMuonPixelSeedsFromPixelTracks,SeedGeneratorFromProtoTracksEDProducer:300,0.0655,5 tracking made for muons
+R,bs,hltPhase2L3MuonHighPtTripletStepTrackCutClassifier,TrackCutClassifier:300,0.0634,8a isolation tracking
+R,bs,hltPhase2L3MuonHighPtTripletStepClusters,TrackClusterRemoverPhase2:300,0.0522,8a isolation tracking
+R,bs,hltPhase2L3FromL1TkMuonPixelTracks,PixelTrackProducer:300,0.0511,5 tracking made for muons
+R,bs,hltPhase2L3MuonPixelVertices,PixelVertexProducer:300,0.0504,8a isolation tracking
+R,bs,hltPhase2L3MuonInitialStepTracksSelectionHighPurity,TrackCollectionFilterCloner:300,0.0504,8a isolation tracking
+R,bs,hltIter2Phase2L3FromL1TkMuonMerged,TrackListMerger:300,0.0450,5 tracking made for muons
+R,bs,hltPhase2L3OISeedsFromL2Muons,TSGForOIFromL2:300,0.0419,5 tracking made for muons
+R,bs,hltPhase2L3FromL1TkMuonPixelVertices,PixelVertexProducer:300,0.0390,5 tracking made for muons
+R,bs,hltPhase2L3MuonInitialStepTrackCutClassifier,TrackCutClassifier:300,0.0381,8a isolation tracking
+R,bs,hltSingleTkMuon22L1TkMuonFilter,HLTP2GTSingleObjectFilter:300,0.0369,9 filters and small
+R,bs,hltPhase2L3MuonsTrkIsoRegionalNewdR0p3dRVeto0p005dz0p25dr0p20ChisqInfPtMin0p0Cut0p07,L3MuonCombinedRelativeIsolationProducer:300,0.0363,"8b isolation, calorimeter and sums"
+R,bs,hltPhase2L3MuonHighPtTripletStepTracksSelectionHighPurity,TrackCollectionFilterCloner:300,0.0319,8a isolation tracking
+R,bs,hltPhase2L3FromL1TkMuonPixelTracksTrackingRegions,CandidateSeededTrackingRegionsEDProducer:300,0.0274,5 tracking made for muons
+R,bs,hltIter2Phase2L3FromL1TkMuonClustersRefRemoval,TrackClusterRemoverPhase2:300,0.0269,5 tracking made for muons
+R,bs,hltIter0Phase2L3FromL1TkMuonTrackSelectionHighPurity,TrackCollectionFilterCloner:300,0.0235,5 tracking made for muons
+R,bs,hltPhase2L3MuonFilter,Phase2HLTMuonSelectorForL3:300,0.0186,5 tracking made for muons
+R,bs,hltPhase2L3MuonMerged,TrackListMerger:300,0.0170,5 tracking made for muons
+R,bs,hltPhase2L3OIMuCtfWithMaterialTracks,TrackProducer:300,0.0166,5 tracking made for muons
+R,bs,hltIter2Phase2L3FromL1TkMuonTrackSelectionHighPurity,TrackCollectionFilterCloner:300,0.0163,5 tracking made for muons
+R,bs,hltIter0Phase2L3FromL1TkMuonTrackCutClassifier,TrackCutClassifier:300,0.0162,5 tracking made for muons
+R,bs,hltPhase2L3MuonPixelTracksAndHighPtTripletTrackingRegions,CandidateSeededTrackingRegionsEDProducer:300,0.0158,8a isolation tracking
+R,bs,hltPhase2OnlineBeamSpotDevice,BeamSpotDeviceProducer@alpaka:300,0.0131,7 tracker local reconstruction
+R,bs,hltIter2Phase2L3FromL1TkMuonTrackCutClassifier,TrackCutClassifier:300,0.0120,5 tracking made for muons
+R,bs,hltPhase2L3Muons,MuonIDFilterProducerForHLT:300,0.0118,"6 matching, fits, muon ID"
+R,bs,hltOnlineBeamSpot,BeamSpotOnlineProducer:300,0.0102,7 tracker local reconstruction
+R,bs,hltPhase2PixelFitterByHelixProjections,PixelFitterByHelixProjectionsProducer:300,0.0081,5 tracking made for muons
+R,bs,hltTriggerType,HLTTriggerTypeFilter:300,0.0054,9 filters and small
+R,bs,hltPhase2L3MuonCandidates,L3MuonCandidateProducerFromMuons:300,0.0053,"6 matching, fits, muon ID"
+R,bs,hltPhase2L3FromL1TkMuonTrimmedPixelVertices,PixelVertexCollectionTrimmer:300,0.0051,5 tracking made for muons
+R,bs,TriggerResults,TriggerResultInserter:300,0.0048,z framework (not in sums)
+R,bs,hltBunchSpacingProducer,BunchSpacingProducer:300,0.0048,9 filters and small
+R,bs,hltPhase2L3OIMuonTrackSelectionHighPurity,TrackCollectionFilterCloner:300,0.0048,5 tracking made for muons
+R,bs,hltTrackerClusterCheck,ClusterCheckerEDProducer:300,0.0048,7 tracker local reconstruction
+R,bs,HLT_IsoMu24_FromL1TkMuon,PathStatusInserter:300,0.0043,z framework (not in sums)
+R,bs,hltIter2Phase2L3FromL1TkMuonPixelClusterCheck,ClusterCheckerEDProducer:300,0.0038,5 tracking made for muons
+R,bs,noFilter,PathStatusInserter:300,0.0034,z framework (not in sums)
+R,bs,hltPhase2L3OIMuonTrackCutClassifier,TrackCutClassifier:300,0.0034,5 tracking made for muons
+R,bs,hltPhase2PixelTrackFilterByKinematics,PixelTrackFilterByKinematicsProducer:300,0.0029,5 tracking made for muons
+R,bs,hltL3fL1TkSingleMu22L3Filtered24Q,HLTMuonTrkL1TkMuFilter:6,0.0010,9 filters and small
+R,bs,hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk,HLTMuonIsoFilter:1,0.0009,9 filters and small
+R,bs,hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41,HLTMuonGenericFilter:2,0.0003,9 filters and small
+R,bs,hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70,HLTMuonGenericFilter:1,0.0001,9 filters and small
+R,bs,hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40,HLTMuonGenericFilter:2,0.0000,9 filters and small
+R,bs,hltBoolEnd,HLTBool:1,0.0000,9 filters and small
+N,bs,other,other:300,43.0510,z framework (not in sums)
+N,bs,hltGemSegments,GEMSegmentProducer:300,19.5724,3 GEM local
+N,bs,source,PoolSource:300,10.3779,z framework (not in sums)
+N,bs,hltCscSegments,CSCSegmentProducer:300,6.1629,2 CSC DT RPC local
+N,bs,hltMuonCSCDigis,CSCDCCUnpacker:300,5.8586,1 unpacking
+N,bs,eventsetup,eventsetup:300,4.9551,z framework (not in sums)
+N,bs,hltGemRecHits,GEMRecHitProducer:300,4.1219,3 GEM local
+N,bs,hltCsc2DRecHits,CSCRecHitDProducer:300,4.1001,2 CSC DT RPC local
+N,bs,hltMuonGEMDigis,GEMRawToDigiModule:300,3.4904,1 unpacking
+N,bs,hltDt4DSegments,DTRecSegment4DProducer:300,2.8978,2 CSC DT RPC local
+N,bs,cleanup,cleanup:300,1.4954,z framework (not in sums)
+N,bs,out,PoolOutputModule:300,0.2948,z framework (not in sums)
+N,bs,idle,idle:300,0.2665,z framework (not in sums)
+N,bs,hltRpcRecHits,RPCRecHitProducer:300,0.1208,2 CSC DT RPC local
+N,bs,hltDt1DRecHits,DTRecHitProducer:300,0.0952,2 CSC DT RPC local
+N,bs,hltMuonDTDigis,DTuROSRawToDigi:300,0.0904,1 unpacking
+N,bs,muhltMuons,MuhltLightMatchDir:300,0.0815,"6 matching, fits, muon ID"
+N,bs,pathN,PathStatusInserter:300,0.0027,z framework (not in sums)
+N,bs,TriggerResults,TriggerResultInserter:300,0.0026,z framework (not in sums)
+R,mb,hltHgcalLayerClustersEE,HGCalLayerClusterProducer:300,331.4784,"8b isolation, calorimeter and sums"
+R,mb,hltParticleFlowClusterHBHE,PFClusterProducer:300,169.7306,"8b isolation, calorimeter and sums"
+R,mb,source,PoolSource:300,137.7301,z framework (not in sums)
+R,mb,hltEcalMultiFitUncalibRecHit,EcalUncalibRecHitProducer:300,103.7404,"8b isolation, calorimeter and sums"
+R,mb,hltParticleFlowClusterHCAL,PFMultiDepthClusterProducer:300,86.0207,"8b isolation, calorimeter and sums"
+R,mb,hltHbhereco,HBHEPhase1Reconstructor:300,70.7237,"8b isolation, calorimeter and sums"
+R,mb,other,other:300,57.6816,z framework (not in sums)
+R,mb,hltPhase2SiPixelClustersSoA,SiPixelPhase2DigiToCluster@alpaka:300,52.0501,7 tracker local reconstruction
+R,mb,hltHGCalUncalibRecHit,HGCalUncalibRecHitProducer:300,44.5577,"8b isolation, calorimeter and sums"
+R,mb,hltHgcalDigis,HGCalRawToDigiFake:300,28.9435,"8b isolation, calorimeter and sums"
+R,mb,cleanup,cleanup:300,28.6469,z framework (not in sums)
+R,mb,hltSiPixelClusters,SiPixelDigisClustersFromSoAAlpakaPhase2:300,28.6457,7 tracker local reconstruction
+R,mb,hltIter2Phase2L3FromL1TkMuonPixelSeedsFiltered,MuonHLTSeedMVAClassifierPhase2:300,21.3970,5 tracking made for muons
+R,mb,hltParticleFlowClusterHF,PFClusterProducer:300,21.1754,"8b isolation, calorimeter and sums"
+R,mb,hltHgcalLayerClustersHSi,HGCalLayerClusterProducer:300,21.0662,"8b isolation, calorimeter and sums"
+R,mb,eventsetup,eventsetup:300,20.1371,z framework (not in sums)
+R,mb,hltSiPhase2RecHits,Phase2TrackerRecHits:300,19.0116,7 tracker local reconstruction
+R,mb,hltHGCalRecHit,HGCalRecHitProducer:300,18.9535,"8b isolation, calorimeter and sums"
+R,mb,hltGemSegments,GEMSegmentProducer:300,18.6814,3 GEM local
+R,mb,hltSiPixelClusterShapeCache,SiPixelClusterShapeCacheProducer:300,18.4986,7 tracker local reconstruction
+R,mb,hltPhase2L3MuonHighPtTripletStepTrackCandidates,CkfTrackCandidateMaker:300,18.0426,8a isolation tracking
+R,mb,hltPhase2SiPixelRecHitsSoA,SiPixelRecHitAlpakaPhase2@alpaka:300,14.3278,7 tracker local reconstruction
+R,mb,hltPhase2L3MuonsHgcalLCIsodR0p2dRVetoEM0p00dRVetoHad0p02minEEM0p00minEHad0p00,MuonHLTHGCalLayerClusterIsolationProducer:300,11.8491,"8b isolation, calorimeter and sums"
+R,mb,hltMergeLayerClusters,MergeClusterProducer:300,11.4983,"8b isolation, calorimeter and sums"
+R,mb,hltPhase2L3MuonHighPtTripletStepHitTriplets,CAHitTripletEDProducer:300,6.0327,8a isolation tracking
+R,mb,hltParticleFlowSuperClusterECALUnseeded,PFECALSuperClusterProducer:300,5.9937,"8b isolation, calorimeter and sums"
+R,mb,hltCscSegments,CSCSegmentProducer:300,5.9007,2 CSC DT RPC local
+R,mb,hltParticleFlowRecHitHBHE,PFRecHitProducer:300,5.6216,"8b isolation, calorimeter and sums"
+R,mb,hltMuonCSCDigis,CSCDCCUnpacker:300,5.4665,1 unpacking
+R,mb,hltParticleFlowClusterECALUnseeded,CorrectedECALPFClusterProducer:300,5.1745,"8b isolation, calorimeter and sums"
+R,mb,hltSiPixelRecHits,SiPixelRecHitFromSoAAlpaka:300,4.5151,7 tracker local reconstruction
+R,mb,hltGemRecHits,GEMRecHitProducer:300,4.2833,3 GEM local
+R,mb,hltCsc2DRecHits,CSCRecHitDProducer:300,4.1535,2 CSC DT RPC local
+R,mb,hltPhase2L3MuonHighPtTripletStepTracks,TrackProducer:300,3.9928,8a isolation tracking
+R,mb,hltMuonGEMDigis,GEMRawToDigiModule:300,3.5222,1 unpacking
+R,mb,hltSiPhase2Clusters,Phase2TrackerClusterizer:300,3.5192,7 tracker local reconstruction
+R,mb,hltPhase2L3MuonPixelTracksHitQuadruplets,CAHitQuadrupletEDProducer:300,3.1517,8a isolation tracking
+R,mb,hltIter2Phase2L3FromL1TkMuonCkfTrackCandidates,CkfTrackCandidateMaker:300,2.4931,5 tracking made for muons
+R,mb,hltIter0Phase2L3FromL1TkMuonCkfTrackCandidates,CkfTrackCandidateMaker:300,2.4040,5 tracking made for muons
+R,mb,hltIter2Phase2L3FromL1TkMuonPixelHitDoublets,HitPairEDProducer:300,2.3261,5 tracking made for muons
+R,mb,hltPhase2L3MuonHighPtTripletStepSeeds,SeedCreatorFromRegionConsecutiveHitsEDProducer:300,2.2558,8a isolation tracking
+R,mb,hltPhase2L3MuonInitialStepTrackCandidates,CkfTrackCandidateMaker:300,2.1579,8a isolation tracking
+R,mb,hltIter2Phase2L3FromL1TkMuonPixelSeeds,SeedCreatorFromRegionConsecutiveHitsTripletOnlyEDProducer:300,2.1448,5 tracking made for muons
+R,mb,hltPhase2L3FromL1TkMuonPixelTracksHitDoublets,HitPairEDProducer:300,2.1056,5 tracking made for muons
+R,mb,hltPhase2L3MuonHighPtTripletStepSeedLayers,SeedingLayersEDProducer:300,2.0291,8a isolation tracking
+R,mb,hltEcalRecHit,EcalRecHitProducer:300,1.9619,"8b isolation, calorimeter and sums"
+R,mb,hltFixedGridRhoFastjetAllCaloForEGamma,FixedGridRhoProducerFastjetFromRecHit:300,1.9236,"8b isolation, calorimeter and sums"
+R,mb,hltPhase2L3MuonHighPtTripletStepHitDoublets,HitPairEDProducer:300,1.8343,8a isolation tracking
+R,mb,hltHcalDigis,HcalRawToDigi:300,1.6260,"8b isolation, calorimeter and sums"
+R,mb,hltPhase2L3MuonPixelTracksHitDoublets,HitPairEDProducer:300,1.5415,8a isolation tracking
+R,mb,hltDt4DSegments,DTRecSegment4DProducer:300,1.4655,2 CSC DT RPC local
+R,mb,hltEcalDigis,EcalRawToDigi:300,1.4294,"8b isolation, calorimeter and sums"
+R,mb,hltPhase2L3MuonsNoID,MuonIdProducer:300,1.4159,"6 matching, fits, muon ID"
+R,mb,hltParticleFlowRecHitHF,PFRecHitProducer:300,1.1735,"8b isolation, calorimeter and sums"
+R,mb,hltEcalDetailedTimeRecHit,EcalDetailedTimeRecHitProducer:300,1.1691,"8b isolation, calorimeter and sums"
+R,mb,hltParticleFlowClusterECALUncorrectedUnseeded,PFClusterProducer:300,1.0507,"8b isolation, calorimeter and sums"
+R,mb,hltPhase2L3MuonInitialStepTracks,TrackProducer:300,0.9850,8a isolation tracking
+R,mb,hltParticleFlowRecHitECALUnseeded,PFRecHitProducer:300,0.9800,"8b isolation, calorimeter and sums"
+R,mb,hltIter2Phase2L3FromL1TkMuonPixelLayerTriplets,SeedingLayersEDProducer:300,0.9680,5 tracking made for muons
+R,mb,hltHfreco,HFPhase1Reconstructor:300,0.9647,"8b isolation, calorimeter and sums"
+R,mb,hltIter2Phase2L3FromL1TkMuonPixelHitTriplets,CAHitTripletEDProducer:300,0.7633,5 tracking made for muons
+R,mb,out,PoolOutputModule:300,0.7503,z framework (not in sums)
+R,mb,hltHgcalLayerClustersHSci,HGCalLayerClusterProducer:300,0.6974,"8b isolation, calorimeter and sums"
+R,mb,hltHfprereco,HFPreReconstructor:300,0.6899,"8b isolation, calorimeter and sums"
+R,mb,hltIter2Phase2L3FromL1TkMuonMaskedMeasurementTrackerEvent,MaskedMeasurementTrackerEventProducer:300,0.6495,5 tracking made for muons
+R,mb,hltPhase2L3MuonPixelTracksSeedLayers,SeedingLayersEDProducer:300,0.5690,8a isolation tracking
+R,mb,hltL2MuonsFromL1TkMuon,L2MuonProducer:300,0.5141,4 standalone (L2)
+R,mb,hltIter2Phase2L3FromL1TkMuonCtfWithMaterialTracks,TrackProducer:300,0.5103,5 tracking made for muons
+R,mb,hltPhase2L3FromL1TkMuonPixelTracksHitQuadruplets,CAHitQuadrupletEDProducer:300,0.4603,5 tracking made for muons
+R,mb,hltIter0Phase2L3FromL1TkMuonCtfWithMaterialTracks,TrackProducer:300,0.3579,5 tracking made for muons
+R,mb,idle,idle:300,0.2778,z framework (not in sums)
+R,mb,hltPhase2L3OITrackCandidates,CkfTrackCandidateMaker:300,0.2374,5 tracking made for muons
+R,mb,hltPhase2L3GlbMuon,L3MuonProducer:300,0.2315,"6 matching, fits, muon ID"
+R,mb,hltPhase2L3MuonPixelTracks,PixelTrackProducer:300,0.2277,8a isolation tracking
+R,mb,hltPhase2L3FromL1TkMuonPixelLayerQuadruplets,SeedingLayersEDProducer:300,0.2245,5 tracking made for muons
+R,mb,hltMeasurementTrackerEvent,MeasurementTrackerEventProducer:300,0.1970,7 tracker local reconstruction
+R,mb,hltHoreco,HcalHitReconstructor:300,0.1714,"8b isolation, calorimeter and sums"
+R,mb,hltDt1DRecHits,DTRecHitProducer:300,0.1369,2 CSC DT RPC local
+R,mb,hltRpcRecHits,RPCRecHitProducer:300,0.1277,2 CSC DT RPC local
+R,mb,hltMuonDTDigis,DTuROSRawToDigi:300,0.0979,1 unpacking
+R,mb,hltPhase2L3MuonInitialStepSeeds,SeedGeneratorFromProtoTracksEDProducer:300,0.0815,8a isolation tracking
+R,mb,hltL2MuonSeedsFromL1TkMuon,Phase2L2MuonSeedCreator:300,0.0794,4 standalone (L2)
+R,mb,hltEcalDetIdToBeRecovered,EcalDetIdToBeRecoveredProducer:300,0.0770,"8b isolation, calorimeter and sums"
+R,mb,hltIter0Phase2L3FromL1TkMuonPixelSeedsFromPixelTracks,SeedGeneratorFromProtoTracksEDProducer:300,0.0667,5 tracking made for muons
+R,mb,hltPhase2L3FromL1TkMuonPixelTracks,PixelTrackProducer:300,0.0497,5 tracking made for muons
+R,mb,hltPhase2L3MuonPixelVertices,PixelVertexProducer:300,0.0432,8a isolation tracking
+R,mb,hltPhase2L3MuonGeneralTracks,TrackListMerger:300,0.0432,8a isolation tracking
+R,mb,hltPhase2L3FromL1TkMuonPixelVertices,PixelVertexProducer:300,0.0431,5 tracking made for muons
+R,mb,hltIter2Phase2L3FromL1TkMuonMerged,TrackListMerger:300,0.0388,5 tracking made for muons
+R,mb,hltSingleTkMuon22L1TkMuonFilter,HLTP2GTSingleObjectFilter:300,0.0380,9 filters and small
+R,mb,hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000,MuonHLTEcalPFClusterIsolationProducer:300,0.0368,"8b isolation, calorimeter and sums"
+R,mb,hltPhase2L3OISeedsFromL2Muons,TSGForOIFromL2:300,0.0338,5 tracking made for muons
+R,mb,hltPhase2L3MuonsHcalIsodR0p3dRVeto0p000,MuonHLTHcalPFClusterIsolationProducer:300,0.0331,"8b isolation, calorimeter and sums"
+R,mb,hltPhase2L3FromL1TkMuonPixelTracksTrackingRegions,CandidateSeededTrackingRegionsEDProducer:300,0.0301,5 tracking made for muons
+R,mb,hltPhase2L3MuonHighPtTripletStepClusters,TrackClusterRemoverPhase2:300,0.0290,8a isolation tracking
+R,mb,hltIter2Phase2L3FromL1TkMuonClustersRefRemoval,TrackClusterRemoverPhase2:300,0.0266,5 tracking made for muons
+R,mb,hltIter0Phase2L3FromL1TkMuonTrackSelectionHighPurity,TrackCollectionFilterCloner:300,0.0233,5 tracking made for muons
+R,mb,hltPhase2L3MuonInitialStepTracksSelectionHighPurity,TrackCollectionFilterCloner:300,0.0216,8a isolation tracking
+R,mb,hltPhase2L3MuonsTrkIsoRegionalNewdR0p3dRVeto0p005dz0p25dr0p20ChisqInfPtMin0p0Cut0p07,L3MuonCombinedRelativeIsolationProducer:300,0.0208,"8b isolation, calorimeter and sums"
+R,mb,hltPhase2OnlineBeamSpotDevice,BeamSpotDeviceProducer@alpaka:300,0.0151,7 tracker local reconstruction
+R,mb,hltIter0Phase2L3FromL1TkMuonTrackCutClassifier,TrackCutClassifier:300,0.0148,5 tracking made for muons
+R,mb,hltPhase2L3MuonHighPtTripletStepTrackCutClassifier,TrackCutClassifier:300,0.0147,8a isolation tracking
+R,mb,hltPhase2L3MuonInitialStepTrackCutClassifier,TrackCutClassifier:300,0.0144,8a isolation tracking
+R,mb,hltIter2Phase2L3FromL1TkMuonTrackSelectionHighPurity,TrackCollectionFilterCloner:300,0.0132,5 tracking made for muons
+R,mb,hltOnlineBeamSpot,BeamSpotOnlineProducer:300,0.0118,7 tracker local reconstruction
+R,mb,hltPhase2L3OIMuCtfWithMaterialTracks,TrackProducer:300,0.0107,5 tracking made for muons
+R,mb,hltPhase2L3MuonHighPtTripletStepTracksSelectionHighPurity,TrackCollectionFilterCloner:300,0.0106,8a isolation tracking
+R,mb,hltPhase2L3MuonFilter,Phase2HLTMuonSelectorForL3:300,0.0101,5 tracking made for muons
+R,mb,hltPhase2L3MuonMerged,TrackListMerger:300,0.0099,5 tracking made for muons
+R,mb,hltIter2Phase2L3FromL1TkMuonTrackCutClassifier,TrackCutClassifier:300,0.0095,5 tracking made for muons
+R,mb,hltPhase2PixelFitterByHelixProjections,PixelFitterByHelixProjectionsProducer:300,0.0090,5 tracking made for muons
+R,mb,hltPhase2L3MuonPixelTracksAndHighPtTripletTrackingRegions,CandidateSeededTrackingRegionsEDProducer:300,0.0081,8a isolation tracking
+R,mb,hltPhase2L3Muons,MuonIDFilterProducerForHLT:300,0.0066,"6 matching, fits, muon ID"
+R,mb,hltTriggerType,HLTTriggerTypeFilter:300,0.0062,9 filters and small
+R,mb,TriggerResults,TriggerResultInserter:300,0.0054,z framework (not in sums)
+R,mb,hltPhase2L3FromL1TkMuonTrimmedPixelVertices,PixelVertexCollectionTrimmer:300,0.0052,5 tracking made for muons
+R,mb,HLT_IsoMu24_FromL1TkMuon,PathStatusInserter:300,0.0050,z framework (not in sums)
+R,mb,hltPhase2L3OIMuonTrackSelectionHighPurity,TrackCollectionFilterCloner:300,0.0048,5 tracking made for muons
+R,mb,hltBunchSpacingProducer,BunchSpacingProducer:300,0.0048,9 filters and small
+R,mb,hltTrackerClusterCheck,ClusterCheckerEDProducer:300,0.0048,7 tracker local reconstruction
+R,mb,hltPhase2L3MuonCandidates,L3MuonCandidateProducerFromMuons:300,0.0040,"6 matching, fits, muon ID"
+R,mb,hltIter2Phase2L3FromL1TkMuonPixelClusterCheck,ClusterCheckerEDProducer:300,0.0040,5 tracking made for muons
+R,mb,noFilter,PathStatusInserter:300,0.0040,z framework (not in sums)
+R,mb,hltPhase2L3OIMuonTrackCutClassifier,TrackCutClassifier:300,0.0034,5 tracking made for muons
+R,mb,hltPhase2PixelTrackFilterByKinematics,PixelTrackFilterByKinematicsProducer:300,0.0029,5 tracking made for muons
+R,mb,hltL3fL1TkSingleMu22L3Filtered24Q,HLTMuonTrkL1TkMuFilter:1,0.0005,9 filters and small
+R,mb,hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41,HLTMuonGenericFilter:1,0.0002,9 filters and small
+R,mb,hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40,HLTMuonGenericFilter:0,0.0000,9 filters and small
+R,mb,hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70,HLTMuonGenericFilter:0,0.0000,9 filters and small
+R,mb,hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk,HLTMuonIsoFilter:0,0.0000,9 filters and small
+R,mb,hltBoolEnd,HLTBool:0,0.0000,9 filters and small
+N,mb,other,other:300,41.2637,z framework (not in sums)
+N,mb,hltGemSegments,GEMSegmentProducer:300,19.0567,3 GEM local
+N,mb,source,PoolSource:300,9.9950,z framework (not in sums)
+N,mb,hltCscSegments,CSCSegmentProducer:300,5.8494,2 CSC DT RPC local
+N,mb,hltMuonCSCDigis,CSCDCCUnpacker:300,5.4566,1 unpacking
+N,mb,eventsetup,eventsetup:300,5.1069,z framework (not in sums)
+N,mb,hltGemRecHits,GEMRecHitProducer:300,4.0607,3 GEM local
+N,mb,hltCsc2DRecHits,CSCRecHitDProducer:300,3.8786,2 CSC DT RPC local
+N,mb,hltMuonGEMDigis,GEMRawToDigiModule:300,3.4168,1 unpacking
+N,mb,hltDt4DSegments,DTRecSegment4DProducer:300,1.4678,2 CSC DT RPC local
+N,mb,cleanup,cleanup:300,1.3870,z framework (not in sums)
+N,mb,idle,idle:300,0.2788,z framework (not in sums)
+N,mb,out,PoolOutputModule:300,0.2409,z framework (not in sums)
+N,mb,hltRpcRecHits,RPCRecHitProducer:300,0.1037,2 CSC DT RPC local
+N,mb,hltDt1DRecHits,DTRecHitProducer:300,0.0884,2 CSC DT RPC local
+N,mb,hltMuonDTDigis,DTuROSRawToDigi:300,0.0709,1 unpacking
+N,mb,muhltMuons,MuhltLightMatchDir:300,0.0709,"6 matching, fits, muon ID"
+N,mb,pathN,PathStatusInserter:300,0.0024,z framework (not in sums)
+N,mb,TriggerResults,TriggerResultInserter:300,0.0023,z framework (not in sums)

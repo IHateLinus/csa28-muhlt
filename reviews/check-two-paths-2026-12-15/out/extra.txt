@@ -1,0 +1,8 @@
+BsToMuMu files 45 no direction cut: true muons 3720 found B1 3068 B2 2226 | B1 fakes 1004 real 3398 B2 fakes 197
+MinBias files 55 no direction cut: true muons 2 found B1 2 B2 2 | B1 fakes 820 real 261 B2 fakes 170
+B1 fakes beyond |eta| 2.4: 15 pt [3.  3.1 3.2 3.2 3.2 3.2 3.2 3.3 3.6 3.6 3.6 3.6 3.8 3.8 4.8] max |eta| of B1 objects 2.47 A 2.41
+BsToMuMu A-B2 found all -27 event bootstrap sd 15.8
+BsToMuMu A-B2 found barrel 16 event bootstrap sd 5.4
+BsToMuMu A-B2 found overlap 12 event bootstrap sd 9.2
+BsToMuMu A-B2 found endcap -55 event bootstrap sd 11.8
+fake ratio B2/A 0.546 +- 0.062 (independent Poisson, an upper bound of the error for the same events)
