@@ -1,0 +1,201 @@
+path,sample,region,pt,found,muons
+R,BsToMuMu,barrel,3-4,28,402
+R,BsToMuMu,barrel,4-5,73,278
+R,BsToMuMu,barrel,5-10,184,512
+R,BsToMuMu,barrel,>10,51,185
+R,BsToMuMu,barrel,all,336,1377
+R,BsToMuMu,overlap,3-4,73,224
+R,BsToMuMu,overlap,4-5,100,135
+R,BsToMuMu,overlap,5-10,191,258
+R,BsToMuMu,overlap,>10,57,77
+R,BsToMuMu,overlap,all,421,694
+R,BsToMuMu,endcap,3-4,322,480
+R,BsToMuMu,endcap,4-5,317,349
+R,BsToMuMu,endcap,5-10,613,645
+R,BsToMuMu,endcap,>10,167,175
+R,BsToMuMu,endcap,all,1419,1649
+R,BsToMuMu,all,3-4,423,1106
+R,BsToMuMu,all,4-5,490,762
+R,BsToMuMu,all,5-10,988,1415
+R,BsToMuMu,all,>10,275,437
+R,BsToMuMu,all,all,2176,3720
+R,ZMM,barrel,3-4,0,1
+R,ZMM,barrel,4-5,0,0
+R,ZMM,barrel,5-10,1,4
+R,ZMM,barrel,>10,75,234
+R,ZMM,barrel,all,76,239
+R,ZMM,overlap,3-4,0,1
+R,ZMM,overlap,4-5,0,0
+R,ZMM,overlap,5-10,0,0
+R,ZMM,overlap,>10,80,107
+R,ZMM,overlap,all,80,108
+R,ZMM,endcap,3-4,2,2
+R,ZMM,endcap,4-5,1,1
+R,ZMM,endcap,5-10,6,6
+R,ZMM,endcap,>10,281,293
+R,ZMM,endcap,all,290,302
+R,ZMM,all,3-4,2,4
+R,ZMM,all,4-5,1,1
+R,ZMM,all,5-10,7,10
+R,ZMM,all,>10,436,634
+R,ZMM,all,all,446,649
+R fix,BsToMuMu,barrel,3-4,111,402
+R fix,BsToMuMu,barrel,4-5,229,278
+R fix,BsToMuMu,barrel,5-10,486,512
+R fix,BsToMuMu,barrel,>10,174,185
+R fix,BsToMuMu,barrel,all,1000,1377
+R fix,BsToMuMu,overlap,3-4,85,224
+R fix,BsToMuMu,overlap,4-5,108,135
+R fix,BsToMuMu,overlap,5-10,231,258
+R fix,BsToMuMu,overlap,>10,71,77
+R fix,BsToMuMu,overlap,all,495,694
+R fix,BsToMuMu,endcap,3-4,335,480
+R fix,BsToMuMu,endcap,4-5,317,349
+R fix,BsToMuMu,endcap,5-10,612,645
+R fix,BsToMuMu,endcap,>10,168,175
+R fix,BsToMuMu,endcap,all,1432,1649
+R fix,BsToMuMu,all,3-4,531,1106
+R fix,BsToMuMu,all,4-5,654,762
+R fix,BsToMuMu,all,5-10,1329,1415
+R fix,BsToMuMu,all,>10,413,437
+R fix,BsToMuMu,all,all,2927,3720
+R fix,ZMM,barrel,3-4,1,1
+R fix,ZMM,barrel,4-5,0,0
+R fix,ZMM,barrel,5-10,3,4
+R fix,ZMM,barrel,>10,223,234
+R fix,ZMM,barrel,all,227,239
+R fix,ZMM,overlap,3-4,0,1
+R fix,ZMM,overlap,4-5,0,0
+R fix,ZMM,overlap,5-10,0,0
+R fix,ZMM,overlap,>10,102,107
+R fix,ZMM,overlap,all,102,108
+R fix,ZMM,endcap,3-4,2,2
+R fix,ZMM,endcap,4-5,1,1
+R fix,ZMM,endcap,5-10,6,6
+R fix,ZMM,endcap,>10,282,293
+R fix,ZMM,endcap,all,291,302
+R fix,ZMM,all,3-4,3,4
+R fix,ZMM,all,4-5,1,1
+R fix,ZMM,all,5-10,9,10
+R fix,ZMM,all,>10,607,634
+R fix,ZMM,all,all,620,649
+N all,BsToMuMu,barrel,3-4,76,402
+N all,BsToMuMu,barrel,4-5,202,278
+N all,BsToMuMu,barrel,5-10,477,512
+N all,BsToMuMu,barrel,>10,174,185
+N all,BsToMuMu,barrel,all,929,1377
+N all,BsToMuMu,overlap,3-4,83,224
+N all,BsToMuMu,overlap,4-5,111,135
+N all,BsToMuMu,overlap,5-10,239,258
+N all,BsToMuMu,overlap,>10,76,77
+N all,BsToMuMu,overlap,all,509,694
+N all,BsToMuMu,endcap,3-4,449,480
+N all,BsToMuMu,endcap,4-5,339,349
+N all,BsToMuMu,endcap,5-10,630,645
+N all,BsToMuMu,endcap,>10,173,175
+N all,BsToMuMu,endcap,all,1591,1649
+N all,BsToMuMu,all,3-4,608,1106
+N all,BsToMuMu,all,4-5,652,762
+N all,BsToMuMu,all,5-10,1346,1415
+N all,BsToMuMu,all,>10,423,437
+N all,BsToMuMu,all,all,3029,3720
+N all,ZMM,barrel,3-4,1,1
+N all,ZMM,barrel,4-5,0,0
+N all,ZMM,barrel,5-10,4,4
+N all,ZMM,barrel,>10,226,234
+N all,ZMM,barrel,all,231,239
+N all,ZMM,overlap,3-4,0,1
+N all,ZMM,overlap,4-5,0,0
+N all,ZMM,overlap,5-10,0,0
+N all,ZMM,overlap,>10,102,107
+N all,ZMM,overlap,all,102,108
+N all,ZMM,endcap,3-4,2,2
+N all,ZMM,endcap,4-5,1,1
+N all,ZMM,endcap,5-10,6,6
+N all,ZMM,endcap,>10,292,293
+N all,ZMM,endcap,all,301,302
+N all,ZMM,all,3-4,3,4
+N all,ZMM,all,4-5,1,1
+N all,ZMM,all,5-10,10,10
+N all,ZMM,all,>10,620,634
+N all,ZMM,all,all,634,649
+N trigger,BsToMuMu,barrel,3-4,19,402
+N trigger,BsToMuMu,barrel,4-5,70,278
+N trigger,BsToMuMu,barrel,5-10,180,512
+N trigger,BsToMuMu,barrel,>10,51,185
+N trigger,BsToMuMu,barrel,all,320,1377
+N trigger,BsToMuMu,overlap,3-4,58,224
+N trigger,BsToMuMu,overlap,4-5,94,135
+N trigger,BsToMuMu,overlap,5-10,196,258
+N trigger,BsToMuMu,overlap,>10,61,77
+N trigger,BsToMuMu,overlap,all,409,694
+N trigger,BsToMuMu,endcap,3-4,390,480
+N trigger,BsToMuMu,endcap,4-5,312,349
+N trigger,BsToMuMu,endcap,5-10,607,645
+N trigger,BsToMuMu,endcap,>10,165,175
+N trigger,BsToMuMu,endcap,all,1474,1649
+N trigger,BsToMuMu,all,3-4,467,1106
+N trigger,BsToMuMu,all,4-5,476,762
+N trigger,BsToMuMu,all,5-10,983,1415
+N trigger,BsToMuMu,all,>10,277,437
+N trigger,BsToMuMu,all,all,2203,3720
+N trigger,ZMM,barrel,3-4,0,1
+N trigger,ZMM,barrel,4-5,0,0
+N trigger,ZMM,barrel,5-10,1,4
+N trigger,ZMM,barrel,>10,76,234
+N trigger,ZMM,barrel,all,77,239
+N trigger,ZMM,overlap,3-4,0,1
+N trigger,ZMM,overlap,4-5,0,0
+N trigger,ZMM,overlap,5-10,0,0
+N trigger,ZMM,overlap,>10,79,107
+N trigger,ZMM,overlap,all,79,108
+N trigger,ZMM,endcap,3-4,2,2
+N trigger,ZMM,endcap,4-5,1,1
+N trigger,ZMM,endcap,5-10,6,6
+N trigger,ZMM,endcap,>10,281,293
+N trigger,ZMM,endcap,all,290,302
+N trigger,ZMM,all,3-4,2,4
+N trigger,ZMM,all,4-5,1,1
+N trigger,ZMM,all,5-10,7,10
+N trigger,ZMM,all,>10,436,634
+N trigger,ZMM,all,all,446,649
+N trigger fix,BsToMuMu,barrel,3-4,59,402
+N trigger fix,BsToMuMu,barrel,4-5,189,278
+N trigger fix,BsToMuMu,barrel,5-10,461,512
+N trigger fix,BsToMuMu,barrel,>10,167,185
+N trigger fix,BsToMuMu,barrel,all,876,1377
+N trigger fix,BsToMuMu,overlap,3-4,64,224
+N trigger fix,BsToMuMu,overlap,4-5,99,135
+N trigger fix,BsToMuMu,overlap,5-10,226,258
+N trigger fix,BsToMuMu,overlap,>10,72,77
+N trigger fix,BsToMuMu,overlap,all,461,694
+N trigger fix,BsToMuMu,endcap,3-4,390,480
+N trigger fix,BsToMuMu,endcap,4-5,312,349
+N trigger fix,BsToMuMu,endcap,5-10,606,645
+N trigger fix,BsToMuMu,endcap,>10,165,175
+N trigger fix,BsToMuMu,endcap,all,1473,1649
+N trigger fix,BsToMuMu,all,3-4,513,1106
+N trigger fix,BsToMuMu,all,4-5,600,762
+N trigger fix,BsToMuMu,all,5-10,1293,1415
+N trigger fix,BsToMuMu,all,>10,404,437
+N trigger fix,BsToMuMu,all,all,2810,3720
+N trigger fix,ZMM,barrel,3-4,1,1
+N trigger fix,ZMM,barrel,4-5,0,0
+N trigger fix,ZMM,barrel,5-10,3,4
+N trigger fix,ZMM,barrel,>10,219,234
+N trigger fix,ZMM,barrel,all,223,239
+N trigger fix,ZMM,overlap,3-4,0,1
+N trigger fix,ZMM,overlap,4-5,0,0
+N trigger fix,ZMM,overlap,5-10,0,0
+N trigger fix,ZMM,overlap,>10,99,107
+N trigger fix,ZMM,overlap,all,99,108
+N trigger fix,ZMM,endcap,3-4,2,2
+N trigger fix,ZMM,endcap,4-5,1,1
+N trigger fix,ZMM,endcap,5-10,6,6
+N trigger fix,ZMM,endcap,>10,281,293
+N trigger fix,ZMM,endcap,all,290,302
+N trigger fix,ZMM,all,3-4,3,4
+N trigger fix,ZMM,all,4-5,1,1
+N trigger fix,ZMM,all,5-10,9,10
+N trigger fix,ZMM,all,>10,599,634
+N trigger fix,ZMM,all,all,612,649

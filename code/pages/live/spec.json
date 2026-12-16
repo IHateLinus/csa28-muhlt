@@ -1,14 +1,15 @@
 {
- "updated": "15 Dec 2026 18:05 PT",
+ "updated": "15 Dec 2026 18:21 PT",
  "items": [
   {
    "title": "Results slides, draft v1",
-   "when": "15 Dec 18:05 PT",
-   "status": "Draft. Muon counts, fakes and times confirmed by a blind recompute. The standalone and fixed-L1 slides are not checked",
+   "when": "15 Dec 18:21 PT",
+   "status": "Draft. Times confirmed by a blind recompute. The numbers with the fixed L1 are not checked, a blind recompute is running",
    "bullets": [
-    "Slide 2 has the main results. Slides 10 to 16 are backup.",
-    "All numbers of both uses come from one run with our own matching, same events and rules as the release.",
-    "New on slides 2, 7 and 14. CPU time per MinBias event is 84 ms for the release and 44 ms for ours, without our standalone muon."
+    "New. The release was rerun with the L1 bug fixed. It finds 2927 of 3720 BsToMuMu muons, 79%. Before it found 2176, 58%.",
+    "We find 3029, 81%, without L1. Matched to the fixed L1 for the trigger we find 2810, 76%.",
+    "Fakes in 2750 MinBias events are 259 for the release with the fixed L1, 410 for ours without L1 and 129 for ours matched to the fixed L1.",
+    "Slide 2 has the main results. Slides 10 to 16 are backup."
    ],
    "images": [
     {

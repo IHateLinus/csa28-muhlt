@@ -1,0 +1,13 @@
+first,second,sample,region,only_first,only_second,both,none
+R fix,N all,BsToMuMu,barrel,128,57,872,320
+R fix,N all,BsToMuMu,overlap,56,70,439,129
+R fix,N all,BsToMuMu,endcap,36,195,1396,22
+R fix,N all,ZMM,barrel,6,10,221,2
+R fix,N all,ZMM,overlap,4,4,98,2
+R fix,N all,ZMM,endcap,1,11,290,0
+R fix,N trigger fix,BsToMuMu,barrel,128,4,872,373
+R fix,N trigger fix,BsToMuMu,overlap,56,22,439,177
+R fix,N trigger fix,BsToMuMu,endcap,41,82,1391,135
+R fix,N trigger fix,ZMM,barrel,6,2,221,10
+R fix,N trigger fix,ZMM,overlap,4,1,98,5
+R fix,N trigger fix,ZMM,endcap,1,0,290,11

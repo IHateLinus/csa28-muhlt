@@ -1,0 +1,4 @@
+RelValBsToMuMu_14TeV 00916ac8 A HLT muons | events 54 identical 54 | ours 91 stored 91 | largest difference where counts agree 0.0
+RelValBsToMuMu_14TeV 00916ac8 B fixed L1 | events 54 identical 54 | ours 246 stored 246 | largest difference where counts agree 0.0
+RelValMinBias_14TeV 001505d3 A HLT muons | events 50 identical 50 | ours 19 stored 19 | largest difference where counts agree 0.0
+RelValMinBias_14TeV 001505d3 B fixed L1 | events 50 identical 50 | ours 125 stored 125 | largest difference where counts agree 0.0

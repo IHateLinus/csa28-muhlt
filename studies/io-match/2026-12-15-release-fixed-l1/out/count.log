@@ -1,0 +1,53 @@
+odd events 5734 | events where the fixed L1 of our job differs from l1tkfix_*: 0
+release, L1 released: every cell equals "today" of proper-comparison
+
+BsToMuMu muons found | release, L1 released | release, L1 fixed | ours, L1 fixed | ours, no L1
+  barrel  3-4    402 muons | 28 0.070 | 111 0.276 | 72 0.179 | 95 0.236
+  barrel  4-5    278 muons | 73 0.263 | 229 0.824 | 193 0.694 | 207 0.745
+  barrel  5-10   512 muons | 184 0.359 | 486 0.949 | 457 0.893 | 472 0.922
+  barrel  >10    185 muons | 51 0.276 | 174 0.941 | 168 0.908 | 174 0.941
+  barrel  all   1377 muons | 336 0.244 | 1000 0.726 | 890 0.646 | 948 0.688
+  overlap 3-4    224 muons | 73 0.326 | 85 0.379 | 57 0.254 | 75 0.335
+  overlap 4-5    135 muons | 100 0.741 | 108 0.800 | 95 0.704 | 108 0.800
+  overlap 5-10   258 muons | 191 0.740 | 231 0.895 | 219 0.849 | 230 0.891
+  overlap >10     77 muons | 57 0.740 | 71 0.922 | 72 0.935 | 76 0.987
+  overlap all    694 muons | 421 0.607 | 495 0.713 | 443 0.638 | 489 0.705
+  endcap  3-4    480 muons | 322 0.671 | 335 0.698 | 390 0.812 | 449 0.935
+  endcap  4-5    349 muons | 317 0.908 | 317 0.908 | 307 0.880 | 334 0.957
+  endcap  5-10   645 muons | 613 0.950 | 612 0.949 | 599 0.929 | 622 0.964
+  endcap  >10    175 muons | 167 0.954 | 168 0.960 | 165 0.943 | 173 0.989
+  endcap  all   1649 muons | 1419 0.861 | 1432 0.868 | 1461 0.886 | 1578 0.957
+  all     3-4   1106 muons | 423 0.382 | 531 0.480 | 519 0.469 | 619 0.560
+  all     4-5    762 muons | 490 0.643 | 654 0.858 | 595 0.781 | 649 0.852
+  all     5-10  1415 muons | 988 0.698 | 1329 0.939 | 1275 0.901 | 1324 0.936
+  all     >10    437 muons | 275 0.629 | 413 0.945 | 405 0.927 | 423 0.968
+  all     all   3720 muons | 2176 0.585 | 2927 0.787 | 2794 0.751 | 3015 0.810
+  same muons, L1 released / L1 fixed: both 2166 only released 10 only fixed 761 none 783
+
+ZMM muons found | release, L1 released | release, L1 fixed | ours, L1 fixed | ours, no L1
+  barrel  3-4      1 muons | 0 0.000 | 1 1.000 | 1 1.000 | 1 1.000
+  barrel  5-10     4 muons | 1 0.250 | 3 0.750 | 3 0.750 | 4 1.000
+  barrel  >10    234 muons | 75 0.321 | 223 0.953 | 216 0.923 | 222 0.949
+  barrel  all    239 muons | 76 0.318 | 227 0.950 | 220 0.921 | 227 0.950
+  overlap 3-4      1 muons | 0 0.000 | 0 0.000 | 0 0.000 | 0 0.000
+  overlap >10    107 muons | 80 0.748 | 102 0.953 | 101 0.944 | 104 0.972
+  overlap all    108 muons | 80 0.741 | 102 0.944 | 101 0.935 | 104 0.963
+  endcap  3-4      2 muons | 2 1.000 | 2 1.000 | 2 1.000 | 2 1.000
+  endcap  4-5      1 muons | 1 1.000 | 1 1.000 | 1 1.000 | 1 1.000
+  endcap  5-10     6 muons | 6 1.000 | 6 1.000 | 6 1.000 | 6 1.000
+  endcap  >10    293 muons | 281 0.959 | 282 0.962 | 277 0.945 | 288 0.983
+  endcap  all    302 muons | 290 0.960 | 291 0.964 | 286 0.947 | 297 0.983
+  all     3-4      4 muons | 2 0.500 | 3 0.750 | 3 0.750 | 3 0.750
+  all     4-5      1 muons | 1 1.000 | 1 1.000 | 1 1.000 | 1 1.000
+  all     5-10    10 muons | 7 0.700 | 9 0.900 | 9 0.900 | 10 1.000
+  all     >10    634 muons | 436 0.688 | 607 0.957 | 594 0.937 | 614 0.968
+  all     all    649 muons | 446 0.687 | 620 0.955 | 607 0.935 | 628 0.968
+  same muons, L1 released / L1 fixed: both 446 only released 0 only fixed 174 none 29
+
+MinBias, pT > 3
+  ['release, L1 released', 2750, 218, np.float64(0.0793), np.float64(0.006), 20, 18, 180, 145, np.float64(0.0527), np.float64(0.0044), 24, 31, 90]
+  ['release, L1 fixed', 2750, 259, np.float64(0.0942), np.float64(0.0064), 43, 27, 189, 199, np.float64(0.0724), np.float64(0.0051), 71, 36, 92]
+  ['ours, L1 fixed', 2750, 128, 0.0465, 0.0041, '15', '8', '105', 232, 0.0844, 0.0055, '', '', '']
+  ['ours, no L1', 2750, 398, 0.1447, 0.0074, '44', '24', '330', 250, 0.0909, 0.0057, '', '', '']
+fakes per event, L1 fixed minus released, same events: 0.0149 +- 0.0024
+END ok

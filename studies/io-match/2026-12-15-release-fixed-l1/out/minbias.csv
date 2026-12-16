@@ -1,0 +1,5 @@
+setup,events,fake,fake_per_event,err,fake_barrel,fake_overlap,fake_endcap,real,real_per_event,err,real_barrel,real_overlap,real_endcap
+"release, L1 released",2750,218,0.0793,0.006,20,18,180,145,0.0527,0.0044,24,31,90
+"release, L1 fixed",2750,259,0.0942,0.0064,43,27,189,199,0.0724,0.0051,71,36,92
+"ours, L1 fixed",2750,128,0.0465,0.0041,15,8,105,232,0.0844,0.0055,,,
+"ours, no L1",2750,398,0.1447,0.0074,44,24,330,250,0.0909,0.0057,,,
