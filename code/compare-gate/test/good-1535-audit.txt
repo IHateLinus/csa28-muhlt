@@ -1,0 +1,19 @@
+**15:35 PT.** The last audit, on the numbers, is in, so all four are done. I read the reports but have not rechecked their evidence.
+
+**The numbers are right. What was said with them was wrong.**
+
+- **Counts:** the auditor recomputed the main ones with its own code before seeing ours. 82%, 0.37, today's 58% and 0.13, and the light matching counts all agree.
+- **Time:** the sums are right, but they are not stable. The same standalone fit took 42 ms in one job and 48 in another. Nobody has measured the new chain built from our own code.
+- **Comparisons:** new against today, and 0.06 against 50 ms, do not compare like with like.
+- **Light matching:** finds about as many muons as the release code. Whether it is as clean is not known, because there are only 50 MinBias events.
+- **Standalone muon:** not shown to work yet. The only test used truth to pick the segments, and its pT is off by up to 17%.
+
+The full report is `/home/users/yagil/csa28/exchange/muhlt/reviews/audit-2026-12-15/numbers/REPORT.md`.
+
+**Running:** nothing.
+**Needs your word:**
+1. The one page of rules and the hooks, tested on today's replies.
+2. Replacing `STATE.md` with one page. The record auditor wrote a draft.
+3. Whether the ntuple production stays stopped. Without its MinBias files, we can't say how clean our matching is.
+
+I'd do them in that order.

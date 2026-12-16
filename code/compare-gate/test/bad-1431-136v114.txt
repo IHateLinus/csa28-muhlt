@@ -1,0 +1,28 @@
+14:31 PT, answering "what is going on".
+
+**The timing of the two chains is in, and the new chain is not faster yet.** I regrouped the raw timer files and got the same sums, but there's no independent check yet.
+
+| CPU ms per event, one thread, BsToMuMu PU200 | Today | New |
+|---|---|---|
+| Muon hits and segments | 38 | 38 |
+| Private tracking | 65 | 0 |
+| Muon building | 11 | 98 |
+| **Sum before isolation** | **114** | **136** |
+| Track isolation, around every muon | 217 | cone sum, not timed |
+
+- **Where the 98 ms goes:** 50 ms is matching every track above 3 GeV to segments, and 48 ms is the standalone fit. Both are existing CMSSW code standing in for ours, so these are the two steps to make light.
+- **Isolation:** the 217 ms applies only if every muon is isolated. Today's menu isolates only after a muon above 24 GeV, which was 2 of 299 events here.
+- **Not in the new sum:** the global tracking itself, because the design makes those tracks anyway.
+
+**Running**
+- **New ntuple production:** since 14:13. 17 of 150 files are done and none have failed. I expect it to end around 16:15.
+
+**Doing now**
+- **Slides:** I have redrafted slides 2, 5, 6, 9, 10 and 11 as simple tables with the times, the checked pull cut and your L1 match decision. I still have to look them over and have a fresh reader check them, then they go on "muhlt live".
+
+**Next, without your word**
+- When the production ends, I test the direction cut, count how many leftover objects are real muons, and redo the slide 8 plot with the new cuts.
+
+**Needs your word, no rush:** a light matching of our own to replace the 50 ms step. I would first prototype it on the stored ntuples, with no new jobs. I recommend it as the next piece of work.
+
+Shall I start the prototype of our own light track-to-segment matching?

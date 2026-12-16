@@ -1,0 +1,18 @@
+**15:28 PT.** There was no reviewer on the results I showed you today. The auditors started only when you asked.
+
+**Do we have the rule?** Partly. There are three pieces, and none says "a critical reviewer on every result".
+- **how-ayagil-works, section 3:** an independent reader for "any result he will rely on", and "Run that independent check BEFORE presenting a result as settled".
+- **Same section:** a number is shown only if it came from the vetted library or was recomputed independently. "Anything else carries the words 'not checked' next to it."
+- **muhlt CLAUDE.md:** offer a check by a fresh agent, but "Launch it only on his word."
+
+The last one is the gap: a result can reach you unreviewed, with only an offer.
+
+**.md files I read**
+- **Skills:** how-ayagil-works, performance-comparison-method, code-and-jobs, physics-deck-craft, remote-cc-requests
+- **Rules:** muhlt `CLAUDE.md`, `exchange/RULES.md`
+- **Memory:** `MEMORY.md` and all 11 notes
+- **State:** `STATE.md`, but not all of it. I skipped most of the 13 Dec handoff (lines 97–146) and "Where files are" (from line 310 to 411).
+- **Study READMEs, 15 Dec:** light-match, light-standalone, probe-v14, two-chains
+- **Deck:** the second reader report on the v2 draft
+
+**Not read, and I should have:** `reviews/critical-review-2026-12-15.md`, your HLT design documents, and the README of the pull scan, where the 82% and 0.37 come from.

@@ -1,0 +1,36 @@
+**15:23 PT.** We are slower because the 136 ms is mostly old code used in a way it was not built for. The design itself has not been timed yet. These times are not checked, and the auditors are on them.
+
+| ms per event | Today | New, as timed |
+|---|---|---|
+| Hits and segments | 38 | 38 |
+| Private tracking | 65 | 0 |
+| L2, merging, global fit, ID | 11 | 0 |
+| Matching tracks to segments | – | 50 |
+| Standalone muon fit | – | 48 |
+| **Sum** | **114** | **136** |
+
+We dropped 76 ms of today's work and put back 98 ms of borrowed code.
+
+- **Matching, 50 ms:** the release code steps every track through the field and material to the chambers. Today's HLT works only around a few L1 seeds. We gave it all the tracks above 3 GeV, about 70 per event. A simple formula does the job in 0.06 ms, if it survives the audit.
+- **Standalone fit, 48 ms:** this is the old offline-style fit, run in every event. We only need it for the muons the tracker misses. Ours is not built.
+- **Hits and segments, 38 ms:** this is the same in both, so we gain nothing there yet. GEM is 24 of it, and our matching does not use GEM.
+
+**Where it should go**
+
+| | ms |
+|---|---|
+| As timed | 136 |
+| With our light matching | 86 |
+| Also without GEM | about 62 |
+| Also with a light standalone muon | about 14, plus whatever ours costs |
+
+The last line is a projection. It assumes GEM can go and that a light standalone muon works, and neither is shown.
+
+**Two things the 136 against 114 leaves out**
+- **In our favor:** isolation. Today adds 217 ms of private tracking if every muon is isolated, though the menu does it only above 24 GeV. We only sum global tracks, which should be cheap but is not timed.
+- **Against us:** we run in every event, while today's chain runs only when a path needs it. Both columns here are with every step forced to run on every event, so today's real average is lower than 114. We also use the global tracks without charging for them, since they are built anyway.
+
+So your instinct is right, it should not be slower. The slide should not lead with 136 against 114 as if that were the new design.
+
+**Running:** the four auditors, since 15:19.
+**Next:** their reports, then the light standalone muon and the GEM decision, which are what is left of the time.

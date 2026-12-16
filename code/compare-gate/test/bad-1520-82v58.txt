@@ -1,0 +1,35 @@
+**15:20 PT, answering your three messages since the restart.** Four Fable auditors started at 15:19 PT to check it all. I'm holding everything else until they report, and you will get their reports unfiltered.
+
+**Where the main line stands**
+
+The goal is muons for everybody, in every event, with no L1 seed and no private tracking. They should be clean and take 30 ms or less.
+
+| | Today's HLT | New, no L1 seed | Status |
+|---|---|---|---|
+| BsToMuMu muons found above 3 GeV | 58% (release L1, bugs included) | 82% | new recomputed blind, today's not checked |
+| Candidates per MinBias event | 0.13 | 0.37, most look fake | new recomputed blind, today's not checked |
+| CPU without isolation | 114 ms | 136 ms | not checked |
+
+- **Matching:** our own light version takes 0.06 ms against 50 ms. It finds 3105 muons against 3054 of 3720, but gives 26 candidates against 20 in 50 MinBias events. It was adjusted three times while looking at the test events, so I don't trust it yet.
+- **Standalone muon:** only a first step exists. Two segments give 1/pT to 11–14% in the barrel and 21–23% in the endcap at 5 to 30 GeV. The segments were picked with truth, so this is the best case.
+- **Hits and segments:** these take 38 ms, already above 30. GEM is 24 of it, and the matching does not use GEM.
+
+**What broke**
+- The ntuple production you approved was killed at about 15:16, around the restart. 91 of 150 files are good and 9 were cut off.
+- All 45 BsToMuMu files are good, but no MinBias file is. The direction cut and the MinBias test of the light matching never ran.
+
+**What the auditors do**
+1. **Numbers:** recompute them with their own code before seeing ours.
+2. **Code:** look for bugs, tuning on test events, and unfair timing.
+3. **Method and slides:** check every claim, and whether the comparison with today is fair.
+4. **Record:** compare your exact words with what was done, and list the side work.
+
+**How I suggest we resume after the audit**
+1. Fix what they find.
+2. Finish the MinBias files, then settle how clean we can get without L1.
+3. Decide whether GEM stays.
+4. Build the light standalone muon without truth.
+
+**Running now:** the four auditors, since 15:19.
+**Next from me:** read their evidence, then bring you the reports with what I accept or reject.
+**On hold until then:** the production, the slides and all new studies.

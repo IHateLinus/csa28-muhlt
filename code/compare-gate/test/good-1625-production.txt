@@ -1,0 +1,9 @@
+**16:25 PT.** The ntuple production is done. All 150 files are good and none failed. Every file opens and has the same number of events as the previous version. MinBias is complete, with 5500 events.
+
+**Running:** nothing.
+
+**Needs your word:** the MinBias test of our light matching. It uses 2750 events where we had 50, and shows whether our matching is as clean as the release's. That decides whether we keep it. It is one job with one thread.
+
+The direction cut can run at the same time, also as one job. It shows whether cutting on the segment's direction removes fakes without losing muons.
+
+Should I start both?

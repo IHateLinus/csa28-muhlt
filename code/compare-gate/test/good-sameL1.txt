@@ -1,0 +1,9 @@
+Agreed, that table is out. The comparison with the release is this one, with L1 required for both and the same L1 (**not checked**):
+
+| | Release | Ours |
+|---|---|---|
+| BsToMuMu muons found | 58% | 58% |
+| Z muons found | 69% | 68% |
+| Fakes per MinBias event | 0.08 | 0.04 |
+
+**Same muons, half the fakes, no private tracking.** Time is still to be measured.
