@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 16 Dec 2026 15:27 PT. START HERE and the 16 Dec session are current. Everything below them is history.
+Last updated: 16 Dec 2026 15:42 PT. START HERE and the 16 Dec session are current. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -59,6 +59,7 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - Same message, "should we find and test on displaced muons?", then "like large displacement?", "or even just a simple muon gun w displacement up to e.g. 50cm", "PU is just a waste here". Started, studies/io-match/2026-12-16-displaced, NOT CHECKED. Own gun without pileup, start within 50 cm, 9 one-thread jobs since 15:06 PT, /ceph/users/yagil/muhlt/displaced-gun-50cm.
 - Read 15:27 PT, his words "yes for beamline free pT. compare to one w beam for prompt". [D] Standalone pT without the beam line, compared with today's beam line pT on prompt muons. Started, studies/io-match/2026-12-16-free-pt.
 - Correction told to him 15:24 PT. The central displaced file has the older cut-based track selection of CMSSW_20_0_0_patch2, so its track and release counts do not test our release. Our gun does.
+- 15:42 PT both results in, NOT CHECKED. Gun to 50 cm, 8648 muons, release 4, global tracks 316, standalone 7213, standalone with L1 standalone match 4613 (studies/io-match/2026-12-16-displaced). Free pT (studies/io-match/2026-12-16-free-pt), prompt barrel 10-30 GeV half width 31% against 9% with the beam line, displaced dxy 20-50 cm and true pT above 30 GeV, 1227 of 1424 pass 20 GeV against 221. Endcap above 10 GeV poor. OPEN, his word, keep both pT values, beam line pT for prompt, free pT for displaced. Timing and slides still to do.
 
 ## 15 Dec 2026 session (started 06:44 PT). History, then the 14 Dec handoff below
 - Overnight all fine. v13 production 170 ntuples (incl. 20 pion files). Copies lowpt v1-v3 all done. 06:00 rerun of the 4 post-fix studies rc=0, overall-eff now 150 files (all muon and MinBias files, pions not used), run-20261215-0607, committed 7dd0303. BsToMuMu union > 3 GeV 5846/7396 (was 1920/2427), NOT CHECKED for the added files.
