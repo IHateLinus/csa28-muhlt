@@ -1,0 +1,1218 @@
+{
+  "modules": [
+    {
+      "events": 5,
+      "label": "source",
+      "mem_alloc": 903001,
+      "mem_free": 93427,
+      "time_real": 14457.22661,
+      "time_thread": 956.465986,
+      "type": "PoolSource"
+    },
+    {
+      "events": 5,
+      "label": "TriggerResults",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.05545,
+      "time_thread": 0.05544,
+      "type": "TriggerResultInserter"
+    },
+    {
+      "events": 5,
+      "label": "HLT_IsoMu24_FromL1TkMuon",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.02738,
+      "time_thread": 0.027449,
+      "type": "PathStatusInserter"
+    },
+    {
+      "events": 5,
+      "label": "noFilter",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.01862,
+      "time_thread": 0.018741,
+      "type": "PathStatusInserter"
+    },
+    {
+      "events": 5,
+      "label": "hltTriggerType",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.07056,
+      "time_thread": 0.07409,
+      "type": "HLTTriggerTypeFilter"
+    },
+    {
+      "events": 5,
+      "label": "hltOnlineBeamSpot",
+      "mem_alloc": 4,
+      "mem_free": 1,
+      "time_real": 0.179559,
+      "time_thread": 0.179509,
+      "type": "BeamSpotOnlineProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2OnlineBeamSpotDevice",
+      "mem_alloc": 2,
+      "mem_free": 0,
+      "time_real": 0.21594,
+      "time_thread": 0.206501,
+      "type": "BeamSpotDeviceProducer@alpaka"
+    },
+    {
+      "events": 5,
+      "label": "hltSingleTkMuon22L1TkMuonFilter",
+      "mem_alloc": 15,
+      "mem_free": 7,
+      "time_real": 0.411541,
+      "time_thread": 0.410909,
+      "type": "HLTP2GTSingleObjectFilter"
+    },
+    {
+      "events": 5,
+      "label": "hltHgcalDigis",
+      "mem_alloc": 345155,
+      "mem_free": 172577,
+      "time_real": 151.668914,
+      "time_thread": 150.771451,
+      "type": "HGCalRawToDigiFake"
+    },
+    {
+      "events": 5,
+      "label": "hltEcalDigis",
+      "mem_alloc": 13397,
+      "mem_free": 7950,
+      "time_real": 23.658226,
+      "time_thread": 23.52684,
+      "type": "EcalRawToDigi"
+    },
+    {
+      "events": 5,
+      "label": "hltHcalDigis",
+      "mem_alloc": 13828,
+      "mem_free": 11661,
+      "time_real": 9.084764,
+      "time_thread": 9.027528,
+      "type": "HcalRawToDigi"
+    },
+    {
+      "events": 5,
+      "label": "hltMuonCSCDigis",
+      "mem_alloc": 35731,
+      "mem_free": 24625,
+      "time_real": 30.843624,
+      "time_thread": 30.63767,
+      "type": "CSCDCCUnpacker"
+    },
+    {
+      "events": 5,
+      "label": "hltMuonDTDigis",
+      "mem_alloc": 669,
+      "mem_free": 186,
+      "time_real": 1.476049,
+      "time_thread": 1.468433,
+      "type": "DTuROSRawToDigi"
+    },
+    {
+      "events": 5,
+      "label": "hltMuonGEMDigis",
+      "mem_alloc": 53983,
+      "mem_free": 51639,
+      "time_real": 19.329785,
+      "time_thread": 19.235357,
+      "type": "GEMRawToDigiModule"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2SiPixelClustersSoA",
+      "mem_alloc": 111443,
+      "mem_free": 55564,
+      "time_real": 261.082495,
+      "time_thread": 259.622471,
+      "type": "SiPixelPhase2DigiToCluster@alpaka"
+    },
+    {
+      "events": 5,
+      "label": "hltSiPixelClusters",
+      "mem_alloc": 114310,
+      "mem_free": 0,
+      "time_real": 140.522727,
+      "time_thread": 139.757996,
+      "type": "SiPixelDigisClustersFromSoAAlpakaPhase2"
+    },
+    {
+      "events": 5,
+      "label": "hltSiPixelClusterShapeCache",
+      "mem_alloc": 21929,
+      "mem_free": 10980,
+      "time_real": 96.791524,
+      "time_thread": 96.199021,
+      "type": "SiPixelClusterShapeCacheProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2SiPixelRecHitsSoA",
+      "mem_alloc": 40175,
+      "mem_free": 0,
+      "time_real": 72.523399,
+      "time_thread": 72.120232,
+      "type": "SiPixelRecHitAlpakaPhase2@alpaka"
+    },
+    {
+      "events": 5,
+      "label": "hltSiPixelRecHits",
+      "mem_alloc": 73209,
+      "mem_free": 0,
+      "time_real": 24.076427,
+      "time_thread": 23.841546,
+      "type": "SiPixelRecHitFromSoAAlpaka"
+    },
+    {
+      "events": 5,
+      "label": "hltSiPhase2Clusters",
+      "mem_alloc": 22453,
+      "mem_free": 16128,
+      "time_real": 19.366235,
+      "time_thread": 19.242169,
+      "type": "Phase2TrackerClusterizer"
+    },
+    {
+      "events": 5,
+      "label": "hltMeasurementTrackerEvent",
+      "mem_alloc": 3873,
+      "mem_free": 125,
+      "time_real": 1.107018,
+      "time_thread": 1.105831,
+      "type": "MeasurementTrackerEventProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltSiPhase2RecHits",
+      "mem_alloc": 348020,
+      "mem_free": 249600,
+      "time_real": 90.259027,
+      "time_thread": 89.709673,
+      "type": "Phase2TrackerRecHits"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2PixelFitterByHelixProjections",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.06797,
+      "time_thread": 0.067921,
+      "type": "PixelFitterByHelixProjectionsProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2PixelTrackFilterByKinematics",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.04012,
+      "time_thread": 0.040151,
+      "type": "PixelTrackFilterByKinematicsProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltCsc2DRecHits",
+      "mem_alloc": 11807,
+      "mem_free": 10951,
+      "time_real": 23.099247,
+      "time_thread": 22.937326,
+      "type": "CSCRecHitDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltCscSegments",
+      "mem_alloc": 15513,
+      "mem_free": 14961,
+      "time_real": 30.548365,
+      "time_thread": 30.357074,
+      "type": "CSCSegmentProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltDt1DRecHits",
+      "mem_alloc": 146,
+      "mem_free": 100,
+      "time_real": 1.500079,
+      "time_thread": 1.49469,
+      "type": "DTRecHitProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltDt4DSegments",
+      "mem_alloc": 6215,
+      "mem_free": 6181,
+      "time_real": 8.184555,
+      "time_thread": 8.124245,
+      "type": "DTRecSegment4DProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltGemRecHits",
+      "mem_alloc": 12899,
+      "mem_free": 10951,
+      "time_real": 22.947387,
+      "time_thread": 22.812618,
+      "type": "GEMRecHitProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltGemSegments",
+      "mem_alloc": 50174,
+      "mem_free": 50102,
+      "time_real": 97.264365,
+      "time_thread": 96.772911,
+      "type": "GEMSegmentProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltRpcRecHits",
+      "mem_alloc": 78,
+      "mem_free": 59,
+      "time_real": 1.271256,
+      "time_thread": 1.270891,
+      "type": "RPCRecHitProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltL2MuonSeedsFromL1TkMuon",
+      "mem_alloc": 721,
+      "mem_free": 650,
+      "time_real": 1.463018,
+      "time_thread": 1.455394,
+      "type": "Phase2L2MuonSeedCreator"
+    },
+    {
+      "events": 5,
+      "label": "hltL2MuonsFromL1TkMuon",
+      "mem_alloc": 265,
+      "mem_free": 177,
+      "time_real": 3.574004,
+      "time_thread": 3.552883,
+      "type": "L2MuonProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3FromL1TkMuonPixelLayerQuadruplets",
+      "mem_alloc": 7549,
+      "mem_free": 4988,
+      "time_real": 1.116407,
+      "time_thread": 1.115231,
+      "type": "SeedingLayersEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3FromL1TkMuonPixelTracksTrackingRegions",
+      "mem_alloc": 9,
+      "mem_free": 6,
+      "time_real": 0.399548,
+      "time_thread": 0.393159,
+      "type": "CandidateSeededTrackingRegionsEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3FromL1TkMuonPixelTracksHitDoublets",
+      "mem_alloc": 8344,
+      "mem_free": 7810,
+      "time_real": 10.900211,
+      "time_thread": 10.832379,
+      "type": "HitPairEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3FromL1TkMuonPixelTracksHitQuadruplets",
+      "mem_alloc": 8359,
+      "mem_free": 8344,
+      "time_real": 2.828554,
+      "time_thread": 2.80538,
+      "type": "CAHitQuadrupletEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3FromL1TkMuonPixelTracks",
+      "mem_alloc": 61,
+      "mem_free": 47,
+      "time_real": 0.617466,
+      "time_thread": 0.610359,
+      "type": "PixelTrackProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3FromL1TkMuonPixelVertices",
+      "mem_alloc": 20,
+      "mem_free": 19,
+      "time_real": 0.398639,
+      "time_thread": 0.392712,
+      "type": "PixelVertexProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3FromL1TkMuonTrimmedPixelVertices",
+      "mem_alloc": 10,
+      "mem_free": 8,
+      "time_real": 0.05867,
+      "time_thread": 0.05835,
+      "type": "PixelVertexCollectionTrimmer"
+    },
+    {
+      "events": 5,
+      "label": "hltIter0Phase2L3FromL1TkMuonPixelSeedsFromPixelTracks",
+      "mem_alloc": 23,
+      "mem_free": 17,
+      "time_real": 1.064169,
+      "time_thread": 1.06332,
+      "type": "SeedGeneratorFromProtoTracksEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltIter0Phase2L3FromL1TkMuonCkfTrackCandidates",
+      "mem_alloc": 10952,
+      "mem_free": 10902,
+      "time_real": 15.068283,
+      "time_thread": 14.866014,
+      "type": "CkfTrackCandidateMaker"
+    },
+    {
+      "events": 5,
+      "label": "hltIter0Phase2L3FromL1TkMuonCtfWithMaterialTracks",
+      "mem_alloc": 1058,
+      "mem_free": 1023,
+      "time_real": 2.409555,
+      "time_thread": 2.22929,
+      "type": "TrackProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltIter0Phase2L3FromL1TkMuonTrackCutClassifier",
+      "mem_alloc": 1,
+      "mem_free": 0,
+      "time_real": 0.138919,
+      "time_thread": 0.138819,
+      "type": "TrackCutClassifier"
+    },
+    {
+      "events": 5,
+      "label": "hltIter0Phase2L3FromL1TkMuonTrackSelectionHighPurity",
+      "mem_alloc": 50,
+      "mem_free": 16,
+      "time_real": 0.224029,
+      "time_thread": 0.223521,
+      "type": "TrackCollectionFilterCloner"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonClustersRefRemoval",
+      "mem_alloc": 570,
+      "mem_free": 284,
+      "time_real": 0.1331,
+      "time_thread": 0.13254,
+      "type": "TrackClusterRemoverPhase2"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonMaskedMeasurementTrackerEvent",
+      "mem_alloc": 286,
+      "mem_free": 161,
+      "time_real": 3.534305,
+      "time_thread": 3.508572,
+      "type": "MaskedMeasurementTrackerEventProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonPixelLayerTriplets",
+      "mem_alloc": 7550,
+      "mem_free": 4989,
+      "time_real": 5.012752,
+      "time_thread": 4.975323,
+      "type": "SeedingLayersEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonPixelClusterCheck",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.06969,
+      "time_thread": 0.06925,
+      "type": "ClusterCheckerEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonPixelHitDoublets",
+      "mem_alloc": 8853,
+      "mem_free": 8219,
+      "time_real": 11.50357,
+      "time_thread": 11.43219,
+      "type": "HitPairEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonPixelHitTriplets",
+      "mem_alloc": 10043,
+      "mem_free": 9804,
+      "time_real": 3.755774,
+      "time_thread": 3.729771,
+      "type": "CAHitTripletEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonPixelSeeds",
+      "mem_alloc": 5179,
+      "mem_free": 4025,
+      "time_real": 10.27147,
+      "time_thread": 10.217289,
+      "type": "SeedCreatorFromRegionConsecutiveHitsTripletOnlyEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonPixelSeedsFiltered",
+      "mem_alloc": 117862,
+      "mem_free": 117816,
+      "time_real": 105.402068,
+      "time_thread": 104.812035,
+      "type": "MuonHLTSeedMVAClassifierPhase2"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonCkfTrackCandidates",
+      "mem_alloc": 6323,
+      "mem_free": 6291,
+      "time_real": 9.330651,
+      "time_thread": 9.257658,
+      "type": "CkfTrackCandidateMaker"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonCtfWithMaterialTracks",
+      "mem_alloc": 899,
+      "mem_free": 864,
+      "time_real": 1.527009,
+      "time_thread": 1.514179,
+      "type": "TrackProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonTrackCutClassifier",
+      "mem_alloc": 1,
+      "mem_free": 0,
+      "time_real": 0.047901,
+      "time_thread": 0.04783,
+      "type": "TrackCutClassifier"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonTrackSelectionHighPurity",
+      "mem_alloc": 41,
+      "mem_free": 14,
+      "time_real": 0.073379,
+      "time_thread": 0.073109,
+      "type": "TrackCollectionFilterCloner"
+    },
+    {
+      "events": 5,
+      "label": "hltIter2Phase2L3FromL1TkMuonMerged",
+      "mem_alloc": 83,
+      "mem_free": 17,
+      "time_real": 0.431957,
+      "time_thread": 0.425769,
+      "type": "TrackListMerger"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonFilter",
+      "mem_alloc": 1,
+      "mem_free": 1,
+      "time_real": 0.04499,
+      "time_thread": 0.044842,
+      "type": "Phase2HLTMuonSelectorForL3"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3OISeedsFromL2Muons",
+      "mem_alloc": 15,
+      "mem_free": 14,
+      "time_real": 0.197039,
+      "time_thread": 0.19667,
+      "type": "TSGForOIFromL2"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3OITrackCandidates",
+      "mem_alloc": 1,
+      "mem_free": 1,
+      "time_real": 0.065591,
+      "time_thread": 0.065271,
+      "type": "CkfTrackCandidateMaker"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3OIMuCtfWithMaterialTracks",
+      "mem_alloc": 2,
+      "mem_free": 1,
+      "time_real": 0.036789,
+      "time_thread": 0.03657,
+      "type": "TrackProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3OIMuonTrackCutClassifier",
+      "mem_alloc": 1,
+      "mem_free": 1,
+      "time_real": 0.017639,
+      "time_thread": 0.01754,
+      "type": "TrackCutClassifier"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3OIMuonTrackSelectionHighPurity",
+      "mem_alloc": 3,
+      "mem_free": 1,
+      "time_real": 0.02294,
+      "time_thread": 0.02284,
+      "type": "TrackCollectionFilterCloner"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonMerged",
+      "mem_alloc": 12,
+      "mem_free": 5,
+      "time_real": 0.035459,
+      "time_thread": 0.035381,
+      "type": "TrackListMerger"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3GlbMuon",
+      "mem_alloc": 193,
+      "mem_free": 119,
+      "time_real": 0.739099,
+      "time_thread": 0.727778,
+      "type": "L3MuonProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonsNoID",
+      "mem_alloc": 5,
+      "mem_free": 2,
+      "time_real": 0.191459,
+      "time_thread": 0.19102,
+      "type": "MuonIdProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3Muons",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.01864,
+      "time_thread": 0.018569,
+      "type": "MuonIDFilterProducerForHLT"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonCandidates",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.02154,
+      "time_thread": 0.021473,
+      "type": "L3MuonCandidateProducerFromMuons"
+    },
+    {
+      "events": 0,
+      "label": "hltL3fL1TkSingleMu22L3Filtered24Q",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.0,
+      "time_thread": 0.0,
+      "type": "HLTMuonTrkL1TkMuFilter"
+    },
+    {
+      "events": 5,
+      "label": "hltBunchSpacingProducer",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.111079,
+      "time_thread": 0.111,
+      "type": "BunchSpacingProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltEcalDetIdToBeRecovered",
+      "mem_alloc": 324,
+      "mem_free": 320,
+      "time_real": 0.623951,
+      "time_thread": 0.619031,
+      "type": "EcalDetIdToBeRecoveredProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltEcalMultiFitUncalibRecHit",
+      "mem_alloc": 6139,
+      "mem_free": 3077,
+      "time_real": 542.235256,
+      "time_thread": 539.601099,
+      "type": "EcalUncalibRecHitProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltEcalRecHit",
+      "mem_alloc": 3438,
+      "mem_free": 2582,
+      "time_real": 10.99062,
+      "time_thread": 10.837531,
+      "type": "EcalRecHitProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltEcalDetailedTimeRecHit",
+      "mem_alloc": 3439,
+      "mem_free": 2586,
+      "time_real": 8.778695,
+      "time_thread": 8.723226,
+      "type": "EcalDetailedTimeRecHitProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltHbhereco",
+      "mem_alloc": 8543,
+      "mem_free": 6396,
+      "time_real": 366.775323,
+      "time_thread": 364.890985,
+      "type": "HBHEPhase1Reconstructor"
+    },
+    {
+      "events": 5,
+      "label": "hltHoreco",
+      "mem_alloc": 107,
+      "mem_free": 88,
+      "time_real": 1.292389,
+      "time_thread": 1.28016,
+      "type": "HcalHitReconstructor"
+    },
+    {
+      "events": 5,
+      "label": "hltHfprereco",
+      "mem_alloc": 2388,
+      "mem_free": 1360,
+      "time_real": 4.066322,
+      "time_thread": 4.042622,
+      "type": "HFPreReconstructor"
+    },
+    {
+      "events": 5,
+      "label": "hltHfreco",
+      "mem_alloc": 480,
+      "mem_free": 240,
+      "time_real": 5.4292,
+      "time_thread": 5.329104,
+      "type": "HFPhase1Reconstructor"
+    },
+    {
+      "events": 5,
+      "label": "hltParticleFlowRecHitECALUnseeded",
+      "mem_alloc": 2846,
+      "mem_free": 2471,
+      "time_real": 6.057358,
+      "time_thread": 6.025514,
+      "type": "PFRecHitProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltParticleFlowRecHitHBHE",
+      "mem_alloc": 18028,
+      "mem_free": 9356,
+      "time_real": 28.463718,
+      "time_thread": 28.309773,
+      "type": "PFRecHitProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltHGCalUncalibRecHit",
+      "mem_alloc": 507704,
+      "mem_free": 392647,
+      "time_real": 235.012993,
+      "time_thread": 233.665154,
+      "type": "HGCalUncalibRecHitProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltHGCalRecHit",
+      "mem_alloc": 76747,
+      "mem_free": 26,
+      "time_real": 97.661594,
+      "time_thread": 97.127643,
+      "type": "HGCalRecHitProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltHgcalLayerClustersEE",
+      "mem_alloc": 614024,
+      "mem_free": 524119,
+      "time_real": 1718.13433,
+      "time_thread": 1708.688804,
+      "type": "HGCalLayerClusterProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltHgcalLayerClustersHSci",
+      "mem_alloc": 1204,
+      "mem_free": 860,
+      "time_real": 3.542794,
+      "time_thread": 3.529242,
+      "type": "HGCalLayerClusterProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltHgcalLayerClustersHSi",
+      "mem_alloc": 53092,
+      "mem_free": 43211,
+      "time_real": 105.213568,
+      "time_thread": 104.621346,
+      "type": "HGCalLayerClusterProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltMergeLayerClusters",
+      "mem_alloc": 213591,
+      "mem_free": 110893,
+      "time_real": 55.545158,
+      "time_thread": 55.180394,
+      "type": "MergeClusterProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltFixedGridRhoFastjetAllCaloForEGamma",
+      "mem_alloc": 11509,
+      "mem_free": 11509,
+      "time_real": 10.99923,
+      "time_thread": 10.934317,
+      "type": "FixedGridRhoProducerFastjetFromRecHit"
+    },
+    {
+      "events": 5,
+      "label": "hltParticleFlowClusterHBHE",
+      "mem_alloc": 81286,
+      "mem_free": 65135,
+      "time_real": 866.261158,
+      "time_thread": 861.054894,
+      "type": "PFClusterProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltParticleFlowClusterHCAL",
+      "mem_alloc": 46222,
+      "mem_free": 38711,
+      "time_real": 438.744021,
+      "time_thread": 436.202171,
+      "type": "PFMultiDepthClusterProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltParticleFlowRecHitHF",
+      "mem_alloc": 5468,
+      "mem_free": 4105,
+      "time_real": 6.006388,
+      "time_thread": 5.875785,
+      "type": "PFRecHitProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltParticleFlowClusterHF",
+      "mem_alloc": 213302,
+      "mem_free": 188704,
+      "time_real": 102.835294,
+      "time_thread": 102.261991,
+      "type": "PFClusterProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltParticleFlowClusterECALUncorrectedUnseeded",
+      "mem_alloc": 4272,
+      "mem_free": 3319,
+      "time_real": 5.295159,
+      "time_thread": 5.266405,
+      "type": "PFClusterProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltParticleFlowClusterECALUnseeded",
+      "mem_alloc": 760,
+      "mem_free": 99,
+      "time_real": 27.69145,
+      "time_thread": 27.522912,
+      "type": "CorrectedECALPFClusterProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltParticleFlowSuperClusterECALUnseeded",
+      "mem_alloc": 6763,
+      "mem_free": 6735,
+      "time_real": 32.035752,
+      "time_thread": 31.841697,
+      "type": "PFECALSuperClusterProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000",
+      "mem_alloc": 7,
+      "mem_free": 4,
+      "time_real": 0.092869,
+      "time_thread": 0.09279,
+      "type": "MuonHLTEcalPFClusterIsolationProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonsHcalIsodR0p3dRVeto0p000",
+      "mem_alloc": 8,
+      "mem_free": 4,
+      "time_real": 0.161898,
+      "time_thread": 0.16136,
+      "type": "MuonHLTHcalPFClusterIsolationProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonsHgcalLCIsodR0p2dRVetoEM0p00dRVetoHad0p02minEEM0p00minEHad0p00",
+      "mem_alloc": 94548,
+      "mem_free": 94536,
+      "time_real": 37.839032,
+      "time_thread": 37.030641,
+      "type": "MuonHLTHGCalLayerClusterIsolationProducer"
+    },
+    {
+      "events": 0,
+      "label": "hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.0,
+      "time_thread": 0.0,
+      "type": "HLTMuonGenericFilter"
+    },
+    {
+      "events": 0,
+      "label": "hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.0,
+      "time_thread": 0.0,
+      "type": "HLTMuonGenericFilter"
+    },
+    {
+      "events": 0,
+      "label": "hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.0,
+      "time_thread": 0.0,
+      "type": "HLTMuonGenericFilter"
+    },
+    {
+      "events": 5,
+      "label": "hltTrackerClusterCheck",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.03125,
+      "time_thread": 0.02963,
+      "type": "ClusterCheckerEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonPixelTracksAndHighPtTripletTrackingRegions",
+      "mem_alloc": 1,
+      "mem_free": 0,
+      "time_real": 0.030801,
+      "time_thread": 0.030671,
+      "type": "CandidateSeededTrackingRegionsEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonPixelTracksSeedLayers",
+      "mem_alloc": 19474,
+      "mem_free": 12305,
+      "time_real": 3.339844,
+      "time_thread": 3.319651,
+      "type": "SeedingLayersEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonPixelTracksHitDoublets",
+      "mem_alloc": 8,
+      "mem_free": 8,
+      "time_real": 0.056598999999999997,
+      "time_thread": 0.05643,
+      "type": "HitPairEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonPixelTracksHitQuadruplets",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.03239,
+      "time_thread": 0.03235,
+      "type": "CAHitQuadrupletEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonPixelTracks",
+      "mem_alloc": 2,
+      "mem_free": 1,
+      "time_real": 0.07533,
+      "time_thread": 0.07512,
+      "type": "PixelTrackProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonPixelVertices",
+      "mem_alloc": 13,
+      "mem_free": 12,
+      "time_real": 0.15636,
+      "time_thread": 0.155952,
+      "type": "PixelVertexProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonInitialStepSeeds",
+      "mem_alloc": 1,
+      "mem_free": 0,
+      "time_real": 0.01924,
+      "time_thread": 0.01917,
+      "type": "SeedGeneratorFromProtoTracksEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonInitialStepTrackCandidates",
+      "mem_alloc": 1,
+      "mem_free": 1,
+      "time_real": 0.07601,
+      "time_thread": 0.07573,
+      "type": "CkfTrackCandidateMaker"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonInitialStepTracks",
+      "mem_alloc": 2,
+      "mem_free": 1,
+      "time_real": 0.09384,
+      "time_thread": 0.09359,
+      "type": "TrackProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonInitialStepTrackCutClassifier",
+      "mem_alloc": 1,
+      "mem_free": 0,
+      "time_real": 0.03341,
+      "time_thread": 0.03334,
+      "type": "TrackCutClassifier"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonInitialStepTracksSelectionHighPurity",
+      "mem_alloc": 3,
+      "mem_free": 1,
+      "time_real": 0.05749,
+      "time_thread": 0.057341,
+      "type": "TrackCollectionFilterCloner"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonHighPtTripletStepClusters",
+      "mem_alloc": 570,
+      "mem_free": 284,
+      "time_real": 0.08437,
+      "time_thread": 0.084009,
+      "type": "TrackClusterRemoverPhase2"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonHighPtTripletStepSeedLayers",
+      "mem_alloc": 19475,
+      "mem_free": 12306,
+      "time_real": 11.753407,
+      "time_thread": 11.675849,
+      "type": "SeedingLayersEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonHighPtTripletStepHitDoublets",
+      "mem_alloc": 8,
+      "mem_free": 8,
+      "time_real": 0.030979,
+      "time_thread": 0.030931,
+      "type": "HitPairEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonHighPtTripletStepHitTriplets",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.0148,
+      "time_thread": 0.01467,
+      "type": "CAHitTripletEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonHighPtTripletStepSeeds",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.023181,
+      "time_thread": 0.022711,
+      "type": "SeedCreatorFromRegionConsecutiveHitsEDProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonHighPtTripletStepTrackCandidates",
+      "mem_alloc": 287,
+      "mem_free": 286,
+      "time_real": 3.422335,
+      "time_thread": 3.404863,
+      "type": "CkfTrackCandidateMaker"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonHighPtTripletStepTracks",
+      "mem_alloc": 2,
+      "mem_free": 1,
+      "time_real": 0.05908,
+      "time_thread": 0.058771,
+      "type": "TrackProducer"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonHighPtTripletStepTrackCutClassifier",
+      "mem_alloc": 1,
+      "mem_free": 0,
+      "time_real": 0.01711,
+      "time_thread": 0.017051,
+      "type": "TrackCutClassifier"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonHighPtTripletStepTracksSelectionHighPurity",
+      "mem_alloc": 3,
+      "mem_free": 1,
+      "time_real": 0.02942,
+      "time_thread": 0.029291,
+      "type": "TrackCollectionFilterCloner"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonGeneralTracks",
+      "mem_alloc": 12,
+      "mem_free": 5,
+      "time_real": 0.05342,
+      "time_thread": 0.0532,
+      "type": "TrackListMerger"
+    },
+    {
+      "events": 5,
+      "label": "hltPhase2L3MuonsTrkIsoRegionalNewdR0p3dRVeto0p005dz0p25dr0p20ChisqInfPtMin0p0Cut0p07",
+      "mem_alloc": 4,
+      "mem_free": 2,
+      "time_real": 0.11034,
+      "time_thread": 0.10455,
+      "type": "L3MuonCombinedRelativeIsolationProducer"
+    },
+    {
+      "events": 0,
+      "label": "hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.0,
+      "time_thread": 0.0,
+      "type": "HLTMuonIsoFilter"
+    },
+    {
+      "events": 0,
+      "label": "hltBoolEnd",
+      "mem_alloc": 0,
+      "mem_free": 0,
+      "time_real": 0.0,
+      "time_thread": 0.0,
+      "type": "HLTBool"
+    },
+    {
+      "events": 5,
+      "label": "out",
+      "mem_alloc": 21790,
+      "mem_free": 170,
+      "time_real": 6.971667,
+      "time_thread": 6.841855,
+      "type": "PoolOutputModule"
+    },
+    {
+      "events": 5,
+      "label": "cleanup",
+      "mem_alloc": 0,
+      "mem_free": 1718528,
+      "time_real": 154.62061,
+      "time_thread": 153.552074,
+      "type": "cleanup"
+    },
+    {
+      "events": 5,
+      "label": "other",
+      "mem_alloc": 37859656,
+      "mem_free": 37058798,
+      "time_real": 31235.09047,
+      "time_thread": 15429.742778,
+      "type": "other"
+    },
+    {
+      "events": 5,
+      "label": "eventsetup",
+      "mem_alloc": 6775244,
+      "mem_free": 6229310,
+      "time_real": 6839.726165,
+      "time_thread": 6013.094664,
+      "type": "eventsetup"
+    },
+    {
+      "events": 5,
+      "label": "idle",
+      "mem_alloc": 75529,
+      "mem_free": 311487,
+      "time_real": 98.92172,
+      "time_thread": 63.221608,
+      "type": "idle"
+    }
+  ],
+  "resources": [
+    {
+      "description": "real time",
+      "name": "time_real",
+      "title": "Time",
+      "unit": "ms"
+    },
+    {
+      "description": "cpu time",
+      "name": "time_thread",
+      "title": "Time",
+      "unit": "ms"
+    },
+    {
+      "description": "allocated memory",
+      "name": "mem_alloc",
+      "title": "Memory",
+      "unit": "kB"
+    },
+    {
+      "description": "deallocated memory",
+      "name": "mem_free",
+      "title": "Memory",
+      "unit": "kB"
+    }
+  ],
+  "total": {
+    "events": 5,
+    "label": "MUTODAY",
+    "mem_alloc": 49141763,
+    "mem_free": 47831070,
+    "time_real": 58850.493738,
+    "time_thread": 28645.648391,
+    "type": "Job"
+  }
+}

@@ -1,13 +1,14 @@
 {
- "updated": "15 Dec 2026 17:42 PT",
+ "updated": "15 Dec 2026 17:52 PT",
  "items": [
   {
    "title": "Results slides, draft v1",
-   "when": "15 Dec 17:42 PT",
-   "status": "Draft, not checked. Time and the fixed-L1 slide wait for tonight's jobs",
+   "when": "15 Dec 17:52 PT",
+   "status": "Draft, not checked. The fixed-L1 slide and the full time cut wait for jobs",
    "bullets": [
     "Slide 2 has the main results. Slides 10 to 16 are backup.",
-    "All numbers of both uses come from one run with our own matching, same events and rules as the release."
+    "All numbers of both uses come from one run with our own matching, same events and rules as the release.",
+    "New on slides 2, 7 and 14. CPU time per MinBias event is 84 ms for the release and 44 ms for ours, without our standalone muon."
    ],
    "images": [
     {
@@ -73,6 +74,12 @@
     {
      "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-results-2026-12-15-v1-draft/render/16-definitions.png",
      "caption": "Slide 16"
+    }
+   ],
+   "links": [
+    {
+     "text": "Open the slide deck",
+     "url": "https://claude.ai/artifact/2Rm4jYZBN1mJLeks1Vcawz"
     }
    ]
   },

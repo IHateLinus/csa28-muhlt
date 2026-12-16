@@ -1,0 +1,61 @@
+path,sample,row,cpu_ms_r1,cpu_ms_r2,mean,err_mean_over_events
+R,bs,"1a unpacking CSC, DT",5.92,5.824,5.872,0.053
+R,bs,1b unpacking GEM,3.544,3.478,3.511,0.013
+R,bs,"2a CSC, DT, RPC hits and segments",13.44,13.207,13.323,0.204
+R,bs,2b GEM hits and segments,23.26,22.808,23.034,0.209
+R,bs,4 L2,2.161,2.243,2.202,0.11
+R,bs,5 private tracking inside-out,62.047,60.976,61.512,2.311
+R,bs,6 private tracking outside-in,0.85,0.854,0.852,0.189
+R,bs,7a merging,0.017,0.017,0.017,0.0
+R,bs,7b global fit,1.404,1.494,1.449,0.083
+R,bs,"7c release matcher, MuonIdProducer",6.884,6.81,6.847,0.325
+R,bs,8 muon ID and candidates,0.017,0.019,0.018,0.001
+R,bs,"9 isolation, private tracking",209.188,205.616,207.402,10.893
+R,bs,x not muon: calorimeter isolation,28.758,28.022,28.39,1.036
+R,bs,x not muon: calorimeter raw to digi and local reco,281.518,279.295,280.407,1.242
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,672.426,657.349,664.888,2.39
+R,bs,"x not muon: path begin, L1 filter, end",0.07,0.061,0.066,0.001
+R,bs,x not muon: tracker local reco,142.185,137.997,140.091,1.059
+R,bs,SUM without isolation,119.545,117.729,118.637,2.673
+R,bs,SUM without GEM hits and segments,96.285,94.922,95.603,2.639
+R,bs,SUM without any GEM module,92.742,91.444,92.093,2.636
+R,bs,SUM with isolation,328.733,323.345,326.039,12.595
+N,bs,"1a unpacking CSC, DT",6.057,5.841,5.949,0.054
+N,bs,1b unpacking GEM,3.536,3.445,3.49,0.013
+N,bs,"2a CSC, DT, RPC hits and segments",13.606,13.148,13.377,0.209
+N,bs,2b GEM hits and segments,24.161,23.228,23.694,0.216
+N,bs,"3 matching, with the muon object and the L1 label",0.084,0.079,0.081,0.001
+N,bs,SUM without isolation,47.444,45.74,46.592,0.354
+N,bs,SUM without GEM hits and segments,23.283,22.512,22.898,0.241
+N,bs,SUM without any GEM module,19.747,19.067,19.407,0.236
+N,bs,SUM with isolation,47.444,45.74,46.592,0.354
+R,mb,"1a unpacking CSC, DT",5.639,5.49,5.564,0.049
+R,mb,1b unpacking GEM,3.584,3.46,3.522,0.013
+R,mb,"2a CSC, DT, RPC hits and segments",12.083,11.486,11.784,0.134
+R,mb,2b GEM hits and segments,23.099,22.83,22.965,0.202
+R,mb,4 L2,0.588,0.599,0.594,0.061
+R,mb,5 private tracking inside-out,37.45,36.832,37.141,1.27
+R,mb,6 private tracking outside-in,0.301,0.299,0.3,0.085
+R,mb,7a merging,0.01,0.01,0.01,0.0
+R,mb,7b global fit,0.221,0.242,0.232,0.03
+R,mb,"7c release matcher, MuonIdProducer",1.424,1.408,1.416,0.181
+R,mb,8 muon ID and candidates,0.011,0.012,0.011,0.001
+R,mb,"9 isolation, private tracking",43.621,42.603,43.112,5.515
+R,mb,x not muon: calorimeter isolation,12.146,11.692,11.919,0.626
+R,mb,x not muon: calorimeter raw to digi and local reco,276.773,273.253,275.013,1.055
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,673.478,653.691,663.585,2.057
+R,mb,"x not muon: path begin, L1 filter, end",0.08,0.063,0.071,0.001
+R,mb,x not muon: tracker local reco,142.952,138.578,140.765,0.882
+R,mb,SUM without isolation,84.411,82.668,83.539,1.455
+R,mb,SUM without GEM hits and segments,61.311,59.838,60.575,1.439
+R,mb,SUM without any GEM module,57.727,56.378,57.052,1.438
+R,mb,SUM with isolation,128.032,125.271,126.651,6.405
+N,mb,"1a unpacking CSC, DT",5.567,5.488,5.528,0.048
+N,mb,1b unpacking GEM,3.447,3.387,3.417,0.014
+N,mb,"2a CSC, DT, RPC hits and segments",11.494,11.282,11.388,0.138
+N,mb,2b GEM hits and segments,23.318,22.917,23.117,0.214
+N,mb,"3 matching, with the muon object and the L1 label",0.078,0.064,0.071,0.002
+N,mb,SUM without isolation,43.903,43.138,43.521,0.312
+N,mb,SUM without GEM hits and segments,20.586,20.221,20.403,0.176
+N,mb,SUM without any GEM module,17.139,16.834,16.986,0.171
+N,mb,SUM with isolation,43.903,43.138,43.521,0.312

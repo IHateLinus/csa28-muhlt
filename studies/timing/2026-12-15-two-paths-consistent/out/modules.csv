@@ -1,0 +1,267 @@
+path,sample,row,module,cpu_ms_r1,cpu_ms_r2
+R,bs,"x not muon: path begin, L1 filter, end",hltTriggerType,0.0056,0.0053
+R,bs,"x not muon: path begin, L1 filter, end",hltOnlineBeamSpot,0.0111,0.0093
+R,bs,"x not muon: path begin, L1 filter, end",hltPhase2OnlineBeamSpotDevice,0.0127,0.0135
+R,bs,"x not muon: path begin, L1 filter, end",hltSingleTkMuon22L1TkMuonFilter,0.0405,0.0333
+R,bs,x not muon: calorimeter raw to digi and local reco,hltHgcalDigis,29.4655,28.1583
+R,bs,x not muon: calorimeter raw to digi and local reco,hltEcalDigis,1.417,1.4156
+R,bs,x not muon: calorimeter raw to digi and local reco,hltHcalDigis,1.6248,1.6096
+R,bs,"1a unpacking CSC, DT",hltMuonCSCDigis,5.811,5.7025
+R,bs,"1a unpacking CSC, DT",hltMuonDTDigis,0.1094,0.1211
+R,bs,1b unpacking GEM,hltMuonGEMDigis,3.5437,3.4779
+R,bs,x not muon: tracker local reco,hltPhase2SiPixelClustersSoA,52.7117,51.6178
+R,bs,x not muon: tracker local reco,hltSiPixelClusters,27.6834,27.511
+R,bs,x not muon: tracker local reco,hltSiPixelClusterShapeCache,18.7093,18.4418
+R,bs,x not muon: tracker local reco,hltPhase2SiPixelRecHitsSoA,14.6004,14.2818
+R,bs,x not muon: tracker local reco,hltSiPixelRecHits,4.6635,4.3726
+R,bs,x not muon: tracker local reco,hltSiPhase2Clusters,3.5484,3.4749
+R,bs,x not muon: tracker local reco,hltMeasurementTrackerEvent,0.1869,0.1931
+R,bs,x not muon: tracker local reco,hltSiPhase2RecHits,20.0818,18.104
+R,bs,5 private tracking inside-out,hltPhase2PixelFitterByHelixProjections,0.0094,0.0067
+R,bs,5 private tracking inside-out,hltPhase2PixelTrackFilterByKinematics,0.0035,0.0022
+R,bs,"2a CSC, DT, RPC hits and segments",hltCsc2DRecHits,4.2264,4.1785
+R,bs,"2a CSC, DT, RPC hits and segments",hltCscSegments,6.0429,5.9086
+R,bs,"2a CSC, DT, RPC hits and segments",hltDt1DRecHits,0.1423,0.1514
+R,bs,"2a CSC, DT, RPC hits and segments",hltDt4DSegments,2.8977,2.8243
+R,bs,2b GEM hits and segments,hltGemRecHits,4.3104,4.2136
+R,bs,2b GEM hits and segments,hltGemSegments,18.9491,18.5942
+R,bs,"2a CSC, DT, RPC hits and segments",hltRpcRecHits,0.1302,0.1442
+R,bs,4 L2,hltL2MuonSeedsFromL1TkMuon,0.1428,0.171
+R,bs,4 L2,hltL2MuonsFromL1TkMuon,2.0186,2.0719
+R,bs,5 private tracking inside-out,hltPhase2L3FromL1TkMuonPixelLayerQuadruplets,0.231,0.2281
+R,bs,5 private tracking inside-out,hltPhase2L3FromL1TkMuonPixelTracksTrackingRegions,0.0283,0.0265
+R,bs,5 private tracking inside-out,hltPhase2L3FromL1TkMuonPixelTracksHitDoublets,3.6696,3.6318
+R,bs,5 private tracking inside-out,hltPhase2L3FromL1TkMuonPixelTracksHitQuadruplets,0.6597,0.6619
+R,bs,5 private tracking inside-out,hltPhase2L3FromL1TkMuonPixelTracks,0.0553,0.047
+R,bs,5 private tracking inside-out,hltPhase2L3FromL1TkMuonPixelVertices,0.0308,0.0473
+R,bs,5 private tracking inside-out,hltPhase2L3FromL1TkMuonTrimmedPixelVertices,0.0041,0.006
+R,bs,5 private tracking inside-out,hltIter0Phase2L3FromL1TkMuonPixelSeedsFromPixelTracks,0.0631,0.068
+R,bs,5 private tracking inside-out,hltIter0Phase2L3FromL1TkMuonCkfTrackCandidates,3.106,3.1196
+R,bs,5 private tracking inside-out,hltIter0Phase2L3FromL1TkMuonCtfWithMaterialTracks,0.4432,0.4554
+R,bs,5 private tracking inside-out,hltIter0Phase2L3FromL1TkMuonTrackCutClassifier,0.0174,0.0151
+R,bs,5 private tracking inside-out,hltIter0Phase2L3FromL1TkMuonTrackSelectionHighPurity,0.0239,0.023
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonClustersRefRemoval,0.0241,0.0297
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonMaskedMeasurementTrackerEvent,0.6594,0.6508
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonPixelLayerTriplets,0.978,0.9652
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonPixelClusterCheck,0.0033,0.0042
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonPixelHitDoublets,4.1,4.0288
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonPixelHitTriplets,1.2665,1.2446
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonPixelSeeds,3.6053,3.543
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonPixelSeedsFiltered,38.3524,37.4957
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonCkfTrackCandidates,3.8365,3.8047
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonCtfWithMaterialTracks,0.8052,0.7951
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonTrackCutClassifier,0.0129,0.011
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonTrackSelectionHighPurity,0.0173,0.0153
+R,bs,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonMerged,0.0407,0.0494
+R,bs,6 private tracking outside-in,hltPhase2L3MuonFilter,0.0167,0.0204
+R,bs,6 private tracking outside-in,hltPhase2L3OISeedsFromL2Muons,0.0439,0.0399
+R,bs,6 private tracking outside-in,hltPhase2L3OITrackCandidates,0.7647,0.7691
+R,bs,6 private tracking outside-in,hltPhase2L3OIMuCtfWithMaterialTracks,0.0168,0.0164
+R,bs,6 private tracking outside-in,hltPhase2L3OIMuonTrackCutClassifier,0.0035,0.0032
+R,bs,6 private tracking outside-in,hltPhase2L3OIMuonTrackSelectionHighPurity,0.0048,0.0049
+R,bs,7a merging,hltPhase2L3MuonMerged,0.0172,0.0168
+R,bs,7b global fit,hltPhase2L3GlbMuon,1.4045,1.4938
+R,bs,"7c release matcher, MuonIdProducer",hltPhase2L3MuonsNoID,6.8839,6.8104
+R,bs,8 muon ID and candidates,hltPhase2L3Muons,0.0101,0.0134
+R,bs,8 muon ID and candidates,hltPhase2L3MuonCandidates,0.0062,0.0044
+R,bs,8 muon ID and candidates,hltL3fL1TkSingleMu22L3Filtered24Q,0.0009,0.001
+R,bs,x not muon: calorimeter raw to digi and local reco,hltBunchSpacingProducer,0.0043,0.0053
+R,bs,x not muon: calorimeter raw to digi and local reco,hltEcalDetIdToBeRecovered,0.076,0.0838
+R,bs,x not muon: calorimeter raw to digi and local reco,hltEcalMultiFitUncalibRecHit,108.3346,107.3013
+R,bs,x not muon: calorimeter raw to digi and local reco,hltEcalRecHit,1.9815,1.9374
+R,bs,x not muon: calorimeter raw to digi and local reco,hltEcalDetailedTimeRecHit,1.167,1.148
+R,bs,x not muon: calorimeter raw to digi and local reco,hltHbhereco,70.9819,73.6148
+R,bs,x not muon: calorimeter raw to digi and local reco,hltHoreco,0.1736,0.1846
+R,bs,x not muon: calorimeter raw to digi and local reco,hltHfprereco,0.6886,0.7024
+R,bs,x not muon: calorimeter raw to digi and local reco,hltHfreco,0.9798,1.0119
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowRecHitECALUnseeded,0.994,0.9735
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowRecHitHBHE,5.6541,5.5731
+R,bs,x not muon: calorimeter raw to digi and local reco,hltHGCalUncalibRecHit,45.636,43.7769
+R,bs,x not muon: calorimeter raw to digi and local reco,hltHGCalRecHit,18.9873,18.3453
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltHgcalLayerClustersEE,336.1957,328.0635
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltHgcalLayerClustersHSci,0.7003,0.7502
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltHgcalLayerClustersHSi,21.1508,21.5009
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltMergeLayerClusters,11.9485,11.0229
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltFixedGridRhoFastjetAllCaloForEGamma,1.9675,1.8725
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowClusterHBHE,170.3733,166.5966
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowClusterHCAL,87.7285,85.788
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowRecHitHF,1.1571,1.1408
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowClusterHF,21.4229,21.2592
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowClusterECALUncorrectedUnseeded,1.0726,1.0513
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowClusterECALUnseeded,5.5505,5.3999
+R,bs,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowSuperClusterECALUnseeded,6.5101,6.3569
+R,bs,x not muon: calorimeter isolation,hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000,0.1599,0.1599
+R,bs,x not muon: calorimeter isolation,hltPhase2L3MuonsHcalIsodR0p3dRVeto0p000,0.1183,0.1134
+R,bs,x not muon: calorimeter isolation,hltPhase2L3MuonsHgcalLCIsodR0p2dRVetoEM0p00dRVetoHad0p02minEEM0p00minEHad0p00,28.4798,27.748
+R,bs,x not muon: calorimeter isolation,hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41,0.0003,0.0003
+R,bs,x not muon: calorimeter isolation,hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40,0.0,0.0
+R,bs,x not muon: calorimeter isolation,hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70,0.0001,0.0
+R,bs,"9 isolation, private tracking",hltTrackerClusterCheck,0.0043,0.0053
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonPixelTracksAndHighPtTripletTrackingRegions,0.0168,0.0147
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonPixelTracksSeedLayers,0.5687,0.5763
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonPixelTracksHitDoublets,7.2446,7.1202
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonPixelTracksHitQuadruplets,15.8941,15.4158
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonPixelTracks,0.8686,0.854
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonPixelVertices,0.0435,0.0574
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonInitialStepSeeds,0.3347,0.3317
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonInitialStepTrackCandidates,9.8065,9.7063
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonInitialStepTracks,4.4901,4.4608
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonInitialStepTrackCutClassifier,0.0395,0.0367
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonInitialStepTracksSelectionHighPurity,0.0508,0.0501
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepClusters,0.0497,0.0547
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepSeedLayers,2.0921,2.0302
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepHitDoublets,8.814,8.6396
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepHitTriplets,32.1423,31.2557
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepSeeds,10.7499,10.9168
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepTrackCandidates,92.127,90.776
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepTracks,23.5569,23.0152
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepTrackCutClassifier,0.0671,0.0598
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepTracksSelectionHighPurity,0.0335,0.0302
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonGeneralTracks,0.1628,0.1648
+R,bs,"9 isolation, private tracking",hltPhase2L3MuonsTrkIsoRegionalNewdR0p3dRVeto0p005dz0p25dr0p20ChisqInfPtMin0p0Cut0p07,0.0298,0.0428
+R,bs,"9 isolation, private tracking",hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk,0.0008,0.0009
+R,bs,"x not muon: path begin, L1 filter, end",hltBoolEnd,0.0,0.0
+N,bs,"1a unpacking CSC, DT",hltMuonCSCDigis,5.9654,5.7519
+N,bs,"1a unpacking CSC, DT",hltMuonDTDigis,0.0919,0.0889
+N,bs,1b unpacking GEM,hltMuonGEMDigis,3.5357,3.445
+N,bs,"2a CSC, DT, RPC hits and segments",hltCsc2DRecHits,4.1825,4.0176
+N,bs,"2a CSC, DT, RPC hits and segments",hltCscSegments,6.2738,6.0521
+N,bs,"2a CSC, DT, RPC hits and segments",hltDt1DRecHits,0.0979,0.0926
+N,bs,"2a CSC, DT, RPC hits and segments",hltDt4DSegments,2.9295,2.8662
+N,bs,2b GEM hits and segments,hltGemRecHits,4.207,4.0367
+N,bs,2b GEM hits and segments,hltGemSegments,19.9536,19.1912
+N,bs,"2a CSC, DT, RPC hits and segments",hltRpcRecHits,0.1221,0.1194
+N,bs,"3 matching, with the muon object and the L1 label",muhltMuons,0.0843,0.0787
+R,mb,"x not muon: path begin, L1 filter, end",hltTriggerType,0.0064,0.006
+R,mb,"x not muon: path begin, L1 filter, end",hltOnlineBeamSpot,0.0129,0.0107
+R,mb,"x not muon: path begin, L1 filter, end",hltPhase2OnlineBeamSpotDevice,0.0161,0.0141
+R,mb,"x not muon: path begin, L1 filter, end",hltSingleTkMuon22L1TkMuonFilter,0.0442,0.0317
+R,mb,x not muon: calorimeter raw to digi and local reco,hltHgcalDigis,29.9376,27.9493
+R,mb,x not muon: calorimeter raw to digi and local reco,hltEcalDigis,1.4407,1.4181
+R,mb,x not muon: calorimeter raw to digi and local reco,hltHcalDigis,1.6424,1.6096
+R,mb,"1a unpacking CSC, DT",hltMuonCSCDigis,5.5417,5.3913
+R,mb,"1a unpacking CSC, DT",hltMuonDTDigis,0.0969,0.099
+R,mb,1b unpacking GEM,hltMuonGEMDigis,3.5842,3.4603
+R,mb,x not muon: tracker local reco,hltPhase2SiPixelClustersSoA,52.5212,51.579
+R,mb,x not muon: tracker local reco,hltSiPixelClusters,28.9884,28.3029
+R,mb,x not muon: tracker local reco,hltSiPixelClusterShapeCache,18.6016,18.3955
+R,mb,x not muon: tracker local reco,hltPhase2SiPixelRecHitsSoA,14.5235,14.1322
+R,mb,x not muon: tracker local reco,hltSiPixelRecHits,4.7216,4.3087
+R,mb,x not muon: tracker local reco,hltSiPhase2Clusters,3.5575,3.481
+R,mb,x not muon: tracker local reco,hltMeasurementTrackerEvent,0.1975,0.1965
+R,mb,x not muon: tracker local reco,hltSiPhase2RecHits,19.8406,18.1827
+R,mb,5 private tracking inside-out,hltPhase2PixelFitterByHelixProjections,0.0104,0.0076
+R,mb,5 private tracking inside-out,hltPhase2PixelTrackFilterByKinematics,0.0035,0.0023
+R,mb,"2a CSC, DT, RPC hits and segments",hltCsc2DRecHits,4.2704,4.0366
+R,mb,"2a CSC, DT, RPC hits and segments",hltCscSegments,6.0395,5.7618
+R,mb,"2a CSC, DT, RPC hits and segments",hltDt1DRecHits,0.1411,0.1327
+R,mb,"2a CSC, DT, RPC hits and segments",hltDt4DSegments,1.5053,1.4258
+R,mb,2b GEM hits and segments,hltGemRecHits,4.3226,4.244
+R,mb,2b GEM hits and segments,hltGemSegments,18.7768,18.586
+R,mb,"2a CSC, DT, RPC hits and segments",hltRpcRecHits,0.1266,0.1289
+R,mb,4 L2,hltL2MuonSeedsFromL1TkMuon,0.0759,0.0829
+R,mb,4 L2,hltL2MuonsFromL1TkMuon,0.5121,0.5162
+R,mb,5 private tracking inside-out,hltPhase2L3FromL1TkMuonPixelLayerQuadruplets,0.2274,0.2217
+R,mb,5 private tracking inside-out,hltPhase2L3FromL1TkMuonPixelTracksTrackingRegions,0.0323,0.028
+R,mb,5 private tracking inside-out,hltPhase2L3FromL1TkMuonPixelTracksHitDoublets,2.1206,2.0906
+R,mb,5 private tracking inside-out,hltPhase2L3FromL1TkMuonPixelTracksHitQuadruplets,0.4595,0.4612
+R,mb,5 private tracking inside-out,hltPhase2L3FromL1TkMuonPixelTracks,0.0536,0.0457
+R,mb,5 private tracking inside-out,hltPhase2L3FromL1TkMuonPixelVertices,0.035,0.0512
+R,mb,5 private tracking inside-out,hltPhase2L3FromL1TkMuonTrimmedPixelVertices,0.0044,0.0059
+R,mb,5 private tracking inside-out,hltIter0Phase2L3FromL1TkMuonPixelSeedsFromPixelTracks,0.0679,0.0655
+R,mb,5 private tracking inside-out,hltIter0Phase2L3FromL1TkMuonCkfTrackCandidates,2.4253,2.3826
+R,mb,5 private tracking inside-out,hltIter0Phase2L3FromL1TkMuonCtfWithMaterialTracks,0.3527,0.3631
+R,mb,5 private tracking inside-out,hltIter0Phase2L3FromL1TkMuonTrackCutClassifier,0.0151,0.0144
+R,mb,5 private tracking inside-out,hltIter0Phase2L3FromL1TkMuonTrackSelectionHighPurity,0.0235,0.0232
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonClustersRefRemoval,0.0244,0.0289
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonMaskedMeasurementTrackerEvent,0.6551,0.644
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonPixelLayerTriplets,0.9788,0.9571
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonPixelClusterCheck,0.0038,0.0042
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonPixelHitDoublets,2.3499,2.3023
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonPixelHitTriplets,0.7678,0.7587
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonPixelSeeds,2.1657,2.1238
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonPixelSeedsFiltered,21.584,21.2099
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonCkfTrackCandidates,2.5172,2.4689
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonCtfWithMaterialTracks,0.5145,0.5061
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonTrackCutClassifier,0.0098,0.0092
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonTrackSelectionHighPurity,0.0138,0.0127
+R,mb,5 private tracking inside-out,hltIter2Phase2L3FromL1TkMuonMerged,0.0344,0.0433
+R,mb,6 private tracking outside-in,hltPhase2L3MuonFilter,0.0091,0.0111
+R,mb,6 private tracking outside-in,hltPhase2L3OISeedsFromL2Muons,0.0366,0.0309
+R,mb,6 private tracking outside-in,hltPhase2L3OITrackCandidates,0.2364,0.2385
+R,mb,6 private tracking outside-in,hltPhase2L3OIMuCtfWithMaterialTracks,0.0107,0.0107
+R,mb,6 private tracking outside-in,hltPhase2L3OIMuonTrackCutClassifier,0.0034,0.0033
+R,mb,6 private tracking outside-in,hltPhase2L3OIMuonTrackSelectionHighPurity,0.0053,0.0044
+R,mb,7a merging,hltPhase2L3MuonMerged,0.0099,0.0099
+R,mb,7b global fit,hltPhase2L3GlbMuon,0.2214,0.2417
+R,mb,"7c release matcher, MuonIdProducer",hltPhase2L3MuonsNoID,1.4238,1.408
+R,mb,8 muon ID and candidates,hltPhase2L3Muons,0.0056,0.0076
+R,mb,8 muon ID and candidates,hltPhase2L3MuonCandidates,0.0046,0.0034
+R,mb,8 muon ID and candidates,hltL3fL1TkSingleMu22L3Filtered24Q,0.0005,0.0005
+R,mb,x not muon: calorimeter raw to digi and local reco,hltBunchSpacingProducer,0.0049,0.0047
+R,mb,x not muon: calorimeter raw to digi and local reco,hltEcalDetIdToBeRecovered,0.0739,0.08
+R,mb,x not muon: calorimeter raw to digi and local reco,hltEcalMultiFitUncalibRecHit,102.0363,105.4445
+R,mb,x not muon: calorimeter raw to digi and local reco,hltEcalRecHit,1.9409,1.983
+R,mb,x not muon: calorimeter raw to digi and local reco,hltEcalDetailedTimeRecHit,1.2137,1.1246
+R,mb,x not muon: calorimeter raw to digi and local reco,hltHbhereco,71.7689,69.6786
+R,mb,x not muon: calorimeter raw to digi and local reco,hltHoreco,0.1755,0.1673
+R,mb,x not muon: calorimeter raw to digi and local reco,hltHfprereco,0.698,0.6819
+R,mb,x not muon: calorimeter raw to digi and local reco,hltHfreco,0.9826,0.9467
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowRecHitECALUnseeded,0.9715,0.9885
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowRecHitHBHE,5.6953,5.5478
+R,mb,x not muon: calorimeter raw to digi and local reco,hltHGCalUncalibRecHit,45.5382,43.5772
+R,mb,x not muon: calorimeter raw to digi and local reco,hltHGCalRecHit,19.3191,18.5878
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltHgcalLayerClustersEE,337.7142,325.2426
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltHgcalLayerClustersHSci,0.6945,0.7003
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltHgcalLayerClustersHSi,21.1009,21.0315
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltMergeLayerClusters,12.0881,10.9084
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltFixedGridRhoFastjetAllCaloForEGamma,1.941,1.9062
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowClusterHBHE,171.7093,167.7518
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowClusterHCAL,86.6594,85.382
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowRecHitHF,1.1909,1.156
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowClusterHF,21.4184,20.9324
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowClusterECALUncorrectedUnseeded,1.0505,1.0509
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowClusterECALUnseeded,5.1553,5.1937
+R,mb,x not muon: layer clusters (TICL input) and PF clustering,hltParticleFlowSuperClusterECALUnseeded,6.0884,5.899
+R,mb,x not muon: calorimeter isolation,hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000,0.0371,0.0365
+R,mb,x not muon: calorimeter isolation,hltPhase2L3MuonsHcalIsodR0p3dRVeto0p000,0.0333,0.033
+R,mb,x not muon: calorimeter isolation,hltPhase2L3MuonsHgcalLCIsodR0p2dRVetoEM0p00dRVetoHad0p02minEEM0p00minEHad0p00,12.0755,11.6226
+R,mb,x not muon: calorimeter isolation,hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41,0.0002,0.0002
+R,mb,x not muon: calorimeter isolation,hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40,0.0,0.0
+R,mb,x not muon: calorimeter isolation,hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70,0.0,0.0
+R,mb,"9 isolation, private tracking",hltTrackerClusterCheck,0.0043,0.0053
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonPixelTracksAndHighPtTripletTrackingRegions,0.0088,0.0074
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonPixelTracksSeedLayers,0.5675,0.5706
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonPixelTracksHitDoublets,1.5587,1.5243
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonPixelTracksHitQuadruplets,3.198,3.1054
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonPixelTracks,0.2345,0.2209
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonPixelVertices,0.0361,0.0504
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonInitialStepSeeds,0.0812,0.0817
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonInitialStepTrackCandidates,2.175,2.1408
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonInitialStepTracks,0.9895,0.9805
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonInitialStepTrackCutClassifier,0.0151,0.0136
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonInitialStepTracksSelectionHighPurity,0.0216,0.0215
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepClusters,0.0266,0.0314
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepSeedLayers,2.0431,2.0151
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepHitDoublets,1.854,1.8147
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepHitTriplets,6.1496,5.9157
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepSeeds,2.2791,2.2325
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepTrackCandidates,18.2731,17.8122
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepTracks,4.0225,3.963
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepTrackCutClassifier,0.0149,0.0145
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonHighPtTripletStepTracksSelectionHighPurity,0.0111,0.01
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonGeneralTracks,0.0403,0.0461
+R,mb,"9 isolation, private tracking",hltPhase2L3MuonsTrkIsoRegionalNewdR0p3dRVeto0p005dz0p25dr0p20ChisqInfPtMin0p0Cut0p07,0.0164,0.0252
+R,mb,"9 isolation, private tracking",hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk,0.0,0.0
+R,mb,"x not muon: path begin, L1 filter, end",hltBoolEnd,0.0,0.0
+N,mb,"1a unpacking CSC, DT",hltMuonCSCDigis,5.4925,5.4208
+N,mb,"1a unpacking CSC, DT",hltMuonDTDigis,0.0745,0.0673
+N,mb,1b unpacking GEM,hltMuonGEMDigis,3.4467,3.3869
+N,mb,"2a CSC, DT, RPC hits and segments",hltCsc2DRecHits,3.9554,3.8018
+N,mb,"2a CSC, DT, RPC hits and segments",hltCscSegments,5.8628,5.8361
+N,mb,"2a CSC, DT, RPC hits and segments",hltDt1DRecHits,0.0961,0.0808
+N,mb,"2a CSC, DT, RPC hits and segments",hltDt4DSegments,1.4698,1.4657
+N,mb,2b GEM hits and segments,hltGemRecHits,4.1618,3.9596
+N,mb,2b GEM hits and segments,hltGemSegments,19.1557,18.9577
+N,mb,"2a CSC, DT, RPC hits and segments",hltRpcRecHits,0.1102,0.0972
+N,mb,"3 matching, with the muon object and the L1 label",muhltMuons,0.0778,0.064

@@ -1,0 +1,8 @@
+N mb events 300 not in ntuple 0 tracks 557294 different station mask 0 | muons in module 79 in both 79 in one only 0 | of both: segments differ 0 L1 label differs 0 pT differs 0 | with L1 40
+R mb events 300 not in ntuple 0 muons 112 events with the same pT list 300
+R bs events 300 not in ntuple 0 muons 536 events with the same pT list 300
+N bs events 300 not in ntuple 0 tracks 570555 different station mask 0 | muons in module 464 in both 464 in one only 0 | of both: segments differ 0 L1 label differs 0 pT differs 0 | with L1 322
+R bs events 300 not in ntuple 0 muons 536 events with the same pT list 300
+N mb events 300 not in ntuple 0 tracks 557294 different station mask 0 | muons in module 79 in both 79 in one only 0 | of both: segments differ 0 L1 label differs 0 pT differs 0 | with L1 40
+N bs events 300 not in ntuple 0 tracks 570555 different station mask 0 | muons in module 464 in both 464 in one only 0 | of both: segments differ 0 L1 label differs 0 pT differs 0 | with L1 322
+R mb events 300 not in ntuple 0 muons 112 events with the same pT list 300
