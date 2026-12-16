@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 16 Dec 2026 11:56 PT. START HERE and the 16 Dec session are current. Everything below them is history.
+Last updated: 16 Dec 2026 12:03 PT. START HERE and the 16 Dec session are current. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -38,6 +38,8 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - 09:22 PT his questions "could it be bc they stop earlier?" and "should we allow for 1 station IFF pT is low?". Measured, NOT CHECKED, README of 2026-12-16-release-only. Partly yes below 4 GeV. The even events confirm the one-station rule for ours (2770 to 2944 muons, 146 to 186 fakes). Above 5 GeV it adds 39 muons and 2 fakes, so the low-pT limit gains nothing. My recommendation, one station in barrel and overlap at all pT, two in the endcap. OPEN, his decision.
 - 09:24 PT his words "reevaluate cut value to allow 99.5% eff at this pT range." (chi2 of our standalone). Done, NOT CHECKED, studies/io-match/2026-12-16-standalone-chi2. 99.5% is at 90 in the barrel and 44 in the overlap. Odd events 2837 to 2874 muons, 129 to 136 fakes. Nearly all of it comes with a cut of 20. Likely cause, errors too small at low pT. OPEN, his choice, the cut, or correcting the errors.
 - Read 11:54 PT, his words "agree w 20 in barrel. launch an agent to look at fixint low pT errors. elaborate on point 3 please". [D] chi2 cut 20 in the barrel for pairs below 10 GeV, overlap and endcap stay at 10. Counted, NOT CHECKED, README of 2026-12-16-standalone-chi2 (odd 2837 to 2869 muons, 129 to 133 fakes). light_sa.py itself is not changed, the setup lives in code/barrel20.py. Agent on the low-pT errors started 11:55, studies/io-match/2026-12-16-standalone-lowpt-errors, it replaces the cut only if he agrees. Point 3 (station rule, blind recompute, 110 L2 jobs) explained, all three still OPEN, his word.
+- Read 12:00 PT, his words "last row makes sense indeed. yes for 1A" and "yes to 2B". [D] STATION RULE: one matched station in barrel and overlap, two in the endcap, at all pT (odd 2974 muons and 178 fakes, release 2927 and 259, NOT CHECKED). Still to do, the fakes at high pT in a jet sample. It replaces "two stations everywhere", so every result made with the old rule is to be rerun or labelled (final table, results slides, the standalone on unclaimed segments, timing). [D] Blind recompute started, inputs and report in /ceph/users/yagil/muhlt/blind-2026-12-16-stations, key ~/csa28/muhlt/blind-keys/station-rule-2026-12-16.txt.
+- About 12:01 PT his question "on 3. do we want to resesign the sA ourselves before the 110 jobs?". Answered yes, my recommendation is to hold the 110 jobs until our standalone is final. The jobs are NOT approved.
 
 ## 15 Dec 2026 session (started 06:44 PT). History, then the 14 Dec handoff below
 - Overnight all fine. v13 production 170 ntuples (incl. 20 pion files). Copies lowpt v1-v3 all done. 06:00 rerun of the 4 post-fix studies rc=0, overall-eff now 150 files (all muon and MinBias files, pions not used), run-20261215-0607, committed 7dd0303. BsToMuMu union > 3 GeV 5846/7396 (was 1920/2427), NOT CHECKED for the added files.
