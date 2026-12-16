@@ -1,0 +1,41 @@
+half,setup,segments,region,Bs muons,Bs found,Bs found 3-10,gain over today,loss,gain over barrel 20,loss,ZMM muons,ZMM found,MinBias real,MinBias fake
+odd,today,all,all,3720,2837,2427,0,0,3,35,649,612,324,129
+odd,today,all,barrel,1377,900,727,0,0,3,35,239,224,76,36
+odd,today,all,overlap,694,477,406,0,0,0,0,108,101,30,10
+odd,today,all,endcap,1649,1460,1294,0,0,0,0,302,287,218,83
+odd,today,free,all,3720,50,44,0,0,0,2,649,7,18,12
+odd,today,free,barrel,1377,23,19,0,0,0,2,239,2,7,1
+odd,today,free,overlap,694,13,13,0,0,0,0,108,4,2,0
+odd,today,free,endcap,1649,14,12,0,0,0,0,302,1,9,11
+odd,barrel 20,all,all,3720,2869,2459,35,3,0,0,649,613,326,133
+odd,barrel 20,all,barrel,1377,932,759,35,3,0,0,239,225,78,40
+odd,barrel 20,all,overlap,694,477,406,0,0,0,0,108,101,30,10
+odd,barrel 20,all,endcap,1649,1460,1294,0,0,0,0,302,287,218,83
+odd,barrel 20,free,all,3720,52,46,2,0,0,0,649,7,18,12
+odd,barrel 20,free,barrel,1377,25,21,2,0,0,0,239,2,7,1
+odd,barrel 20,free,overlap,694,13,13,0,0,0,0,108,4,2,0
+odd,barrel 20,free,endcap,1649,14,12,0,0,0,0,302,1,9,11
+odd,stored 3st 20,all,all,3720,2885,2474,57,9,23,7,649,613,325,135
+odd,stored 3st 20,all,barrel,1377,931,758,35,4,1,2,239,225,78,40
+odd,stored 3st 20,all,overlap,694,491,420,17,3,17,3,108,101,31,10
+odd,stored 3st 20,all,endcap,1649,1463,1296,5,2,5,2,302,287,216,85
+odd,stored 3st 20,free,all,3720,50,44,2,2,0,2,649,7,15,12
+odd,stored 3st 20,free,barrel,1377,23,19,2,2,0,2,239,2,6,1
+odd,stored 3st 20,free,overlap,694,13,13,0,0,0,0,108,4,2,0
+odd,stored 3st 20,free,endcap,1649,14,12,0,0,0,0,302,1,7,11
+odd,corr 3st,all,all,3720,2879,2470,83,41,56,46,649,615,330,137
+odd,corr 3st,all,barrel,1377,921,750,44,23,17,28,239,227,78,37
+odd,corr 3st,all,overlap,694,494,424,30,13,30,13,108,101,35,8
+odd,corr 3st,all,endcap,1649,1464,1296,9,5,9,5,302,287,217,92
+odd,corr 3st,free,all,3720,51,45,4,3,2,3,649,7,15,11
+odd,corr 3st,free,barrel,1377,23,19,3,3,1,3,239,2,6,0
+odd,corr 3st,free,overlap,694,14,14,1,0,1,0,108,4,2,0
+odd,corr 3st,free,endcap,1649,14,12,0,0,0,0,302,1,7,11
+odd,corr 3st 99.5,all,all,3720,2866,2458,104,75,72,75,649,612,333,144
+odd,corr 3st 99.5,all,barrel,1377,911,742,60,49,28,49,239,224,79,43
+odd,corr 3st 99.5,all,overlap,694,491,420,35,21,35,21,108,101,37,9
+odd,corr 3st 99.5,all,endcap,1649,1464,1296,9,5,9,5,302,287,217,92
+odd,corr 3st 99.5,free,all,3720,53,47,5,2,3,2,649,7,15,12
+odd,corr 3st 99.5,free,barrel,1377,25,21,4,2,2,2,239,2,6,0
+odd,corr 3st 99.5,free,overlap,694,14,14,1,0,1,0,108,4,2,1
+odd,corr 3st 99.5,free,endcap,1649,14,12,0,0,0,0,302,1,7,11

@@ -1,0 +1,15 @@
+barrel above 10 33 best pair has a DT segment with 3-4 phi hits 15 | hits of others >10% 4 | either 16 | pT 3-4, 4-5, 5-10 [11 12 10]
+barrel below 10 942 best pair has a DT segment with 3-4 phi hits 175 | hits of others >10% 47 | either 214 | pT 3-4, 4-5, 5-10 [131 229 582]
+barrel only pairs of good segments: muons 897 below 10: 97.4% 99.5% point 29.6
+   barrel today number above 10: 62 of 975
+   barrel corrected number above 10: 33 of 975
+overlap above 10 16 best pair has a DT segment with 3-4 phi hits 0 | hits of others >10% 1 | either 1 | pT 3-4, 4-5, 5-10 [10  2  4]
+overlap below 10 470 best pair has a DT segment with 3-4 phi hits 40 | hits of others >10% 28 | either 66 | pT 3-4, 4-5, 5-10 [ 73 119 278]
+overlap only pairs of good segments: muons 467 below 10: 96.4% 99.5% point 30.0
+   overlap today number above 10: 32 of 486
+   overlap corrected number above 10: 16 of 486
+endcap above 10 7 best pair has a DT segment with 3-4 phi hits 0 | hits of others >10% 4 | either 4 | pT 3-4, 4-5, 5-10 [4 1 2]
+endcap below 10 1521 best pair has a DT segment with 3-4 phi hits 0 | hits of others >10% 97 | either 97 | pT 3-4, 4-5, 5-10 [498 329 694]
+endcap only pairs of good segments: muons 1519 below 10: 99.5% 99.5% point 8.8
+   endcap today number above 10: 10 of 1528
+   endcap corrected number above 10: 7 of 1528
