@@ -1,0 +1,7 @@
+good track, no L1 match, missed 312
+found by tracks + segments without L1, station rule 312 | two stations 222 | by our standalone from all segments, pT > 3, no L1 199
+events with another muon of ours matched to L1: any object 237 | a true muon 206 of 312
+BsToMuMu events with exactly two true muons 1376 both found: both with L1 888 | one L1, other station rule 1079 | one L1, other two stations 1028
+MinBias 2750 events, with an L1 matched muon of ours 393 | with two or more 25 | second leg station : extra muons without L1 in those events 142 fake 132 | events with two or more then 130 | all without L1 723 fake 690
+MinBias 2750 events, with an L1 matched muon of ours 393 | with two or more 25 | second leg two : extra muons without L1 in those events 59 fake 53 | events with two or more then 78 | all without L1 305 fake 283
+END ok

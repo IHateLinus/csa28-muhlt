@@ -49,3 +49,8 @@ His question, "how does the current release find these" (the 312 without L1 matc
 Mostly it does not. Of our 718 missed muons it finds 63. 5 of the 312, 10 of the 286, 24 of 58 whose own segment fails a cut, 16 of 20 endcap tracks with one station, 7 of 30 without a global track, 1 of 12 other.
 Reason for the 312. Its track search starts from the same L1 muons. Reason for the 286. 160 cross no DT or CSC station in simulation, 251 have no fixed L1 muon within 0.2.
 How it gets the few it finds was not traced.
+
+## Later, 13:09 PT. Can software recover the muons without an L1 match? NOT CHECKED
+His question, "but the lack of L1 match can be recovered by the SW out-in, no?". code/nol1_recovery.py, out/nol1_recovery.txt, odd events.
+Of the 312, our tracks without L1 find 312 (station rule) or 222 (two stations), our standalone alone on all segments 199 (pT > 3). 206 are in an event where another true muon of ours has its L1 match.
+Second muon without L1, first one with. BsToMuMu events with exactly two true muons, 1376. Both found 888 with L1 on both, 1028 with two stations for the second, 1079 with the station rule. MinBias events (2750) with two or more muon objects 25, 78, 130. No mass, charge or vertex cut. The L1 menu is not applied.
