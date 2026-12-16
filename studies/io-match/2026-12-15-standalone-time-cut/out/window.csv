@@ -1,0 +1,4 @@
+name,low_ns,high_ns,offset_csc,offset_dt,"in-time candidates odd, all segments",kept
+none,-1000000000.000,1000000000.000,-0.174,-0.014,2594,2594
+w99,-6.845,6.778,-0.174,-0.014,2594,2569
+w12,-12.500,12.500,-0.174,-0.014,2594,2580

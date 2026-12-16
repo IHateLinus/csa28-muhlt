@@ -1,5 +1,5 @@
 {
- "SA_BODY": "<table><tr><th></th><th class=\"num\">Release, L1 fixed</th><th class=\"num\">New</th><th class=\"num\">New with standalone</th></tr><tr><td>BsToMuMu muons found</td><td class=num>79%</td><td class=num>81%</td><td class=num>83%</td></tr><tr><td>Z muons found</td><td class=num>96%</td><td class=num>98%</td><td class=num>99%</td></tr><tr><td>Fakes per MinBias event</td><td class=num>0.09</td><td class=num>0.15</td><td class=num>0.44</td></tr></table><ul><li>It adds 52 muons of 3720. It triples the fakes, because no time cut is applied yet.</li><li>658 of its 832 MinBias candidates lie on a real muon from another bunch crossing.</li><li>In a separate 200-event pilot, a time window of half a crossing removed all 47 candidates from other crossings. It kept all 144 in-time ones.</li></ul>",
+ "SA_BODY": "<table><tr><th></th><th class=num>Release, L1 fixed</th><th class=num>New</th><th class=num>New + standalone, no time cut</th><th class=num>New + standalone, time cut</th></tr><tr><td>BsToMuMu muons found</td><td class=num>79%</td><td class=num>81%</td><td class=num>83%</td><td class=num>83%</td></tr><tr><td>Z muons found</td><td class=num>96%</td><td class=num>98%</td><td class=num>99%</td><td class=num>99%</td></tr><tr><td>Fakes per MinBias event</td><td class=num>0.09</td><td class=num>0.15</td><td class=num>0.44</td><td class=num>0.15</td></tr></table><ul><li>With the cut it adds 50 of 3720 BsToMuMu muons and 7 of 649 Z muons.</li><li>It adds 12 fakes in 2750 MinBias events. Without the cut it adds 809.</li><li>Most of those are real muons from other bunch crossings. The segment time removes 657 of 658.</li></ul>",
  "TIME_TITLE": "Without private tracking, the muon chain takes half the time.",
  "TIME_LINE": "The time is being measured for both paths in one run.",
  "FIX_TITLE": "Both chains with the fixed L1.",
@@ -18,5 +18,6 @@
   "time": "Numbers checked.",
   "cuts": "Numbers checked.",
   "timing": "Numbers checked."
- }
+ },
+ "SA_SRC": "Built from segments no track has used, above 5 GeV. The cut keeps \u00b17 ns, set on even events and tested on odd events."
 }

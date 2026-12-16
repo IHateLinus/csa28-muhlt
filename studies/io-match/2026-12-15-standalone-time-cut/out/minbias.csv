@@ -1,0 +1,5 @@
+region,release,release_fix,track,sa_real_none,sa_other_none,sa_none_none,fakes_with_sa_none,sa_real_w99,sa_other_w99,sa_none_w99,fakes_with_sa_w99,sa_real_w12,sa_other_w12,sa_none_w12,fakes_with_sa_w12
+barrel,20,43,53,7,248,19,320,7,1,0,54,7,1,0,54
+overlap,18,27,22,5,96,16,134,2,0,0,22,2,0,0,22
+endcap,180,189,335,11,314,116,765,9,0,11,346,9,0,12,347
+all,218,259,410,23,658,151,1219,18,1,11,422,18,1,12,423

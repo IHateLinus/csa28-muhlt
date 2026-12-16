@@ -3,7 +3,7 @@ import sys,os,json,shutil,datetime
 H=os.path.dirname(os.path.abspath(__file__)); P=H+'/../'; O=sys.argv[1]; os.makedirs(O+'/project/slides',exist_ok=True); os.makedirs(O+'/assets',exist_ok=True)
 for f in os.listdir(P+'assets'): shutil.copy(P+'assets/'+f,O+'/assets/'+f)
 b=json.load(open(H+'/blobs.json')) if os.path.exists(H+'/blobs.json') else {}
-alt={'eff_all.png':'Fraction of true muons found against pT in barrel, overlap and endcap, release HLT and new','fakes_all.png':'Fakes per MinBias event against pT in barrel, overlap and endcap, release HLT and new','segment_time.png':'Time of DT and CSC muon segments for each bunch crossing'}
+alt={'eff_all.png':'Fraction of true muons found against pT in barrel, overlap and endcap, release HLT and new','fakes_all.png':'Fakes per MinBias event against pT in barrel, overlap and endcap, release HLT and new','segment_time.png':'Time of the standalone muon candidates in BsToMuMu and MinBias, split by true muon of this crossing, of another crossing and none'}
 d=json.load(open(P+'project/deck.json')); at=b.get('_created','2026-12-16T01:44:24Z')
 for s in d['order']:
     t=open(f'{P}project/slides/{s}.html').read()
