@@ -1,0 +1,1 @@
+tracks 5233 matched segment-track pairs 402 disagreements 0 standalone candidates 130 largest difference in 1/pT, charge, eta, phi 2.8033131371785203e-15

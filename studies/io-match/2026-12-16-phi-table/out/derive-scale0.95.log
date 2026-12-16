@@ -1,0 +1,27 @@
+fit rows 749318
+FIXME no z fit, table 8 eta bin 17 rows 0
+FIXME no z fit, table 8 eta bin 18 rows 0
+FIXME no z fit, table 8 eta bin 19 rows 0
+MB1 direction |formula - release|/release error, 50 90 99%, x [0.09 0.28 0.52] y [0.06 0.23 0.59] median release error [0.1109 0.1219]
+MB2 direction |formula - release|/release error, 50 90 99%, x [0.12 0.35 0.72] y [0.08 0.23 0.45] median release error [0.1044 0.1193]
+MB3 direction |formula - release|/release error, 50 90 99%, x [0.11 0.34 0.83] y [0.08 0.23 0.46] median release error [0.1086 0.1203]
+MB4 direction |formula - release|/release error, 50 90 99%, x [0.12 0.42 0.87] y [0.16 0.32 0.52] median release error [0.106  0.1116]
+ME1 direction |formula - release|/release error, 50 90 99%, x [0.12 0.37 0.73] y [0.1  0.56 1.71] median release error [0.0393 0.0435]
+ME2 direction |formula - release|/release error, 50 90 99%, x [0.05 0.17 0.49] y [0.04 0.18 0.69] median release error [0.0303 0.032 ]
+ME3 direction |formula - release|/release error, 50 90 99%, x [0.03 0.16 0.56] y [0.04 0.3  0.99] median release error [0.0333 0.0351]
+ME4 direction |formula - release|/release error, 50 90 99%, x [0.07 0.2  0.53] y [0.1  0.35 0.93] median release error [0.0351 0.0368]
+ME1/1 direction |formula - release|/release error, 50 90 99%, x [0.13 0.34 0.52] y [0.05 0.14 0.27] median release error [0.0159 0.0162]
+EVEN events, pull cuts only. MinBias events 2750 BsToMuMu muons 3676
+   release muons found 3010 MinBias candidates 1079
+   0.7 muons found 2793 MinBias candidates 742
+   0.75 muons found 2856 MinBias candidates 816
+   0.8 muons found 2903 MinBias candidates 902
+   0.85 muons found 2937 MinBias candidates 970
+   0.9 muons found 2973 MinBias candidates 1045
+   0.95 muons found 3010 MinBias candidates 1130
+   1.0 muons found 3033 MinBias candidates 1221
+scale chosen 0.95
+{'muon segments passing pull cuts': 24605, 'of them own': 19528} segments used 16807
+threshold source (0 own cell, 1 pT bin, 2 all) {2: 39, 'few': 15, 1: 128, 0: 58}
+direction cut x, median over cells 3.7
+END ok

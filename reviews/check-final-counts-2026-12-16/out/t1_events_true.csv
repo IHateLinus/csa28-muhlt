@@ -1,0 +1,7 @@
+sample,half,events,true barrel,true overlap,true endcap,true all,true list pt>2 (tp+pumu)
+BsToMuMu,even,2547,1410,661,1605,3676,8195
+BsToMuMu,odd,2542,1377,694,1649,3720,8169
+ZMM,even,411,227,97,273,597,1324
+ZMM,odd,442,239,108,302,649,1417
+MinBias,even,2750,1,0,0,1,3137
+MinBias,odd,2750,1,0,1,2,3139
