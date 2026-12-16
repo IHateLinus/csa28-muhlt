@@ -1,0 +1,49 @@
+simulated stations, all reach                         1    2    3     4   5
+grp                 region                         
+A lost, one station barrel   18   49   13     3   0
+                    endcap    0    1    0     1   0
+                    overlap   5   12   10     5   0
+control, both find  barrel    0  119  340   413   0
+                    endcap    0    0  244  1147   0
+                    overlap   0   67  185   175  12
+other               barrel    0   19   20     6   0
+                    endcap    0    1    8    30   0
+                    overlap   0    5   13     6   0
+
+barrel, DT hits beyond 12 per earlier station = hits left in the last station, reach>=2, DT only
+('A lost, one station', '3-4') n 31 DT hits per station median 10.0 | hits left for the last station: <=4 9  5-8 7  >8 15
+('A lost, one station', '4-5') n 20 DT hits per station median 11.1 | hits left for the last station: <=4 9  5-8 0  >8 11
+('A lost, one station', '5-10') n 10 DT hits per station median 8.8 | hits left for the last station: <=4 5  5-8 2  >8 3
+('A lost, one station', '>10') n 4 DT hits per station median 7.0 | hits left for the last station: <=4 4  5-8 0  >8 0
+('control, both find', '3-4') n 57 DT hits per station median 12.5 | hits left for the last station: <=4 3  5-8 6  >8 48
+('control, both find', '4-5') n 184 DT hits per station median 11.3 | hits left for the last station: <=4 32  5-8 48  >8 104
+('control, both find', '5-10') n 460 DT hits per station median 10.7 | hits left for the last station: <=4 137  5-8 175  >8 148
+('control, both find', '>10') n 167 DT hits per station median 10.7 | hits left for the last station: <=4 55  5-8 73  >8 39
+
+overlap+endcap, hits per station median
+                                   count  25%  50%   75%
+region  grp                 ptbin                       
+endcap  A lost, one station 3-4      2.0  5.8  5.9   5.9
+        control, both find  3-4    318.0  6.0  6.0   6.0
+                            4-5    309.0  5.8  6.0   6.0
+                            5-10   599.0  5.8  6.0   6.0
+                            >10    165.0  5.8  6.0   6.0
+overlap A lost, one station 3-4     16.0  5.9  8.2   9.5
+                            4-5      7.0  6.4  6.7   7.5
+                            5-10     4.0  7.0  8.9  10.1
+        control, both find  3-4     54.0  6.0  6.0   9.5
+                            4-5     97.0  6.0  7.0   8.5
+                            5-10   218.0  6.2  8.3  10.0
+                            >10     70.0  6.0  8.6  10.3
+
+reach by pT of the lost
+reach          1   2  3  4
+region  ptbin             
+barrel  3-4    9  27  4  0
+        4-5    3  12  6  2
+        5-10   4   6  3  1
+        >10    2   4  0  0
+endcap  3-4    0   1  0  1
+overlap 3-4    5   9  5  2
+        4-5    0   1  3  3
+        5-10   0   2  2  0

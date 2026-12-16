@@ -1,0 +1,41 @@
+
+ EVEN true muons 3676 two stations everywhere 2770 fakes 146 | release 0 0
+region  track pT  muons added  fakes added  fakes with two stations  release fakes
+barrel   3-4      60     9     6     0
+barrel   4-5      30     4     6     0
+barrel   5-10     31     2     3     0
+barrel   >10       1     0     0     0
+overlap  3-4      31    23     3     0
+overlap  4-5      14     2     4     0
+overlap  5-10      7     0     2     0
+overlap  >10       0     0     0     0
+endcap   3-4       6   108    99     0
+endcap   4-5       2    19    16     0
+endcap   5-10      4     5     6     0
+endcap   >10       0     0     1     0
+one station, barrel+overlap, all pT      muons 2944 fakes 186
+one station, barrel+overlap, pT<5        muons 2905 fakes 184
+one station, barrel+overlap, pT<10       muons 2943 fakes 186
+one station, everywhere, pT<5            muons 2913 fakes 311
+one station, barrel, pT<5                muons 2860 fakes 159
+
+ ODD true muons 3720 two stations everywhere 2810 fakes 129 | release 2927 259
+region  track pT  muons added  fakes added  fakes with two stations  release fakes
+barrel   3-4      45    15     4    18
+barrel   4-5      39     7    10    19
+barrel   5-10     20     2     3     6
+barrel   >10       7     0     0     0
+overlap  3-4      36    19     2    10
+overlap  4-5       9     6     4    13
+overlap  5-10      7     0     2     4
+overlap  >10       1     0     0     0
+endcap   3-4       9    96    88   125
+endcap   4-5       7    16    11    49
+endcap   5-10     10     7     5    15
+endcap   >10       2     0     0     0
+one station, barrel+overlap, all pT      muons 2974 fakes 178
+one station, barrel+overlap, pT<5        muons 2939 fakes 176
+one station, barrel+overlap, pT<10       muons 2966 fakes 178
+one station, everywhere, pT<5            muons 2955 fakes 288
+one station, barrel, pT<5                muons 2894 fakes 151
+END ok

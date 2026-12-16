@@ -27,3 +27,16 @@ One station in barrel and overlap with two in the endcap adds up to 2974 / 178, 
 
 Own segment = linked to the true muon in simulation, within 50 cm of the track. The order of the causes is the order of the steps, a muon is counted once, at its first failure.
 Files. code/trace.py (out/muons.csv, objects.csv), code/tables.py (out/tables.txt), code/why.py (out/why.txt, lost_segments.csv, muons_reach.csv). Run after source of two-paths-consistent/code/env.sh.
+
+## Later, 09:22 PT. Do they stop early, and one station only at low pT? NOT CHECKED
+His questions, "could it be bc they stop earlier?", "should we allow for 1 station IFF pT is low?".
+Stop early (code/stop.py, out/stop.txt). 67 of the 83 barrel losses with one station cross at most two DT/CSC stations in simulation, 119 of 872 barrel muons both chains find. At 3 to 4 GeV, of 31 that cross two or more DT stations, 16 leave 8 hits or fewer in the last one (control 9 of 57). So partly yes at low pT. The other 15 leave a full set of hits there. The hit count assumes 12 hits per earlier station, so it is approximate.
+One station by pT (code/rule_pt.py, out/rule_pt.txt). Even events are ours only, the release with the fixed L1 was run on odd.
+| muons / fakes in 2750 MinBias events | even, of 3676 | odd, of 3720 |
+|---|---|---|
+| two stations everywhere | 2770 / 146 | 2810 / 129 |
+| one station in barrel and overlap, pT < 5 | 2905 / 184 | 2939 / 176 |
+| one station in barrel and overlap, all pT | 2944 / 186 | 2974 / 178 |
+| one station everywhere, pT < 5 | 2913 / 311 | 2955 / 288 |
+| release, fixed L1 | not run | 2927 / 259 |
+MinBias has few tracks above 5 GeV, so the fakes at high pT need a jet sample.

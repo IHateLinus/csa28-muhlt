@@ -1,10 +1,11 @@
 """Release against ours, both on the fixed L1, same odd events. Per true muon: who finds it, and where ours loses it (16 Dec 2026). NOT CHECKED.
-Selections, matching and 'found' rule are those of 2026-12-15-final-table/code/final.py. usage: trace.py <outdir> [nproc]
+Selections, matching and 'found' rule are those of 2026-12-15-final-table/code/final.py. usage: trace.py <outdir> [nproc] [even]
+even = even events, ours only (the release with the fixed L1 was run on odd events, its columns are 0).
 muons.csv: one row per prompt muon (BsToMuMu, ZMM). objects.csv: one row per MinBias object of either chain.
 Station counts of the best track within 0.05 of the true muon: reach = own segment (simulation label) anywhere in the matching window, pos = pass position pulls, all = pass position and direction."""
 import sys,os,csv; sys.path.insert(0,'/home/users/yagil/csa28/exchange/muhlt/studies/timing/2026-12-15-two-paths-consistent/code')
 from match import *; from multiprocessing import Pool
-T=load_tables(); SC,DC=float(T['scale']),T['D']; SN=['MB1','MB2','MB3','MB4','ME1','ME2','ME3','ME4']
+EVEN=len(sys.argv)>3 and sys.argv[3]=='even'; T=load_tables(); SC,DC=float(T['scale']),T['D']; SN=['MB1','MB2','MB3','MB4','ME1','ME2','ME3','ME4']
 EX='run lumi tp_pt tp_eta tp_phi tp_vx tp_vy tp_trk trk_tp l1tkfix_pt l1tkfix_eta l1tkfix_phi pumu_pt pumu_eta pumu_phi pumu_bx l2_pt l2_eta l2_phi'.split()
 IO='io_ch_trk io_ch_id io_seg_ch io_seg_dxdz io_seg_dydz io_seg_tp'.split()
 wr=wrap; dr=lambda e,p,E,P:np.hypot(E-e,wr(P-p)); REG=lambda e:RG[int(region(np.array([e]))[0])]
@@ -17,8 +18,8 @@ def release(path):
         R_[int(i.run()),int(i.luminosityBlock()),int(i.event())]=[(m.pt(),m.eta(),m.phi(),int(m.isGlobalMuon()),int(m.isTrackerMuon()),m.numberOfMatchedStations()) for m in h.product()]
     return R_
 def one(job):
-    lab,path=job; a=uproot.open(path)['probe/t'].arrays(BR+EX+IO,cut='evt%2==1'); p=pairs(a,T); pp=passes(p,SC); pa=passes(p,SC,DC)
-    M0,M1=mask(p,pp),mask(p,pa); rel=release(path.replace('probe-v14-prod-v1','release-fixed-l1-v1/prod')); rows=[]; obj=[]
+    lab,path=job; a=uproot.open(path)['probe/t'].arrays(BR+EX+IO,cut='evt%2==0' if EVEN else 'evt%2==1'); p=pairs(a,T); pp=passes(p,SC); pa=passes(p,SC,DC)
+    M0,M1=mask(p,pp),mask(p,pa); rel=None if EVEN else release(path.replace('probe-v14-prod-v1','release-fixed-l1-v1/prod')); rows=[]; obj=[]
     # own segments of each track, by chamber and direction, as derive.py does
     ev=np.repeat(np.arange(len(a)),ak.to_numpy(ak.num(a.io_seg_dxdz))); c=off(a.io_ch_trk)[ev]+f(a.io_seg_ch,int); to=off(a.trk_pt); t=to[ev]+f(a.io_ch_trk,int)[c]; ttp=f(a.trk_tp,int); k=(ttp[t]>=0)&(f(a.io_seg_tp,int)==ttp[t])
     own=set(zip(t[k],f(a.io_ch_id,np.int64)[c][k],f(a.io_seg_dxdz,np.float32)[k],f(a.io_seg_dydz,np.float32)[k])); mx,my=f(a.ms_dxdz,np.float32),f(a.ms_dydz,np.float32)
@@ -28,7 +29,7 @@ def one(job):
     A={b:ak.to_list(a[b]) for b in EX+['evt','trk_pt','trk_eta','trk_phi']}; o=0
     for i in range(len(a)):
         x={b:np.asarray(A[b][i],float) for b in A}; nt=len(x['trk_pt']); s=slice(o,o+nt); oo=o; o+=nt; key=(int(x['run']),int(x['lumi']),int(x['evt']))
-        r=np.array([z for z in rel[key] if z[0]>3]).reshape(-1,6); g=x['l1tkfix_pt']>2; le,lp=x['l1tkfix_eta'][g],x['l1tkfix_phi'][g]
+        r=np.array([z for z in ([] if EVEN else rel[key]) if z[0]>3]).reshape(-1,6); g=x['l1tkfix_pt']>2; le,lp=x['l1tkfix_eta'][g],x['l1tkfix_phi'][g]
         n0,n1,no=nst(M0[s]),nst(M1[s]),nst(MO[s]); te,tp_,tpt=x['trk_eta'],x['trk_phi'],x['trk_pt']
         l1=np.array([dr(e,q,le,lp).min() if len(le) else 9 for e,q in zip(te,tp_)]) if nt else np.zeros(0)
         if lab=='MinBias':
@@ -68,4 +69,4 @@ if __name__=='__main__':
     w=csv.writer(open(O+'/objects.csv','w')); w.writerow('run lumi evt chain region pt eta phi real rel_global nst nst_pos mask'.split()); w.writerows(r for x in res for r in x[1])
     n={}
     for x in res: n[x[2][0]]=n.get(x[2][0],0)+x[2][1]
-    print('odd events',n); print('END ok')
+    print('even events' if EVEN else 'odd events',n); print('END ok')
