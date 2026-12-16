@@ -1,9 +1,37 @@
 # muhlt STATE
 
-Last updated: 15 Dec 2026 13:40 PT (session on cgpu-1, restarted 13:31). Newest first: the section at the end of this file "After the restart", then the afternoon handoff above it.
+Last updated: 15 Dec 2026 22:28 PT. The section START HERE is current. Everything below it is history.
 
 
-## 15 Dec 2026 session (started 06:44 PT). Read this first, then the 14 Dec handoff below
+## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
+His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will have to restart it w a fresh thread tomorrow." Nothing of muhlt runs. No new work was started after 20:02. Wait for his direction, do not resume the old list.
+
+**What the data show** (odd events, pT > 3 GeV, |eta| < 2.4, PU200, CMSSW_20_1_0_pre5. Counts recomputed blind. studies/io-match/2026-12-15-final-table)
+| | Release, L1 released | Release, L1 fixed | Ours, no L1 | Ours, matched to fixed L1 |
+|---|---|---|---|---|
+| BsToMuMu found of 3720 | 2176 | 2927 | 3029 | 2810 |
+| ZMM found of 649 | 446 | 620 | 634 | 612 |
+| Fakes in 2750 MinBias events | 218 | 259 | 410 | 129 |
+1. The L1 bug fix is the big result. Release 58% to 79%, nothing else changed.
+2. Ours does not yet beat the release with the fixed L1. Not compared at equal fakes.
+3. The case for ours is the design. One muon reconstruction for everybody from the global tracks, no L1 dependence, no private tracking (37 of the release's 84 ms per MinBias event).
+
+**Do not quote**
+- 84 against 44 ms, or "half the time". Ours has no standalone muon, fit, ID or isolation in it and does not count global tracking. Unpacking, hits and segments cost the same in both. Withdrawn 22:27 PT.
+- 0.06 against 50 ms for the matching. Different work.
+- Ours without L1 or with the fixed L1 against the release with the released L1.
+
+**Known weakness.** The form of our matching formula was adjusted while looking at the odd BsToMuMu events, which are the test half. Possible bias up to about 30 muons (reviews/audit-2026-12-15/code/REPORT.md, finding 3).
+
+**Slides.** decks/muhlt-results-2026-12-15-v1-draft is a draft he has not accepted. There are no final slides. Slides 2, 7 and 14 still carry the withdrawn time comparison. The fix was proposed and NOT made. The story should be points 1 to 3 above.
+
+**Missing for a complete chain.** Standalone muon in the timed job, fit, ID, isolation. Then time, and muons found at equal fakes.
+
+**Open choices, his.** Time window of the standalone muon (7 or 12.5 ns), GEM in or out, isolation around which muons, the hook against unequal comparisons (code/compare-gate, not installed).
+
+**Lesson.** A caveat in small print does not repair an unequal comparison. If two columns do different work, give no total and no headline.
+
+## 15 Dec 2026 session (started 06:44 PT). History, then the 14 Dec handoff below
 - Overnight all fine. v13 production 170 ntuples (incl. 20 pion files). Copies lowpt v1-v3 all done. 06:00 rerun of the 4 post-fix studies rc=0, overall-eff now 150 files (all muon and MinBias files, pions not used), run-20261215-0607, committed 7dd0303. BsToMuMu union > 3 GeV 5846/7396 (was 1920/2427), NOT CHECKED for the added files.
 - Patch test parts 1 and 2 (studies/io-seed/2026-12-15-l1-patch-test/README.md) read and reported at 06:50. Candidate: coord2 scale gains 6/397 prompt BsToMuMu muons, loses 0, no unmatched increase. Ties keep first adds 23 unmatched.
 - His words 15 Dec (read about 07:00 PT): "update the latest verion Dec14) and remove the older one. do as you suggested. update live page when done". The first part = the how-ayagil-works skill (his choice in a question, answered by 08:08).
