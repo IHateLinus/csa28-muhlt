@@ -1,0 +1,3 @@
+even [['base', 'cand', 'today', 'all'], ['base_old2', 'cand', 'today', 'old2'], ['t_seg', 'seg', 'today', 'all'], ['t_segv', 'segv', 'today', 'all'], ['t_both', 'both', 'today', 'all'], ['t_none', 'none', 'today', 'all'], ['s_sup', 'seg', 'support', 'all'], ['s_split', 'seg', 'split', 'all'], ['s_splitk', 'seg', 'splitk', 'all'], ['base_f1', 'cand', 'today', 'free1'], ['t_seg_f1', 'seg', 'today', 'free1'], ['t_segv_f1', 'segv', 'today', 'free1'], ['s_sup_f1', 'seg', 'support', 'free1'], ['s_split_f1', 'seg', 'split', 'free1'], ['s_splitk_f1', 'seg', 'splitk', 'free1']]
+files 110 events 5708
+END ok

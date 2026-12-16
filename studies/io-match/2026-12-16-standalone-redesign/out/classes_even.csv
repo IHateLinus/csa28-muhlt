@@ -1,0 +1,361 @@
+half,rule,form,standalone,pT cut,region,what,no global track,no segment near,"segments near, none own",own segment fails a cut,one station only,not matched to L1,sum
+even,station,no L1,base,3,all,added,17,26,2,26,10,0,81
+even,station,no L1,base,3,all,missed by both,18,279,12,46,11,0,366
+even,station,no L1,base,3,barrel,added,3,23,2,12,0,0,40
+even,station,no L1,base,3,barrel,missed by both,6,219,4,26,0,0,255
+even,station,no L1,base,3,overlap,added,2,3,0,6,0,0,11
+even,station,no L1,base,3,overlap,missed by both,4,60,4,18,0,0,86
+even,station,no L1,base,3,endcap,added,12,0,0,8,10,0,30
+even,station,no L1,base,3,endcap,missed by both,8,0,4,2,11,0,25
+even,station,no L1,base,5,all,added,8,2,0,4,3,0,17
+even,station,no L1,base,5,all,missed by both,27,303,14,68,18,0,430
+even,station,no L1,base,5,barrel,added,3,2,0,1,0,0,6
+even,station,no L1,base,5,barrel,missed by both,6,240,6,37,0,0,289
+even,station,no L1,base,5,overlap,added,0,0,0,1,0,0,1
+even,station,no L1,base,5,overlap,missed by both,6,63,4,23,0,0,96
+even,station,no L1,base,5,endcap,added,5,0,0,2,3,0,10
+even,station,no L1,base,5,endcap,missed by both,15,0,4,8,18,0,45
+even,station,no L1,base,10,all,added,1,0,0,0,1,0,2
+even,station,no L1,base,10,all,missed by both,34,305,14,72,20,0,445
+even,station,no L1,base,10,barrel,added,1,0,0,0,0,0,1
+even,station,no L1,base,10,barrel,missed by both,8,242,6,38,0,0,294
+even,station,no L1,base,10,overlap,added,0,0,0,0,0,0,0
+even,station,no L1,base,10,overlap,missed by both,6,63,4,24,0,0,97
+even,station,no L1,base,10,endcap,added,0,0,0,0,1,0,1
+even,station,no L1,base,10,endcap,missed by both,20,0,4,10,20,0,54
+even,station,no L1,time,3,all,added,17,27,2,26,10,0,82
+even,station,no L1,time,3,all,missed by both,18,278,12,46,11,0,365
+even,station,no L1,time,3,barrel,added,3,23,2,12,0,0,40
+even,station,no L1,time,3,barrel,missed by both,6,219,4,26,0,0,255
+even,station,no L1,time,3,overlap,added,2,4,0,6,0,0,12
+even,station,no L1,time,3,overlap,missed by both,4,59,4,18,0,0,85
+even,station,no L1,time,3,endcap,added,12,0,0,8,10,0,30
+even,station,no L1,time,3,endcap,missed by both,8,0,4,2,11,0,25
+even,station,no L1,time,5,all,added,8,2,0,4,3,0,17
+even,station,no L1,time,5,all,missed by both,27,303,14,68,18,0,430
+even,station,no L1,time,5,barrel,added,3,2,0,1,0,0,6
+even,station,no L1,time,5,barrel,missed by both,6,240,6,37,0,0,289
+even,station,no L1,time,5,overlap,added,0,0,0,1,0,0,1
+even,station,no L1,time,5,overlap,missed by both,6,63,4,23,0,0,96
+even,station,no L1,time,5,endcap,added,5,0,0,2,3,0,10
+even,station,no L1,time,5,endcap,missed by both,15,0,4,8,18,0,45
+even,station,no L1,time,10,all,added,1,0,0,0,1,0,2
+even,station,no L1,time,10,all,missed by both,34,305,14,72,20,0,445
+even,station,no L1,time,10,barrel,added,1,0,0,0,0,0,1
+even,station,no L1,time,10,barrel,missed by both,8,242,6,38,0,0,294
+even,station,no L1,time,10,overlap,added,0,0,0,0,0,0,0
+even,station,no L1,time,10,overlap,missed by both,6,63,4,24,0,0,97
+even,station,no L1,time,10,endcap,added,0,0,0,0,1,0,1
+even,station,no L1,time,10,endcap,missed by both,20,0,4,10,20,0,54
+even,station,no L1,sup,3,all,added,19,27,2,26,11,0,85
+even,station,no L1,sup,3,all,missed by both,16,278,12,46,10,0,362
+even,station,no L1,sup,3,barrel,added,3,23,2,12,0,0,40
+even,station,no L1,sup,3,barrel,missed by both,6,219,4,26,0,0,255
+even,station,no L1,sup,3,overlap,added,2,4,0,6,0,0,12
+even,station,no L1,sup,3,overlap,missed by both,4,59,4,18,0,0,85
+even,station,no L1,sup,3,endcap,added,14,0,0,8,11,0,33
+even,station,no L1,sup,3,endcap,missed by both,6,0,4,2,10,0,22
+even,station,no L1,sup,5,all,added,8,2,0,3,3,0,16
+even,station,no L1,sup,5,all,missed by both,27,303,14,69,18,0,431
+even,station,no L1,sup,5,barrel,added,3,2,0,1,0,0,6
+even,station,no L1,sup,5,barrel,missed by both,6,240,6,37,0,0,289
+even,station,no L1,sup,5,overlap,added,0,0,0,1,0,0,1
+even,station,no L1,sup,5,overlap,missed by both,6,63,4,23,0,0,96
+even,station,no L1,sup,5,endcap,added,5,0,0,1,3,0,9
+even,station,no L1,sup,5,endcap,missed by both,15,0,4,9,18,0,46
+even,station,no L1,sup,10,all,added,1,0,0,0,1,0,2
+even,station,no L1,sup,10,all,missed by both,34,305,14,72,20,0,445
+even,station,no L1,sup,10,barrel,added,1,0,0,0,0,0,1
+even,station,no L1,sup,10,barrel,missed by both,8,242,6,38,0,0,294
+even,station,no L1,sup,10,overlap,added,0,0,0,0,0,0,0
+even,station,no L1,sup,10,overlap,missed by both,6,63,4,24,0,0,97
+even,station,no L1,sup,10,endcap,added,0,0,0,0,1,0,1
+even,station,no L1,sup,10,endcap,missed by both,20,0,4,10,20,0,54
+even,station,trigger,base,3,all,added,15,10,1,14,7,1,48
+even,station,trigger,base,3,all,missed by both,20,295,13,58,14,278,678
+even,station,trigger,base,3,barrel,added,3,7,1,5,0,0,16
+even,station,trigger,base,3,barrel,missed by both,6,235,5,33,0,114,393
+even,station,trigger,base,3,overlap,added,2,3,0,3,0,0,8
+even,station,trigger,base,3,overlap,missed by both,4,60,4,21,0,68,157
+even,station,trigger,base,3,endcap,added,10,0,0,6,7,1,24
+even,station,trigger,base,3,endcap,missed by both,10,0,4,4,14,96,128
+even,station,trigger,base,5,all,added,6,1,0,3,1,1,12
+even,station,trigger,base,5,all,missed by both,29,304,14,69,20,278,714
+even,station,trigger,base,5,barrel,added,3,1,0,0,0,0,4
+even,station,trigger,base,5,barrel,missed by both,6,241,6,38,0,114,405
+even,station,trigger,base,5,overlap,added,0,0,0,1,0,0,1
+even,station,trigger,base,5,overlap,missed by both,6,63,4,23,0,68,164
+even,station,trigger,base,5,endcap,added,3,0,0,2,1,1,7
+even,station,trigger,base,5,endcap,missed by both,17,0,4,8,20,96,145
+even,station,trigger,base,10,all,added,1,0,0,0,1,0,2
+even,station,trigger,base,10,all,missed by both,34,305,14,72,20,279,724
+even,station,trigger,base,10,barrel,added,1,0,0,0,0,0,1
+even,station,trigger,base,10,barrel,missed by both,8,242,6,38,0,114,408
+even,station,trigger,base,10,overlap,added,0,0,0,0,0,0,0
+even,station,trigger,base,10,overlap,missed by both,6,63,4,24,0,68,165
+even,station,trigger,base,10,endcap,added,0,0,0,0,1,0,1
+even,station,trigger,base,10,endcap,missed by both,20,0,4,10,20,97,151
+even,station,trigger,time,3,all,added,15,10,1,14,7,1,48
+even,station,trigger,time,3,all,missed by both,20,295,13,58,14,278,678
+even,station,trigger,time,3,barrel,added,3,7,1,5,0,0,16
+even,station,trigger,time,3,barrel,missed by both,6,235,5,33,0,114,393
+even,station,trigger,time,3,overlap,added,2,3,0,3,0,0,8
+even,station,trigger,time,3,overlap,missed by both,4,60,4,21,0,68,157
+even,station,trigger,time,3,endcap,added,10,0,0,6,7,1,24
+even,station,trigger,time,3,endcap,missed by both,10,0,4,4,14,96,128
+even,station,trigger,time,5,all,added,6,1,0,3,1,1,12
+even,station,trigger,time,5,all,missed by both,29,304,14,69,20,278,714
+even,station,trigger,time,5,barrel,added,3,1,0,0,0,0,4
+even,station,trigger,time,5,barrel,missed by both,6,241,6,38,0,114,405
+even,station,trigger,time,5,overlap,added,0,0,0,1,0,0,1
+even,station,trigger,time,5,overlap,missed by both,6,63,4,23,0,68,164
+even,station,trigger,time,5,endcap,added,3,0,0,2,1,1,7
+even,station,trigger,time,5,endcap,missed by both,17,0,4,8,20,96,145
+even,station,trigger,time,10,all,added,1,0,0,0,1,0,2
+even,station,trigger,time,10,all,missed by both,34,305,14,72,20,279,724
+even,station,trigger,time,10,barrel,added,1,0,0,0,0,0,1
+even,station,trigger,time,10,barrel,missed by both,8,242,6,38,0,114,408
+even,station,trigger,time,10,overlap,added,0,0,0,0,0,0,0
+even,station,trigger,time,10,overlap,missed by both,6,63,4,24,0,68,165
+even,station,trigger,time,10,endcap,added,0,0,0,0,1,0,1
+even,station,trigger,time,10,endcap,missed by both,20,0,4,10,20,97,151
+even,station,trigger,sup,3,all,added,16,10,1,14,8,1,50
+even,station,trigger,sup,3,all,missed by both,19,295,13,58,13,278,676
+even,station,trigger,sup,3,barrel,added,3,7,1,5,0,0,16
+even,station,trigger,sup,3,barrel,missed by both,6,235,5,33,0,114,393
+even,station,trigger,sup,3,overlap,added,2,3,0,3,0,0,8
+even,station,trigger,sup,3,overlap,missed by both,4,60,4,21,0,68,157
+even,station,trigger,sup,3,endcap,added,11,0,0,6,8,1,26
+even,station,trigger,sup,3,endcap,missed by both,9,0,4,4,13,96,126
+even,station,trigger,sup,5,all,added,6,1,0,2,1,1,11
+even,station,trigger,sup,5,all,missed by both,29,304,14,70,20,278,715
+even,station,trigger,sup,5,barrel,added,3,1,0,0,0,0,4
+even,station,trigger,sup,5,barrel,missed by both,6,241,6,38,0,114,405
+even,station,trigger,sup,5,overlap,added,0,0,0,1,0,0,1
+even,station,trigger,sup,5,overlap,missed by both,6,63,4,23,0,68,164
+even,station,trigger,sup,5,endcap,added,3,0,0,1,1,1,6
+even,station,trigger,sup,5,endcap,missed by both,17,0,4,9,20,96,146
+even,station,trigger,sup,10,all,added,1,0,0,0,1,0,2
+even,station,trigger,sup,10,all,missed by both,34,305,14,72,20,279,724
+even,station,trigger,sup,10,barrel,added,1,0,0,0,0,0,1
+even,station,trigger,sup,10,barrel,missed by both,8,242,6,38,0,114,408
+even,station,trigger,sup,10,overlap,added,0,0,0,0,0,0,0
+even,station,trigger,sup,10,overlap,missed by both,6,63,4,24,0,68,165
+even,station,trigger,sup,10,endcap,added,0,0,0,0,1,0,1
+even,station,trigger,sup,10,endcap,missed by both,20,0,4,10,20,97,151
+even,two,no L1,base,3,all,added,17,28,2,26,96,0,169
+even,two,no L1,base,3,all,missed by both,18,277,12,46,165,0,518
+even,two,no L1,base,3,barrel,added,3,25,2,12,64,0,106
+even,two,no L1,base,3,barrel,missed by both,6,217,4,26,107,0,360
+even,two,no L1,base,3,overlap,added,2,3,0,6,22,0,33
+even,two,no L1,base,3,overlap,missed by both,4,60,4,18,47,0,133
+even,two,no L1,base,3,endcap,added,12,0,0,8,10,0,30
+even,two,no L1,base,3,endcap,missed by both,8,0,4,2,11,0,25
+even,two,no L1,base,5,all,added,8,2,0,4,31,0,45
+even,two,no L1,base,5,all,missed by both,27,303,14,68,230,0,642
+even,two,no L1,base,5,barrel,added,3,2,0,1,20,0,26
+even,two,no L1,base,5,barrel,missed by both,6,240,6,37,151,0,440
+even,two,no L1,base,5,overlap,added,0,0,0,1,8,0,9
+even,two,no L1,base,5,overlap,missed by both,6,63,4,23,61,0,157
+even,two,no L1,base,5,endcap,added,5,0,0,2,3,0,10
+even,two,no L1,base,5,endcap,missed by both,15,0,4,8,18,0,45
+even,two,no L1,base,10,all,added,1,0,0,0,2,0,3
+even,two,no L1,base,10,all,missed by both,34,305,14,72,259,0,684
+even,two,no L1,base,10,barrel,added,1,0,0,0,1,0,2
+even,two,no L1,base,10,barrel,missed by both,8,242,6,38,170,0,464
+even,two,no L1,base,10,overlap,added,0,0,0,0,0,0,0
+even,two,no L1,base,10,overlap,missed by both,6,63,4,24,69,0,166
+even,two,no L1,base,10,endcap,added,0,0,0,0,1,0,1
+even,two,no L1,base,10,endcap,missed by both,20,0,4,10,20,0,54
+even,two,no L1,time,3,all,added,17,29,2,26,97,0,171
+even,two,no L1,time,3,all,missed by both,18,276,12,46,164,0,516
+even,two,no L1,time,3,barrel,added,3,25,2,12,64,0,106
+even,two,no L1,time,3,barrel,missed by both,6,217,4,26,107,0,360
+even,two,no L1,time,3,overlap,added,2,4,0,6,23,0,35
+even,two,no L1,time,3,overlap,missed by both,4,59,4,18,46,0,131
+even,two,no L1,time,3,endcap,added,12,0,0,8,10,0,30
+even,two,no L1,time,3,endcap,missed by both,8,0,4,2,11,0,25
+even,two,no L1,time,5,all,added,8,2,0,4,31,0,45
+even,two,no L1,time,5,all,missed by both,27,303,14,68,230,0,642
+even,two,no L1,time,5,barrel,added,3,2,0,1,20,0,26
+even,two,no L1,time,5,barrel,missed by both,6,240,6,37,151,0,440
+even,two,no L1,time,5,overlap,added,0,0,0,1,8,0,9
+even,two,no L1,time,5,overlap,missed by both,6,63,4,23,61,0,157
+even,two,no L1,time,5,endcap,added,5,0,0,2,3,0,10
+even,two,no L1,time,5,endcap,missed by both,15,0,4,8,18,0,45
+even,two,no L1,time,10,all,added,1,0,0,0,2,0,3
+even,two,no L1,time,10,all,missed by both,34,305,14,72,259,0,684
+even,two,no L1,time,10,barrel,added,1,0,0,0,1,0,2
+even,two,no L1,time,10,barrel,missed by both,8,242,6,38,170,0,464
+even,two,no L1,time,10,overlap,added,0,0,0,0,0,0,0
+even,two,no L1,time,10,overlap,missed by both,6,63,4,24,69,0,166
+even,two,no L1,time,10,endcap,added,0,0,0,0,1,0,1
+even,two,no L1,time,10,endcap,missed by both,20,0,4,10,20,0,54
+even,two,no L1,sup,3,all,added,19,29,2,26,99,0,175
+even,two,no L1,sup,3,all,missed by both,16,276,12,46,162,0,512
+even,two,no L1,sup,3,barrel,added,3,25,2,12,65,0,107
+even,two,no L1,sup,3,barrel,missed by both,6,217,4,26,106,0,359
+even,two,no L1,sup,3,overlap,added,2,4,0,6,23,0,35
+even,two,no L1,sup,3,overlap,missed by both,4,59,4,18,46,0,131
+even,two,no L1,sup,3,endcap,added,14,0,0,8,11,0,33
+even,two,no L1,sup,3,endcap,missed by both,6,0,4,2,10,0,22
+even,two,no L1,sup,5,all,added,8,2,0,3,31,0,44
+even,two,no L1,sup,5,all,missed by both,27,303,14,69,230,0,643
+even,two,no L1,sup,5,barrel,added,3,2,0,1,20,0,26
+even,two,no L1,sup,5,barrel,missed by both,6,240,6,37,151,0,440
+even,two,no L1,sup,5,overlap,added,0,0,0,1,8,0,9
+even,two,no L1,sup,5,overlap,missed by both,6,63,4,23,61,0,157
+even,two,no L1,sup,5,endcap,added,5,0,0,1,3,0,9
+even,two,no L1,sup,5,endcap,missed by both,15,0,4,9,18,0,46
+even,two,no L1,sup,10,all,added,1,0,0,0,2,0,3
+even,two,no L1,sup,10,all,missed by both,34,305,14,72,259,0,684
+even,two,no L1,sup,10,barrel,added,1,0,0,0,1,0,2
+even,two,no L1,sup,10,barrel,missed by both,8,242,6,38,170,0,464
+even,two,no L1,sup,10,overlap,added,0,0,0,0,0,0,0
+even,two,no L1,sup,10,overlap,missed by both,6,63,4,24,69,0,166
+even,two,no L1,sup,10,endcap,added,0,0,0,0,1,0,1
+even,two,no L1,sup,10,endcap,missed by both,20,0,4,10,20,0,54
+even,two,trigger,base,3,all,added,15,11,1,14,72,1,114
+even,two,trigger,base,3,all,missed by both,20,294,13,58,190,197,772
+even,two,trigger,base,3,barrel,added,3,8,1,5,45,0,62
+even,two,trigger,base,3,barrel,missed by both,6,234,5,33,127,56,461
+even,two,trigger,base,3,overlap,added,2,3,0,3,20,0,28
+even,two,trigger,base,3,overlap,missed by both,4,60,4,21,49,45,183
+even,two,trigger,base,3,endcap,added,10,0,0,6,7,1,24
+even,two,trigger,base,3,endcap,missed by both,10,0,4,4,14,96,128
+even,two,trigger,base,5,all,added,6,1,0,3,24,1,35
+even,two,trigger,base,5,all,missed by both,29,304,14,69,238,197,851
+even,two,trigger,base,5,barrel,added,3,1,0,0,15,0,19
+even,two,trigger,base,5,barrel,missed by both,6,241,6,38,157,56,504
+even,two,trigger,base,5,overlap,added,0,0,0,1,8,0,9
+even,two,trigger,base,5,overlap,missed by both,6,63,4,23,61,45,202
+even,two,trigger,base,5,endcap,added,3,0,0,2,1,1,7
+even,two,trigger,base,5,endcap,missed by both,17,0,4,8,20,96,145
+even,two,trigger,base,10,all,added,1,0,0,0,2,0,3
+even,two,trigger,base,10,all,missed by both,34,305,14,72,260,198,883
+even,two,trigger,base,10,barrel,added,1,0,0,0,1,0,2
+even,two,trigger,base,10,barrel,missed by both,8,242,6,38,171,56,521
+even,two,trigger,base,10,overlap,added,0,0,0,0,0,0,0
+even,two,trigger,base,10,overlap,missed by both,6,63,4,24,69,45,211
+even,two,trigger,base,10,endcap,added,0,0,0,0,1,0,1
+even,two,trigger,base,10,endcap,missed by both,20,0,4,10,20,97,151
+even,two,trigger,time,3,all,added,15,11,1,14,72,1,114
+even,two,trigger,time,3,all,missed by both,20,294,13,58,190,197,772
+even,two,trigger,time,3,barrel,added,3,8,1,5,45,0,62
+even,two,trigger,time,3,barrel,missed by both,6,234,5,33,127,56,461
+even,two,trigger,time,3,overlap,added,2,3,0,3,20,0,28
+even,two,trigger,time,3,overlap,missed by both,4,60,4,21,49,45,183
+even,two,trigger,time,3,endcap,added,10,0,0,6,7,1,24
+even,two,trigger,time,3,endcap,missed by both,10,0,4,4,14,96,128
+even,two,trigger,time,5,all,added,6,1,0,3,24,1,35
+even,two,trigger,time,5,all,missed by both,29,304,14,69,238,197,851
+even,two,trigger,time,5,barrel,added,3,1,0,0,15,0,19
+even,two,trigger,time,5,barrel,missed by both,6,241,6,38,157,56,504
+even,two,trigger,time,5,overlap,added,0,0,0,1,8,0,9
+even,two,trigger,time,5,overlap,missed by both,6,63,4,23,61,45,202
+even,two,trigger,time,5,endcap,added,3,0,0,2,1,1,7
+even,two,trigger,time,5,endcap,missed by both,17,0,4,8,20,96,145
+even,two,trigger,time,10,all,added,1,0,0,0,2,0,3
+even,two,trigger,time,10,all,missed by both,34,305,14,72,260,198,883
+even,two,trigger,time,10,barrel,added,1,0,0,0,1,0,2
+even,two,trigger,time,10,barrel,missed by both,8,242,6,38,171,56,521
+even,two,trigger,time,10,overlap,added,0,0,0,0,0,0,0
+even,two,trigger,time,10,overlap,missed by both,6,63,4,24,69,45,211
+even,two,trigger,time,10,endcap,added,0,0,0,0,1,0,1
+even,two,trigger,time,10,endcap,missed by both,20,0,4,10,20,97,151
+even,two,trigger,sup,3,all,added,16,11,1,14,74,1,117
+even,two,trigger,sup,3,all,missed by both,19,294,13,58,188,197,769
+even,two,trigger,sup,3,barrel,added,3,8,1,5,46,0,63
+even,two,trigger,sup,3,barrel,missed by both,6,234,5,33,126,56,460
+even,two,trigger,sup,3,overlap,added,2,3,0,3,20,0,28
+even,two,trigger,sup,3,overlap,missed by both,4,60,4,21,49,45,183
+even,two,trigger,sup,3,endcap,added,11,0,0,6,8,1,26
+even,two,trigger,sup,3,endcap,missed by both,9,0,4,4,13,96,126
+even,two,trigger,sup,5,all,added,6,1,0,2,24,1,34
+even,two,trigger,sup,5,all,missed by both,29,304,14,70,238,197,852
+even,two,trigger,sup,5,barrel,added,3,1,0,0,15,0,19
+even,two,trigger,sup,5,barrel,missed by both,6,241,6,38,157,56,504
+even,two,trigger,sup,5,overlap,added,0,0,0,1,8,0,9
+even,two,trigger,sup,5,overlap,missed by both,6,63,4,23,61,45,202
+even,two,trigger,sup,5,endcap,added,3,0,0,1,1,1,6
+even,two,trigger,sup,5,endcap,missed by both,17,0,4,9,20,96,146
+even,two,trigger,sup,10,all,added,1,0,0,0,2,0,3
+even,two,trigger,sup,10,all,missed by both,34,305,14,72,260,198,883
+even,two,trigger,sup,10,barrel,added,1,0,0,0,1,0,2
+even,two,trigger,sup,10,barrel,missed by both,8,242,6,38,171,56,521
+even,two,trigger,sup,10,overlap,added,0,0,0,0,0,0,0
+even,two,trigger,sup,10,overlap,missed by both,6,63,4,24,69,45,211
+even,two,trigger,sup,10,endcap,added,0,0,0,0,1,0,1
+even,two,trigger,sup,10,endcap,missed by both,20,0,4,10,20,97,151
+even,"station, claim needs L1",trigger,base,3,all,added,15,10,1,15,7,14,62
+even,"station, claim needs L1",trigger,base,3,all,missed by both,20,295,13,57,14,265,664
+even,"station, claim needs L1",trigger,base,3,barrel,added,3,7,1,5,0,3,19
+even,"station, claim needs L1",trigger,base,3,barrel,missed by both,6,235,5,33,0,111,390
+even,"station, claim needs L1",trigger,base,3,overlap,added,2,3,0,4,0,1,10
+even,"station, claim needs L1",trigger,base,3,overlap,missed by both,4,60,4,20,0,67,155
+even,"station, claim needs L1",trigger,base,3,endcap,added,10,0,0,6,7,10,33
+even,"station, claim needs L1",trigger,base,3,endcap,missed by both,10,0,4,4,14,87,119
+even,"station, claim needs L1",trigger,base,5,all,added,6,1,0,3,1,4,15
+even,"station, claim needs L1",trigger,base,5,all,missed by both,29,304,14,69,20,275,711
+even,"station, claim needs L1",trigger,base,5,barrel,added,3,1,0,0,0,1,5
+even,"station, claim needs L1",trigger,base,5,barrel,missed by both,6,241,6,38,0,113,404
+even,"station, claim needs L1",trigger,base,5,overlap,added,0,0,0,1,0,0,1
+even,"station, claim needs L1",trigger,base,5,overlap,missed by both,6,63,4,23,0,68,164
+even,"station, claim needs L1",trigger,base,5,endcap,added,3,0,0,2,1,3,9
+even,"station, claim needs L1",trigger,base,5,endcap,missed by both,17,0,4,8,20,94,143
+even,"station, claim needs L1",trigger,base,10,all,added,1,0,0,0,1,1,3
+even,"station, claim needs L1",trigger,base,10,all,missed by both,34,305,14,72,20,278,723
+even,"station, claim needs L1",trigger,base,10,barrel,added,1,0,0,0,0,0,1
+even,"station, claim needs L1",trigger,base,10,barrel,missed by both,8,242,6,38,0,114,408
+even,"station, claim needs L1",trigger,base,10,overlap,added,0,0,0,0,0,0,0
+even,"station, claim needs L1",trigger,base,10,overlap,missed by both,6,63,4,24,0,68,165
+even,"station, claim needs L1",trigger,base,10,endcap,added,0,0,0,0,1,1,2
+even,"station, claim needs L1",trigger,base,10,endcap,missed by both,20,0,4,10,20,96,150
+even,"station, claim needs L1",trigger,time,3,all,added,15,10,1,15,7,14,62
+even,"station, claim needs L1",trigger,time,3,all,missed by both,20,295,13,57,14,265,664
+even,"station, claim needs L1",trigger,time,3,barrel,added,3,7,1,5,0,3,19
+even,"station, claim needs L1",trigger,time,3,barrel,missed by both,6,235,5,33,0,111,390
+even,"station, claim needs L1",trigger,time,3,overlap,added,2,3,0,4,0,1,10
+even,"station, claim needs L1",trigger,time,3,overlap,missed by both,4,60,4,20,0,67,155
+even,"station, claim needs L1",trigger,time,3,endcap,added,10,0,0,6,7,10,33
+even,"station, claim needs L1",trigger,time,3,endcap,missed by both,10,0,4,4,14,87,119
+even,"station, claim needs L1",trigger,time,5,all,added,6,1,0,3,1,4,15
+even,"station, claim needs L1",trigger,time,5,all,missed by both,29,304,14,69,20,275,711
+even,"station, claim needs L1",trigger,time,5,barrel,added,3,1,0,0,0,1,5
+even,"station, claim needs L1",trigger,time,5,barrel,missed by both,6,241,6,38,0,113,404
+even,"station, claim needs L1",trigger,time,5,overlap,added,0,0,0,1,0,0,1
+even,"station, claim needs L1",trigger,time,5,overlap,missed by both,6,63,4,23,0,68,164
+even,"station, claim needs L1",trigger,time,5,endcap,added,3,0,0,2,1,3,9
+even,"station, claim needs L1",trigger,time,5,endcap,missed by both,17,0,4,8,20,94,143
+even,"station, claim needs L1",trigger,time,10,all,added,1,0,0,0,1,1,3
+even,"station, claim needs L1",trigger,time,10,all,missed by both,34,305,14,72,20,278,723
+even,"station, claim needs L1",trigger,time,10,barrel,added,1,0,0,0,0,0,1
+even,"station, claim needs L1",trigger,time,10,barrel,missed by both,8,242,6,38,0,114,408
+even,"station, claim needs L1",trigger,time,10,overlap,added,0,0,0,0,0,0,0
+even,"station, claim needs L1",trigger,time,10,overlap,missed by both,6,63,4,24,0,68,165
+even,"station, claim needs L1",trigger,time,10,endcap,added,0,0,0,0,1,1,2
+even,"station, claim needs L1",trigger,time,10,endcap,missed by both,20,0,4,10,20,96,150
+even,"station, claim needs L1",trigger,sup,3,all,added,16,10,1,15,8,14,64
+even,"station, claim needs L1",trigger,sup,3,all,missed by both,19,295,13,57,13,265,662
+even,"station, claim needs L1",trigger,sup,3,barrel,added,3,7,1,5,0,3,19
+even,"station, claim needs L1",trigger,sup,3,barrel,missed by both,6,235,5,33,0,111,390
+even,"station, claim needs L1",trigger,sup,3,overlap,added,2,3,0,4,0,1,10
+even,"station, claim needs L1",trigger,sup,3,overlap,missed by both,4,60,4,20,0,67,155
+even,"station, claim needs L1",trigger,sup,3,endcap,added,11,0,0,6,8,10,35
+even,"station, claim needs L1",trigger,sup,3,endcap,missed by both,9,0,4,4,13,87,117
+even,"station, claim needs L1",trigger,sup,5,all,added,6,1,0,2,1,4,14
+even,"station, claim needs L1",trigger,sup,5,all,missed by both,29,304,14,70,20,275,712
+even,"station, claim needs L1",trigger,sup,5,barrel,added,3,1,0,0,0,1,5
+even,"station, claim needs L1",trigger,sup,5,barrel,missed by both,6,241,6,38,0,113,404
+even,"station, claim needs L1",trigger,sup,5,overlap,added,0,0,0,1,0,0,1
+even,"station, claim needs L1",trigger,sup,5,overlap,missed by both,6,63,4,23,0,68,164
+even,"station, claim needs L1",trigger,sup,5,endcap,added,3,0,0,1,1,3,8
+even,"station, claim needs L1",trigger,sup,5,endcap,missed by both,17,0,4,9,20,94,144
+even,"station, claim needs L1",trigger,sup,10,all,added,1,0,0,0,1,2,4
+even,"station, claim needs L1",trigger,sup,10,all,missed by both,34,305,14,72,20,277,722
+even,"station, claim needs L1",trigger,sup,10,barrel,added,1,0,0,0,0,0,1
+even,"station, claim needs L1",trigger,sup,10,barrel,missed by both,8,242,6,38,0,114,408
+even,"station, claim needs L1",trigger,sup,10,overlap,added,0,0,0,0,0,0,0
+even,"station, claim needs L1",trigger,sup,10,overlap,missed by both,6,63,4,24,0,68,165
+even,"station, claim needs L1",trigger,sup,10,endcap,added,0,0,0,0,1,2,3
+even,"station, claim needs L1",trigger,sup,10,endcap,missed by both,20,0,4,10,20,95,149

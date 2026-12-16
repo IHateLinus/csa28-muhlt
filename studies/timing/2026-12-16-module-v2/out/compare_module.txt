@@ -1,0 +1,3 @@
+N bs events 300 not in ntuple 0 tracks 570555 different station mask 0 | muons in module 559 in both 559 in one only 0 | of both: segments differ 0 L1 label differs 0 pT differs 0 | with L1 336
+N mb events 300 not in ntuple 0 tracks 557294 different station mask 0 | muons in module 129 in both 129 in one only 0 | of both: segments differ 0 L1 label differs 0 pT differs 0 | with L1 41
+CHECKDONE

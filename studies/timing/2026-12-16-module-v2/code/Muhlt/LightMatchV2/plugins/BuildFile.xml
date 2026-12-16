@@ -1,0 +1,12 @@
+<use name="FWCore/Framework"/>
+<use name="FWCore/ParameterSet"/>
+<use name="FWCore/MessageLogger"/>
+<use name="DataFormats/TrackReco"/>
+<use name="DataFormats/MuonReco"/>
+<use name="DataFormats/DTRecHit"/>
+<use name="DataFormats/CSCRecHit"/>
+<use name="DataFormats/MuonDetId"/>
+<use name="DataFormats/L1TMuonPhase2"/>
+<library file="*.cc" name="MuhltLightMatchV2Plugins">
+  <flags EDM_PLUGIN="1"/>
+</library>

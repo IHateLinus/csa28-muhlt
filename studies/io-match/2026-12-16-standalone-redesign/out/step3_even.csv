@@ -1,0 +1,181 @@
+half,rule,form,standalone,pT cut,region,Bs muons,tracks,added,lost against first,ZMM tracks,ZMM added,track fakes,fakes added,error,added at true 3-4,4-5,5-10,>10
+even,station,no L1,base,3,all,3676,3229,81,0,593,2,905,79,8.9,36,23,21,1
+even,station,no L1,base,3,barrel,1410,1115,40,0,224,2,210,21,4.6,21,14,4,1
+even,station,no L1,base,3,overlap,661,564,11,0,97,0,336,2,1.4,6,4,1,0
+even,station,no L1,base,3,endcap,1605,1550,30,0,272,0,359,56,7.5,9,5,16,0
+even,station,no L1,base,5,all,3676,3229,17,0,593,2,905,16,4.0,1,2,13,1
+even,station,no L1,base,5,barrel,1410,1115,6,0,224,2,210,1,1.0,0,2,3,1
+even,station,no L1,base,5,overlap,661,564,1,0,97,0,336,1,1.0,0,0,1,0
+even,station,no L1,base,5,endcap,1605,1550,10,0,272,0,359,14,3.7,1,0,9,0
+even,station,no L1,base,10,all,3676,3229,2,0,593,1,905,9,3.0,0,0,1,1
+even,station,no L1,base,10,barrel,1410,1115,1,0,224,1,210,0,0.0,0,0,0,1
+even,station,no L1,base,10,overlap,661,564,0,0,97,0,336,0,0.0,0,0,0,0
+even,station,no L1,base,10,endcap,1605,1550,1,0,272,0,359,9,3.0,0,0,1,0
+even,station,no L1,time,3,all,3676,3229,82,1,593,2,905,63,8.0,38,22,21,1
+even,station,no L1,time,3,barrel,1410,1115,40,1,224,2,210,21,4.6,22,13,4,1
+even,station,no L1,time,3,overlap,661,564,12,0,97,0,336,3,1.7,7,4,1,0
+even,station,no L1,time,3,endcap,1605,1550,30,0,272,0,359,39,6.4,9,5,16,0
+even,station,no L1,time,5,all,3676,3229,17,0,593,2,905,6,2.4,1,2,13,1
+even,station,no L1,time,5,barrel,1410,1115,6,0,224,2,210,1,1.0,0,2,3,1
+even,station,no L1,time,5,overlap,661,564,1,0,97,0,336,1,1.0,0,0,1,0
+even,station,no L1,time,5,endcap,1605,1550,10,0,272,0,359,4,2.0,1,0,9,0
+even,station,no L1,time,10,all,3676,3229,2,0,593,1,905,4,2.0,0,0,1,1
+even,station,no L1,time,10,barrel,1410,1115,1,0,224,1,210,0,0.0,0,0,0,1
+even,station,no L1,time,10,overlap,661,564,0,0,97,0,336,0,0.0,0,0,0,0
+even,station,no L1,time,10,endcap,1605,1550,1,0,272,0,359,4,2.0,0,0,1,0
+even,station,no L1,sup,3,all,3676,3229,85,1,593,2,905,62,7.9,41,22,21,1
+even,station,no L1,sup,3,barrel,1410,1115,40,1,224,2,210,21,4.6,22,13,4,1
+even,station,no L1,sup,3,overlap,661,564,12,0,97,0,336,3,1.7,7,4,1,0
+even,station,no L1,sup,3,endcap,1605,1550,33,0,272,0,359,38,6.3,12,5,16,0
+even,station,no L1,sup,5,all,3676,3229,16,1,593,2,905,6,2.4,1,2,12,1
+even,station,no L1,sup,5,barrel,1410,1115,6,0,224,2,210,1,1.0,0,2,3,1
+even,station,no L1,sup,5,overlap,661,564,1,0,97,0,336,1,1.0,0,0,1,0
+even,station,no L1,sup,5,endcap,1605,1550,9,1,272,0,359,4,2.0,1,0,8,0
+even,station,no L1,sup,10,all,3676,3229,2,0,593,1,905,4,2.0,0,0,1,1
+even,station,no L1,sup,10,barrel,1410,1115,1,0,224,1,210,0,0.0,0,0,0,1
+even,station,no L1,sup,10,overlap,661,564,0,0,97,0,336,0,0.0,0,0,0,0
+even,station,no L1,sup,10,endcap,1605,1550,1,0,272,0,359,4,2.0,0,0,1,0
+even,station,trigger,base,3,all,3676,2950,48,0,571,1,180,20,4.5,18,13,15,2
+even,station,trigger,base,3,barrel,1410,1001,16,0,218,1,28,7,2.6,8,5,2,1
+even,station,trigger,base,3,overlap,661,496,8,0,96,0,30,0,0.0,3,4,1,0
+even,station,trigger,base,3,endcap,1605,1453,24,0,257,0,122,13,3.6,7,4,12,1
+even,station,trigger,base,5,all,3676,2950,12,0,571,1,180,1,1.0,0,1,9,2
+even,station,trigger,base,5,barrel,1410,1001,4,0,218,1,28,1,1.0,0,1,2,1
+even,station,trigger,base,5,overlap,661,496,1,0,96,0,30,0,0.0,0,0,1,0
+even,station,trigger,base,5,endcap,1605,1453,7,0,257,0,122,0,0.0,0,0,6,1
+even,station,trigger,base,10,all,3676,2950,2,0,571,1,180,0,0.0,0,0,1,1
+even,station,trigger,base,10,barrel,1410,1001,1,0,218,1,28,0,0.0,0,0,0,1
+even,station,trigger,base,10,overlap,661,496,0,0,96,0,30,0,0.0,0,0,0,0
+even,station,trigger,base,10,endcap,1605,1453,1,0,257,0,122,0,0.0,0,0,1,0
+even,station,trigger,time,3,all,3676,2950,48,0,571,1,180,21,4.6,18,13,15,2
+even,station,trigger,time,3,barrel,1410,1001,16,0,218,1,28,6,2.4,8,5,2,1
+even,station,trigger,time,3,overlap,661,496,8,0,96,0,30,1,1.0,3,4,1,0
+even,station,trigger,time,3,endcap,1605,1453,24,0,257,0,122,14,3.7,7,4,12,1
+even,station,trigger,time,5,all,3676,2950,12,0,571,1,180,1,1.0,0,1,9,2
+even,station,trigger,time,5,barrel,1410,1001,4,0,218,1,28,1,1.0,0,1,2,1
+even,station,trigger,time,5,overlap,661,496,1,0,96,0,30,0,0.0,0,0,1,0
+even,station,trigger,time,5,endcap,1605,1453,7,0,257,0,122,0,0.0,0,0,6,1
+even,station,trigger,time,10,all,3676,2950,2,0,571,1,180,0,0.0,0,0,1,1
+even,station,trigger,time,10,barrel,1410,1001,1,0,218,1,28,0,0.0,0,0,0,1
+even,station,trigger,time,10,overlap,661,496,0,0,96,0,30,0,0.0,0,0,0,0
+even,station,trigger,time,10,endcap,1605,1453,1,0,257,0,122,0,0.0,0,0,1,0
+even,station,trigger,sup,3,all,3676,2950,50,0,571,1,180,19,4.3,20,13,15,2
+even,station,trigger,sup,3,barrel,1410,1001,16,0,218,1,28,6,2.4,8,5,2,1
+even,station,trigger,sup,3,overlap,661,496,8,0,96,0,30,1,1.0,3,4,1,0
+even,station,trigger,sup,3,endcap,1605,1453,26,0,257,0,122,12,3.5,9,4,12,1
+even,station,trigger,sup,5,all,3676,2950,11,1,571,1,180,1,1.0,0,1,8,2
+even,station,trigger,sup,5,barrel,1410,1001,4,0,218,1,28,1,1.0,0,1,2,1
+even,station,trigger,sup,5,overlap,661,496,1,0,96,0,30,0,0.0,0,0,1,0
+even,station,trigger,sup,5,endcap,1605,1453,6,1,257,0,122,0,0.0,0,0,5,1
+even,station,trigger,sup,10,all,3676,2950,2,0,571,1,180,0,0.0,0,0,1,1
+even,station,trigger,sup,10,barrel,1410,1001,1,0,218,1,28,0,0.0,0,0,0,1
+even,station,trigger,sup,10,overlap,661,496,0,0,96,0,30,0,0.0,0,0,0,0
+even,station,trigger,sup,10,endcap,1605,1453,1,0,257,0,122,0,0.0,0,0,1,0
+even,two,no L1,base,3,all,3676,2989,169,0,585,5,430,86,9.3,68,49,50,2
+even,two,no L1,base,3,barrel,1410,944,106,0,217,5,41,27,5.2,47,31,26,2
+even,two,no L1,base,3,overlap,661,495,33,0,96,0,30,3,1.7,12,13,8,0
+even,two,no L1,base,3,endcap,1605,1550,30,0,272,0,359,56,7.5,9,5,16,0
+even,two,no L1,base,5,all,3676,2989,45,0,585,5,430,18,4.5,1,5,37,2
+even,two,no L1,base,5,barrel,1410,944,26,0,217,5,41,2,1.4,0,3,21,2
+even,two,no L1,base,5,overlap,661,495,9,0,96,0,30,2,1.4,0,2,7,0
+even,two,no L1,base,5,endcap,1605,1550,10,0,272,0,359,14,3.7,1,0,9,0
+even,two,no L1,base,10,all,3676,2989,3,0,585,4,430,9,3.0,0,0,2,1
+even,two,no L1,base,10,barrel,1410,944,2,0,217,4,41,0,0.0,0,0,1,1
+even,two,no L1,base,10,overlap,661,495,0,0,96,0,30,0,0.0,0,0,0,0
+even,two,no L1,base,10,endcap,1605,1550,1,0,272,0,359,9,3.0,0,0,1,0
+even,two,no L1,time,3,all,3676,2989,171,2,585,5,430,69,8.4,70,49,50,2
+even,two,no L1,time,3,barrel,1410,944,106,2,217,5,41,26,5.1,48,30,26,2
+even,two,no L1,time,3,overlap,661,495,35,0,96,0,30,4,2.0,13,14,8,0
+even,two,no L1,time,3,endcap,1605,1550,30,0,272,0,359,39,6.4,9,5,16,0
+even,two,no L1,time,5,all,3676,2989,45,0,585,5,430,8,3.2,1,5,37,2
+even,two,no L1,time,5,barrel,1410,944,26,0,217,5,41,2,1.4,0,3,21,2
+even,two,no L1,time,5,overlap,661,495,9,0,96,0,30,2,1.4,0,2,7,0
+even,two,no L1,time,5,endcap,1605,1550,10,0,272,0,359,4,2.0,1,0,9,0
+even,two,no L1,time,10,all,3676,2989,3,0,585,4,430,4,2.0,0,0,2,1
+even,two,no L1,time,10,barrel,1410,944,2,0,217,4,41,0,0.0,0,0,1,1
+even,two,no L1,time,10,overlap,661,495,0,0,96,0,30,0,0.0,0,0,0,0
+even,two,no L1,time,10,endcap,1605,1550,1,0,272,0,359,4,2.0,0,0,1,0
+even,two,no L1,sup,3,all,3676,2989,175,2,585,5,430,68,8.4,74,49,50,2
+even,two,no L1,sup,3,barrel,1410,944,107,2,217,5,41,26,5.1,49,30,26,2
+even,two,no L1,sup,3,overlap,661,495,35,0,96,0,30,4,2.0,13,14,8,0
+even,two,no L1,sup,3,endcap,1605,1550,33,0,272,0,359,38,6.3,12,5,16,0
+even,two,no L1,sup,5,all,3676,2989,44,1,585,5,430,8,3.2,1,5,36,2
+even,two,no L1,sup,5,barrel,1410,944,26,0,217,5,41,2,1.4,0,3,21,2
+even,two,no L1,sup,5,overlap,661,495,9,0,96,0,30,2,1.4,0,2,7,0
+even,two,no L1,sup,5,endcap,1605,1550,9,1,272,0,359,4,2.0,1,0,8,0
+even,two,no L1,sup,10,all,3676,2989,3,0,585,4,430,4,2.0,0,0,2,1
+even,two,no L1,sup,10,barrel,1410,944,2,0,217,4,41,0,0.0,0,0,1,1
+even,two,no L1,sup,10,overlap,661,495,0,0,96,0,30,0,0.0,0,0,0,0
+even,two,no L1,sup,10,endcap,1605,1550,1,0,272,0,359,4,2.0,0,0,1,0
+even,two,trigger,base,3,all,3676,2790,114,0,564,3,147,26,5.1,43,30,39,2
+even,two,trigger,base,3,barrel,1410,887,62,0,212,3,15,13,3.6,27,15,19,1
+even,two,trigger,base,3,overlap,661,450,28,0,95,0,10,0,0.0,9,11,8,0
+even,two,trigger,base,3,endcap,1605,1453,24,0,257,0,122,13,3.6,7,4,12,1
+even,two,trigger,base,5,all,3676,2790,35,0,564,3,147,2,1.4,0,3,30,2
+even,two,trigger,base,5,barrel,1410,887,19,0,212,3,15,2,1.4,0,1,17,1
+even,two,trigger,base,5,overlap,661,450,9,0,95,0,10,0,0.0,0,2,7,0
+even,two,trigger,base,5,endcap,1605,1453,7,0,257,0,122,0,0.0,0,0,6,1
+even,two,trigger,base,10,all,3676,2790,3,0,564,3,147,0,0.0,0,0,2,1
+even,two,trigger,base,10,barrel,1410,887,2,0,212,3,15,0,0.0,0,0,1,1
+even,two,trigger,base,10,overlap,661,450,0,0,95,0,10,0,0.0,0,0,0,0
+even,two,trigger,base,10,endcap,1605,1453,1,0,257,0,122,0,0.0,0,0,1,0
+even,two,trigger,time,3,all,3676,2790,114,0,564,3,147,27,5.2,43,30,39,2
+even,two,trigger,time,3,barrel,1410,887,62,0,212,3,15,12,3.5,27,15,19,1
+even,two,trigger,time,3,overlap,661,450,28,0,95,0,10,1,1.0,9,11,8,0
+even,two,trigger,time,3,endcap,1605,1453,24,0,257,0,122,14,3.7,7,4,12,1
+even,two,trigger,time,5,all,3676,2790,35,0,564,3,147,2,1.4,0,3,30,2
+even,two,trigger,time,5,barrel,1410,887,19,0,212,3,15,2,1.4,0,1,17,1
+even,two,trigger,time,5,overlap,661,450,9,0,95,0,10,0,0.0,0,2,7,0
+even,two,trigger,time,5,endcap,1605,1453,7,0,257,0,122,0,0.0,0,0,6,1
+even,two,trigger,time,10,all,3676,2790,3,0,564,3,147,0,0.0,0,0,2,1
+even,two,trigger,time,10,barrel,1410,887,2,0,212,3,15,0,0.0,0,0,1,1
+even,two,trigger,time,10,overlap,661,450,0,0,95,0,10,0,0.0,0,0,0,0
+even,two,trigger,time,10,endcap,1605,1453,1,0,257,0,122,0,0.0,0,0,1,0
+even,two,trigger,sup,3,all,3676,2790,117,0,564,3,147,25,5.0,46,30,39,2
+even,two,trigger,sup,3,barrel,1410,887,63,0,212,3,15,12,3.5,28,15,19,1
+even,two,trigger,sup,3,overlap,661,450,28,0,95,0,10,1,1.0,9,11,8,0
+even,two,trigger,sup,3,endcap,1605,1453,26,0,257,0,122,12,3.5,9,4,12,1
+even,two,trigger,sup,5,all,3676,2790,34,1,564,3,147,2,1.4,0,3,29,2
+even,two,trigger,sup,5,barrel,1410,887,19,0,212,3,15,2,1.4,0,1,17,1
+even,two,trigger,sup,5,overlap,661,450,9,0,95,0,10,0,0.0,0,2,7,0
+even,two,trigger,sup,5,endcap,1605,1453,6,1,257,0,122,0,0.0,0,0,5,1
+even,two,trigger,sup,10,all,3676,2790,3,0,564,3,147,0,0.0,0,0,2,1
+even,two,trigger,sup,10,barrel,1410,887,2,0,212,3,15,0,0.0,0,0,1,1
+even,two,trigger,sup,10,overlap,661,450,0,0,95,0,10,0,0.0,0,0,0,0
+even,two,trigger,sup,10,endcap,1605,1453,1,0,257,0,122,0,0.0,0,0,1,0
+even,"station, claim needs L1",trigger,base,3,all,3676,2950,62,0,571,2,180,23,4.8,26,16,19,1
+even,"station, claim needs L1",trigger,base,3,barrel,1410,1001,19,0,218,1,28,7,2.6,8,7,3,1
+even,"station, claim needs L1",trigger,base,3,overlap,661,496,10,0,96,0,30,1,1.0,5,4,1,0
+even,"station, claim needs L1",trigger,base,3,endcap,1605,1453,33,0,257,1,122,15,3.9,13,5,15,0
+even,"station, claim needs L1",trigger,base,5,all,3676,2950,15,0,571,2,180,2,1.4,0,1,13,1
+even,"station, claim needs L1",trigger,base,5,barrel,1410,1001,5,0,218,1,28,1,1.0,0,1,3,1
+even,"station, claim needs L1",trigger,base,5,overlap,661,496,1,0,96,0,30,0,0.0,0,0,1,0
+even,"station, claim needs L1",trigger,base,5,endcap,1605,1453,9,0,257,1,122,1,1.0,0,0,9,0
+even,"station, claim needs L1",trigger,base,10,all,3676,2950,3,0,571,2,180,0,0.0,0,0,2,1
+even,"station, claim needs L1",trigger,base,10,barrel,1410,1001,1,0,218,1,28,0,0.0,0,0,0,1
+even,"station, claim needs L1",trigger,base,10,overlap,661,496,0,0,96,0,30,0,0.0,0,0,0,0
+even,"station, claim needs L1",trigger,base,10,endcap,1605,1453,2,0,257,1,122,0,0.0,0,0,2,0
+even,"station, claim needs L1",trigger,time,3,all,3676,2950,62,0,571,2,180,24,4.9,26,16,19,1
+even,"station, claim needs L1",trigger,time,3,barrel,1410,1001,19,0,218,1,28,6,2.4,8,7,3,1
+even,"station, claim needs L1",trigger,time,3,overlap,661,496,10,0,96,0,30,2,1.4,5,4,1,0
+even,"station, claim needs L1",trigger,time,3,endcap,1605,1453,33,0,257,1,122,16,4.0,13,5,15,0
+even,"station, claim needs L1",trigger,time,5,all,3676,2950,15,0,571,2,180,2,1.4,0,1,13,1
+even,"station, claim needs L1",trigger,time,5,barrel,1410,1001,5,0,218,1,28,1,1.0,0,1,3,1
+even,"station, claim needs L1",trigger,time,5,overlap,661,496,1,0,96,0,30,0,0.0,0,0,1,0
+even,"station, claim needs L1",trigger,time,5,endcap,1605,1453,9,0,257,1,122,1,1.0,0,0,9,0
+even,"station, claim needs L1",trigger,time,10,all,3676,2950,3,0,571,2,180,0,0.0,0,0,2,1
+even,"station, claim needs L1",trigger,time,10,barrel,1410,1001,1,0,218,1,28,0,0.0,0,0,0,1
+even,"station, claim needs L1",trigger,time,10,overlap,661,496,0,0,96,0,30,0,0.0,0,0,0,0
+even,"station, claim needs L1",trigger,time,10,endcap,1605,1453,2,0,257,1,122,0,0.0,0,0,2,0
+even,"station, claim needs L1",trigger,sup,3,all,3676,2950,64,0,571,2,180,21,4.6,28,16,19,1
+even,"station, claim needs L1",trigger,sup,3,barrel,1410,1001,19,0,218,1,28,6,2.4,8,7,3,1
+even,"station, claim needs L1",trigger,sup,3,overlap,661,496,10,0,96,0,30,2,1.4,5,4,1,0
+even,"station, claim needs L1",trigger,sup,3,endcap,1605,1453,35,0,257,1,122,13,3.6,15,5,15,0
+even,"station, claim needs L1",trigger,sup,5,all,3676,2950,14,1,571,2,180,2,1.4,0,1,12,1
+even,"station, claim needs L1",trigger,sup,5,barrel,1410,1001,5,0,218,1,28,1,1.0,0,1,3,1
+even,"station, claim needs L1",trigger,sup,5,overlap,661,496,1,0,96,0,30,0,0.0,0,0,1,0
+even,"station, claim needs L1",trigger,sup,5,endcap,1605,1453,8,1,257,1,122,1,1.0,0,0,8,0
+even,"station, claim needs L1",trigger,sup,10,all,3676,2950,4,0,571,2,180,0,0.0,0,0,3,1
+even,"station, claim needs L1",trigger,sup,10,barrel,1410,1001,1,0,218,1,28,0,0.0,0,0,0,1
+even,"station, claim needs L1",trigger,sup,10,overlap,661,496,0,0,96,0,30,0,0.0,0,0,0,0
+even,"station, claim needs L1",trigger,sup,10,endcap,1605,1453,3,0,257,1,122,0,0.0,0,0,3,0

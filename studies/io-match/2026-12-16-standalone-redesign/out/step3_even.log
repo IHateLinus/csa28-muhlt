@@ -1,0 +1,188 @@
+even | rule | form | standalone | pT cut | region | muons | tracks | added (chance, phi +90 deg) | ZMM tracks, added | track fakes | fakes added | candidates within 0.2 of a kept track: MinBias, Bs | added by true pT 3-4 4-5 5-10 >10
+station | no L1 | base | 3 | all | 3676 | 3229 | +81 (1) | 593 +2 | 905 | +79 +- 8.9 | 10 of 173, 84 of 475 | 36 | 23 | 21 | 1
+station | no L1 | base | 5 | all | 3676 | 3229 | +17 (0) | 593 +2 | 905 | +16 +- 4.0 | 7 of 27, 41 of 118 | 1 | 2 | 13 | 1
+station | no L1 | base | 10 | all | 3676 | 3229 | +2 (0) | 593 +1 | 905 | +9 +- 3.0 | 0 of 11, 7 of 30 | 0 | 0 | 1 | 1
+station | no L1 | time | 3 | all | 3676 | 3229 | +82 (1) | 593 +2 | 905 | +63 +- 8.0 | 12 of 164, 86 of 467 | 38 | 22 | 21 | 1
+station | no L1 | time | 5 | all | 3676 | 3229 | +17 (0) | 593 +2 | 905 | +6 +- 2.4 | 7 of 18, 42 of 113 | 1 | 2 | 13 | 1
+station | no L1 | time | 10 | all | 3676 | 3229 | +2 (0) | 593 +1 | 905 | +4 +- 2.0 | 0 of 6, 7 of 27 | 0 | 0 | 1 | 1
+station | no L1 | sup | 3 | all | 3676 | 3229 | +85 (1) | 593 +2 | 905 | +62 +- 7.9 | 12 of 163, 86 of 481 | 41 | 22 | 21 | 1
+station | no L1 | sup | 3 | barrel | 1410 | 1115 | +40 | 224 +2 | 210 | +21 +- 4.6 |  | 22 | 13 | 4 | 1
+station | no L1 | sup | 3 | overlap | 661 | 564 | +12 | 97 +0 | 336 | +3 +- 1.7 |  | 7 | 4 | 1 | 0
+station | no L1 | sup | 3 | endcap | 1605 | 1550 | +33 | 272 +0 | 359 | +38 +- 6.3 |  | 12 | 5 | 16 | 0
+station | no L1 | sup | 5 | all | 3676 | 3229 | +16 (0) | 593 +2 | 905 | +6 +- 2.4 | 7 of 18, 42 of 106 | 1 | 2 | 12 | 1
+station | no L1 | sup | 5 | barrel | 1410 | 1115 | +6 | 224 +2 | 210 | +1 +- 1.0 |  | 0 | 2 | 3 | 1
+station | no L1 | sup | 5 | overlap | 661 | 564 | +1 | 97 +0 | 336 | +1 +- 1.0 |  | 0 | 0 | 1 | 0
+station | no L1 | sup | 5 | endcap | 1605 | 1550 | +9 | 272 +0 | 359 | +4 +- 2.0 |  | 1 | 0 | 8 | 0
+station | no L1 | sup | 10 | all | 3676 | 3229 | +2 (0) | 593 +1 | 905 | +4 +- 2.0 | 0 of 5, 7 of 22 | 0 | 0 | 1 | 1
+station | no L1 | sup | 10 | barrel | 1410 | 1115 | +1 | 224 +1 | 210 | +0 +- 0.0 |  | 0 | 0 | 0 | 1
+station | no L1 | sup | 10 | overlap | 661 | 564 | +0 | 97 +0 | 336 | +0 +- 0.0 |  | 0 | 0 | 0 | 0
+station | no L1 | sup | 10 | endcap | 1605 | 1550 | +1 | 272 +0 | 359 | +4 +- 2.0 |  | 0 | 0 | 1 | 0
+tracks alone equal to 2026-12-16-z-table 2950 180
+station | trigger | base | 3 | all | 3676 | 2950 | +48 (1) | 571 +1 | 180 | +20 +- 4.5 | 10 of 92, 71 of 261 | 18 | 13 | 15 | 2
+station | trigger | base | 5 | all | 3676 | 2950 | +12 (0) | 571 +1 | 180 | +1 +- 1.0 | 7 of 9, 38 of 55 | 0 | 1 | 9 | 2
+station | trigger | base | 10 | all | 3676 | 2950 | +2 (0) | 571 +1 | 180 | +0 +- 0.0 | 0 of 1, 6 of 8 | 0 | 0 | 1 | 1
+station | trigger | time | 3 | all | 3676 | 2950 | +48 (1) | 571 +1 | 180 | +21 +- 4.6 | 12 of 98, 71 of 263 | 18 | 13 | 15 | 2
+station | trigger | time | 5 | all | 3676 | 2950 | +12 (0) | 571 +1 | 180 | +1 +- 1.0 | 7 of 10, 37 of 55 | 0 | 1 | 9 | 2
+station | trigger | time | 10 | all | 3676 | 2950 | +2 (0) | 571 +1 | 180 | +0 +- 0.0 | 0 of 1, 5 of 7 | 0 | 0 | 1 | 1
+station | trigger | sup | 3 | all | 3676 | 2950 | +50 (1) | 571 +1 | 180 | +19 +- 4.3 | 12 of 97, 71 of 279 | 20 | 13 | 15 | 2
+station | trigger | sup | 3 | barrel | 1410 | 1001 | +16 | 218 +1 | 28 | +6 +- 2.4 |  | 8 | 5 | 2 | 1
+station | trigger | sup | 3 | overlap | 661 | 496 | +8 | 96 +0 | 30 | +1 +- 1.0 |  | 3 | 4 | 1 | 0
+station | trigger | sup | 3 | endcap | 1605 | 1453 | +26 | 257 +0 | 122 | +12 +- 3.5 |  | 9 | 4 | 12 | 1
+station | trigger | sup | 5 | all | 3676 | 2950 | +11 (0) | 571 +1 | 180 | +1 +- 1.0 | 7 of 10, 37 of 53 | 0 | 1 | 8 | 2
+station | trigger | sup | 5 | barrel | 1410 | 1001 | +4 | 218 +1 | 28 | +1 +- 1.0 |  | 0 | 1 | 2 | 1
+station | trigger | sup | 5 | overlap | 661 | 496 | +1 | 96 +0 | 30 | +0 +- 0.0 |  | 0 | 0 | 1 | 0
+station | trigger | sup | 5 | endcap | 1605 | 1453 | +6 | 257 +0 | 122 | +0 +- 0.0 |  | 0 | 0 | 5 | 1
+station | trigger | sup | 10 | all | 3676 | 2950 | +2 (0) | 571 +1 | 180 | +0 +- 0.0 | 0 of 0, 5 of 7 | 0 | 0 | 1 | 1
+station | trigger | sup | 10 | barrel | 1410 | 1001 | +1 | 218 +1 | 28 | +0 +- 0.0 |  | 0 | 0 | 0 | 1
+station | trigger | sup | 10 | overlap | 661 | 496 | +0 | 96 +0 | 30 | +0 +- 0.0 |  | 0 | 0 | 0 | 0
+station | trigger | sup | 10 | endcap | 1605 | 1453 | +1 | 257 +0 | 122 | +0 +- 0.0 |  | 0 | 0 | 1 | 0
+two | no L1 | base | 3 | all | 3676 | 2989 | +169 (3) | 585 +5 | 430 | +86 +- 9.3 | 4 of 191, 60 of 557 | 68 | 49 | 50 | 2
+two | no L1 | base | 5 | all | 3676 | 2989 | +45 (0) | 585 +5 | 430 | +18 +- 4.5 | 3 of 29, 34 of 142 | 1 | 5 | 37 | 2
+two | no L1 | base | 10 | all | 3676 | 2989 | +3 (0) | 585 +4 | 430 | +9 +- 3.0 | 0 of 11, 7 of 31 | 0 | 0 | 2 | 1
+two | no L1 | time | 3 | all | 3676 | 2989 | +171 (3) | 585 +5 | 430 | +69 +- 8.4 | 6 of 182, 60 of 548 | 70 | 49 | 50 | 2
+two | no L1 | time | 5 | all | 3676 | 2989 | +45 (0) | 585 +5 | 430 | +8 +- 3.2 | 3 of 20, 34 of 137 | 1 | 5 | 37 | 2
+two | no L1 | time | 10 | all | 3676 | 2989 | +3 (0) | 585 +4 | 430 | +4 +- 2.0 | 0 of 6, 7 of 28 | 0 | 0 | 2 | 1
+two | no L1 | sup | 3 | all | 3676 | 2989 | +175 (3) | 585 +5 | 430 | +68 +- 8.4 | 6 of 181, 60 of 562 | 74 | 49 | 50 | 2
+two | no L1 | sup | 3 | barrel | 1410 | 944 | +107 | 217 +5 | 41 | +26 +- 5.1 |  | 49 | 30 | 26 | 2
+two | no L1 | sup | 3 | overlap | 661 | 495 | +35 | 96 +0 | 30 | +4 +- 2.0 |  | 13 | 14 | 8 | 0
+two | no L1 | sup | 3 | endcap | 1605 | 1550 | +33 | 272 +0 | 359 | +38 +- 6.3 |  | 12 | 5 | 16 | 0
+two | no L1 | sup | 5 | all | 3676 | 2989 | +44 (0) | 585 +5 | 430 | +8 +- 3.2 | 3 of 20, 34 of 129 | 1 | 5 | 36 | 2
+two | no L1 | sup | 5 | barrel | 1410 | 944 | +26 | 217 +5 | 41 | +2 +- 1.4 |  | 0 | 3 | 21 | 2
+two | no L1 | sup | 5 | overlap | 661 | 495 | +9 | 96 +0 | 30 | +2 +- 1.4 |  | 0 | 2 | 7 | 0
+two | no L1 | sup | 5 | endcap | 1605 | 1550 | +9 | 272 +0 | 359 | +4 +- 2.0 |  | 1 | 0 | 8 | 0
+two | no L1 | sup | 10 | all | 3676 | 2989 | +3 (0) | 585 +4 | 430 | +4 +- 2.0 | 0 of 5, 7 of 23 | 0 | 0 | 2 | 1
+two | no L1 | sup | 10 | barrel | 1410 | 944 | +2 | 217 +4 | 41 | +0 +- 0.0 |  | 0 | 0 | 1 | 1
+two | no L1 | sup | 10 | overlap | 661 | 495 | +0 | 96 +0 | 30 | +0 +- 0.0 |  | 0 | 0 | 0 | 0
+two | no L1 | sup | 10 | endcap | 1605 | 1550 | +1 | 272 +0 | 359 | +4 +- 2.0 |  | 0 | 0 | 1 | 0
+two | trigger | base | 3 | all | 3676 | 2790 | +114 (2) | 564 +3 | 147 | +26 +- 5.1 | 4 of 105, 56 of 327 | 43 | 30 | 39 | 2
+two | trigger | base | 5 | all | 3676 | 2790 | +35 (0) | 564 +3 | 147 | +2 +- 1.4 | 3 of 10, 31 of 74 | 0 | 3 | 30 | 2
+two | trigger | base | 10 | all | 3676 | 2790 | +3 (0) | 564 +3 | 147 | +0 +- 0.0 | 0 of 1, 6 of 10 | 0 | 0 | 2 | 1
+two | trigger | time | 3 | all | 3676 | 2790 | +114 (2) | 564 +3 | 147 | +27 +- 5.2 | 6 of 111, 55 of 328 | 43 | 30 | 39 | 2
+two | trigger | time | 5 | all | 3676 | 2790 | +35 (0) | 564 +3 | 147 | +2 +- 1.4 | 3 of 11, 30 of 74 | 0 | 3 | 30 | 2
+two | trigger | time | 10 | all | 3676 | 2790 | +3 (0) | 564 +3 | 147 | +0 +- 0.0 | 0 of 1, 5 of 9 | 0 | 0 | 2 | 1
+two | trigger | sup | 3 | all | 3676 | 2790 | +117 (2) | 564 +3 | 147 | +25 +- 5.0 | 6 of 110, 55 of 345 | 46 | 30 | 39 | 2
+two | trigger | sup | 3 | barrel | 1410 | 887 | +63 | 212 +3 | 15 | +12 +- 3.5 |  | 28 | 15 | 19 | 1
+two | trigger | sup | 3 | overlap | 661 | 450 | +28 | 95 +0 | 10 | +1 +- 1.0 |  | 9 | 11 | 8 | 0
+two | trigger | sup | 3 | endcap | 1605 | 1453 | +26 | 257 +0 | 122 | +12 +- 3.5 |  | 9 | 4 | 12 | 1
+two | trigger | sup | 5 | all | 3676 | 2790 | +34 (0) | 564 +3 | 147 | +2 +- 1.4 | 3 of 11, 30 of 72 | 0 | 3 | 29 | 2
+two | trigger | sup | 5 | barrel | 1410 | 887 | +19 | 212 +3 | 15 | +2 +- 1.4 |  | 0 | 1 | 17 | 1
+two | trigger | sup | 5 | overlap | 661 | 450 | +9 | 95 +0 | 10 | +0 +- 0.0 |  | 0 | 2 | 7 | 0
+two | trigger | sup | 5 | endcap | 1605 | 1453 | +6 | 257 +0 | 122 | +0 +- 0.0 |  | 0 | 0 | 5 | 1
+two | trigger | sup | 10 | all | 3676 | 2790 | +3 (0) | 564 +3 | 147 | +0 +- 0.0 | 0 of 0, 5 of 9 | 0 | 0 | 2 | 1
+two | trigger | sup | 10 | barrel | 1410 | 887 | +2 | 212 +3 | 15 | +0 +- 0.0 |  | 0 | 0 | 1 | 1
+two | trigger | sup | 10 | overlap | 661 | 450 | +0 | 95 +0 | 10 | +0 +- 0.0 |  | 0 | 0 | 0 | 0
+two | trigger | sup | 10 | endcap | 1605 | 1453 | +1 | 257 +0 | 122 | +0 +- 0.0 |  | 0 | 0 | 1 | 0
+station, claim needs L1 | trigger | base | 3 | all | 3676 | 2950 | +62 (1) | 571 +2 | 180 | +23 +- 4.8 | 10 of 99, 73 of 284 | 26 | 16 | 19 | 1
+station, claim needs L1 | trigger | base | 5 | all | 3676 | 2950 | +15 (0) | 571 +2 | 180 | +2 +- 1.4 | 7 of 11, 38 of 59 | 0 | 1 | 13 | 1
+station, claim needs L1 | trigger | base | 10 | all | 3676 | 2950 | +3 (0) | 571 +2 | 180 | +0 +- 0.0 | 0 of 1, 6 of 8 | 0 | 0 | 2 | 1
+station, claim needs L1 | trigger | time | 3 | all | 3676 | 2950 | +62 (1) | 571 +2 | 180 | +24 +- 4.9 | 13 of 106, 73 of 286 | 26 | 16 | 19 | 1
+station, claim needs L1 | trigger | time | 5 | all | 3676 | 2950 | +15 (0) | 571 +2 | 180 | +2 +- 1.4 | 8 of 13, 37 of 59 | 0 | 1 | 13 | 1
+station, claim needs L1 | trigger | time | 10 | all | 3676 | 2950 | +3 (0) | 571 +2 | 180 | +0 +- 0.0 | 0 of 1, 5 of 7 | 0 | 0 | 2 | 1
+station, claim needs L1 | trigger | sup | 3 | all | 3676 | 2950 | +64 (1) | 571 +2 | 180 | +21 +- 4.6 | 13 of 104, 73 of 300 | 28 | 16 | 19 | 1
+station, claim needs L1 | trigger | sup | 3 | barrel | 1410 | 1001 | +19 | 218 +1 | 28 | +6 +- 2.4 |  | 8 | 7 | 3 | 1
+station, claim needs L1 | trigger | sup | 3 | overlap | 661 | 496 | +10 | 96 +0 | 30 | +2 +- 1.4 |  | 5 | 4 | 1 | 0
+station, claim needs L1 | trigger | sup | 3 | endcap | 1605 | 1453 | +35 | 257 +1 | 122 | +13 +- 3.6 |  | 15 | 5 | 15 | 0
+station, claim needs L1 | trigger | sup | 5 | all | 3676 | 2950 | +14 (0) | 571 +2 | 180 | +2 +- 1.4 | 8 of 12, 37 of 57 | 0 | 1 | 12 | 1
+station, claim needs L1 | trigger | sup | 5 | barrel | 1410 | 1001 | +5 | 218 +1 | 28 | +1 +- 1.0 |  | 0 | 1 | 3 | 1
+station, claim needs L1 | trigger | sup | 5 | overlap | 661 | 496 | +1 | 96 +0 | 30 | +0 +- 0.0 |  | 0 | 0 | 1 | 0
+station, claim needs L1 | trigger | sup | 5 | endcap | 1605 | 1453 | +8 | 257 +1 | 122 | +1 +- 1.0 |  | 0 | 0 | 8 | 0
+station, claim needs L1 | trigger | sup | 10 | all | 3676 | 2950 | +4 (0) | 571 +2 | 180 | +0 +- 0.0 | 0 of 0, 5 of 8 | 0 | 0 | 3 | 1
+station, claim needs L1 | trigger | sup | 10 | barrel | 1410 | 1001 | +1 | 218 +1 | 28 | +0 +- 0.0 |  | 0 | 0 | 0 | 1
+station, claim needs L1 | trigger | sup | 10 | overlap | 661 | 496 | +0 | 96 +0 | 30 | +0 +- 0.0 |  | 0 | 0 | 0 | 0
+station, claim needs L1 | trigger | sup | 10 | endcap | 1605 | 1453 | +3 | 257 +1 | 122 | +0 +- 0.0 |  | 0 | 0 | 3 | 0
+
+rule | form | standalone | pT cut | region | what | no global track | no segment near | segments near, none own | own segment fails a cut | one station only | not matched to L1 | sum
+station | no L1 | sup | 3 | all | added | 19 | 27 | 2 | 26 | 11 | 0 | 85
+station | no L1 | sup | 3 | all | missed by both | 16 | 278 | 12 | 46 | 10 | 0 | 362
+station | no L1 | sup | 3 | barrel | added | 3 | 23 | 2 | 12 | 0 | 0 | 40
+station | no L1 | sup | 3 | barrel | missed by both | 6 | 219 | 4 | 26 | 0 | 0 | 255
+station | no L1 | sup | 3 | overlap | added | 2 | 4 | 0 | 6 | 0 | 0 | 12
+station | no L1 | sup | 3 | overlap | missed by both | 4 | 59 | 4 | 18 | 0 | 0 | 85
+station | no L1 | sup | 3 | endcap | added | 14 | 0 | 0 | 8 | 11 | 0 | 33
+station | no L1 | sup | 3 | endcap | missed by both | 6 | 0 | 4 | 2 | 10 | 0 | 22
+station | no L1 | sup | 5 | all | added | 8 | 2 | 0 | 3 | 3 | 0 | 16
+station | no L1 | sup | 5 | all | missed by both | 27 | 303 | 14 | 69 | 18 | 0 | 431
+station | no L1 | sup | 5 | barrel | added | 3 | 2 | 0 | 1 | 0 | 0 | 6
+station | no L1 | sup | 5 | barrel | missed by both | 6 | 240 | 6 | 37 | 0 | 0 | 289
+station | no L1 | sup | 5 | overlap | added | 0 | 0 | 0 | 1 | 0 | 0 | 1
+station | no L1 | sup | 5 | overlap | missed by both | 6 | 63 | 4 | 23 | 0 | 0 | 96
+station | no L1 | sup | 5 | endcap | added | 5 | 0 | 0 | 1 | 3 | 0 | 9
+station | no L1 | sup | 5 | endcap | missed by both | 15 | 0 | 4 | 9 | 18 | 0 | 46
+station | trigger | sup | 3 | all | added | 16 | 10 | 1 | 14 | 8 | 1 | 50
+station | trigger | sup | 3 | all | missed by both | 19 | 295 | 13 | 58 | 13 | 278 | 676
+station | trigger | sup | 3 | barrel | added | 3 | 7 | 1 | 5 | 0 | 0 | 16
+station | trigger | sup | 3 | barrel | missed by both | 6 | 235 | 5 | 33 | 0 | 114 | 393
+station | trigger | sup | 3 | overlap | added | 2 | 3 | 0 | 3 | 0 | 0 | 8
+station | trigger | sup | 3 | overlap | missed by both | 4 | 60 | 4 | 21 | 0 | 68 | 157
+station | trigger | sup | 3 | endcap | added | 11 | 0 | 0 | 6 | 8 | 1 | 26
+station | trigger | sup | 3 | endcap | missed by both | 9 | 0 | 4 | 4 | 13 | 96 | 126
+station | trigger | sup | 5 | all | added | 6 | 1 | 0 | 2 | 1 | 1 | 11
+station | trigger | sup | 5 | all | missed by both | 29 | 304 | 14 | 70 | 20 | 278 | 715
+station | trigger | sup | 5 | barrel | added | 3 | 1 | 0 | 0 | 0 | 0 | 4
+station | trigger | sup | 5 | barrel | missed by both | 6 | 241 | 6 | 38 | 0 | 114 | 405
+station | trigger | sup | 5 | overlap | added | 0 | 0 | 0 | 1 | 0 | 0 | 1
+station | trigger | sup | 5 | overlap | missed by both | 6 | 63 | 4 | 23 | 0 | 68 | 164
+station | trigger | sup | 5 | endcap | added | 3 | 0 | 0 | 1 | 1 | 1 | 6
+station | trigger | sup | 5 | endcap | missed by both | 17 | 0 | 4 | 9 | 20 | 96 | 146
+two | no L1 | sup | 3 | all | added | 19 | 29 | 2 | 26 | 99 | 0 | 175
+two | no L1 | sup | 3 | all | missed by both | 16 | 276 | 12 | 46 | 162 | 0 | 512
+two | no L1 | sup | 3 | barrel | added | 3 | 25 | 2 | 12 | 65 | 0 | 107
+two | no L1 | sup | 3 | barrel | missed by both | 6 | 217 | 4 | 26 | 106 | 0 | 359
+two | no L1 | sup | 3 | overlap | added | 2 | 4 | 0 | 6 | 23 | 0 | 35
+two | no L1 | sup | 3 | overlap | missed by both | 4 | 59 | 4 | 18 | 46 | 0 | 131
+two | no L1 | sup | 3 | endcap | added | 14 | 0 | 0 | 8 | 11 | 0 | 33
+two | no L1 | sup | 3 | endcap | missed by both | 6 | 0 | 4 | 2 | 10 | 0 | 22
+two | no L1 | sup | 5 | all | added | 8 | 2 | 0 | 3 | 31 | 0 | 44
+two | no L1 | sup | 5 | all | missed by both | 27 | 303 | 14 | 69 | 230 | 0 | 643
+two | no L1 | sup | 5 | barrel | added | 3 | 2 | 0 | 1 | 20 | 0 | 26
+two | no L1 | sup | 5 | barrel | missed by both | 6 | 240 | 6 | 37 | 151 | 0 | 440
+two | no L1 | sup | 5 | overlap | added | 0 | 0 | 0 | 1 | 8 | 0 | 9
+two | no L1 | sup | 5 | overlap | missed by both | 6 | 63 | 4 | 23 | 61 | 0 | 157
+two | no L1 | sup | 5 | endcap | added | 5 | 0 | 0 | 1 | 3 | 0 | 9
+two | no L1 | sup | 5 | endcap | missed by both | 15 | 0 | 4 | 9 | 18 | 0 | 46
+two | trigger | sup | 3 | all | added | 16 | 11 | 1 | 14 | 74 | 1 | 117
+two | trigger | sup | 3 | all | missed by both | 19 | 294 | 13 | 58 | 188 | 197 | 769
+two | trigger | sup | 3 | barrel | added | 3 | 8 | 1 | 5 | 46 | 0 | 63
+two | trigger | sup | 3 | barrel | missed by both | 6 | 234 | 5 | 33 | 126 | 56 | 460
+two | trigger | sup | 3 | overlap | added | 2 | 3 | 0 | 3 | 20 | 0 | 28
+two | trigger | sup | 3 | overlap | missed by both | 4 | 60 | 4 | 21 | 49 | 45 | 183
+two | trigger | sup | 3 | endcap | added | 11 | 0 | 0 | 6 | 8 | 1 | 26
+two | trigger | sup | 3 | endcap | missed by both | 9 | 0 | 4 | 4 | 13 | 96 | 126
+two | trigger | sup | 5 | all | added | 6 | 1 | 0 | 2 | 24 | 1 | 34
+two | trigger | sup | 5 | all | missed by both | 29 | 304 | 14 | 70 | 238 | 197 | 852
+two | trigger | sup | 5 | barrel | added | 3 | 1 | 0 | 0 | 15 | 0 | 19
+two | trigger | sup | 5 | barrel | missed by both | 6 | 241 | 6 | 38 | 157 | 56 | 504
+two | trigger | sup | 5 | overlap | added | 0 | 0 | 0 | 1 | 8 | 0 | 9
+two | trigger | sup | 5 | overlap | missed by both | 6 | 63 | 4 | 23 | 61 | 45 | 202
+two | trigger | sup | 5 | endcap | added | 3 | 0 | 0 | 1 | 1 | 1 | 6
+two | trigger | sup | 5 | endcap | missed by both | 17 | 0 | 4 | 9 | 20 | 96 | 146
+station, claim needs L1 | trigger | sup | 3 | all | added | 16 | 10 | 1 | 15 | 8 | 14 | 64
+station, claim needs L1 | trigger | sup | 3 | all | missed by both | 19 | 295 | 13 | 57 | 13 | 265 | 662
+station, claim needs L1 | trigger | sup | 3 | barrel | added | 3 | 7 | 1 | 5 | 0 | 3 | 19
+station, claim needs L1 | trigger | sup | 3 | barrel | missed by both | 6 | 235 | 5 | 33 | 0 | 111 | 390
+station, claim needs L1 | trigger | sup | 3 | overlap | added | 2 | 3 | 0 | 4 | 0 | 1 | 10
+station, claim needs L1 | trigger | sup | 3 | overlap | missed by both | 4 | 60 | 4 | 20 | 0 | 67 | 155
+station, claim needs L1 | trigger | sup | 3 | endcap | added | 11 | 0 | 0 | 6 | 8 | 10 | 35
+station, claim needs L1 | trigger | sup | 3 | endcap | missed by both | 9 | 0 | 4 | 4 | 13 | 87 | 117
+station, claim needs L1 | trigger | sup | 5 | all | added | 6 | 1 | 0 | 2 | 1 | 4 | 14
+station, claim needs L1 | trigger | sup | 5 | all | missed by both | 29 | 304 | 14 | 70 | 20 | 275 | 712
+station, claim needs L1 | trigger | sup | 5 | barrel | added | 3 | 1 | 0 | 0 | 0 | 1 | 5
+station, claim needs L1 | trigger | sup | 5 | barrel | missed by both | 6 | 241 | 6 | 38 | 0 | 113 | 404
+station, claim needs L1 | trigger | sup | 5 | overlap | added | 0 | 0 | 0 | 1 | 0 | 0 | 1
+station, claim needs L1 | trigger | sup | 5 | overlap | missed by both | 6 | 63 | 4 | 23 | 0 | 68 | 164
+station, claim needs L1 | trigger | sup | 5 | endcap | added | 3 | 0 | 0 | 1 | 1 | 3 | 8
+station, claim needs L1 | trigger | sup | 5 | endcap | missed by both | 17 | 0 | 4 | 9 | 20 | 94 | 144
+no L1 pT > 3 missed by both 362 | with no own segment linked, 1 station, 2 or more: [247, 66, 49] | true pT 3-4 4-5 5-10 >10 [328, 24, 8, 2]
+no L1 pT > 5 missed by both 431 | with no own segment linked, 1 station, 2 or more: [259, 80, 92] | true pT 3-4 4-5 5-10 >10 [368, 44, 17, 2]
+trigger pT > 3 missed by both 676 | with no own segment linked, 1 station, 2 or more: [261, 123, 292] | true pT 3-4 4-5 5-10 >10 [474, 104, 76, 22]
+trigger pT > 5 missed by both 715 | with no own segment linked, 1 station, 2 or more: [267, 126, 322] | true pT 3-4 4-5 5-10 >10 [494, 116, 83, 22]
+pT quality, all segments base barrel 957 true/reco: median 0.998, half width 0.079, off by more than 50% 0.0%
+pT quality, all segments base overlap 460 true/reco: median 1.005, half width 0.094, off by more than 50% 0.4%
+pT quality, all segments base endcap 1410 true/reco: median 0.983, half width 0.141, off by more than 50% 2.9%
+pT quality, all segments time barrel 965 true/reco: median 0.996, half width 0.079, off by more than 50% 0.0%
+pT quality, all segments time overlap 468 true/reco: median 1.001, half width 0.096, off by more than 50% 0.4%
+pT quality, all segments time endcap 1433 true/reco: median 0.985, half width 0.140, off by more than 50% 2.6%
+pT quality, all segments sup barrel 981 true/reco: median 0.996, half width 0.077, off by more than 50% 0.0%
+pT quality, all segments sup overlap 472 true/reco: median 0.998, half width 0.096, off by more than 50% 0.2%
+pT quality, all segments sup endcap 1472 true/reco: median 0.989, half width 0.143, off by more than 50% 2.0%
+END ok
