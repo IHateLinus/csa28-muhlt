@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 16 Dec 2026 13:36 PT. START HERE and the 16 Dec session are current. Everything below them is history.
+Last updated: 16 Dec 2026 15:15 PT. START HERE and the 16 Dec session are current. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -55,7 +55,8 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - Read after 13:10 PT, his words "yes to all", answering the four items of the 13:10 PT reply. [D] (1) Dimuon triggers ask for the L1 match on one muon only, next the fakes after mass, charge and vertex cuts are measured on the stored events, studies/io-match/2026-12-16-dimuon-one-l1. [D] (2) STATION RULE COMPLETE: one station in barrel and overlap and two in the endcap for a track matched to L1, two stations everywhere for a track without L1 match. [D] (3) The standalone is left out of the trigger for prompt muons, the 110 L2 jobs are dropped. Displaced muons stay untested. [D] (4) Blind recompute of the z table and standalone numbers, /ceph/users/yagil/muhlt/blind-2026-12-16-final.
 - 13:30 PT second blind recompute done, reviews/check-final-counts-2026-12-16. All counts equal mine. Tracks 2981/167 odd and 2950/180 even, no L1 3293/857 and 3052/416, standalone alone 2940/131, added 21/0 and 54/22, pairs 888, 1028, 1079 and 25, 78, 130. These are now CHECKED. It found two points, both followed up in studies/io-match/2026-12-16-phi-table, NOT CHECKED. (a) Bend of MB1 and MB2 off by up to 6 cm. Cured with one more constant, but it loses 16 to 27 muons for 7 to 16 fakes, not adopted. (b) No time window on the segments of our tracks. With 12.5 ns, odd, all muons with the decided rule 3203/450 to 3191/198, trigger 2981/167 to 2975/150. OPEN, his word, adopt the window, I recommend yes.
 - 13:34 PT dimuon, studies/io-match/2026-12-16-dimuon-one-l1, NOT CHECKED. Opposite charge and dz below 0.71 cm, odd, Bs pairs of 1365 / MinBias events of 2750. Release 902/7, ours L1 on both 876/3, on one 1014/12, on one with the window 1006/7. No MinBias event in 4.5 to 6.5 GeV for any of these.
-- To do after his word on the window: module with the complete rule and the window, then timing, then the slides.
+- Read about 14:51 PT, his words "yes agree.", answering whether our tracks use the 12.5 ns time cut too. [D] Time cut adopted for the tracks, in the module in the same step. Done, studies/timing/2026-12-16-module-v3, equal to python in all 1127849 tracks and 505 muons of 600 events. Next the timing rerun, then the slides.
+- Same message, "should we find and test on displaced muons?", then "like large displacement?", "or even just a simple muon gun w displacement up to e.g. 50cm", "PU is just a waste here". Started, studies/io-match/2026-12-16-displaced, NOT CHECKED. Own gun without pileup, start within 50 cm, 9 one-thread jobs since 15:06 PT, /ceph/users/yagil/muhlt/displaced-gun-50cm.
 
 ## 15 Dec 2026 session (started 06:44 PT). History, then the 14 Dec handoff below
 - Overnight all fine. v13 production 170 ntuples (incl. 20 pion files). Copies lowpt v1-v3 all done. 06:00 rerun of the 4 post-fix studies rc=0, overall-eff now 150 files (all muon and MinBias files, pions not used), run-20261215-0607, committed 7dd0303. BsToMuMu union > 3 GeV 5846/7396 (was 1920/2427), NOT CHECKED for the added files.
