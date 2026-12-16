@@ -1,0 +1,133 @@
+cut,ptbin,region,objects
+pull only,3-4,barrel,33
+pull only,3-4,overlap,48
+pull only,3-4,endcap,672
+pull only,4-5,barrel,47
+pull only,4-5,overlap,14
+pull only,4-5,endcap,96
+pull only,5-10,barrel,51
+pull only,5-10,overlap,13
+pull only,5-10,endcap,47
+pull only,10-200,barrel,1
+pull only,10-200,overlap,2
+pull only,10-200,endcap,10
+dir x q=0.95,3-4,barrel,30
+dir x q=0.95,3-4,overlap,37
+dir x q=0.95,3-4,endcap,333
+dir x q=0.95,4-5,barrel,34
+dir x q=0.95,4-5,overlap,13
+dir x q=0.95,4-5,endcap,50
+dir x q=0.95,5-10,barrel,44
+dir x q=0.95,5-10,overlap,13
+dir x q=0.95,5-10,endcap,37
+dir x q=0.95,10-200,barrel,1
+dir x q=0.95,10-200,overlap,2
+dir x q=0.95,10-200,endcap,9
+dir x q=0.98,3-4,barrel,30
+dir x q=0.98,3-4,overlap,42
+dir x q=0.98,3-4,endcap,393
+dir x q=0.98,4-5,barrel,39
+dir x q=0.98,4-5,overlap,14
+dir x q=0.98,4-5,endcap,54
+dir x q=0.98,5-10,barrel,44
+dir x q=0.98,5-10,overlap,13
+dir x q=0.98,5-10,endcap,39
+dir x q=0.98,10-200,barrel,1
+dir x q=0.98,10-200,overlap,2
+dir x q=0.98,10-200,endcap,9
+dir x q=0.99,3-4,barrel,31
+dir x q=0.99,3-4,overlap,47
+dir x q=0.99,3-4,endcap,435
+dir x q=0.99,4-5,barrel,39
+dir x q=0.99,4-5,overlap,14
+dir x q=0.99,4-5,endcap,60
+dir x q=0.99,5-10,barrel,44
+dir x q=0.99,5-10,overlap,13
+dir x q=0.99,5-10,endcap,41
+dir x q=0.99,10-200,barrel,1
+dir x q=0.99,10-200,overlap,2
+dir x q=0.99,10-200,endcap,9
+dir x q=0.995,3-4,barrel,32
+dir x q=0.995,3-4,overlap,47
+dir x q=0.995,3-4,endcap,483
+dir x q=0.995,4-5,barrel,40
+dir x q=0.995,4-5,overlap,14
+dir x q=0.995,4-5,endcap,63
+dir x q=0.995,5-10,barrel,48
+dir x q=0.995,5-10,overlap,13
+dir x q=0.995,5-10,endcap,41
+dir x q=0.995,10-200,barrel,1
+dir x q=0.995,10-200,overlap,2
+dir x q=0.995,10-200,endcap,9
+dir x q=0.999,3-4,barrel,32
+dir x q=0.999,3-4,overlap,47
+dir x q=0.999,3-4,endcap,532
+dir x q=0.999,4-5,barrel,40
+dir x q=0.999,4-5,overlap,14
+dir x q=0.999,4-5,endcap,75
+dir x q=0.999,5-10,barrel,50
+dir x q=0.999,5-10,overlap,13
+dir x q=0.999,5-10,endcap,44
+dir x q=0.999,10-200,barrel,1
+dir x q=0.999,10-200,overlap,2
+dir x q=0.999,10-200,endcap,9
+dir x and y q=0.95,3-4,barrel,29
+dir x and y q=0.95,3-4,overlap,37
+dir x and y q=0.95,3-4,endcap,305
+dir x and y q=0.95,4-5,barrel,33
+dir x and y q=0.95,4-5,overlap,12
+dir x and y q=0.95,4-5,endcap,50
+dir x and y q=0.95,5-10,barrel,44
+dir x and y q=0.95,5-10,overlap,11
+dir x and y q=0.95,5-10,endcap,34
+dir x and y q=0.95,10-200,barrel,1
+dir x and y q=0.95,10-200,overlap,2
+dir x and y q=0.95,10-200,endcap,6
+dir x and y q=0.98,3-4,barrel,29
+dir x and y q=0.98,3-4,overlap,40
+dir x and y q=0.98,3-4,endcap,372
+dir x and y q=0.98,4-5,barrel,38
+dir x and y q=0.98,4-5,overlap,13
+dir x and y q=0.98,4-5,endcap,54
+dir x and y q=0.98,5-10,barrel,44
+dir x and y q=0.98,5-10,overlap,11
+dir x and y q=0.98,5-10,endcap,36
+dir x and y q=0.98,10-200,barrel,1
+dir x and y q=0.98,10-200,overlap,2
+dir x and y q=0.98,10-200,endcap,8
+dir x and y q=0.99,3-4,barrel,30
+dir x and y q=0.99,3-4,overlap,45
+dir x and y q=0.99,3-4,endcap,413
+dir x and y q=0.99,4-5,barrel,39
+dir x and y q=0.99,4-5,overlap,14
+dir x and y q=0.99,4-5,endcap,60
+dir x and y q=0.99,5-10,barrel,44
+dir x and y q=0.99,5-10,overlap,13
+dir x and y q=0.99,5-10,endcap,40
+dir x and y q=0.99,10-200,barrel,1
+dir x and y q=0.99,10-200,overlap,2
+dir x and y q=0.99,10-200,endcap,9
+dir x and y q=0.995,3-4,barrel,31
+dir x and y q=0.995,3-4,overlap,45
+dir x and y q=0.995,3-4,endcap,466
+dir x and y q=0.995,4-5,barrel,40
+dir x and y q=0.995,4-5,overlap,14
+dir x and y q=0.995,4-5,endcap,63
+dir x and y q=0.995,5-10,barrel,48
+dir x and y q=0.995,5-10,overlap,13
+dir x and y q=0.995,5-10,endcap,41
+dir x and y q=0.995,10-200,barrel,1
+dir x and y q=0.995,10-200,overlap,2
+dir x and y q=0.995,10-200,endcap,9
+dir x and y q=0.999,3-4,barrel,31
+dir x and y q=0.999,3-4,overlap,47
+dir x and y q=0.999,3-4,endcap,515
+dir x and y q=0.999,4-5,barrel,40
+dir x and y q=0.999,4-5,overlap,14
+dir x and y q=0.999,4-5,endcap,74
+dir x and y q=0.999,5-10,barrel,50
+dir x and y q=0.999,5-10,overlap,13
+dir x and y q=0.999,5-10,endcap,44
+dir x and y q=0.999,10-200,barrel,1
+dir x and y q=0.999,10-200,overlap,2
+dir x and y q=0.999,10-200,endcap,9

@@ -1,0 +1,26 @@
+truth phi rotated by 0.00. candidates pT>3: 3306 in 2750 events
+bx of matched muon | true muons pT>2 |eta|<2.4 per event | candidates per event | candidates per true muon | median pTcand/pTtrue (16%,84%) | same charge
+-3 | 0.865 | 0.0665 +- 0.0049 | 0.077 | 1.04 (0.92, 1.27) | 0.995
+-2 | 0.879 | 0.1287 +- 0.0068 | 0.147 | 1.06 (0.93, 1.29) | 0.994
+-1 | 0.862 | 0.1382 +- 0.0071 | 0.160 | 1.06 (0.95, 1.28) | 0.997
+0 | 0.873 | 0.1225 +- 0.0067 | 0.140 | 1.07 (0.97, 1.37) | 0.976
+1 | 0.868 | 0.1360 +- 0.0070 | 0.157 | 1.07 (0.94, 1.30) | 0.979
+2 | 0.845 | 0.1287 +- 0.0068 | 0.152 | 1.07 (0.94, 1.28) | 0.994
+3 | 0.848 | 0.1378 +- 0.0071 | 0.163 | 1.08 (0.95, 1.27) | 0.976
+no muon pT>2 within 0.2: 0.3436 per event
+truth phi rotated by 1.57. candidates pT>3: 3306 in 2750 events
+bx of matched muon | true muons pT>2 |eta|<2.4 per event | candidates per event | candidates per true muon | median pTcand/pTtrue (16%,84%) | same charge
+-3 | 0.865 | 0.0036 +- 0.0011 | 0.004 | 1.47 (1.31, 1.70) | 0.400
+-2 | 0.879 | 0.0040 +- 0.0012 | 0.005 | 1.50 (1.40, 1.94) | 0.818
+-1 | 0.862 | 0.0033 +- 0.0011 | 0.004 | 1.59 (1.27, 2.95) | 0.667
+0 | 0.873 | 0.0040 +- 0.0012 | 0.005 | 1.51 (1.42, 2.24) | 0.636
+1 | 0.868 | 0.0022 +- 0.0009 | 0.003 | 1.86 (1.45, 2.14) | 0.333
+2 | 0.845 | 0.0033 +- 0.0011 | 0.004 | 1.50 (0.90, 1.96) | 0.667
+3 | 0.848 | 0.0040 +- 0.0012 | 0.005 | 1.61 (1.49, 2.16) | 0.545
+no muon pT>2 within 0.2: 1.1778 per event
+BsToMuMu odd: muons added by leftover candidates 168. of these: no global track 12, global track with pT<3 3, global track pT>3 that failed the segment match 153
+  true pT 3-4: muons 1106, track 627, added 52
+  true pT 4-5: muons 762, track 663, added 55
+  true pT 5-7: muons 871, track 815, added 40
+  true pT 7-10: muons 544, track 523, added 16
+  true pT 10-1e+09: muons 437, track 426, added 5

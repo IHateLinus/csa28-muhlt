@@ -1,0 +1,1 @@
+MinBias parity 1 events 2750. true muons per event |eta|<2.4: in time pT>2: 0.873 ; out of time pT>1: 47.43 ; out of time pT>2: 5.167

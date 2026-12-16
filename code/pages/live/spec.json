@@ -1,5 +1,5 @@
 {
- "updated": "15 Dec 2026 17:28 PT",
+ "updated": "15 Dec 2026 17:34 PT",
  "items": [
   {
    "title": "Where we stand against the release HLT",
@@ -8,7 +8,8 @@
    "bullets": [
     "For all downstream modules we find many more muons, 81% against 58%, because we do not need L1. We have more fakes, nearly all of the extra ones in the endcap.",
     "For the trigger decision, with the same L1, we find as many muons as the release with half the fakes.",
-    "They are not all the same muons. The release also needs a standalone (L2) muon in the event, ours does not. Ours finds more in the endcap at 3 to 4 GeV and fewer in the overlap at 3 to 4 GeV.",
+    "They are not all the same muons. Both are held down by the L1 as released, which still has the barrel bug. The release finds more in the barrel and overlap, ours finds more in the endcap.",
+    "Most muons that only the release finds fail our matching, which needs two muon stations. The release accepts one station at low pT. That is the likely reason, not tested yet.",
     "Time is being measured for both paths in one consistent run."
    ],
    "tables": [
@@ -91,6 +92,67 @@
        "0.04 (118)"
       ]
      ]
+    },
+    {
+     "caption": "Who finds which BsToMuMu muon, trigger use, same L1 as released. Not checked.",
+     "head": [
+      "",
+      "Barrel",
+      "Overlap",
+      "Endcap",
+      "All"
+     ],
+     "rows": [
+      [
+       "Both",
+       "316",
+       "356",
+       "1370",
+       "2042"
+      ],
+      [
+       "Only the release",
+       "20",
+       "65",
+       "49",
+       "134"
+      ],
+      [
+       "of these, fail our matching",
+       "16",
+       "57",
+       "36",
+       "109"
+      ],
+      [
+       "of these, lost by our direction cut",
+       "4",
+       "8",
+       "9",
+       "21"
+      ],
+      [
+       "of these, lost by our L1 link",
+       "0",
+       "0",
+       "4",
+       "4"
+      ],
+      [
+       "Only ours",
+       "7",
+       "34",
+       "92",
+       "133"
+      ],
+      [
+       "Neither",
+       "1034",
+       "239",
+       "138",
+       "1411"
+      ]
+     ]
     }
    ],
    "images": [
@@ -109,10 +171,11 @@
   {
    "title": "Our own standalone muon, first version",
    "when": "15 Dec 17:27 PT",
-   "status": "Not checked, a blind check is running",
+   "status": "Found muons and MinBias candidates confirmed by a blind recompute. The fake rows of the table are not checked",
    "bullets": [
     "Built from segments only. No tracker, no L1, no truth.",
     "It adds 168 muons to our matched tracks, 82% to 87%. At 3 GeV it makes far too many fakes.",
+    "153 of the 168 do have a tracker track above 3 GeV that failed our matching. Only 12 have no track at all.",
     "About two thirds of its fakes look like real muons from other bunch crossings. The segment time may remove many of them.",
     "Decided: use only segments no track has claimed, pT above 5 GeV, and add the segment time to the ntuples. Those numbers are being made."
    ],
@@ -183,6 +246,12 @@
     {
      "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-15-light-standalone-build/out/odd/found_vs_pt.png",
      "caption": "Standalone muon alone, found against pT. Upper row all segments, lower row only unclaimed segments. No release curve in this plot."
+    }
+   ],
+   "texts": [
+    {
+     "file": "/home/users/yagil/csa28/exchange/muhlt/reviews/check-standalone-2026-12-15/REPORT.md",
+     "caption": "Blind check of the standalone muon, full report"
     }
    ]
   },
