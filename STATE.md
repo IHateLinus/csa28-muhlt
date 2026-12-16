@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 16 Dec 2026 15:08 PT. START HERE and the 16 Dec session are current. Everything below them is history.
+Last updated: 16 Dec 2026 15:27 PT. START HERE and the 16 Dec session are current. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -57,6 +57,8 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - 13:34 PT dimuon, studies/io-match/2026-12-16-dimuon-one-l1, NOT CHECKED. Opposite charge and dz below 0.71 cm, odd, Bs pairs of 1365 / MinBias events of 2750. Release 902/7, ours L1 on both 876/3, on one 1014/12, on one with the window 1006/7. No MinBias event in 4.5 to 6.5 GeV for any of these.
 - Read about 14:51 PT, his words "yes agree.", answering whether our tracks use the 12.5 ns time cut too. [D] Time cut adopted for the tracks, in the module in the same step. Done, studies/timing/2026-12-16-module-v3, equal to python in all 1127849 tracks and 505 muons of 600 events. Next the timing rerun, then the slides.
 - Same message, "should we find and test on displaced muons?", then "like large displacement?", "or even just a simple muon gun w displacement up to e.g. 50cm", "PU is just a waste here". Started, studies/io-match/2026-12-16-displaced, NOT CHECKED. Own gun without pileup, start within 50 cm, 9 one-thread jobs since 15:06 PT, /ceph/users/yagil/muhlt/displaced-gun-50cm.
+- Read 15:27 PT, his words "yes for beamline free pT. compare to one w beam for prompt". [D] Standalone pT without the beam line, compared with today's beam line pT on prompt muons. Started, studies/io-match/2026-12-16-free-pt.
+- Correction told to him 15:24 PT. The central displaced file has the older cut-based track selection of CMSSW_20_0_0_patch2, so its track and release counts do not test our release. Our gun does.
 
 ## 15 Dec 2026 session (started 06:44 PT). History, then the 14 Dec handoff below
 - Overnight all fine. v13 production 170 ntuples (incl. 20 pion files). Copies lowpt v1-v3 all done. 06:00 rerun of the 4 post-fix studies rc=0, overall-eff now 150 files (all muon and MinBias files, pions not used), run-20261215-0607, committed 7dd0303. BsToMuMu union > 3 GeV 5846/7396 (was 1920/2427), NOT CHECKED for the added files.
