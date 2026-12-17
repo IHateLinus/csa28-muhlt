@@ -1,0 +1,42 @@
+"""Two slides, the tentative design of the prompt muons. Numbers from studies/io-match/2026-12-17-sa-with-track/out/bybin_odd.csv. usage: build.py, then render.py <firefox profile>"""
+import csv,os,json,numpy as np,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+H=os.path.dirname(os.path.abspath(__file__)); P=H+'/../project/'; A=H+'/../assets/'; F={(r['sample'],r['region'],r['pT']):r for r in csv.DictReader(open(H+'/../../../studies/io-match/2026-12-17-sa-with-track/out/bybin_odd.csv'))}
+MIN=17.5; plt.rcParams.update({'font.size':20,'font.family':'DejaVu Sans','axes.spines.top':False,'axes.spines.right':False,'axes.edgecolor':'#666','axes.titlesize':22,'axes.labelsize':21,'xtick.labelsize':20,'ytick.labelsize':20,'legend.fontsize':21})
+def save(fig,name):
+    L=[t for t in fig.findobj(matplotlib.text.Text) if t.get_text().strip() and t.get_visible()]; fig.canvas.draw(); R=fig.canvas.get_renderer(); W,Y=fig.canvas.get_width_height(); L=[(t.get_text(),t.get_fontsize(),t.get_window_extent(R)) for t in L]
+    for i,(t,s,b) in enumerate(L):
+        assert s>=MIN,(t,s); assert b.x0>=0 and b.y0>=0 and b.x1<=W+1 and b.y1<=Y+1,('cut',t)
+        for u,_,c in L[i+1:]: assert not(b.x0<c.x1 and c.x0<b.x1 and b.y0+2<c.y1 and c.y0+2<b.y1),('overlap',t,u)
+    fig.savefig(A+name,dpi=200); plt.close(fig)
+PB=['3-4','4-5','5-10','10-1e+09','all']; TK=['3-4','4-5','5-10','>10\noverflow','all']; C=[('release','Release HLT','Release','#2a78d6','o',1),('same_start','New, track start, L1 as in the release','Track, same L1','#c4501f','s',0),('track_start','New, track start','Track start','#eb6834','s',1),('both_starts','New, both starts','Both starts','#7a1f5c','D',1)]
+fig,ax=plt.subplots(1,2,figsize=(16.8,7.0)); fig.subplots_adjust(left=.16,right=.985,top=.83,bottom=.42,wspace=.2); h=ax[0].get_position().height*7.0
+for j,(k,l,sh,c,m,full) in enumerate(C):
+    n=np.array([int(F['BsToMuMu','all',b]['total']) for b in PB]); v=np.array([int(F['BsToMuMu','all',b][k]) for b in PB]); e=v/n; ax[0].errorbar(np.arange(5)+(j-1.5)*.18,e,yerr=np.sqrt(e*(1-e)/n),fmt=m,color=c,mfc=c if full else 'white',mew=2.6,ms=10,lw=2.6,label=l)
+    u=np.array([int(F['MinBias','all',b][k]) for b in PB]); x=np.arange(5)+(j-1.5)*.21; ax[1].bar(x,u,.19,color=c if full else 'white',edgecolor=c,lw=2.4); ax[1].errorbar(x,u,yerr=np.sqrt(u),fmt='none',ecolor='#222',lw=2)
+    for a,z in zip(ax,(v,u)):
+        for i in range(5): a.text(i,-1.38/h-(j+1)*.34/h,str(z[i]),ha='center',va='center',fontsize=20,transform=a.get_xaxis_transform())
+    ax[0].text(-.07,-1.38/h-(j+1)*.34/h,sh,ha='right',va='center',fontsize=19,color=c,fontweight='bold',transform=ax[0].transAxes)
+ax[0].text(-.07,-1.38/h,'True muons',ha='right',va='center',fontsize=19,fontweight='bold',transform=ax[0].transAxes)
+for i in range(5): ax[0].text(i,-1.38/h,str(n[i]),ha='center',va='center',fontsize=20,transform=ax[0].get_xaxis_transform())
+for a in ax: a.set_xticks(range(5)); a.set_xticklabels(TK); a.set_xlim(-.55,4.55); a.axvline(2.5,ls=':',color='#999'); a.axvline(3.5,ls='-',color='#999'); a.grid(axis='y',color='#e4e4e4'); a.set_axisbelow(True)
+ax[0].set_ylim(0,1.06); ax[0].set_ylabel('fraction found'); ax[0].set_xlabel('true muon pT [GeV]',labelpad=2); ax[1].set_ylabel('fakes'); ax[1].set_xlabel('HLT muon pT [GeV]',labelpad=2); ax[0].set_title('BsToMuMu, PU200, pT > 3, |η| < 2.4',pad=8); ax[1].set_title('Fakes in 2750 MinBias events, PU200',pad=8)
+fig.legend(*ax[0].get_legend_handles_labels(),loc='upper center',ncol=4,frameon=False,bbox_to_anchor=(.5,1.01),handletextpad=.2,columnspacing=1.2); save(fig,'found_fakes.png')
+# slide 1, the diagram
+def box(x,y,w,h,t,s=(),fill='#fff',c='#000'):
+    o=f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}" stroke="{c}" stroke-width="2.5"/>'; L=len(t)+len(s); y0=y+h/2-(len(t)*36+len(s)*32)/2+28
+    for i,q in enumerate(t): o+=f'<text x="{x+w/2}" y="{y0+i*36}" font-size="30" font-weight="700" text-anchor="middle">{q}</text>'
+    for i,q in enumerate(s): o+=f'<text x="{x+w/2}" y="{y0+len(t)*36+i*32-2}" font-size="26" text-anchor="middle">{q}</text>'
+    return o
+ar=lambda x1,y1,x2,y2:f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="#000" stroke-width="3" marker-end="url(#a)"/>'
+tx=lambda x,y,L,w=400:''.join(f'<text x="{x}" y="{y+i*34}" font-size="26" font-weight="{w}">{q}</text>' for i,q in enumerate(L))
+O1,P1='#fdece4','#f3e6ef'
+svg='<svg width="1680" height="700" viewBox="-3 -3 1686 706" font-family="Arial, Helvetica, sans-serif"><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z"/></marker></defs>'
+svg+=box(0,20,300,150,['L1 tracker muon'],['above 2 GeV'],O1)+ar(300,95,366,95)+box(370,20,370,150,['HLT track'],['above 3 GeV,','within ΔR 0.025 of it'],O1)+ar(740,95,806,95)+box(810,20,400,150,['Muon segments'],['1 station in barrel and overlap,','2 stations in the endcap'],O1)+ar(1210,95,1276,95)+box(1280,20,400,150,['Muon with track pT'],['pT spread 1%'],O1)
+svg+=tx(0,212,['<tspan font-weight="700">Why this start.</tspan> The track gives the best pT. Alone this start finds 80% of the BsToMuMu and 95% of the Z muons.'])
+svg+=box(0,300,300,170,['L1 standalone','muon'],['muon system only'],P1)+ar(300,385,366,385)+box(370,300,370,170,['Standalone fit'],['with the beam spot, on the','segments the track left'],P1)+ar(740,385,806,385)+box(810,300,400,170,['Look for the HLT track'],['same direction,','compatible pT'],P1)+ar(1210,350,1276,335)+ar(1210,420,1276,437)+box(1280,290,400,90,['Found, track pT'],['pT spread 1%'],P1)+box(1280,392,400,90,['Not found, kept'],['pT spread 12%'],P1)
+svg+=tx(0,532,['<tspan font-weight="700">Why a second start.</tspan> It finds muons the first one misses. Of the 157 it adds, 131 have no L1 tracker muon.','<tspan font-weight="700">Why look for the track.</tspan> The HLT already has one for 147 of the 157, so no new tracking is needed. We find 140.','<tspan font-weight="700">Why keep the rest.</tspan> Dropping the other 17 would lose real muons. Only their pT is less precise.','<tspan font-weight="700">Still to settle.</tspan> Muon ID and isolation. The track fit χ² and the difference between the two pT values will be tested in the ID.']).replace('y="566"','y="572"').replace('y="600"','y="612"').replace('y="634"','y="652"')+'</svg>'
+def slide(i,n,topic,ti,body,src): open(f'{P}slides/{i}.html','w').write(f'<section id="{i}">\n<p class="topic">{topic}</p>\n<h2>{ti}</h2>\n{body}\n<p class="source">{src}</p>\n<p class="pg">{n}</p>\n</section>')
+slide('design',1,'Prompt muons at the HLT, tentative design, 17 December 2026','Prompt muons have two starts, the track and the muon system.',svg,'If a muon is still found twice, the track pT is kept. pT spread is the half width of measured over true pT. Segments count within 12.5 ns of the crossing. Counts are BsToMuMu and Z together, PU200, CMSSW_20_1_0_pre5, barrel L1 bug fixed. Second start not checked yet.')
+g=lambda s,k:F[s,'all','all'][k]
+slide('result',2,'Prompt muons at the HLT, bottom line, second start not checked yet','The second start turns 100 found muons into 104, for a fifth more fakes.','<img src="assets/found_fakes.png" style="width:1680px;margin-top:-18px">',f"Z muons, release {g('ZMM','release')}, track start {g('ZMM','track_start')}, both starts {g('ZMM','both_starts')} of {g('ZMM','total')}. The release needs an L1 tracker muon above 3.5 GeV in the event, ours takes all above 2 GeV. Barrel L1 bug fixed for all. A fake has no true muon of the same crossing within ΔR 0.05, or 0.2 if it has no track. Bars 68%.")
+json.dump({'title':'muhlt prompt design 2026-12-17-v1-draft','order':['design','result']},open(P+'deck.json','w'),indent=1)
