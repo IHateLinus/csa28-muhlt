@@ -1,0 +1,421 @@
+half,sample,region,pT,method,total,found_or_fakes,diff_to_release,err,real
+odd,BsToMuMu,all,all,release,3720,2927,0,0.0,
+odd,BsToMuMu,all,all,same start,3720,2901,-26,12.1,
+odd,BsToMuMu,all,all,each 3.5,3720,2738,-189,16.3,
+odd,BsToMuMu,all,all,2 GeV,3720,2975,48,14.8,
+odd,BsToMuMu,all,3-4,release,1106,531,0,0.0,
+odd,BsToMuMu,all,3-4,same start,1106,522,-9,8.8,
+odd,BsToMuMu,all,3-4,each 3.5,1106,359,-172,14.0,
+odd,BsToMuMu,all,3-4,2 GeV,1106,596,65,12.3,
+odd,BsToMuMu,all,4-5,release,762,654,0,0.0,
+odd,BsToMuMu,all,4-5,same start,762,645,-9,4.8,
+odd,BsToMuMu,all,4-5,each 3.5,762,645,-9,4.8,
+odd,BsToMuMu,all,4-5,2 GeV,762,645,-9,4.8,
+odd,BsToMuMu,all,5-10,release,1415,1329,0,0.0,
+odd,BsToMuMu,all,5-10,same start,1415,1322,-7,6.4,
+odd,BsToMuMu,all,5-10,each 3.5,1415,1322,-7,6.4,
+odd,BsToMuMu,all,5-10,2 GeV,1415,1322,-7,6.4,
+odd,BsToMuMu,all,10-1e+09,release,437,413,0,0.0,
+odd,BsToMuMu,all,10-1e+09,same start,437,412,-1,2.2,
+odd,BsToMuMu,all,10-1e+09,each 3.5,437,412,-1,2.2,
+odd,BsToMuMu,all,10-1e+09,2 GeV,437,412,-1,2.2,
+odd,BsToMuMu,barrel,all,release,1377,1000,0,0.0,
+odd,BsToMuMu,barrel,all,same start,1377,983,-17,6.2,
+odd,BsToMuMu,barrel,all,each 3.5,1377,959,-41,7.4,
+odd,BsToMuMu,barrel,all,2 GeV,1377,988,-12,6.6,
+odd,BsToMuMu,barrel,3-4,release,402,111,0,0.0,
+odd,BsToMuMu,barrel,3-4,same start,402,101,-10,5.1,
+odd,BsToMuMu,barrel,3-4,each 3.5,402,77,-34,6.5,
+odd,BsToMuMu,barrel,3-4,2 GeV,402,106,-5,5.6,
+odd,BsToMuMu,barrel,4-5,release,278,229,0,0.0,
+odd,BsToMuMu,barrel,4-5,same start,278,226,-3,2.6,
+odd,BsToMuMu,barrel,4-5,each 3.5,278,226,-3,2.6,
+odd,BsToMuMu,barrel,4-5,2 GeV,278,226,-3,2.6,
+odd,BsToMuMu,barrel,5-10,release,512,486,0,0.0,
+odd,BsToMuMu,barrel,5-10,same start,512,482,-4,2.4,
+odd,BsToMuMu,barrel,5-10,each 3.5,512,482,-4,2.4,
+odd,BsToMuMu,barrel,5-10,2 GeV,512,482,-4,2.4,
+odd,BsToMuMu,barrel,10-1e+09,release,185,174,0,0.0,
+odd,BsToMuMu,barrel,10-1e+09,same start,185,174,0,0.0,
+odd,BsToMuMu,barrel,10-1e+09,each 3.5,185,174,0,0.0,
+odd,BsToMuMu,barrel,10-1e+09,2 GeV,185,174,0,0.0,
+odd,BsToMuMu,overlap,all,release,694,495,0,0.0,
+odd,BsToMuMu,overlap,all,same start,694,505,10,6.8,
+odd,BsToMuMu,overlap,all,each 3.5,694,472,-23,7.9,
+odd,BsToMuMu,overlap,all,2 GeV,694,513,18,7.3,
+odd,BsToMuMu,overlap,3-4,release,224,85,0,0.0,
+odd,BsToMuMu,overlap,3-4,same start,224,92,7,4.8,
+odd,BsToMuMu,overlap,3-4,each 3.5,224,59,-26,6.3,
+odd,BsToMuMu,overlap,3-4,2 GeV,224,100,15,5.6,
+odd,BsToMuMu,overlap,4-5,release,135,108,0,0.0,
+odd,BsToMuMu,overlap,4-5,same start,135,107,-1,2.2,
+odd,BsToMuMu,overlap,4-5,each 3.5,135,107,-1,2.2,
+odd,BsToMuMu,overlap,4-5,2 GeV,135,107,-1,2.2,
+odd,BsToMuMu,overlap,5-10,release,258,231,0,0.0,
+odd,BsToMuMu,overlap,5-10,same start,258,233,2,4.0,
+odd,BsToMuMu,overlap,5-10,each 3.5,258,233,2,4.0,
+odd,BsToMuMu,overlap,5-10,2 GeV,258,233,2,4.0,
+odd,BsToMuMu,overlap,10-1e+09,release,77,71,0,0.0,
+odd,BsToMuMu,overlap,10-1e+09,same start,77,73,2,1.4,
+odd,BsToMuMu,overlap,10-1e+09,each 3.5,77,73,2,1.4,
+odd,BsToMuMu,overlap,10-1e+09,2 GeV,77,73,2,1.4,
+odd,BsToMuMu,endcap,all,release,1649,1432,0,0.0,
+odd,BsToMuMu,endcap,all,same start,1649,1413,-19,7.8,
+odd,BsToMuMu,endcap,all,each 3.5,1649,1307,-125,12.1,
+odd,BsToMuMu,endcap,all,2 GeV,1649,1474,42,11.0,
+odd,BsToMuMu,endcap,3-4,release,480,335,0,0.0,
+odd,BsToMuMu,endcap,3-4,same start,480,329,-6,5.3,
+odd,BsToMuMu,endcap,3-4,each 3.5,480,223,-112,10.7,
+odd,BsToMuMu,endcap,3-4,2 GeV,480,390,55,9.4,
+odd,BsToMuMu,endcap,4-5,release,349,317,0,0.0,
+odd,BsToMuMu,endcap,4-5,same start,349,312,-5,3.3,
+odd,BsToMuMu,endcap,4-5,each 3.5,349,312,-5,3.3,
+odd,BsToMuMu,endcap,4-5,2 GeV,349,312,-5,3.3,
+odd,BsToMuMu,endcap,5-10,release,645,612,0,0.0,
+odd,BsToMuMu,endcap,5-10,same start,645,607,-5,4.4,
+odd,BsToMuMu,endcap,5-10,each 3.5,645,607,-5,4.4,
+odd,BsToMuMu,endcap,5-10,2 GeV,645,607,-5,4.4,
+odd,BsToMuMu,endcap,10-1e+09,release,175,168,0,0.0,
+odd,BsToMuMu,endcap,10-1e+09,same start,175,165,-3,1.7,
+odd,BsToMuMu,endcap,10-1e+09,each 3.5,175,165,-3,1.7,
+odd,BsToMuMu,endcap,10-1e+09,2 GeV,175,165,-3,1.7,
+odd,ZMM,all,all,release,649,620,0,0.0,
+odd,ZMM,all,all,same start,649,619,-1,3.0,
+odd,ZMM,all,all,each 3.5,649,618,-2,3.2,
+odd,ZMM,all,all,2 GeV,649,619,-1,3.0,
+odd,ZMM,all,3-4,release,4,3,0,0.0,
+odd,ZMM,all,3-4,same start,4,3,0,0.0,
+odd,ZMM,all,3-4,each 3.5,4,2,-1,1.0,
+odd,ZMM,all,3-4,2 GeV,4,3,0,0.0,
+odd,ZMM,all,4-5,release,1,1,0,0.0,
+odd,ZMM,all,4-5,same start,1,1,0,0.0,
+odd,ZMM,all,4-5,each 3.5,1,1,0,0.0,
+odd,ZMM,all,4-5,2 GeV,1,1,0,0.0,
+odd,ZMM,all,5-10,release,10,9,0,0.0,
+odd,ZMM,all,5-10,same start,10,9,0,0.0,
+odd,ZMM,all,5-10,each 3.5,10,9,0,0.0,
+odd,ZMM,all,5-10,2 GeV,10,9,0,0.0,
+odd,ZMM,all,10-1e+09,release,634,607,0,0.0,
+odd,ZMM,all,10-1e+09,same start,634,606,-1,3.0,
+odd,ZMM,all,10-1e+09,each 3.5,634,606,-1,3.0,
+odd,ZMM,all,10-1e+09,2 GeV,634,606,-1,3.0,
+odd,ZMM,barrel,all,release,239,227,0,0.0,
+odd,ZMM,barrel,all,same start,239,228,1,2.2,
+odd,ZMM,barrel,all,each 3.5,239,228,1,2.2,
+odd,ZMM,barrel,all,2 GeV,239,228,1,2.2,
+odd,ZMM,barrel,3-4,release,1,1,0,0.0,
+odd,ZMM,barrel,3-4,same start,1,1,0,0.0,
+odd,ZMM,barrel,3-4,each 3.5,1,1,0,0.0,
+odd,ZMM,barrel,3-4,2 GeV,1,1,0,0.0,
+odd,ZMM,barrel,4-5,release,0,0,0,0.0,
+odd,ZMM,barrel,4-5,same start,0,0,0,0.0,
+odd,ZMM,barrel,4-5,each 3.5,0,0,0,0.0,
+odd,ZMM,barrel,4-5,2 GeV,0,0,0,0.0,
+odd,ZMM,barrel,5-10,release,4,3,0,0.0,
+odd,ZMM,barrel,5-10,same start,4,3,0,0.0,
+odd,ZMM,barrel,5-10,each 3.5,4,3,0,0.0,
+odd,ZMM,barrel,5-10,2 GeV,4,3,0,0.0,
+odd,ZMM,barrel,10-1e+09,release,234,223,0,0.0,
+odd,ZMM,barrel,10-1e+09,same start,234,224,1,2.2,
+odd,ZMM,barrel,10-1e+09,each 3.5,234,224,1,2.2,
+odd,ZMM,barrel,10-1e+09,2 GeV,234,224,1,2.2,
+odd,ZMM,overlap,all,release,108,102,0,0.0,
+odd,ZMM,overlap,all,same start,108,101,-1,1.7,
+odd,ZMM,overlap,all,each 3.5,108,101,-1,1.7,
+odd,ZMM,overlap,all,2 GeV,108,101,-1,1.7,
+odd,ZMM,overlap,3-4,release,1,0,0,0.0,
+odd,ZMM,overlap,3-4,same start,1,0,0,0.0,
+odd,ZMM,overlap,3-4,each 3.5,1,0,0,0.0,
+odd,ZMM,overlap,3-4,2 GeV,1,0,0,0.0,
+odd,ZMM,overlap,4-5,release,0,0,0,0.0,
+odd,ZMM,overlap,4-5,same start,0,0,0,0.0,
+odd,ZMM,overlap,4-5,each 3.5,0,0,0,0.0,
+odd,ZMM,overlap,4-5,2 GeV,0,0,0,0.0,
+odd,ZMM,overlap,5-10,release,0,0,0,0.0,
+odd,ZMM,overlap,5-10,same start,0,0,0,0.0,
+odd,ZMM,overlap,5-10,each 3.5,0,0,0,0.0,
+odd,ZMM,overlap,5-10,2 GeV,0,0,0,0.0,
+odd,ZMM,overlap,10-1e+09,release,107,102,0,0.0,
+odd,ZMM,overlap,10-1e+09,same start,107,101,-1,1.7,
+odd,ZMM,overlap,10-1e+09,each 3.5,107,101,-1,1.7,
+odd,ZMM,overlap,10-1e+09,2 GeV,107,101,-1,1.7,
+odd,ZMM,endcap,all,release,302,291,0,0.0,
+odd,ZMM,endcap,all,same start,302,290,-1,1.0,
+odd,ZMM,endcap,all,each 3.5,302,289,-2,1.4,
+odd,ZMM,endcap,all,2 GeV,302,290,-1,1.0,
+odd,ZMM,endcap,3-4,release,2,2,0,0.0,
+odd,ZMM,endcap,3-4,same start,2,2,0,0.0,
+odd,ZMM,endcap,3-4,each 3.5,2,1,-1,1.0,
+odd,ZMM,endcap,3-4,2 GeV,2,2,0,0.0,
+odd,ZMM,endcap,4-5,release,1,1,0,0.0,
+odd,ZMM,endcap,4-5,same start,1,1,0,0.0,
+odd,ZMM,endcap,4-5,each 3.5,1,1,0,0.0,
+odd,ZMM,endcap,4-5,2 GeV,1,1,0,0.0,
+odd,ZMM,endcap,5-10,release,6,6,0,0.0,
+odd,ZMM,endcap,5-10,same start,6,6,0,0.0,
+odd,ZMM,endcap,5-10,each 3.5,6,6,0,0.0,
+odd,ZMM,endcap,5-10,2 GeV,6,6,0,0.0,
+odd,ZMM,endcap,10-1e+09,release,293,282,0,0.0,
+odd,ZMM,endcap,10-1e+09,same start,293,281,-1,1.0,
+odd,ZMM,endcap,10-1e+09,each 3.5,293,281,-1,1.0,
+odd,ZMM,endcap,10-1e+09,2 GeV,293,281,-1,1.0,
+odd,MinBias,all,all,release,2750,259,0,0.0,199
+odd,MinBias,all,all,same start,2750,104,-155,15.1,215
+odd,MinBias,all,all,each 3.5,2750,90,-169,15.5,189
+odd,MinBias,all,all,2 GeV,2750,150,-109,16.6,253
+odd,MinBias,all,3-4,release,2750,153,0,0.0,71
+odd,MinBias,all,3-4,same start,2750,56,-97,11.9,83
+odd,MinBias,all,3-4,each 3.5,2750,42,-111,12.2,57
+odd,MinBias,all,3-4,2 GeV,2750,102,-51,13.7,121
+odd,MinBias,all,4-5,release,2750,81,0,0.0,48
+odd,MinBias,all,4-5,same start,2750,36,-45,8.1,48
+odd,MinBias,all,4-5,each 3.5,2750,36,-45,8.1,48
+odd,MinBias,all,4-5,2 GeV,2750,36,-45,8.1,48
+odd,MinBias,all,5-10,release,2750,25,0,0.0,72
+odd,MinBias,all,5-10,same start,2750,12,-13,3.6,75
+odd,MinBias,all,5-10,each 3.5,2750,12,-13,3.6,75
+odd,MinBias,all,5-10,2 GeV,2750,12,-13,3.6,75
+odd,MinBias,all,10-1e+09,release,2750,0,0,0.0,8
+odd,MinBias,all,10-1e+09,same start,2750,0,0,0.0,9
+odd,MinBias,all,10-1e+09,each 3.5,2750,0,0,0.0,9
+odd,MinBias,all,10-1e+09,2 GeV,2750,0,0,0.0,9
+odd,MinBias,barrel,all,release,2750,43,0,0.0,71
+odd,MinBias,barrel,all,same start,2750,30,-13,4.1,76
+odd,MinBias,barrel,all,each 3.5,2750,30,-13,4.1,75
+odd,MinBias,barrel,all,2 GeV,2750,31,-12,4.2,78
+odd,MinBias,barrel,3-4,release,2750,18,0,0.0,11
+odd,MinBias,barrel,3-4,same start,2750,9,-9,3.6,14
+odd,MinBias,barrel,3-4,each 3.5,2750,9,-9,3.6,13
+odd,MinBias,barrel,3-4,2 GeV,2750,10,-8,3.7,16
+odd,MinBias,barrel,4-5,release,2750,19,0,0.0,23
+odd,MinBias,barrel,4-5,same start,2750,16,-3,1.7,24
+odd,MinBias,barrel,4-5,each 3.5,2750,16,-3,1.7,24
+odd,MinBias,barrel,4-5,2 GeV,2750,16,-3,1.7,24
+odd,MinBias,barrel,5-10,release,2750,6,0,0.0,36
+odd,MinBias,barrel,5-10,same start,2750,5,-1,1.0,37
+odd,MinBias,barrel,5-10,each 3.5,2750,5,-1,1.0,37
+odd,MinBias,barrel,5-10,2 GeV,2750,5,-1,1.0,37
+odd,MinBias,barrel,10-1e+09,release,2750,0,0,0.0,1
+odd,MinBias,barrel,10-1e+09,same start,2750,0,0,0.0,1
+odd,MinBias,barrel,10-1e+09,each 3.5,2750,0,0,0.0,1
+odd,MinBias,barrel,10-1e+09,2 GeV,2750,0,0,0.0,1
+odd,MinBias,overlap,all,release,2750,27,0,0.0,36
+odd,MinBias,overlap,all,same start,2750,22,-5,5.4,39
+odd,MinBias,overlap,all,each 3.5,2750,19,-8,5.3,31
+odd,MinBias,overlap,all,2 GeV,2750,27,0,5.8,46
+odd,MinBias,overlap,3-4,release,2750,10,0,0.0,18
+odd,MinBias,overlap,3-4,same start,2750,10,0,3.7,19
+odd,MinBias,overlap,3-4,each 3.5,2750,7,-3,3.6,11
+odd,MinBias,overlap,3-4,2 GeV,2750,15,5,4.4,26
+odd,MinBias,overlap,4-5,release,2750,13,0,0.0,6
+odd,MinBias,overlap,4-5,same start,2750,10,-3,3.6,6
+odd,MinBias,overlap,4-5,each 3.5,2750,10,-3,3.6,6
+odd,MinBias,overlap,4-5,2 GeV,2750,10,-3,3.6,6
+odd,MinBias,overlap,5-10,release,2750,4,0,0.0,11
+odd,MinBias,overlap,5-10,same start,2750,2,-2,1.4,12
+odd,MinBias,overlap,5-10,each 3.5,2750,2,-2,1.4,12
+odd,MinBias,overlap,5-10,2 GeV,2750,2,-2,1.4,12
+odd,MinBias,overlap,10-1e+09,release,2750,0,0,0.0,1
+odd,MinBias,overlap,10-1e+09,same start,2750,0,0,0.0,2
+odd,MinBias,overlap,10-1e+09,each 3.5,2750,0,0,0.0,2
+odd,MinBias,overlap,10-1e+09,2 GeV,2750,0,0,0.0,2
+odd,MinBias,endcap,all,release,2750,189,0,0.0,92
+odd,MinBias,endcap,all,same start,2750,52,-137,13.2,100
+odd,MinBias,endcap,all,each 3.5,2750,41,-148,13.6,83
+odd,MinBias,endcap,all,2 GeV,2750,92,-97,14.7,129
+odd,MinBias,endcap,3-4,release,2750,125,0,0.0,42
+odd,MinBias,endcap,3-4,same start,2750,37,-88,10.6,50
+odd,MinBias,endcap,3-4,each 3.5,2750,26,-99,10.9,33
+odd,MinBias,endcap,3-4,2 GeV,2750,77,-48,12.4,79
+odd,MinBias,endcap,4-5,release,2750,49,0,0.0,19
+odd,MinBias,endcap,4-5,same start,2750,10,-39,6.9,18
+odd,MinBias,endcap,4-5,each 3.5,2750,10,-39,6.9,18
+odd,MinBias,endcap,4-5,2 GeV,2750,10,-39,6.9,18
+odd,MinBias,endcap,5-10,release,2750,15,0,0.0,25
+odd,MinBias,endcap,5-10,same start,2750,5,-10,3.2,26
+odd,MinBias,endcap,5-10,each 3.5,2750,5,-10,3.2,26
+odd,MinBias,endcap,5-10,2 GeV,2750,5,-10,3.2,26
+odd,MinBias,endcap,10-1e+09,release,2750,0,0,0.0,6
+odd,MinBias,endcap,10-1e+09,same start,2750,0,0,0.0,6
+odd,MinBias,endcap,10-1e+09,each 3.5,2750,0,0,0.0,6
+odd,MinBias,endcap,10-1e+09,2 GeV,2750,0,0,0.0,6
+even,BsToMuMu,all,all,same start,3676,2843,,,
+even,BsToMuMu,all,all,each 3.5,3676,2673,,,
+even,BsToMuMu,all,all,2 GeV,3676,2940,,,
+even,BsToMuMu,all,3-4,same start,1138,541,,,
+even,BsToMuMu,all,3-4,each 3.5,1138,371,,,
+even,BsToMuMu,all,3-4,2 GeV,1138,638,,,
+even,BsToMuMu,all,4-5,same start,713,592,,,
+even,BsToMuMu,all,4-5,each 3.5,713,592,,,
+even,BsToMuMu,all,4-5,2 GeV,713,592,,,
+even,BsToMuMu,all,5-10,same start,1437,1346,,,
+even,BsToMuMu,all,5-10,each 3.5,1437,1346,,,
+even,BsToMuMu,all,5-10,2 GeV,1437,1346,,,
+even,BsToMuMu,all,10-1e+09,same start,388,364,,,
+even,BsToMuMu,all,10-1e+09,each 3.5,388,364,,,
+even,BsToMuMu,all,10-1e+09,2 GeV,388,364,,,
+even,BsToMuMu,barrel,all,same start,1410,985,,,
+even,BsToMuMu,barrel,all,each 3.5,1410,969,,,
+even,BsToMuMu,barrel,all,2 GeV,1410,992,,,
+even,BsToMuMu,barrel,3-4,same start,440,124,,,
+even,BsToMuMu,barrel,3-4,each 3.5,440,108,,,
+even,BsToMuMu,barrel,3-4,2 GeV,440,131,,,
+even,BsToMuMu,barrel,4-5,same start,281,210,,,
+even,BsToMuMu,barrel,4-5,each 3.5,281,210,,,
+even,BsToMuMu,barrel,4-5,2 GeV,281,210,,,
+even,BsToMuMu,barrel,5-10,same start,544,514,,,
+even,BsToMuMu,barrel,5-10,each 3.5,544,514,,,
+even,BsToMuMu,barrel,5-10,2 GeV,544,514,,,
+even,BsToMuMu,barrel,10-1e+09,same start,145,137,,,
+even,BsToMuMu,barrel,10-1e+09,each 3.5,145,137,,,
+even,BsToMuMu,barrel,10-1e+09,2 GeV,145,137,,,
+even,BsToMuMu,overlap,all,same start,661,483,,,
+even,BsToMuMu,overlap,all,each 3.5,661,464,,,
+even,BsToMuMu,overlap,all,2 GeV,661,496,,,
+even,BsToMuMu,overlap,3-4,same start,203,71,,,
+even,BsToMuMu,overlap,3-4,each 3.5,203,52,,,
+even,BsToMuMu,overlap,3-4,2 GeV,203,84,,,
+even,BsToMuMu,overlap,4-5,same start,127,105,,,
+even,BsToMuMu,overlap,4-5,each 3.5,127,105,,,
+even,BsToMuMu,overlap,4-5,2 GeV,127,105,,,
+even,BsToMuMu,overlap,5-10,same start,257,236,,,
+even,BsToMuMu,overlap,5-10,each 3.5,257,236,,,
+even,BsToMuMu,overlap,5-10,2 GeV,257,236,,,
+even,BsToMuMu,overlap,10-1e+09,same start,74,71,,,
+even,BsToMuMu,overlap,10-1e+09,each 3.5,74,71,,,
+even,BsToMuMu,overlap,10-1e+09,2 GeV,74,71,,,
+even,BsToMuMu,endcap,all,same start,1605,1375,,,
+even,BsToMuMu,endcap,all,each 3.5,1605,1240,,,
+even,BsToMuMu,endcap,all,2 GeV,1605,1452,,,
+even,BsToMuMu,endcap,3-4,same start,495,346,,,
+even,BsToMuMu,endcap,3-4,each 3.5,495,211,,,
+even,BsToMuMu,endcap,3-4,2 GeV,495,423,,,
+even,BsToMuMu,endcap,4-5,same start,305,277,,,
+even,BsToMuMu,endcap,4-5,each 3.5,305,277,,,
+even,BsToMuMu,endcap,4-5,2 GeV,305,277,,,
+even,BsToMuMu,endcap,5-10,same start,636,596,,,
+even,BsToMuMu,endcap,5-10,each 3.5,636,596,,,
+even,BsToMuMu,endcap,5-10,2 GeV,636,596,,,
+even,BsToMuMu,endcap,10-1e+09,same start,169,156,,,
+even,BsToMuMu,endcap,10-1e+09,each 3.5,169,156,,,
+even,BsToMuMu,endcap,10-1e+09,2 GeV,169,156,,,
+even,ZMM,all,all,same start,597,571,,,
+even,ZMM,all,all,each 3.5,597,570,,,
+even,ZMM,all,all,2 GeV,597,571,,,
+even,ZMM,all,3-4,same start,2,1,,,
+even,ZMM,all,3-4,each 3.5,2,0,,,
+even,ZMM,all,3-4,2 GeV,2,1,,,
+even,ZMM,all,4-5,same start,2,2,,,
+even,ZMM,all,4-5,each 3.5,2,2,,,
+even,ZMM,all,4-5,2 GeV,2,2,,,
+even,ZMM,all,5-10,same start,12,11,,,
+even,ZMM,all,5-10,each 3.5,12,11,,,
+even,ZMM,all,5-10,2 GeV,12,11,,,
+even,ZMM,all,10-1e+09,same start,581,557,,,
+even,ZMM,all,10-1e+09,each 3.5,581,557,,,
+even,ZMM,all,10-1e+09,2 GeV,581,557,,,
+even,ZMM,barrel,all,same start,227,218,,,
+even,ZMM,barrel,all,each 3.5,227,218,,,
+even,ZMM,barrel,all,2 GeV,227,218,,,
+even,ZMM,barrel,3-4,same start,1,0,,,
+even,ZMM,barrel,3-4,each 3.5,1,0,,,
+even,ZMM,barrel,3-4,2 GeV,1,0,,,
+even,ZMM,barrel,4-5,same start,0,0,,,
+even,ZMM,barrel,4-5,each 3.5,0,0,,,
+even,ZMM,barrel,4-5,2 GeV,0,0,,,
+even,ZMM,barrel,5-10,same start,5,5,,,
+even,ZMM,barrel,5-10,each 3.5,5,5,,,
+even,ZMM,barrel,5-10,2 GeV,5,5,,,
+even,ZMM,barrel,10-1e+09,same start,221,213,,,
+even,ZMM,barrel,10-1e+09,each 3.5,221,213,,,
+even,ZMM,barrel,10-1e+09,2 GeV,221,213,,,
+even,ZMM,overlap,all,same start,97,96,,,
+even,ZMM,overlap,all,each 3.5,97,96,,,
+even,ZMM,overlap,all,2 GeV,97,96,,,
+even,ZMM,overlap,3-4,same start,0,0,,,
+even,ZMM,overlap,3-4,each 3.5,0,0,,,
+even,ZMM,overlap,3-4,2 GeV,0,0,,,
+even,ZMM,overlap,4-5,same start,0,0,,,
+even,ZMM,overlap,4-5,each 3.5,0,0,,,
+even,ZMM,overlap,4-5,2 GeV,0,0,,,
+even,ZMM,overlap,5-10,same start,0,0,,,
+even,ZMM,overlap,5-10,each 3.5,0,0,,,
+even,ZMM,overlap,5-10,2 GeV,0,0,,,
+even,ZMM,overlap,10-1e+09,same start,97,96,,,
+even,ZMM,overlap,10-1e+09,each 3.5,97,96,,,
+even,ZMM,overlap,10-1e+09,2 GeV,97,96,,,
+even,ZMM,endcap,all,same start,273,257,,,
+even,ZMM,endcap,all,each 3.5,273,256,,,
+even,ZMM,endcap,all,2 GeV,273,257,,,
+even,ZMM,endcap,3-4,same start,1,1,,,
+even,ZMM,endcap,3-4,each 3.5,1,0,,,
+even,ZMM,endcap,3-4,2 GeV,1,1,,,
+even,ZMM,endcap,4-5,same start,2,2,,,
+even,ZMM,endcap,4-5,each 3.5,2,2,,,
+even,ZMM,endcap,4-5,2 GeV,2,2,,,
+even,ZMM,endcap,5-10,same start,7,6,,,
+even,ZMM,endcap,5-10,each 3.5,7,6,,,
+even,ZMM,endcap,5-10,2 GeV,7,6,,,
+even,ZMM,endcap,10-1e+09,same start,263,248,,,
+even,ZMM,endcap,10-1e+09,each 3.5,263,248,,,
+even,ZMM,endcap,10-1e+09,2 GeV,263,248,,,
+even,MinBias,all,all,same start,2750,121,,,226
+even,MinBias,all,all,each 3.5,2750,96,,,206
+even,MinBias,all,all,2 GeV,2750,164,,,275
+even,MinBias,all,3-4,same start,2750,76,,,79
+even,MinBias,all,3-4,each 3.5,2750,51,,,59
+even,MinBias,all,3-4,2 GeV,2750,119,,,128
+even,MinBias,all,4-5,same start,2750,31,,,65
+even,MinBias,all,4-5,each 3.5,2750,31,,,65
+even,MinBias,all,4-5,2 GeV,2750,31,,,65
+even,MinBias,all,5-10,same start,2750,13,,,67
+even,MinBias,all,5-10,each 3.5,2750,13,,,67
+even,MinBias,all,5-10,2 GeV,2750,13,,,67
+even,MinBias,all,10-1e+09,same start,2750,1,,,15
+even,MinBias,all,10-1e+09,each 3.5,2750,1,,,15
+even,MinBias,all,10-1e+09,2 GeV,2750,1,,,15
+even,MinBias,barrel,all,same start,2750,25,,,62
+even,MinBias,barrel,all,each 3.5,2750,25,,,62
+even,MinBias,barrel,all,2 GeV,2750,27,,,67
+even,MinBias,barrel,3-4,same start,2750,10,,,14
+even,MinBias,barrel,3-4,each 3.5,2750,10,,,14
+even,MinBias,barrel,3-4,2 GeV,2750,12,,,19
+even,MinBias,barrel,4-5,same start,2750,10,,,17
+even,MinBias,barrel,4-5,each 3.5,2750,10,,,17
+even,MinBias,barrel,4-5,2 GeV,2750,10,,,17
+even,MinBias,barrel,5-10,same start,2750,5,,,25
+even,MinBias,barrel,5-10,each 3.5,2750,5,,,25
+even,MinBias,barrel,5-10,2 GeV,2750,5,,,25
+even,MinBias,barrel,10-1e+09,same start,2750,0,,,6
+even,MinBias,barrel,10-1e+09,each 3.5,2750,0,,,6
+even,MinBias,barrel,10-1e+09,2 GeV,2750,0,,,6
+even,MinBias,overlap,all,same start,2750,17,,,44
+even,MinBias,overlap,all,each 3.5,2750,11,,,42
+even,MinBias,overlap,all,2 GeV,2750,24,,,49
+even,MinBias,overlap,3-4,same start,2750,10,,,7
+even,MinBias,overlap,3-4,each 3.5,2750,4,,,5
+even,MinBias,overlap,3-4,2 GeV,2750,17,,,12
+even,MinBias,overlap,4-5,same start,2750,5,,,14
+even,MinBias,overlap,4-5,each 3.5,2750,5,,,14
+even,MinBias,overlap,4-5,2 GeV,2750,5,,,14
+even,MinBias,overlap,5-10,same start,2750,2,,,22
+even,MinBias,overlap,5-10,each 3.5,2750,2,,,22
+even,MinBias,overlap,5-10,2 GeV,2750,2,,,22
+even,MinBias,overlap,10-1e+09,same start,2750,0,,,1
+even,MinBias,overlap,10-1e+09,each 3.5,2750,0,,,1
+even,MinBias,overlap,10-1e+09,2 GeV,2750,0,,,1
+even,MinBias,endcap,all,same start,2750,79,,,120
+even,MinBias,endcap,all,each 3.5,2750,60,,,102
+even,MinBias,endcap,all,2 GeV,2750,113,,,159
+even,MinBias,endcap,3-4,same start,2750,56,,,58
+even,MinBias,endcap,3-4,each 3.5,2750,37,,,40
+even,MinBias,endcap,3-4,2 GeV,2750,90,,,97
+even,MinBias,endcap,4-5,same start,2750,16,,,34
+even,MinBias,endcap,4-5,each 3.5,2750,16,,,34
+even,MinBias,endcap,4-5,2 GeV,2750,16,,,34
+even,MinBias,endcap,5-10,same start,2750,6,,,20
+even,MinBias,endcap,5-10,each 3.5,2750,6,,,20
+even,MinBias,endcap,5-10,2 GeV,2750,6,,,20
+even,MinBias,endcap,10-1e+09,same start,2750,1,,,8
+even,MinBias,endcap,10-1e+09,each 3.5,2750,1,,,8
+even,MinBias,endcap,10-1e+09,2 GeV,2750,1,,,8
