@@ -1,0 +1,3 @@
+H1 numbers compared 4928 different 0
+H2 numbers compared 1792 different 0
+minbias events 5500 M1 numbers compared 90 different 0

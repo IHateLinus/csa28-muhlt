@@ -1,0 +1,83 @@
+===== GUN1 muons odd 4326 even 4322
+A1 rows 266 dup rows 0 odd 137 max|eta| 2.3891618251800537 outside 2.4: 0
+A2 rows 9014 dup rows 0 odd 4552 max|eta| 2.3999974224862854 outside 2.4: 0
+D1a rows 95 dup rows 0 odd 54 max|eta| 2.4516706466674805 outside 2.4: 2
+D1b rows 2153 dup rows 0 odd 1093 max|eta| 2.496175765991211 outside 2.4: 103
+D2 rows 8899 dup rows 0 odd 4462 max|eta| 3.613892849044009 outside 2.4: 290
+A2 pass 1 stations {1: 17, 2: 1704, 3: 2758, 4: 3394} nan k 6
+A2 pass 2 stations {1: 21, 2: 745, 3: 143, 4: 232} nan k 3
+cone 1.0 {'A1': 137, 'A2_P': 4165, 'A2_Q': 3969, 'A2_R': 3125, 'A_all_Q': 3975, 'D1a': 53, 'D1b': 1034, 'D2': 4232, 'D_all': 4232, 'A_all_P': 4167, 'A_all_R': 3148}
+cone 0.7 {'A1': 137, 'A2_P': 4139, 'A2_Q': 3955, 'A2_R': 3120, 'A_all_Q': 3961, 'D1a': 53, 'D1b': 1034, 'D2': 4195, 'D_all': 4197, 'A_all_P': 4141, 'A_all_R': 3143}
+cone 0.5 {'A1': 137, 'A2_P': 4006, 'A2_Q': 3799, 'A2_R': 3037, 'A_all_Q': 3805, 'D1a': 53, 'D1b': 1034, 'D2': 4150, 'D_all': 4153, 'A_all_P': 4009, 'A_all_R': 3060}
+cone 0.3 {'A1': 137, 'A2_P': 3186, 'A2_Q': 2983, 'A2_R': 2404, 'A_all_Q': 2989, 'D1a': 53, 'D1b': 1034, 'D2': 4044, 'D_all': 4049, 'A_all_P': 3189, 'A_all_R': 2427}
+cone 0.2 {'A1': 137, 'A2_P': 2028, 'A2_Q': 1898, 'A2_R': 1557, 'A_all_Q': 1907, 'D1a': 53, 'D1b': 1034, 'D2': 3885, 'D_all': 3890, 'A_all_P': 2035, 'A_all_R': 1582}
+cone 0.1 {'A1': 133, 'A2_P': 731, 'A2_Q': 686, 'A2_R': 574, 'A_all_Q': 704, 'D1a': 53, 'D1b': 1033, 'D2': 3309, 'D_all': 3343, 'A_all_P': 747, 'A_all_R': 608}
+accidental phi+90deg {'A1': 0, 'A2_P': 57, 'A2_Q': 45, 'A2_R': 19, 'A_all_Q': 45, 'D1a': 0, 'D1b': 0, 'D2': 65, 'D_all': 65, 'A_all_P': 57, 'A_all_R': 19}
+accidental phi-90deg {'A1': 0, 'A2_P': 57, 'A2_Q': 42, 'A2_R': 14, 'A_all_Q': 42, 'D1a': 0, 'D1b': 0, 'D2': 55, 'D_all': 55, 'A_all_P': 57, 'A_all_R': 14}
+A1 objects per muon [4189, 137] odd objects in no cone 0
+A2_P objects per muon [161, 3938, 214, 13] odd objects in no cone 140
+A2_Q objects per muon [357, 3938, 31] odd objects in no cone 114
+D1a objects per muon [4273, 53] odd objects in no cone 1
+D1b objects per muon [3292, 1034] odd objects in no cone 59
+D2 objects per muon [94, 4200, 28, 4] odd objects in no cone 194
+A2_Q pt>20 nearest [139, 530, 1253] highest [140, 531, 1254]
+D2 pt>20 nearest [99, 531, 1274] highest [99, 531, 1275]
+eta 1.24 1.6 612 {'A2_P': 609, 'A2_Q': 585, 'A_all_Q': 585, 'D2': 612, 'D_all': 612}
+eta 1.6 2.1 867 {'A2_P': 865, 'A2_Q': 837, 'A_all_Q': 837, 'D2': 860, 'D_all': 860}
+eta 2.1 2.3 366 {'A2_P': 366, 'A2_Q': 350, 'A_all_Q': 350, 'D2': 365, 'D_all': 365}
+eta 2.3 2.4 228 {'A2_P': 219, 'A2_Q': 210, 'A_all_Q': 211, 'D2': 226, 'D_all': 226}
+D only: pt quantiles [ 3.1  4.8 10.9 29.8 99.9] tp_pt<5: 74 of 270 A2 in P 190
+D-only by D1: 22 D2 only 248
+denominator, muon with vxy vs dxy
+dxy>vxy 0 dxy<1 & vxy>1: 82 of 84
+pt given>3x true, true>10: {'A1': 0, 'A2_P': 168, 'A2_Q': 148, 'A2_R': 80, 'A_all_Q': 146, 'D1a': 0, 'D1b': 8, 'D2': 81, 'D_all': 52, 'A_all_P': 166, 'A_all_R': 79}
+pt given>1000: {'A1': 0, 'D1a': 0, 'D1b': 4, 'D2': 21, 'A2_P': 26, 'A2_Q': 24, 'A2_R': 23}
+===== GUN2 muons odd 3364 even 3344
+A1 rows 6654 dup rows 0 odd 3330 max|eta| 2.4489235877990723 outside 2.4: 70
+A2 rows 6699 dup rows 0 odd 3358 max|eta| 2.3995955868494883 outside 2.4: 0
+D1a rows 6933 dup rows 0 odd 3475 max|eta| 2.4988064765930176 outside 2.4: 273
+D1b rows 4844 dup rows 0 odd 2446 max|eta| 2.4486989974975586 outside 2.4: 47
+D2 rows 6951 dup rows 0 odd 3484 max|eta| 4.2042311230292 outside 2.4: 115
+A2 pass 1 stations {1: 16, 2: 692, 3: 2374, 4: 3515} nan k 15
+A2 pass 2 stations {1: 0, 2: 95, 3: 3, 4: 4} nan k 0
+cone 1.0 {'A1': 3302, 'A2_P': 3283, 'A2_Q': 3266, 'A2_R': 2937, 'A_all_Q': 3324, 'D1a': 3342, 'D1b': 2423, 'D2': 3322, 'D_all': 3348, 'A_all_P': 3327, 'A_all_R': 3319}
+cone 0.7 {'A1': 3302, 'A2_P': 3279, 'A2_Q': 3266, 'A2_R': 2937, 'A_all_Q': 3324, 'D1a': 3342, 'D1b': 2423, 'D2': 3298, 'D_all': 3348, 'A_all_P': 3325, 'A_all_R': 3319}
+cone 0.5 {'A1': 3302, 'A2_P': 3273, 'A2_Q': 3263, 'A2_R': 2935, 'A_all_Q': 3323, 'D1a': 3342, 'D1b': 2423, 'D2': 3268, 'D_all': 3347, 'A_all_P': 3323, 'A_all_R': 3318}
+cone 0.3 {'A1': 3302, 'A2_P': 3265, 'A2_Q': 3257, 'A2_R': 2932, 'A_all_Q': 3323, 'D1a': 3342, 'D1b': 2423, 'D2': 3207, 'D_all': 3346, 'A_all_P': 3323, 'A_all_R': 3318}
+cone 0.2 {'A1': 3302, 'A2_P': 3251, 'A2_Q': 3243, 'A2_R': 2922, 'A_all_Q': 3323, 'D1a': 3342, 'D1b': 2423, 'D2': 3147, 'D_all': 3346, 'A_all_P': 3323, 'A_all_R': 3318}
+cone 0.1 {'A1': 3302, 'A2_P': 3198, 'A2_Q': 3192, 'A2_R': 2885, 'A_all_Q': 3322, 'D1a': 3342, 'D1b': 2423, 'D2': 2859, 'D_all': 3345, 'A_all_P': 3322, 'A_all_R': 3318}
+accidental phi+90deg {'A1': 0, 'A2_P': 0, 'A2_Q': 0, 'A2_R': 0, 'A_all_Q': 0, 'D1a': 0, 'D1b': 0, 'D2': 5, 'D_all': 5, 'A_all_P': 0, 'A_all_R': 0}
+accidental phi-90deg {'A1': 0, 'A2_P': 0, 'A2_Q': 0, 'A2_R': 0, 'A_all_Q': 0, 'D1a': 0, 'D1b': 0, 'D2': 8, 'D_all': 8, 'A_all_P': 0, 'A_all_R': 0}
+A1 objects per muon [62, 3302] odd objects in no cone 28
+A2_P objects per muon [91, 3256, 16, 1] odd objects in no cone 60
+A2_Q objects per muon [101, 3261, 2] odd objects in no cone 42
+D1a objects per muon [22, 3342] odd objects in no cone 133
+D1b objects per muon [941, 2423] odd objects in no cone 23
+D2 objects per muon [96, 3264, 4] odd objects in no cone 212
+A2_Q pt>20 nearest [142, 673, 827] highest [142, 673, 827]
+D2 pt>20 nearest [130, 648, 826] highest [130, 648, 826]
+eta 1.24 1.6 514 {'A2_P': 512, 'A2_Q': 512, 'A_all_Q': 513, 'D2': 508, 'D_all': 514}
+eta 1.6 2.1 766 {'A2_P': 763, 'A2_Q': 761, 'A_all_Q': 766, 'D2': 747, 'D_all': 766}
+eta 2.1 2.3 260 {'A2_P': 259, 'A2_Q': 259, 'A_all_Q': 259, 'D2': 252, 'D_all': 260}
+eta 2.3 2.4 156 {'A2_P': 151, 'A2_Q': 151, 'A_all_Q': 156, 'D2': 147, 'D_all': 156}
+D only: pt quantiles [ 3.2  3.6  3.8  5.9 37.8] tp_pt<5: 15 of 24 A2 in P 0
+pt given>3x true, true>10: {'A1': 0, 'A2_P': 92, 'A2_Q': 92, 'A2_R': 75, 'A_all_Q': 0, 'D1a': 0, 'D1b': 0, 'D2': 52, 'D_all': 0, 'A_all_P': 0, 'A_all_R': 0}
+pt given>1000: {'A1': 0, 'D1a': 0, 'D1b': 0, 'D2': 6, 'A2_P': 3, 'A2_Q': 3, 'A2_R': 3}
+===== MINBIAS
+form 0 rows 2969 nan 6 dup 0 pass/st {(1, 1): 14, (1, 2): 661, (1, 3): 590, (1, 4): 673, (2, 1): 44, (2, 2): 896, (2, 3): 64, (2, 4): 27}
+form 1 rows 2147 nan 7 dup 0 pass/st {(1, 1): 12, (1, 2): 546, (1, 3): 316, (1, 4): 280, (2, 1): 42, (2, 2): 869, (2, 3): 61, (2, 4): 21}
+form1 in form0 2095 of 2140 ; form0 2963
+not real dR 0.3 {(0, 'P'): [566, 191, 93, 56, 44], (0, 'Q'): [259, 63, 29, 17, 13], (0, 'R'): [135, 22, 8, 5, 4], (1, 'P'): [487, 185, 90, 55, 43], (1, 'Q'): [191, 55, 26, 16, 12], (1, 'R'): [77, 18, 8, 5, 4]}
+not real dR 0.5 {(0, 'P'): [422, 165, 83, 51, 40], (0, 'Q'): [151, 47, 23, 14, 11], (0, 'R'): [68, 16, 6, 4, 3], (1, 'P'): [398, 164, 83, 51, 40], (1, 'Q'): [133, 45, 23, 14, 11], (1, 'R'): [54, 15, 6, 4, 3]}
+not real dR 0.2 {(0, 'P'): [697, 222, 100, 60, 47], (0, 'Q'): [385, 84, 29, 17, 13], (0, 'R'): [219, 38, 8, 5, 4], (1, 'P'): [547, 201, 96, 58, 45], (1, 'Q'): [242, 63, 26, 16, 12], (1, 'R'): [103, 22, 8, 5, 4]}
+accidental real share (truth rotated 90 deg) 0.02175191064079953 real share 0.5522241818538115
+with l1sa kind 0 {(0, 'P'): [49, 41, 22, 12, 8], (0, 'Q'): [38, 35, 20, 10, 6], (0, 'R'): [33, 30, 17, 8, 5], (1, 'P'): [7, 4, 2, 2, 2], (1, 'Q'): [1, 1, 1, 1, 1], (1, 'R'): [1, 1, 1, 1, 1]}
+with l1sa kind 1 {(0, 'P'): [49, 39, 19, 10, 6], (0, 'Q'): [38, 36, 18, 9, 5], (0, 'R'): [33, 31, 15, 7, 4], (1, 'P'): [5, 1, 1, 1, 1], (1, 'Q'): [1, 1, 1, 1, 1], (1, 'R'): [1, 1, 1, 1, 1]}
+with l1sa dR .5 {(0, 'P'): [160, 132, 25, 12, 8], (0, 'Q'): [147, 126, 23, 10, 6], (0, 'R'): [124, 104, 19, 8, 5], (1, 'P'): [19, 15, 2, 2, 2], (1, 'Q'): [12, 12, 1, 1, 1], (1, 'R'): [3, 3, 1, 1, 1]}
+form0 'real' cands pt> 10 67 true pt median 4.27 true pt<5: 37 true>half th: 30
+   Q 52 true<5 24 true>half 28
+form0 'real' cands pt> 20 36 true pt median 3.65 true pt<5: 24 true>half th: 7
+   Q 26 true<5 16 true>half 7
+form0 'real' cands pt> 30 31 true pt median 2.95 true pt<5: 23 true>half th: 2
+   Q 22 true<5 16 true>half 2
+minbias l1sa per event 0.14381818181818182 pt>2 truth per event 1.1410909090909092 with |eta|<2.4 0.8747272727272727
