@@ -18,4 +18,19 @@ even | ZMM | pairs | 228 |  | 221 | 224 | 221 | 224
    even MinBias L1 muons 442 without L1 added 62 L1 muons whose track is not in the ntuple list 0 no fit info 0 above 200 GeV 0
 even | MinBias | fakes | 2750 |  | 163 | 212 | 113 | 141
 even | MinBias | pairs | 2750 |  | 6 | 7 | 6 | 7
+odd | BsToMuMu | 3-4 | 1106 | 531 | 614 | 691 | 537 | 598
+odd | BsToMuMu | 4-5 | 762 | 654 | 675 | 701 | 667 | 688
+odd | BsToMuMu | 5-10 | 1415 | 1329 | 1353 | 1374 | 1350 | 1369
+odd | BsToMuMu | 10-1e+09 | 437 | 413 | 431 | 434 | 428 | 430
+odd | BsToMuMu | all | 3720 | 2927 | 3073 | 3200 | 2982 | 3085
+odd | ZMM | 3-4 | 4 | 3 | 3 | 3 | 3 | 3
+odd | ZMM | 4-5 | 1 | 1 | 1 | 1 | 1 | 1
+odd | ZMM | 5-10 | 10 | 9 | 10 | 10 | 9 | 9
+odd | ZMM | 10-1e+09 | 634 | 607 | 628 | 632 | 626 | 630
+odd | ZMM | all | 649 | 620 | 642 | 646 | 639 | 643
+odd | MinBias | 3-4 | 2750 | 153 | 102 | 129 | 58 | 72
+odd | MinBias | 4-5 | 2750 | 81 | 39 | 44 | 37 | 42
+odd | MinBias | 5-10 | 2750 | 25 | 20 | 23 | 14 | 16
+odd | MinBias | 10-1e+09 | 2750 | 0 | 0 | 0 | 0 | 0
+odd | MinBias | all | 2750 | 259 | 161 | 196 | 109 | 130
 END ok

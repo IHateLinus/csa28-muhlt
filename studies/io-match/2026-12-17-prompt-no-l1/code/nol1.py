@@ -29,6 +29,7 @@ if __name__=='__main__':
     with Pool(NP) as P: Q=P.map(one,J,chunksize=1)
     old=np.load(I+'2026-12-16-dimuon-one-l1/out/pairs.npz'); z=np.concatenate([x[(x[:,1]==3)&(x[:,2]<0),3] for x in(old['BsToMuMu_0'],old['ZMM_0'])]); Z=np.percentile(z,99.5); print('dz cut %.3f'%Z)
     w=csv.writer(open(H0+'/../out/nol1.csv','w')); hd='half sample what N release L1_muons with_no_L1 L1_muons_release_L1 with_no_L1_release_L1'.split(); w.writerow(hd); print(*hd,sep=' | ')
+    BB=[]
     for par,pn in((1,'odd'),(0,'even')):
         for l in('BsToMuMu','ZMM','MinBias'):
             T=[];TP=[];n=0
@@ -47,6 +48,11 @@ if __name__=='__main__':
             if l=='MinBias':   # fakes of muons without a track use 0.2 as before
                 single=[int(sum((near(s[s[:,4]==d][:,:3],c['real'],d)[0]<0).sum() for d in(.05,.2) if (s[:,4]==d).any())) for s in SI]
             r=[pn,l,nm,den,rel.get((l,'all','all'),''),*single]; w.writerow(r); print(*r,sep=' | ')
+            # by pT, true pT for the muons found, HLT pT for the fakes. last column = muons with L1 minus the release is not paired, see README
+            for b,lo,hi in(('3-4',3,4),('4-5',4,5),('5-10',5,10),('10-1e+09',10,1e9),('all',3,1e9)):
+                if l=='MinBias': v=[sum(int(((near(s[s[:,4]==d][:,:3],c['real'],d)[0]<0)&(s[s[:,4]==d][:,3]>=lo)&(s[s[:,4]==d][:,3]<hi)).sum()) for d in(.05,.2) if (s[:,4]==d).any()) for s in SI]; nb=n
+                else: h_=(c['mu'][:,3]>=lo)&(c['mu'][:,3]<hi); nb=int(h_.sum()); v=[int((h_&np.logical_or(*[(near(c['mu'][:,:3],s[s[:,4]==d][:,:3],d)[0]>=0) if (s[:,4]==d).any() else np.zeros(len(h_),bool) for d in(.05,.2)])).sum()) for s in SI]
+                BB.append([pn,l,b,nb,rel.get((l,b,'all'),''),*v])
             pr=[]; ev=range(n)
             if l!='MinBias': ev=[e for e in np.unique(TP[:,0]) if (TP[:,0]==e).sum()==2 and np.prod(TP[TP[:,0]==e][:,4])<0]
             for (X,) in PA:
@@ -62,4 +68,5 @@ if __name__=='__main__':
                     c_+=hit
                 pr.append(c_)
             r=[pn,l,'pairs',len(ev),rp_,*pr]; w.writerow(r); print(*r,sep=' | ')
+    x=csv.writer(open(H0+'/../out/bypt.csv','w')); x.writerow('half sample pT N release L1_muons with_no_L1 L1_muons_release_L1 with_no_L1_release_L1'.split()); x.writerows(BB); [print(*b,sep=' | ') for b in BB if b[0]=='odd']
     print('END ok')

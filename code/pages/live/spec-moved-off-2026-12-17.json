@@ -2,6 +2,25 @@
  "updated": "17 Dec 2026 13:30 PT",
  "items": [
   {
+   "title": "Displaced muon design, 2 slides, earlier version",
+   "when": "17 Dec 2026 13:30 PT",
+   "status": "Draft v3. Release, L1 standalone and tracker track not checked",
+   "bullets": [
+    "A tracker track is now added when found, for 41% of our displaced muons. The pT spread goes from 36% to 21%, offline has 21%.",
+    "The barrel gets few tracks, and wrong tracks at pileup 200 are not tested."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-displaced-design-2026-12-17-v3-draft/render/01-displaced.png",
+     "caption": "Requiring L1 standalone, we find 66% of muons displaced up to 50 cm."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-displaced-design-2026-12-17-v3-draft/render/02-track.png",
+     "caption": "Adding tracker tracks cuts our pT spread from 36% to 21%, close to offline."
+    }
+   ]
+  },
+  {
    "title": "dx cut options at equal muon efficiency",
    "when": "14 Dec 09:14 PT",
    "status": "Not checked, agent result, spot-checked against its tables",

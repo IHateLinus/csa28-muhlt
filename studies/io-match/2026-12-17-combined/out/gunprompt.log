@@ -1,0 +1,16 @@
+dxy 0 1 muons 84 | displaced path with L1 59 | prompt path 72 {'L1 tracker muon': 6, 'L1 standalone with HLT track': 17, 'L1 standalone, no track': 43, 'HLT track without L1': 6} | both 59 | either 72
+dxy 1 5 muons 380 | displaced path with L1 294 | prompt path 314 {'L1 tracker muon': 0, 'L1 standalone with HLT track': 61, 'L1 standalone, no track': 241, 'HLT track without L1': 12} | both 292 | either 316
+dxy 5 20 muons 1344 | displaced path with L1 948 | prompt path 956 {'L1 tracker muon': 0, 'L1 standalone with HLT track': 24, 'L1 standalone, no track': 921, 'HLT track without L1': 11} | both 930 | either 974
+dxy 20 50 muons 2518 | displaced path with L1 1572 | prompt path 1514 {'L1 tracker muon': 0, 'L1 standalone with HLT track': 0, 'L1 standalone, no track': 1514, 'HLT track without L1': 0} | both 1478 | either 1608
+dxy 0 50 muons 4326 | displaced path with L1 2873 | prompt path 2856 {'L1 tracker muon': 6, 'L1 standalone with HLT track': 102, 'L1 standalone, no track': 2719, 'HLT track without L1': 29} | both 2759 | either 2970
+L1 tracker muon true pT > 10, prompt pT over true 3 3
+    the same muons in the displaced path 2 2
+L1 standalone with HLT track true pT > 10, prompt pT over true 80 median 1.00 spread 0.04
+    the same muons in the displaced path 80 median 1.00 spread 0.06
+L1 standalone, no track true pT > 10, prompt pT over true 2042 median 0.50 spread 0.60
+    the same muons in the displaced path 2041 median 1.00 spread 0.22
+HLT track without L1 true pT > 10, prompt pT over true 4 4
+    the same muons in the displaced path 1 1
+prompt without track: true pT 3-20, above 20 GeV by the prompt pT 195 of 1146 by the displaced pT 79
+true pT > 30, prompt pT below 20 593 of 1048 displaced pT below 20 28
+END ok
