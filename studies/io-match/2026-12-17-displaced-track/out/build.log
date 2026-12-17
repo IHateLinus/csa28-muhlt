@@ -25,9 +25,9 @@ gmake[1]: Entering directory '/ceph/users/yagil/muhlt/kfseg-v1/CMSSW_20_1_0_pre5
 @@@@ Refreshing Plugins:edmPluginRefresh for lib/el8_amd64_gcc14
 >> Creating project symlinks
 >> Done generating edm plugin poisoned information
+>> Plugins of all types refreshed.
 >> Done python_symlink
 >> Compiling python3 modules cfipython/el8_amd64_gcc14
 >> Compiling python3 modules python
->> Plugins of all types refreshed.
 >> All python modules compiled
 gmake[1]: Leaving directory '/ceph/users/yagil/muhlt/kfseg-v1/CMSSW_20_1_0_pre5'
