@@ -1,0 +1,65 @@
+L1 SA | keep | all | 3 | 3676 | 2940 | 124 | 597 | 571 | 22 | 164 | 20 | 35 | 4.5
+L1 SA | keep | barrel | 3 | 1410 | 992 | 61 | 227 | 218 | 8 | 27 | 10 | 15 | 3.2
+L1 SA | keep | overlap | 3 | 661 | 496 | 31 | 97 | 96 | 1 | 24 | 4 | 10 | 2.0
+L1 SA | keep | endcap | 3 | 1605 | 1452 | 32 | 273 | 257 | 13 | 113 | 6 | 10 | 2.4
+L1 SA | keep | all | 5 | 3676 | 1711 | 57 | 597 | 568 | 22 | 14 | 4 | 15 | 2.0
+L1 SA | keep | all | 10 | 3676 | 366 | 15 | 597 | 557 | 21 | 1 | 0 | 0 | 0.0
+L1 SA | keep | all | 20 | 3676 | 51 | 6 | 597 | 496 | 17 | 0 | 0 | 0 | 0.0
+L1 SA | track | all | 3 | 3676 | 2940 | 101 | 597 | 571 | 17 | 164 | 20 | 9 | 4.5
+L1 SA | track | barrel | 3 | 1410 | 992 | 47 | 227 | 218 | 4 | 27 | 10 | 2 | 3.2
+L1 SA | track | overlap | 3 | 661 | 496 | 28 | 97 | 96 | 1 | 24 | 6 | 2 | 2.4
+L1 SA | track | endcap | 3 | 1605 | 1452 | 26 | 273 | 257 | 12 | 113 | 4 | 5 | 2.0
+L1 SA | track | all | 5 | 3676 | 1711 | 41 | 597 | 568 | 17 | 14 | 4 | 5 | 2.0
+L1 SA | track | all | 10 | 3676 | 366 | 12 | 597 | 557 | 16 | 1 | 0 | 0 | 0.0
+L1 SA | track | all | 20 | 3676 | 51 | 4 | 597 | 496 | 14 | 0 | 0 | 0 | 0.0
+L1 SA | track+keep | all | 3 | 3676 | 2940 | 123 | 597 | 571 | 22 | 164 | 29 | 23 | 5.4
+L1 SA | track+keep | barrel | 3 | 1410 | 992 | 60 | 227 | 218 | 8 | 27 | 16 | 9 | 4.0
+L1 SA | track+keep | overlap | 3 | 661 | 496 | 31 | 97 | 96 | 1 | 24 | 6 | 8 | 2.4
+L1 SA | track+keep | endcap | 3 | 1605 | 1452 | 32 | 273 | 257 | 13 | 113 | 7 | 6 | 2.6
+L1 SA | track+keep | all | 5 | 3676 | 1711 | 58 | 597 | 568 | 22 | 14 | 5 | 14 | 2.2
+L1 SA | track+keep | all | 10 | 3676 | 366 | 16 | 597 | 557 | 20 | 1 | 0 | 0 | 0.0
+L1 SA | track+keep | all | 20 | 3676 | 51 | 6 | 597 | 496 | 17 | 0 | 0 | 0 | 0.0
+any | keep | all | 3 | 3676 | 2940 | 259 | 597 | 571 | 24 | 164 | 75 | 136 | 8.8
+any | keep | barrel | 3 | 1410 | 992 | 101 | 227 | 218 | 8 | 27 | 25 | 20 | 5.0
+any | keep | overlap | 3 | 661 | 496 | 47 | 97 | 96 | 1 | 24 | 5 | 17 | 2.2
+any | keep | endcap | 3 | 1605 | 1452 | 111 | 273 | 257 | 15 | 113 | 45 | 99 | 6.9
+any | keep | all | 5 | 3676 | 1711 | 90 | 597 | 568 | 24 | 14 | 8 | 22 | 2.8
+any | keep | all | 10 | 3676 | 366 | 25 | 597 | 557 | 23 | 1 | 4 | 1 | 2.0
+any | keep | all | 20 | 3676 | 51 | 11 | 597 | 496 | 19 | 0 | 1 | 0 | 1.0
+any | track | all | 3 | 3676 | 2940 | 202 | 597 | 571 | 19 | 164 | 44 | 21 | 6.6
+any | track | barrel | 3 | 1410 | 992 | 80 | 227 | 218 | 4 | 27 | 15 | 5 | 3.9
+any | track | overlap | 3 | 661 | 496 | 40 | 97 | 96 | 1 | 24 | 7 | 5 | 2.6
+any | track | endcap | 3 | 1605 | 1452 | 82 | 273 | 257 | 14 | 113 | 22 | 11 | 4.7
+any | track | all | 5 | 3676 | 1711 | 63 | 597 | 568 | 19 | 14 | 11 | 6 | 3.3
+any | track | all | 10 | 3676 | 366 | 15 | 597 | 557 | 18 | 1 | 0 | 0 | 0.0
+any | track | all | 20 | 3676 | 51 | 5 | 597 | 496 | 16 | 0 | 0 | 0 | 0.0
+any | track+keep | all | 3 | 3676 | 2940 | 251 | 597 | 571 | 24 | 164 | 93 | 68 | 9.6
+any | track+keep | barrel | 3 | 1410 | 992 | 101 | 227 | 218 | 8 | 27 | 33 | 14 | 5.7
+any | track+keep | overlap | 3 | 661 | 496 | 46 | 97 | 96 | 1 | 24 | 8 | 12 | 2.8
+any | track+keep | endcap | 3 | 1605 | 1452 | 104 | 273 | 257 | 15 | 113 | 52 | 42 | 7.2
+any | track+keep | all | 5 | 3676 | 1711 | 94 | 597 | 568 | 24 | 14 | 16 | 18 | 4.0
+any | track+keep | all | 10 | 3676 | 366 | 25 | 597 | 557 | 22 | 1 | 4 | 0 | 2.0
+any | track+keep | all | 20 | 3676 | 51 | 11 | 597 | 496 | 19 | 0 | 1 | 0 | 1.0
+
+muons that only the SA start finds (keep, pT > 3), what the tracker has and what the search does
+L1 SA BsToMuMu SA only 124 | has an HLT track 118 found by the search 101 | no HLT track 6 | no L1 tracker muon 108 | true pT 3-4 4-5 5-10 >10 [30, 37, 42, 15]
+   SA pT over true, median 0.99 half width 0.11
+   track pT over true, median 0.999 half width 0.008
+   still missed 612 of 3676 with HLT track 603
+L1 SA ZMM SA only 22 | has an HLT track 22 found by the search 17 | no HLT track 0 | no L1 tracker muon 21 | true pT 3-4 4-5 5-10 >10 [0, 0, 1, 21]
+   SA pT over true, median 0.97 half width 0.21
+   track pT over true, median 1.005 half width 0.010
+   still missed 4 of 597 with HLT track 4
+any BsToMuMu SA only 259 | has an HLT track 246 found by the search 199 | no HLT track 13 | no L1 tracker muon 209 | true pT 3-4 4-5 5-10 >10 [98, 73, 69, 19]
+   SA pT over true, median 1.00 half width 0.12
+   track pT over true, median 1.000 half width 0.009
+   still missed 474 of 3676 with HLT track 472
+any ZMM SA only 24 | has an HLT track 24 found by the search 19 | no HLT track 0 | no L1 tracker muon 23 | true pT 3-4 4-5 5-10 >10 [0, 0, 1, 23]
+   SA pT over true, median 0.97 half width 0.26
+   track pT over true, median 1.001 half width 0.012
+   still missed 2 of 597 with HLT track 2
+MinBias true muons 2 3 1800 with our SA 69 of these with L1 SA 2 by region [(0, 0), (0, 0), (69, 2)]
+MinBias true muons 3 5 507 with our SA 238 of these with L1 SA 67 by region [(52, 30), (29, 14), (157, 23)]
+MinBias true muons 5 10 89 with our SA 73 of these with L1 SA 55 by region [(25, 25), (21, 20), (27, 10)]
+MinBias true muons 10 1000000000.0 15 with our SA 15 of these with L1 SA 11 by region [(6, 6), (1, 1), (8, 4)]
+END ok
