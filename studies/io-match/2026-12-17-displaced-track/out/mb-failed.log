@@ -1,0 +1,10 @@
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-17-displaced-track/code/runmb.sh: line 5: /ceph/users/yagil/muhlt/displaced-track-v1/mb/mb2-tracks.txt: No such file or directory
+Thu Dec 17 13:21:20 PST 2026 mb2 rc=0 tracks 
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-17-displaced-track/code/runmb.sh: line 5: /ceph/users/yagil/muhlt/displaced-track-v1/mb/mb3-tracks.txt: No such file or directory
+Thu Dec 17 13:21:21 PST 2026 mb3 rc=0 tracks 
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-17-displaced-track/code/runmb.sh: line 5: /ceph/users/yagil/muhlt/displaced-track-v1/mb/mb0-tracks.txt: No such file or directory
+Thu Dec 17 13:21:21 PST 2026 mb0 rc=0 tracks 
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-17-displaced-track/code/runmb.sh: line 5: /ceph/users/yagil/muhlt/displaced-track-v1/mb/mb4-tracks.txt: No such file or directory
+Thu Dec 17 13:21:21 PST 2026 mb4 rc=0 tracks 
+/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-17-displaced-track/code/runmb.sh: line 5: /ceph/users/yagil/muhlt/displaced-track-v1/mb/mb1-tracks.txt: No such file or directory
+Thu Dec 17 13:21:22 PST 2026 mb1 rc=0 tracks 

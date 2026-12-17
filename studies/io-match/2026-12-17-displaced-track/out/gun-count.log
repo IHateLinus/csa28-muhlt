@@ -1,0 +1,56 @@
+region | dxy | pT | N | found_L1 | with_track | found_no_L1 | with_track_no_L1 | offline | offline_with_track
+all | 0-50 | 3-1e+09 | 4326 | 2873 | 1179 | 3969 | 1904 | 4232 | 1053
+all | 0-50 | 3-10 | 1446 | 684 | 188 | 1253 | 504 | 1384 | 50
+all | 0-50 | 10-30 | 1448 | 1090 | 491 | 1360 | 690 | 1431 | 480
+all | 0-50 | 30-1e+09 | 1432 | 1099 | 500 | 1356 | 710 | 1417 | 523
+all | 0-5 | 3-1e+09 | 464 | 353 | 179 | 441 | 226 | 460 | 146
+all | 5-20 | 3-1e+09 | 1344 | 948 | 464 | 1256 | 663 | 1313 | 391
+all | 20-50 | 3-1e+09 | 2518 | 1572 | 536 | 2272 | 1015 | 2459 | 516
+barrel | 0-50 | 3-1e+09 | 1523 | 1252 | 183 | 1336 | 186 | 1446 | 85
+barrel | 0-5 | 3-1e+09 | 158 | 130 | 26 | 143 | 26 | 154 | 15
+barrel | 5-20 | 3-1e+09 | 456 | 390 | 80 | 409 | 81 | 432 | 41
+barrel | 20-50 | 3-1e+09 | 909 | 732 | 77 | 784 | 79 | 860 | 29
+overlap | 0-50 | 3-1e+09 | 730 | 485 | 133 | 651 | 168 | 723 | 78
+overlap | 0-5 | 3-1e+09 | 88 | 64 | 29 | 81 | 29 | 88 | 19
+overlap | 5-20 | 3-1e+09 | 228 | 134 | 46 | 206 | 66 | 225 | 31
+overlap | 20-50 | 3-1e+09 | 414 | 287 | 58 | 364 | 73 | 410 | 28
+endcap | 0-50 | 3-1e+09 | 2073 | 1136 | 863 | 1982 | 1550 | 2063 | 890
+endcap | 0-5 | 3-1e+09 | 218 | 159 | 124 | 217 | 171 | 218 | 112
+endcap | 5-20 | 3-1e+09 | 660 | 424 | 338 | 641 | 516 | 656 | 319
+endcap | 20-50 | 3-1e+09 | 1195 | 553 | 401 | 1124 | 863 | 1189 | 459
+
+true above 10 pT over true
+ours all, standalone pT | n 2189 median 0.981 spread 0.357 outside 0.5-2 292
+ours all, track pT when found | n 2189 median 0.997 spread 0.214 outside 0.5-2 175
+ours with a track, standalone pT | n 991 median 0.999 spread 0.347 outside 0.5-2 124
+ours with a track, track pT | n 991 median 1.000 spread 0.056 outside 0.5-2 7
+offline all | n 2848 median 0.977 spread 0.224 outside 0.5-2 298
+offline with a track | n 1003 median 0.999 spread 0.071 outside 0.5-2 14
+   hits 5 6 n 364 median 0.998 spread 0.061 outside 0.5-2 4
+   hits 7 8 n 282 median 0.999 spread 0.078 outside 0.5-2 3
+   hits 9 10 n 212 median 1.005 spread 0.049 outside 0.5-2 0
+   hits 11 99 n 133 median 0.999 spread 0.031 outside 0.5-2 0
+
+true 3-10 pT over true
+ours all, standalone pT | n 684 median 0.990 spread 0.190 outside 0.5-2 26
+ours all, track pT when found | n 684 median 0.995 spread 0.149 outside 0.5-2 20
+ours with a track, standalone pT | n 188 median 1.028 spread 0.161 outside 0.5-2 6
+ours with a track, track pT | n 188 median 1.002 spread 0.023 outside 0.5-2 0
+offline all | n 1384 median 0.961 spread 0.166 outside 0.5-2 40
+offline with a track | n 50 median 1.003 spread 0.040 outside 0.5-2 0
+   hits 5 6 n 77 median 1.003 spread 0.024 outside 0.5-2 0
+   hits 7 8 n 65 median 1.000 spread 0.019 outside 0.5-2 0
+   hits 9 10 n 29 median 1.003 spread 0.036 outside 0.5-2 0
+   hits 11 99 n 17 median 0.998 spread 0.013 outside 0.5-2 0
+start radius 0 1 ours 2 with track 1 offline 2 with track 2
+start radius 1 5 ours 27 with track 13 offline 34 with track 14
+start radius 5 10 ours 88 with track 54 offline 115 with track 54
+start radius 10 20 ours 296 with track 173 offline 431 with track 155
+start radius 20 30 ours 493 with track 268 offline 704 with track 221
+start radius 30 40 ours 775 with track 314 offline 1121 with track 252
+start radius 40 50 ours 1192 with track 356 offline 1825 with track 355
+above 20 GeV, true 3 10 1446 ours standalone pT 17 ours track when found 13 offline no L1 10
+above 20 GeV, true 10 20 702 ours standalone pT 104 ours track when found 68 offline no L1 85
+above 20 GeV, true 20 30 746 ours standalone pT 446 ours track when found 475 offline no L1 574
+above 20 GeV, true 30 1000000000.0 1432 ours standalone pT 1046 ours track when found 1069 offline no L1 1300
+END ok

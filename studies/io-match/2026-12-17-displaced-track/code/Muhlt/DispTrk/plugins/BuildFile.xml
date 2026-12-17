@@ -1,0 +1,32 @@
+<use name="FWCore/Framework"/>
+<use name="CommonTools/Utils"/>
+<use name="DataFormats/MuonReco"/>
+<use name="DataFormats/TrackReco"/>
+<use name="DataFormats/TrajectorySeed"/>
+<use name="DataFormats/TrackCandidate"/>
+<use name="DataFormats/SiStripDetId"/>
+<use name="RecoTracker/MeasurementDet"/>
+<use name="RecoTracker/Record"/>
+<use name="RecoTracker/TkDetLayers"/>
+<use name="TrackingTools/DetLayers"/>
+<use name="TrackingTools/MeasurementDet"/>
+<use name="Geometry/TrackerGeometryBuilder"/>
+<use name="FWCore/ParameterSet"/>
+<use name="DataFormats/BeamSpot"/>
+<use name="DataFormats/CSCRecHit"/>
+<use name="DataFormats/DTRecHit"/>
+<use name="DataFormats/MuonDetId"/>
+<use name="Geometry/CommonTopologies"/>
+<use name="Geometry/Records"/>
+<use name="MagneticField/Engine"/>
+<use name="MagneticField/Records"/>
+<use name="TrackingTools/GeomPropagators"/>
+<use name="TrackingTools/KalmanUpdators"/>
+<use name="TrackingTools/PatternTools"/>
+<use name="TrackingTools/Records"/>
+<use name="TrackingTools/TrackFitters"/>
+<use name="TrackingTools/TrajectoryState"/>
+<use name="TrackingTools/TransientTrackingRecHit"/>
+<library file="*.cc" name="MuhltDispTrkPlugins">
+  <flags EDM_PLUGIN="1"/>
+</library>
