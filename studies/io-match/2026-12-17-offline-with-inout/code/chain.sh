@@ -1,0 +1,3 @@
+#!/bin/bash
+# one chain of files, one after the other. usage: chain.sh <gun folder> <label> <file name> ...
+g=$1; l=$2; shift 2; for n in "$@"; do bash $(dirname $0)/run.sh $g $l $n -1; done
