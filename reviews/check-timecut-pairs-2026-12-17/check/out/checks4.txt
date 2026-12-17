@@ -1,0 +1,24 @@
+BsToMuMu true muons in event 1 events 854 muons 854 A 625 M1 696 M1-A gained 87 lost 16 diff 8.31 +- 1.19 % events without any A row 186 no M1 muon 122 no M3W 76
+   by pT 3-4 4-5 5-10 10+: gained [79  2  6  0] lost [8 0 7 1] of [308 161 311  74]
+BsToMuMu true muons in event 2 events 1376 muons 2752 A 2216 M1 2199 M1-A gained 49 lost 66 diff -0.62 +- 0.39 % events without any A row 62 no M1 muon 55 no M3W 27
+   by pT 3-4 4-5 5-10 10+: gained [30  6 11  2] lost [32 15 17  2] of [ 762  581 1062  347]
+    A events with 0,1,2 found [ 75 386 915] independent expectation for 2: 892
+    M1 events with 0,1,2 found [ 65 423 888] independent expectation for 2: 879
+    M3W events with 0,1,2 found [  34  261 1081] independent expectation for 2: 1067
+BsToMuMu true muons in event 3 events 38 muons 114 A 86 M1 86 M1-A gained 1 lost 1 diff 0.00 +- 1.24 % events without any A row 0 no M1 muon 0 no M3W 0
+  odd one-true events: rate of events where M1 finds it but A has no row at all 82
+  events with 1 M1 muons 1022 of them no A row 121
+  events with 2 M1 muons 925 of them no A row 13
+  events with 3 M1 muons 178 of them no A row 0
+ZMM true muons in event 1 events 136 muons 136 A 124 M1 125 M1-A gained 3 lost 2 diff 0.74 +- 1.64 % events without any A row 5 no M1 muon 9 no M3W 3
+   by pT 3-4 4-5 5-10 10+: gained [0 0 0 3] lost [0 0 0 2] of [  3   0   8 125]
+ZMM true muons in event 2 events 255 muons 510 A 493 M1 491 M1-A gained 1 lost 3 diff -0.39 +- 0.39 % events without any A row 0 no M1 muon 0 no M3W 0
+   by pT 3-4 4-5 5-10 10+: gained [0 0 0 1] lost [0 0 0 3] of [  0   1   2 507]
+    A events with 0,1,2 found [  0  17 238] independent expectation for 2: 238
+    M1 events with 0,1,2 found [  0  19 236] independent expectation for 2: 236
+    M3W events with 0,1,2 found [  0   4 251] independent expectation for 2: 251
+ZMM true muons in event 3 events 1 muons 3 A 3 M1 3 M1-A gained 0 lost 0 diff 0.00 +- 0.00 % events without any A row 0 no M1 muon 0 no M3W 0
+  odd one-true events: rate of events where M1 finds it but A has no row at all 0
+  events with 1 M1 muons 127 of them no A row 0
+  events with 2 M1 muons 221 of them no A row 0
+  events with 3 M1 muons 34 of them no A row 0
