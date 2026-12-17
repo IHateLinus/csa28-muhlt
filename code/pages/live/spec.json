@@ -1,12 +1,31 @@
 {
- "updated": "15 Dec 2026 20:02 PT",
+ "updated": "17 Dec 2026 10:50 PT",
  "items": [
+  {
+   "title": "Prompt muon design, tentative, 2 slides",
+   "when": "17 Dec 2026 10:50 PT",
+   "status": "Draft v1. The numbers of the second start are not checked",
+   "bullets": [
+    "The prompt path has two starts, the L1 tracker muon and the L1 standalone muon.",
+    "The second start takes BsToMuMu from 2975 to 3109 of 3720, Z muons from 619 to 643 of 649, and fakes in 2750 MinBias events from 150 to 181. The release has 2927, 620 and 259."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-prompt-design-2026-12-17-v1-draft/render/01-design.png",
+     "caption": "Slide 1. Prompt muons have two starts, the track and the muon system."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-prompt-design-2026-12-17-v1-draft/render/02-result.png",
+     "caption": "Slide 2. The second start turns 100 found muons into 104, for a fifth more fakes."
+    }
+   ]
+  },
   {
    "title": "Results slides, draft v1",
    "when": "15 Dec 20:02 PT",
    "status": "Draft. Numbers on slides 2, 4 to 8, 10, 11, 13 and 14 confirmed by blind recomputes, and the MinBias numbers of slide 15. Slide 12 is not checked",
    "bullets": [
-    "New. The ntuples with the segment time are done, 150 of 150. With a time cut of ±7 ns the standalone muon adds 50 of 3720 BsToMuMu muons and 12 fakes in 2750 MinBias events. Without the cut it adds 809 fakes. A blind recompute from the ntuples gives the same numbers. Slides 8, 9 and 15 are new.",
+    "New. The ntuples with the segment time are done, 150 of 150. With a time cut of \u00b17 ns the standalone muon adds 50 of 3720 BsToMuMu muons and 12 fakes in 2750 MinBias events. Without the cut it adds 809 fakes. A blind recompute from the ntuples gives the same numbers. Slides 8, 9 and 15 are new.",
     "An independent reader went through the deck. The titles of slides 2, 4, 5 and the text of 6, 7, 13, 16 follow its points. Plot text is larger.",
     "Compared with the release with the fixed L1, our net gain and our extra fakes are both in the endcap at 3 to 4 GeV. There we find 449 against 335 of 480, with 285 fakes against 125. Elsewhere 2580 against 2592 of 3240, with 125 fakes against 134.",
     "The release was rerun with the L1 bug fixed. It finds 2927 of 3720 BsToMuMu muons, 79%. Before it found 2176, 58%.",
@@ -1238,7 +1257,7 @@
     "(a) The own track is within dR 0.01 of the seed for 435/436 ZMM and 545/554 BsToMuMu muons, with about 1 track inside per seed.",
     "(a) 3.5 to 3.9 seeds per event match no signal muon, mostly in the endcap. These are mostly non-muon L1 tracks.",
     "(b) Seed found for 768/862, 758/830, 586/645 muons, but only 332/927 in BsToMuMu.",
-    "(b) The stored SA phi is at the muon station, so against the track at the outer tracker surface dphi has two peaks at about ±0.2 rad for 10 GeV, by charge.",
+    "(b) The stored SA phi is at the muon station, so against the track at the outer tracker surface dphi has two peaks at about \u00b10.2 rad for 10 GeV, by charge.",
     "(b) At dR 0.3 the own track is inside for 583/586 ZMM muons, with 2.4 tracks per seed, but only 224/332 for BsToMuMu.",
     "Which coordinate to use for (b) and the window shape are open choices."
    ],
@@ -1315,7 +1334,7 @@
     "All cuts at 99.5% of the muon's own segments, even events, 4 samples pooled. Test on odd events, at least 2 DT/CSC stations.",
     "Flat dx cuts become 28 to 47 cm. Set by the last 1 to 4 muons and close to the 50 cm window.",
     "dy cut 33 to 71 cm by station. With flat dx it keeps 432/437 SingleMuPt10, 414/416 SingleMuPt100, 312/317 ZMM and 352/455 BsToMuMu muons.",
-    "In-chamber y alone keeps the same muons within 2 but passes 660 to 780 more other tracks per sample: 1955 against 1173 in SingleMuPt10 (+782 ± 30).",
+    "In-chamber y alone keeps the same muons within 2 but passes 660 to 780 more other tracks per sample: 1955 against 1173 in SingleMuPt10 (+782 \u00b1 30).",
     "dx binned in pT is worse than flat. With dy it passes 116 to 144 more other tracks (about 11 sigma) and loses 5 muons in SingleMuPt10.",
     "The low-pT bin needs 35 to 48 cm, where most other tracks are, and the bins follow the samples' pT (10 and 100 GeV).",
     "GE1/1 and GE2/1 are never matched because no segments are built there. The release segment builder runs them only with enableGE12 = True, default False, not set in the phase-2 HLT menu."
