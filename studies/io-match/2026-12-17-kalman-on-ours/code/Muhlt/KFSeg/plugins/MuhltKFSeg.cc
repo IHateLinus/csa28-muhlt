@@ -50,6 +50,8 @@ public:
         propTok_(esConsumes(edm::ESInputTag("", p.getParameter<std::string>("propagator")))),
         bldTok_(esConsumes(edm::ESInputTag("", "MuonRecHitBuilder"))),
         nIter_(p.getParameter<int>("nIter")),
+        startPt_(p.getParameter<double>("startPt")),
+        sigmaK_(p.getParameter<double>("sigmaK")),
         out_(p.getParameter<std::string>("output")) {
     std::ifstream f(p.getParameter<std::string>("candidates"));
     if (!f.good())
@@ -147,14 +149,15 @@ public:
       TransientTrackingRecHit::ConstRecHitContainer hits;
       for (auto& q : h)
         hits.push_back(q.second);
-      const double pt = std::clamp(1. / std::max(std::abs(c.k), 1e-4), 3., 200.);
+      const double kin = startPt_ > 0 ? 1. / startPt_ : c.k;  // startPt > 0: the same start for every candidate, positive charge, nothing from our fit
+      const double pt = std::clamp(1. / std::max(std::abs(kin), 1e-4), 3., 200.);
       const double pp = pt / std::max(double(fdir.perp()), .05);
       AlgebraicSymMatrix55 C;
-      C(0, 0) = 1. / (pp * pp);  // 100% on q/p
+      C(0, 0) = sigmaK_ > 0 ? std::pow(sigmaK_ * fdir.perp(), 2) : 1. / (pp * pp);  // sigmaK = error of q/pT in 1/GeV, 0 = 100% of the start
       C(1, 1) = C(2, 2) = .1 * .1;
       C(3, 3) = C(4, 4) = 10. * 10.;
       const GlobalVector mom(fdir.x() * pp, fdir.y() * pp, fdir.z() * pp);
-      const FreeTrajectoryState fts(GlobalTrajectoryParameters(far, mom, c.k > 0 ? 1 : -1, &mag), CurvilinearTrajectoryError(C));
+      const FreeTrajectoryState fts(GlobalTrajectoryParameters(far, mom, kin > 0 ? 1 : -1, &mag), CurvilinearTrajectoryError(C));
       TrajectoryStateOnSurface start = pr->propagate(fts, hits.front()->det()->surface());
       Trajectory last;
       bool ok = start.isValid(), have = false;  // a repeated pass that fails leaves the last good fit
@@ -173,7 +176,10 @@ public:
         have = true;
         const TrajectoryStateOnSurface a = s.firstMeasurement().updatedState(), b = s.lastMeasurement().updatedState();
         start = a.globalPosition().mag() > b.globalPosition().mag() ? a : b;  // outermost
-        start.rescaleError(100.);
+        if (sigmaK_ > 0)  // same wide start error in every pass
+          start = TrajectoryStateOnSurface(FreeTrajectoryState(start.globalParameters(), CurvilinearTrajectoryError(C)), start.surface());
+        else
+          start.rescaleError(100.);
         start = pr->propagate(start, hits.front()->det()->surface());
         if (!start.isValid() && n < nIter_ - 1)
           ok = false;
@@ -206,6 +212,7 @@ private:
   const edm::ESGetToken<Propagator, TrackingComponentsRecord> propTok_;
   const edm::ESGetToken<TransientTrackingRecHitBuilder, TransientRecHitRecord> bldTok_;
   const int nIter_;
+  const double startPt_, sigmaK_;
   const std::string out_;
   std::ofstream of_;
   std::map<std::pair<unsigned int, unsigned long long>, std::vector<MuhltCand>> cand_;
