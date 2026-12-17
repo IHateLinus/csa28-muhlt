@@ -1,0 +1,33 @@
+segments,L1,min_stations,cut,pass1,pass2,either,either_not_real
+all,no,2,3,770,141,882,162
+all,no,2,5,265,50,309,51
+all,no,2,10,67,25,89,29
+all,no,2,20,44,15,59,19
+all,no,3,3,560,13,570,27
+all,no,3,5,198,7,205,4
+all,no,3,10,52,2,54,2
+all,no,3,20,36,2,38,2
+all,yes,2,3,42,5,47,3
+all,yes,2,5,40,2,42,1
+all,yes,2,10,21,2,23,1
+all,yes,2,20,7,0,7,0
+all,yes,3,3,37,0,37,0
+all,yes,3,5,35,0,35,0
+all,yes,3,10,18,0,18,0
+all,yes,3,20,6,0,6,0
+left by tracks,no,2,3,265,141,391,159
+left by tracks,no,2,5,68,51,119,52
+left by tracks,no,2,10,28,23,51,28
+left by tracks,no,2,20,23,15,38,18
+left by tracks,no,3,3,119,11,127,19
+left by tracks,no,3,5,32,7,39,3
+left by tracks,no,3,10,17,2,19,1
+left by tracks,no,3,20,16,2,18,1
+left by tracks,yes,2,3,1,2,3,2
+left by tracks,yes,2,5,1,0,1,0
+left by tracks,yes,2,10,1,0,1,0
+left by tracks,yes,2,20,1,0,1,0
+left by tracks,yes,3,3,1,0,1,0
+left by tracks,yes,3,5,1,0,1,0
+left by tracks,yes,3,10,1,0,1,0
+left by tracks,yes,3,20,1,0,1,0

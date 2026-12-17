@@ -1,0 +1,35 @@
+MinBias events 5500 chi2 cap 30.0
+segments | L1 | stations | cut | pass 1 free pT | pass 2 | either | either, no real muon near
+all | no | 2 | 3 | 770 | 213 | 942 | 202
+all | no | 2 | 5 | 265 | 68 | 328 | 62
+all | no | 2 | 10 | 67 | 37 | 101 | 38
+all | no | 2 | 20 | 44 | 20 | 64 | 22
+all | no | 3 | 3 | 560 | 18 | 574 | 30
+all | no | 3 | 5 | 198 | 10 | 208 | 6
+all | no | 3 | 10 | 52 | 5 | 57 | 4
+all | no | 3 | 20 | 36 | 3 | 39 | 2
+all | yes | 2 | 3 | 42 | 9 | 51 | 6
+all | yes | 2 | 5 | 40 | 2 | 42 | 1
+all | yes | 2 | 10 | 21 | 2 | 23 | 1
+all | yes | 2 | 20 | 7 | 0 | 7 | 0
+all | yes | 3 | 3 | 37 | 0 | 37 | 0
+all | yes | 3 | 5 | 35 | 0 | 35 | 0
+all | yes | 3 | 10 | 18 | 0 | 18 | 0
+all | yes | 3 | 20 | 6 | 0 | 6 | 0
+left by tracks | no | 2 | 3 | 265 | 208 | 450 | 197
+left by tracks | no | 2 | 5 | 68 | 69 | 136 | 63
+left by tracks | no | 2 | 10 | 28 | 35 | 63 | 37
+left by tracks | no | 2 | 20 | 23 | 20 | 43 | 21
+left by tracks | no | 3 | 3 | 119 | 16 | 132 | 22
+left by tracks | no | 3 | 5 | 32 | 10 | 42 | 5
+left by tracks | no | 3 | 10 | 17 | 5 | 22 | 3
+left by tracks | no | 3 | 20 | 16 | 3 | 19 | 1
+left by tracks | yes | 2 | 3 | 1 | 5 | 6 | 4
+left by tracks | yes | 2 | 5 | 1 | 0 | 1 | 0
+left by tracks | yes | 2 | 10 | 1 | 0 | 1 | 0
+left by tracks | yes | 2 | 20 | 1 | 0 | 1 | 0
+left by tracks | yes | 3 | 3 | 1 | 0 | 1 | 0
+left by tracks | yes | 3 | 5 | 1 | 0 | 1 | 0
+left by tracks | yes | 3 | 10 | 1 | 0 | 1 | 0
+left by tracks | yes | 3 | 20 | 1 | 0 | 1 | 0
+nice python3 $E/code/rate2.py 8 30  24.15s user 5.15s system 333% cpu 8.776 total

@@ -1,0 +1,7 @@
+# Displaced muons, second pass and offline Kalman fit as benchmark. 16 Dec 2026. NOT CHECKED
+Decided by A. Yagil, 16 Dec, "we should absolutely use the offline displaced as benchmark", "on the 2 pT values. sure lets keep them", "we need to compare turn-on curves w KF ones", "can we add a more generalized pair finding and use it for displaced as a 2nd pass? using only leftover segments??"
+code/gen.py general fit and pair finding. code/derive.py its windows, even gun events. code/offline_cfg.py offline standAloneMuons and displacedStandAloneMuons, release settings. code/count.py muons found and above a cut, odd events. code/plot.py turn-on curves. code/rate2.py and code/kfrate.py MinBias, pileup 200, 5500 events. code/prompt_gun_job.sh prompt gun 2 to 40 GeV.
+Displaced gun (start below 50 cm, no pileup), odd events, dxy 20 to 50 cm, 2518 muons. Found by pass 1 1943, with pass 2 2272, offline displaced 2415. Release level 2 finds 0.
+Above a 20 GeV cut, true pT 30 to 100, dxy 20 to 50 cm. Barrel and overlap (413 muons) ours 387, offline displaced 390. Endcap (403) ours 279, offline displaced 332.
+MinBias, segments left by our tracks, with an L1 standalone muon within 0.3. Events above 3 GeV, pass 1 1, pass 2 5. Above 5 GeV pass 1 1, pass 2 0. Without the L1 match above 20 GeV 23 and 20.
+Release. No HLT_75e33 path and no 2024 L1 menu seed uses a standalone or displaced muon. L1 does build displaced standalone muons (l1tSAMuonsGmt, displaced).
