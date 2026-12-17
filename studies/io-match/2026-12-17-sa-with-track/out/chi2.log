@@ -1,0 +1,86 @@
+even and odd together. 16 50 84 95%
+good SA-only 275 | chi2 [0.65 0.89 1.26 1.66] | lost hits mean 0.06 | dxy sig [ 1.28  9.5  36.13 65.61] | hits [14.84 16.   18.   20.  ] | signed dk [-1.4   0.09  1.57  2.96] | radius [0.   0.05 0.16 0.35]
+good in-out 7110 | chi2 [0.65 0.87 1.17 1.48] | lost hits mean 0.05 | dxy sig [ 1.09  6.42 27.26 54.42] | hits [15. 17. 21. 22.] | signed dk  | radius [0.   0.04 0.15 0.29]
+MinBias SA-only no truth 14 | chi2 [ 1.41  2.14 11.48 12.95] | lost hits mean 0.43 | dxy sig [ 1.42  3.09  3.5  11.79] | hits [11. 15. 16. 16.] | signed dk [-0.49  0.52  4.55  5.22] | radius [-1. -1. -1. -1.]
+MinBias SA-only muon 28 | chi2 [0.66 0.8  1.07 1.47] | lost hits mean 0.07 | dxy sig [ 1.75  8.63 37.8  42.22] | hits [ 8. 12. 16. 17.] | signed dk [-0.86  0.17  1.72  3.79] | radius [3.000e-02 8.180e+00 3.543e+01 3.720e+01]
+MinBias SA-only decays to muon 26 | chi2 [0.68 0.99 2.96 7.7 ] | lost hits mean 0.23 | dxy sig [0.4  1.04 2.22 3.4 ] | hits [11. 16. 18. 18.] | signed dk [-0.1   2.06  2.72  4.07] | radius [ 77.66 113.94 136.45 164.86]
+MinBias SA-only other 4 | chi2 [0.89 1.03 1.26 1.34] | lost hits mean 0.00 | dxy sig [3.58 6.11 8.61 8.67] | hits [13.  13.5 14.  14. ] | signed dk [-2.08 -0.3   1.7   1.84] | radius [0. 0. 0. 0.]
+MinBias in-out no truth 83 | chi2 [1.09 1.6  3.18 4.02] | lost hits mean 0.16 | dxy sig [ 0.53  1.23  2.4  16.55] | hits [16.  19.  21.  21.9] | signed dk  | radius [-1. -1. -1. -1.]
+MinBias in-out muon 524 | chi2 [0.66 0.89 1.25 1.59] | lost hits mean 0.06 | dxy sig [ 0.55  2.34 10.7  19.43] | hits [15. 17. 21. 22.] | signed dk  | radius [0.01 0.08 0.29 7.63]
+MinBias in-out decays to muon 161 | chi2 [0.71 0.96 1.53 2.43] | lost hits mean 0.07 | dxy sig [0.2  0.74 1.57 1.98] | hits [14.6 18.  20.4 23. ] | signed dk  | radius [ 68.51  96.13 155.23 201.14]
+MinBias in-out other 74 | chi2 [0.67 0.91 1.08 2.01] | lost hits mean 0.07 | dxy sig [ 0.22  0.78  1.99 14.29] | hits [14.68 17.   20.   22.35] | signed dk  | radius [0.   0.   0.   0.09]
+good in-out pT 3 5 barrel 682 chi2 [0.64 0.87 1.2  1.5 ]
+good in-out pT 3 5 overlap 394 chi2 [0.64 0.89 1.36 1.7 ]
+good in-out pT 3 5 endcap 1408 chi2 [0.69 0.9  1.23 1.52]
+good in-out pT 5 1000000000.0 barrel 1746 chi2 [0.59 0.81 1.09 1.37]
+good in-out pT 5 1000000000.0 overlap 811 chi2 [0.62 0.84 1.19 1.5 ]
+good in-out pT 5 1000000000.0 endcap 2069 chi2 [0.69 0.9  1.17 1.45]
+
+cut on chi2 set on even good in-out muons, events counted: set | even kept of all | odd kept of all
+keep 98%: chi2/ndof < 1.72
+    good SA-only | 130 of 135 | 133 of 140
+    good in-out | 3443 of 3514 | 3519 of 3596
+    MinBias SA-only no truth | 2 of 9 | 3 of 5
+    MinBias SA-only muon | 12 of 12 | 15 of 16
+    MinBias SA-only decays to muon | 12 of 15 | 7 of 11
+    MinBias SA-only other | 1 of 1 | 3 of 3
+    MinBias in-out no truth | 26 of 46 | 22 of 37
+    MinBias in-out muon | 260 of 271 | 243 of 253
+    MinBias in-out decays to muon | 72 of 84 | 72 of 77
+    MinBias in-out other | 36 of 38 | 33 of 36
+keep 95%: chi2/ndof < 1.47
+    good SA-only | 127 of 135 | 129 of 140
+    good in-out | 3338 of 3514 | 3411 of 3596
+    MinBias SA-only no truth | 2 of 9 | 2 of 5
+    MinBias SA-only muon | 12 of 12 | 14 of 16
+    MinBias SA-only decays to muon | 12 of 15 | 6 of 11
+    MinBias SA-only other | 1 of 1 | 3 of 3
+    MinBias in-out no truth | 22 of 46 | 15 of 37
+    MinBias in-out muon | 248 of 271 | 230 of 253
+    MinBias in-out decays to muon | 65 of 84 | 67 of 77
+    MinBias in-out other | 35 of 38 | 33 of 36
+keep 90%: chi2/ndof < 1.30
+    good SA-only | 117 of 135 | 118 of 140
+    good in-out | 3162 of 3514 | 3258 of 3596
+    MinBias SA-only no truth | 1 of 9 | 1 of 5
+    MinBias SA-only muon | 12 of 12 | 14 of 16
+    MinBias SA-only decays to muon | 11 of 15 | 6 of 11
+    MinBias SA-only other | 1 of 1 | 2 of 3
+    MinBias in-out no truth | 17 of 46 | 12 of 37
+    MinBias in-out muon | 230 of 271 | 220 of 253
+    MinBias in-out decays to muon | 58 of 84 | 63 of 77
+    MinBias in-out other | 35 of 38 | 33 of 36
+keep 80%: chi2/ndof < 1.12
+    good SA-only | 101 of 135 | 102 of 140
+    good in-out | 2811 of 3514 | 2893 of 3596
+    MinBias SA-only no truth | 1 of 9 | 0 of 5
+    MinBias SA-only muon | 12 of 12 | 12 of 16
+    MinBias SA-only decays to muon | 9 of 15 | 6 of 11
+    MinBias SA-only other | 1 of 1 | 1 of 3
+    MinBias in-out no truth | 10 of 46 | 6 of 37
+    MinBias in-out muon | 197 of 271 | 197 of 253
+    MinBias in-out decays to muon | 50 of 84 | 54 of 77
+    MinBias in-out other | 32 of 38 | 32 of 36
+
+separation, share of pairs where the decay has the larger value (0.5 = none)
+SA-only decays 26 chi2 0.61 +- 0.06
+SA-only decays 26 lost hits 0.57 +- 0.06
+SA-only decays 26 dxy sig 0.16 +- 0.03
+SA-only decays 26 signed dk 0.76 +- 0.06
+   decay radius 0 60 cm 4 chi2 [0.36 1.06 1.75 1.84]
+   decay radius 60 125 cm 12 chi2 [0.82 0.99 7.69 7.78]
+   decay radius 125 10000.0 cm 10 chi2 [0.74 0.96 1.3  1.7 ]
+SA-only no truth 14 chi2 0.92 +- 0.05
+SA-only no truth 14 lost hits 0.54 +- 0.08
+SA-only no truth 14 dxy sig 0.28 +- 0.06
+SA-only no truth 14 signed dk 0.65 +- 0.08
+   decay radius 0 60 cm 0 chi2 -
+   decay radius 60 125 cm 0 chi2 -
+   decay radius 125 10000.0 cm 0 chi2 -
+in-out decays 161 chi2 0.61 +- 0.02
+in-out decays 161 lost hits 0.51 +- 0.02
+in-out decays 161 dxy sig 0.12 +- 0.01
+in-out decays 161 signed dk 0.50 +- 0.02
+   decay radius 0 60 cm 17 chi2 [0.82 1.33 2.43 4.35]
+   decay radius 60 125 cm 96 chi2 [0.74 0.97 1.53 3.22]
+   decay radius 125 10000.0 cm 48 chi2 [0.67 0.89 1.18 1.51]
