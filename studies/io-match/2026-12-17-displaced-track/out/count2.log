@@ -1,0 +1,43 @@
+candidates run 66 with L1 28 of these with a track 25 | without L1, above 10 GeV 38 with a track 27
+MinBias events above 3 5500 28 28 | no L1, only candidates above 10 GeV 63 35
+MinBias events above 5 5500 16 16 | no L1, only candidates above 10 GeV 54 31
+MinBias events above 10 5500 1 1 | no L1, only candidates above 10 GeV 39 24
+MinBias events above 20 5500 1 1 | no L1, only candidates above 10 GeV 24 17
+with L1: standalone pT, track pT, hits, real muon near
+  5.9 0.0 0 1
+  4.6 3.4 8 1
+  4.4 4.5 7 1
+  6.2 7.4 7 1
+  7.0 6.6 7 1
+  4.7 3.6 5 1
+  4.1 4.1 6 1
+  4.1 4.3 6 1
+  5.1 4.8 6 1
+  5.9 0.0 0 1
+  4.8 3.7 8 1
+  7.0 7.5 8 1
+  7.1 6.7 6 1
+  6.3 6.9 9 1
+  34.7 69.1 6 1
+  3.2 3.9 9 1
+  4.7 3.4 5 1
+  6.6 0.0 0 1
+  5.9 5.8 6 1
+  4.4 4.6 6 1
+  7.2 8.8 7 1
+  4.8 5.0 8 1
+  7.0 6.6 6 1
+  7.1 6.3 7 1
+  5.6 8.9 5 1
+  4.8 3.4 9 1
+  5.7 6.5 7 1
+  4.6 6.9 6 1
+
+same muons, true above 10, found by ours with L1 and by offline 2182
+ours standalone median 0.981 spread 0.357 outside 0.5-2 291
+ours with track when found median 0.997 spread 0.214 outside 0.5-2 174 with track 990
+offline median 0.984 spread 0.205 outside 0.5-2 161 with track 697
+barrel 922 | ours standalone median 0.948 spread 0.319 outside 0.5-2 74 | ours median 0.992 spread 0.285 outside 0.5-2 67 | offline median 0.962 spread 0.229 outside 0.5-2 52
+overlap 349 | ours standalone median 1.002 spread 0.436 outside 0.5-2 61 | ours median 0.998 spread 0.295 outside 0.5-2 51 | offline median 0.973 spread 0.250 outside 0.5-2 36
+endcap 911 | ours standalone median 1.010 spread 0.423 outside 0.5-2 156 | ours median 0.999 spread 0.114 outside 0.5-2 56 | offline median 0.990 spread 0.159 outside 0.5-2 73
+END ok

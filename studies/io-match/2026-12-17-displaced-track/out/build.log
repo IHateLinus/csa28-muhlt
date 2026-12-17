@@ -1,0 +1,33 @@
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+>> Subsystem BigProducts built
+>> Building CMSSW version CMSSW_20_1_0_pre5 ----
+>> Creating project symlinks
+>> Entering Package Muhlt/DispTrk
+>> Entering Package Muhlt/KFSeg
+>> Leaving Package Muhlt/KFSeg
+>> Package Muhlt/KFSeg built
+Entering library rule at src/Muhlt/DispTrk/plugins
+>> Compiling edm plugin src/Muhlt/DispTrk/plugins/MuhltKFTrack.cc
+>> Compiling edm plugin src/Muhlt/DispTrk/plugins/MuhltOutsideInSeeder.cc
+>> Compiling edm plugin src/Muhlt/DispTrk/plugins/MuhltTrackDump.cc
+>> Building edm plugin tmp/el8_amd64_gcc14/src/Muhlt/DispTrk/plugins/MuhltDispTrkPlugins/libMuhltDispTrkPlugins.so
+Leaving library rule at src/Muhlt/DispTrk/plugins
+@@@@ Running EDM write config for MuhltDispTrkPlugins
+muhltOutsideInSeeder
+--- Registered EDM Plugin: MuhltDispTrkPlugins
+>> Leaving Package Muhlt/DispTrk
+>> Package Muhlt/DispTrk built
+>> Subsystem Muhlt built
+gmake[1]: Entering directory '/ceph/users/yagil/muhlt/kfseg-v1/CMSSW_20_1_0_pre5'
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+@@@@ Refreshing Plugins:edmPluginRefresh for lib/el8_amd64_gcc14
+>> Creating project symlinks
+>> Done generating edm plugin poisoned information
+>> Done python_symlink
+>> Compiling python3 modules cfipython/el8_amd64_gcc14
+>> Compiling python3 modules python
+>> Plugins of all types refreshed.
+>> All python modules compiled
+gmake[1]: Leaving directory '/ceph/users/yagil/muhlt/kfseg-v1/CMSSW_20_1_0_pre5'

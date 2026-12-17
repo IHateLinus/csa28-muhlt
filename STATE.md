@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 17 Dec 2026 12:59 PT. The 17 Dec session is current, then START HERE and 16 Dec. Everything below them is history.
+Last updated: 17 Dec 2026 13:28 PT. The 17 Dec session is current, then START HERE and 16 Dec. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -59,6 +59,8 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - Read before 12:56 PT, his words "1. agree / 2. when done / 3. agree / 4. i would add it when found but not require it. / 5. last / 6. test it as a separate item once done w main design", answering the six points. [D] (1) PROMPT DESIGN ALSO MAKES MUONS WITHOUT L1, HLT track with segments in two stations everywhere, for the second muon of dimuon triggers and for the other users. [D] (2) Isolation after the main design is done. [D] (3) Above 200 GeV no chi2 cut and no isolation. [D] (4) DISPLACED, A TRACKER TRACK IS ADDED WHEN FOUND, NOT REQUIRED. [D] (5) ID and isolation of displaced muons last. [D] (6) GEM tested as a separate item after the main design.
 - Read about 12:57 PT, his words "learn to stay focus and not scatter". One design item at a time, finished and shown before the next.
 - 12:59 PT items 1 and 3 in the prompt design, NOT CHECKED, studies/io-match/2026-12-17-prompt-no-l1 (README). BsToMuMu muons 86.0%, pairs 74.4% of 1365 (release 78.7 and 66.1), fakes 7.1% per MinBias event (release 9.4), MinBias events with a pair 7 of 2750, same as the release. The main prompt design is then complete up to isolation. NEXT, the tracker track of displaced muons, after he has seen this. The prompt slides still show the numbers before chi2, duplicates and muons without L1.
+- Read before 13:10 PT, his words "yes. freeze for now, do diplaced and show on its own  then we combine.", answering "Are you happy with the prompt design as it stands, so I can go to the displaced track?". [D] PROMPT DESIGN FROZEN as in studies/io-match/2026-12-17-prompt-no-l1. [D] Next displaced with its tracker track, shown on its own. Then prompt and displaced are combined.
+- 13:28 PT tracker track of displaced muons done, NOT CHECKED, studies/io-match/2026-12-17-displaced-track (README). 41% of our displaced muons with L1 get one, pT spread 36% to 21% (offline 21%, same muons), MinBias above 20 GeV stays 1 event. OPEN, barrel only 15%, cause not known, and wrong tracks at pileup 200. Slides decks/muhlt-displaced-design-2026-12-17-v3-draft (2 slides). NEXT after he has seen it, combine prompt and displaced.
 
 ## 16 Dec 2026 session (started 07:36 PT)
 - Read about 07:40 PT, his words "lets compare the release and ours on the fixed L1 and on the same events and check where we fail and release do better and understand why". Done 07:50, NOT CHECKED, studies/io-match/2026-12-16-release-only. Main cause, the release accepts one matched station and ours needs two. Diagnostic on odd events, one station in barrel and overlap and two in the endcap gives 2974 muons and 178 fakes, release 2927 and 259. OPEN, his choice, the station rule. It needs a test on even events and a blind recompute first.
