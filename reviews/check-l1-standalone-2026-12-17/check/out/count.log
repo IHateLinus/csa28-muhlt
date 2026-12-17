@@ -1,0 +1,161 @@
+BsToMuMu: entries 5089, odd unique events 2542, duplicate odd 0, list rows without event {'M1': 0, 'M3': 0, 'S': 0}, rows {'M1': 3709, 'M3': 3463, 'S': 733}
+{'M3 track found': 3463, 'S': 733, 'S L1 matched': np.int64(238), 'S L1 matched, any-L1 reading': 240, 'used with track': 164, 'used without track': 74}
+ZMM: entries 853, odd unique events 442, duplicate odd 0, list rows without event {'M1': 0, 'M3': 0, 'S': 0}, rows {'M1': 755, 'M3': 688, 'S': 82}
+{'M3 track found': 688, 'S': 82, 'S L1 matched': np.int64(39), 'S L1 matched, any-L1 reading': 39, 'used with track': 25, 'used without track': 14}
+MinBias: entries 5500, odd unique events 2750, duplicate odd 0, list rows without event {'M1': 0, 'M3': 0, 'S': 0}, rows {'M1': 458, 'M3': 403, 'S': 189}
+{'tp pt>2': np.int64(15), 'pumu pt>2 bx0': np.int64(3124), 'pumu bx0 evt0': np.int64(0), 'S': 189, 'S L1 matched': np.int64(51), 'S L1 matched, any-L1 reading': 51, 'M3 track found': 403, 'used with track': 35, 'used without track': 16}
+M4 additions MinBias with track fake 24 real 11
+M4 additions MinBias without track fake 7 real 9
+
+C1
+  sample  region  tp_pt  true    M1    M2    M3    M4
+BsToMuMu     all     >3  3720  2927  2901  2975  3109
+BsToMuMu     all    3-4  1106   531   522   596   621
+BsToMuMu     all    4-5   762   654   645   645   685
+BsToMuMu     all   5-10  1415  1329  1322  1322  1372
+BsToMuMu     all    >10   437   413   412   412   431
+     ZMM     all     >3   649   620   619   619   643
+     ZMM     all    3-4     4     3     3     3     3
+     ZMM     all    4-5     1     1     1     1     1
+     ZMM     all   5-10    10     9     9     9    10
+     ZMM     all    >10   634   607   606   606   629
+
+C2
+region    pt  events  M1_fake  M1_real  M2_fake  M2_real  M3_fake  M3_real  M4_fake  M4_real
+   all    >3    2750      259      199      104      215      150      253      181      273
+   all   3-4    2750      153       71       56       83      102      121      112      129
+   all   4-5    2750       81       48       36       48       36       48       47       53
+   all  5-10    2750       25       72       12       75       12       75       22       81
+   all   >10    2750        0        8        0        9        0        9        0       10
+
+C2 other truth reading
+region    pt  method  fake  real
+   all    >3      M1   274   184
+   all    >3      M2   124   195
+   all    >3      M3   178   225
+   all    >3      M4   215   239
+   all   3-4      M1   156    68
+   all   3-4      M2    63    76
+   all   3-4      M3   117   106
+   all   3-4      M4   130   111
+   all   4-5      M1    84    45
+   all   4-5      M2    39    45
+   all   4-5      M3    39    45
+   all   4-5      M4    51    49
+   all  5-10      M1    33    64
+   all  5-10      M2    20    67
+   all  5-10      M3    20    67
+   all  5-10      M4    31    72
+   all   >10      M1     1     7
+   all   >10      M2     2     7
+   all   >10      M3     2     7
+   all   >10      M4     3     7
+
+C3
+  sample              what  region    pt   pair     N  diff  err_pair  err_event  gain  loss  diff_pct  err_pct
+BsToMuMu  found true muons     all    >3  M4-M3  3720   134     11.58      11.75   134     0     3.602   0.3112
+BsToMuMu  found true muons     all    >3  M2-M1  3720   -26     12.08      12.33    60    86   -0.6989   0.3248
+BsToMuMu  found true muons     all    >3  M4-M1  3720   182     17.61      17.78   246    64     4.892   0.4733
+BsToMuMu  found true muons     all   3-4  M4-M3  1106    25         5          5    25     0      2.26   0.4521
+BsToMuMu  found true muons     all   3-4  M2-M1  1106    -9     8.775      8.888    34    43   -0.8137   0.7934
+BsToMuMu  found true muons     all   3-4  M4-M1  1106    90     12.73      12.96   126    36     8.137    1.151
+BsToMuMu  found true muons     all   4-5  M4-M3   762    40     6.325      6.325    40     0     5.249     0.83
+BsToMuMu  found true muons     all   4-5  M2-M1   762    -9     4.796      4.796     7    16    -1.181   0.6294
+BsToMuMu  found true muons     all   4-5  M4-M1   762    31      7.28       7.28    42    11     4.068   0.9554
+BsToMuMu  found true muons     all  5-10  M4-M3  1415    50     7.071      7.071    50     0     3.534   0.4997
+BsToMuMu  found true muons     all  5-10  M2-M1  1415    -7     6.403      6.403    17    24   -0.4947   0.4525
+BsToMuMu  found true muons     all  5-10  M4-M1  1415    43     8.544      8.544    58    15     3.039   0.6038
+BsToMuMu  found true muons     all   >10  M4-M3   437    19     4.359      4.359    19     0     4.348   0.9975
+BsToMuMu  found true muons     all   >10  M2-M1   437    -1     2.236      2.236     2     3   -0.2288   0.5117
+BsToMuMu  found true muons     all   >10  M4-M1   437    18      4.69       4.69    20     2     4.119    1.073
+     ZMM  found true muons     all    >3  M4-M3   649    24     4.899      4.899    24     0     3.698   0.7549
+     ZMM  found true muons     all    >3  M2-M1   649    -1         3          3     4     5   -0.1541   0.4622
+     ZMM  found true muons     all    >3  M4-M1   649    23         5          5    24     1     3.544   0.7704
+     ZMM  found true muons     all   3-4  M4-M3     4     0         0          0     0     0         0        0
+     ZMM  found true muons     all   3-4  M2-M1     4     0         0          0     0     0         0        0
+     ZMM  found true muons     all   3-4  M4-M1     4     0         0          0     0     0         0        0
+     ZMM  found true muons     all   4-5  M4-M3     1     0         0          0     0     0         0        0
+     ZMM  found true muons     all   4-5  M2-M1     1     0         0          0     0     0         0        0
+     ZMM  found true muons     all   4-5  M4-M1     1     0         0          0     0     0         0        0
+     ZMM  found true muons     all  5-10  M4-M3    10     1         1          1     1     0        10       10
+     ZMM  found true muons     all  5-10  M2-M1    10     0         0          0     0     0         0        0
+     ZMM  found true muons     all  5-10  M4-M1    10     1         1          1     1     0        10       10
+     ZMM  found true muons     all   >10  M4-M3   634    23     4.796      4.796    23     0     3.628   0.7564
+     ZMM  found true muons     all   >10  M2-M1   634    -1         3          3     4     5   -0.1577   0.4732
+     ZMM  found true muons     all   >10  M4-M1   634    22     4.899      4.899    23     1      3.47   0.7727
+ MinBias      fake objects     all    >3  M4-M3  2750    31     5.568      5.568    31     0     1.127   0.2025
+ MinBias      fake objects     all    >3  M2-M1  2750  -155     13.75      15.07    17   172    -5.636   0.5479
+ MinBias      fake objects     all    >3  M4-M1  2750   -78     15.68      16.97    84   162    -2.836   0.6171
+ MinBias      real objects     all    >3  M4-M3  2750    20     4.472      4.472    20     0    0.7273   0.1626
+ MinBias      real objects     all    >3  M2-M1  2750    16     5.292      5.657    22     6    0.5818   0.2057
+ MinBias      real objects     all    >3  M4-M1  2750    74     9.165      9.592    79     5     2.691   0.3488
+ MinBias      fake objects     all   3-4  M4-M3  2750    10     3.162      3.162    10     0    0.3636    0.115
+ MinBias      fake objects     all   3-4  M2-M1  2750   -97     11.09      11.87    13   110    -3.527   0.4318
+ MinBias      fake objects     all   3-4  M4-M1  2750   -41     12.92      13.67    63   104    -1.491   0.4973
+ MinBias      real objects     all   3-4  M4-M3  2750     8     2.828      2.828     8     0    0.2909   0.1029
+ MinBias      real objects     all   3-4  M2-M1  2750    12     4.472      4.899    16     4    0.4364   0.1781
+ MinBias      real objects     all   3-4  M4-M1  2750    58     8.124      8.485    62     4     2.109   0.3086
+ MinBias      fake objects     all   4-5  M4-M3  2750    11     3.317      3.317    11     0       0.4   0.1206
+ MinBias      fake objects     all   4-5  M2-M1  2750   -45     7.681      8.062     7    52    -1.636   0.2932
+ MinBias      fake objects     all   4-5  M4-M1  2750   -34     8.246      8.602    17    51    -1.236   0.3128
+ MinBias      real objects     all   4-5  M4-M3  2750     5     2.236      2.236     5     0    0.1818  0.08131
+ MinBias      real objects     all   4-5  M2-M1  2750     0     1.414      1.414     1     1         0  0.05143
+ MinBias      real objects     all   4-5  M4-M1  2750     5     2.236      2.236     5     0    0.1818  0.08131
+ MinBias      fake objects     all  5-10  M4-M3  2750    10     3.162      3.162    10     0    0.3636    0.115
+ MinBias      fake objects     all  5-10  M2-M1  2750   -13     3.606      3.606     0    13   -0.4727   0.1311
+ MinBias      fake objects     all  5-10  M4-M1  2750    -3     4.583      4.583     9    12   -0.1091   0.1666
+ MinBias      real objects     all  5-10  M4-M3  2750     6     2.449      2.449     6     0    0.2182  0.08907
+ MinBias      real objects     all  5-10  M2-M1  2750     3     2.236      2.236     4     1    0.1091  0.08131
+ MinBias      real objects     all  5-10  M4-M1  2750     9     3.317      3.317    10     1    0.3273   0.1206
+ MinBias      fake objects     all   >10  M4-M3  2750     0         0          0     0     0         0        0
+ MinBias      fake objects     all   >10  M2-M1  2750     0         0          0     0     0         0        0
+ MinBias      fake objects     all   >10  M4-M1  2750     0         0          0     0     0         0        0
+ MinBias      real objects     all   >10  M4-M3  2750     1         1          1     1     0   0.03636  0.03636
+ MinBias      real objects     all   >10  M2-M1  2750     1         1          1     1     0   0.03636  0.03636
+ MinBias      real objects     all   >10  M4-M1  2750     2     1.414      1.414     2     0   0.07273  0.05143
+
+C4
+  sample   region  tp_pt  new  trk_pt2_dR0.05  l1tkfix_pt2_dR0.025  search_track_dR0.05  same_without_L1_match  also_found_by_M1  finding_cand_has_track
+BsToMuMu      all     >3  134             130                   22                  124                    124                22                     124
+BsToMuMu      all    3-4   25              25                    6                   25                     25                 7                      25
+BsToMuMu      all    4-5   40              38                    7                   36                     36                 5                      36
+BsToMuMu      all   5-10   50              48                    9                   45                     45                 9                      45
+BsToMuMu      all    >10   19              19                    0                   18                     18                 1                      18
+BsToMuMu   barrel     >3   61              60                    9                   58                     58                 8                      58
+BsToMuMu  overlap     >3   42              39                   10                   37                     37                 9                      37
+BsToMuMu   endcap     >3   31              31                    3                   29                     29                 5                      29
+     ZMM      all     >3   24              19                    4                   19                     19                 4                      19
+     ZMM      all    3-4    0               0                    0                    0                      0                 0                       0
+     ZMM      all    4-5    0               0                    0                    0                      0                 0                       0
+     ZMM      all   5-10    1               1                    0                    1                      1                 0                       1
+     ZMM      all    >10   23              18                    4                   18                     18                 4                      18
+     ZMM   barrel     >3   10               9                    1                    9                      9                 1                       9
+     ZMM  overlap     >3    4               1                    2                    1                      1                 2                       1
+     ZMM   endcap     >3   10               9                    1                    9                      9                 1                       9
+
+C5
+  sample   region  tp_pt                pT used    n  median       err  half_width       err
+BsToMuMu      all     >3         1/|k|, all new  134  0.9974   0.01336      0.1176   0.01515
+BsToMuMu      all     >3  1/|k|, new with track  124  0.9932   0.01352      0.1194     0.013
+BsToMuMu      all     >3               track pT  124   1.001  0.001183     0.01045  0.001153
+BsToMuMu      all    3-4         1/|k|, all new   25   1.035   0.03607     0.09777   0.01802
+BsToMuMu      all    3-4  1/|k|, new with track   25   1.035   0.03607     0.09777   0.01802
+BsToMuMu      all    3-4               track pT   25   1.004  0.003238    0.009548  0.001599
+BsToMuMu      all    4-5         1/|k|, all new   40   1.021   0.01743     0.07241   0.01867
+BsToMuMu      all    4-5  1/|k|, new with track   36    1.01    0.0163     0.07537   0.01518
+BsToMuMu      all    4-5               track pT   36  0.9999  0.001905     0.01099  0.001483
+BsToMuMu      all   5-10         1/|k|, all new   50  0.9749   0.01729      0.1171   0.01847
+BsToMuMu      all   5-10  1/|k|, new with track   45  0.9724   0.02335      0.1162   0.01895
+BsToMuMu      all   5-10               track pT   45   1.002  0.001462    0.007286  0.001391
+BsToMuMu      all    >10         1/|k|, all new   19  0.9781   0.07892      0.2392    0.1638
+BsToMuMu      all    >10  1/|k|, new with track   18  0.9626   0.06459       0.237   0.07047
+BsToMuMu      all    >10               track pT   18  0.9986  0.004683     0.01235  0.004193
+BsToMuMu   barrel     >3         1/|k|, all new   61   1.004    0.0152      0.1053   0.01653
+BsToMuMu   barrel     >3  1/|k|, new with track   58   1.005   0.01606      0.1058   0.01601
+BsToMuMu   barrel     >3               track pT   58   1.001  0.001055    0.006911  0.001194
+BsToMuMu  overlap     >3         1/|k|, all new   42  0.9897   0.02654      0.1255   0.03235
+BsToMuMu  overlap     >3  1/|k|, new with track   37  0.9781   0.02877      0.1177   0.03948
+BsToMuMu  overlap     >3               track pT   37   1.006  0.002573    0.009717  0.001769
+BsToMuMu   endcap     >3         1/|k|, all new   31  0.9875    0.0293      0.1414   0.03045
+BsToMuMu   endcap     >3  1/|k|, new with track   29  0.9854   0.02918      0.1341   0.02898
+BsToMuMu   endcap     >3               track pT   29  0.9991   0.00411     0.01587  0.003279
