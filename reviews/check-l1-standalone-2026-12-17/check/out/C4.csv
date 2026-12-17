@@ -1,0 +1,17 @@
+sample,region,tp_pt,new,trk_pt2_dR0.05,l1tkfix_pt2_dR0.025,search_track_dR0.05,same_without_L1_match,also_found_by_M1,finding_cand_has_track
+BsToMuMu,all,>3,134,130,22,124,124,22,124
+BsToMuMu,all,3-4,25,25,6,25,25,7,25
+BsToMuMu,all,4-5,40,38,7,36,36,5,36
+BsToMuMu,all,5-10,50,48,9,45,45,9,45
+BsToMuMu,all,>10,19,19,0,18,18,1,18
+BsToMuMu,barrel,>3,61,60,9,58,58,8,58
+BsToMuMu,overlap,>3,42,39,10,37,37,9,37
+BsToMuMu,endcap,>3,31,31,3,29,29,5,29
+ZMM,all,>3,24,19,4,19,19,4,19
+ZMM,all,3-4,0,0,0,0,0,0,0
+ZMM,all,4-5,0,0,0,0,0,0,0
+ZMM,all,5-10,1,1,0,1,1,0,1
+ZMM,all,>10,23,18,4,18,18,4,18
+ZMM,barrel,>3,10,9,1,9,9,1,9
+ZMM,overlap,>3,4,1,2,1,1,2,1
+ZMM,endcap,>3,10,9,1,9,9,1,9

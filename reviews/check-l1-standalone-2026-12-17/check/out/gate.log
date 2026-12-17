@@ -1,0 +1,27 @@
+BsToMuMu: entries 5089, odd unique events 2542, duplicate odd 0, list rows without event {'M1': 0, 'M3': 0, 'S': 0}, rows {'M1': 3709, 'M3': 3463, 'S': 733}
+   ('M3', 'l1sa only', 'found') 13
+   ('M3', 'l1tkfix', 'found') 2901
+   ('M3', 'no L1 muon', 'found') 61
+   ('M4', 'l1sa only', 'found') 32
+   ('M4', 'l1tkfix', 'found') 3016
+   ('M4', 'no L1 muon', 'found') 61
+ZMM: entries 853, odd unique events 442, duplicate odd 0, list rows without event {'M1': 0, 'M3': 0, 'S': 0}, rows {'M1': 755, 'M3': 688, 'S': 82}
+   ('M3', 'l1sa only', 'found') 0
+   ('M3', 'l1tkfix', 'found') 619
+   ('M3', 'no L1 muon', 'found') 0
+   ('M4', 'l1sa only', 'found') 3
+   ('M4', 'l1tkfix', 'found') 640
+   ('M4', 'no L1 muon', 'found') 0
+MinBias: entries 5500, odd unique events 2750, duplicate odd 0, list rows without event {'M1': 0, 'M3': 0, 'S': 0}, rows {'M1': 458, 'M3': 403, 'S': 189}
+   ('M3', 'l1sa only', 'fake') 3
+   ('M3', 'l1sa only', 'real') 5
+   ('M3', 'l1tkfix', 'fake') 104
+   ('M3', 'l1tkfix', 'real') 215
+   ('M3', 'no L1 muon', 'fake') 43
+   ('M3', 'no L1 muon', 'real') 33
+   ('M4', 'l1sa only', 'fake') 15
+   ('M4', 'l1sa only', 'real') 12
+   ('M4', 'l1tkfix', 'fake') 123
+   ('M4', 'l1tkfix', 'real') 228
+   ('M4', 'no L1 muon', 'fake') 43
+   ('M4', 'no L1 muon', 'real') 33

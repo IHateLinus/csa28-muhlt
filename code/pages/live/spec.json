@@ -1,21 +1,89 @@
 {
- "updated": "17 Dec 2026 11:09 PT",
+ "updated": "17 Dec 2026 11:18 PT",
  "items": [
   {
-   "title": "Prompt muon design, tentative, 2 slides",
-   "when": "17 Dec 2026 11:09 PT",
-   "status": "Draft v3. The numbers with L1 standalone muons are not checked",
+   "title": "Displaced muon design, 1 slide",
+   "when": "17 Dec 2026 11:18 PT",
+   "status": "Draft v1. Found by the new HLT and offline checked. Release column and the L1 numbers not checked",
    "bullets": [
-    "Prompt muons are built from L1 tracker muons and L1 standalone muons.",
-    "Adding the L1 standalone muons takes BsToMuMu from 80.0% to 83.6%, Z muons from 95.4% to 99.1%, and fakes per MinBias event from 5.5% to 6.6%. The release has 78.7%, 95.5% and 9.4%."
+    "We find 92% of muons starting up to 50 cm from the beam line when no L1 muon is required, 55% with an L1 standalone muon.",
+    "Offline without L1 finds 98%, the release 0.1%."
    ],
    "images": [
     {
-     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-prompt-design-2026-12-17-v3-draft/render/01-design.png",
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-displaced-design-2026-12-17-v1-draft/render/01-displaced.png",
+     "caption": "We find 92% of displaced muons without L1, 55% with L1 standalone."
+    }
+   ]
+  },
+  {
+   "title": "Prompt muon ID, track chi2 and momentum difference",
+   "when": "17 Dec 2026 11:16 PT",
+   "status": "Not checked",
+   "bullets": [
+    "A loose cut on the track chi2 removes 9% of the fakes and 1.2% of the BsToMuMu muons.",
+    "The difference between standalone and track pT removes almost no fakes at the same loss."
+   ],
+   "tables": [
+    {
+     "caption": "PU200, pT > 3 GeV, cuts set on even events and tested on odd events. N is true muons, for fakes MinBias events.",
+     "head": [
+      "",
+      "N",
+      "Release HLT",
+      "New, no ID",
+      "chi2/ndof < 2.04",
+      "pT difference < 4.15 sigma",
+      "both, 2.77 and 5.31"
+     ],
+     "rows": [
+      [
+       "BsToMuMu found",
+       3720,
+       "78.7%",
+       "83.6%",
+       "82.6%",
+       "82.5%",
+       "82.7%"
+      ],
+      [
+       "Z found",
+       649,
+       "95.5%",
+       "99.1%",
+       "98.9%",
+       "98.9%",
+       "98.9%"
+      ],
+      [
+       "Fakes per MinBias event",
+       2750,
+       "9.4%",
+       "6.6%",
+       "6.0%",
+       "6.5%",
+       "6.1%"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prompt muon design, tentative, 2 slides",
+   "when": "17 Dec 2026 11:18 PT",
+   "status": "Draft v4. Checked by a blind recompute",
+   "bullets": [
+    "Prompt muons are built from L1 tracker muons and L1 standalone muons.",
+    "Adding the L1 standalone muons takes BsToMuMu from 80.0% to 83.6%, Z muons from 95.4% to 99.1%, and fakes per MinBias event from 5.5% to 6.6%. The release has 78.7%, 95.5% and 9.4%.",
+    "With the L1 condition of the release the full design has 81.1% of BsToMuMu, 98.6% of Z muons and 4.5% fakes per MinBias event."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-prompt-design-2026-12-17-v4-draft/render/01-design.png",
      "caption": "Slide 1. Prompt muons are built from L1 tracker muons and L1 standalone muons."
     },
     {
-     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-prompt-design-2026-12-17-v3-draft/render/02-result.png",
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-prompt-design-2026-12-17-v4-draft/render/02-result.png",
      "caption": "Slide 2. Adding L1 standalone muons gives 4% more muons and a fifth more fakes."
     }
    ]

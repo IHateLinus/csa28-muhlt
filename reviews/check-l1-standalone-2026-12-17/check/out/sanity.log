@@ -1,0 +1,114 @@
+BsToMuMu: entries 5089, odd unique events 2542, duplicate odd 0, list rows without event {'M1': 0, 'M3': 0, 'S': 0}, rows {'M1': 3709, 'M3': 3463, 'S': 733}
+   events with l1tkfix>=3.5 2179
+   events with any l1sa 1509
+   M1 muons 3709
+   M1 in events with l1tkfix>=3.5 3709
+   M1 in events with any l1sa 2770
+   M1 with l1tkfix>=3.5 within 0.2 3277
+   M3 muons 3463
+   M3 in events with l1tkfix>=3.5 3363
+   M3 in events with any l1sa 2528
+   M3 with l1tkfix>=3.5 within 0.2 3060
+   M1 pairs dR<0.05 7
+   M1 pairs dR<0.2 24
+   M3 pairs dR<0.05 2
+   M3 pairs dR<0.2 11
+   M4 pairs dR<0.05 13
+   M4 pairs dR<0.2 59
+   additions 238
+   additions sharing one track (extra copies) 1
+   used cand with >1 track in window 24
+   true 3720
+   M4 found 3109
+   M4 found, all S without L1 match 3255
+   M4 found, 0.05 for every object 3104
+   not found, used cand within 0.2 but has other track 2
+   M3 found in events with l1tkfix>=3.5 2901
+   M4 found in events with l1tkfix>=3.5 3016
+   M1 true muons matched by >1 object 6
+   M3 true muons matched by >1 object 2
+   M4 true muons matched by >1 object 42
+   additions within 0.05 of an M3 muon 10
+   additions within 0.2 of an M3 muon 45
+ZMM: entries 853, odd unique events 442, duplicate odd 0, list rows without event {'M1': 0, 'M3': 0, 'S': 0}, rows {'M1': 755, 'M3': 688, 'S': 82}
+   events with l1tkfix>=3.5 408
+   events with any l1sa 381
+   M1 muons 755
+   M1 in events with l1tkfix>=3.5 755
+   M1 in events with any l1sa 732
+   M1 with l1tkfix>=3.5 within 0.2 715
+   M3 muons 688
+   M3 in events with l1tkfix>=3.5 688
+   M3 in events with any l1sa 668
+   M3 with l1tkfix>=3.5 within 0.2 671
+   M1 pairs dR<0.05 0
+   M1 pairs dR<0.2 6
+   M3 pairs dR<0.05 0
+   M3 pairs dR<0.2 4
+   M4 pairs dR<0.05 2
+   M4 pairs dR<0.2 11
+   additions 39
+   additions sharing one track (extra copies) 0
+   used cand with >1 track in window 0
+   true 649
+   M4 found 643
+   M4 found, all S without L1 match 647
+   M4 found, 0.05 for every object 642
+   not found, used cand within 0.2 but has other track 0
+   M3 found in events with l1tkfix>=3.5 619
+   M4 found in events with l1tkfix>=3.5 640
+   M1 true muons matched by >1 object 0
+   M3 true muons matched by >1 object 0
+   M4 true muons matched by >1 object 6
+   additions within 0.05 of an M3 muon 2
+   additions within 0.2 of an M3 muon 7
+MinBias: entries 5500, odd unique events 2750, duplicate odd 0, list rows without event {'M1': 0, 'M3': 0, 'S': 0}, rows {'M1': 458, 'M3': 403, 'S': 189}
+   events with l1tkfix>=3.5 851
+   events with any l1sa 216
+   M1 muons 458
+   M1 in events with l1tkfix>=3.5 458
+   M1 in events with any l1sa 180
+   M3 muons 403
+   M3 in events with l1tkfix>=3.5 319
+   M3 in events with any l1sa 164
+   M1 pairs dR<0.05 2
+   M1 pairs dR<0.2 3
+   M3 pairs dR<0.05 1
+   M3 pairs dR<0.2 1
+   M4 pairs dR<0.05 1
+   M4 pairs dR<0.2 11
+   additions 51
+   additions sharing one track (extra copies) 0
+   used cand with >1 track in window 8
+   pumu min pt x1000 500
+   M1 with l1tkfix>=3.5 within 0.2 400
+   M1 real 199
+   M1 fake 259
+   M1 fake, 0.05 for every object 259
+   M1 true muons matched by >1 object 0
+   M1 fakes near any-pT bx0 muon 4
+   M1 fakes near other-bx muon 22
+   M1 fakes in events with l1tkfix>=3.5 259
+   M4 no L1 match real 337
+   M4 no L1 match fake 255
+   M4 no L1 match fake, 0.05 for every object 307
+   M4 no L1 match true muons matched by >1 object 8
+   M4 no L1 match fakes near any-pT bx0 muon 12
+   M4 no L1 match fakes near other-bx muon 52
+   M3 with l1tkfix>=3.5 within 0.2 279
+   M3 real 253
+   M3 fake 150
+   M3 fake, 0.05 for every object 150
+   M3 true muons matched by >1 object 1
+   M3 fakes near any-pT bx0 muon 1
+   M3 fakes near other-bx muon 13
+   M3 fakes in events with l1tkfix>=3.5 104
+   M4 real 273
+   M4 fake 181
+   M4 fake, 0.05 for every object 190
+   M4 true muons matched by >1 object 7
+   M4 fakes near any-pT bx0 muon 2
+   M4 fakes near other-bx muon 26
+   M4 fakes in events with l1tkfix>=3.5 123
+   additions within 0.05 of an M3 muon 0
+   additions within 0.2 of an M3 muon 10

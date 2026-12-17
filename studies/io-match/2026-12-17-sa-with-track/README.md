@@ -1,4 +1,4 @@
-# SA-only prompt muons, with and without a search for their tracker track. 17 Dec 2026. NOT CHECKED
+# SA-only prompt muons, with and without a search for their tracker track. 17 Dec 2026. Final design (total.py, bybin.py) CHECKED, reviews/check-l1-standalone-2026-12-17. Other numbers not
 A. Yagil, 17 Dec, "check 2 and report performance of SA only w and wo it" / "agree w 3. that is what I had in mind too." / "agree w 1." Definitions in code/objects.py and count.py. Pileup 200, odd events, windows from even events, pT > 3. SA = ours with the beam spot, started by an L1 standalone muon, on the segments our tracker muons leave. Numbers are what is ADDED to tracker plus segments.
 | | tracker + segments | SA kept as it is | only SA with a track | track first, else SA | release |
 |---|---|---|---|---|---|
