@@ -1,0 +1,16 @@
+barrel, found without L1: start radius, muons, with track, offline with track
+0 10 54 20 16
+10 20 116 26 20
+20 30 223 53 16
+30 40 384 56 15
+40 50 559 31 15
+true pT 3 5 68 0
+true pT 5 10 330 25
+true pT 10 30 464 82
+true pT 30 100 474 79
+displaced barrel 2869 with seed 0.62 with track 0.15 | spread of dphi 0.06 deta 0.0182 dxy cm 9.1978 | hits of tracks [0, 0, 0, 0, 0, 280, 1, 88, 6, 36, 3, 9, 4, 1, 2, 0, 1]
+displaced overlap 1421 with seed 0.71 with track 0.23 | spread of dphi 0.0612 deta 0.0197 dxy cm 8.5802 | hits of tracks [0, 0, 0, 0, 0, 208, 1, 70, 5, 25, 5, 5, 0, 1, 1, 1]
+displaced endcap 4261 with seed 0.89 with track 0.74 | spread of dphi 0.0601 deta 0.0181 dxy cm 5.5287 | hits of tracks [0, 0, 0, 0, 3, 730, 5, 1015, 147, 670, 118, 252, 51, 71, 18, 25, 13, 12, 6, 8, 2, 3, 3, 1, 1, 0, 0, 1]
+prompt barrel 365 with seed 0.77 with track 0.75 | spread of dphi 0.0527 deta 0.0138 dxy cm 9.3554 | hits of tracks [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 8, 27, 41, 84, 63, 23, 12, 9, 2, 2, 2, 0, 0, 1]
+prompt overlap 163 with seed 0.74 with track 0.73 | spread of dphi 0.0503 deta 0.0163 dxy cm 6.9785 | hits of tracks [0, 0, 0, 0, 0, 0, 0, 0, 1, 4, 13, 15, 15, 32, 14, 13, 6, 5, 0, 0, 1]
+prompt endcap 549 with seed 0.93 with track 0.91 | spread of dphi 0.037 deta 0.0151 dxy cm 3.9318 | hits of tracks [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 4, 8, 12, 30, 37, 56, 52, 62, 67, 73, 30, 21, 18, 9, 9, 5, 0, 4, 1, 1, 1, 0, 1]

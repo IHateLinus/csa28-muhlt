@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 17 Dec 2026 13:28 PT. The 17 Dec session is current, then START HERE and 16 Dec. Everything below them is history.
+Last updated: 17 Dec 2026 13:40 PT. The 17 Dec session is current, then START HERE and 16 Dec. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -61,6 +61,7 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - 12:59 PT items 1 and 3 in the prompt design, NOT CHECKED, studies/io-match/2026-12-17-prompt-no-l1 (README). BsToMuMu muons 86.0%, pairs 74.4% of 1365 (release 78.7 and 66.1), fakes 7.1% per MinBias event (release 9.4), MinBias events with a pair 7 of 2750, same as the release. The main prompt design is then complete up to isolation. NEXT, the tracker track of displaced muons, after he has seen this. The prompt slides still show the numbers before chi2, duplicates and muons without L1.
 - Read before 13:10 PT, his words "yes. freeze for now, do diplaced and show on its own  then we combine.", answering "Are you happy with the prompt design as it stands, so I can go to the displaced track?". [D] PROMPT DESIGN FROZEN as in studies/io-match/2026-12-17-prompt-no-l1. [D] Next displaced with its tracker track, shown on its own. Then prompt and displaced are combined.
 - 13:28 PT tracker track of displaced muons done, NOT CHECKED, studies/io-match/2026-12-17-displaced-track (README). 41% of our displaced muons with L1 get one, pT spread 36% to 21% (offline 21%, same muons), MinBias above 20 GeV stays 1 event. OPEN, barrel only 15%, cause not known, and wrong tracks at pileup 200. Slides decks/muhlt-displaced-design-2026-12-17-v3-draft (2 slides). NEXT after he has seen it, combine prompt and displaced.
+- Read before 13:40 PT, his words "v odd barrel tracks yield. check." and then "no / these are diplaced / its expected... / I got confused". [D] THE BARREL CHECK IS DROPPED, few tracker tracks for displaced barrel muons are expected. What was seen before stopping is in the README. OPEN, his word, freeze the displaced design and combine.
 
 ## 16 Dec 2026 session (started 07:36 PT)
 - Read about 07:40 PT, his words "lets compare the release and ours on the fixed L1 and on the same events and check where we fail and release do better and understand why". Done 07:50, NOT CHECKED, studies/io-match/2026-12-16-release-only. Main cause, the release accepts one matched station and ours needs two. Diagnostic on odd events, one station in barrel and overlap and two in the endcap gives 2974 muons and 178 fakes, release 2927 and 259. OPEN, his choice, the station rule. It needs a test on even events and a blind recompute first.

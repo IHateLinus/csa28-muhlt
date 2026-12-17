@@ -1,0 +1,22 @@
+|z| of the start, 5 25 50 75 95% [ 5. 25. 50. 75. 95.]
+barrel layers crossed: muons, first hit %, track %, median hits
+   2 28 39 0 -
+   3 259 54 0 -
+   4 1532 60 9 5.0
+   5 705 67 24 5.0
+   6 345 68 35 7.0
+   3 or more 2841 of 2869 with track 15%
+overlap layers crossed: muons, first hit %, track %, median hits
+   3 176 65 4 5.0
+   4 766 68 12 5.0
+   5 364 79 43 5.0
+   6 115 77 59 7.0
+   3 or more 1421 of 1421 with track 23%
+endcap layers crossed: muons, first hit %, track %, median hits
+   2 1 100 100 6.0
+   3 25 52 16 6.0
+   4 349 85 21 5.0
+   5 1383 87 69 5.0
+   6 2157 90 83 8.0
+   7 332 94 92 10.0
+   3 or more 4260 of 4261 with track 74%
