@@ -1,21 +1,21 @@
 {
- "updated": "17 Dec 2026 10:50 PT",
+ "updated": "17 Dec 2026 11:06 PT",
  "items": [
   {
    "title": "Prompt muon design, tentative, 2 slides",
-   "when": "17 Dec 2026 10:50 PT",
-   "status": "Draft v1. The numbers of the second start are not checked",
+   "when": "17 Dec 2026 11:06 PT",
+   "status": "Draft v2. The numbers of the second start are not checked",
    "bullets": [
     "The prompt path has two starts, the L1 tracker muon and the L1 standalone muon.",
-    "The second start takes BsToMuMu from 2975 to 3109 of 3720, Z muons from 619 to 643 of 649, and fakes in 2750 MinBias events from 150 to 181. The release has 2927, 620 and 259."
+    "The second start takes BsToMuMu from 80.0% to 83.6%, Z muons from 95.4% to 99.1%, and fakes per MinBias event from 5.5% to 6.6%. The release has 78.7%, 95.5% and 9.4%."
    ],
    "images": [
     {
-     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-prompt-design-2026-12-17-v1-draft/render/01-design.png",
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-prompt-design-2026-12-17-v2-draft/render/01-design.png",
      "caption": "Slide 1. Prompt muons have two starts, the track and the muon system."
     },
     {
-     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-prompt-design-2026-12-17-v1-draft/render/02-result.png",
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-prompt-design-2026-12-17-v2-draft/render/02-result.png",
      "caption": "Slide 2. The second start turns 100 found muons into 104, for a fifth more fakes."
     }
    ]
