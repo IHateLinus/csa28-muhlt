@@ -1,6 +1,20 @@
 {
- "updated": "17 Dec 2026 11:49 PT",
+ "updated": "17 Dec 2026 12:00 PT",
  "items": [
+  {
+   "title": "Displaced muon design, 1 slide",
+   "when": "17 Dec 2026 12:00 PT",
+   "status": "Draft v2. Release and L1 standalone columns not checked",
+   "bullets": [
+    "Our displaced muons need an L1 standalone muon within 0.6. With it we find 66% of muons starting up to 50 cm from the beam line, without it 92%. The release finds 0.1%."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-displaced-design-2026-12-17-v2-draft/render/01-displaced.png",
+     "caption": "With an L1 standalone muon we find 66% of displaced muons."
+    }
+   ]
+  },
   {
    "title": "Prompt muon ID, track chi2 and momentum difference",
    "when": "17 Dec 2026 11:49 PT",
@@ -56,21 +70,6 @@
     {
      "png": "/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-17-prompt-id/out/chi2.png",
      "caption": "Track chi2/ndof before the cut, each curve divided by its N. The last bin is the overflow. Even and odd events together."
-    }
-   ]
-  },
-  {
-   "title": "Displaced muon design, 1 slide",
-   "when": "17 Dec 2026 11:18 PT",
-   "status": "Draft v1. Found by the new HLT and offline checked. Release column and the L1 numbers not checked",
-   "bullets": [
-    "We find 92% of muons starting up to 50 cm from the beam line when no L1 muon is required, 55% with an L1 standalone muon.",
-    "Offline without L1 finds 98%, the release 0.1%."
-   ],
-   "images": [
-    {
-     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-displaced-design-2026-12-17-v1-draft/render/01-displaced.png",
-     "caption": "We find 92% of displaced muons without L1, 55% with L1 standalone."
     }
    ]
   },
