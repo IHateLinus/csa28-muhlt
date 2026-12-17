@@ -1,0 +1,57 @@
+quantity,sample,option,total,A,option_count,gained,lost,diff,err
+true muons found,BsToMuMu,M1,3488,2927,2905,61,83,-22,11.99
+true muons found,BsToMuMu,M1W,3488,2927,2901,60,86,-26,12.08
+true muons found,BsToMuMu,M2,3488,2927,3086,237,78,159,17.54
+true muons found,BsToMuMu,M2W,3488,2927,3076,230,81,149,17.45
+true muons found,BsToMuMu,M3,3488,2927,3161,312,78,234,19.35
+true muons found,BsToMuMu,M3W,3488,2927,3149,303,81,222,19.23
+true muons found,BsToMuMu,M4,3488,2927,2945,220,202,18,20.54
+true muons found,BsToMuMu,M4W,3488,2927,2916,214,225,-11,20.95
+pairs mass_4.5_6.5,BsToMuMu,P1,1318,894,867,26,53,-27,8.86
+pairs mass_4.5_6.5,BsToMuMu,P1W,1318,894,865,25,54,-29,8.85
+pairs mass_4.5_6.5,BsToMuMu,P2,1318,894,1000,155,49,106,13.98
+pairs mass_4.5_6.5,BsToMuMu,P2W,1318,894,992,148,50,98,13.81
+pairs mass_4.5_6.5,BsToMuMu,P3,1318,894,1047,202,49,153,15.27
+pairs mass_4.5_6.5,BsToMuMu,P3W,1318,894,1040,196,50,146,15.16
+true muons found,ZMM,M1,646,620,619,4,5,-1,3.0
+true muons found,ZMM,M1W,646,620,619,4,5,-1,3.0
+true muons found,ZMM,M2,646,620,638,23,5,18,5.24
+true muons found,ZMM,M2W,646,620,638,23,5,18,5.24
+true muons found,ZMM,M3,646,620,639,24,5,19,5.33
+true muons found,ZMM,M3W,646,620,639,24,5,19,5.33
+true muons found,ZMM,M4,646,620,633,22,9,13,5.54
+true muons found,ZMM,M4W,646,620,631,22,11,11,5.73
+pairs mass_gt12,ZMM,P1,254,237,235,1,3,-2,2.0
+pairs mass_gt12,ZMM,P1W,254,237,235,1,3,-2,2.0
+pairs mass_gt12,ZMM,P2,254,237,250,16,3,13,4.28
+pairs mass_gt12,ZMM,P2W,254,237,250,16,3,13,4.28
+pairs mass_gt12,ZMM,P3,254,237,250,16,3,13,4.28
+pairs mass_gt12,ZMM,P3W,254,237,250,16,3,13,4.28
+fakes,MinBias,M1,851,259,112,,,-147,14.87
+real,MinBias,M1,851,199,215,,,16,5.66
+fakes,MinBias,M1W,851,259,104,,,-155,15.07
+real,MinBias,M1W,851,199,215,,,16,5.66
+fakes,MinBias,M2,851,259,206,,,-53,16.82
+real,MinBias,M2,851,199,226,,,27,6.71
+fakes,MinBias,M2W,851,259,132,,,-127,15.52
+real,MinBias,M2W,851,199,226,,,27,6.71
+fakes,MinBias,M3,851,259,349,,,90,21.86
+real,MinBias,M3,851,199,232,,,33,7.28
+fakes,MinBias,M3W,851,259,171,,,-88,16.49
+real,MinBias,M3W,851,199,232,,,33,7.28
+fakes,MinBias,M4,851,259,179,,,-80,17.15
+real,MinBias,M4,851,199,212,,,13,7.55
+fakes,MinBias,M4W,851,259,106,,,-153,16.09
+real,MinBias,M4W,851,199,211,,,12,7.48
+events pair,MinBias,P1,851,61,18,4,47,-43,6.99
+events pair,MinBias,P1W,851,61,17,4,48,-44,7.05
+events pair,MinBias,P2,851,61,62,43,42,1,9.22
+events pair,MinBias,P2W,851,61,35,20,46,-26,8.08
+events pair,MinBias,P3,851,61,104,81,38,43,10.81
+events pair,MinBias,P3W,851,61,53,35,43,-8,8.83
+events charge_dz,MinBias,P1,851,7,3,0,4,-4,2.0
+events charge_dz,MinBias,P1W,851,7,3,0,4,-4,2.0
+events charge_dz,MinBias,P2,851,7,11,8,4,4,3.46
+events charge_dz,MinBias,P2W,851,7,6,3,4,-1,2.65
+events charge_dz,MinBias,P3,851,7,16,13,4,9,4.11
+events charge_dz,MinBias,P3W,851,7,6,3,4,-1,2.65

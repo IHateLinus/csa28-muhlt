@@ -1,0 +1,2 @@
+recheck after code edit, different: 0
+segments 1178111 chamber missing in chambers.csv 0 station or ring different from ntuple 0 hasphi segments and those at 0 or <=-998 by det {1: [63020, np.int64(2901)], 2: [1112134, np.int64(0)]}
