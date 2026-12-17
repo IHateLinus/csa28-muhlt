@@ -1,0 +1,4 @@
+GUN1 compared 4800 disagree 0
+GUN2 compared 6000 disagree 0
+MinBias events 5500 compared 600
+TOTAL compared 6600 disagreements 0

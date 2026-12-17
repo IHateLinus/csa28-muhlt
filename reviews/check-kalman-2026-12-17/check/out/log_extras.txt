@@ -1,0 +1,67 @@
+== GUN1 rows of B residual in bins of A residual, all muons pT>10, odd
+A resid -9.0..-1.0 n 190 med A -1.743 med B -0.984 med D -0.064  err B 0.113
+A resid -1.0..-0.6 n 303 med A -0.754 med B -0.392 med D -0.155  err B 0.023
+A resid -0.6..-0.3 n 519 med A -0.427 med B -0.154 med D -0.086  err B 0.013
+A resid -0.3..-0.1 n 428 med A -0.195 med B -0.022 med D 0.013  err B 0.013
+A resid -0.1..0.1 n 425 med A -0.005 med B 0.068 med D 0.082  err B 0.012
+A resid 0.1..0.3 n 295 med A 0.183 med B 0.196 med D 0.187  err B 0.013
+A resid 0.3..0.6 n 206 med A 0.422 med B 0.282 med D 0.255  err B 0.023
+A resid 0.6..1.0 n 100 med A 0.749 med B 0.422 med D 0.311  err B 0.061
+A resid 1.0..9.0 n 200 med A 2.040 med B 0.809 med D 0.377  err B 0.155
+signed dxy test: k-k_true vs signed dxy, odd, |tp_pt|>5
+all 3627 A slope 0.27 +- 0.13 e-4/cm; B slope 0.10 +- 0.11 e-4/cm; D slope -0.09 +- 0.10 e-4/cm
+    A median dk x1e3 in sd bins -50,-20,-5,0,5,20,50: [np.float64(-1.32), np.float64(1.11), np.float64(0.44), np.float64(0.56), np.float64(0.68), np.float64(0.83)]
+    B median dk x1e3 in sd bins -50,-20,-5,0,5,20,50: [np.float64(-0.12), np.float64(0.76), np.float64(0.52), np.float64(1.13), np.float64(-0.0), np.float64(1.0)]
+    D median dk x1e3 in sd bins -50,-20,-5,0,5,20,50: [np.float64(0.73), np.float64(0.2), np.float64(0.28), np.float64(-0.46), np.float64(-0.24), np.float64(0.17)]
+barrel 1302 A slope 0.18 +- 0.16 e-4/cm; B slope 0.14 +- 0.16 e-4/cm; D slope -0.05 +- 0.15 e-4/cm
+    A median dk x1e3 in sd bins -50,-20,-5,0,5,20,50: [np.float64(-0.68), np.float64(1.01), np.float64(-0.23), np.float64(0.82), np.float64(-0.05), np.float64(1.11)]
+    B median dk x1e3 in sd bins -50,-20,-5,0,5,20,50: [np.float64(-0.8), np.float64(0.67), np.float64(-0.52), np.float64(2.71), np.float64(-0.58), np.float64(2.14)]
+    D median dk x1e3 in sd bins -50,-20,-5,0,5,20,50: [np.float64(0.11), np.float64(0.87), np.float64(-2.04), np.float64(0.98), np.float64(0.07), np.float64(0.38)]
+overlap 636 A slope -0.23 +- 0.33 e-4/cm; B slope 0.14 +- 0.26 e-4/cm; D slope -0.24 +- 0.23 e-4/cm
+    A median dk x1e3 in sd bins -50,-20,-5,0,5,20,50: [np.float64(-1.05), np.float64(-0.11), np.float64(0.07), np.float64(-1.72), np.float64(-0.96), np.float64(-0.8)]
+    B median dk x1e3 in sd bins -50,-20,-5,0,5,20,50: [np.float64(-0.54), np.float64(0.64), np.float64(0.97), np.float64(-1.49), np.float64(-0.42), np.float64(-0.49)]
+    D median dk x1e3 in sd bins -50,-20,-5,0,5,20,50: [np.float64(-1.15), np.float64(0.8), np.float64(0.52), np.float64(-1.34), np.float64(-1.89), np.float64(-0.85)]
+endcap 1689 A slope 0.60 +- 0.24 e-4/cm; B slope 0.06 +- 0.19 e-4/cm; D slope -0.03 +- 0.16 e-4/cm
+    A median dk x1e3 in sd bins -50,-20,-5,0,5,20,50: [np.float64(-3.23), np.float64(1.78), np.float64(0.84), np.float64(1.75), np.float64(4.27), np.float64(1.71)]
+    B median dk x1e3 in sd bins -50,-20,-5,0,5,20,50: [np.float64(0.67), np.float64(1.17), np.float64(0.4), np.float64(-0.09), np.float64(1.37), np.float64(0.25)]
+    D median dk x1e3 in sd bins -50,-20,-5,0,5,20,50: [np.float64(1.56), np.float64(-0.76), np.float64(1.14), np.float64(0.09), np.float64(0.22), np.float64(0.53)]
+readings GUN1 odd, found / >20:
+  A several objects 175 | >20 highest 2034 nearest 2001 | dr median,99% [0.1979 0.4772]
+  B several objects 175 | >20 highest 2007 nearest 1970 | dr median,99% [0.1979 0.4767]
+  D several objects 5 | >20 highest 1916 nearest 1916 | dr median,99% [0.0365 0.405 ]
+  cone 0.2 {'A': np.int64(2030), 'B': np.int64(2028), 'D': np.int64(3885)} {'A': np.int64(980), 'B': np.int64(972), 'D': np.int64(1901)}
+  cone 0.3 {'A': np.int64(3188), 'B': np.int64(3186), 'D': np.int64(4044)} {'A': np.int64(1588), 'B': np.int64(1567), 'D': np.int64(1912)}
+equal feed-up cuts (even) {'A': np.float64(19.608631569491415), 'B': np.float64(14.950275384072574), 'D': np.float64(13.11667985147005)}
+   true 5-15 1376 {'A': np.int64(152), 'B': np.int64(170), 'D': np.int64(143)} B-A +18+-10.9 D-A -9+-13.7 D-B -27+-11.5
+   true 20-30 746 {'A': np.int64(527), 'B': np.int64(638), 'D': np.int64(682)} B-A +111+-11.3 D-A +155+-14.0 D-B +44+-10.2
+   true 30-100 1432 {'A': np.int64(1228), 'B': np.int64(1295), 'D': np.int64(1307)} B-A +67+-9.5 D-A +79+-14.0 D-B +12+-12.6
+D nhits==0 26 their pT pct [10.1212 11.3847 13.571 ] pT>1000 21
+D without nhits 0: found 4149 >20 1916
+found by A, no B: 4 odd
+A share |x-1|>1 odd 0.1317
+B share |x-1|>1 odd 0.0931
+== GUN2 rows of B residual in bins of A residual, all muons pT>10, odd
+A resid -9.0..-1.0 n 113 med A -1.573 med B -1.148 med D -0.071  err B 0.169
+A resid -1.0..-0.6 n 191 med A -0.718 med B -0.395 med D -0.195  err B 0.030
+A resid -0.6..-0.3 n 472 med A -0.427 med B -0.170 med D -0.123  err B 0.012
+A resid -0.3..-0.1 n 485 med A -0.198 med B -0.042 med D -0.034  err B 0.010
+A resid -0.1..0.1 n 440 med A -0.001 med B 0.051 med D 0.061  err B 0.009
+A resid 0.1..0.3 n 408 med A 0.189 med B 0.178 med D 0.189  err B 0.010
+A resid 0.3..0.6 n 267 med A 0.406 med B 0.303 med D 0.293  err B 0.016
+A resid 0.6..1.0 n 120 med A 0.759 med B 0.466 med D 0.306  err B 0.047
+A resid 1.0..9.0 n 170 med A 2.010 med B 0.644 med D 0.337  err B 0.106
+readings GUN2 odd, found / >20:
+  A several objects 20 | >20 highest 1698 nearest 1697 | dr median,99% [0.0118 0.1889]
+  B several objects 19 | >20 highest 1658 nearest 1658 | dr median,99% [0.0118 0.1894]
+  D several objects 4 | >20 highest 1609 nearest 1609 | dr median,99% [0.0312 0.371 ]
+  cone 0.2 {'A': np.int64(3288), 'B': np.int64(3282), 'D': np.int64(3187)} {'A': np.int64(1694), 'B': np.int64(1655), 'D': np.int64(1595)}
+  cone 0.3 {'A': np.int64(3303), 'B': np.int64(3297), 'D': np.int64(3255)} {'A': np.int64(1697), 'B': np.int64(1658), 'D': np.int64(1604)}
+equal feed-up cuts (even) {'A': np.float64(19.91249674105766), 'B': np.float64(17.087182221128643), 'D': np.float64(15.057802166756298)}
+   true 5-15 870 {'A': np.int64(89), 'B': np.int64(72), 'D': np.int64(83)} B-A -17+-8.4 D-A -6+-9.6 D-B +11+-8.5
+   true 20-30 922 {'A': np.int64(649), 'B': np.int64(787), 'D': np.int64(833)} B-A +138+-13.4 D-A +184+-15.2 D-B +46+-10.9
+   true 30-100 928 {'A': np.int64(792), 'B': np.int64(855), 'D': np.int64(859)} B-A +63+-9.7 D-A +67+-12.0 D-B +4+-9.6
+D nhits==0 16 their pT pct [10.0123 11.2926 12.5794] pT>1000 6
+D without nhits 0: found 3323 >20 1609
+found by A, no B: 6 odd
+A share |x-1|>1 odd 0.0986
+B share |x-1|>1 odd 0.0707
