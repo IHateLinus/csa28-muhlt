@@ -1,0 +1,11 @@
+GUN1 tp eta,phi 9000 distinct 9000 max repeat 1
+GUN1 tp pt,eta,phi,vx 9000 distinct 9000 max repeat 1
+GUN1 tp vx,vy 9000 distinct 9000 max repeat 1
+GUN2 tp eta,phi 7200 distinct 7200 max repeat 1
+GUN2 tp pt,eta,phi,vx 7200 distinct 7200 max repeat 1
+GUN2 tp vx,vy 7200 distinct 3600 max repeat 2
+MinBias events 5500 distinct bx0 pileup lists 5491 multiplicity [   0 5482    9]
+form0 candidates 2969 distinct eta,phi,kA 2969 [   0 2969]
+events with a form0 candidate 2112
+tp muon pt>2 in 22 events
+bx0 pumu 441822 distinct 253301 max repeat 7

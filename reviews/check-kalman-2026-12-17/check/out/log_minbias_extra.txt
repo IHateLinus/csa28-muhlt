@@ -1,0 +1,87 @@
+bx0 pumu pT>2 6254 per event 1.1370909090909092 distinct 3587
+form 0 cands matched to pumu 1797 distinct true muons 993
+form 1 cands matched to pumu 1026 distinct true muons 550
+chance real match, form0 0.01916470191983833
+not real form0 near other bx pT>2 0.121 chance 0.095 1168
+not real form0 near bx0 0.5-2 0.918 chance 0.6 1168
+form0 pass 1 A > 10 cands 58 true pT 16/50/84 [ 2.6441  4.8482 13.2793] true pT>5: 28
+form0 pass 2 A > 10 cands 10 true pT 16/50/84 [2.2926 2.664  4.3922] true pT>5: 2
+form0 pass 1 A > 20 cands 27 true pT 16/50/84 [ 2.6441  4.2671 23.9568] true pT>10: 8
+form0 pass 2 A > 20 cands 5 true pT 16/50/84 [2.3713 2.8221 4.7937] true pT>10: 0
+form0 pass 1 A > 30 cands 17 true pT 16/50/84 [ 2.6378  3.17   14.9183] true pT>15: 2
+form0 pass 2 A > 30 cands 5 true pT 16/50/84 [2.3713 2.8221 4.7937] true pT>15: 0
+form0 pass 1 B > 10 cands 50 true pT 16/50/84 [ 2.7995  5.27   14.1613] true pT>5: 27
+form0 pass 2 B > 10 cands 17 true pT 16/50/84 [2.1395 2.302  4.0736] true pT>5: 3
+form0 pass 1 B > 20 cands 26 true pT 16/50/84 [ 2.6378  4.2748 25.6784] true pT>10: 7
+form0 pass 2 B > 20 cands 10 true pT 16/50/84 [2.1379 2.2314 4.3557] true pT>10: 0
+form0 pass 1 B > 30 cands 22 true pT 16/50/84 [ 2.616   4.2546 11.9232] true pT>15: 2
+form0 pass 2 B > 30 cands 9 true pT 16/50/84 [2.1498 2.302  4.7938] true pT>15: 0
+look-alike candidate pairs in different events 1042 of which not real 394 chance 28
+clusters 4650 largest 9
+[0, 1, 'any', 3, np.int64(878), np.int64(1015), np.int64(137), np.float64(16.28), np.float64(20.27), np.float64(29.63), np.float64(44.83), np.int64(514), np.int64(598)]
+[0, 1, 'any', 5, np.int64(337), np.int64(329), np.int64(-8), np.float64(12.49), np.float64(16.19), np.float64(18.36), np.float64(26.25), np.int64(209), np.int64(206)]
+[0, 1, 'any', 10, np.int64(82), np.int64(73), np.int64(-9), np.float64(7.81), np.float64(8.77), np.float64(9.06), np.float64(11.83), np.int64(59), np.int64(51)]
+[0, 1, 'any', 20, np.int64(43), np.int64(40), np.int64(-3), np.float64(5.74), np.float64(6.56), np.float64(6.56), np.float64(8.43), np.int64(32), np.int64(26)]
+[0, 1, 'any', 30, np.int64(31), np.int64(33), np.int64(2), np.float64(5.29), np.float64(6.48), np.float64(5.57), np.float64(7.0), np.int64(24), np.int64(22)]
+[0, 1, 'notreal', 3, np.int64(108), np.int64(137), np.int64(29), np.float64(8.89), np.float64(10.25), np.float64(10.39), np.float64(14.14), np.int64(75), np.int64(100)]
+[0, 1, 'notreal', 5, np.int64(44), np.int64(45), np.int64(1), np.float64(5.74), np.float64(6.56), np.float64(6.63), np.float64(8.25), np.int64(33), np.int64(38)]
+[0, 1, 'notreal', 10, np.int64(25), np.int64(23), np.int64(-2), np.float64(4.47), np.float64(5.48), np.float64(5.0), np.float64(6.24), np.int64(19), np.int64(18)]
+[0, 1, 'notreal', 20, np.int64(16), np.int64(14), np.int64(-2), np.float64(3.74), np.float64(4.69), np.float64(4.0), np.float64(4.9), np.int64(13), np.int64(10)]
+[0, 1, 'notreal', 30, np.int64(14), np.int64(11), np.int64(-3), np.float64(3.32), np.float64(4.36), np.float64(3.74), np.float64(4.69), np.int64(11), np.int64(7)]
+[0, 2, 'any', 3, np.int64(235), np.int64(398), np.int64(163), np.float64(15.0), np.float64(19.05), np.float64(15.33), np.float64(19.0), np.int64(181), np.int64(301)]
+[0, 2, 'any', 5, np.int64(100), np.int64(159), np.int64(59), np.float64(9.95), np.float64(11.45), np.float64(10.0), np.float64(11.49), np.int64(86), np.int64(134)]
+[0, 2, 'any', 10, np.int64(55), np.int64(77), np.int64(22), np.float64(6.78), np.float64(7.35), np.float64(7.42), np.float64(8.19), np.int64(50), np.int64(69)]
+[0, 2, 'any', 20, np.int64(29), np.int64(47), np.int64(18), np.float64(5.29), np.float64(5.48), np.float64(5.39), np.float64(5.74), np.int64(27), np.int64(41)]
+[0, 2, 'any', 30, np.int64(22), np.int64(38), np.int64(16), np.float64(4.69), np.float64(4.9), np.float64(4.69), np.float64(5.1), np.int64(20), np.int64(34)]
+[0, 2, 'notreal', 3, np.int64(164), np.int64(300), np.int64(136), np.float64(13.42), np.float64(16.79), np.float64(12.81), np.float64(15.3), np.int64(134), np.int64(237)]
+[0, 2, 'notreal', 5, np.int64(71), np.int64(122), np.int64(51), np.float64(8.54), np.float64(9.43), np.float64(8.43), np.float64(9.43), np.int64(63), np.int64(107)]
+[0, 2, 'notreal', 10, np.int64(45), np.int64(60), np.int64(15), np.float64(5.92), np.float64(6.4), np.float64(6.71), np.float64(7.42), np.int64(41), np.int64(55)]
+[0, 2, 'notreal', 20, np.int64(24), np.int64(37), np.int64(13), np.float64(4.58), np.float64(4.58), np.float64(4.9), np.float64(5.1), np.int64(23), np.int64(33)]
+[0, 2, 'notreal', 30, np.int64(17), np.int64(29), np.int64(12), np.float64(4.0), np.float64(4.0), np.float64(4.12), np.float64(4.36), np.int64(16), np.int64(27)]
+[0, 'either', 'any', 3, np.int64(1063), np.int64(1316), np.int64(253), np.float64(20.22), np.float64(25.9), np.float64(32.6), np.float64(48.3), np.int64(649), np.int64(809)]
+[0, 'either', 'any', 5, np.int64(428), np.int64(479), np.int64(51), np.float64(15.46), np.float64(19.05), np.float64(20.69), np.float64(28.95), np.int64(281), np.int64(323)]
+[0, 'either', 'any', 10, np.int64(135), np.int64(149), np.int64(14), np.float64(10.2), np.float64(11.22), np.float64(11.62), np.float64(14.46), np.int64(106), np.int64(119)]
+[0, 'either', 'any', 20, np.int64(72), np.int64(87), np.int64(15), np.float64(7.68), np.float64(8.43), np.float64(8.49), np.float64(10.3), np.int64(58), np.int64(67)]
+[0, 'either', 'any', 30, np.int64(53), np.int64(71), np.int64(18), np.float64(7.07), np.float64(8.12), np.float64(7.28), np.float64(8.66), np.int64(44), np.int64(56)]
+[0, 'either', 'notreal', 3, np.int64(268), np.int64(422), np.int64(154), np.float64(15.43), np.float64(18.87), np.float64(16.37), np.float64(21.21), np.int64(203), np.int64(320)]
+[0, 'either', 'notreal', 5, np.int64(114), np.int64(165), np.int64(51), np.float64(10.25), np.float64(11.45), np.float64(10.68), np.float64(12.81), np.int64(94), np.int64(142)]
+[0, 'either', 'notreal', 10, np.int64(70), np.int64(83), np.int64(13), np.float64(7.42), np.float64(8.43), np.float64(8.37), np.float64(9.9), np.int64(59), np.int64(73)]
+[0, 'either', 'notreal', 20, np.int64(40), np.int64(51), np.int64(11), np.float64(5.92), np.float64(6.56), np.float64(6.32), np.float64(7.07), np.int64(36), np.int64(43)]
+[0, 'either', 'notreal', 30, np.int64(31), np.int64(40), np.int64(9), np.float64(5.2), np.float64(5.92), np.float64(5.57), np.float64(6.4), np.int64(27), np.int64(34)]
+[1, 1, 'any', 3, np.int64(332), np.int64(431), np.int64(99), np.float64(14.25), np.float64(17.35), np.float64(18.22), np.float64(26.19), np.int64(212), np.int64(275)]
+[1, 1, 'any', 5, np.int64(101), np.int64(107), np.int64(6), np.float64(8.12), np.float64(9.49), np.float64(10.05), np.float64(13.38), np.int64(71), np.int64(75)]
+[1, 1, 'any', 10, np.int64(39), np.int64(38), np.int64(-1), np.float64(5.74), np.float64(6.24), np.float64(6.24), np.float64(8.06), np.int64(29), np.int64(27)]
+[1, 1, 'any', 20, np.int64(25), np.int64(24), np.int64(-1), np.float64(4.36), np.float64(4.58), np.float64(5.0), np.float64(6.4), np.int64(19), np.int64(17)]
+[1, 1, 'any', 30, np.int64(21), np.int64(20), np.int64(-1), np.float64(4.12), np.float64(5.2), np.float64(4.58), np.float64(5.92), np.int64(16), np.int64(13)]
+[1, 1, 'notreal', 3, np.int64(93), np.int64(121), np.int64(28), np.float64(8.6), np.float64(9.7), np.float64(9.64), np.float64(13.0), np.int64(66), np.int64(88)]
+[1, 1, 'notreal', 5, np.int64(42), np.int64(43), np.int64(1), np.float64(5.57), np.float64(6.4), np.float64(6.48), np.float64(8.12), np.int64(31), np.int64(36)]
+[1, 1, 'notreal', 10, np.int64(24), np.int64(23), np.int64(-1), np.float64(4.36), np.float64(5.39), np.float64(4.9), np.float64(6.16), np.int64(18), np.int64(18)]
+[1, 1, 'notreal', 20, np.int64(16), np.int64(14), np.int64(-2), np.float64(3.74), np.float64(4.69), np.float64(4.0), np.float64(4.9), np.int64(13), np.int64(10)]
+[1, 1, 'notreal', 30, np.int64(14), np.int64(11), np.int64(-3), np.float64(3.32), np.float64(4.36), np.float64(3.74), np.float64(4.69), np.int64(11), np.int64(7)]
+[1, 2, 'any', 3, np.int64(226), np.int64(371), np.int64(145), np.float64(14.46), np.float64(17.75), np.float64(15.03), np.float64(18.71), np.int64(173), np.int64(286)]
+[1, 2, 'any', 5, np.int64(101), np.int64(157), np.int64(56), np.float64(9.8), np.float64(11.31), np.float64(10.05), np.float64(11.62), np.int64(86), np.int64(131)]
+[1, 2, 'any', 10, np.int64(54), np.int64(75), np.int64(21), np.float64(6.71), np.float64(7.28), np.float64(7.35), np.float64(8.12), np.int64(49), np.int64(67)]
+[1, 2, 'any', 20, np.int64(28), np.int64(46), np.int64(18), np.float64(5.29), np.float64(5.48), np.float64(5.29), np.float64(5.66), np.int64(26), np.int64(40)]
+[1, 2, 'any', 30, np.int64(21), np.int64(37), np.int64(16), np.float64(4.69), np.float64(4.9), np.float64(4.58), np.float64(5.0), np.int64(19), np.int64(33)]
+[1, 2, 'notreal', 3, np.int64(164), np.int64(288), np.int64(124), np.float64(13.04), np.float64(15.75), np.float64(12.81), np.float64(15.36), np.int64(133), np.int64(231)]
+[1, 2, 'notreal', 5, np.int64(72), np.int64(122), np.int64(50), np.float64(8.49), np.float64(9.38), np.float64(8.49), np.float64(9.59), np.int64(63), np.int64(106)]
+[1, 2, 'notreal', 10, np.int64(45), np.int64(60), np.int64(15), np.float64(5.92), np.float64(6.4), np.float64(6.71), np.float64(7.42), np.int64(41), np.int64(55)]
+[1, 2, 'notreal', 20, np.int64(24), np.int64(37), np.int64(13), np.float64(4.58), np.float64(4.58), np.float64(4.9), np.float64(5.1), np.int64(23), np.int64(33)]
+[1, 2, 'notreal', 30, np.int64(17), np.int64(29), np.int64(12), np.float64(4.0), np.float64(4.0), np.float64(4.12), np.float64(4.36), np.int64(16), np.int64(27)]
+[1, 'either', 'any', 3, np.int64(534), np.int64(750), np.int64(216), np.float64(18.92), np.float64(23.32), np.float64(23.11), np.float64(31.97), np.int64(361), np.int64(510)]
+[1, 'either', 'any', 5, np.int64(200), np.int64(262), np.int64(62), np.float64(12.41), np.float64(14.35), np.float64(14.14), np.float64(18.0), np.int64(152), np.int64(201)]
+[1, 'either', 'any', 10, np.int64(93), np.int64(113), np.int64(20), np.float64(8.83), np.float64(9.59), np.float64(9.64), np.float64(11.62), np.int64(77), np.int64(94)]
+[1, 'either', 'any', 20, np.int64(53), np.int64(70), np.int64(17), np.float64(6.86), np.float64(7.14), np.float64(7.28), np.float64(8.54), np.int64(45), np.int64(57)]
+[1, 'either', 'any', 30, np.int64(42), np.int64(57), np.int64(15), np.float64(6.24), np.float64(7.14), np.float64(6.48), np.float64(7.75), np.int64(35), np.int64(46)]
+[1, 'either', 'notreal', 3, np.int64(254), np.int64(398), np.int64(144), np.float64(15.03), np.float64(17.78), np.float64(15.94), np.float64(20.54), np.int64(194), np.int64(306)]
+[1, 'either', 'notreal', 5, np.int64(114), np.int64(164), np.int64(50), np.float64(10.1), np.float64(11.31), np.float64(10.68), np.float64(12.88), np.int64(93), np.int64(140)]
+[1, 'either', 'notreal', 10, np.int64(69), np.int64(83), np.int64(14), np.float64(7.35), np.float64(8.37), np.float64(8.31), np.float64(9.85), np.int64(58), np.int64(73)]
+[1, 'either', 'notreal', 20, np.int64(40), np.int64(51), np.int64(11), np.float64(5.92), np.float64(6.56), np.float64(6.32), np.float64(7.07), np.int64(36), np.int64(43)]
+[1, 'either', 'notreal', 30, np.int64(31), np.int64(40), np.int64(9), np.float64(5.2), np.float64(5.92), np.float64(5.57), np.float64(6.4), np.int64(27), np.int64(34)]
+event pairs with the same bx0 list [[(np.int64(100), np.int64(9902)), (np.int64(849), np.int64(84848)), 74], [(np.int64(178), np.int64(17720)), (np.int64(32), np.int64(3174)), 82], [(np.int64(692), np.int64(69107)), (np.int64(601), np.int64(60014)), 96], [(np.int64(36), np.int64(3571)), (np.int64(767), np.int64(76686)), 87], [(np.int64(721), np.int64(72031)), (np.int64(513), np.int64(51276)), 85], [(np.int64(280), np.int64(27942)), (np.int64(222), np.int64(22150)), 53], [(np.int64(280), np.int64(27962)), (np.int64(323), np.int64(32211)), 90], [(np.int64(756), np.int64(75513)), (np.int64(810), np.int64(80940)), 66], [(np.int64(72), np.int64(7149)), (np.int64(630), np.int64(62969)), 76]]
+l1sa events 431 pT>10 cands l1sa eta
+l1sa per event [5069  155  220   28   28]
+form 0 pass2 B>20 & A<20: pT A pct [ 2.      2.      3.7651 11.8388] |eta| pct [2.0487 2.1646 2.2845 2.3471 2.3818] 23
+form 1 pass2 B>20 & A<20: pT A pct [ 2.      2.      3.7651 11.8388] |eta| pct [2.0487 2.1646 2.2845 2.3471 2.3818] 23
+sign flips A to B: pass1 0.03000517330574237 pass2 0.062135922330097085
+cap kA .5 form0 478 B>3 among 96
