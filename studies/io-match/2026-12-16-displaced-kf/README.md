@@ -11,3 +11,6 @@ Odd events, 20 GeV cut, true pT 30 to 100, dxy 20 to 50 cm, best pair / all stat
 Endcap right charge, dxy 20 to 50, pT 30 to 100, 0.69 / 0.84 / 0.90. Half width of q/pT 229% / 131% / 60%.
 MinBias left by tracks with L1 standalone, above 5 GeV, 1 event of 5500 for both. Without the L1 match above 20 GeV 43 with the best pair, 53 with all stations (pass 1 or pass 2).
 The free q/pT stays 20 to 30% low above 30 GeV. out/shift.log, the bending tables agree with the muons within errors, so they are not the cause. Cause not found.
+
+Prompt gun, 2 to 40 GeV, no pileup, 3600 events, odd (out/count-prompt.log), 20 GeV cut. True 30-40 GeV, 928 muons, ours beam 893, ours free all stations 792, Kalman with beam spot 904, Kalman displaced 826. True 10-20 GeV, 870 muons, 139 / 237 / 83 / 130. Release level 2 is on the released L1 tracker muons, which lose the barrel, so it is no fair reference here.
+MinBias, 5500 events, pileup 200, offline on the same events (out/kfrate.log). Events with a candidate above 20 GeV and no track of ours, no L1 match, ours 53, offline displaced 620. With an L1 standalone muon within 0.3, 1 and 0. Above 10 GeV 93 and 3532, with L1 1 and 9. Offline as produced, no quality or time cut, ours with its chi2 and 12.5 ns cuts. Ours is built from the segments our tracks leave, for offline a track of ours within 0.3 is vetoed.

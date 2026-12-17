@@ -1,0 +1,50 @@
+events ntuple 5500 offline 5500 offline tracks 92449 joined 92449
+kind | muons | L1 | cut | events | no real muon near
+kf beam | all | no | 3 | 4500 | 4281
+kf beam | all | no | 5 | 3181 | 2980
+kf beam | all | no | 10 | 1526 | 1449
+kf beam | all | no | 20 | 857 | 831
+kf beam | all | yes | 3 | 71 | 7
+kf beam | all | yes | 5 | 70 | 6
+kf beam | all | yes | 10 | 43 | 4
+kf beam | all | yes | 20 | 9 | 3
+kf beam | left by tracks | no | 3 | 4371 | 4281
+kf beam | left by tracks | no | 5 | 3057 | 2980
+kf beam | left by tracks | no | 10 | 1493 | 1449
+kf beam | left by tracks | no | 20 | 850 | 831
+kf beam | left by tracks | yes | 3 | 18 | 7
+kf beam | left by tracks | yes | 5 | 18 | 6
+kf beam | left by tracks | yes | 10 | 12 | 4
+kf beam | left by tracks | yes | 20 | 4 | 3
+kf | all | no | 3 | 5140 | 5033
+kf | all | no | 5 | 4339 | 4198
+kf | all | no | 10 | 2600 | 2500
+kf | all | no | 20 | 1656 | 1583
+kf | all | yes | 3 | 96 | 21
+kf | all | yes | 5 | 94 | 21
+kf | all | yes | 10 | 49 | 15
+kf | all | yes | 20 | 24 | 8
+kf | left by tracks | no | 3 | 5091 | 5031
+kf | left by tracks | no | 5 | 4282 | 4196
+kf | left by tracks | no | 10 | 2578 | 2500
+kf | left by tracks | no | 20 | 1638 | 1582
+kf | left by tracks | yes | 3 | 40 | 21
+kf | left by tracks | yes | 5 | 40 | 21
+kf | left by tracks | yes | 10 | 27 | 15
+kf | left by tracks | yes | 20 | 13 | 8
+kfd | all | no | 3 | 5185 | 5125
+kfd | all | no | 5 | 4619 | 4546
+kfd | all | no | 10 | 3550 | 3478
+kfd | all | no | 20 | 631 | 600
+kfd | all | yes | 3 | 67 | 13
+kfd | all | yes | 5 | 57 | 10
+kfd | all | yes | 10 | 27 | 5
+kfd | all | yes | 20 | 7 | 0
+kfd | left by tracks | no | 3 | 5155 | 5125
+kfd | left by tracks | no | 5 | 4585 | 4546
+kfd | left by tracks | no | 10 | 3532 | 3478
+kfd | left by tracks | no | 20 | 620 | 600
+kfd | left by tracks | yes | 3 | 26 | 13
+kfd | left by tracks | yes | 5 | 17 | 10
+kfd | left by tracks | yes | 10 | 9 | 5
+kfd | left by tracks | yes | 20 | 0 | 0

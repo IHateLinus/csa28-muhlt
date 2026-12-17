@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 16 Dec 2026 17:46 PT. START HERE and the 16 Dec session are current. Everything below them is history.
+Last updated: 16 Dec 2026 18:08 PT. START HERE and the 16 Dec session are current. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -62,6 +62,7 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - 15:42 PT both results in, NOT CHECKED. Gun to 50 cm, 8648 muons, release 4, global tracks 316, standalone 7213, standalone with L1 standalone match 4613 (studies/io-match/2026-12-16-displaced). Free pT (studies/io-match/2026-12-16-free-pt), prompt barrel 10-30 GeV half width 31% against 9% with the beam line, displaced dxy 20-50 cm and true pT above 30 GeV, 1227 of 1424 pass 20 GeV against 221. Endcap above 10 GeV poor. OPEN, his word, keep both pT values, beam line pT for prompt, free pT for displaced. Timing and slides still to do.
 - 17:30 PT DECIDED by A. Yagil, his message of the afternoon, "we should absolutely use the offline displaced as benchmark", "on the 2 pT values. sure lets keep them", "as for the fit, we need to compare turn-on curves w KF ones", "can we add a more generalized pair finding and use it for displaced as a 2nd pass? using only leftover segments??". Study studies/io-match/2026-12-16-displaced-kf, NOT CHECKED, pass 2 and displaced gun done, MinBias offline and prompt gun running (/ceph/users/yagil/muhlt/displaced-kf, prompt-gun-2to40).
 - 17:46 PT DECIDED by A. Yagil, "fit all" (all stations of a candidate in one fit for the beam-free pT). Done, NOT CHECKED, same study folder, code/allfit.py. Endcap 279 to 297 of 403 above 20 GeV (true 30-100, dxy 20-50 cm, offline displaced 332), barrel and overlap unchanged.
+- 18:08 PT offline fakes and prompt turn-on done, NOT CHECKED, same folder, README. Nothing running. OPEN, his word: the CMSSW Kalman fit on the segments of our displaced candidates. NEXT: timing rerun with module v3, then slides.
 
 ## 15 Dec 2026 session (started 06:44 PT). History, then the 14 Dec handoff below
 - Overnight all fine. v13 production 170 ntuples (incl. 20 pion files). Copies lowpt v1-v3 all done. 06:00 rerun of the 4 post-fix studies rc=0, overall-eff now 150 files (all muon and MinBias files, pions not used), run-20261215-0607, committed 7dd0303. BsToMuMu union > 3 GeV 5846/7396 (was 1920/2427), NOT CHECKED for the added files.
