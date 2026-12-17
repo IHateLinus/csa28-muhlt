@@ -1,0 +1,97 @@
+half,start,option,region,pT_cut,Bs_muons,Bs_inout,Bs_added,ZMM_muons,ZMM_inout,ZMM_added,MinBias_inout_fake,added_fake,added_real,err_fake
+odd,L1 SA,keep,all,3,3720,2975,133,649,619,24,150,23,28,4.8
+odd,L1 SA,keep,barrel,3,1377,988,61,239,228,10,31,12,17,3.5
+odd,L1 SA,keep,overlap,3,694,513,42,108,101,4,27,2,4,1.4
+odd,L1 SA,keep,endcap,3,1649,1474,30,302,290,10,92,9,7,3.0
+odd,L1 SA,keep,all,5,3720,1731,76,649,615,24,12,3,13,1.7
+odd,L1 SA,keep,barrel,5,1377,652,36,239,227,10,5,0,10,0.0
+odd,L1 SA,keep,overlap,5,694,306,19,108,101,4,2,0,3,0.0
+odd,L1 SA,keep,endcap,5,1649,773,21,302,287,10,5,3,0,1.7
+odd,L1 SA,keep,all,10,3720,412,21,649,606,22,0,0,0,0.0
+odd,L1 SA,keep,barrel,10,1377,172,9,239,224,9,0,0,0,0.0
+odd,L1 SA,keep,overlap,10,694,74,4,108,101,3,0,0,0,0.0
+odd,L1 SA,keep,endcap,10,1649,166,8,302,281,10,0,0,0,0.0
+odd,L1 SA,keep,all,20,3720,43,10,649,553,19,0,0,0,0.0
+odd,L1 SA,keep,barrel,20,1377,20,5,239,201,7,0,0,0,0.0
+odd,L1 SA,keep,overlap,20,694,5,4,108,92,3,0,0,0,0.0
+odd,L1 SA,keep,endcap,20,1649,18,1,302,260,9,0,0,0,0.0
+odd,L1 SA,track,all,3,3720,2975,96,649,619,18,150,20,6,4.5
+odd,L1 SA,track,barrel,3,1377,988,43,239,228,8,31,16,3,4.0
+odd,L1 SA,track,overlap,3,694,513,29,108,101,1,27,2,1,1.4
+odd,L1 SA,track,endcap,3,1649,1474,24,302,290,9,92,2,2,1.4
+odd,L1 SA,track,all,5,3720,1731,43,649,615,18,12,6,1,2.4
+odd,L1 SA,track,barrel,5,1377,652,18,239,227,8,5,4,1,2.0
+odd,L1 SA,track,overlap,5,694,306,9,108,101,1,2,1,0,1.0
+odd,L1 SA,track,endcap,5,1649,773,16,302,287,9,5,1,0,1.0
+odd,L1 SA,track,all,10,3720,412,12,649,606,17,0,0,0,0.0
+odd,L1 SA,track,barrel,10,1377,172,3,239,224,7,0,0,0,0.0
+odd,L1 SA,track,overlap,10,694,74,3,108,101,1,0,0,0,0.0
+odd,L1 SA,track,endcap,10,1649,166,6,302,281,9,0,0,0,0.0
+odd,L1 SA,track,all,20,3720,43,3,649,553,17,0,0,0,0.0
+odd,L1 SA,track,barrel,20,1377,20,1,239,201,7,0,0,0,0.0
+odd,L1 SA,track,overlap,20,694,5,1,108,92,1,0,0,0,0.0
+odd,L1 SA,track,endcap,20,1649,18,1,302,260,9,0,0,0,0.0
+odd,L1 SA,track+keep,all,3,3720,2975,133,649,619,24,150,30,18,5.5
+odd,L1 SA,track+keep,barrel,3,1377,988,61,239,228,10,31,20,9,4.5
+odd,L1 SA,track+keep,overlap,3,694,513,42,108,101,4,27,4,3,2.0
+odd,L1 SA,track+keep,endcap,3,1649,1474,30,302,290,10,92,6,6,2.4
+odd,L1 SA,track+keep,all,5,3720,1731,79,649,615,24,12,7,9,2.6
+odd,L1 SA,track+keep,barrel,5,1377,652,37,239,227,10,5,4,7,2.0
+odd,L1 SA,track+keep,overlap,5,694,306,19,108,101,4,2,1,2,1.0
+odd,L1 SA,track+keep,endcap,5,1649,773,23,302,287,10,5,2,0,1.4
+odd,L1 SA,track+keep,all,10,3720,412,22,649,606,22,0,0,0,0.0
+odd,L1 SA,track+keep,barrel,10,1377,172,9,239,224,9,0,0,0,0.0
+odd,L1 SA,track+keep,overlap,10,694,74,5,108,101,3,0,0,0,0.0
+odd,L1 SA,track+keep,endcap,10,1649,166,8,302,281,10,0,0,0,0.0
+odd,L1 SA,track+keep,all,20,3720,43,9,649,553,20,0,0,0,0.0
+odd,L1 SA,track+keep,barrel,20,1377,20,5,239,201,7,0,0,0,0.0
+odd,L1 SA,track+keep,overlap,20,694,5,3,108,92,3,0,0,0,0.0
+odd,L1 SA,track+keep,endcap,20,1649,18,1,302,260,10,0,0,0,0.0
+odd,any,keep,all,3,3720,2975,271,649,619,28,150,77,112,8.9
+odd,any,keep,barrel,3,1377,988,91,239,228,10,31,22,21,4.7
+odd,any,keep,overlap,3,694,513,58,108,101,6,27,4,7,2.0
+odd,any,keep,endcap,3,1649,1474,122,302,290,12,92,51,84,7.1
+odd,any,keep,all,5,3720,1731,116,649,615,28,12,11,23,3.3
+odd,any,keep,barrel,5,1377,652,38,239,227,10,5,0,10,0.0
+odd,any,keep,overlap,5,694,306,24,108,101,6,2,0,3,0.0
+odd,any,keep,endcap,5,1649,773,54,302,287,12,5,11,10,3.3
+odd,any,keep,all,10,3720,412,27,649,606,26,0,4,1,2.0
+odd,any,keep,barrel,10,1377,172,10,239,224,9,0,0,0,0.0
+odd,any,keep,overlap,10,694,74,4,108,101,5,0,0,0,0.0
+odd,any,keep,endcap,10,1649,166,13,302,281,12,0,4,1,2.0
+odd,any,keep,all,20,3720,43,14,649,553,23,0,3,0,1.7
+odd,any,keep,barrel,20,1377,20,6,239,201,7,0,0,0,0.0
+odd,any,keep,overlap,20,694,5,4,108,92,5,0,0,0,0.0
+odd,any,keep,endcap,20,1649,18,4,302,260,11,0,3,0,1.7
+odd,any,track,all,3,3720,2975,208,649,619,22,150,47,13,7.0
+odd,any,track,barrel,3,1377,988,72,239,228,8,31,24,5,4.9
+odd,any,track,overlap,3,694,513,38,108,101,3,27,4,1,2.0
+odd,any,track,endcap,3,1649,1474,98,302,290,11,92,19,7,4.4
+odd,any,track,all,5,3720,1731,68,649,615,22,12,9,1,3.0
+odd,any,track,barrel,5,1377,652,20,239,227,8,5,4,1,2.0
+odd,any,track,overlap,5,694,306,13,108,101,3,2,1,0,1.0
+odd,any,track,endcap,5,1649,773,35,302,287,11,5,4,0,2.0
+odd,any,track,all,10,3720,412,15,649,606,21,0,0,0,0.0
+odd,any,track,barrel,10,1377,172,4,239,224,7,0,0,0,0.0
+odd,any,track,overlap,10,694,74,3,108,101,3,0,0,0,0.0
+odd,any,track,endcap,10,1649,166,8,302,281,11,0,0,0,0.0
+odd,any,track,all,20,3720,43,4,649,553,21,0,0,0,0.0
+odd,any,track,barrel,20,1377,20,1,239,201,7,0,0,0,0.0
+odd,any,track,overlap,20,694,5,1,108,92,3,0,0,0,0.0
+odd,any,track,endcap,20,1649,18,2,302,260,11,0,0,0,0.0
+odd,any,track+keep,all,3,3720,2975,272,649,619,28,150,86,61,9.6
+odd,any,track+keep,barrel,3,1377,988,93,239,228,10,31,31,12,5.6
+odd,any,track+keep,overlap,3,694,513,59,108,101,6,27,8,4,2.8
+odd,any,track+keep,endcap,3,1649,1474,120,302,290,12,92,47,45,7.0
+odd,any,track+keep,all,5,3720,1731,115,649,615,28,12,17,18,4.1
+odd,any,track+keep,barrel,5,1377,652,39,239,227,10,5,4,7,2.0
+odd,any,track+keep,overlap,5,694,306,26,108,101,6,2,1,2,1.0
+odd,any,track+keep,endcap,5,1649,773,50,302,287,12,5,12,9,3.5
+odd,any,track+keep,all,10,3720,412,26,649,606,26,0,4,1,2.0
+odd,any,track+keep,barrel,10,1377,172,10,239,224,9,0,0,0,0.0
+odd,any,track+keep,overlap,10,694,74,5,108,101,5,0,0,0,0.0
+odd,any,track+keep,endcap,10,1649,166,11,302,281,12,0,4,1,2.0
+odd,any,track+keep,all,20,3720,43,13,649,553,24,0,3,0,1.7
+odd,any,track+keep,barrel,20,1377,20,6,239,201,7,0,0,0,0.0
+odd,any,track+keep,overlap,20,694,5,3,108,92,5,0,0,0,0.0
+odd,any,track+keep,endcap,20,1649,18,4,302,260,12,0,3,0,1.7

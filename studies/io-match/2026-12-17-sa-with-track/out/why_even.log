@@ -1,0 +1,6 @@
+even BsToMuMu window only SA only 124 chance (phi + 90 deg) 0 {'right': 101, 'own track out of window, none taken': 15, 'no own track near': 7, 'own track out of window, other taken': 1}
+even BsToMuMu segments asked SA only 124 chance (phi + 90 deg) 0 {'right': 85, 'own track out of window, none taken': 16, 'own track has no segment': 16, 'no own track near': 7}
+even ZMM window only SA only 22 chance (phi + 90 deg) 0 {'right': 17, 'own track out of window, none taken': 4, 'no own track near': 1}
+even ZMM segments asked SA only 22 chance (phi + 90 deg) 0 {'right': 17, 'own track out of window, none taken': 4, 'no own track near': 1}
+even MinBias window only SA 55 real 35 true pT of these below 3: 2 | track found 32 above 3 GeV 29 real 9 not real 20 of which the SA was real 10
+even MinBias segments asked SA 55 real 35 true pT of these below 3: 2 | track found 22 above 3 GeV 22 real 8 not real 14 of which the SA was real 7
