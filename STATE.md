@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 17 Dec 2026 13:40 PT. The 17 Dec session is current, then START HERE and 16 Dec. Everything below them is history.
+Last updated: 17 Dec 2026 13:47 PT. The 17 Dec session is current, then START HERE and 16 Dec. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -62,6 +62,7 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - Read before 13:10 PT, his words "yes. freeze for now, do diplaced and show on its own  then we combine.", answering "Are you happy with the prompt design as it stands, so I can go to the displaced track?". [D] PROMPT DESIGN FROZEN as in studies/io-match/2026-12-17-prompt-no-l1. [D] Next displaced with its tracker track, shown on its own. Then prompt and displaced are combined.
 - 13:28 PT tracker track of displaced muons done, NOT CHECKED, studies/io-match/2026-12-17-displaced-track (README). 41% of our displaced muons with L1 get one, pT spread 36% to 21% (offline 21%, same muons), MinBias above 20 GeV stays 1 event. OPEN, barrel only 15%, cause not known, and wrong tracks at pileup 200. Slides decks/muhlt-displaced-design-2026-12-17-v3-draft (2 slides). NEXT after he has seen it, combine prompt and displaced.
 - Read before 13:40 PT, his words "v odd barrel tracks yield. check." and then "no / these are diplaced / its expected... / I got confused". [D] THE BARREL CHECK IS DROPPED, few tracker tracks for displaced barrel muons are expected. What was seen before stopping is in the README. OPEN, his word, freeze the displaced design and combine.
+- Read before 13:42 PT, his words "we maybe mostyly done w the design. collect all numbers and uopdate them as well as design as is now." and "review and see what you think". Done 13:47 PT. ALL CURRENT NUMBERS AND THE DESIGN ARE IN DESIGN.md (top folder), with what is checked. Slides decks/muhlt-design-2026-12-17-v1-draft (4 slides, 1 and 2 not read by a fresh reader). FOUND, NOT CHECKED, the prompt path keeps L1 standalone muons without an HLT track and so takes 63% of the displaced muons with half their pT. OPEN, his word, (1) send those to the displaced path, (2) one blind check of the final numbers.
 
 ## 16 Dec 2026 session (started 07:36 PT)
 - Read about 07:40 PT, his words "lets compare the release and ours on the fixed L1 and on the same events and check where we fail and release do better and understand why". Done 07:50, NOT CHECKED, studies/io-match/2026-12-16-release-only. Main cause, the release accepts one matched station and ours needs two. Diagnostic on odd events, one station in barrel and overlap and two in the endcap gives 2974 muons and 178 fakes, release 2927 and 259. OPEN, his choice, the station rule. It needs a test on even events and a blind recompute first.

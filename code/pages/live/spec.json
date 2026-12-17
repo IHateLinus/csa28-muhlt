@@ -1,21 +1,30 @@
 {
- "updated": "17 Dec 2026 13:30 PT",
+ "updated": "17 Dec 2026 13:47 PT",
  "items": [
   {
-   "title": "Displaced muon design, 2 slides",
-   "when": "17 Dec 2026 13:30 PT",
-   "status": "Draft v3. Release, L1 standalone and tracker track not checked",
+   "title": "Muon design as it is, prompt and displaced, 4 slides",
+   "when": "17 Dec 2026 13:47 PT",
+   "status": "Draft v1. New columns not checked",
    "bullets": [
-    "A tracker track is now added when found, for 41% of our displaced muons. The pT spread goes from 36% to 21%, offline has 21%.",
-    "The barrel gets few tracks, and wrong tracks at pileup 200 are not tested."
+    "Prompt, 86.0% of BsToMuMu muons and 7.1% fakes per MinBias event. Release 78.7% and 9.4%.",
+    "Displaced with L1 standalone, 66.4%. Release 0.1%.",
+    "Open. The prompt path takes 63% of the displaced muons with a wrong pT. A rule is needed."
    ],
    "images": [
     {
-     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-displaced-design-2026-12-17-v3-draft/render/01-displaced.png",
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-17-v1-draft/render/01-design.png",
+     "caption": "One muon design serves prompt muons, other users and displaced muons."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-17-v1-draft/render/02-prompt.png",
+     "caption": "We find more prompt muons than the release, with fewer fakes."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-17-v1-draft/render/03-displaced.png",
      "caption": "Requiring L1 standalone, we find 66% of muons displaced up to 50 cm."
     },
     {
-     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-displaced-design-2026-12-17-v3-draft/render/02-track.png",
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-17-v1-draft/render/04-track.png",
      "caption": "Adding tracker tracks cuts our pT spread from 36% to 21%, close to offline."
     }
    ]
