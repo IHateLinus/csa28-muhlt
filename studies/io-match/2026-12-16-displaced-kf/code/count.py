@@ -1,15 +1,16 @@
 """Muons found and passing a pT cut, ours against the Kalman fit of offline. NOT CHECKED. usage: count.py <label> <start below cm> <offline npz> <probe.root> ...
 True muon pT > 2, |eta| < 2.4, start r below the limit. An object belongs to the muon if it lies within dR 0.5 of its direction (two muons back to back, no pileup). ODD and EVEN are both stored, parity in column 6.
-pass 1 = today's standalone (windows with the beam line) on all segments, with the beam pT and with the free pT of gen.refit. pass 2 = gen.find on the segments that pass 1 left.
+pass 1 = today's standalone (windows with the beam line) on all segments, with the beam pT and with the free pT of gen.refit. 'pair' = best pair, 'all' = all stations (allfit.py). pass 2 = gen.find on the segments that pass 1 left.
 kf = standAloneMuons, kf beam = the same with the beam spot, kfd = displacedStandAloneMuons, l2 = level 2 of the release (beam spot, starts from the L1 tracker muon).
 Stored per muon and kind: highest pT in the cone (0 = none), q/pT of the nearest. L1 = an L1 standalone muon within dR 0.5 of the muon."""
-import uproot; from gen import *
-NM=['ours beam','ours free','ours free + pass 2','kf beam','kf','kfd','l2','pass 2 alone']
+import uproot; from allfit import *
+TA=dict(np.load(TF))
+NM=['ours beam','pair free + pass 2','all free + pass 2','kf beam','kf','kfd','l2','pass 2 alone']
 def rd(p,rmax,O,W2):
     a=uproot.open(p)['probe/t'].arrays(sorted(set(sa.BR)|set('lumi tp_q tp_vx tp_vy tp_vz l2_pt l2_eta l2_phi l2_q l1sa_pt l1sa_eta l1sa_phi'.split()))); n=len(a); S=geo(a,m.segments(a)); base=S['ok']&intime(a,S); rp=lambda b:np.repeat(np.arange(n),m.num(a[b]))
-    c,sg,ci=sa.build(S,np.where(base)[0],'support'); Z=refit(S,sg,ci,len(c)); used=np.zeros(len(base),bool); used[sg]=True; g,gs,_=find(S,np.where(base&~used)[0],W2)
+    c,sg,ci=sa.build(S,np.where(base)[0],'support'); Z=refit(S,sg,ci,len(c)); used=np.zeros(len(base),bool); used[sg]=True; g,gs,gc=find(S,np.where(base&~used)[0],W2); A1=fitall(S,sg,ci,len(c),Z,TA); A1[:,0]=np.where(np.isfinite(A1[:,0]),A1[:,0],Z[:,0]); A2=fitall(S,gs,gc,len(g),g[:,[1,2,7]],TA); A2=np.where(np.isfinite(A2[:,0]),A2[:,0],g[:,1]) if len(g) else np.zeros(0)
     key={(int(l),int(e)):x for x,(l,e) in enumerate(zip(a.lumi,a.evt))}; o=O['T']; oe=np.array([key.get((int(l),int(e)),-1) for l,e in o[:,:2]]); o,oe=o[oe>=0],oe[oe>=0]; kf=lambda k:np.c_[oe,o[:,4],o[:,5],o[:,6]/o[:,3]][o[:,2]==k]
-    fr=np.c_[c[:,0],c[:,4],c[:,5],Z[:,0]]; fr=fr[np.isfinite(fr[:,3])]; p2=g[:,[0,4,5,1]]; ob=[np.c_[c[:,0],c[:,4],c[:,5],c[:,1]],fr,np.r_[fr,p2],kf(1),kf(0),kf(2),np.c_[rp('l2_pt'),f(a.l2_eta),f(a.l2_phi),f(a.l2_q)/f(a.l2_pt)],p2]; l1=np.c_[rp('l1sa_pt'),f(a.l1sa_eta),f(a.l1sa_phi)]
+    fr=np.c_[c[:,0],c[:,4],c[:,5],Z[:,0]]; fr=fr[np.isfinite(fr[:,3])]; p2=np.c_[g[:,[0,4,5]],A2]; al=np.c_[c[:,0],c[:,4],c[:,5],A1[:,0]]; al=al[np.isfinite(al[:,3])]; ob=[np.c_[c[:,0],c[:,4],c[:,5],c[:,1]],np.r_[fr,g[:,[0,4,5,1]]],np.r_[al,p2],kf(1),kf(0),kf(2),np.c_[rp('l2_pt'),f(a.l2_eta),f(a.l2_phi),f(a.l2_q)/f(a.l2_pt)],p2]; l1=np.c_[rp('l1sa_pt'),f(a.l1sa_eta),f(a.l1sa_phi)]
     t=np.c_[rp('tp_pt'),f(a.tp_eta),f(a.tp_phi),f(a.tp_pt)]; vx,vy=f(a.tp_vx),f(a.tp_vy); d=-vx*np.sin(t[:,2])+vy*np.cos(t[:,2]); mu=np.where((t[:,3]>2)&(np.abs(t[:,1])<2.4)&(np.hypot(vx,vy)<rmax))[0]; q=f(a.tp_q); par=np.asarray(a.evt)%2; seg=np.c_[S['ev'],S['eta'],S['phi'],SID[S['st']]][base]; R=np.zeros((len(mu),8+2*len(ob)))
     for x,u in enumerate(mu):
         ev,e0,p0,pt=t[u]; near=lambda z:np.hypot(z[:,1]-e0,m.wrap(z[:,2]-p0)); z=seg[seg[:,0]==ev]; y=l1[l1[:,0]==ev]; R[x,:8]=pt,e0,q[u],d[u],np.hypot(vx[u],vy[u]),len(set(z[near(z)<.5][:,3])),par[int(ev)],(near(y)<.5).any()
