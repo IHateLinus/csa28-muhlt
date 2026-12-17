@@ -1,4 +1,4 @@
-# Three stations for the displaced standalone. 17 Dec 2026. NOT CHECKED
+# Three stations for the displaced standalone. 17 Dec 2026. CHECKED (reviews/check-three-stations-2026-12-17, not fully blind for the found totals)
 A. Yagil, 17 Dec, "use cone of 1 for displaced, wait with timing until we settle the missing oarts. thr three stations. check performance of both prompt and displaced". Definitions in code/count.py. Cone 1.0 in the displaced gun for ours and offline, 0.5 in the prompt gun. pT = one Kalman pass. Odd events.
 | | muons | now, 2 stations | pass 2 needs 3 | both passes need 3 | offline |
 |---|---|---|---|---|---|

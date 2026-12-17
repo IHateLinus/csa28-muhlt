@@ -1,4 +1,4 @@
-# Ours against offline, both with their inside-out part. 17 Dec 2026. NOT CHECKED
+# Ours against offline, both with their inside-out part. 17 Dec 2026. CHECKED (reviews/check-three-stations-2026-12-17, not fully blind for the found totals)
 A. Yagil, 17 Dec, "3 in 2nd pass OK. I want to see the comparison to offline that includes the in-out part." Definitions in code/compare.py. Guns without pileup, odd events, true pT > 3. Full offline muons rerun on the gun files with offmu_cfg.py (release settings), files in /ceph/users/yagil/muhlt/offmu-v1.
 | | muons | ours in-out | ours standalone | ours all | offline in-out, muons1stStep | offline tracker tracks incl. displacedMuons | offline standalone | offline all |
 |---|---|---|---|---|---|---|---|---|
