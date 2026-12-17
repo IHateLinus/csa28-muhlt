@@ -1,0 +1,89 @@
+MB1-MB2      true pairs even  1149  windows z0 154 cm, theta 0.70 0.61, deta 0.03, chi2 30.0
+MB1-MB3      true pairs even   903  windows z0 103 cm, theta 0.73 0.76, deta 0.07, chi2 30.0
+MB1-MB4      true pairs even   871  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 30.0
+MB1-ME1/1    true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB1-ME1      true pairs even   194  windows z0 119 cm, theta 0.57 1.18, deta 0.05, chi2 30.0
+MB1-ME2      true pairs even   270  windows z0 96 cm, theta 0.48 0.66, deta 0.05, chi2 30.0
+MB1-ME3      true pairs even   136  windows z0 96 cm, theta 0.50 0.83, deta 0.04, chi2 30.0
+MB1-ME4      true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB2-MB3      true pairs even   910  windows z0 112 cm, theta 0.51 0.80, deta 0.03, chi2 30.0
+MB2-MB4      true pairs even   868  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 30.0
+MB2-ME1/1    true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB2-ME1      true pairs even   180  windows z0 410 cm, theta 0.58 1.01, deta 0.04, chi2 17.0
+MB2-ME2      true pairs even    78  windows z0 99 cm, theta 0.56 0.32, deta 0.03, chi2 30.0
+MB2-ME3      true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB2-ME4      true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB3-MB4      true pairs even   917  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 30.0
+MB3-ME1/1    true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB3-ME1      true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB3-ME2      true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB3-ME3      true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB3-ME4      true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB4-ME1/1    true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB4-ME1      true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB4-ME2      true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB4-ME3      true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+MB4-ME4      true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+ME1/1-ME2    true pairs even  1283  windows z0 402 cm, theta 0.41 0.36, deta 0.09, chi2 30.0
+ME1/1-ME3    true pairs even  1189  windows z0 266 cm, theta 0.42 0.41, deta 0.11, chi2 30.0
+ME1/1-ME4    true pairs even  1194  windows z0 232 cm, theta 0.42 0.47, deta 0.13, chi2 30.0
+ME1-ME2      true pairs even   793  windows z0 493 cm, theta 0.45 0.45, deta 0.09, chi2 30.0
+ME1-ME3      true pairs even   798  windows z0 266 cm, theta 0.37 0.44, deta 0.10, chi2 30.0
+ME1-ME4      true pairs even   799  windows z0 232 cm, theta 0.36 0.57, deta 0.10, chi2 30.0
+ME2-ME3      true pairs even  1982  windows z0 398 cm, theta 0.44 0.48, deta 0.05, chi2 30.0
+ME2-ME4      true pairs even  1825  windows z0 427 cm, theta 0.44 0.51, deta 0.05, chi2 30.0
+ME3-ME4      true pairs even     0  windows z0 0 cm, theta 0.00 0.00, deta 0.00, chi2 0.0
+odd true pairs 16878 pass 15676
+MB1-MB2      pT 3-10 n  281 q/pT ratio 0.71 0.99 1.19 right charge 1.00 | d minus true -27.8 -2.0 23.8 cm
+MB1-MB2      pT 10-30 n  420 q/pT ratio 0.50 0.97 1.38 right charge 0.96 | d minus true -15.8 -0.4 15.1 cm
+MB1-MB2      pT 30-100 n  396 q/pT ratio 0.22 0.80 1.55 right charge 0.89 | d minus true -6.7 -0.9 6.3 cm
+MB1-MB3      pT 3-10 n  219 q/pT ratio 0.80 1.01 1.15 right charge 1.00 | d minus true -17.2 -0.8 17.8 cm
+MB1-MB3      pT 10-30 n  327 q/pT ratio 0.65 0.95 1.27 right charge 0.99 | d minus true -10.2 1.3 9.2 cm
+MB1-MB3      pT 30-100 n  298 q/pT ratio 0.54 0.91 1.27 right charge 0.98 | d minus true -3.7 -0.5 3.2 cm
+MB1-MB4      pT 3-10 n  204 q/pT ratio 0.87 0.99 1.12 right charge 1.00 | d minus true -14.2 2.4 14.8 cm
+MB1-MB4      pT 10-30 n  321 q/pT ratio 0.71 0.99 1.24 right charge 0.99 | d minus true -8.1 0.6 9.1 cm
+MB1-MB4      pT 30-100 n  282 q/pT ratio 0.58 0.87 1.18 right charge 0.99 | d minus true -3.0 -0.3 2.9 cm
+MB1-ME1      pT 3-10 n   43 q/pT ratio 0.54 0.86 1.10 right charge 0.98 | d minus true -20.3 3.7 31.0 cm
+MB1-ME1      pT 10-30 n   88 q/pT ratio 0.51 0.89 1.19 right charge 0.97 | d minus true -13.3 -0.6 10.1 cm
+MB1-ME1      pT 30-100 n   68 q/pT ratio 0.28 0.70 1.13 right charge 0.91 | d minus true -3.1 0.7 5.2 cm
+MB1-ME2      pT 3-10 n   64 q/pT ratio 0.81 0.96 1.10 right charge 1.00 | d minus true -14.6 -0.3 14.0 cm
+MB1-ME2      pT 10-30 n  112 q/pT ratio 0.61 0.90 1.27 right charge 0.94 | d minus true -7.5 0.7 10.4 cm
+MB1-ME2      pT 30-100 n   85 q/pT ratio 0.36 0.75 1.23 right charge 0.92 | d minus true -4.3 -0.1 3.5 cm
+MB1-ME3      pT 10-30 n   48 q/pT ratio 0.79 0.96 1.23 right charge 0.98 | d minus true -4.9 0.1 6.0 cm
+MB1-ME3      pT 30-100 n   43 q/pT ratio 0.41 1.01 1.68 right charge 0.86 | d minus true -6.6 -0.6 3.1 cm
+MB2-MB3      pT 3-10 n  227 q/pT ratio 0.77 1.02 1.20 right charge 0.99 | d minus true -16.2 -1.4 19.1 cm
+MB2-MB3      pT 10-30 n  320 q/pT ratio 0.46 0.99 1.42 right charge 0.98 | d minus true -13.3 1.7 11.5 cm
+MB2-MB3      pT 30-100 n  335 q/pT ratio 0.39 0.91 1.53 right charge 0.93 | d minus true -5.5 -0.3 4.2 cm
+MB2-MB4      pT 3-10 n  207 q/pT ratio 0.84 1.00 1.16 right charge 1.00 | d minus true -14.4 0.0 14.1 cm
+MB2-MB4      pT 10-30 n  302 q/pT ratio 0.65 1.01 1.28 right charge 0.99 | d minus true -8.9 0.7 8.4 cm
+MB2-MB4      pT 30-100 n  314 q/pT ratio 0.50 0.83 1.27 right charge 0.98 | d minus true -3.5 -0.7 2.9 cm
+MB2-ME1      pT 3-10 n   40 q/pT ratio 0.20 0.90 1.23 right charge 0.88 | d minus true -41.8 -6.9 34.5 cm
+MB2-ME1      pT 10-30 n   73 q/pT ratio -0.03 0.52 1.57 right charge 0.84 | d minus true -17.7 -0.6 20.6 cm
+MB2-ME1      pT 30-100 n   60 q/pT ratio -0.36 0.37 1.22 right charge 0.72 | d minus true -5.3 1.3 10.3 cm
+MB3-MB4      pT 3-10 n  207 q/pT ratio 0.74 0.99 1.16 right charge 0.99 | d minus true -17.7 0.2 19.2 cm
+MB3-MB4      pT 10-30 n  323 q/pT ratio 0.45 1.06 1.48 right charge 0.96 | d minus true -9.2 0.6 9.8 cm
+MB3-MB4      pT 30-100 n  328 q/pT ratio 0.21 0.67 1.32 right charge 0.91 | d minus true -3.7 -0.1 3.3 cm
+ME1/1-ME2    pT 3-10 n  440 q/pT ratio -0.60 0.70 1.48 right charge 0.73 | d minus true -24.4 -0.2 22.1 cm
+ME1/1-ME2    pT 10-30 n  422 q/pT ratio -1.94 0.54 2.97 right charge 0.64 | d minus true -13.5 -0.3 17.2 cm
+ME1/1-ME2    pT 30-100 n  446 q/pT ratio -9.33 0.02 6.93 right charge 0.51 | d minus true -18.5 -0.5 14.7 cm
+ME1/1-ME3    pT 3-10 n  403 q/pT ratio 0.48 0.95 1.31 right charge 0.92 | d minus true -11.2 -0.8 9.9 cm
+ME1/1-ME3    pT 10-30 n  399 q/pT ratio -0.39 0.90 1.87 right charge 0.79 | d minus true -5.7 0.6 7.1 cm
+ME1/1-ME3    pT 30-100 n  419 q/pT ratio -4.46 0.88 4.20 right charge 0.60 | d minus true -7.2 -0.5 7.7 cm
+ME1/1-ME4    pT 3-10 n  397 q/pT ratio 0.46 1.01 1.39 right charge 0.93 | d minus true -10.5 -0.6 11.1 cm
+ME1/1-ME4    pT 10-30 n  398 q/pT ratio -0.35 0.81 1.91 right charge 0.78 | d minus true -6.1 0.0 6.5 cm
+ME1/1-ME4    pT 30-100 n  425 q/pT ratio -2.14 0.80 5.01 right charge 0.64 | d minus true -5.8 0.2 5.8 cm
+ME1-ME2      pT 3-10 n  201 q/pT ratio 0.73 1.01 1.22 right charge 1.00 | d minus true -15.3 -0.9 15.5 cm
+ME1-ME2      pT 10-30 n  271 q/pT ratio 0.41 0.93 1.40 right charge 0.92 | d minus true -8.6 0.3 9.3 cm
+ME1-ME2      pT 30-100 n  213 q/pT ratio -1.03 0.75 2.34 right charge 0.69 | d minus true -5.8 0.6 6.9 cm
+ME1-ME3      pT 3-10 n  224 q/pT ratio 0.85 1.03 1.21 right charge 0.99 | d minus true -12.1 -0.4 12.4 cm
+ME1-ME3      pT 10-30 n  254 q/pT ratio 0.52 0.93 1.31 right charge 0.94 | d minus true -6.6 0.4 6.2 cm
+ME1-ME3      pT 30-100 n  227 q/pT ratio -0.07 0.95 1.96 right charge 0.82 | d minus true -3.4 -0.2 3.4 cm
+ME1-ME4      pT 3-10 n  224 q/pT ratio 0.83 1.05 1.23 right charge 1.00 | d minus true -12.3 0.4 13.2 cm
+ME1-ME4      pT 10-30 n  254 q/pT ratio 0.56 0.93 1.30 right charge 0.97 | d minus true -5.8 0.6 5.3 cm
+ME1-ME4      pT 30-100 n  222 q/pT ratio -0.01 0.94 1.98 right charge 0.84 | d minus true -2.8 -0.1 2.7 cm
+ME2-ME3      pT 3-10 n  613 q/pT ratio 0.27 1.03 1.47 right charge 0.88 | d minus true -13.0 -0.5 11.5 cm
+ME2-ME3      pT 10-30 n  685 q/pT ratio -0.91 0.93 2.65 right charge 0.71 | d minus true -7.5 0.4 7.9 cm
+ME2-ME3      pT 30-100 n  650 q/pT ratio -4.89 0.62 7.00 right charge 0.58 | d minus true -6.6 -0.0 6.6 cm
+ME2-ME4      pT 3-10 n  572 q/pT ratio 0.41 1.07 1.48 right charge 0.89 | d minus true -11.0 -0.4 11.5 cm
+ME2-ME4      pT 10-30 n  614 q/pT ratio -0.45 0.98 2.47 right charge 0.77 | d minus true -5.6 0.0 5.6 cm
+ME2-ME4      pT 30-100 n  592 q/pT ratio -3.67 0.67 6.30 right charge 0.61 | d minus true -4.9 -0.3 3.4 cm
