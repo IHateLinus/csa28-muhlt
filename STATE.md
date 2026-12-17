@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 17 Dec 2026 07:31 PT. The 17 Dec session is current, then START HERE and 16 Dec. Everything below them is history.
+Last updated: 17 Dec 2026 07:42 PT. The 17 Dec session is current, then START HERE and 16 Dec. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -35,7 +35,8 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - His words, after 06:59 PT, "check displaced numbers, KF, blind tests, displaced. we review each. when done slides." [D] Order, blind check of the displaced numbers, Kalman fit on our displaced candidates, blind check of time cut and dimuons. He reviews each. Slides after.
 - 07:29 PT blind check of time cut and dimuons done, reviews/check-timecut-pairs-2026-12-17 (REPORT.md, DEFINITIONS.md, check/). Every count equals mine, odd and even. CHECKED: tracks with the 12.5 ns cut 2975/150, all muons 3191/198, pairs 902, 876, 1014, 1006 and MinBias 7, 3, 12, 7.
 - FOUND by the checker, confirmed 07:30 in hltL2MuonSeedsFromL1TkMuon_cfi.py (minPL1Tk = 3.5). THE RELEASE STARTS ONLY FROM AN L1 MUON ABOVE 3.5 GeV, OURS MATCHES L1 MUONS ABOVE 2 GeV. "Ours finds more muons than the release" IS WITHDRAWN. In the odd events with an L1 muon above 3.5 GeV, release 2927 muons and 259 fakes, ours with the time cut 2901 and 104. Muons -26 +- 12, fakes -155 +- 15. Pairs with L1 on both 865 against 894, -29 +- 9. Do not quote 2981 or 2975 against 2927. OPEN, his word, which L1 threshold ours uses in the comparison and the design.
-- Kalman fit, studies/io-match/2026-12-17-kalman-on-ours, plugin in /ceph/users/yagil/muhlt/kfseg-v1, 6 one-thread jobs since 07:26 PT. Displaced blind check running since 07:15 PT, /ceph/users/yagil/muhlt/blind-2026-12-17-displaced.
+- 07:33 PT blind check of the displaced numbers done, reviews/check-displaced-2026-12-17 (REPORT.md, against_mine.log). Found muons, offline, beam pT and best pair all equal mine. Fit of all stations, 64 of 4224 gun rows differ by at most 2 muons, 10 of 64 MinBias rows by 1 event, cause not found. CHECKED: 2272 found of 2518 (offline 2415), gun counts 8648, 4, 316, 7213, 4613, MinBias. Its warnings, ours has a 12.5 ns cut and offline none, our free pT is too high also for prompt muons, the second pass phi is the phi in the station.
+- 07:40 PT Kalman fit on the segments of our candidates done, NOT CHECKED, studies/io-match/2026-12-17-kalman-on-ours (README). It removes the bias of our free pT (median 0.78 to 1.00-1.06) and lowers muons of true 10-20 GeV above a 20 GeV cut from 122 to 89 or 71 of 408 (offline 62). Endcap above 20 GeV, 297 ours, 325 if started from our fit, 285 if started wide, offline 332. OPEN, his word, the Kalman pass from our fit as the free pT of displaced muons, then MinBias and a blind check. Nothing runs.
 
 ## 16 Dec 2026 session (started 07:36 PT)
 - Read about 07:40 PT, his words "lets compare the release and ours on the fixed L1 and on the same events and check where we fail and release do better and understand why". Done 07:50, NOT CHECKED, studies/io-match/2026-12-16-release-only. Main cause, the release accepts one matched station and ours needs two. Diagnostic on odd events, one station in barrel and overlap and two in the endcap gives 2974 muons and 178 fakes, release 2927 and 259. OPEN, his choice, the station rule. It needs a test on even events and a blind recompute first.

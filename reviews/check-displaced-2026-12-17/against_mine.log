@@ -1,0 +1,24 @@
+differs {'sample': 'GUN1', 'half': 'odd', 'region': 'all', 'dxy': '5-20', 'tp_pt': '2-5', 'method': 'B3', 'above': '10', 'passing': '7', 'muons': '126', 'share': '0.05556', 'err': '0.02041'} mine 6 126
+differs {'sample': 'GUN1', 'half': 'odd', 'region': 'all', 'dxy': '5-20', 'tp_pt': '2-5', 'method': 'B3', 'above': '20', 'passing': '4', 'muons': '126', 'share': '0.03175', 'err': '0.01562'} mine 3 126
+differs {'sample': 'GUN1', 'half': 'odd', 'region': 'all', 'dxy': '20-50', 'tp_pt': '15-20', 'method': 'B3', 'above': '20', 'passing': '77', 'muons': '194', 'share': '0.39691', 'err': '0.03513'} mine 76 194
+differs {'sample': 'GUN1', 'half': 'odd', 'region': 'all', 'dxy': '20-50', 'tp_pt': '10-20', 'method': 'B3', 'above': '20', 'passing': '123', 'muons': '408', 'share': '0.30147', 'err': '0.02272'} mine 122 408
+differs {'sample': 'GUN1', 'half': 'odd', 'region': 'all', 'dxy': '20-50', 'tp_pt': '20-30', 'method': 'B3', 'above': '10', 'passing': '354', 'muons': '420', 'share': '0.84286', 'err': '0.01776'} mine 355 420
+GUN1 T1 T2 rows compared 3408 different 58 {'B1': (0, 0), 'B2': (0, 0), 'B3': (58, 2), 'S0': (0, 0), 'S1': (0, 0), 'S2': (0, 0)}
+differs {'sample': 'GUN2', 'half': 'odd', 'region': 'all', 'dxy': 'all', 'tp_pt': '15-20', 'method': 'B3', 'above': '20', 'passing': '169', 'muons': '462', 'share': '0.3658', 'err': '0.02241'} mine 170 462
+differs {'sample': 'GUN2', 'half': 'odd', 'region': 'all', 'dxy': 'all', 'tp_pt': '10-20', 'method': 'B3', 'above': '20', 'passing': '236', 'muons': '870', 'share': '0.27126', 'err': '0.01507'} mine 237 870
+differs {'sample': 'GUN2', 'half': 'odd', 'region': 'overlap', 'dxy': 'all', 'tp_pt': '15-20', 'method': 'B3', 'above': '20', 'passing': '30', 'muons': '78', 'share': '0.38462', 'err': '0.05509'} mine 31 78
+differs {'sample': 'GUN2', 'half': 'odd', 'region': 'overlap', 'dxy': 'all', 'tp_pt': '10-20', 'method': 'B3', 'above': '20', 'passing': '42', 'muons': '154', 'share': '0.27273', 'err': '0.03589'} mine 43 154
+differs {'sample': 'GUN2', 'half': 'even', 'region': 'all', 'dxy': 'all', 'tp_pt': '20-30', 'method': 'B3', 'above': '10', 'passing': '890', 'muons': '950', 'share': '0.93684', 'err': '0.00789'} mine 891 950
+GUN2 T1 T2 rows compared 816 different 6 {'B1': (0, 0), 'B2': (0, 0), 'B3': (6, 1), 'S0': (0, 0), 'S1': (0, 0), 'S2': (0, 0)}
+[('all', 'either', 'L1'), ('all', 'either', 'any'), ('all', 'first', 'L1'), ('all', 'first', 'any'), ('all', 'second', 'L1'), ('all', 'second', 'any'), ('unclaimed', 'either', 'L1'), ('unclaimed', 'either', 'any'), ('unclaimed', 'first', 'L1'), ('unclaimed', 'first', 'any'), ('unclaimed', 'second', 'L1'), ('unclaimed', 'second', 'any')]
+T5 differs ('B3', 'all', 'second', 'any', 3) 234 mine 235
+T5 differs ('B3', 'all', 'either', 'any', 3) 1062 mine 1063
+T5 differs ('B3', 'all', 'second', 'any', 5) 99 mine 100
+T5 differs ('B3', 'all', 'either', 'any', 5) 427 mine 428
+T5 differs ('B3', 'all', 'first', 'any', 10) 83 mine 82
+T5 differs ('B3', 'all', 'either', 'any', 10) 136 mine 135
+T5 differs ('B3', 'unclaimed', 'first', 'any', 3) 333 mine 332
+T5 differs ('B3', 'unclaimed', 'second', 'any', 3) 225 mine 226
+T5 differs ('B3', 'unclaimed', 'second', 'any', 5) 100 mine 101
+T5 differs ('B3', 'unclaimed', 'either', 'any', 5) 199 mine 200
+T5 compared 128 different 14
