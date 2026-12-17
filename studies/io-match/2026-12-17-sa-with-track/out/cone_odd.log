@@ -1,0 +1,54 @@
+odd region | Bs SA-only, own track, wrong track | ZMM the same | MinBias SA, tracks by kind: ['no truth', 'muon', 'decays to muon', 'other'] | tracks > 0.05 from a true muon
+box 0.5 | 133 43 0 | 24 17 0 | 51 13 [4, 7, 2, 0] | 12
+box 0.75 | 133 78 0 | 24 18 0 | 51 23 [4, 10, 8, 1] | 19
+box 1 | 133 96 0 | 24 18 0 | 51 26 [5, 12, 8, 1] | 20
+box 1.5 | 133 113 1 | 24 18 0 | 51 30 [5, 16, 8, 1] | 20
+box 2 | 133 121 2 | 24 19 0 | 51 35 [5, 16, 11, 3] | 24
+box 3 | 133 123 2 | 24 19 0 | 51 37 [5, 16, 13, 3] | 26
+box 5 | 133 124 2 | 24 19 0 | 51 37 [5, 16, 13, 3] | 26
+cone 0.02 | 133 23 0 | 24 17 0 | 51 3 [0, 1, 2, 0] | 3
+cone 0.03 | 133 31 0 | 24 17 0 | 51 6 [0, 4, 2, 0] | 5
+cone 0.05 | 133 43 0 | 24 18 0 | 51 9 [1, 5, 2, 1] | 8
+cone 0.07 | 133 63 0 | 24 18 0 | 51 16 [4, 7, 4, 1] | 15
+cone 0.1 | 133 90 0 | 24 18 0 | 51 21 [5, 10, 5, 1] | 17
+cone 0.15 | 133 109 1 | 24 18 0 | 51 27 [5, 12, 9, 1] | 21
+cone 0.2 | 133 115 1 | 24 18 0 | 51 28 [5, 12, 10, 1] | 22
+cone 0.3 | 133 115 1 | 24 18 0 | 51 32 [5, 13, 11, 3] | 25
+Bs muons lost by box 1, own track, |dphi| |deta| |dk| in units of the window:
+  true pt 4.2 eta -1.08 SA pt 4.1 none
+  true pt 8.8 eta -1.04 SA pt 11.4 [0.5, 0.7, 1.1, 'track pt 8.9']
+  true pt 3.4 eta 1.00 SA pt 3.5 [1.0, 0.8, 0.2, 'track pt 3.4']
+  true pt 7.8 eta 0.77 SA pt 7.7 none
+  true pt 7.7 eta 0.43 SA pt 7.9 [0.4, 1.9, 0.1, 'track pt 7.7']
+  true pt 6.0 eta 0.35 SA pt 5.7 none
+  true pt 12.0 eta 0.20 SA pt 11.2 [1.2, 0.3, 0.4, 'track pt 12.1']
+  true pt 4.4 eta -1.15 SA pt 4.8 none
+  true pt 7.5 eta 1.07 SA pt 7.7 none
+  true pt 14.5 eta 0.60 SA pt 11.7 [1.6, 0.5, 1.1, 'track pt 14.7']
+  true pt 13.0 eta -0.38 SA pt 16.6 [0.6, 0.1, 1.2, 'track pt 13.0']
+  true pt 5.6 eta 1.12 SA pt 6.1 [1.1, 0.1, 0.4, 'track pt 5.7']
+  true pt 5.3 eta -1.14 SA pt 6.2 none
+  true pt 5.5 eta 0.54 SA pt 6.3 [1.1, 0.1, 0.7, 'track pt 5.5']
+  true pt 4.1 eta -1.31 SA pt 5.1 [1.5, 0.6, 0.4, 'track pt 4.1']
+  true pt 3.1 eta -1.26 SA pt 3.0 [1.5, 0.9, 0.0, 'track pt 3.0']
+  true pt 9.6 eta 1.46 SA pt 10.7 [1.4, 0.0, 0.1, 'track pt 9.7']
+  true pt 4.2 eta -1.25 SA pt 5.1 [2.6, 0.6, 0.4, 'track pt 4.2']
+  true pt 7.0 eta 0.16 SA pt 5.9 [1.4, 0.1, 0.8, 'track pt 7.1']
+  true pt 5.2 eta -0.99 SA pt 4.8 none
+  true pt 7.3 eta 0.37 SA pt 5.4 [1.4, 0.1, 1.5, 'track pt 7.3']
+  true pt 10.5 eta 0.42 SA pt 7.5 [1.1, 0.0, 0.8, 'track pt 10.5']
+  true pt 5.7 eta 0.19 SA pt 5.1 [1.1, 0.2, 0.5, 'track pt 5.6']
+  true pt 7.0 eta 1.35 SA pt 7.1 [1.1, 0.4, 0.2, 'track pt 6.4']
+  true pt 4.3 eta 1.25 SA pt 5.1 [0.4, 2.0, 0.3, 'track pt 4.2']
+  true pt 4.7 eta 0.14 SA pt 5.1 [1.9, 0.1, 0.5, 'track pt 4.7']
+  true pt 13.7 eta -0.25 SA pt 35.8 [3.1, 0.0, 2.2, 'track pt 13.7']
+  true pt 4.1 eta -1.10 SA pt 4.1 [1.1, 0.1, 0.1, 'track pt 4.2']
+  true pt 16.9 eta 0.19 SA pt 102.1 [10.7, 0.0, 14.6, 'track pt 16.8']
+  true pt 79.5 eta 0.05 SA pt 102.1 [0.0, 1.8, 0.6, 'track pt 79.7']
+  true pt 5.4 eta 0.55 SA pt 5.1 [1.4, 0.9, 0.2, 'track pt 5.4']
+  true pt 4.1 eta 1.05 SA pt 5.3 [2.0, 0.3, 1.6, 'track pt 4.0']
+  true pt 5.9 eta -0.51 SA pt 5.0 [1.9, 0.9, 1.1, 'track pt 5.9']
+  true pt 18.6 eta -1.06 SA pt 24.2 [0.5, 0.2, 1.2, 'track pt 18.4']
+  true pt 7.4 eta -1.15 SA pt 7.1 none
+  true pt 4.6 eta 0.69 SA pt 3.7 [0.9, 0.5, 1.2, 'track pt 4.6']
+  true pt 6.4 eta -1.24 SA pt 5.6 [1.1, 0.2, 0.2, 'track pt 6.4']

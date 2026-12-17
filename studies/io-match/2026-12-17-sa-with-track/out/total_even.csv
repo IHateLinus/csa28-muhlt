@@ -1,0 +1,7 @@
+half,setup,Bs_muons,Bs_found,diff,err,ZMM_muons,ZMM_found,diff,err,MB_fake,diff,err,MB_real,MB_fake_above5,Bs_added_with_track,ZMM_added_with_track
+even,in-out,3676,2940,0,0.0,597,571,0,0.0,164,0,0.0,275,14,0,0
+even,"in-out, chi2",3676,2870,-70,8.4,597,571,0,0.0,134,-30,5.5,260,13,0,0
+even,"in-out + SA, window 1",3676,3064,124,11.1,597,593,22,4.7,194,30,5.5,300,19,101,17
+even,"in-out + SA, window 2",3676,3066,126,11.2,597,593,22,4.7,198,34,5.8,296,20,118,19
+even,"in-out + SA, window 2, chi2 on SA tracks",3676,3061,121,11.0,597,593,22,4.7,189,25,5.0,295,20,113,19
+even,"in-out + SA, window 2, chi2 on all",3676,2991,51,13.8,597,593,22,4.7,159,-5,7.1,280,19,113,19
