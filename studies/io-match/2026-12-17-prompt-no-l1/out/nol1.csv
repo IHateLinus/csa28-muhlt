@@ -1,0 +1,13 @@
+half,sample,what,N,release,L1_muons,with_no_L1,L1_muons_release_L1,with_no_L1_release_L1
+odd,BsToMuMu,muons found,3720,2927,3073,3200,2982,3085
+odd,BsToMuMu,pairs,1365,902,941,1015,938,1010
+odd,ZMM,muons found,649,620,642,646,639,643
+odd,ZMM,pairs,254,237,245,249,245,249
+odd,MinBias,fakes,2750,259,161,196,109,130
+odd,MinBias,pairs,2750,7,5,7,4,6
+even,BsToMuMu,muons found,3676,,3029,3136,2918,2995
+even,BsToMuMu,pairs,1371,,934,1002,928,989
+even,ZMM,muons found,597,,593,595,591,593
+even,ZMM,pairs,228,,221,224,221,224
+even,MinBias,fakes,2750,,163,212,113,141
+even,MinBias,pairs,2750,,6,7,6,7
