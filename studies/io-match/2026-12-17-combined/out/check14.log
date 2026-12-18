@@ -1,0 +1,17 @@
+BsToMuMu true pT 4.2 eta -1.08 | nearest displaced candidate dR 0.04 pT 4.0 | L1 standalone within 0.6 False | not found
+BsToMuMu true pT 7.8 eta 0.77 | nearest displaced candidate dR 0.19 pT 8.1 | L1 standalone within 0.6 True | FOUND
+BsToMuMu true pT 6.0 eta 0.35 | nearest displaced candidate dR 0.02 pT 4.0 | L1 standalone within 0.6 True | FOUND
+BsToMuMu true pT 4.4 eta -1.15 | nearest displaced candidate dR 0.05 pT 5.2 | L1 standalone within 0.6 True | FOUND
+BsToMuMu true pT 7.5 eta 1.07 | nearest displaced candidate dR 0.05 pT 7.5 | L1 standalone within 0.6 True | FOUND
+BsToMuMu true pT 5.3 eta -1.14 | nearest displaced candidate dR 0.05 pT 5.9 | L1 standalone within 0.6 True | FOUND
+BsToMuMu true pT 4.3 eta 1.25 | nearest displaced candidate dR 0.16 pT 4.1 | L1 standalone within 0.6 True | FOUND
+BsToMuMu true pT 13.7 eta -0.25 | nearest displaced candidate dR 0.18 pT 6.3 | L1 standalone within 0.6 True | FOUND
+BsToMuMu true pT 7.4 eta -1.15 | nearest displaced candidate dR 0.04 pT 7.0 | L1 standalone within 0.6 True | FOUND
+BsToMuMu found by the displaced path 8 of 9 | jobs read 4
+ZMM true pT 10.6 eta -1.19 | nearest displaced candidate dR 0.05 pT 8.7 | L1 standalone within 0.6 True | FOUND
+ZMM true pT 35.7 eta -1.06 | nearest displaced candidate dR 0.01 pT 24.8 | L1 standalone within 0.6 True | FOUND
+ZMM true pT 122.4 eta 1.25 | nearest displaced candidate dR 0.01 pT 144.9 | L1 standalone within 0.6 True | FOUND
+ZMM true pT 15.1 eta 0.13 | nearest displaced candidate dR 0.03 pT 14.6 | L1 standalone within 0.6 True | FOUND
+ZMM true pT 45.3 eta -1.00 | nearest displaced candidate dR 0.00 pT 62.3 | L1 standalone within 0.6 True | FOUND
+ZMM found by the displaced path 5 of 5 | jobs read 4
+END ok
