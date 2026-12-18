@@ -1,0 +1,31 @@
+ZMM 040171cf-52cb-4f99-9b27-bb6bc15ba501.root events 38 candidates 56 own track not unique 0
+ZMM 04966f16-ed41-4d97-8473-2d57892cbf9b.root events 44 candidates 72 own track not unique 0
+ZMM 06dce689-1f51-4bcf-9805-4222efa76219.root events 43 candidates 91 own track not unique 0
+ZMM 0a6e824d-afbd-4870-9e1e-e04cc0a539b4.root events 43 candidates 81 own track not unique 0
+ZMM 0bbe00be-71de-4f24-986d-8f5993e317ac.root events 41 candidates 76 own track not unique 0
+ZMM 0f4eeab5-48d4-4788-85cd-6b123a9b3440.root events 43 candidates 71 own track not unique 0
+ZMM 110e2328-16a4-4628-96ef-e2064bcb0b1c.root events 39 candidates 71 own track not unique 0
+ZMM 1156f7aa-4d4b-4eac-b7a7-6ab26f1c795c.root events 39 candidates 63 own track not unique 0
+ZMM 115eb8a3-85ad-411a-8abd-10b0534c449f.root events 44 candidates 74 own track not unique 0
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/WToMuNu__001bbdcc-f9b0-4162-b1ea-49727501feec.npz
+WToMuNu 001bbdcc-f9b0-4162-b1ea-49727501feec.root events 50 candidates 43 own track not unique 0
+ZMM 1245615f-b2fc-440e-823f-ecccc9090891.root events 37 candidates 60 own track not unique 0
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/WToMuNu__00f6a180-9ed8-44c6-be3f-6e14dd35e366.npz
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/WToMuNu__0acdf065-a1b6-4dab-9a94-5143b6930427.npz
+WToMuNu 00f6a180-9ed8-44c6-be3f-6e14dd35e366.root events 50 candidates 45 own track not unique 0
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/WToMuNu__0aeec214-c783-4abb-ab02-d3488656fc2d.npz
+WToMuNu 0acdf065-a1b6-4dab-9a94-5143b6930427.root events 50 candidates 41 own track not unique 0
+WToMuNu 0aeec214-c783-4abb-ab02-d3488656fc2d.root events 50 candidates 45 own track not unique 0
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/WToMuNu__0af372c2-511a-4532-bbf0-92d9435f1776.npz
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/WToMuNu__0eae47ba-ca26-4a0d-8657-c494cd04f617.npz
+WToMuNu 0af372c2-511a-4532-bbf0-92d9435f1776.root events 50 candidates 47 own track not unique 0
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/WToMuNu__0ffb82af-64a8-4c3e-853c-e1407623b756.npz
+WToMuNu 0eae47ba-ca26-4a0d-8657-c494cd04f617.root events 50 candidates 49 own track not unique 0
+WToMuNu 0ffb82af-64a8-4c3e-853c-e1407623b756.root events 50 candidates 44 own track not unique 0
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/WToMuNu__11b22d47-1129-4ab8-9053-1ec43681f99f.npz
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/WToMuNu__10aa3ae3-020d-4868-93c6-0be489b0620f.npz
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/WToMuNu__144f4dd0-e8c8-4356-880d-9f1bb53415f9.npz
+WToMuNu 11b22d47-1129-4ab8-9053-1ec43681f99f.root events 50 candidates 48 own track not unique 0
+WToMuNu 10aa3ae3-020d-4868-93c6-0be489b0620f.root events 50 candidates 54 own track not unique 0
+WToMuNu 144f4dd0-e8c8-4356-880d-9f1bb53415f9.root events 50 candidates 46 own track not unique 0
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/iso/2026-12-17-track-iso/code/../out/cands_0.csv 1177 END ok

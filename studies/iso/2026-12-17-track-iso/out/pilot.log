@@ -1,0 +1,29 @@
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/WToMuNu__001bbdcc-f9b0-4162-b1ea-49727501feec.npz
+WToMuNu 001bbdcc-f9b0-4162-b1ea-49727501feec.root events 50 candidates 46 own track not unique 0
+MinBias 001505d3-c952-49ad-821a-d7f30aced04c.root events 50 candidates 15 own track not unique 0
+ZMM 040171cf-52cb-4f99-9b27-bb6bc15ba501.root events 44 candidates 75 own track not unique 0
+BsToMuMu 00916ac8-620f-4370-8ab7-ce7fa6aae2a3.root events 54 candidates 88 own track not unique 0
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/iso/2026-12-17-track-iso/code/../out/cands_1_pilot.csv 224 END ok
+	Command being timed: "nice -19 python3 /home/users/yagil/csa28/exchange/muhlt/studies/iso/2026-12-17-track-iso/code/cands.py 4 1"
+	User time (seconds): 3.67
+	System time (seconds): 0.75
+	Percent of CPU this job got: 173%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 152784
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 132013
+	Voluntary context switches: 8128
+	Involuntary context switches: 74
+	Swaps: 0
+	File system inputs: 16
+	File system outputs: 120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
