@@ -1,6 +1,59 @@
 {
- "updated": "17 Dec 2026 17:09 PT",
+ "updated": "17 Dec 2026 18:21 PT",
  "items": [
+  {
+   "title": "Morning summary, 18 Dec",
+   "when": "17 Dec 2026 18:21 PT",
+   "status": "Design settled and checked, ID and isolation first passes not checked, ttbar running",
+   "bullets": [
+    "Design with rule B: BsToMuMu 86.2% (release 78.7%), Z 99.5% (95.5%), fakes 7.1% per MinBias event (9.4%), displaced 66.3% (0.1%). Checked blind.",
+    "ID from muon quality keeps 33% of fakes at 98% of W/Z muons (chi2 cut 90%). b and pileup muons are real muons, the ID keeps them.",
+    "Impact parameter separate. The dxy error lacks the beam width, with it |dxy|/error < 3 keeps 99.2% of W/Z and 25.5% of b.",
+    "Isolation |dz0| < 0.05 cm best, 99% W/Z cut 0.23. b rejection needs ttbar, copying overnight (30 files).",
+    "Open for you: isolation cut and the mother 13 muons, rerun on ttbar, fresh reader for the v2 slides. Full text SUMMARY-2026-12-18-morning.md."
+   ],
+   "images": []
+  },
+  {
+   "title": "Muon ID from quality only, and the beam spot",
+   "when": "17 Dec 2026 18:21 PT",
+   "status": "NOT CHECKED",
+   "bullets": [
+    "Inputs chosen: segment hits, matching chi2, largest pull, track chi2/ndof, stations, pixel hits. No impact parameter, no isolation, no pT.",
+    "At 98% of W/Z muons: fakes 33%, b 86%, pileup muons 78%, Upsilon 91% (83% at 3-5 GeV). Same pT: separates fakes, not b or pileup muons.",
+    "Beam spot at (0,0), width 10.9 x 5.4 um, not in the dxy error. With it added the W/Z |dxy|/error median goes from 1.21 to 0.67."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/id/2026-12-17-bdt-quality/out/roc_wz_fakepu.png",
+     "caption": "Fakes and pileup muons kept against W/Z muons kept, BDT and the chi2 cut."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/id/2026-12-17-bdt-quality/out/dist_max_pull.png",
+     "caption": "Largest track to segment pull per class."
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/id/2026-12-17-bdt-quality/out/dist_sdxy.png",
+     "caption": "|dxy|/error per class, without the beam width."
+    }
+   ]
+  },
+  {
+   "title": "Track isolation, |dz0| scan",
+   "when": "17 Dec 2026 18:21 PT",
+   "status": "NOT CHECKED",
+   "bullets": [
+    "Sum of track pT > 0.8 GeV in dR < 0.3 within |dz0| of the muon, over muon pT.",
+    "|dz0| < 0.05 cm: 99% W/Z cut 0.23 keeps 69% of pileup muons and 60% of fakes.",
+    "BsToMuMu muons are isolated by nature, b rejection waits for ttbar."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/iso/2026-12-17-track-iso/out/reliso_dz0.05.png",
+     "caption": "Relative isolation per class, |dz0| < 0.05 cm."
+    }
+   ]
+  },
   {
    "title": "Muon design with rule B, prompt and displaced, 4 slides, v2",
    "when": "17 Dec 2026 17:09 PT",
