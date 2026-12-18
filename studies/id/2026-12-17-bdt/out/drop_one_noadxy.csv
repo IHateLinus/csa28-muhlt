@@ -1,0 +1,13 @@
+inputs,dropped,AUC without,AUC change,bootstrap sigma,b eff at 98% without,b eff at 98% with all,fake/pu eff at 98% without,fake/pu eff at 98% with all
+|dxy|/error muon stations hits chi2/ndof pixel hits,|dxy|/error,0.6865,-0.1651,0.0098,2974/3277,1197/3277,382/563,357/563
+|dxy|/error muon stations hits chi2/ndof pixel hits,muon stations,0.776,-0.0756,0.0074,1207/3277,1197/3277,404/563,357/563
+|dxy|/error muon stations hits chi2/ndof pixel hits,hits,0.8435,-0.0082,0.0022,1163/3277,1197/3277,354/563,357/563
+|dxy|/error muon stations hits chi2/ndof pixel hits,chi2/ndof,0.8333,-0.0184,0.005,1237/3277,1197/3277,379/563,357/563
+|dxy|/error muon stations hits chi2/ndof pixel hits,pixel hits,0.8452,-0.0064,0.003,1213/3277,1197/3277,359/563,357/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|,|dxy|/error,0.9901,-0.0054,0.0011,605/3277,144/3277,16/563,10/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|,muon stations,0.9952,-0.0003,0.0002,150/3277,144/3277,11/563,10/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|,hits,0.9949,-0.0007,0.0006,154/3277,144/3277,11/563,10/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|,chi2/ndof,0.9962,0.0007,0.0004,141/3277,144/3277,9/563,10/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|,pixel hits,0.9963,0.0008,0.0005,136/3277,144/3277,8/563,10/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|,pT,0.8622,-0.1333,0.0071,1202/3277,144/3277,360/563,10/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|,|eta|,0.9954,-0.0001,0.0002,149/3277,144/3277,14/563,10/563

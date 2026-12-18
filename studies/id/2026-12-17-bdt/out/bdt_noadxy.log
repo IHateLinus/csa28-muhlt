@@ -1,0 +1,102 @@
+candidates by sample, class and half
+parity                0     1
+sample   cls                 
+BsToMuMu            805   853
+         b         3218  3277
+MinBias               1     3
+         fakepu     626   563
+WToMuNu             144   141
+         prompt     167   160
+         prompt13   151   165
+ZMM                 124   126
+         prompt     274   304
+         prompt13   317   336
+  try ['chi2ndof']: AUC 0.5678 gain +0.5678 +- 0.0153
+  try ['sdxy']: AUC 0.7232 gain +0.7232 +- 0.0105
+  try ['nhits']: AUC 0.5192 gain +0.5192 +- 0.0128
+  try ['pixel']: AUC 0.5160 gain +0.5160 +- 0.0149
+  try ['lost']: AUC 0.5030 gain +0.5030 +- 0.0058
+  try ['stations']: AUC 0.6318 gain +0.6318 +- 0.0113
+step 1 best sdxy AUC 0.7232 gain +0.7232 +- 0.0105 kept
+  try ['sdxy', 'chi2ndof']: AUC 0.7555 gain +0.0323 +- 0.0100
+  try ['sdxy', 'nhits']: AUC 0.7415 gain +0.0183 +- 0.0083
+  try ['sdxy', 'pixel']: AUC 0.7248 gain +0.0016 +- 0.0091
+  try ['sdxy', 'lost']: AUC 0.7265 gain +0.0033 +- 0.0031
+  try ['sdxy', 'stations']: AUC 0.8083 gain +0.0851 +- 0.0095
+step 2 best stations AUC 0.8083 gain +0.0851 +- 0.0095 kept
+  try ['sdxy', 'stations', 'chi2ndof']: AUC 0.8263 gain +0.0180 +- 0.0072
+  try ['sdxy', 'stations', 'nhits']: AUC 0.8326 gain +0.0243 +- 0.0065
+  try ['sdxy', 'stations', 'pixel']: AUC 0.8259 gain +0.0176 +- 0.0069
+  try ['sdxy', 'stations', 'lost']: AUC 0.8061 gain -0.0022 +- 0.0022
+step 3 best nhits AUC 0.8326 gain +0.0243 +- 0.0065 kept
+  try ['sdxy', 'stations', 'nhits', 'chi2ndof']: AUC 0.8452 gain +0.0126 +- 0.0056
+  try ['sdxy', 'stations', 'nhits', 'pixel']: AUC 0.8333 gain +0.0006 +- 0.0046
+  try ['sdxy', 'stations', 'nhits', 'lost']: AUC 0.8313 gain -0.0014 +- 0.0017
+step 4 best chi2ndof AUC 0.8452 gain +0.0126 +- 0.0056 kept
+  try ['sdxy', 'stations', 'nhits', 'chi2ndof', 'pixel']: AUC 0.8516 gain +0.0064 +- 0.0030
+  try ['sdxy', 'stations', 'nhits', 'chi2ndof', 'lost']: AUC 0.8453 gain +0.0001 +- 0.0006
+step 5 best pixel AUC 0.8516 gain +0.0064 +- 0.0030 kept
+  try ['sdxy', 'stations', 'nhits', 'chi2ndof', 'pixel', 'lost']: AUC 0.8516 gain +0.0000 +- 0.0000
+step 6 best lost AUC 0.8516 gain +0.0000 +- 0.0000 not kept, stop
+selected ['sdxy', 'stations', 'nhits', 'chi2ndof', 'pixel']
+
+WORKING POINTS (odd half)
+BDT |95% | prompt: 441/464 = 95.04% (+1.00 -1.22) | prompt13: 481/501 = 96.01% (+0.87 -1.07) | b: 992/3277 = 30.27% (+0.82 -0.81) | fakepu: 277/563 = 49.20% (+2.18 -2.18) | pileup muon: 163/289 = 56.40% (+3.05 -3.09) | fake: 114/274 = 41.61% (+3.17 -3.11)
+BDT |98% | prompt: 455/464 = 98.06% (+0.63 -0.87) | prompt13: 490/501 = 97.80% (+0.65 -0.86) | b: 1197/3277 = 36.53% (+0.86 -0.85) | fakepu: 357/563 = 63.41% (+2.08 -2.13) | pileup muon: 184/289 = 63.67% (+2.93 -3.03) | fake: 173/274 = 63.14% (+3.02 -3.13)
+BDT |99% | prompt: 460/464 = 99.14% (+0.41 -0.67) | prompt13: 496/501 = 99.00% (+0.43 -0.67) | b: 1416/3277 = 43.21% (+0.88 -0.87) | fakepu: 429/563 = 76.20% (+1.82 -1.92) | pileup muon: 211/289 = 73.01% (+2.68 -2.85) | fake: 218/274 = 79.56% (+2.49 -2.72)
+BDT + pT, |eta| |95% | prompt: 441/464 = 95.04% (+1.00 -1.22) | prompt13: 459/501 = 91.62% (+1.24 -1.42) | b: 57/3277 = 1.74% (+0.26 -0.23) | fakepu: 1/563 = 0.18% (+0.41 -0.15) | pileup muon: 1/289 = 0.35% (+0.79 -0.29) | fake: 0/274 = 0.00% (+0.67 -0.00)
+BDT + pT, |eta| |98% | prompt: 455/464 = 98.06% (+0.63 -0.87) | prompt13: 484/501 = 96.61% (+0.80 -1.01) | b: 144/3277 = 4.39% (+0.39 -0.36) | fakepu: 10/563 = 1.78% (+0.74 -0.55) | pileup muon: 8/289 = 2.77% (+1.33 -0.95) | fake: 2/274 = 0.73% (+0.95 -0.47)
+BDT + pT, |eta| |99% | prompt: 460/464 = 99.14% (+0.41 -0.67) | prompt13: 494/501 = 98.60% (+0.51 -0.74) | b: 367/3277 = 11.20% (+0.58 -0.55) | fakepu: 50/563 = 8.88% (+1.36 -1.20) | pileup muon: 28/289 = 9.69% (+2.06 -1.75) | fake: 22/274 = 8.03% (+1.98 -1.65)
+chi2/ndof alone |95% | prompt: 441/464 = 95.04% (+1.00 -1.22) | prompt13: 474/501 = 94.61% (+1.01 -1.20) | b: 2899/3277 = 88.47% (+0.56 -0.58) | fakepu: 451/563 = 80.11% (+1.70 -1.82) | pileup muon: 253/289 = 87.54% (+1.96 -2.24) | fake: 198/274 = 72.26% (+2.78 -2.95)
+chi2/ndof alone |98% | prompt: 455/464 = 98.06% (+0.63 -0.87) | prompt13: 485/501 = 96.81% (+0.78 -0.99) | b: 3048/3277 = 93.01% (+0.44 -0.47) | fakepu: 476/563 = 84.55% (+1.54 -1.67) | pileup muon: 262/289 = 90.66% (+1.72 -2.03) | fake: 214/274 = 78.10% (+2.55 -2.77)
+chi2/ndof alone |99% | prompt: 460/464 = 99.14% (+0.41 -0.67) | prompt13: 489/501 = 97.60% (+0.67 -0.89) | b: 3084/3277 = 94.11% (+0.41 -0.44) | fakepu: 483/563 = 85.79% (+1.48 -1.62) | pileup muon: 264/289 = 91.35% (+1.66 -1.97) | fake: 219/274 = 79.93% (+2.47 -2.70)
+chi2/ndof < 2.04 cut |cut | prompt: 464/464 = 100.00% (+0.00 -0.39) | prompt13: 500/501 = 99.80% (+0.16 -0.46) | b: 3236/3277 = 98.75% (+0.19 -0.22) | fakepu: 530/563 = 94.14% (+0.99 -1.16) | pileup muon: 283/289 = 97.92% (+0.82 -1.21) | fake: 247/274 = 90.15% (+1.81 -2.13)
+BDT |same prompt eff as cut | prompt: 464/464 = 100.00% (+0.00 -0.39) | prompt13: 500/501 = 99.80% (+0.16 -0.46) | b: 2057/3277 = 62.77% (+0.85 -0.86) | fakepu: 484/563 = 85.97% (+1.48 -1.61) | pileup muon: 235/289 = 81.31% (+2.33 -2.57) | fake: 249/274 = 90.88% (+1.75 -2.08)
+BDT + pT, |eta| |same prompt eff as cut | prompt: 464/464 = 100.00% (+0.00 -0.39) | prompt13: 500/501 = 99.80% (+0.16 -0.46) | b: 1820/3277 = 55.54% (+0.88 -0.88) | fakepu: 292/563 = 51.87% (+2.18 -2.18) | pileup muon: 140/289 = 48.44% (+3.10 -3.09) | fake: 152/274 = 55.47% (+3.14 -3.18)
+
+BINS at 98% prompt (odd)
+         method variable               bin             prompt (W,Z mother)           prompt (muon mother)                          b decay                 fake or pileup
+            BDT       pT               3-5    1/1 = 100.00% (+0.00 -84.00)   2/3 = 66.67% (+27.69 -41.33)  584/1470 = 39.73% (+1.31 -1.30) 292/453 = 64.46% (+2.31 -2.38)
+            BDT       pT              5-10    8/8 = 100.00% (+0.00 -20.47)  18/18 = 100.00% (+0.00 -9.68)  469/1374 = 34.13% (+1.32 -1.30)  60/102 = 58.82% (+5.21 -5.40)
+            BDT       pT             10-20    47/48 = 97.92% (+1.72 -4.61)  54/54 = 100.00% (+0.00 -3.34)   127/386 = 32.90% (+2.55 -2.46)   4/7 = 57.14% (+22.17 -24.69)
+            BDT       pT               >20  399/407 = 98.03% (+0.67 -0.95) 416/426 = 97.65% (+0.72 -0.98)     17/47 = 36.17% (+8.27 -7.61)   1/1 = 100.00% (+0.00 -84.00)
+            BDT   region      barrel <0.83  155/157 = 98.73% (+0.82 -1.65) 184/192 = 95.83% (+1.42 -1.98)  324/1088 = 29.78% (+1.44 -1.40)  94/177 = 53.11% (+3.98 -4.02)
+            BDT   region overlap 0.83-1.24    77/80 = 96.25% (+2.03 -3.50)   85/86 = 98.84% (+0.96 -2.61)   218/591 = 36.89% (+2.08 -2.03)  69/130 = 53.08% (+4.69 -4.74)
+            BDT   region   endcap 1.24-2.4  223/227 = 98.24% (+0.84 -1.36) 221/223 = 99.10% (+0.58 -1.16)  655/1598 = 40.99% (+1.26 -1.25) 194/256 = 75.78% (+2.75 -2.96)
+BDT + pT, |eta|       pT               3-5      0/1 = 0.00% (+84.00 -0.00)     0/3 = 0.00% (+45.71 -0.00)     0/1470 = 0.00% (+0.12 -0.00)    0/453 = 0.00% (+0.40 -0.00)
+BDT + pT, |eta|       pT              5-10    2/8 = 25.00% (+23.86 -15.92)  7/18 = 38.89% (+14.47 -13.01)    36/1374 = 2.62% (+0.50 -0.43)    6/102 = 5.88% (+3.33 -2.30)
+BDT + pT, |eta|       pT             10-20    47/48 = 97.92% (+1.72 -4.61)   53/54 = 98.15% (+1.53 -4.11)    82/386 = 21.24% (+2.28 -2.12)   3/7 = 42.86% (+24.69 -22.17)
+BDT + pT, |eta|       pT               >20  406/407 = 99.75% (+0.20 -0.56) 424/426 = 99.53% (+0.30 -0.61)     26/47 = 55.32% (+8.05 -8.30)   1/1 = 100.00% (+0.00 -84.00)
+BDT + pT, |eta|   region      barrel <0.83  156/157 = 99.36% (+0.53 -1.44) 187/192 = 97.40% (+1.12 -1.71)    66/1088 = 6.07% (+0.81 -0.72)    6/177 = 3.39% (+1.96 -1.33)
+BDT + pT, |eta|   region overlap 0.83-1.24    77/80 = 96.25% (+2.03 -3.50)   83/86 = 96.51% (+1.89 -3.26)     27/591 = 4.57% (+1.02 -0.86)    0/130 = 0.00% (+1.40 -0.00)
+BDT + pT, |eta|   region   endcap 1.24-2.4  222/227 = 97.80% (+0.94 -1.46) 214/223 = 95.96% (+1.30 -1.78)    51/1598 = 3.19% (+0.50 -0.44)    4/256 = 1.56% (+1.21 -0.74)
+chi2/ndof alone       pT               3-5    1/1 = 100.00% (+0.00 -84.00)   3/3 = 100.00% (+0.00 -45.71) 1351/1470 = 91.90% (+0.71 -0.77) 379/453 = 83.66% (+1.76 -1.91)
+chi2/ndof alone       pT              5-10    7/8 = 87.50% (+10.34 -23.13)  16/18 = 88.89% (+7.12 -12.76) 1281/1374 = 93.23% (+0.68 -0.74)  89/102 = 87.25% (+3.35 -4.18)
+chi2/ndof alone       pT             10-20    45/48 = 93.75% (+3.37 -5.68)   52/54 = 96.30% (+2.38 -4.65)   371/386 = 96.11% (+0.98 -1.24)   7/7 = 100.00% (+0.00 -23.03)
+chi2/ndof alone       pT               >20  402/407 = 98.77% (+0.53 -0.82) 414/426 = 97.18% (+0.79 -1.04)     45/47 = 95.74% (+2.74 -5.31)   1/1 = 100.00% (+0.00 -84.00)
+chi2/ndof alone   region      barrel <0.83 157/157 = 100.00% (+0.00 -1.16) 188/192 = 97.92% (+0.99 -1.61) 1031/1088 = 94.76% (+0.67 -0.76) 160/177 = 90.40% (+2.23 -2.74)
+chi2/ndof alone   region overlap 0.83-1.24    79/80 = 98.75% (+1.03 -2.80)   84/86 = 97.67% (+1.50 -2.97)   534/591 = 90.36% (+1.22 -1.36) 108/130 = 83.08% (+3.36 -3.93)
+chi2/ndof alone   region   endcap 1.24-2.4  219/227 = 96.48% (+1.21 -1.68) 213/223 = 95.52% (+1.37 -1.84) 1483/1598 = 92.80% (+0.65 -0.70) 208/256 = 81.25% (+2.49 -2.75)
+
+DROP ONE
+                                                      inputs       dropped  AUC without  AUC change  bootstrap sigma b eff at 98% without b eff at 98% with all fake/pu eff at 98% without fake/pu eff at 98% with all
+         |dxy|/error muon stations hits chi2/ndof pixel hits   |dxy|/error       0.6865     -0.1651           0.0098            2974/3277             1197/3277                    382/563                     357/563
+         |dxy|/error muon stations hits chi2/ndof pixel hits muon stations       0.7760     -0.0756           0.0074            1207/3277             1197/3277                    404/563                     357/563
+         |dxy|/error muon stations hits chi2/ndof pixel hits          hits       0.8435     -0.0082           0.0022            1163/3277             1197/3277                    354/563                     357/563
+         |dxy|/error muon stations hits chi2/ndof pixel hits     chi2/ndof       0.8333     -0.0184           0.0050            1237/3277             1197/3277                    379/563                     357/563
+         |dxy|/error muon stations hits chi2/ndof pixel hits    pixel hits       0.8452     -0.0064           0.0030            1213/3277             1197/3277                    359/563                     357/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|   |dxy|/error       0.9901     -0.0054           0.0011             605/3277              144/3277                     16/563                      10/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta| muon stations       0.9952     -0.0003           0.0002             150/3277              144/3277                     11/563                      10/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|          hits       0.9949     -0.0007           0.0006             154/3277              144/3277                     11/563                      10/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|     chi2/ndof       0.9962      0.0007           0.0004             141/3277              144/3277                      9/563                      10/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|    pixel hits       0.9963      0.0008           0.0005             136/3277              144/3277                      8/563                      10/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|            pT       0.8622     -0.1333           0.0071            1202/3277              144/3277                    360/563                      10/563
+|dxy|/error muon stations hits chi2/ndof pixel hits pT |eta|         |eta|       0.9954     -0.0001           0.0002             149/3277              144/3277                     14/563                      10/563
+
+permutation importance (AUC drop, odd): {'|dxy|/error': (np.float64(0.3005), np.float64(0.0101)), 'muon stations': (np.float64(0.0867), np.float64(0.0065)), 'hits': (np.float64(0.009), np.float64(0.003)), 'chi2/ndof': (np.float64(0.0326), np.float64(0.0044)), 'pixel hits': (np.float64(0.0216), np.float64(0.0038))}
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/id/2026-12-17-bdt/out/roc_b_noadxy.png
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/id/2026-12-17-bdt/out/roc_b_zoom_noadxy.png
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/id/2026-12-17-bdt/out/roc_fakepu_noadxy.png
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/id/2026-12-17-bdt/out/roc_fakepu_zoom_noadxy.png
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/id/2026-12-17-bdt/out/roc_b_pt10_noadxy.png
+END ok

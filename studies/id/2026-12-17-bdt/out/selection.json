@@ -1,0 +1,64 @@
+[
+ {
+  "step": 1,
+  "added": "adxy",
+  "auc": 0.892,
+  "gain": 0.892,
+  "sigma": 0.007,
+  "kept": true,
+  "tried": {
+   "chi2ndof": 0.5678,
+   "adxy": 0.892,
+   "sdxy": 0.7232,
+   "nhits": 0.5192,
+   "pixel": 0.516,
+   "lost": 0.503,
+   "stations": 0.6318
+  }
+ },
+ {
+  "step": 2,
+  "added": "sdxy",
+  "auc": 0.9854,
+  "gain": 0.0934,
+  "sigma": 0.0067,
+  "kept": true,
+  "tried": {
+   "chi2ndof": 0.8993,
+   "sdxy": 0.9854,
+   "nhits": 0.8981,
+   "pixel": 0.8907,
+   "lost": 0.8923,
+   "stations": 0.9258
+  }
+ },
+ {
+  "step": 3,
+  "added": "stations",
+  "auc": 0.9882,
+  "gain": 0.0028,
+  "sigma": 0.0009,
+  "kept": true,
+  "tried": {
+   "chi2ndof": 0.9858,
+   "nhits": 0.9855,
+   "pixel": 0.9875,
+   "lost": 0.9854,
+   "stations": 0.9882
+  }
+ },
+ {
+  "step": 4,
+  "added": "pixel",
+  "auc": 0.9886,
+  "gain": 0.0003,
+  "sigma": 0.0007,
+  "kept": false,
+  "tried": {
+   "chi2ndof": 0.988,
+   "nhits": 0.9877,
+   "pixel": 0.9886,
+   "lost": 0.988
+  }
+ }
+]

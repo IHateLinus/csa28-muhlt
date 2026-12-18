@@ -1,0 +1,25 @@
+== BsToMuMu 8153 candidates
+ with a signal-event muon (trk_tp>=0): 6519  tp_motherId: {-531: 3245, 531: 3178, -521: 22, -511: 19, 511: 16, 521: 13, 411: 6, -411: 5, 0: 3, -421: 2, -431: 2, 443: 2, 15: 1, 4434: 1, 421: 1, 5232: 1, 5122: 1, -4122: 1}
+  tp vertex r>1 cm among them: 3
+ without (trk_tp<0): 1634  trk_any_pdg: {211: 320, -13: 291, 13: 288, -211: 263, -321: 119, 321: 117, 0: 108, 2212: 57, -2212: 53, 3112: 4}
+  of which muons (|pdg|=13): 579  any_evt==0: 0  pumu within 0.05: 553  pumu_mother of those: {0: 494, -321: 20, 211: 13, -211: 13, 321: 12, -411: 1}
+  not muon: 1055  with pumu within 0.05: 127
+== MinBias 1193 candidates
+ with a signal-event muon (trk_tp>=0): 4  tp_motherId: {-521: 1, 0: 1, -421: 1, 411: 1}
+  tp vertex r>1 cm among them: 1
+ without (trk_tp<0): 1189  trk_any_pdg: {13: 304, -13: 297, -211: 154, 211: 149, 0: 99, -321: 75, 321: 63, 2212: 26, -2212: 18, 11: 2}
+  of which muons (|pdg|=13): 601  any_evt==0: 0  pumu within 0.05: 569  pumu_mother of those: {0: 508, -211: 19, 321: 17, 211: 13, -321: 10, -411: 2}
+  not muon: 588  with pumu within 0.05: 79
+== WToMuNu 928 candidates
+ with a signal-event muon (trk_tp>=0): 646  tp_motherId: {24: 198, -13: 180, 13: 136, -24: 129, -411: 1, 431: 1, 421: 1}
+  tp vertex r>1 cm among them: 0
+ without (trk_tp<0): 282  trk_any_pdg: {-13: 75, 13: 55, -211: 43, 211: 32, 321: 25, 0: 20, -321: 19, -2212: 7, 11: 3, 2212: 3}
+  of which muons (|pdg|=13): 130  any_evt==0: 0  pumu within 0.05: 126  pumu_mother of those: {0: 119, -211: 3, 321: 2, -321: 1, 211: 1}
+  not muon: 152  with pumu within 0.05: 18
+== ZMM 1481 candidates
+ with a signal-event muon (trk_tp>=0): 1235  tp_motherId: {23: 578, 13: 332, -13: 321, -521: 1, -511: 1, -421: 1, 521: 1}
+  tp vertex r>1 cm among them: 0
+ without (trk_tp<0): 246  trk_any_pdg: {-13: 47, 13: 46, 211: 39, -211: 37, 321: 22, 0: 21, -321: 19, -2212: 11, 2212: 3, 11: 1}
+  of which muons (|pdg|=13): 93  any_evt==0: 0  pumu within 0.05: 84  pumu_mother of those: {0: 74, -211: 4, 211: 2, -321: 2, 321: 2}
+  not muon: 153  with pumu within 0.05: 19
+NaN chi2ndof: 0  NaN fit_dxy: 0
