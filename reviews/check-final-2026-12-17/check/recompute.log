@@ -1,0 +1,163 @@
+[BsToMuMu] ntuple events 5089, odd evt 2542, duplicate (lumi,evt) keys 0 [], runs [1]
+[ZMM] ntuple events 853, odd evt 442, duplicate (lumi,evt) keys 0 [], runs [1]
+[MinBias] ntuple events 5500, odd evt 2750, duplicate (lumi,evt) keys 0 [], runs [1]
+[gun] ntuple events 4500, odd evt 2250, duplicate (lumi,evt) keys 0 [], runs [1]
+
+==== Input checks, P1, J1 prompt samples ====
+   [BsToMuMu] list l1muons: rows 3701, events 2176, events not in ntuples 0, events with even evt 0
+   [BsToMuMu] list tracks: rows 177695, events 2542, events not in ntuples 0, events with even evt 0
+   [BsToMuMu] list release: rows 3709, events 2044, events not in ntuples 0, events with even evt 0
+   [BsToMuMu] list displaced cand: rows 1839, events 1226, events not in ntuples 0, events with even evt 0
+   [BsToMuMu] l1muons kinds {0: 3463, 1: 164, 2: 74}; kind2 with chi2 nan 74/74; kind0/1 with chi2 nan 0; pt>200 1; exact duplicate rows 1
+   [BsToMuMu] tracks: min pt 3.000, stations values [0, 1, 2, 3, 4, 5], chi2 nan 0, exact duplicate rows 0
+   [BsToMuMu] kind 0/1 l1muons with no track of equal float32 pt in the event: 0
+
+[BsToMuMu] P1. Odd events 2542. True muons found / true muons.
+  release                    3-4: 531/1106 = 48.01 +- 1.50 % | 4-5: 654/762 = 85.83 +- 1.26 % | 5-10: 1329/1415 = 93.92 +- 0.64 % | >10: 413/437 = 94.51 +- 1.09 % | all: 2927/3720 = 78.68 +- 0.67 %
+  L1 muons                   3-4: 614/1106 = 55.52 +- 1.49 % | 4-5: 675/762 = 88.58 +- 1.15 % | 5-10: 1353/1415 = 95.62 +- 0.54 % | >10: 431/437 = 98.63 +- 0.56 % | all: 3073/3720 = 82.61 +- 0.62 %
+  all muons                  3-4: 691/1106 = 62.48 +- 1.46 % | 4-5: 701/762 = 91.99 +- 0.98 % | 5-10: 1374/1415 = 97.10 +- 0.45 % | >10: 434/437 = 99.31 +- 0.39 % | all: 3200/3720 = 86.02 +- 0.57 %
+  L1 muons & rel.L1 cond     3-4: 537/1106 = 48.55 +- 1.50 % | 4-5: 667/762 = 87.53 +- 1.20 % | 5-10: 1350/1415 = 95.41 +- 0.56 % | >10: 428/437 = 97.94 +- 0.68 % | all: 2982/3720 = 80.16 +- 0.65 %
+  all muons & rel.L1 cond    3-4: 598/1106 = 54.07 +- 1.50 % | 4-5: 688/762 = 90.29 +- 1.07 % | 5-10: 1369/1415 = 96.75 +- 0.47 % | >10: 430/437 = 98.40 +- 0.60 % | all: 3085/3720 = 82.93 +- 0.62 %
+  (other reading, muons without L1 vetoed against kind 0/1 l1muons before the chi2 cut: events whose all-muons list changes 0)
+   [ZMM] list l1muons: rows 727, events 396, events not in ntuples 0, events with even evt 0
+   [ZMM] list tracks: rows 30934, events 442, events not in ntuples 0, events with even evt 0
+   [ZMM] list release: rows 755, events 392, events not in ntuples 0, events with even evt 0
+   [ZMM] list displaced cand: rows 222, events 159, events not in ntuples 0, events with even evt 0
+   [ZMM] l1muons kinds {0: 688, 1: 25, 2: 14}; kind2 with chi2 nan 14/14; kind0/1 with chi2 nan 0; pt>200 1; exact duplicate rows 0
+   [ZMM] tracks: min pt 3.000, stations values [0, 1, 2, 3, 4], chi2 nan 0, exact duplicate rows 0
+   [ZMM] kind 0/1 l1muons with no track of equal float32 pt in the event: 0
+
+[ZMM] P1. Odd events 442. True muons found / true muons.
+  release                    all: 620/649 = 95.53 +- 0.81 %
+  L1 muons                   all: 642/649 = 98.92 +- 0.41 %
+  all muons                  all: 646/649 = 99.54 +- 0.27 %
+  L1 muons & rel.L1 cond     all: 639/649 = 98.46 +- 0.48 %
+  all muons & rel.L1 cond    all: 643/649 = 99.08 +- 0.38 %
+  (other reading, muons without L1 vetoed against kind 0/1 l1muons before the chi2 cut: events whose all-muons list changes 0)
+   [MinBias] list l1muons: rows 454, events 413, events not in ntuples 0, events with even evt 0
+   [MinBias] list tracks: rows 182945, events 2750, events not in ntuples 0, events with even evt 0
+   [MinBias] list release: rows 458, events 385, events not in ntuples 0, events with even evt 0
+   [MinBias] list displaced cand: rows 1070, events 802, events not in ntuples 0, events with even evt 0
+   [MinBias] l1muons kinds {0: 403, 1: 35, 2: 16}; kind2 with chi2 nan 16/16; kind0/1 with chi2 nan 0; pt>200 0; exact duplicate rows 0
+   [MinBias] tracks: min pt 3.000, stations values [0, 1, 2, 3, 4, 5], chi2 nan 0, exact duplicate rows 0
+   [MinBias] kind 0/1 l1muons with no track of equal float32 pt in the event: 0
+
+[MinBias] P1. Odd events 2750. Fake objects by object pT (and fakes per event).
+  release                    <3: 0 | 3-4: 153 | 4-5: 81 | 5-10: 25 | >10: 0 | all: 259  | per event 0.0942
+  L1 muons                   <3: 0 | 3-4: 102 | 4-5: 39 | 5-10: 20 | >10: 0 | all: 161  | per event 0.0585
+  all muons                  <3: 0 | 3-4: 129 | 4-5: 44 | 5-10: 23 | >10: 0 | all: 196  | per event 0.0713
+  L1 muons & rel.L1 cond     <3: 0 | 3-4: 58 | 4-5: 37 | 5-10: 14 | >10: 0 | all: 109  | per event 0.0396
+  all muons & rel.L1 cond    <3: 0 | 3-4: 72 | 4-5: 42 | 5-10: 16 | >10: 0 | all: 130  | per event 0.0473
+  (other reading of the veto: events whose all-muons list changes 0)
+
+==== Gun ====
+   gun.npz arrays: ['displaced', 'prompt', 'offline'] (offline is not described in DEFINITIONS.md, not used)
+   [gun] list displaced: rows 4545, events 2195, events not in ntuples 0, events with even evt 0
+   [gun] list prompt: rows 2997, events 1704, events not in ntuples 0, events with even evt 0
+   gun prompt kinds {1: 102, 2: 2753, 3: 136, 0: 6}
+   true muons per odd gun event: {2: 2162, 0: 86, 1: 2} ; true muons outside the dxy bins: 0
+
+[gun] G1. Odd events 2250. Found / true muons per dxy bin (cm).
+  release (l3 pt>3, dR<1.0)    0-5: 4/464 = 0.86 +- 0.43 % | 5-20: 0/1344 = 0.00 +- 0.00 % | 20-50: 0/2518 = 0.00 +- 0.00 % | all: 4/4326 = 0.09 +- 0.05 %
+  displaced muon (dR<1.0)      0-5: 352/464 = 75.86 +- 1.99 % | 5-20: 946/1344 = 70.39 +- 1.25 % | 20-50: 1568/2518 = 62.27 +- 0.97 % | all: 2866/4326 = 66.25 +- 0.72 %
+
+[gun] G2. True pT>10 found by a displaced muon: 2184 (with more than one displaced muon within 1.0: 19)
+  nearest displaced muon: kpt spread 0.3620 (median 0.9804); tpt-else-kpt spread 0.2144 (median 0.9966); tpt>0 988/2184 = 45.24 +- 1.07 %
+     bootstrap sd of spread: kpt 0.0126, tpt-else-kpt 0.0097
+  highest-kpt displaced muon (other reading): kpt spread 0.3630 (median 0.9816); tpt-else-kpt spread 0.2167 (median 0.9966); tpt>0 987/2184 = 45.19 +- 1.06 %
+     bootstrap sd of spread: kpt 0.0132, tpt-else-kpt 0.0101
+   [MinBias] list cand_both_halves: rows 2147, events 1591, events not in ntuples 0, events with even evt 789
+   cand_both_halves odd part equals cand: True (rows 1070 vs 1070)
+
+[MinBias] G3. All events of the MinBias ntuples (both halves): 5500
+  events with a displaced muon kpt>3: 28/5500 = 0.51 +- 0.10 %   (without the l1sa requirement: 447)
+  events with a displaced muon kpt>5: 16/5500 = 0.29 +- 0.07 %   (without the l1sa requirement: 110)
+  events with a displaced muon kpt>10: 1/5500 = 0.02 +- 0.02 %   (without the l1sa requirement: 39)
+  events with a displaced muon kpt>20: 1/5500 = 0.02 +- 0.02 %   (without the l1sa requirement: 24)
+
+==== J1 ====
+[gun] true muons found, per dxy bin:
+  rule A 0-5: 388/464 = 83.62 +- 1.72 % | 5-20: 974/1344 = 72.47 +- 1.22 % | 20-50: 1608/2518 = 63.86 +- 0.96 % | all: 2970/4326 = 68.65 +- 0.71 %
+  rule B 0-5: 374/464 = 80.60 +- 1.84 % | 5-20: 957/1344 = 71.21 +- 1.24 % | 20-50: 1568/2518 = 62.27 +- 0.97 % | all: 2899/4326 = 67.01 +- 0.71 %
+[BsToMuMu] rule A 3206/3720 = 86.18 +- 0.57 % | rule B 3206/3720 = 86.18 +- 0.57 %
+[ZMM] rule A 646/649 = 99.54 +- 0.27 % | rule B 646/649 = 99.54 +- 0.27 %
+[MinBias] rule A fakes 196 in 2750 odd events (0.0713/event); by kind L1 tk mu 138, L1 sa+trk 20, standalone 3, trk no L1 35
+[MinBias] rule B fakes 194 in 2750 odd events (0.0705/event); by kind L1 tk mu 138, L1 sa+trk 20, trk no L1 35, displaced 1
+
+==== J2 ====
+[gun] (which, (lumi,evt), true pT, dxy, eta):
+   ('A only', (np.int64(14), np.int64(451)), 25.12, 21.49, 1.814)
+   ('A only', (np.int64(14), np.int64(459)), 22.74, 26.13, 1.243)
+   ('A only', (np.int64(15), np.int64(305)), 28.5, 6.46, -1.321)
+   ('A only', (np.int64(11), np.int64(27)), 4.01, 31.44, 1.086)
+   ('A only', (np.int64(11), np.int64(35)), 3.64, 29.58, 0.336)
+   ('A only', (np.int64(11), np.int64(47)), 3.57, 28.23, 0.928)
+   ('A only', (np.int64(11), np.int64(53)), 4.76, 32.49, -0.763)
+   ('A only', (np.int64(11), np.int64(55)), 5.71, 48.0, 1.097)
+   ('A only', (np.int64(11), np.int64(91)), 4.82, 3.73, -0.641)
+   ('A only', (np.int64(11), np.int64(139)), 5.13, 12.14, -0.898)
+   ('A only', (np.int64(11), np.int64(149)), 4.1, 18.65, 0.024)
+   ('A only', (np.int64(11), np.int64(169)), 6.98, 46.53, 1.159)
+   ('A only', (np.int64(11), np.int64(207)), 6.18, 25.25, 0.003)
+   ('A only', (np.int64(11), np.int64(235)), 5.11, 34.58, -0.333)
+   ('A only', (np.int64(11), np.int64(259)), 5.74, 36.57, 0.705)
+   ('A only', (np.int64(11), np.int64(365)), 4.23, 37.36, 1.026)
+   ('A only', (np.int64(11), np.int64(423)), 9.36, 4.36, 1.322)
+   ('A only', (np.int64(11), np.int64(441)), 4.08, 14.51, -0.938)
+   ('A only', (np.int64(11), np.int64(445)), 5.11, 30.27, 0.168)
+   ('A only', (np.int64(11), np.int64(445)), 5.11, 30.27, -0.168)
+   ('A only', (np.int64(12), np.int64(3)), 4.44, 28.18, 0.527)
+   ('A only', (np.int64(12), np.int64(19)), 5.3, 13.92, 0.98)
+   ('A only', (np.int64(12), np.int64(27)), 3.81, 20.82, 1.093)
+   ('A only', (np.int64(12), np.int64(37)), 4.65, 10.6, 0.102)
+   ('A only', (np.int64(12), np.int64(57)), 4.39, 10.33, -0.591)
+   ('A only', (np.int64(12), np.int64(57)), 4.39, 10.33, 0.591)
+   ('A only', (np.int64(12), np.int64(89)), 3.58, 26.29, -1.282)
+   ('A only', (np.int64(12), np.int64(131)), 3.92, 10.81, -1.133)
+   ('A only', (np.int64(12), np.int64(201)), 3.72, 0.53, 0.026)
+   ('A only', (np.int64(12), np.int64(227)), 4.97, 26.98, -1.01)
+   ('A only', (np.int64(12), np.int64(229)), 3.88, 11.71, 0.488)
+   ('A only', (np.int64(12), np.int64(295)), 4.07, 16.67, -1.057)
+   ('A only', (np.int64(12), np.int64(369)), 4.18, 28.91, 1.073)
+   ('A only', (np.int64(12), np.int64(399)), 3.79, 1.46, 1.211)
+   ('A only', (np.int64(12), np.int64(409)), 4.48, 41.22, -0.496)
+   ('A only', (np.int64(12), np.int64(467)), 4.81, 31.06, 0.451)
+   ('A only', (np.int64(12), np.int64(493)), 4.8, 1.53, -0.062)
+   ('A only', (np.int64(13), np.int64(1)), 3.41, 19.24, -0.573)
+   ('A only', (np.int64(13), np.int64(13)), 4.51, 24.32, 1.082)
+   ('A only', (np.int64(13), np.int64(23)), 3.9, 25.59, -0.085)
+   ('A only', (np.int64(13), np.int64(65)), 9.72, 33.29, 1.183)
+   ('A only', (np.int64(13), np.int64(95)), 4.16, 31.35, 0.434)
+   ('A only', (np.int64(13), np.int64(107)), 5.24, 28.29, -0.507)
+   ('A only', (np.int64(13), np.int64(169)), 3.2, 29.12, 1.348)
+   ('A only', (np.int64(13), np.int64(173)), 3.63, 41.36, 0.311)
+   ('A only', (np.int64(13), np.int64(175)), 4.31, 10.43, 0.276)
+   ('A only', (np.int64(13), np.int64(175)), 4.31, 10.43, -0.276)
+   ('A only', (np.int64(13), np.int64(179)), 5.81, 45.75, -0.972)
+   ('A only', (np.int64(13), np.int64(201)), 4.3, 3.35, 0.961)
+   ('A only', (np.int64(13), np.int64(201)), 4.3, 3.35, -0.961)
+   ('A only', (np.int64(13), np.int64(245)), 3.6, 40.16, -1.336)
+   ('A only', (np.int64(13), np.int64(245)), 3.6, 40.16, 1.336)
+   ('A only', (np.int64(13), np.int64(251)), 3.93, 14.06, -1.147)
+   ('A only', (np.int64(13), np.int64(257)), 5.18, 33.04, -0.96)
+   ('A only', (np.int64(13), np.int64(259)), 3.73, 1.81, -0.853)
+   ('A only', (np.int64(13), np.int64(273)), 5.44, 28.4, -0.203)
+   ('A only', (np.int64(13), np.int64(287)), 3.94, 48.03, 1.059)
+   ('A only', (np.int64(13), np.int64(299)), 3.53, 48.08, 0.06)
+   ('A only', (np.int64(13), np.int64(303)), 4.96, 1.78, -0.601)
+   ('A only', (np.int64(13), np.int64(303)), 4.96, 1.78, 0.601)
+   ('A only', (np.int64(13), np.int64(309)), 4.7, 0.58, 1.159)
+   ('A only', (np.int64(13), np.int64(319)), 3.62, 44.42, 0.038)
+   ('A only', (np.int64(13), np.int64(341)), 3.45, 49.7, 0.091)
+   ('A only', (np.int64(13), np.int64(393)), 4.33, 9.92, -0.849)
+   ('A only', (np.int64(13), np.int64(441)), 4.92, 0.85, 1.17)
+   ('A only', (np.int64(13), np.int64(467)), 4.26, 3.95, 0.333)
+   ('A only', (np.int64(13), np.int64(467)), 4.26, 3.95, -0.333)
+   ('A only', (np.int64(13), np.int64(487)), 4.18, 36.34, -0.78)
+   ('A only', (np.int64(17), np.int64(35)), 65.06, 5.48, 1.892)
+   ('A only', (np.int64(17), np.int64(279)), 93.6, 25.06, 2.156)
+   ('A only', (np.int64(18), np.int64(383)), 40.82, 32.34, -2.026)
+[BsToMuMu] (which, (lumi,evt), true pT, eta, phi):
+   ('A only', (np.int64(56), np.int64(174427)), 4.21, -1.083, 2.359)
+   ('B only', (np.int64(22), np.int64(67813)), 3.78, 0.974, -2.169)
+[ZMM] (which, (lumi,evt), true pT, eta, phi):
