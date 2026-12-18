@@ -1,0 +1,10 @@
+GUN, true displaced muons 4326. kept with a track (both) 137 | standalone without track and displaced found (both, displaced pT) 2655 | standalone without track, displaced path misses it: A keeps 64 B loses | displaced only, no prompt object (both keep) 114
+   so A 2970 B 2906
+   dxy 0 5 464 A 388 B 375
+   dxy 5 20 1344 A 974 B 959
+   dxy 20 50 2518 A 1608 B 1572
+   the ones only A keeps, true pT 3-10, 10-30, >30: [np.int64(63), np.int64(1), np.int64(0)] | dxy median 25.9
+BsToMuMu odd, true muons 3720 found with a track 3191 | found only by a standalone without track 9 (A keeps them, B keeps them only if the displaced path finds them) | pT of them [4.2, 4.3, 4.4, 5.3, 6.0, 7.4, 7.5, 7.8, 13.7]
+ZMM odd, true muons 649 found with a track 641 | found only by a standalone without track 5 (A keeps them, B keeps them only if the displaced path finds them) | pT of them [10.6, 15.1, 35.7, 45.3, 122.4]
+MinBias odd, 2750 events. standalones without track 6 fakes 3 real 3 | fakes with a displaced candidate near (any L1) 3 | fakes A keeps, B loses 0 | events with such a fake above 3, 5, 10 GeV [3, 2, 0]
+END ok
