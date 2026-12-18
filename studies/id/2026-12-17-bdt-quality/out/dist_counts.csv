@@ -1,0 +1,81 @@
+input,class,N with value,underflow,overflow,no value
+chi2ndof,prompt W/Z,965,0,0,0
+chi2ndof,prompt Upsilon,128,0,0,0
+chi2ndof,b decays,3277,0,3,0
+chi2ndof,pileup muons,289,0,0,0
+chi2ndof,fakes,274,0,6,0
+fit_hits,prompt W/Z,965,0,0,0
+fit_hits,prompt Upsilon,128,0,0,0
+fit_hits,b decays,3277,0,0,0
+fit_hits,pileup muons,289,0,0,0
+fit_hits,fakes,274,0,0,0
+pixel,prompt W/Z,965,0,0,0
+pixel,prompt Upsilon,128,0,0,0
+pixel,b decays,3277,0,0,0
+pixel,pileup muons,289,0,0,0
+pixel,fakes,274,0,0,0
+strip,prompt W/Z,965,0,0,0
+strip,prompt Upsilon,128,0,0,0
+strip,b decays,3277,0,0,0
+strip,pileup muons,289,0,0,0
+strip,fakes,274,0,0,0
+lost,prompt W/Z,965,0,0,0
+lost,prompt Upsilon,128,0,0,0
+lost,b decays,3277,0,0,0
+lost,pileup muons,289,0,0,0
+lost,fakes,274,0,0,0
+stations,prompt W/Z,965,0,1,0
+stations,prompt Upsilon,128,0,0,0
+stations,b decays,3277,0,4,0
+stations,pileup muons,289,0,1,0
+stations,fakes,274,0,0,0
+dt_st,prompt W/Z,965,0,0,0
+dt_st,prompt Upsilon,128,0,0,0
+dt_st,b decays,3277,0,0,0
+dt_st,pileup muons,289,0,0,0
+dt_st,fakes,274,0,0,0
+csc_st,prompt W/Z,965,0,0,0
+csc_st,prompt Upsilon,128,0,0,0
+csc_st,b decays,3277,0,0,0
+csc_st,pileup muons,289,0,0,0
+csc_st,fakes,274,0,0,0
+inner,prompt W/Z,965,0,0,0
+inner,prompt Upsilon,128,0,0,0
+inner,b decays,3277,0,0,0
+inner,pileup muons,289,0,0,0
+inner,fakes,274,0,0,0
+match_chi2,prompt W/Z,965,0,13,0
+match_chi2,prompt Upsilon,128,0,0,0
+match_chi2,b decays,3277,0,14,0
+match_chi2,pileup muons,289,0,1,0
+match_chi2,fakes,274,0,14,0
+max_pull,prompt W/Z,965,0,12,0
+max_pull,prompt Upsilon,128,0,0,0
+max_pull,b decays,3277,0,13,0
+max_pull,pileup muons,289,0,0,0
+max_pull,fakes,274,0,0,0
+nseg_win,prompt W/Z,965,0,0,0
+nseg_win,prompt Upsilon,128,0,0,0
+nseg_win,b decays,3277,0,0,0
+nseg_win,pileup muons,289,0,0,0
+nseg_win,fakes,274,0,0,0
+seg_hits,prompt W/Z,965,0,0,0
+seg_hits,prompt Upsilon,128,0,0,0
+seg_hits,b decays,3277,0,0,0
+seg_hits,pileup muons,289,0,0,0
+seg_hits,fakes,274,0,0,0
+seg_time,prompt W/Z,965,0,0,0
+seg_time,prompt Upsilon,128,0,0,0
+seg_time,b decays,3275,0,0,2
+seg_time,pileup muons,289,0,0,0
+seg_time,fakes,270,0,0,4
+pt_pull,prompt W/Z,19,0,0,946
+pt_pull,prompt Upsilon,0,0,0,128
+pt_pull,b decays,96,0,0,3181
+pt_pull,pileup muons,11,0,0,278
+pt_pull,fakes,8,0,0,266
+sdxy,prompt W/Z,965,0,0,0
+sdxy,prompt Upsilon,128,0,0,0
+sdxy,b decays,3277,0,939,0
+sdxy,pileup muons,289,0,27,0
+sdxy,fakes,274,0,11,0

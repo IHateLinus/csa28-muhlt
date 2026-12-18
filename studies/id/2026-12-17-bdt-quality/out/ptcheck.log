@@ -1,0 +1,68 @@
+       training pT (GeV)         prompt  N prompt   non-prompt  N non-prompt                 method            AUC
+   with Upsilon      3-5 prompt Upsilon        23     b decays          1470           BDT selected 0.529 +- 0.052
+   with Upsilon      3-5 prompt Upsilon        23     b decays          1470 BDT all quality inputs 0.478 +- 0.062
+   with Upsilon      3-5 prompt Upsilon        23     b decays          1470        chi2/ndof alone 0.405 +- 0.046
+   with Upsilon      3-5 prompt Upsilon        23 pileup muons           203           BDT selected 0.568 +- 0.061
+   with Upsilon      3-5 prompt Upsilon        23 pileup muons           203 BDT all quality inputs 0.504 +- 0.068
+   with Upsilon      3-5 prompt Upsilon        23 pileup muons           203        chi2/ndof alone 0.417 +- 0.051
+   with Upsilon      3-5 prompt Upsilon        23        fakes           250           BDT selected 0.809 +- 0.042
+   with Upsilon      3-5 prompt Upsilon        23        fakes           250 BDT all quality inputs 0.773 +- 0.040
+   with Upsilon      3-5 prompt Upsilon        23        fakes           250        chi2/ndof alone 0.531 +- 0.047
+   with Upsilon     5-10 prompt Upsilon        45     b decays          1374           BDT selected 0.464 +- 0.045
+   with Upsilon     5-10 prompt Upsilon        45     b decays          1374 BDT all quality inputs 0.471 +- 0.045
+   with Upsilon     5-10 prompt Upsilon        45     b decays          1374        chi2/ndof alone 0.553 +- 0.045
+   with Upsilon     5-10 prompt Upsilon        45 pileup muons            78           BDT selected 0.570 +- 0.052
+   with Upsilon     5-10 prompt Upsilon        45 pileup muons            78 BDT all quality inputs 0.558 +- 0.050
+   with Upsilon     5-10 prompt Upsilon        45 pileup muons            78        chi2/ndof alone 0.550 +- 0.054
+   with Upsilon     5-10 prompt Upsilon        45        fakes            24           BDT selected 0.755 +- 0.064
+   with Upsilon     5-10 prompt Upsilon        45        fakes            24 BDT all quality inputs 0.751 +- 0.065
+   with Upsilon     5-10 prompt Upsilon        45        fakes            24        chi2/ndof alone 0.594 +- 0.075
+   with Upsilon     5-10     prompt W/Z        26     b decays          1374           BDT selected 0.533 +- 0.058
+   with Upsilon     5-10     prompt W/Z        26     b decays          1374 BDT all quality inputs 0.562 +- 0.062
+   with Upsilon     5-10     prompt W/Z        26     b decays          1374        chi2/ndof alone 0.464 +- 0.063
+   with Upsilon     5-10     prompt W/Z        26 pileup muons            78           BDT selected 0.628 +- 0.060
+   with Upsilon     5-10     prompt W/Z        26 pileup muons            78 BDT all quality inputs 0.643 +- 0.062
+   with Upsilon     5-10     prompt W/Z        26 pileup muons            78        chi2/ndof alone 0.455 +- 0.067
+   with Upsilon     5-10     prompt W/Z        26        fakes            24           BDT selected 0.811 +- 0.062
+   with Upsilon     5-10     prompt W/Z        26        fakes            24 BDT all quality inputs 0.808 +- 0.065
+   with Upsilon     5-10     prompt W/Z        26        fakes            24        chi2/ndof alone 0.551 +- 0.086
+   with Upsilon    10-20 prompt Upsilon        47     b decays           386           BDT selected 0.597 +- 0.045
+   with Upsilon    10-20 prompt Upsilon        47     b decays           386 BDT all quality inputs 0.572 +- 0.044
+   with Upsilon    10-20 prompt Upsilon        47     b decays           386        chi2/ndof alone 0.534 +- 0.040
+   with Upsilon    10-20     prompt W/Z       102     b decays           386           BDT selected 0.505 +- 0.035
+   with Upsilon    10-20     prompt W/Z       102     b decays           386 BDT all quality inputs 0.496 +- 0.033
+   with Upsilon    10-20     prompt W/Z       102     b decays           386        chi2/ndof alone 0.523 +- 0.034
+without Upsilon      3-5 prompt Upsilon        23     b decays          1470           BDT selected 0.537 +- 0.054
+without Upsilon      3-5 prompt Upsilon        23     b decays          1470 BDT all quality inputs 0.501 +- 0.055
+without Upsilon      3-5 prompt Upsilon        23     b decays          1470        chi2/ndof alone 0.405 +- 0.044
+without Upsilon      3-5 prompt Upsilon        23 pileup muons           203           BDT selected 0.580 +- 0.060
+without Upsilon      3-5 prompt Upsilon        23 pileup muons           203 BDT all quality inputs 0.523 +- 0.061
+without Upsilon      3-5 prompt Upsilon        23 pileup muons           203        chi2/ndof alone 0.417 +- 0.051
+without Upsilon      3-5 prompt Upsilon        23        fakes           250           BDT selected 0.818 +- 0.036
+without Upsilon      3-5 prompt Upsilon        23        fakes           250 BDT all quality inputs 0.779 +- 0.040
+without Upsilon      3-5 prompt Upsilon        23        fakes           250        chi2/ndof alone 0.531 +- 0.045
+without Upsilon     5-10 prompt Upsilon        45     b decays          1374           BDT selected 0.481 +- 0.048
+without Upsilon     5-10 prompt Upsilon        45     b decays          1374 BDT all quality inputs 0.482 +- 0.046
+without Upsilon     5-10 prompt Upsilon        45     b decays          1374        chi2/ndof alone 0.553 +- 0.044
+without Upsilon     5-10 prompt Upsilon        45 pileup muons            78           BDT selected 0.584 +- 0.051
+without Upsilon     5-10 prompt Upsilon        45 pileup muons            78 BDT all quality inputs 0.578 +- 0.053
+without Upsilon     5-10 prompt Upsilon        45 pileup muons            78        chi2/ndof alone 0.550 +- 0.056
+without Upsilon     5-10 prompt Upsilon        45        fakes            24           BDT selected 0.703 +- 0.068
+without Upsilon     5-10 prompt Upsilon        45        fakes            24 BDT all quality inputs 0.735 +- 0.071
+without Upsilon     5-10 prompt Upsilon        45        fakes            24        chi2/ndof alone 0.594 +- 0.076
+without Upsilon     5-10     prompt W/Z        26     b decays          1374           BDT selected 0.545 +- 0.060
+without Upsilon     5-10     prompt W/Z        26     b decays          1374 BDT all quality inputs 0.557 +- 0.063
+without Upsilon     5-10     prompt W/Z        26     b decays          1374        chi2/ndof alone 0.464 +- 0.063
+without Upsilon     5-10     prompt W/Z        26 pileup muons            78           BDT selected 0.634 +- 0.062
+without Upsilon     5-10     prompt W/Z        26 pileup muons            78 BDT all quality inputs 0.644 +- 0.065
+without Upsilon     5-10     prompt W/Z        26 pileup muons            78        chi2/ndof alone 0.455 +- 0.070
+without Upsilon     5-10     prompt W/Z        26        fakes            24           BDT selected 0.724 +- 0.073
+without Upsilon     5-10     prompt W/Z        26        fakes            24 BDT all quality inputs 0.768 +- 0.068
+without Upsilon     5-10     prompt W/Z        26        fakes            24        chi2/ndof alone 0.551 +- 0.084
+without Upsilon    10-20 prompt Upsilon        47     b decays           386           BDT selected 0.573 +- 0.046
+without Upsilon    10-20 prompt Upsilon        47     b decays           386 BDT all quality inputs 0.563 +- 0.045
+without Upsilon    10-20 prompt Upsilon        47     b decays           386        chi2/ndof alone 0.534 +- 0.043
+without Upsilon    10-20     prompt W/Z       102     b decays           386           BDT selected 0.491 +- 0.031
+without Upsilon    10-20     prompt W/Z       102     b decays           386 BDT all quality inputs 0.501 +- 0.031
+without Upsilon    10-20     prompt W/Z       102     b decays           386        chi2/ndof alone 0.523 +- 0.033
+END ok
