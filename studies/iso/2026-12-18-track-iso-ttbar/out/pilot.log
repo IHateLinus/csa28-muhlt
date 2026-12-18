@@ -1,0 +1,8 @@
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/TTbar__013c3a1c-3848-4bd4-b934-5b687927285c.npz
+TTbar 013c3a1c-3848-4bd4-b934-5b687927285c.root events 50 candidates 47 own track not unique 0
+WARNING no trackfit file, chi2 = nan: /ceph/users/yagil/muhlt/sa-with-track-v1/trackfit/WToMuNu__001bbdcc-f9b0-4162-b1ea-49727501feec.npz
+ZMM 040171cf-52cb-4f99-9b27-bb6bc15ba501.root events 44 candidates 75 own track not unique 0
+WToMuNu 001bbdcc-f9b0-4162-b1ea-49727501feec.root events 50 candidates 46 own track not unique 0
+BsToMuMu 00916ac8-620f-4370-8ab7-ce7fa6aae2a3.root events 54 candidates 88 own track not unique 0
+MinBias 001505d3-c952-49ad-821a-d7f30aced04c.root events 50 candidates 15 own track not unique 0
+wrote /home/users/yagil/csa28/exchange/muhlt/studies/iso/2026-12-18-track-iso-ttbar/code/../out/cands_1_pilot.csv 271 END ok
