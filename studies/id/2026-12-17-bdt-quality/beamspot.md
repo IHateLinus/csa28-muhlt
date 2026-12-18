@@ -1,0 +1,5 @@
+# Beam spot in these samples, 17 Dec 2026 18:20 PT. NOT CHECKED
+A. Yagil, 17 Dec, "check if there is a beam spot size used or just 0,0".
+- dxy and its error come from reco::Track::dxy() and dxyError() of hltGeneralTracks (trackfit.py) and from t.dxy() in the ntuple (MuhltProbeNtuple.cc line 689). Both are relative to (0,0,0). The error is the track fit error only, no beam spot width.
+- The beam spot stored in the raw files (hltOnlineBeamSpot and offlineBeamSpot, RelValZMM_14, same in every event read) is at x 0.09 um, y 0.00 um, z 0.020 cm, width x 10.9 um, y 5.4 um, sigma z 4.26 cm. So (0,0) is the beam spot position, but its width is not in the error.
+- The median track dxy error of W/Z muons is 5.3 um, smaller than the beam width. With the width added in quadrature (x width times sin phi, y width times cos phi), median |dxy|/error goes 1.21 -> 0.67 for W/Z, 0.93 -> 0.67 for Upsilon, 9.6 -> 8.2 for b. A cut at 3 keeps 86.5 -> 99.2% of W/Z, 97.7 -> 99.2% of Upsilon, 22.7 -> 25.5% of b. So the wider W/Z distribution was the missing beam width.
