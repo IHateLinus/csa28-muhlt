@@ -1,0 +1,6 @@
+cands_0.csv TTbar W N 147 largest 6: [0.135, 0.136, 0.152, 0.201, 0.701, 1.191] 99% (higher): 0.7013
+   bootstrap 2000, 99% quantile: 16-84% [0.152, 1.191]  2.5-97.5% [0.135, 1.191]
+cands_0.csv WToMuNu+ZMM prompt N 909 largest 6: [0.358, 0.361, 0.368, 0.51, 1.651, 2.025] 99% (higher): 0.2264
+   bootstrap 2000, 99% quantile: 16-84% [0.19, 0.316]  2.5-97.5% [0.163, 0.361]
+cands_1.csv TTbar W N 154 largest 6: [0.225, 0.257, 0.314, 0.499, 0.579, 3.04] 99% (higher): 0.5787
+   bootstrap 2000, 99% quantile: 16-84% [0.314, 3.04]  2.5-97.5% [0.225, 3.04]
