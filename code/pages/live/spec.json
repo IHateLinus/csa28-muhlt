@@ -1,30 +1,30 @@
 {
- "updated": "17 Dec 2026 13:47 PT",
+ "updated": "17 Dec 2026 17:09 PT",
  "items": [
   {
-   "title": "Muon design as it is, prompt and displaced, 4 slides",
-   "when": "17 Dec 2026 13:47 PT",
-   "status": "Draft v1. New columns not checked",
+   "title": "Muon design with rule B, prompt and displaced, 4 slides, v2",
+   "when": "17 Dec 2026 17:09 PT",
+   "status": "Draft v2. Checked by a blind recompute, except bins under rule B and pairs",
    "bullets": [
-    "Prompt, 86.0% of BsToMuMu muons and 7.1% fakes per MinBias event. Release 78.7% and 9.4%.",
-    "Displaced with L1 standalone, 66.4%. Release 0.1%.",
-    "Open. The prompt path takes 63% of the displaced muons with a wrong pT. A rule is needed."
+    "A muon with a track wins, displaced muons near one are dropped, standalones without a track are not used (his \"B\", 17:03 PT).",
+    "Prompt, 86.2% of BsToMuMu muons and 7.1% fakes per MinBias event. Release 78.7% and 9.4%.",
+    "Displaced with L1 standalone, 66.3%. Release 0.1%."
    ],
    "images": [
     {
-     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-17-v1-draft/render/01-design.png",
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-17-v2-draft/render/01-design.png",
      "caption": "One muon design serves prompt muons, other users and displaced muons."
     },
     {
-     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-17-v1-draft/render/02-prompt.png",
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-17-v2-draft/render/02-prompt.png",
      "caption": "We find more prompt muons than the release, with fewer fakes."
     },
     {
-     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-17-v1-draft/render/03-displaced.png",
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-17-v2-draft/render/03-displaced.png",
      "caption": "Requiring L1 standalone, we find 66% of muons displaced up to 50 cm."
     },
     {
-     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-17-v1-draft/render/04-track.png",
+     "png": "/home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-17-v2-draft/render/04-track.png",
      "caption": "Adding tracker tracks cuts our pT spread from 36% to 21%, close to offline."
     }
    ]
