@@ -1,0 +1,137 @@
+input,class,N with value,underflow,overflow,no value
+chi2ndof,prompt W/Z,965,0,0,0
+chi2ndof,prompt Upsilon,285,0,0,0
+chi2ndof,TTbar W,154,0,0,0
+chi2ndof,TTbar b,227,0,0,0
+chi2ndof,TTbar c,224,0,1,0
+chi2ndof,BsToMuMu b,3277,0,3,0
+chi2ndof,pileup muons MinBias+TTbar,475,0,0,0
+chi2ndof,fakes MinBias+TTbar,658,0,13,0
+fit_hits,prompt W/Z,965,0,0,0
+fit_hits,prompt Upsilon,285,0,0,0
+fit_hits,TTbar W,154,0,0,0
+fit_hits,TTbar b,227,0,0,0
+fit_hits,TTbar c,224,0,0,0
+fit_hits,BsToMuMu b,3277,0,0,0
+fit_hits,pileup muons MinBias+TTbar,475,0,0,0
+fit_hits,fakes MinBias+TTbar,658,0,0,0
+pixel,prompt W/Z,965,0,0,0
+pixel,prompt Upsilon,285,0,0,0
+pixel,TTbar W,154,0,0,0
+pixel,TTbar b,227,0,0,0
+pixel,TTbar c,224,0,0,0
+pixel,BsToMuMu b,3277,0,0,0
+pixel,pileup muons MinBias+TTbar,475,0,0,0
+pixel,fakes MinBias+TTbar,658,0,0,0
+strip,prompt W/Z,965,0,0,0
+strip,prompt Upsilon,285,0,0,0
+strip,TTbar W,154,0,0,0
+strip,TTbar b,227,0,0,0
+strip,TTbar c,224,0,0,0
+strip,BsToMuMu b,3277,0,0,0
+strip,pileup muons MinBias+TTbar,475,0,0,0
+strip,fakes MinBias+TTbar,658,0,0,0
+lost,prompt W/Z,965,0,0,0
+lost,prompt Upsilon,285,0,0,0
+lost,TTbar W,154,0,0,0
+lost,TTbar b,227,0,0,0
+lost,TTbar c,224,0,0,0
+lost,BsToMuMu b,3277,0,0,0
+lost,pileup muons MinBias+TTbar,475,0,0,0
+lost,fakes MinBias+TTbar,658,0,0,0
+stations,prompt W/Z,965,0,1,0
+stations,prompt Upsilon,285,0,0,0
+stations,TTbar W,154,0,0,0
+stations,TTbar b,227,0,0,0
+stations,TTbar c,224,0,0,0
+stations,BsToMuMu b,3277,0,4,0
+stations,pileup muons MinBias+TTbar,475,0,1,0
+stations,fakes MinBias+TTbar,658,0,0,0
+dt_st,prompt W/Z,965,0,0,0
+dt_st,prompt Upsilon,285,0,0,0
+dt_st,TTbar W,154,0,0,0
+dt_st,TTbar b,227,0,0,0
+dt_st,TTbar c,224,0,0,0
+dt_st,BsToMuMu b,3277,0,0,0
+dt_st,pileup muons MinBias+TTbar,475,0,0,0
+dt_st,fakes MinBias+TTbar,658,0,0,0
+csc_st,prompt W/Z,965,0,0,0
+csc_st,prompt Upsilon,285,0,0,0
+csc_st,TTbar W,154,0,0,0
+csc_st,TTbar b,227,0,0,0
+csc_st,TTbar c,224,0,0,0
+csc_st,BsToMuMu b,3277,0,0,0
+csc_st,pileup muons MinBias+TTbar,475,0,0,0
+csc_st,fakes MinBias+TTbar,658,0,0,0
+inner,prompt W/Z,965,0,0,0
+inner,prompt Upsilon,285,0,0,0
+inner,TTbar W,154,0,0,0
+inner,TTbar b,227,0,0,0
+inner,TTbar c,224,0,0,0
+inner,BsToMuMu b,3277,0,0,0
+inner,pileup muons MinBias+TTbar,475,0,0,0
+inner,fakes MinBias+TTbar,658,0,0,0
+match_chi2,prompt W/Z,965,0,13,0
+match_chi2,prompt Upsilon,285,0,1,0
+match_chi2,TTbar W,154,0,1,0
+match_chi2,TTbar b,227,0,2,0
+match_chi2,TTbar c,224,0,1,0
+match_chi2,BsToMuMu b,3277,0,14,0
+match_chi2,pileup muons MinBias+TTbar,475,0,1,0
+match_chi2,fakes MinBias+TTbar,658,0,48,0
+max_pull,prompt W/Z,965,0,12,0
+max_pull,prompt Upsilon,285,0,1,0
+max_pull,TTbar W,154,0,2,0
+max_pull,TTbar b,227,0,3,0
+max_pull,TTbar c,224,0,1,0
+max_pull,BsToMuMu b,3277,0,13,0
+max_pull,pileup muons MinBias+TTbar,475,0,0,0
+max_pull,fakes MinBias+TTbar,658,0,5,0
+nseg_win,prompt W/Z,965,0,0,0
+nseg_win,prompt Upsilon,285,0,0,0
+nseg_win,TTbar W,154,0,0,0
+nseg_win,TTbar b,227,0,0,0
+nseg_win,TTbar c,224,0,0,0
+nseg_win,BsToMuMu b,3277,0,0,0
+nseg_win,pileup muons MinBias+TTbar,475,0,0,0
+nseg_win,fakes MinBias+TTbar,658,0,0,0
+seg_hits,prompt W/Z,965,0,0,0
+seg_hits,prompt Upsilon,285,0,0,0
+seg_hits,TTbar W,154,0,0,0
+seg_hits,TTbar b,227,0,0,0
+seg_hits,TTbar c,224,0,0,0
+seg_hits,BsToMuMu b,3277,0,0,0
+seg_hits,pileup muons MinBias+TTbar,475,0,0,0
+seg_hits,fakes MinBias+TTbar,658,0,0,0
+seg_time,prompt W/Z,965,0,0,0
+seg_time,prompt Upsilon,285,0,0,0
+seg_time,TTbar W,154,0,0,0
+seg_time,TTbar b,227,0,0,0
+seg_time,TTbar c,224,0,0,0
+seg_time,BsToMuMu b,3275,0,0,2
+seg_time,pileup muons MinBias+TTbar,475,0,0,0
+seg_time,fakes MinBias+TTbar,647,0,0,11
+pt_pull,prompt W/Z,19,0,0,946
+pt_pull,prompt Upsilon,0,0,0,285
+pt_pull,TTbar W,0,0,0,154
+pt_pull,TTbar b,0,0,0,227
+pt_pull,TTbar c,0,0,0,224
+pt_pull,BsToMuMu b,96,0,0,3181
+pt_pull,pileup muons MinBias+TTbar,11,0,0,464
+pt_pull,fakes MinBias+TTbar,8,0,0,650
+sdxy,prompt W/Z,965,0,0,0
+sdxy,prompt Upsilon,285,0,0,0
+sdxy,TTbar W,154,0,0,0
+sdxy,TTbar b,227,0,91,0
+sdxy,TTbar c,224,0,76,0
+sdxy,BsToMuMu b,3277,0,939,0
+sdxy,pileup muons MinBias+TTbar,475,0,51,0
+sdxy,fakes MinBias+TTbar,658,0,58,0
+sdxy_bs,prompt W/Z,965,0,0,0
+sdxy_bs,prompt Upsilon,285,0,0,0
+sdxy_bs,TTbar W,154,0,0,0
+sdxy_bs,TTbar b,227,0,66,0
+sdxy_bs,TTbar c,224,0,61,0
+sdxy_bs,BsToMuMu b,3277,0,794,0
+sdxy_bs,pileup muons MinBias+TTbar,475,0,49,0
+sdxy_bs,fakes MinBias+TTbar,658,0,52,0
