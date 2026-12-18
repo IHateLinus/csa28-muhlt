@@ -1,0 +1,1 @@
+Go: A. Yagil, 17 Dec 18:05 PT, "yes", for muon ID and isolation with a b-rich sample: copy 30 files of RelValTTbar_14TeV (CMSSW_20_1_0_pre5 PU200 D128, about 460 GB, code/samples/samples-pre5-ttbar-v1.txt) and run 30 probe v15 ntuple jobs on them, answering "Shall I copy 30 files of the TTbar_14TeV PU200 sample and run 30 probe ntuple jobs on them?"
