@@ -41,7 +41,35 @@ MinBias PU200, 5500 events, with L1. 28, 16, 1, 1 events above 3, 5, 10, 20 GeV.
 - Against keeping the standalones (rule A), CHECKED blind: gun 2899 against 2970 of 4326 (71 lost, 63 below 10 GeV), BsToMuMu and Z equal (one muon lost at 4.2 GeV, one gained at 3.8 GeV), MinBias fakes 194 against 196.
 - 13 of the 14 prompt muons that only a standalone without a track found are found by the displaced path instead, with the pT without the beam spot.
 
-## ID, isolation, impact parameter (17 Dec evening). NOT CHECKED
+## ID, isolation, impact parameter with ttbar (18 Dec 00:00 PT). CHECKED by blind recompute
+The two studies are studies/id/2026-12-18-bdt-ttbar and studies/iso/2026-12-18-track-iso-ttbar. Every number below is checked: a blind recompute from the per-muon tables agrees count for count (reviews/check-id-iso-2026-12-18).
+
+The sample is ttbar PU200, 3000 events.
+
+| Odd half | N | ID at 98% of W/Z | chi2/ndof < 2.04 | Isolation < 0.2 | \|dxy\|/error' < 3 |
+|---|---|---|---|---|---|
+| W/Z sample muons | 965 | 98.0% | 99.9% | 99.1% | 99.2% |
+| ttbar W muons | 154 | 99.4% | 100% | 96.1% | 100% |
+| Upsilon muons | 285 | 90.9% | 98.6% | not run | 98.2% |
+| ttbar b→μX | 227 | 92.5% | 98.2% | 41.0% | 27.3% |
+| ttbar c→μX | 224 (isolation 230) | 90.6% | 98.7% | 29.1% | 25.0% |
+| ttbar fakes | 384 (isolation 383) | 37.0% | 93.0% | 40.5% | 74.2% |
+| MinBias fakes | 274 (isolation 285) | 37.2% | 90.1% | 59.6% | 87.2% |
+| ttbar pileup muons | 186 (isolation 187) | 80.1% | 98.4% | 65.2% | 52.2% |
+
+The table shows three things:
+- **The ID removes fakes only.** b and c muons are real muons, and their quality is the same as prompt muons at the same pT (AUC 0.41 to 0.68).
+- **b and c are removed by isolation and the impact parameter.** How much the two remove together is not measured yet.
+- **The beam width is in the dxy error.** The width is 10.9 × 5.4 µm, the same in every sample. The median |dxy|/error' of W/Z muons is 0.67 with it and 1.21 without it.
+
+**The isolation cut you chose cannot be set from this sample.**
+- The 99% point of ttbar W muons rests on 147 muons. It lands on one muon at 0.70, and resampling moves it anywhere from 0.15 to 1.19.
+- The same point from the W/Z samples (909 muons) is 0.23, with a range of 0.19 to 0.32.
+- At 0.23, ttbar W muons keep 96.8 ± 1.4% and W-sample muons keep 98.8 ± 0.6%. That is no material difference.
+
+Open for A. Yagil: the isolation cut (0.23 from W/Z proposed), one pileup muon rule for both studies, J/psi out of c. See SUMMARY-2026-12-18-morning.md.
+
+## ID, isolation, impact parameter (17 Dec evening). NOT CHECKED, first passes, replaced by the section above
 Three separate outputs, the path decides (A. Yagil, 17 Dec, ID "isolation not among its inputs", then "good on ID. IP is a separate matter.").
 - ID. BDT from muon quality only (studies/id/2026-12-17-bdt-quality). Inputs chosen: segment hits, matching chi2 (pulls of track to segments), largest pull, track chi2/ndof, muon stations, pixel hits. At 98% of W/Z muons it keeps 33% of fakes (chi2/ndof < 2.04 keeps 90%), 86% of b muons and 78% of pileup muons (those are real muons). Upsilon muons 91%, 83% at 3-5 GeV. His words "low pT is always hard. take it as it is." and "ok for upsillons" (Upsilon muons from radiation count as prompt).
 - Impact parameter. |dxy|/error kept out of the ID. The error lacks the beam width (10.9 x 5.4 um). With it added, a cut at 3 keeps 99.2% of W/Z and 25.5% of b (studies/id/2026-12-17-bdt-quality/beamspot.md).

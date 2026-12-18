@@ -1,6 +1,32 @@
 {
- "updated": "17 Dec 2026 18:21 PT",
+ "updated": "18 Dec 2026 00:10 PT",
  "items": [
+  {
+   "title": "ID, isolation and impact parameter with ttbar, morning summary 18 Dec",
+   "when": "18 Dec 2026 00:10 PT",
+   "status": "Checked by blind recompute, count for count. Open for your word: isolation cut, pileup rule",
+   "bullets": [
+    "ttbar PU200, 3000 events, odd half. Kept at ID 98% of W/Z / chi2 < 2.04 / isolation < 0.2 / |dxy|/error' < 3:",
+    "W/Z sample muons (965): 98.0 / 99.9 / 99.1 / 99.2%. ttbar W (154): 99.4 / 100 / 96.1 / 100%. Upsilon (285): 90.9 / 98.6 / not run / 98.2%.",
+    "ttbar b to mu X (227): 92.5 / 98.2 / 41.0 / 27.3%. c to mu X (224): 90.6 / 98.7 / 29.1 / 25.0%.",
+    "Fakes, ttbar (384) and MinBias (274): ID keeps 37%, chi2 cut 93 and 90%. ttbar pileup muons (186): 80.1 / 98.4 / 65.2 / 52.2%.",
+    "The ID removes fakes only. b and c are removed by isolation and the impact parameter, the two together not measured yet.",
+    "The beam width (10.9 x 5.4 um) is in the dxy error. W/Z median |dxy|/error 1.21 without, 0.67 with.",
+    "The 99% isolation cut on ttbar W rests on 147 muons: 0.70, range 0.15 to 1.19. From W/Z (909 muons) 0.23, range 0.19 to 0.32. I propose 0.23.",
+    "Two studies label 59 muons pileup or fake by different rules. I propose one rule, the track's hits from a pileup muon.",
+    "Full summary: SUMMARY-2026-12-18-morning.md. Check: reviews/check-id-iso-2026-12-18."
+   ],
+   "images": [
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/iso/2026-12-18-track-iso-ttbar/out/reliso_dz0.05.png",
+     "caption": "Relative isolation per class, |dz0| < 0.05 cm, odd events"
+    },
+    {
+     "png": "/home/users/yagil/csa28/exchange/muhlt/studies/id/2026-12-18-bdt-ttbar/out/roc_wz_ttb.png",
+     "caption": "ID against ttbar b to mu X, at the same prompt W/Z efficiency"
+    }
+   ]
+  },
   {
    "title": "Morning summary, 18 Dec",
    "when": "17 Dec 2026 18:21 PT",
