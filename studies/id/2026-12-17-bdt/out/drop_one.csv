@@ -1,0 +1,9 @@
+inputs,dropped,AUC without,AUC change,bootstrap sigma,b eff at 98% without,b eff at 98% with all,fake/pu eff at 98% without,fake/pu eff at 98% with all
+|dxy| |dxy|/error muon stations,|dxy|,0.8083,-0.1799,0.009,1195/3277,264/3277,362/563,44/563
+|dxy| |dxy|/error muon stations,|dxy|/error,0.9258,-0.0624,0.0051,392/3277,264/3277,197/563,44/563
+|dxy| |dxy|/error muon stations,muon stations,0.9854,-0.0028,0.0009,288/3277,264/3277,78/563,44/563
+|dxy| |dxy|/error muon stations pT |eta|,|dxy|,0.9958,0.0003,0.0002,115/3277,133/3277,5/563,7/563
+|dxy| |dxy|/error muon stations pT |eta|,|dxy|/error,0.9951,-0.0004,0.0004,149/3277,133/3277,10/563,7/563
+|dxy| |dxy|/error muon stations pT |eta|,muon stations,0.9956,0.0001,0.0001,131/3277,133/3277,7/563,7/563
+|dxy| |dxy|/error muon stations pT |eta|,pT,0.9869,-0.0086,0.003,224/3277,133/3277,38/563,7/563
+|dxy| |dxy|/error muon stations pT |eta|,|eta|,0.9965,0.001,0.0009,121/3277,133/3277,5/563,7/563
