@@ -1,0 +1,236 @@
+### impossible / missing values
+iso_even reliso nan 0 neg 0 inf 0 max 51.522232 pt<=0 0 pt min 3.000002861022949 pt<3 0 |eta| max 2.399758815765381
+iso_odd reliso nan 0 neg 0 inf 0 max 40.967274 pt<=0 0 pt min 3.000025987625122 pt<3 0 |eta| max 2.399759292602539
+id score_selected nan 0 inf 0 min -5.172474245960054 max 2.625239900430933
+id chi2ndof nan 0 inf 0 min 0.0641751786073048 max 17.74273150900136
+id fit_dxy nan 0 inf 0 min -5.360445772773264 max 6.886193675788349
+id fit_dxyerr nan 0 inf 0 min 0.0001122539979405 max 1.2862964868545532
+id pt nan 0 inf 0 min 3.000002861022949 max 353.2786865234375
+id phi nan 0 inf 0 min -3.1389524936676025 max 3.1415727138519287
+id eta nan 0 inf 0 min -2.399552345275879 max 2.399759292602539
+id fit_dxyerr<=0 0  chi2ndof<0 0  pt<3 0
+id cls NaN by sample/parity
+parity       0    1
+sample             
+BsToMuMu   805  853
+MinBias      1    3
+Upsilon1S   61   43
+WToMuNu    144  141
+ZMM        124  126
+id pumu values by cls
+pumu      False  True
+cls                  
+NaN        2301     0
+b          6495     0
+fakepu      588   601
+prompt     1874     0
+tt13        265     0
+ttW         301     0
+ttb         482     0
+ttc         458     0
+ttfakepu    770   376
+ttother     149     0
+ups         535     0
+id strict by cls
+strict    False  True
+cls                  
+NaN        2301     0
+b          6495     0
+fakepu     1189     0
+prompt      969   905
+tt13        265     0
+ttW         301     0
+ttb         482     0
+ttc         458     0
+ttfakepu   1146     0
+ttother     149     0
+ups         535     0
+### duplicates on candidate key
+id rows sharing key 0 ; of which with different class 0
+id  near-dups (pt,eta,phi rounded 1e-3): 0
+iso_even rows sharing key 0 ; of which with different class 0
+iso_even  near-dups (pt,eta,phi rounded 1e-3): 0
+iso_odd rows sharing key 0 ; of which with different class 0
+iso_odd  near-dups (pt,eta,phi rounded 1e-3): 0
+### events in both halves / across even-odd
+ id BsToMuMu events even 2195 odd 2227 overlap 0
+ id ZMM events even 373 odd 395 overlap 0
+ id WToMuNu events even 347 odd 355 overlap 0
+ id Upsilon1S events even 148 odd 161 overlap 0
+ id MinBias events even 536 odd 482 overlap 0
+ id TTbar events even 848 odd 839 overlap 0
+ iso event overlap even/odd 0
+### cross-table: id rows vs iso rows by (sample,file,evt,pt rounded 1e-4)
+_merge
+both          9906
+left_only     5289
+right_only       0
+Name: count, dtype: int64
+class      NaN    W    b  bdecay    c  ...  none  other  pileup  prompt  tau
+cls                                    ...                                  
+NaN        910    0    0       0    0  ...  1391      0       0       0    0
+b         3218    0    0    3277    0  ...     0      0       0       0    0
+fakepu     626    0    0       0    0  ...     0      0     278       0    0
+prompt       0    0    0       0    0  ...     0      0       0    1874    0
+tt13         0    0    0       0    0  ...     0      0       0       0    0
+ttW          0  301    0       0    0  ...     0      0       0       0    0
+ttb          0    0  482       0    0  ...     0      0       0       0    0
+ttc          0    0    0       0  458  ...     0      0       0       0    0
+ttfakepu     0    0    0       0    0  ...     0      0     374       0    0
+ttother      0    0    0       0    6  ...     0     38       0       0  105
+ups        535    0    0       0    0  ...     0      0       0       0    0
+
+[11 rows x 12 columns]
+fakepu/ttfakepu: pumu vs iso class
+class            fake  pileup
+cls      pumu_s              
+fakepu   False    268       6
+         True      17     272
+ttfakepu False    753      17
+         True      19     357
+disagreeing rows 59
+        sample  parity    evt         pt       eta       cls   pumu   class  any_pdg  any_evt  trk_tp  motherId
+8158   MinBias       1  17127   4.782936  2.085129    fakepu   True    fake       13       57      -1         0
+8182   MinBias       1  65727   3.326660 -1.718924    fakepu   True    fake      -13       57      -1         0
+8218   MinBias       1  17715   3.699865 -0.762989    fakepu   True    fake       13      117      -1         0
+8291   MinBias       1  30861   3.575334 -0.103016    fakepu   True    fake      -13       76      -1         0
+8393   MinBias       1  74655   6.285662 -0.997812    fakepu   True    fake      -13      129      -1         0
+8479   MinBias       1   3557   3.167894  2.322558    fakepu  False  pileup        0       -1      -1         0
+8556   MinBias       1  27971   3.007625 -2.289366    fakepu  False  pileup        0       -1      -1         0
+8604   MinBias       1  61845   3.167170  2.322579    fakepu  False  pileup        0       -1      -1         0
+8670   MinBias       1  30083   3.576889 -0.103009    fakepu   True    fake      -13       99      -1         0
+8691   MinBias       1  81759   7.933581  0.468377    fakepu   True    fake       13       82      -1         0
+8728   MinBias       1  12777   4.102689  0.779059    fakepu  False  pileup      211      197      -1         0
+8729   MinBias       1  12779   4.364185 -1.833341    fakepu   True    fake      -13       86      -1         0
+8739   MinBias       1   7119   3.007574  1.302454    fakepu   True    fake      -13      151      -1         0
+8756   MinBias       1  40309   3.570383 -1.717452    fakepu   True    fake      -13       63      -1         0
+8784   MinBias       1  72103   3.312376  1.200206    fakepu   True    fake      -13       24      -1         0
+8873   MinBias       1  76613   3.580966 -0.362780    fakepu   True    fake      -13      118      -1         0
+8957   MinBias       1  37177   3.038093  2.076008    fakepu   True    fake      -13       82      -1         0
+8983   MinBias       1  38667   3.624247 -0.833431    fakepu  False  pileup        0       -1      -1         0
+8985   MinBias       1  38675   5.346260 -2.279155    fakepu  False  pileup        0       -1      -1         0
+9001   MinBias       1  26229   8.196115 -0.238521    fakepu   True    fake       13      108      -1         0
+9120   MinBias       1   4801   3.582015 -0.362783    fakepu   True    fake      -13      205      -1         0
+9180   MinBias       1  60011   4.362017  1.343898    fakepu   True    fake      -13        4      -1         0
+9306   MinBias       1   3105   7.933581  0.468377    fakepu   True    fake       13       27      -1         0
+9634     TTbar       0   6586   4.370932 -2.058554  ttfakepu  False  pileup        0       -1      -1         0
+9699     TTbar       1   4271   3.096529  0.350721  ttfakepu  False  pileup      211      107      -1         0
+9923     TTbar       1   6015   5.778699 -1.249669  ttfakepu  False  pileup     -211        0      -1         0
+9934     TTbar       1   6025   8.121598 -0.238540  ttfakepu   True    fake       13      116      -1         0
+9986     TTbar       0   6080   3.078556 -1.275293  ttfakepu   True    fake       13      161      -1         0
+10000    TTbar       0   6096   4.644882 -0.436293  ttfakepu   True    fake       13       65      -1         0
+10020    TTbar       0   4410   4.277783 -1.956695  ttfakepu  False  pileup      211       46      -1         0
+10070    TTbar       1   4463   3.017384 -2.033674  ttfakepu  False  pileup        0       -1      -1         0
+10075    TTbar       1   4467   3.016146  2.075547  ttfakepu   True    fake      -13       56      -1         0
+10256    TTbar       0   5342   3.699865 -0.762989  ttfakepu   True    fake       13       74      -1         0
+10264    TTbar       0   5352   7.193521  1.050671  ttfakepu  False  pileup      211        0      -1         0
+10273    TTbar       1   5365   3.016146  2.075547  ttfakepu   True    fake      -13      121      -1         0
+10378    TTbar       0   2466   3.774781  1.154913  ttfakepu  False  pileup     -211      135      -1         0
+10397    TTbar       1   2487   3.144676 -0.939978  ttfakepu  False  pileup      211       93      -1         0
+10476    TTbar       1   2083   4.371179 -2.058496  ttfakepu  False  pileup        0       -1      -1         0
+10521    TTbar       1   3039   4.054496 -1.956729  ttfakepu  False  pileup        0       -1      -1         0
+10692    TTbar       1   1349   3.312376  1.200206  ttfakepu   True    fake      -13      209      -1         0
+10711    TTbar       1   1367   4.760675 -0.183644  ttfakepu  False  pileup     -211      128      -1         0
+10748    TTbar       0   1400  63.496357 -0.463140  ttfakepu  False  pileup     -211        0      -1         0
+10799    TTbar       1   5551   3.583136 -0.362784  ttfakepu   True    fake      -13       19      -1         0
+10853    TTbar       1   8209   6.653588  0.524306  ttfakepu  False  pileup      321        0      -1         0
+10857    TTbar       1   8213   3.011889  1.301560  ttfakepu   True    fake      -13      102      -1         0
+10960    TTbar       0   8926   4.578518 -0.004526  ttfakepu   True    fake      -13      139      -1         0
+11129    TTbar       1    681   4.578471 -0.004528  ttfakepu   True    fake      -13      211      -1         0
+11257    TTbar       1   4631   5.617259  0.562857  ttfakepu   True    fake       13       45      -1         0
+11307    TTbar       0   4700   3.927574  0.801138  ttfakepu  False  pileup     -211      153      -1         0
+11342    TTbar       0   7438   7.933581  0.468377  ttfakepu   True    fake       13       62      -1         0
+11552    TTbar       0   7850   4.363993  1.343940  ttfakepu   True    fake      -13      134      -1         0
+11609    TTbar       1   5405   3.091673  0.711289  ttfakepu  False  pileup      211       17      -1         0
+11614    TTbar       1   5411   4.643250 -0.436292  ttfakepu   True    fake       13       43      -1         0
+11675    TTbar       0   5482   3.164290  1.430257  ttfakepu   True    fake      -13      112      -1         0
+11683    TTbar       1   5493   3.723247 -0.813553  ttfakepu  False  pileup       11      150      -1         0
+11897    TTbar       1   5701   5.329291 -1.262831  ttfakepu  False  pileup      211        0      -1         0
+11962    TTbar       0   5780   3.053397 -1.677915  ttfakepu   True    fake       13       97      -1         0
+12040    TTbar       0    380   3.472980 -0.007188  ttfakepu   True    fake      -13       61      -1         0
+12046    TTbar       1    383   4.784230 -1.565954  ttfakepu   True    fake      -13      179      -1         0
+### pT spectra per class (quantiles 0,10,50,90,100), odd
+id
+                     count   min    10%    50%    90%     max
+sample    cls                                                
+BsToMuMu  b         3277.0  3.00   3.47   5.32  11.10   85.02
+MinBias   fakepu     563.0  3.01   3.08   3.73   6.24   27.64
+TTbar     tt13       140.0  5.23  14.72  40.34  97.54  233.61
+          ttW        154.0  3.98  17.98  42.98  98.11  223.74
+          ttb        227.0  3.08   5.06  14.30  42.68  142.32
+          ttc        224.0  3.00   3.81   7.64  17.94   60.79
+          ttfakepu   570.0  3.00   3.10   3.82   8.73  318.85
+          ttother     79.0  3.17   3.98  10.66  39.51  101.30
+Upsilon1S ups        285.0  3.01   4.16  10.62  19.76   83.82
+WToMuNu   prompt     325.0  4.26  14.42  31.71  44.87  112.21
+ZMM       prompt     640.0  3.32  19.91  37.76  52.36  186.72
+iso_odd
+                  count   min    10%    50%    90%     max
+sample   class                                            
+BsToMuMu bdecay  3277.0  3.00   3.47   5.32  11.10   85.02
+         none     853.0  3.00   3.07   3.56   5.53   27.69
+MinBias  fake     285.0  3.01   3.06   3.58   4.90    8.57
+         none       3.0  3.57   3.60   3.74   9.13   10.48
+         pileup   278.0  3.01   3.14   3.93   7.28   27.64
+TTbar    W        154.0  3.98  17.98  42.98  98.11  223.74
+         b        227.0  3.08   5.06  14.30  42.68  142.32
+         c        230.0  3.00   3.82   7.64  18.34   61.11
+         fake     383.0  3.00   3.07   3.71  10.33  318.85
+         mu13     140.0  5.23  14.72  40.34  97.54  233.61
+         other     20.0  3.17   3.47   5.78  17.18   50.96
+         pileup   187.0  3.00   3.26   4.00   6.91   27.91
+         tau       53.0  3.42   4.83  14.09  40.52  101.30
+WToMuNu  none     141.0  3.01   3.05   3.65   5.97   16.76
+         prompt   325.0  4.26  14.42  31.71  44.87  112.21
+ZMM      none     126.0  3.02   3.12   3.71   6.22   13.97
+         prompt   640.0  3.32  19.91  37.76  52.36  186.72
+iso_even
+                count   min    10%    50%    90%     max
+sample  class                                           
+TTbar   W       147.0  5.42  21.80  43.28  89.13  353.28
+        b       255.0  3.14   5.38  13.82  37.55  202.88
+        c       234.0  3.30   4.22   6.98  22.15   51.94
+        fake    389.0  3.00   3.06   3.80  11.00   48.31
+        mu13    125.0  3.82  18.22  47.69  89.67  171.21
+        other    18.0  3.05   3.28   4.93  11.23   14.53
+        pileup  187.0  3.00   3.29   3.99   7.00   63.50
+        tau      52.0  3.08   4.05  14.44  44.67   95.08
+WToMuNu none    144.0  3.00   3.08   3.76   7.06   15.33
+        prompt  318.0  3.95  14.28  31.34  44.09  190.68
+ZMM     none    124.0  3.01   3.06   3.60   6.17   13.41
+        prompt  591.0  3.37  18.06  36.22  50.26  131.29
+### even vs odd class fractions (id), counts
+parity       0     1
+cls                 
+NaN       1135  1166
+b         3218  3277
+fakepu     626   563
+prompt     909   965
+tt13       125   140
+ttW        147   154
+ttb        255   227
+ttc        234   224
+ttfakepu   576   570
+ttother     70    79
+ups        250   285
+### iso reliso==0 fraction and ntrk_pt08 per class, odd
+                    N     f0    ntrk
+sample   class                      
+BsToMuMu bdecay  3277  0.839  1882.0
+         none     853  0.587  1916.0
+MinBias  fake     285  0.593  1923.0
+         none       3  0.333  1796.0
+         pileup   278  0.633  1914.5
+TTbar    W        154  0.727  1947.0
+         b        227  0.300  1899.0
+         c        230  0.248  1933.5
+         fake     383  0.397  1959.0
+         mu13     140  0.736  1921.0
+         other     20  0.500  1881.0
+         pileup   187  0.620  1946.0
+         tau       53  0.642  1965.0
+WToMuNu  none     141  0.652  1933.0
+         prompt   325  0.834  1886.0
+ZMM      none     126  0.540  1924.5
+         prompt   640  0.833  1888.0
+### ntrk_pt08 constant per event? 0 0
