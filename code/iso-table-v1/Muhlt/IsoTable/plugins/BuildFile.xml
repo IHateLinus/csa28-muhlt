@@ -1,0 +1,9 @@
+<use name="FWCore/Framework"/>
+<use name="FWCore/PluginManager"/>
+<use name="FWCore/ParameterSet"/>
+<use name="DataFormats/Common"/>
+<use name="DataFormats/RecoCandidate"/>
+<use name="DataFormats/NanoAOD"/>
+<library file="*.cc" name="MuhltIsoTablePlugins">
+  <flags EDM_PLUGIN="1"/>
+</library>

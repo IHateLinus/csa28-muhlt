@@ -1,0 +1,56 @@
+
+event 11301
+  hltParticleFlowClusterECALUnseeded   HLT      n   701  E sum     627.2
+  hltParticleFlowClusterECALUnseeded   MUHLTPF  missing
+  hltParticleFlowClusterHCAL           HLT      n    62  E sum     252.0
+  hltParticleFlowClusterHCAL           MUHLTPF  n    62  E sum     252.0
+  rerun PF         n  5085  by |pdgId| {1: 366, 2: 369, 11: 42, 22: 955, 130: 1392, 211: 1961}  muons pT []
+  stored TICL PF   n  1993  by |pdgId| {11: 42, 22: 421, 130: 1387, 211: 143}  muons pT []
+  release HLT muons pT [30.1, 2.3] isPFMuon [0, 0]
+  release AK4 PF jets n 190, energy sums muon 0.0 photon 4355.1 neutral hadron 106132.6 charged hadron 20322.3
+  rerun PF energy sums muon 0.0 photon 4369.3 neutral hadron 19311.3 charged hadron 20490.1
+
+event 11303
+  hltParticleFlowClusterECALUnseeded   HLT      n   569  E sum     472.6
+  hltParticleFlowClusterECALUnseeded   MUHLTPF  missing
+  hltParticleFlowClusterHCAL           HLT      n    49  E sum     230.6
+  hltParticleFlowClusterHCAL           MUHLTPF  n    49  E sum     230.6
+  rerun PF         n  4621  by |pdgId| {1: 338, 2: 343, 11: 26, 22: 854, 130: 1333, 211: 1727}  muons pT []
+  stored TICL PF   n  1878  by |pdgId| {11: 26, 22: 404, 130: 1327, 211: 121}  muons pT []
+  release HLT muons pT [11.6, 10.0] isPFMuon [0, 0]
+  release AK4 PF jets n 187, energy sums muon 0.0 photon 3868.5 neutral hadron 90485.8 charged hadron 18651.1
+  rerun PF energy sums muon 0.0 photon 3893.8 neutral hadron 17655.1 charged hadron 18793.9
+
+event 11304
+  hltParticleFlowClusterECALUnseeded   HLT      n   640  E sum     562.1
+  hltParticleFlowClusterECALUnseeded   MUHLTPF  missing
+  hltParticleFlowClusterHCAL           HLT      n    63  E sum     253.8
+  hltParticleFlowClusterHCAL           MUHLTPF  n    63  E sum     253.8
+  rerun PF         n  5131  by |pdgId| {1: 361, 2: 374, 11: 45, 22: 992, 130: 1411, 211: 1948}  muons pT []
+  stored TICL PF   n  2094  by |pdgId| {11: 45, 22: 499, 130: 1401, 211: 149}  muons pT []
+  release HLT muons pT [44.3, 39.4, 2.3, 2.9] isPFMuon [0, 0, 0, 0]
+  release AK4 PF jets n 184, energy sums muon 0.0 photon 4977.5 neutral hadron 102960.0 charged hadron 21758.6
+  rerun PF energy sums muon 0.0 photon 5015.9 neutral hadron 19122.9 charged hadron 21893.0
+
+event 11306
+  hltParticleFlowClusterECALUnseeded   HLT      n   623  E sum     540.8
+  hltParticleFlowClusterECALUnseeded   MUHLTPF  missing
+  hltParticleFlowClusterHCAL           HLT      n    63  E sum     241.5
+  hltParticleFlowClusterHCAL           MUHLTPF  n    63  E sum     241.5
+  rerun PF         n  4873  by |pdgId| {1: 352, 2: 357, 11: 36, 22: 899, 130: 1394, 211: 1835}  muons pT []
+  stored TICL PF   n  1971  by |pdgId| {11: 36, 22: 416, 130: 1382, 211: 137}  muons pT []
+  release HLT muons pT [39.2, 35.5, 3.2, 3.1] isPFMuon [0, 0, 0, 0]
+  release AK4 PF jets n 189, energy sums muon 0.0 photon 4257.6 neutral hadron 95335.2 charged hadron 17778.1
+  rerun PF energy sums muon 0.0 photon 4303.4 neutral hadron 17786.5 charged hadron 18085.2
+
+event 11308
+  hltParticleFlowClusterECALUnseeded   HLT      n   618  E sum     526.6
+  hltParticleFlowClusterECALUnseeded   MUHLTPF  missing
+  hltParticleFlowClusterHCAL           HLT      n    48  E sum     177.1
+  hltParticleFlowClusterHCAL           MUHLTPF  n    48  E sum     177.1
+  rerun PF         n  4840  by |pdgId| {1: 353, 2: 380, 11: 45, 22: 915, 130: 1334, 211: 1813}  muons pT []
+  stored TICL PF   n  1942  by |pdgId| {11: 45, 22: 440, 130: 1330, 211: 127}  muons pT []
+  release HLT muons pT [5.3, 3.2] isPFMuon [0, 0]
+  release AK4 PF jets n 185, energy sums muon 0.0 photon 4405.3 neutral hadron 105554.2 charged hadron 18735.9
+  rerun PF energy sums muon 0.0 photon 4448.1 neutral hadron 17444.8 charged hadron 18829.2
+END ok

@@ -9,6 +9,7 @@ import FWCore.ParameterSet.Config as cms
 from FWCore.ParameterSet.VarParsing import VarParsing
 opts = VarParsing('analysis')
 opts.register('ptMin', 0.5, VarParsing.multiplicity.singleton, VarParsing.varType.float, 'PF candidates stored above this pT (GeV)')
+opts.register('edmOut', '', VarParsing.multiplicity.singleton, VarParsing.varType.string, 'if set, also write the rerun PF products to this EDM file (checks)')
 opts.register('nThreads', 1, VarParsing.multiplicity.singleton, VarParsing.varType.int, 'threads')
 opts.parseArguments()
 
@@ -44,6 +45,28 @@ def mod(name):
 # (hltPfTICL, hltOfflinePrimaryVertices), as are hltGeneralTracks and hltPhase2L3Muons (process HLT).
 for seq in ('HLTPfRecHitUnseededSequence', 'HLTParticleFlowClusterSequence', 'HLTParticleFlowSuperClusteringSequence'):
     process.load('HLTrigger.Configuration.HLT_75e33.sequences.%s_cfi' % seq)
+# The HLT that made these samples (CMSSW_20_1_0_pre5, provenance of the RAW, edmProvDump; aging 1000, see the end) ran HCAL barrel thresholds of 0.8, 1.2,
+# 1.2, 1.2 GeV (seeds 1, 1.5, 1.5, 1.5) in the PF rec hits and clusters, where the menu file has 0.1, 0.2, 0.3, 0.3 (seeds 0.125,
+# 0.25, 0.35, 0.35). Found 19 Dec 14:30 PT by comparing every rerun module with the provenance; all other parameters agree. The
+# values the samples were made with are set here, in every place the provenance shows them.
+_HB_OLD, _HB_NEW = (0.1, 0.2, 0.3, 0.3), cms.vdouble(0.8, 1.2, 1.2, 1.2)
+_SEED_OLD, _SEED_NEW = (0.125, 0.25, 0.35, 0.35), cms.vdouble(1.0, 1.5, 1.5, 1.5)
+_nset = [0]
+def _hb(ps):
+    for k in ps.parameterNames_():
+        v = getattr(ps, k)
+        if isinstance(v, cms.PSet):
+            _hb(v)
+        elif isinstance(v, cms.VPSet):
+            for x in v:
+                _hb(x)
+        elif isinstance(v, cms.vdouble) and tuple(round(a, 6) for a in v) == _HB_OLD:
+            setattr(ps, k, _HB_NEW); _nset[0] += 1
+        elif isinstance(v, cms.vdouble) and tuple(round(a, 6) for a in v) == _SEED_OLD:
+            setattr(ps, k, _SEED_NEW); _nset[0] += 1
+for _n in ('hltParticleFlowRecHitHBHE', 'hltParticleFlowClusterHBHE', 'hltParticleFlowClusterHCAL'):
+    _hb(getattr(process, _n))
+print('muhlt pf_cfg: HCAL barrel thresholds set to the values of the sample production in', _nset[0], 'places (provenance shows 7)')
 names = ['hltPfTrack', 'hltParticleFlowBlock', 'hltParticleFlowTmpBarrel', 'hltParticleFlowTmp']
 pfSeq = cms.Sequence(process.HLTPfRecHitUnseededSequence + process.HLTParticleFlowClusterSequence
                      + process.HLTParticleFlowSuperClusteringSequence + sum([mod(n) for n in names[1:]], mod(names[0])))
@@ -79,6 +102,14 @@ def metTable(name, tag):
                            sumEt=cms.PSet(expr=cms.string('sumEt'), type=cms.string('float'), doc=cms.string(''), precision=cms.int32(-1))))
 process.metHLTTable = metTable('metHLT', cms.InputTag('hltPFMET', '', 'HLT'))
 process.metOursTable = metTable('metOurs', cms.InputTag('muhltPFMET'))
+# release HLT muon calorimeter isolation (HLT_IsoMu24_FromL1TkMuon), release modules and settings, for the release muon candidates
+relIso = ['hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000', 'hltPhase2L3MuonsHcalIsodR0p3dRVeto0p000',
+          'hltPhase2L3MuonsHgcalLCIsodR0p2dRVetoEM0p00dRVetoHad0p02minEEM0p00minEHad0p00']
+relIsoSeq = sum([mod(n) for n in relIso[1:]], mod('hltFixedGridRhoFastjetAllCaloForEGamma') + mod(relIso[0]))
+process.relIsoTable = cms.EDProducer('MuhltIsoMapTable', name=cms.string('relmu'), src=cms.InputTag('hltPhase2L3MuonCandidates', '', 'HLT'),
+    maps=cms.VInputTag(*[cms.InputTag(n) for n in relIso]), columns=cms.vstring('ecalIso', 'hcalIso', 'hgcalIso'))
+process.rhoTable.variables.rhoCaloForEGamma = cms.PSet(src=cms.InputTag('hltFixedGridRhoFastjetAllCaloForEGamma'), type=cms.string('double'),
+    doc=cms.string('rho of the release calorimeter isolation'))
 process.out = cms.OutputModule('NanoAODOutputModule', fileName=cms.untracked.string(opts.outputFile),
     outputCommands=cms.untracked.vstring('drop *', 'keep nanoaodFlatTable_*Table_*_*'), compressionAlgorithm=cms.untracked.string('LZMA'),
     compressionLevel=cms.untracked.int32(9))
@@ -89,5 +120,15 @@ for _n in ('hltParticleFlowTimeAssignerECAL', 'hltEcalBarrelClusterFastTimer'):
     if hasattr(process, _n):
         process.HLTParticleFlowClusterSequence.remove(getattr(process, _n))
 print('FIXME muhlt pf_cfg: ECAL cluster time assigner skipped (inputs not stored), ECAL PF clusters without time')
-process.p = cms.Path(pfSeq + process.muhltRho + process.muhltPFMET + process.pfTable + process.muTable + process.rhoTable + process.metHLTTable + process.metOursTable)
+process.p = cms.Path(pfSeq + process.muhltRho + process.muhltPFMET + relIsoSeq + process.pfTable + process.muTable + process.rhoTable + process.metHLTTable + process.metOursTable + process.relIsoTable)
 process.e = cms.EndPath(process.out)
+# The samples were made with the HL-LHC aging customisation for 1000 fb-1 (provenance of the HLT step: es_hardcode iLumi 1000 with
+# HB and HF recalibration, ECAL TL1000 conditions). Found 19 Dec 14:33 PT. The same release customisation is applied here.
+from SLHCUpgradeSimulations.Configuration.aging import customise_aging_1000
+process = customise_aging_1000(process)
+if opts.edmOut:
+    process.edm = cms.OutputModule('PoolOutputModule', fileName=cms.untracked.string(opts.edmOut),
+        outputCommands=cms.untracked.vstring('drop *', 'keep *_*_*_MUHLTPF', 'keep *_hltParticleFlowClusterECALUnseeded_*_HLT',
+            'keep *_hltParticleFlowClusterHCAL_*_HLT', 'keep *_hltPfTICL_*_HLT', 'keep *_hltAK4PFJets_*_HLT', 'keep *_hltPFMET_*_HLT',
+            'keep *_hltPhase2L3Muons_*_HLT', 'keep *_hltParticleFlowBlock_*_HLT'))
+    process.e += process.edm
