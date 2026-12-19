@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 18 Dec 2026 00:10 PT. The 17 Dec session is current, then START HERE and 16 Dec. Everything below them is history.
+Last updated: 19 Dec 2026 12:06 PT. The 19 Dec session is current, then 17 Dec, then START HERE and 16 Dec. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -31,7 +31,10 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 
 **Lesson.** A caveat in small print does not repair an unequal comparison. If two columns do different work, give no total and no headline.
 
-## 17 Dec 2026 session (started 06:59 PT). Current
+## 19 Dec 2026 session (started about 07:09 PT, his reply read 12:02 PT). Current
+- Read 12:02 PT 19 Dec, his words ".25 for W/Z muons / agree w recomendations in 2. / 3. OK", answering the three open items of SUMMARY-2026-12-18-morning.md. [D] ISOLATION CUT relative track isolation < 0.25 (cone 0.3, tracks pT > 0.8, |dz0| < 0.05 cm), set from the W/Z sample muons. [D] ONE PILEUP RULE in both studies, a candidate without a signal-event muon is a pileup muon when its own track's hit-matched particle is a muon (|trk_any_pdg| 13), else a fake. J/psi (charmonium) mothers are left out of c to mu X in both. [D] The v2 slide fixes as proposed (slide 2 at the same L1 condition and pair line dropped, one drawing of the displaced path, legend on slide 3, slide 4 "close to offline overall" with the regions, one new slide for ID, isolation and impact parameter). Recount in studies/iso/2026-12-19-iso-cut-0.25, then slides v3, then a fresh reader.
+
+## 17 Dec 2026 session (started 06:59 PT)
 - His words, after 06:59 PT, "check displaced numbers, KF, blind tests, displaced. we review each. when done slides." [D] Order, blind check of the displaced numbers, Kalman fit on our displaced candidates, blind check of time cut and dimuons. He reviews each. Slides after.
 - 07:29 PT blind check of time cut and dimuons done, reviews/check-timecut-pairs-2026-12-17 (REPORT.md, DEFINITIONS.md, check/). Every count equals mine, odd and even. CHECKED: tracks with the 12.5 ns cut 2975/150, all muons 3191/198, pairs 902, 876, 1014, 1006 and MinBias 7, 3, 12, 7.
 - FOUND by the checker, confirmed 07:30 in hltL2MuonSeedsFromL1TkMuon_cfi.py (minPL1Tk = 3.5). THE RELEASE STARTS ONLY FROM AN L1 MUON ABOVE 3.5 GeV, OURS MATCHES L1 MUONS ABOVE 2 GeV. "Ours finds more muons than the release" IS WITHDRAWN. In the odd events with an L1 muon above 3.5 GeV, release 2927 muons and 259 fakes, ours with the time cut 2901 and 104. Muons -26 +- 12, fakes -155 +- 15. Pairs with L1 on both 865 against 894, -29 +- 9. Do not quote 2981 or 2975 against 2927. OPEN, his word, which L1 threshold ours uses in the comparison and the design.
