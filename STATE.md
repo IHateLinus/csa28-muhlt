@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 19 Dec 2026 12:08 PT. The 19 Dec session is current, then 17 Dec, then START HERE and 16 Dec. Everything below them is history.
+Last updated: 19 Dec 2026 12:25 PT. The 19 Dec session is current, then 17 Dec, then START HERE and 16 Dec. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -37,6 +37,8 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - 12:08 PT slides v3 built, decks/muhlt-design-2026-12-19-v3-draft (5 slides, code/build.py, render/). Slide 2 title at the same L1 condition, fourth column New all with L1 > 3.5 GeV, unchecked numbers grey, pair-event line dropped. Slides 1 and 3 one drawing of the displaced path, "segments left over" defined. Slide 3 legend. Slide 4 "close to offline overall", one line on regions, barrel line now "as expected" (his 17 Dec 13:40 words), MinBias line dropped (repeats slide 3, needed the room). Slide 5 ID, isolation, impact parameter. Fresh reader next.
 - RULE BROKEN 19 Dec: three status lines (12:05, 12:20, 12:46 PT) and the first "Last updated" carried estimated times, the clock was not read. Lesson: read date before every time stamp, also in short status lines.
 - Read 12:19 PT, his words "yes, make v4 and run the blind check", answering "Shall I make v4 with fixes B to K, and start the blind check of the grey numbers on slides 2 and 5 at the same time?" (fixes listed in the 12:11 reply, from decks/muhlt-design-2026-12-19-v3-draft/reader-report.md). [D] v4 with fixes B to K. [D] Blind check started 12:20 PT, reviews/check-grey-2026-12-19/DEFINITIONS.md, outputs /ceph/users/yagil/muhlt/blind-2026-12-19-grey. Checks prompt rule B bins, release L1 column, pairs, isolation 0.25.
+- 12:24 PT v4 built, decks/muhlt-design-2026-12-19-v4-draft, reader fixes B to K. J kept "A muon found twice is counted once" (only the half-pT line replaced).
+- 12:24 PT blind check back, reviews/check-grey-2026-12-19 (report.md verbatim, comparison.md, check/). All counts agree except 1 BsToMuMu muon in New L1 only (5-10 GeV, 1356 against 1355), from my ambiguous definition (displaced muons of the L1-only set dropped near L1 muons only, checker near all muons with a track). NOW CHECKED: slide 2 all columns and bins, pairs, release L1 column, isolation < 0.25 of all classes. v4 rebuilt 12:25 PT with these in black. Still not checked: slide 3 MinBias 24 without L1, slide 4 offline spread.
 
 ## 17 Dec 2026 session (started 06:59 PT)
 - His words, after 06:59 PT, "check displaced numbers, KF, blind tests, displaced. we review each. when done slides." [D] Order, blind check of the displaced numbers, Kalman fit on our displaced candidates, blind check of time cut and dimuons. He reviews each. Slides after.

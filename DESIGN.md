@@ -22,7 +22,7 @@ Later, in this order. GEM, timing, ID and isolation of displaced muons. (Prompt 
 | Z pairs | 254 | 93.3% | 96.5% | 98.0% | 98.0% |
 | fakes per MinBias event | 2750 | 9.4% | 5.8% | 7.1% (194) | 4.7% |
 | MinBias events with a pair | 2750 | 0.25% | 0.18% | 0.25% | 0.22% |
-CHECKED blind 16:35 PT: the release column, the prompt design before joining (all five columns, all bins), and the totals under rule B (3206 of 3720, 646 of 649, 194 fakes). NOT CHECKED: the bins and the release condition column under rule B, and the pairs (displaced muons are not used in pairs, so pairs do not change with the rule).
+CHECKED blind 16:35 PT: the release column, the prompt design before joining (all five columns, all bins), and the totals under rule B (3206 of 3720, 646 of 649, 194 fakes). CHECKED blind 19 Dec 12:24 PT (reviews/check-grey-2026-12-19): the bins and the release condition column under rule B, and the pairs. One muon differs in New L1 only from an ambiguous definition, see comparison.md there.
 
 ## Displaced, gun without pileup, pT > 3, start within 50 cm
 | dxy | N | Release HLT | New, L1 standalone | New, no L1 | Offline, no L1 |
@@ -70,7 +70,7 @@ The table shows three things:
 DECIDED, A. Yagil 19 Dec, read 12:02 PT, ".25 for W/Z muons" and "agree w recomendations in 2.":
 - Isolation cut relative track isolation < 0.25, set from the W/Z sample muons (even W/Z keep 900/909 = 99.0%).
 - One pileup rule in both studies: a candidate without a signal-event muon is a pileup muon when its own track's hit-matched particle is a muon (|trk_any_pdg| 13), else a fake. J/psi (charmonium) left out of c to mu X.
-Isolation < 0.25 under these rules, odd, NOT CHECKED (studies/iso/2026-12-19-iso-cut-0.25): W/Z 965, 99.4%. ttbar W 154, 96.8%. ttbar b 227, 44.1%. ttbar c 224, 29.9%. ttbar fakes 384, 38.8%. MinBias fakes 274, 58.4%. ttbar pileup muons 186, 71.5%. MinBias pileup muons 289, 70.6%. The N now equal the ID column, and the isolation column of the table above is replaced by these numbers.
+Isolation < 0.25 under these rules, odd, CHECKED blind 19 Dec 12:24 PT, reviews/check-grey-2026-12-19 (studies/iso/2026-12-19-iso-cut-0.25): W/Z 965, 99.4%. ttbar W 154, 96.8%. ttbar b 227, 44.1%. ttbar c 224, 29.9%. ttbar fakes 384, 38.8%. MinBias fakes 274, 58.4%. ttbar pileup muons 186, 71.5%. MinBias pileup muons 289, 70.6%. The N now equal the ID column, and the isolation column of the table above is replaced by these numbers.
 
 ## ID, isolation, impact parameter (17 Dec evening). NOT CHECKED, first passes, replaced by the section above
 Three separate outputs, the path decides (A. Yagil, 17 Dec, ID "isolation not among its inputs", then "good on ID. IP is a separate matter.").

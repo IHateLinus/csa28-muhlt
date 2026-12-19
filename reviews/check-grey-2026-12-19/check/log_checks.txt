@@ -1,0 +1,48 @@
+BsToMuMu events 5089 unique lumi,evt 5089 runs [1] odd 2542
+  l1muons 3701 odd rows 3701 events in ntuple 1.0 nevents 2176
+  tracks 177695 odd rows 177695 events in ntuple 1.0 nevents 2542
+  release 3709 odd rows 3709 events in ntuple 1.0 nevents 2044
+  cand (1839, 6) odd 1839 in ntuple 1.0 files ['cand']
+  kinds (array([0., 1., 2.]), array([3463,  164,   74])) chi2 nan by kind [np.int64(0), np.int64(0), np.int64(74)]
+  track stations (array([0., 1., 2., 3., 4., 5.]), array([173048,   1004,    712,   1225,   1700,      6])) chi2 nan 0 q [-1.  1.]
+ZMM events 853 unique lumi,evt 853 runs [1] odd 442
+  l1muons 727 odd rows 727 events in ntuple 1.0 nevents 396
+  tracks 30934 odd rows 30934 events in ntuple 1.0 nevents 442
+  release 755 odd rows 755 events in ntuple 1.0 nevents 392
+  cand (222, 6) odd 222 in ntuple 1.0 files ['cand']
+  kinds (array([0., 1., 2.]), array([688,  25,  14])) chi2 nan by kind [np.int64(0), np.int64(0), np.int64(14)]
+  track stations (array([0., 1., 2., 3., 4.]), array([30097,   116,   108,   259,   354])) chi2 nan 0 q [-1.  1.]
+MinBias events 5500 unique lumi,evt 5500 runs [1] odd 2750
+  l1muons 454 odd rows 454 events in ntuple 1.0 nevents 413
+  tracks 182945 odd rows 182945 events in ntuple 1.0 nevents 2750
+  release 458 odd rows 458 events in ntuple 1.0 nevents 385
+  cand (1070, 9) odd 1070 in ntuple 1.0 files ['cand', 'cand_both_halves']
+  kinds (array([0., 1., 2.]), array([403,  35,  16])) chi2 nan by kind [np.int64(0), np.int64(0), np.int64(16)]
+  track stations (array([0., 1., 2., 3., 4., 5.]), array([182052,    471,    120,    135,    166,      1])) chi2 nan 0 q [-1.  1.]
+BsToMuMu cand col4 (kpt) min/max 0.0 1463.2183487580935 col5 (ok) values [0. 1.] ncols 6
+ZMM cand col4 (kpt) min/max 1.195127227268979 250.64604016853443 col5 (ok) values [0. 1.] ncols 6
+MinBias cand col4 (kpt) min/max 0.0 10000.0 col5 (ok) values [0. 1.] ncols 9
+BsToMuMu R N [1106, 762, 1415, 437, 3720] found [531, 654, 1329, 413, 2927]
+BsToMuMu L N [1106, 762, 1415, 437, 3720] found [617, 674, 1355, 432, 3078]
+BsToMuMu All N [1106, 762, 1415, 437, 3720] found [694, 701, 1376, 435, 3206]
+BsToMuMu L35 N [1106, 762, 1415, 437, 3720] found [540, 667, 1352, 429, 2988]
+BsToMuMu All35 N [1106, 762, 1415, 437, 3720] found [601, 688, 1371, 431, 3091]
+BsToMuMu pairs R {'N': 1365, 'found': 902}
+BsToMuMu pairs L {'N': 1365, 'found': 941}
+BsToMuMu pairs All {'N': 1365, 'found': 1015}
+BsToMuMu pairs L35 {'N': 1365, 'found': 938}
+BsToMuMu pairs All35 {'N': 1365, 'found': 1010}
+ZMM R N [4, 1, 10, 634, 649] found [3, 1, 9, 607, 620]
+ZMM L N [4, 1, 10, 634, 649] found [3, 1, 10, 628, 642]
+ZMM All N [4, 1, 10, 634, 649] found [3, 1, 10, 632, 646]
+ZMM L35 N [4, 1, 10, 634, 649] found [3, 1, 9, 626, 639]
+ZMM All35 N [4, 1, 10, 634, 649] found [3, 1, 9, 630, 643]
+ZMM pairs R {'N': 254, 'found': 237}
+ZMM pairs L {'N': 254, 'found': 245}
+ZMM pairs All {'N': 254, 'found': 249}
+ZMM pairs L35 {'N': 254, 'found': 245}
+ZMM pairs All35 {'N': 254, 'found': 249}
+BsToMuMu tracks stations>=2 with |eta|>2.4: 31 of 3643 | release |eta|>2.4: 29 release pt<3: 0 | l1 kind0/1 pt>200: 0
+ZMM tracks stations>=2 with |eta|>2.4: 2 of 721 | release |eta|>2.4: 2 release pt<3: 0 | l1 kind0/1 pt>200: 0
+MinBias tracks stations>=2 with |eta|>2.4: 7 of 422 | release |eta|>2.4: 4 release pt<3: 0 | l1 kind0/1 pt>200: 0
+ MinBias cand kpt==10000: 1  with ok==1: 0
