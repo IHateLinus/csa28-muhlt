@@ -1,5 +1,5 @@
 # Muon HLT design and its numbers, as of 17 Dec 2026 17:10 PT (rule B)
-CMSSW_20_1_0_pre5, D128, barrel L1 bug fixed, CPU. Odd events, the cuts come from even events. CHECKED means recomputed blind from saved data. Slides decks/muhlt-design-2026-12-17-v2-draft. Blind recompute reviews/check-final-2026-12-17 (report.md, comparison.md).
+CMSSW_20_1_0_pre5, D128, barrel L1 bug fixed, CPU. Odd events, the cuts come from even events. CHECKED means recomputed blind from saved data. Slides decks/muhlt-design-2026-12-19-v5-draft, every number checked. Blind recomputes reviews/check-final-2026-12-17, reviews/check-grey-2026-12-19 and reviews/check-grey2-2026-12-19.
 
 ## Design
 1. L1 tracker muon above 2 GeV. HLT track above 3 GeV within 0.025. Segments in 1 station in barrel and overlap, 2 in the endcap. Track pT.
@@ -59,7 +59,7 @@ The sample is ttbar PU200, 3000 events.
 
 The table shows three things:
 - **The ID removes fakes only.** b and c muons are real muons, and their quality is the same as prompt muons at the same pT (AUC 0.41 to 0.68).
-- **b and c are removed by isolation and the impact parameter.** How much the two remove together is not measured yet.
+- **b and c are removed by isolation and the impact parameter.** Together they keep 9.7% of b and 5.4% of c muons, CHECKED 19 Dec (line below the isolation result).
 - **The beam width is in the dxy error.** The width is 10.9 × 5.4 µm, the same in every sample. The median |dxy|/error' of W/Z muons is 0.67 with it and 1.21 without it.
 
 **The isolation cut you chose cannot be set from this sample.**
