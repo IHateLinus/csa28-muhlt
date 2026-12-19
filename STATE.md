@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated 19 Dec 2026 13:52 PT.
+Last updated 19 Dec 2026 14:24 PT.
 
 muhlt is A. Yagil's redesign of the CMS HLT muon reconstruction after Run 3. The current design and its numbers are in DESIGN.md. The session rules are in ~/csa28/muhlt/CLAUDE.md. The full STATE as it stood on 19 Dec 12:42 PT is in STATE-history.md, unchanged. A new session starts here.
 
@@ -21,6 +21,7 @@ His words, "1. yes for now. / 3. store iso for all muons / 4.take the logs out /
 - 2. Fix the MinBias hot spots (Open 1) by asking that the standalone pT agrees with the tracker track pT. Form and cut not yet set.
 - Calorimeter isolation uses HLT PF, which runs after the muon path. This replaces towers and TOCLUS of 12:53 PT. My reading, his to correct, neutral PF candidates (photons, neutral hadrons) in cone 0.3 with a pileup correction, added to the track isolation.
 - Then GEM and the rest of the DESIGN.md order.
+- 19 Dec, read 14:23 PT, "c", answering the hot-spot options of 14:13 PT. Option C, track pT used when a track is found, and a tracker track required at |eta| >= 1.5. Measured above 10 GeV only: gun 2590 of 2806 kept, MinBias 39 to 13 candidates (NOT CHECKED, studies/io-match/2026-12-19-hotspots/out/ptagree.log). In DESIGN.md item 4. The displaced and combined tables of DESIGN.md are from before it and need a rerun. The PF production (105 jobs) has no go yet.
 
 ## Open
 1. MinBias displaced candidates without L1 above 10 GeV (point 3 of reviews/check-grey2-2026-12-19). Looked at 19 Dec, NOT CHECKED, studies/io-match/2026-12-19-hotspots. 32 of 39 are soft in-time pileup muons (1 to 3 GeV, from pion and kaon decays) given 10 to 250 GeV by our standalone fit, nearly all at |eta| 1.5 to 2.4. They repeat because the same pileup collisions are mixed into several MinBias events (also seen 14 Dec, studies/io-match/2026-12-14-duplicates-pureuse, 500 MinBias events form 445 linked groups). So MinBias events are not independent. Open, what to do about the high pT given to these muons.
