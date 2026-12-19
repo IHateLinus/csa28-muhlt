@@ -1,0 +1,28 @@
+relabelled, odd: pileup<->fake changes per sample
+sample   class0  class    
+MinBias  fake    pileup       17
+         pileup  fake          6
+TTbar    c       ccbar_out     6
+         fake    pileup       10
+         pileup  fake         11
+W/Z sample muons             N   965  pass < 0.25   959   99.4 +- 0.3 %
+ttbar W muons                N   154  pass < 0.25   149   96.8 +- 1.4 %
+ttbar b to mu X              N   227  pass < 0.25   100   44.1 +- 3.3 %
+ttbar c to mu X              N   224  pass < 0.25    67   29.9 +- 3.1 %
+ttbar fakes                  N   384  pass < 0.25   149   38.8 +- 2.5 %
+MinBias fakes                N   274  pass < 0.25   160   58.4 +- 3.0 %
+ttbar pileup muons           N   186  pass < 0.25   133   71.5 +- 3.3 %
+MinBias pileup muons         N   289  pass < 0.25   204   70.6 +- 2.7 %
+BsToMuMu b decay (check)     N  3277  pass < 0.25  3017   92.1 +- 0.5 %
+even W/Z sample muons, where 0.25 sits: 900/909 = 99.0% pass
+
+N per class, odd: isolation table now / ID table
+  W/Z sample muons               965 / 965
+  ttbar W muons                  154 / 154
+  ttbar b to mu X                227 / 227
+  ttbar c to mu X                224 / 224
+  ttbar fakes                    384 / 384
+  MinBias fakes                  274 / 274
+  ttbar pileup muons             186 / 186
+  MinBias pileup muons           289 / 289
+  BsToMuMu b decay (check)      3277 / -
