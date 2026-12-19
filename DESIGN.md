@@ -7,7 +7,7 @@ CMSSW_20_1_0_pre5, D128, barrel L1 bug fixed, CPU. Odd events, the cuts come fro
 3. No L1. HLT track above 3 GeV with segments in 2 stations everywhere. For the second muon of pairs and the other users. A trigger needs L1 on one muon.
 4. Displaced. Segments left by HLT tracks. Standalone pointing to the beam line with 2 stations, then any direction with 3 stations. L1 standalone within 0.6. One Kalman pass without the beam spot. Tracker track searched inwards, added when found. A displaced muon within 0.3 of a muon with a track is dropped. Kalman pT > 3.
 All. Segments within 12.5 ns. Track chi2/ndof < 2.04 except above 200 GeV. Duplicates removed, 0.2 for a standalone without a track.
-Later, in this order. Isolation, GEM, timing, ID and isolation of displaced muons.
+Later, in this order. GEM, timing, ID and isolation of displaced muons. (Prompt isolation decided 19 Dec, < 0.25.)
 
 ## Prompt, PU200, pT > 3, rule B (studies/io-match/2026-12-17-combined/out/ruleb.csv, release from nol1.csv and bypt.csv)
 | | N | Release HLT | New, L1 muons only | New, all | New all, release L1 condition |
@@ -67,7 +67,10 @@ The table shows three things:
 - The same point from the W/Z samples (909 muons) is 0.23, with a range of 0.19 to 0.32.
 - At 0.23, ttbar W muons keep 96.8 ± 1.4% and W-sample muons keep 98.8 ± 0.6%. That is no material difference.
 
-Open for A. Yagil: the isolation cut (0.23 from W/Z proposed), one pileup muon rule for both studies, J/psi out of c. See SUMMARY-2026-12-18-morning.md.
+DECIDED, A. Yagil 19 Dec, read 12:02 PT, ".25 for W/Z muons" and "agree w recomendations in 2.":
+- Isolation cut relative track isolation < 0.25, set from the W/Z sample muons (even W/Z keep 900/909 = 99.0%).
+- One pileup rule in both studies: a candidate without a signal-event muon is a pileup muon when its own track's hit-matched particle is a muon (|trk_any_pdg| 13), else a fake. J/psi (charmonium) left out of c to mu X.
+Isolation < 0.25 under these rules, odd, NOT CHECKED (studies/iso/2026-12-19-iso-cut-0.25): W/Z 965, 99.4%. ttbar W 154, 96.8%. ttbar b 227, 44.1%. ttbar c 224, 29.9%. ttbar fakes 384, 38.8%. MinBias fakes 274, 58.4%. ttbar pileup muons 186, 71.5%. MinBias pileup muons 289, 70.6%. The N now equal the ID column, and the isolation column of the table above is replaced by these numbers.
 
 ## ID, isolation, impact parameter (17 Dec evening). NOT CHECKED, first passes, replaced by the section above
 Three separate outputs, the path decides (A. Yagil, 17 Dec, ID "isolation not among its inputs", then "good on ID. IP is a separate matter.").
