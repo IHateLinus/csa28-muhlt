@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated 19 Dec 2026 12:56 PT.
+Last updated 19 Dec 2026 13:52 PT.
 
 muhlt is A. Yagil's redesign of the CMS HLT muon reconstruction after Run 3. The current design and its numbers are in DESIGN.md. The session rules are in ~/csa28/muhlt/CLAUDE.md. The full STATE as it stood on 19 Dec 12:42 PT is in STATE-history.md, unchanged. A new session starts here.
 
@@ -12,6 +12,15 @@ muhlt is A. Yagil's redesign of the CMS HLT muon reconstruction after Run 3. The
 - His words, 12:42 PT, "do and condense" started this split of STATE.md.
 - Read 12:53 and 12:54 PT, calorimeter isolation decided (below) and "check hotspots" done (Open 1).
 - Nothing runs.
+
+## His decisions of 19 Dec 13:4x PT (message read 13:47 PT), answering the session summary of 13:44 PT
+His words, "1. yes for now. / 3. store iso for all muons / 4.take the logs out / 2. y / measure cal iso. can use PF as it will be run after the muon path. / do GEM etc."
+- 1, slides v5. Accepted for now.
+- 3, timing choice. Isolation is computed and stored for every muon. The other timing choice (standalone muon in every event, 48 ms) is still open.
+- 4. Take the two big logs (Open 12) out of the git history, with a force push. Copies kept in /ceph/users/yagil/muhlt/pushed-by-mistake-2026-12-14-l1-fix-misses (13:49 PT). Removing them from the repo needs his delete allow file.
+- 2. Fix the MinBias hot spots (Open 1) by asking that the standalone pT agrees with the tracker track pT. Form and cut not yet set.
+- Calorimeter isolation uses HLT PF, which runs after the muon path. This replaces towers and TOCLUS of 12:53 PT. My reading, his to correct, neutral PF candidates (photons, neutral hadrons) in cone 0.3 with a pileup correction, added to the track isolation.
+- Then GEM and the rest of the DESIGN.md order.
 
 ## Open
 1. MinBias displaced candidates without L1 above 10 GeV (point 3 of reviews/check-grey2-2026-12-19). Looked at 19 Dec, NOT CHECKED, studies/io-match/2026-12-19-hotspots. 32 of 39 are soft in-time pileup muons (1 to 3 GeV, from pion and kaon decays) given 10 to 250 GeV by our standalone fit, nearly all at |eta| 1.5 to 2.4. They repeat because the same pileup collisions are mixed into several MinBias events (also seen 14 Dec, studies/io-match/2026-12-14-duplicates-pureuse, 500 MinBias events form 445 linked groups). So MinBias events are not independent. Open, what to do about the high pT given to these muons.
