@@ -1,4 +1,4 @@
-# Muon HLT design and its numbers, as of 17 Dec 2026 17:10 PT (rule B)
+# Muon HLT design and its numbers, rule B of 17 Dec 2026, updated 19 Dec 12:56 PT
 CMSSW_20_1_0_pre5, D128, barrel L1 bug fixed, CPU. Odd events, the cuts come from even events. CHECKED means recomputed blind from saved data. Slides decks/muhlt-design-2026-12-19-v5-draft, every number checked. Blind recomputes reviews/check-final-2026-12-17, reviews/check-grey-2026-12-19 and reviews/check-grey2-2026-12-19.
 
 ## Design
@@ -8,6 +8,7 @@ CMSSW_20_1_0_pre5, D128, barrel L1 bug fixed, CPU. Odd events, the cuts come fro
 4. Displaced. Segments left by HLT tracks. Standalone pointing to the beam line with 2 stations, then any direction with 3 stations. L1 standalone within 0.6. One Kalman pass without the beam spot. Tracker track searched inwards, added when found. A displaced muon within 0.3 of a muon with a track is dropped. Kalman pT > 3.
 All. Segments within 12.5 ns. Track chi2/ndof < 2.04 except above 200 GeV. Duplicates removed, 0.2 for a standalone without a track.
 Later, in this order. GEM, timing, ID and isolation of displaced muons. (Prompt isolation decided 19 Dec, < 0.25.)
+Calorimeter isolation, his words 19 Dec 12:53 PT "for calorimetry iso, we sum towers in the same cone" and 12:54 PT "yes to iso proposals". Towers in dR 0.3, ECAL plus HCAL in the barrel, TOCLUS in the endcap, the muon's own deposit left out with a small inner veto cone. Threshold and pileup correction get values when measured. NOT MEASURED.
 
 ## Prompt, PU200, pT > 3, rule B (studies/io-match/2026-12-17-combined/out/ruleb.csv, release from nol1.csv and bypt.csv)
 | | N | Release HLT | New, L1 muons only | New, all | New all, release L1 condition |
