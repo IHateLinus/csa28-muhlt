@@ -32,7 +32,7 @@ CHECKED blind 16:35 PT: the release column, the prompt design before joining (al
 | 20-50 | 2518 | 0.0% | 62.4% | 90.2% | 97.7% |
 | all | 4326 | 0.1% | 66.4% | 91.9% | 97.8% |
 The L1 standalone column with Kalman pT > 3: 75.9, 70.4, 62.3, 66.3% (2866). CHECKED, all columns (release and L1 standalone 16:35 PT, no L1 and offline before). Most that L1 standalone allows, 68%.
-Tracker track for 41%, 45% above 10 GeV. pT spread above 10 GeV, same 2182 muons, standalone 36%, track when found 21%, offline 21%. CHECKED for ours (36.2%, 21.4% on 2184 muons), offline spread not.
+Tracker track for 41%, 45% above 10 GeV. pT spread above 10 GeV, same 2177 muons (ours with kpt > 3), standalone 36%, track when found 21%, offline 20%. CHECKED blind 19 Dec, reviews/check-grey2-2026-12-19, offline included.
 MinBias PU200, 5500 events, with L1. 28, 16, 1, 1 events above 3, 5, 10, 20 GeV. CHECKED.
 
 ## Prompt and displaced together, rule B (studies/io-match/2026-12-17-combined, README.md)
@@ -71,6 +71,7 @@ DECIDED, A. Yagil 19 Dec, read 12:02 PT, ".25 for W/Z muons" and "agree w recome
 - Isolation cut relative track isolation < 0.25, set from the W/Z sample muons (even W/Z keep 900/909 = 99.0%).
 - One pileup rule in both studies: a candidate without a signal-event muon is a pileup muon when its own track's hit-matched particle is a muon (|trk_any_pdg| 13), else a fake. J/psi (charmonium) left out of c to mu X.
 Isolation < 0.25 under these rules, odd, CHECKED blind 19 Dec 12:24 PT, reviews/check-grey-2026-12-19 (studies/iso/2026-12-19-iso-cut-0.25): W/Z 965, 99.4%. ttbar W 154, 96.8%. ttbar b 227, 44.1%. ttbar c 224, 29.9%. ttbar fakes 384, 38.8%. MinBias fakes 274, 58.4%. ttbar pileup muons 186, 71.5%. MinBias pileup muons 289, 70.6%. The N now equal the ID column, and the isolation column of the table above is replaced by these numbers.
+Isolation < 0.25 and |dxy|/error' < 3 together, odd, CHECKED blind 19 Dec, reviews/check-grey2-2026-12-19 (studies/iso/2026-12-19-iso-ip). Keep W/Z 98.5%, ttbar W 96.8%, b 9.7%, c 5.4%, ttbar fakes 25.8%, MinBias fakes 49.3%, pileup muons 32.8% (ttbar) and 36.7% (MinBias), BsToMuMu b 23.5%. No ID or chi2 cut in these.
 
 ## ID, isolation, impact parameter (17 Dec evening). NOT CHECKED, first passes, replaced by the section above
 Three separate outputs, the path decides (A. Yagil, 17 Dec, ID "isolation not among its inputs", then "good on ID. IP is a separate matter.").

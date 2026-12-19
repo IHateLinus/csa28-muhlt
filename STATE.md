@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 19 Dec 2026 12:27 PT. The 19 Dec session is current, then 17 Dec, then START HERE and 16 Dec. Everything below them is history.
+Last updated: 19 Dec 2026 12:39 PT. The 19 Dec session is current, then 17 Dec, then START HERE and 16 Dec. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -43,6 +43,7 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 - RULE BROKEN 19 Dec: the live page stamp and the line above first said 12:28 PT, written before the clock was read (12:27). Fixed.
 - Read 12:33 PT, his words "yes, run the blind check of the last two grey numbers / chedk iso+IP", answering "Shall I start the blind check of the slide 3 MinBias line and the slide 4 offline spread?" and the option "isolation and impact parameter together on b, c and fakes". [D] Blind check of slide 3 MinBias (24 without L1, 1 with) and slide 4 pT spread table with the offline column. [D] Isolation < 0.25 and |dxy|/error' < 3 together, per class, studies/iso/2026-12-19-iso-ip. Found while preparing: the 17 Dec checker already got 24 and 1 (reviews/check-final-2026-12-17/report.md, G3, column without the l1sa requirement), which I had missed. Asked again in the new check.
 - By 12:35 PT isolation and impact parameter together done, NOT CHECKED, studies/iso/2026-12-19-iso-ip (README has the table). Blind check started just after 12:35 PT, reviews/check-grey2-2026-12-19/DEFINITIONS.md (MinBias displaced events, slide 4 spread table with offline, isolation plus impact parameter), outputs /ceph/users/yagil/muhlt/blind-2026-12-19-grey2. While it runs no result goes on a command line.
+- Blind check back (report 12:37 PT), reviews/check-grey2-2026-12-19 (report.md verbatim, comparison.md, check/). Agree: MinBias 24 and 1 above 20 GeV (39 and 1 above 10), isolation plus impact parameter count for count. Slide 4: my v4 lacked the kpt > 3 cut of the design, 5 endcap muons with standalone pT below 3 GeV, 2182 against 2177. With the cut every number equals the checker's. Printed changes, endcap N 911 to 906, offline all 21% to 20%. 12:39 PT v5 built, decks/muhlt-design-2026-12-19-v5-draft, every number on the five slides checked and black. Open, the checker's point 3, the MinBias candidates above 10 GeV sit at |eta| 1.5 to 2.4 and repeat at nearly the same eta and phi in different events.
 
 ## 17 Dec 2026 session (started 06:59 PT)
 - His words, after 06:59 PT, "check displaced numbers, KF, blind tests, displaced. we review each. when done slides." [D] Order, blind check of the displaced numbers, Kalman fit on our displaced candidates, blind check of time cut and dimuons. He reviews each. Slides after.

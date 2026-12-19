@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+/* plain style, 15 Dec 2026. Black on white, one font, no boxes, no colors. */
+section { padding:90px 120px 130px; background:#FFFFFF; color:#000000; font-family:Arial, Helvetica, sans-serif; font-size:32px; }
+section h1 { font-size:64px; font-weight:700; line-height:1.15; margin:0 0 36px 0; }
+section h2 { font-size:44px; font-weight:700; line-height:1.15; margin:0 0 40px 0; }
+section p, section li { font-size:32px; line-height:1.35; margin:0 0 16px 0; color:#000000; }
+section ul, section ol { margin:32px 0 0 0; padding-left:40px; }
+table { border-collapse:collapse; width:100%; }
+th, td { font-size:30px; padding:14px 16px; border-bottom:1px solid #BBBBBB; text-align:left; vertical-align:top; color:#000000; }
+th { font-weight:700; }
+.num { text-align:right; white-space:nowrap; }
+.small th, .small td { font-size:26px; padding:9px 14px; }
+ul.small li { font-size:26px; margin-bottom:10px; }
+.fine { font-size:26px; }
+.source { position:absolute; left:120px; bottom:44px; width:1560px; font-size:26px; color:#222222; margin:0; }
+.pg { position:absolute; right:120px; bottom:44px; font-size:24px; color:#444444; margin:0; }
+.cover { display:flex; flex-direction:column; justify-content:center; }
+.lft { text-align:left; }
+section p.topic { font-size:28px; color:#444444; margin:0 0 10px 0; }
+</style></head><body><section id="track">
+<p class="topic">Displaced muons at the HLT, the tracker track</p>
+<h2>Tracker tracks cut our pT spread to 21%, close to offline overall.</h2>
+<img src="file:///home/users/yagil/csa28/exchange/muhlt/decks/muhlt-design-2026-12-19-v5-draft/assets/track.png" style="width:1680px;display:block;margin:14px 0 8px"><p style="margin:0 0 2px;font-size:26px;line-height:36px"><b></b> By region we are worse than offline in the barrel and the overlap, and better in the endcap.</p><p style="margin:0 0 2px;font-size:26px;line-height:36px"><b></b> We search for tracker hits from our standalone muon inwards, with the displaced tracking of the offline release.</p><p style="margin:0 0 2px;font-size:26px;line-height:36px"><b></b> Track if found is the track pT when a track is found, else the standalone pT. In the barrel only 17% get a track.</p><p style="margin:0 0 2px;font-size:26px;line-height:36px"><b></b> This gun has no pileup. With pileup the search can pick up a wrong track, which is not tested yet.</p>
+<p class="source">Same muons for the three, found by ours with L1 standalone and by offline without L1. pT spread is half of the 16 to 84% range of pT over true pT. The barrel ends at |η| 0.83, the endcap starts at 1.24. The release HLT finds 4 of 4326 displaced muons. All checked by a blind recompute. CMSSW_20_1_0_pre5.</p>
+<p class="pg">4</p>
+</section></body></html>
