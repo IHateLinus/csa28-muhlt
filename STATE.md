@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated: 19 Dec 2026 12:06 PT. The 19 Dec session is current, then 17 Dec, then START HERE and 16 Dec. Everything below them is history.
+Last updated: 19 Dec 2026 12:08 PT. The 19 Dec session is current, then 17 Dec, then START HERE and 16 Dec. Everything below them is history.
 
 
 ## START HERE. Handoff for the fresh session of 16 Dec (written 15 Dec 22:28 PT)
@@ -33,6 +33,9 @@ His words, 15 Dec about 22:27 PT: "forget this and you. just wrap it up. I will 
 
 ## 19 Dec 2026 session (started about 07:09 PT, his reply read 12:02 PT). Current
 - Read 12:02 PT 19 Dec, his words ".25 for W/Z muons / agree w recomendations in 2. / 3. OK", answering the three open items of SUMMARY-2026-12-18-morning.md. [D] ISOLATION CUT relative track isolation < 0.25 (cone 0.3, tracks pT > 0.8, |dz0| < 0.05 cm), set from the W/Z sample muons. [D] ONE PILEUP RULE in both studies, a candidate without a signal-event muon is a pileup muon when its own track's hit-matched particle is a muon (|trk_any_pdg| 13), else a fake. J/psi (charmonium) mothers are left out of c to mu X in both. [D] The v2 slide fixes as proposed (slide 2 at the same L1 condition and pair line dropped, one drawing of the displaced path, legend on slide 3, slide 4 "close to offline overall" with the regions, one new slide for ID, isolation and impact parameter). Recount in studies/iso/2026-12-19-iso-cut-0.25, then slides v3, then a fresh reader.
+- Done, read from files, NOT CHECKED, studies/iso/2026-12-19-iso-cut-0.25 (README). Isolation < 0.25, odd: W/Z 99.4%, ttbar W 96.8%, b 44.1%, c 29.9%, ttbar fakes 38.8%, MinBias fakes 58.4%, ttbar pileup 71.5%, MinBias pileup 70.6%. All 2703 candidates now carry the same class in both studies (row-by-row join). ID and impact parameter numbers do not change (the ID study already used this rule).
+- 12:08 PT slides v3 built, decks/muhlt-design-2026-12-19-v3-draft (5 slides, code/build.py, render/). Slide 2 title at the same L1 condition, fourth column New all with L1 > 3.5 GeV, unchecked numbers grey, pair-event line dropped. Slides 1 and 3 one drawing of the displaced path, "segments left over" defined. Slide 3 legend. Slide 4 "close to offline overall", one line on regions, barrel line now "as expected" (his 17 Dec 13:40 words), MinBias line dropped (repeats slide 3, needed the room). Slide 5 ID, isolation, impact parameter. Fresh reader next.
+- RULE BROKEN 19 Dec: three status lines (12:05, 12:20, 12:46 PT) and the first "Last updated" carried estimated times, the clock was not read. Lesson: read date before every time stamp, also in short status lines.
 
 ## 17 Dec 2026 session (started 06:59 PT)
 - His words, after 06:59 PT, "check displaced numbers, KF, blind tests, displaced. we review each. when done slides." [D] Order, blind check of the displaced numbers, Kalman fit on our displaced candidates, blind check of time cut and dimuons. He reviews each. Slides after.

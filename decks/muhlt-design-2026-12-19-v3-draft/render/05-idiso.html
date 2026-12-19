@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0} section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden} aside{display:none}
+/* plain style, 15 Dec 2026. Black on white, one font, no boxes, no colors. */
+section { padding:90px 120px 130px; background:#FFFFFF; color:#000000; font-family:Arial, Helvetica, sans-serif; font-size:32px; }
+section h1 { font-size:64px; font-weight:700; line-height:1.15; margin:0 0 36px 0; }
+section h2 { font-size:44px; font-weight:700; line-height:1.15; margin:0 0 40px 0; }
+section p, section li { font-size:32px; line-height:1.35; margin:0 0 16px 0; color:#000000; }
+section ul, section ol { margin:32px 0 0 0; padding-left:40px; }
+table { border-collapse:collapse; width:100%; }
+th, td { font-size:30px; padding:14px 16px; border-bottom:1px solid #BBBBBB; text-align:left; vertical-align:top; color:#000000; }
+th { font-weight:700; }
+.num { text-align:right; white-space:nowrap; }
+.small th, .small td { font-size:26px; padding:9px 14px; }
+ul.small li { font-size:26px; margin-bottom:10px; }
+.fine { font-size:26px; }
+.source { position:absolute; left:120px; bottom:44px; width:1560px; font-size:26px; color:#222222; margin:0; }
+.pg { position:absolute; right:120px; bottom:44px; font-size:24px; color:#444444; margin:0; }
+.cover { display:flex; flex-direction:column; justify-content:center; }
+.lft { text-align:left; }
+section p.topic { font-size:28px; color:#444444; margin:0 0 10px 0; }
+</style></head><body><section id="idiso">
+<p class="topic">Prompt muons at the HLT, ID, isolation and impact parameter</p>
+<h2>The ID removes fakes. Isolation and the impact parameter remove b and c muons.</h2>
+<table class="small" style="margin-top:6px"><tr><th>Odd events</th><th class="num">N</th><th class="num">ID BDT, keeps<br>98% of W/Z</th><th class="num">track χ²/ndof<br>below 2.04</th><th class="num">isolation<br>below 0.25</th><th class="num">|dxy| below 3 errors,<br>beam width added</th></tr><tr><td>W and Z samples</td><td class="num">965</td><td class="num">98.0%</td><td class="num">99.9%</td><td class="num" style="color:#9a9a9a">99.4%</td><td class="num">99.2%</td></tr><tr><td>ttbar, W</td><td class="num">154</td><td class="num">99.4%</td><td class="num">100.0%</td><td class="num" style="color:#9a9a9a">96.8%</td><td class="num">100.0%</td></tr><tr><td>Upsilon</td><td class="num">285</td><td class="num">90.9%</td><td class="num">98.6%</td><td class="num" style="color:#9a9a9a">not run</td><td class="num">98.2%</td></tr><tr><td>ttbar, b to μ X</td><td class="num">227</td><td class="num">92.5%</td><td class="num">98.2%</td><td class="num" style="color:#9a9a9a">44.1%</td><td class="num">27.3%</td></tr><tr><td>ttbar, c to μ X</td><td class="num">224</td><td class="num">90.6%</td><td class="num">98.7%</td><td class="num" style="color:#9a9a9a">29.9%</td><td class="num">25.0%</td></tr><tr><td>ttbar, fakes</td><td class="num">384</td><td class="num">37.0%</td><td class="num">93.0%</td><td class="num" style="color:#9a9a9a">38.8%</td><td class="num">74.2%</td></tr><tr><td>MinBias, fakes</td><td class="num">274</td><td class="num">37.2%</td><td class="num">90.1%</td><td class="num" style="color:#9a9a9a">58.4%</td><td class="num">87.2%</td></tr><tr><td>ttbar, pileup muons</td><td class="num">186</td><td class="num">80.1%</td><td class="num">98.4%</td><td class="num" style="color:#9a9a9a">71.5%</td><td class="num">52.2%</td></tr><tr><td>MinBias, pileup muons</td><td class="num">289</td><td class="num">76.1%</td><td class="num">97.9%</td><td class="num" style="color:#9a9a9a">70.6%</td><td class="num">55.7%</td></tr></table><div style="height:10px"></div><p style="margin:0 0 2px;font-size:26px;line-height:36px"><b></b> b and c muons have the same track quality as W muons of the same pT, so the ID cannot remove them.</p><p style="margin:0 0 2px;font-size:26px;line-height:36px"><b></b> How much isolation and impact parameter remove together is not measured yet.</p>
+<p class="source">ttbar, W, Z, Upsilon, MinBias, PU200, HLT muon track pT > 3 GeV, |η| < 2.4, with segments. BDT trained on even events. Isolation is the track pT sum in ΔR 0.3, tracks above 0.8 GeV within 0.05 cm in z, over the muon pT. A pileup muon is a track whose hits come from a muon of a pileup event. Grey is not checked, the rest is checked by a blind recompute. CMSSW_20_1_0_pre5.</p>
+<p class="pg">5</p>
+</section></body></html>
