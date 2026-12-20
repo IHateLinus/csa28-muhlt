@@ -1,0 +1,4 @@
+L1 tracker muon z0 (l1tTkMuonsGmt phZ0 = LSBGTz0 * hwZ0, released L1) against the generated signal z, 20 Dec 14:20 PT. NOT CHECKED.
+Correlation 0.998, slope 1.24 (ZMM even events 1.2429, WToMuNu even 1.2522): phZ0 is about 25% too large, a scale (LSB) problem.
+With the scale taken from even events, odd events: ZMM N 439 half width 16-84% 2.29 mm, within 1 mm 34.6%, beyond 5 mm 5.2%.
+WToMuNu N 177 half width 2.08 mm, within 1 mm 37.3%, beyond 5 mm 4.5%.
