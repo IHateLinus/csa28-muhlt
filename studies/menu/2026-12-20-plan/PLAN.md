@@ -1,6 +1,9 @@
 # First menu version of our muon reconstruction, plan for his approval. 20 Dec 2026, draft
 A. Yagil 20 Dec (about 11:00 PT), "cant we put the path in, and then later add the GEM and standlone..." and "agree" to: isolation = our track isolation only, paths = IsoMu24 and the dimuon paths first.
 
+## Later versions
+His words about 11:40 PT, "we'll add back the standalone. note it. also the GEM. Note that too." The standalone (prompt starts from L1 standalone muons and the displaced path, rule B, option C) and GEM come back in later versions of the menu code. Version 1 is built so that they plug into the same producer and collections.
+
 ## What the release paths read (CMSSW_20_1_0_pre5, HLT_75e33)
 - HLT_IsoMu24_FromL1TkMuon, HLT_Mu37_Mu27_FromL1TkMuon, HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon.
 - Their muon filters are HLTMuonTrkL1TkMuFilter (HLTrigger/Muon/plugins/HLTMuonTrkL1TkMuFilter.cc). It reads hltPhase2L3Muons (reco::MuonCollection) and hltPhase2L3MuonCandidates (RecoChargedCandidates, aligned one to one), and does the L1 match itself, dR < 0.3 to the GMT tracker muons of the L1 seed that fired. Then pT, eta, and optional stations, hits, chi2 cuts.
