@@ -5,13 +5,13 @@ CMSSW_20_1_0_pre5, D128, barrel L1 bug fixed, CPU. Odd events, the cuts come fro
 1. L1 tracker muon above 2 GeV. HLT track above 3 GeV within 0.025. Segments in 1 station in barrel and overlap, 2 in the endcap. Track pT.
 2. L1 standalone muon. Standalone fit with the beam spot on the segments left by 1. Then the HLT track, search windows twice the 98% ones. Track pT. A standalone without a track is not used (rule B, A. Yagil 17 Dec 17:03 PT, "B").
 3. No L1. HLT track above 3 GeV with segments in 2 stations everywhere. For the second muon of pairs and the other users. A trigger needs L1 on one muon.
-4. Displaced. Segments left by HLT tracks. Standalone pointing to the beam line with 2 stations, then any direction with 3 stations. L1 standalone within 0.6. One Kalman pass without the beam spot. Tracker track searched inwards, added when found. A displaced muon within 0.3 of a muon with a track is dropped. Kalman pT > 3. DECISION, A. Yagil 19 Dec, read 14:23 PT, "c". When a tracker track is found, its pT is the muon pT. At |eta| >= 1.5 a tracker track is required. Measured only for muons above 10 GeV (studies/io-match/2026-12-19-hotspots/out/ptagree.log, NOT CHECKED). The displaced and combined numbers below are rerun with it on 20 Dec (studies/io-match/2026-12-20-option-c), NOT CHECKED.
+4. Displaced. Segments left by HLT tracks. Standalone pointing to the beam line with 2 stations, then any direction with 3 stations. L1 standalone within 0.6. One Kalman pass without the beam spot. Tracker track searched inwards, added when found. A displaced muon within 0.3 of a muon with a track is dropped. Kalman pT > 3. DECISION, A. Yagil 19 Dec, read 14:23 PT, "c". When a tracker track is found, its pT is the muon pT. At |eta| >= 1.5 a tracker track is required. 20 Dec about 10:25 PT, "yes to the >10GeV": required only when the Kalman pT is above 10. Hot spots measured only for muons above 10 GeV (studies/io-match/2026-12-19-hotspots/out/ptagree.log, NOT CHECKED). The displaced and combined numbers below are rerun with it on 20 Dec (studies/io-match/2026-12-20-option-c), NOT CHECKED.
 All. Segments within 12.5 ns. Track chi2/ndof < 2.04 except above 200 GeV. Duplicates removed, 0.2 for a standalone without a track.
 Later, in this order. GEM, timing, ID and isolation of displaced muons. (Prompt isolation decided 19 Dec, < 0.25.)
 Calorimeter isolation, his words 19 Dec 12:53 PT "for calorimetry iso, we sum towers in the same cone" and 12:54 PT "yes to iso proposals". Towers in dR 0.3, ECAL plus HCAL in the barrel, TOCLUS in the endcap, the muon's own deposit left out with a small inner veto cone. Threshold and pileup correction get values when measured. NOT MEASURED.
 
 ## Prompt, PU200, pT > 3, rule B (studies/io-match/2026-12-17-combined/out/ruleb.csv, release from nol1.csv and bypt.csv)
-Rerun with option C on 20 Dec (studies/io-match/2026-12-20-option-c/out/ruleb_c.csv, NOT CHECKED). One BsToMuMu muon at 3-4 GeV is lost in every new column (3205 of 3720 in New, all). Z and the MinBias fakes (194) are unchanged. The table below is from before C. The pair rows were not rerun.
+Rerun with option C above 10 GeV on 20 Dec (studies/io-match/2026-12-20-option-c/out/ruleb_c10.csv, NOT CHECKED). Every count equals the table below. With the track required at every pT one BsToMuMu muon at 3-4 GeV was lost (ruleb_c.csv). The pair rows were not rerun.
 | | N | Release HLT | New, L1 muons only | New, all | New all, release L1 condition |
 |---|---|---|---|---|---|
 | BsToMuMu 3-4 GeV | 1106 | 48.0% | 55.8% | 62.7% | 54.3% |
@@ -26,17 +26,18 @@ Rerun with option C on 20 Dec (studies/io-match/2026-12-20-option-c/out/ruleb_c.
 | MinBias events with a pair | 2750 | 0.25% | 0.18% | 0.25% | 0.22% |
 CHECKED blind 16:35 PT: the release column, the prompt design before joining (all five columns, all bins), and the totals under rule B (3206 of 3720, 646 of 649, 194 fakes). CHECKED blind 19 Dec 12:24 PT (reviews/check-grey-2026-12-19): the bins and the release condition column under rule B, and the pairs. One muon differs in New L1 only from an ambiguous definition, see comparison.md there.
 
-## Displaced, gun without pileup, pT > 3, start within 50 cm, option C (rerun 20 Dec, studies/io-match/2026-12-20-option-c/out/gun_c.log). NOT CHECKED
+## Displaced, gun without pileup, pT > 3, start within 50 cm, option C above 10 GeV (rerun 20 Dec, studies/io-match/2026-12-20-option-c/out/gun_c10.log). NOT CHECKED
 | dxy | N | Release HLT | New, L1 standalone | New, no L1 | Offline, no L1 |
 |---|---|---|---|---|---|
-| 0-5 cm | 464 | 0.9% | 72.6% | 89.2% | 99.1% |
-| 5-20 | 1344 | 0.0% | 67.6% | 88.0% | 97.7% |
-| 20-50 | 2518 | 0.0% | 60.3% | 84.2% | 97.7% |
-| all | 4326 | 0.1% | 63.9% | 85.9% | 97.8% |
-Option C: Kalman pT > 3, pT of the tracker track when found, a tracker track required at |eta| >= 1.5, pT > 3. The loss against before is at |eta| >= 1.5 (with L1 769 to 666 found, without L1 1567 to 1329). Release and offline columns unchanged.
-Before option C (CHECKED, 17 and 19 Dec): L1 standalone 76.1, 70.5, 62.4, 66.4%. No L1 96.3, 93.5, 90.2, 91.9%. The same code as the rerun with C off gives the L1 column exactly and no L1 95.0, 93.5, 90.2, 91.7% (about 9 muons less at 0-5 cm, the old number came from an earlier script).
-pT spread above 10 GeV, muons found by ours with L1 under C and by offline (2107), ours 20%, offline 20% (before C, 2177 muons, track when found 21%, offline 20%, CHECKED).
-MinBias PU200, 5500 events, with L1. 27, 15, 1, 1 events above 3, 5, 10, 20 GeV under C (before 28, 16, 1, 1, CHECKED).
+| 0-5 cm | 464 | 0.9% | 73.9% | 91.8% | 99.1% |
+| 5-20 | 1344 | 0.0% | 68.4% | 89.9% | 97.7% |
+| 20-50 | 2518 | 0.0% | 60.9% | 86.5% | 97.7% |
+| all | 4326 | 0.1% | 64.6% | 88.1% | 97.8% |
+Option C as decided (19 Dec "c", 20 Dec about 10:25 PT "yes to the >10GeV"): Kalman pT > 3, pT of the tracker track when found, a tracker track required at |eta| >= 1.5 when the Kalman pT is above 10. No cut on the track pT ("careful w track pT it can differ a little.."; a cut at 3 would change 1 to 4 muons). The loss against before is at |eta| >= 1.5 (with L1 769 to 695 found, without L1 1567 to 1417). Release and offline columns unchanged.
+Track required at every pT (first rerun, gun_c.log): L1 standalone 72.6, 67.6, 60.3, 63.9%. No L1 89.2, 88.0, 84.2, 85.9%.
+Before option C (CHECKED, 17 and 19 Dec): L1 standalone 76.1, 70.5, 62.4, 66.4%. No L1 96.3, 93.5, 90.2, 91.9%. The same code with C off gives the L1 column exactly and no L1 95.0, 93.5, 90.2, 91.7% (about 9 muons less at 0-5 cm, the old number came from an earlier script).
+pT spread above 10 GeV, muons found by ours with L1 and by offline (2123), ours 20%, offline 20% (before C, 2177 muons, track when found 21%, offline 20%, CHECKED).
+MinBias PU200, 5500 events, with L1. 28, 16, 1, 1 events above 3, 5, 10, 20 GeV, as before C. The hot spots above 10 GeV, 39 to 13 candidates (19 Dec, NOT CHECKED).
 Most that L1 standalone allows, 68% (before C). Slides v5 (decks/muhlt-design-2026-12-19-v5-draft) carry the numbers from before C.
 
 ## Prompt and displaced together, rule B (studies/io-match/2026-12-17-combined, README.md)

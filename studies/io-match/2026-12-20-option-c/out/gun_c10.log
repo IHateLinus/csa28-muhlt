@@ -1,0 +1,17 @@
+Displaced gun, odd, true pT > 3, start < 50 cm. Found / N, %. old = as DESIGN.md (no Kalman pT cut, no C), C = option C.
+  dxy 0-5 cm N 464 | L1 old 353 76.1 | L1 C 337 72.6 | L1 C10 343 73.9 | L1 C10t 343 73.9 | no L1 old 441 95.0 | no L1 C 414 89.2 | no L1 C10 426 91.8 | no L1 C10t 426 91.8
+  dxy 5-20 cm N 1344 | L1 old 948 70.5 | L1 C 909 67.6 | L1 C10 919 68.4 | L1 C10t 918 68.3 | no L1 old 1256 93.5 | no L1 C 1183 88.0 | no L1 C10 1208 89.9 | no L1 C10t 1207 89.8
+  dxy 20-50 cm N 2518 | L1 old 1572 62.4 | L1 C 1519 60.3 | L1 C10 1534 60.9 | L1 C10t 1534 60.9 | no L1 old 2272 90.2 | no L1 C 2120 84.2 | no L1 C10 2179 86.5 | no L1 C10t 2176 86.4
+  dxy 0-50 cm N 4326 | L1 old 2873 66.4 | L1 C 2765 63.9 | L1 C10 2796 64.6 | L1 C10t 2795 64.6 | no L1 old 3969 91.7 | no L1 C 3717 85.9 | no L1 C10 3813 88.1 | no L1 C10t 3809 88.0
+  true barrel N 1523 | L1 old 1252 | L1 C 1251 | L1 C10 1251 | L1 C10t 1251 | no L1 old 1336 | no L1 C 1334 | no L1 C10 1334 | no L1 C10t 1334
+  true overlap N 730 | L1 old 485 | L1 C 485 | L1 C10 485 | L1 C10t 485 | no L1 old 651 | no L1 C 650 | no L1 C10 650 | no L1 C10t 650
+  true endcap N 426 | L1 old 367 | L1 C 363 | L1 C10 365 | L1 C10t 365 | no L1 old 415 | no L1 C 404 | no L1 C10 412 | no L1 C10t 411
+  true |eta| >= 1.5 N 1647 | L1 old 769 | L1 C 666 | L1 C10 695 | L1 C10t 694 | no L1 old 1567 | no L1 C 1329 | no L1 C10 1417 | no L1 C10t 1414
+
+true pT > 10, found by ours with L1 under C10 and by offline, pT over true
+  ours C10 | n 2123 median 0.996 spread 0.204
+  offline | n 2123 median 0.983 spread 0.204
+
+MinBias PU200, 5500 events, with L1. Events above 3, 5, 10, 20 GeV. old (Kalman pT, as DESIGN.md) | C | C10 | C10t
+  [28, 16, 1, 1] | [27, 15, 1, 1] | [28, 16, 1, 1] | [28, 16, 1, 1]
+END ok
