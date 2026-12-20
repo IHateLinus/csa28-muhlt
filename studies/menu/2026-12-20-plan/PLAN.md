@@ -29,6 +29,7 @@ studies/io-match/2026-12-20-prompt-only (copy of ruleb.py with the displaced muo
 Under rule B with the displaced path, 86.2%, 99.5%, 7.1% (DESIGN.md).
 
 ## Choices for him
+Decided, his words about 11:30 PT, "agree a-c": a release filter L1 match (dR 0.3), b ID and impact parameter stored and not cut, c Mu17_Mu8 keeps 0.4 with our isolation definition.
 a. L1 match. The release filter matches within dR 0.3 to the L1 tracker muons of the seed that fired. Our studies match the HLT track to an L1 tracker muon within 0.025. Drop-in means the release filter.
 b. ID and impact parameter. Stored as value maps and not cut in this version (the release paths have no ID cut), or cut in a new filter.
 c. Isolation cut in Mu17_Mu8 (VVL, 0.4 in the release) with our definition. IsoMu24 gets 0.25.
