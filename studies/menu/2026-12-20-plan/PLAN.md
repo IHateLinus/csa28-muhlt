@@ -1,0 +1,35 @@
+# First menu version of our muon reconstruction, plan for his approval. 20 Dec 2026, draft
+A. Yagil 20 Dec (about 11:00 PT), "cant we put the path in, and then later add the GEM and standlone..." and "agree" to: isolation = our track isolation only, paths = IsoMu24 and the dimuon paths first.
+
+## What the release paths read (CMSSW_20_1_0_pre5, HLT_75e33)
+- HLT_IsoMu24_FromL1TkMuon, HLT_Mu37_Mu27_FromL1TkMuon, HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon.
+- Their muon filters are HLTMuonTrkL1TkMuFilter (HLTrigger/Muon/plugins/HLTMuonTrkL1TkMuFilter.cc). It reads hltPhase2L3Muons (reco::MuonCollection) and hltPhase2L3MuonCandidates (RecoChargedCandidates, aligned one to one), and does the L1 match itself, dR < 0.3 to the GMT tracker muons of the L1 seed that fired. Then pT, eta, and optional stations, hits, chi2 cuts.
+- Track isolation, L3MuonCombinedRelativeIsolationProducer on hltPhase2L3MuonCandidates (cut 0.07 in IsoMu24, 0.4 in Mu17_Mu8), read by HLTMuonIsoFilter. IsoMu24 also has three calorimeter isolation filters (ECAL 0.41, HCAL 0.40, HGCAL 4.70).
+- Dimuon DZ, HLT2MuonMuonDZ on the candidates.
+So a drop-in replacement makes these two collections with the same names, and everything downstream runs unchanged.
+
+## Modules
+1. MuhltPromptMuonProducer, new EDProducer, from the 16 Dec matching module (studies/timing/2026-12-16-module-v3) brought to the 17 Dec design: HLT general tracks matched to DT and CSC segments with the z table of 16 Dec and cut scale 0.95, the station rule, the 12.5 ns window, the chi2/ndof cut, rule B without the displaced part. Inputs hltGeneralTracks, hltDt4DSegments, hltCscSegments, L1 tracker muons (for the station rule). Outputs hltPhase2L3Muons (innerTrack = the general track, matched stations filled) and hltPhase2L3MuonCandidates, plus value maps for the ID BDT score and the impact parameter (dxy and its error with the beam width).
+2. Track isolation, our definition (cone 0.3, tracks above 0.8 GeV, |dz| < 0.05 cm, sum over muon pT). The release producer reconfigured if its parameters allow it, else a small new producer. Read by the release HLTMuonIsoFilter.
+3. A customisation function that, in the three paths, replaces HLTMuonsSequence by muon local reco, HLT general tracking and module 1, swaps the track isolation producer, and takes the three calorimeter isolation filters out of IsoMu24.
+
+## Checks
+1. Module 1 against our Python, muon for muon, on the stored events of BsToMuMu, ZMM and MinBias (as done for the 16 Dec module).
+2. Path decisions, ours against the release, same events, ZMM, WToMuNu, TTbar, MinBias.
+3. MinBias rates of the three paths.
+4. First timing of the paths on CPU (only on his word, as every timing).
+
+## Numbers this version should reproduce, prompt only (no displaced path), odd events, NOT CHECKED
+studies/io-match/2026-12-20-prompt-only (copy of ruleb.py with the displaced muons left out).
+| | N | Release HLT | New, L1 muons only | New, all | New all, release L1 condition |
+|---|---|---|---|---|---|
+| BsToMuMu all | 3720 | 78.7% | 82.3% | 85.8% | 82.7% |
+| Z all | 649 | 95.5% | 98.2% | 98.8% | 98.3% |
+| fakes per MinBias event | 2750 | 9.4% | 5.7% | 7.0% (193) | 4.7% |
+Under rule B with the displaced path, 86.2%, 99.5%, 7.1% (DESIGN.md).
+
+## Choices for him
+a. L1 match. The release filter matches within dR 0.3 to the L1 tracker muons of the seed that fired. Our studies match the HLT track to an L1 tracker muon within 0.025. Drop-in means the release filter.
+b. ID and impact parameter. Stored as value maps and not cut in this version (the release paths have no ID cut), or cut in a new filter.
+c. Isolation cut in Mu17_Mu8 (VVL, 0.4 in the release) with our definition. IsoMu24 gets 0.25.
+d. HLT general tracking runs inside the muon paths (our design uses all general tracks). It costs time, it is also run by other paths.
