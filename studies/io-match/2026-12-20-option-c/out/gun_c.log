@@ -1,0 +1,17 @@
+Displaced gun, odd, true pT > 3, start < 50 cm. Found / N, %. old = as DESIGN.md (no Kalman pT cut, no C), C = option C.
+  dxy 0-5 cm N 464 | L1 old 353 76.1 | no L1 old 441 95.0 | L1 C 337 72.6 | no L1 C 414 89.2
+  dxy 5-20 cm N 1344 | L1 old 948 70.5 | no L1 old 1256 93.5 | L1 C 909 67.6 | no L1 C 1183 88.0
+  dxy 20-50 cm N 2518 | L1 old 1572 62.4 | no L1 old 2272 90.2 | L1 C 1519 60.3 | no L1 C 2120 84.2
+  dxy 0-50 cm N 4326 | L1 old 2873 66.4 | no L1 old 3969 91.7 | L1 C 2765 63.9 | no L1 C 3717 85.9
+  true barrel N 1523 | L1 old 1252 | L1 C 1251 | no L1 old 1336 | no L1 C 1334
+  true overlap N 730 | L1 old 485 | L1 C 485 | no L1 old 651 | no L1 C 650
+  true endcap N 426 | L1 old 367 | L1 C 363 | no L1 old 415 | no L1 C 404
+  true |eta| >= 1.5 N 1647 | L1 old 769 | L1 C 666 | no L1 old 1567 | no L1 C 1329
+
+true pT > 10, found by ours with L1 under C and by offline, pT over true
+  ours C | n 2107 median 0.997 spread 0.203
+  offline | n 2107 median 0.983 spread 0.204
+
+MinBias PU200, 5500 events, with L1. Events above 3, 5, 10, 20 GeV. old (Kalman pT, as DESIGN.md) | C
+  [28, 16, 1, 1] | [27, 15, 1, 1]
+END ok

@@ -1,0 +1,18 @@
+BsToMuMu OPTION C signal candidates with a tracker track 88 of the searched 88
+BsToMuMu 3-4 1106 616 693 539 600
+BsToMuMu 4-5 762 674 701 667 688
+BsToMuMu 5-10 1415 1356 1376 1353 1371
+BsToMuMu 10-1e+09 437 432 435 429 431
+BsToMuMu all 3720 3078 3205 2988 3090
+ZMM OPTION C signal candidates with a tracker track 18 of the searched 18
+ZMM 3-4 4 3 3 3 3
+ZMM 4-5 1 1 1 1 1
+ZMM 5-10 10 10 10 9 9
+ZMM 10-1e+09 634 628 632 626 630
+ZMM all 649 642 646 639 643
+MinBias 3-4 2750 101 128 57 71
+MinBias 4-5 2750 39 44 37 42
+MinBias 5-10 2750 18 21 13 15
+MinBias 10-1e+09 2750 1 1 1 1
+MinBias all 2750 159 194 108 129
+END ok
