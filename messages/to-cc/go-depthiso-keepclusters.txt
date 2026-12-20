@@ -1,0 +1,1 @@
+Go: A. Yagil, 20 Dec 14:59 PT, "go", for the HGCAL depth isolation rerun keeping the TOPCLUS clusters (55 one-thread menu_cfg.py jobs, ZMM 15, WToMuNu 10, TTbar 30, hadronic 2 from CE-H layer 8, studies/iso/2026-12-20-hgcal-depth-iso), answering "Is that your go for the 55-job rerun that keeps the clusters?"

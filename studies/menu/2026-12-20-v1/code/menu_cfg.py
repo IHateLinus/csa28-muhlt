@@ -21,6 +21,7 @@ opts = VarParsing('analysis')
 opts.register('fixL1', 1, S, I, '1 = GT and HLT read the fixed GMT tracker muons')
 opts.register('rootOut', 'out.root', S, T, 'small output')
 opts.register('testDepthIso', 0, S, I, '1 = test of MuhltHgcalDepthIso: run it on the release ECAL PF clusters and release muon candidates, cone as the release ECAL isolation, to compare with it')
+opts.register('keepTopclus', 0, S, I, '1 = also keep the TOPCLUS per-depth clusters (EM1, EM2, HAD1, HAD2) for the isolation study')
 opts.register('debugKeep', 0, S, I, '1 = also keep the HCAL rechits, PF clusters and release isolation maps (reproduction debugging)')
 opts.parseArguments()
 sys.argv = sys.argv[:1]   # the driver file parses nothing, keep it from seeing our options
@@ -93,6 +94,9 @@ reco = process.HLTRawToDigiSequence + process.HLTMuonlocalrecoSequence + process
 # /ceph/users/yagil/shared/topclus/v1-b17cfb1a28b (README there), built into our area. Values only, no cut.
 # Cone values are placeholders (0.3 as our track isolation, no veto, no cluster threshold, ET), to be chosen from data.
 process.load('RecoTICL.LayerClustering.topclusClusters_cff')
+# depth split as the menu (A. Yagil to the HLT menu session 20 Dec, "ok w depth of 8. can fine tune later if needed"): hadronic 2 from
+# CE-H layer 8. The hgcal package v1-b17cfb1a28b sets 13; check 2 (13:41 PT) and the 13:34 checks ran with 13.
+process.hltHgcalTowerMapESProducer.had2FirstLayer = 8
 process.muhltHgcalIso = cms.EDProducer('MuhltHgcalDepthIso', candidates=cms.InputTag('muhltL3Muons'), useEt=cms.bool(True),
     clusters=cms.VInputTag(*[cms.InputTag('hltTopclusPFClusters', d) for d in ('EM1', 'EM2', 'HAD1', 'HAD2')]),
     names=cms.vstring('em1', 'em2', 'had1', 'had2'), drVeto=cms.vdouble(0., 0., 0., 0.), drMax=cms.vdouble(0.3, 0.3, 0.3, 0.3),
@@ -115,6 +119,9 @@ process.out = cms.OutputModule('PoolOutputModule', fileName=cms.untracked.string
     'drop *', 'keep edmTriggerResults_*_*_*', 'keep *_l1tGTAlgoBlockProducer_*_*', 'keep *_muhltL3Muons_*_*', 'keep *_muhltIso025_*_*',
     'keep *_muhltIso040_*_*', 'keep *_muhltHgcalIso_*_*', 'keep *_hltPhase2L3Muons_*_*', 'keep *_hltPhase2L3MuonCandidates_*_*', 'keep *_muhltTkMuonsGmtFix_*_*',
     'keep *_hltTriggerSummaryAOD_*_*', 'keep *_genParticles_*_*'))
+if opts.keepTopclus == 1:
+    process.out.outputCommands += ['keep recoPFClusters_hltTopclusPFClusters_EM1_*', 'keep recoPFClusters_hltTopclusPFClusters_EM2_*',
+                                   'keep recoPFClusters_hltTopclusPFClusters_HAD1_*', 'keep recoPFClusters_hltTopclusPFClusters_HAD2_*']
 if opts.debugKeep == 1:
     process.out.outputCommands += ['keep *_hltTopclusPFClusters_*_*', 'keep *_hltHbhereco_*_*', 'keep *_hltParticleFlowClusterHCAL_*_*', 'keep *_hltParticleFlowClusterHBHE_*_*',
                                    'keep *_hltPhase2L3MuonsHcalIso*_*_*', 'keep *_hltPhase2L3MuonsEcalIso*_*_*', 'keep *_hltParticleFlowRecHitHBHE_*_*']
