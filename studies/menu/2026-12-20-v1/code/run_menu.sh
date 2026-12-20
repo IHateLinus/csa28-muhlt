@@ -1,0 +1,11 @@
+#!/bin/bash
+# one 1-thread menu job (menu_cfg.py). usage: run_menu.sh <outdir> <input file> <fixL1 0|1> <maxEvents>
+D=$1; IN=$2; FIX=$3; N=$4
+source /cvmfs/cms.cern.ch/cmsset_default.sh
+cd /ceph/users/yagil/muhlt/menu-v1/CMSSW_20_1_0_pre5/src && eval $(scramv1 runtime -sh)
+export CUDA_VISIBLE_DEVICES="" OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+mkdir -p $D; cd $D
+echo "$(date) RUN START $IN fixL1=$FIX maxEvents=$N"
+/usr/bin/time -v nice -n 19 cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-20-v1/code/menu_cfg.py inputFiles=file:$IN maxEvents=$N fixL1=$FIX rootOut=out.root
+RC=$?
+echo "$(date) RUN END rc=$RC"

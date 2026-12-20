@@ -1,31 +1,48 @@
 >> Local Products Rules ..... started
 >> Local Products Rules ..... done
->> Subsystem BigProducts built
 >> Building CMSSW version CMSSW_20_1_0_pre5 ----
->> Entering Package Muhlt/PromptMuons
+>> Subsystem BigProducts built
 >> Creating project symlinks
+>> Entering Package Muhlt/PromptMuons
 >> Entering Package Muhlt/TrackIso
+>> Entering Package L1Trigger/Phase2L1GMT
+>> Compiling edm plugin src/Muhlt/PromptMuons/plugins/MuhltPromptMuons.cc
+>> Leaving Package Muhlt/TrackIso
+>> Leaving Package L1Trigger/Phase2L1GMT
+>> Package Muhlt/TrackIso built
+>> Package L1Trigger/Phase2L1GMT built
+>> Subsystem L1Trigger built
+src/Muhlt/PromptMuons/plugins/MuhltPromptMuons.cc: In constructor 'MuhltPromptMuons::MuhltPromptMuons(const edm::ParameterSet&)':
+src/Muhlt/PromptMuons/plugins/MuhltPromptMuons.cc:67:7: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   67 |       for (float& v : c.a) f >> v; for (float& v : c.b) f >> v; for (float& v : c.s) f >> v;
+      |       ^~~
+src/Muhlt/PromptMuons/plugins/MuhltPromptMuons.cc:67:36: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   67 |       for (float& v : c.a) f >> v; for (float& v : c.b) f >> v; for (float& v : c.s) f >> v;
+      |                                    ^~~
+src/Muhlt/PromptMuons/plugins/MuhltPromptMuons.cc:68:7: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   68 |       for (float& v : c.ad) f >> v; for (float& v : c.bd) f >> v; for (float& v : c.sd) f >> v;
+      |       ^~~
+src/Muhlt/PromptMuons/plugins/MuhltPromptMuons.cc:68:37: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   68 |       for (float& v : c.ad) f >> v; for (float& v : c.bd) f >> v; for (float& v : c.sd) f >> v;
+      |                                     ^~~
+>> Building edm plugin tmp/el8_amd64_gcc14/src/Muhlt/PromptMuons/plugins/MuhltPromptMuonsPlugins/libMuhltPromptMuonsPlugins.so
+Leaving library rule at src/Muhlt/PromptMuons/plugins
+@@@@ Running EDM write config for MuhltPromptMuonsPlugins
+--- Registered EDM Plugin: MuhltPromptMuonsPlugins
 >> Leaving Package Muhlt/PromptMuons
 >> Package Muhlt/PromptMuons built
-Entering library rule at src/Muhlt/TrackIso/plugins
->> Compiling edm plugin src/Muhlt/TrackIso/plugins/MuhltTrackIso.cc
->> Building edm plugin tmp/el8_amd64_gcc14/src/Muhlt/TrackIso/plugins/MuhltTrackIsoPlugins/libMuhltTrackIsoPlugins.so
-Leaving library rule at src/Muhlt/TrackIso/plugins
-@@@@ Running EDM write config for MuhltTrackIsoPlugins
---- Registered EDM Plugin: MuhltTrackIsoPlugins
->> Leaving Package Muhlt/TrackIso
->> Package Muhlt/TrackIso built
 >> Subsystem Muhlt built
 gmake[1]: Entering directory '/ceph/users/yagil/muhlt/menu-v1/CMSSW_20_1_0_pre5'
 >> Local Products Rules ..... started
 >> Local Products Rules ..... done
-@@@@ Refreshing Plugins:edmPluginRefresh for lib/el8_amd64_gcc14
 >> Creating project symlinks
+@@@@ Refreshing Plugins:edmPluginRefresh for lib/el8_amd64_gcc14
 >> Done generating edm plugin poisoned information
->> Plugins of all types refreshed.
 >> Done python_symlink
+>> Plugins of all types refreshed.
 >> Compiling python3 modules cfipython/el8_amd64_gcc14
 >> Compiling python3 modules python
+>> Compiling python3 modules src/L1Trigger/Phase2L1GMT/python
 >> All python modules compiled
 gmake[1]: Leaving directory '/ceph/users/yagil/muhlt/menu-v1/CMSSW_20_1_0_pre5'
 BUILD rc=0

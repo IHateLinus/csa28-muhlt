@@ -1,3 +1,4 @@
+#include <set>
 // Prompt muons of our design for the menu, version 1 (20 Dec 2026). Copy of MuhltLightMatchV3 (studies/timing/2026-12-16-module-v3), changes marked V1.
 // A. Yagil 20 Dec: first menu version without standalone and GEM, drop-in for HLT_IsoMu24, Mu37_Mu27, Mu17_Mu8 (studies/menu/2026-12-20-plan/PLAN.md).
 // Muon = HLT general track, pT > ptMin, matched to DT and CSC segments (z table, cut scale 0.95, 12.5 ns), station rule: with an L1 tracker muon
@@ -157,6 +158,13 @@ private:
       if (g.c->s < 4) s.dtSegmentRef = DTRecSegment4DRef(dts, g.key); else s.cscSegmentRef = CSCSegmentRef(cscs, g.key);
       c->segmentMatches.push_back(s);
     }
+    // V1 (20 Dec): the release filter HLTMuonTrkL1TkMuFilter counts stations with Muon::numberOfMatchedStations(), which needs the
+    // arbitration bits. Our matching already decided which segments belong to the track, so one segment per station gets
+    // BestInStationByDR and BelongsToTrackByDR. The count it gives must equal our station count (checked in check 2, stations product).
+    std::set<std::pair<int, int>> done;
+    for (auto& k : cm)
+      if (!k.segmentMatches.empty() && done.insert({k.detector(), k.station()}).second)
+        k.segmentMatches.front().mask = reco::MuonSegmentMatch::BestInStationByDR | reco::MuonSegmentMatch::BelongsToTrackByDR;
     mu.setMatches(cm);
     return mu;
   }

@@ -1,0 +1,115 @@
+"""Menu version 1, check 2 job (20 Dec 2026). NOT CHECKED.
+Base: cmsDriver step2 -s L1P2GT,HLT:75e33 (CMSSW_20_1_0_pre5, era Phase2C26I13M9, D128, auto:phase2_realistic_T35, process MUHLT), in
+/ceph/users/yagil/muhlt/menu-v1/cfg/driver_l1p2gt_hlt.py. The L1 Global Trigger and the HLT are run again from the stored L1 objects.
+A. Yagil 20 Dec about 12:09 PT, "1. A / 2. agree / skip pilot":
+  fixL1=1: the GMT tracker muons are made again with the barrel stub eta fix (as studies/io-match/2026-12-15-release-fixed-l1), and the
+           GT and every HLT module that reads l1tTkMuonsGmt read them instead. Release and ours see the same fixed L1.
+  fixL1=0: as stored. Used to show that the rerun reproduces the stored GT and HLT decisions.
+  Our three paths are added side by side, MUHLT_<release path name>, with our modules under our own labels (muhltL3Muons, muhltIso025,
+  muhltIso040) and the release filters cloned and pointed at them. The release paths are not changed.
+Paths run: the GT seeds, the three release paths, our three, nothing else.
+usage: cmsRun menu_cfg.py inputFiles=file:a.root maxEvents=-1 fixL1=1 rootOut=out.root"""
+import sys
+sys.path.insert(0, '/ceph/users/yagil/muhlt/menu-v1/cfg')
+import FWCore.ParameterSet.Config as cms
+from FWCore.ParameterSet.VarParsing import VarParsing
+S, I, T = VarParsing.multiplicity.singleton, VarParsing.varType.int, VarParsing.varType.string
+opts = VarParsing('analysis')
+opts.register('fixL1', 1, S, I, '1 = GT and HLT read the fixed GMT tracker muons')
+opts.register('rootOut', 'out.root', S, T, 'small output')
+opts.parseArguments()
+sys.argv = sys.argv[:1]   # the driver file parses nothing, keep it from seeing our options
+from driver_l1p2gt_hlt import process
+
+process.source.fileNames = cms.untracked.vstring(opts.inputFiles)
+process.source.inputCommands = cms.untracked.vstring('keep *', 'drop *_hlt*_*_HLT', 'drop *_l1tGTProducer_*_HLT', 'drop *_l1tGTAlgoBlockProducer_*_HLT')
+process.source.dropDescendantsOfDroppedBranches = cms.untracked.bool(False)
+process.maxEvents.input = opts.maxEvents
+process.options.numberOfThreads = 1
+process.options.numberOfStreams = 1
+process.options.accelerators = ['cpu']
+
+REL = ['HLT_IsoMu24_FromL1TkMuon', 'HLT_Mu37_Mu27_FromL1TkMuon', 'HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon']
+
+# fixed L1, copied from studies/io-match/2026-12-15-release-fixed-l1/code/release_cfg.py
+from L1Trigger.Phase2L1GMT.gmt_cfi import gmtStubs, gmtTkMuons
+process.muhltStubsGmtFix = gmtStubs.clone(barrelTpsEtaFromZ=cms.bool(True))
+process.muhltTkMuonsGmtFix = gmtTkMuons.clone(srcStubs=cms.InputTag('muhltStubsGmtFix', 'tps', 'MUHLT'))
+L1 = cms.InputTag('muhltTkMuonsGmtFix', '', 'MUHLT') if opts.fixL1 == 1 else cms.InputTag('l1tTkMuonsGmt')
+
+
+def repoint(pset, where, n):
+    for k in pset.parameterNames_():
+        v = getattr(pset, k)
+        if isinstance(v, cms.PSet):
+            repoint(v, where + k + '.', n)
+        elif isinstance(v, cms.VPSet):
+            for i, q in enumerate(v):
+                repoint(q, f'{where}{k}[{i}].', n)
+        elif isinstance(v, cms.VInputTag):
+            if any('l1tTkMuonsGmt' in str(t) for t in v):
+                raise RuntimeError('VInputTag with l1tTkMuonsGmt, not handled: ' + where + k)
+        elif 'l1tTkMuonsGmt' in str(v):
+            if not isinstance(v, cms.InputTag) or v.getModuleLabel() != 'l1tTkMuonsGmt':
+                raise RuntimeError('not handled: ' + where + k)
+            setattr(pset, k, L1); n.append(where + k)
+
+
+# our modules
+process.muhltL3Muons = cms.EDProducer('MuhltPromptMuons', tracks=cms.InputTag('hltGeneralTracks'), dtSegments=cms.InputTag('hltDt4DSegments'),
+    cscSegments=cms.InputTag('hltCscSegments'), l1TkMuons=L1, ptMin=cms.double(3.0), l1PtMin=cms.double(2.0), l1DR=cms.double(0.025),
+    timeWindow=cms.double(12.5), timeOffsetDT=cms.double(-0.014), timeOffsetCSC=cms.double(-0.174), maxChi2=cms.double(2.04), chi2PtMax=cms.double(200.),
+    tables=cms.string('/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-16-z-table/out/tables-scale0.95.txt'))
+iso = dict(candidates=cms.InputTag('muhltL3Muons'), tracks=cms.InputTag('hltGeneralTracks'), coneDR=cms.double(0.3), trackPtMin=cms.double(0.8), maxDz=cms.double(0.05))
+process.muhltIso025 = cms.EDProducer('MuhltTrackIso', cut=cms.double(0.25), **iso)
+process.muhltIso040 = cms.EDProducer('MuhltTrackIso', cut=cms.double(0.40), **iso)
+OURS = cms.InputTag('muhltL3Muons')
+
+
+def l3(name):
+    return getattr(process, name).clone(inputMuonCollection=OURS, inputCandCollection=OURS)
+
+
+process.muhltL3fL1TkSingleMu22L3Filtered24Q = l3('hltL3fL1TkSingleMu22L3Filtered24Q')
+process.muhltL3crIsoL1TkSingleMu22L3f24QTrkIso0p25 = process.hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk.clone(
+    CandTag=OURS, DepTag=cms.VInputTag('muhltIso025'), PreviousCandTag='muhltL3fL1TkSingleMu22L3Filtered24Q')
+process.muhltL3fL1DoubleMu155fPreFiltered27 = l3('hltL3fL1DoubleMu155fPreFiltered27')
+process.muhltL3fL1DoubleMu155fFiltered37 = l3('hltL3fL1DoubleMu155fFiltered37')
+process.muhltL3fL1DoubleMu155fPreFiltered8 = l3('hltL3fL1DoubleMu155fPreFiltered8')
+process.muhltL3fL1DoubleMu155fFiltered17 = l3('hltL3fL1DoubleMu155fFiltered17')
+process.muhltDiMuon178RelTrkIsoFiltered0p4 = process.hltDiMuon178RelTrkIsoFiltered0p4.clone(
+    CandTag=OURS, DepTag=cms.VInputTag('muhltIso040'), PreviousCandTag='muhltL3fL1DoubleMu155fPreFiltered8')
+process.muhltDiMuon178RelTrkIsoFiltered0p4DzFiltered0p2 = process.hltDiMuon178RelTrkIsoFiltered0p4DzFiltered0p2.clone(
+    inputTag1='muhltDiMuon178RelTrkIsoFiltered0p4', inputTag2='muhltDiMuon178RelTrkIsoFiltered0p4', originTag1=cms.VInputTag(OURS), originTag2=cms.VInputTag(OURS))
+
+reco = process.HLTMuonlocalrecoSequence + process.HLTTrackingSequence + process.muhltL3Muons
+p = process
+p.MUHLT_HLT_IsoMu24_FromL1TkMuon = cms.Path(p.HLTBeginSequence + p.hltSingleTkMuon22L1TkMuonFilter + reco + p.muhltL3fL1TkSingleMu22L3Filtered24Q
+    + p.muhltIso025 + p.muhltL3crIsoL1TkSingleMu22L3f24QTrkIso0p25 + p.HLTEndSequence)
+p.MUHLT_HLT_Mu37_Mu27_FromL1TkMuon = cms.Path(p.HLTBeginSequence + p.hltDoubleMuon7DZ1p0 + reco + p.muhltL3fL1DoubleMu155fPreFiltered27
+    + p.muhltL3fL1DoubleMu155fFiltered37 + p.HLTEndSequence)
+p.MUHLT_HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon = cms.Path(p.HLTBeginSequence + p.hltDoubleTkMuon157L1TkMuonFilter + p.hltDoubleMuon7DZ1p0 + reco
+    + p.muhltL3fL1DoubleMu155fPreFiltered8 + p.muhltL3fL1DoubleMu155fFiltered17 + p.muhltIso040 + p.muhltDiMuon178RelTrkIsoFiltered0p4
+    + p.muhltDiMuon178RelTrkIsoFiltered0p4DzFiltered0p2 + p.HLTEndSequence)
+MINE = ['MUHLT_' + x for x in REL]
+
+# schedule: the GT paths of the driver (Phase2L1GT* and the p* seeds), the release paths, ours
+keep = [x for x in process.schedule if x.label_().startswith('Phase2L1GT') or (x.label_().startswith('p') and not x.label_().startswith('pathN'))]
+p.muhltFixL1 = cms.Path(p.muhltStubsGmtFix + p.muhltTkMuonsGmtFix)
+process.out = cms.OutputModule('PoolOutputModule', fileName=cms.untracked.string(opts.rootOut), outputCommands=cms.untracked.vstring(
+    'drop *', 'keep edmTriggerResults_*_*_*', 'keep *_l1tGTAlgoBlockProducer_*_*', 'keep *_muhltL3Muons_*_*', 'keep *_muhltIso025_*_*',
+    'keep *_muhltIso040_*_*', 'keep *_hltPhase2L3Muons_*_*', 'keep *_hltPhase2L3MuonCandidates_*_*', 'keep *_muhltTkMuonsGmtFix_*_*',
+    'keep *_hltTriggerSummaryAOD_*_*', 'keep *_genParticles_*_*'))
+process.outPath = cms.EndPath(process.out)
+process.schedule = cms.Schedule(*([p.muhltFixL1] + keep + [getattr(p, x) for x in REL] + [getattr(p, x) for x in MINE] + [p.outPath]))
+# the GT emulation reads the GMT tracker muons; with fixL1=1 everything that names l1tTkMuonsGmt is pointed to the fixed ones
+n = []
+if opts.fixL1 == 1:
+    for lab in list(process.producers_().keys()) + list(process.filters_().keys()):
+        if lab.startswith('muhltStubsGmtFix') or lab.startswith('muhltTkMuonsGmtFix'):
+            continue
+        repoint(getattr(process, lab), lab + '.', n)
+print('muhlt fixL1', opts.fixL1, 'repointed', len(n), ':', n)
+process.load('FWCore.MessageService.MessageLogger_cfi')
+process.MessageLogger.cerr.FwkReport.reportEvery = 20
+process.prune()
