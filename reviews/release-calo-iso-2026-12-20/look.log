@@ -1,0 +1,97 @@
+odd events, muons with a release match (rel_dr >= 0). Quantiles 16/50/84 %.
+
+A. Basic: N, our pT, release pT / our pT, |eta|, rel_dr; matched muons with any release value == -1
+W/Z       N   670  pT  21.75  36.58  46.53  relpt/pt   1.00   1.00   1.00  |eta|   0.80   1.46   2.03  dR   0.00   0.00   0.00  barrel(|eta|<1.479)  345  neg 0
+tt W      N    93  pT  20.31  38.91  81.86  relpt/pt   1.00   1.00   1.00  |eta|   0.68   1.29   1.96  dR   0.00   0.00   0.00  barrel(|eta|<1.479)   57  neg 0
+tt b      N   134  pT   6.55  14.11  34.75  relpt/pt   1.00   1.00   1.00  |eta|   0.61   1.39   1.90  dR   0.00   0.00   0.00  barrel(|eta|<1.479)   72  neg 0
+tt c      N   141  pT   4.45   7.98  15.01  relpt/pt   1.00   1.00   1.00  |eta|   0.57   1.31   1.86  dR   0.00   0.00   0.00  barrel(|eta|<1.479)   87  neg 0
+tt fake   N   106  pT   3.22   4.10   7.20  relpt/pt   0.97   1.00   1.02  |eta|   1.03   1.64   2.06  dR   0.00   0.00   0.07  barrel(|eta|<1.479)   46  neg 0
+MB fake   N    71  pT   3.52   3.95   4.90  relpt/pt   0.99   1.00   1.00  |eta|   0.86   1.58   2.00  dR   0.00   0.00   0.00  barrel(|eta|<1.479)   25  neg 0
+tt PU mu  N   111  pT   3.44   4.00   6.36  relpt/pt   1.00   1.00   1.00  |eta|   0.96   1.67   2.09  dR   0.00   0.00   0.00  barrel(|eta|<1.479)   40  neg 0
+MB PU mu  N   136  pT   3.50   4.24   6.00  relpt/pt   1.00   1.00   1.00  |eta|   0.74   1.56   2.16  dR   0.00   0.00   0.00  barrel(|eta|<1.479)   62  neg 0
+Bs b      N  2122  pT   3.88   5.47   9.21  relpt/pt   1.00   1.00   1.00  |eta|   0.87   1.49   2.08  dR   0.00   0.00   0.00  barrel(|eta|<1.479) 1054  neg 0
+
+B. Release sums in GeV (16/50/84 %) and pass counts per component (cut x release pT)
+W/Z       N   670 ecal   0.00   2.41   5.95 hcal   0.00   0.00   3.98 hgcal   0.00  12.18 101.49 | pass ecal 650 hcal 660 hgcal 627 all 604
+tt W      N    93 ecal   0.00   3.64   7.25 hcal   0.00   0.88   4.53 hgcal   0.00   0.00  87.09 | pass ecal 88 hcal 91 hgcal 86 all 79
+tt b      N   134 ecal   0.00   4.34  17.94 hcal   0.00   0.00  11.51 hgcal   0.00   8.12 154.28 | pass ecal 77 hcal 102 hgcal 88 all 29
+tt c      N   141 ecal   0.00   9.11  30.24 hcal   0.00   2.01  19.89 hgcal   0.00   0.45 171.58 | pass ecal 50 hcal 79 hgcal 91 all 3
+tt fake   N   106 ecal   0.00   0.87  21.72 hcal   0.00   0.00  10.90 hgcal   0.00  50.83 153.62 | pass ecal 57 hcal 65 hgcal 46 all 2
+MB fake   N    71 ecal   0.00   0.91   6.43 hcal   0.00   0.00   4.23 hgcal   0.00  35.98  98.42 | pass ecal 39 hcal 56 hgcal 30 all 2
+tt PU mu  N   111 ecal   0.00   0.73   5.91 hcal   0.00   0.00   2.14 hgcal   0.00  50.03  98.84 | pass ecal 64 hcal 93 hgcal 43 all 3
+MB PU mu  N   136 ecal   0.00   1.49   7.03 hcal   0.00   0.00   3.61 hgcal   0.00  37.79 120.35 | pass ecal 71 hcal 101 hgcal 65 all 2
+Bs b      N  2122 ecal   0.00   2.16   6.08 hcal   0.00   0.00   3.41 hgcal   0.00  15.75 104.31 | pass ecal 1179 hcal 1649 hgcal 1167 all 224
+
+C. Our sums in GeV (16/50/84 %): track iso sum = reliso_dz005*pt, PF neutral > 0.5 (n_0.5_0.0), > 3 GeV (n_3.0_0.0), PF charged (c_0.5_0), rho
+W/Z       trk   0.00   0.00   0.00 neu0.5   2.28   5.80  23.83 neu3   0.00   0.00   6.40 chPF  18.17  44.81  60.36 rho  96.41 109.23 123.38
+tt W      trk   0.00   0.00   1.42 neu0.5   2.73   5.60  16.53 neu3   0.00   0.00   3.81 chPF  17.58  40.87  78.15 rho  96.39 112.42 129.33
+tt b      trk   0.00   6.12  26.43 neu0.5   4.67  11.85  30.36 neu3   0.00   3.87  16.96 chPF  26.05  43.23  73.28 rho  98.51 110.67 126.50
+tt c      trk   0.00   5.01  33.30 neu0.5   7.25  16.97  39.79 neu3   0.00   7.46  24.99 chPF  27.31  47.17  78.64 rho 100.15 113.28 127.92
+tt fake   trk   0.00   2.00  35.02 neu0.5   4.26  14.71  46.62 neu3   0.00   3.59  22.56 chPF  16.04  28.74  73.84 rho  99.37 111.67 132.33
+MB fake   trk   0.00   0.00   4.18 neu0.5   2.67   7.72  22.77 neu3   0.00   0.00   5.77 chPF  14.52  19.15  26.69 rho  94.08 107.33 121.58
+tt PU mu  trk   0.00   0.00   2.48 neu0.5   2.87   8.38  29.21 neu3   0.00   0.00   6.49 chPF  14.25  20.90  27.89 rho  98.33 113.38 130.94
+MB PU mu  trk   0.00   0.00   2.53 neu0.5   3.04   6.91  37.56 neu3   0.00   0.00   8.79 chPF  13.57  19.81  27.21 rho  98.45 110.34 125.63
+Bs b      trk   0.00   0.00   0.00 neu0.5   2.42   6.50  27.12 neu3   0.00   0.00   6.57 chPF  13.92  19.97  27.46 rho  95.27 108.87 122.40
+
+D. Release calo pass (k/N) in bins of our muon pT, barrel |eta|<1.479 and endcap separately
+  barrel  pT bins [0, 5, 10, 20, 30]
+    W/Z           0/0        5/12      32/44      52/54     234/235 
+    tt W          0/1        0/1        4/5       10/13      37/37  
+    tt b          0/7        2/15       2/21       4/12       5/17  
+    tt c          0/18       1/36       1/25       0/7        0/1   
+    tt fake       0/28       1/12       0/4        0/1        0/1   
+    MB fake       0/21       0/4        0/0        0/0        0/0   
+    tt PU mu      0/24       1/15       0/1        0/0        0/0   
+    MB PU mu      0/38       0/23       0/0        0/1        0/0   
+    Bs b         11/401     54/507     66/135      6/7        4/4   
+  endcap  pT bins [0, 5, 10, 20, 30]
+    W/Z           0/3        2/8       12/29      55/66     212/219 
+    tt W          0/0        0/4        2/4        5/6       21/22  
+    tt b          0/5        2/18       3/19       3/8        8/12  
+    tt c          0/13       0/21       0/18       1/2        0/0   
+    tt fake       0/46       0/11       0/2        1/1        0/0   
+    MB fake       2/40       0/6        0/0        0/0        0/0   
+    tt PU mu      0/55       0/13       2/3        0/0        0/0   
+    MB PU mu      1/51       1/18       0/5        0/0        0/0   
+    Bs b         10/482     32/457     32/113      9/15       0/1   
+
+E. Release ECAL / HCAL / HGCAL sums against rho, W/Z and backgrounds together, |eta| regions: median sum in rho terciles
+  barrel rho  74.3-104.1 N   674 median ecal   4.51 hcal   1.97 hgcal    0.00 neu0.5   3.78
+  barrel rho 104.1-116.0 N   694 median ecal   5.25 hcal   2.48 hgcal    0.00 neu0.5   4.47
+  barrel rho 116.0-166.0 N   673 median ecal   5.98 hcal   2.69 hgcal    0.00 neu0.5   5.08
+  endcap rho  70.4-103.9 N   701 median ecal   0.00 hcal   0.00 hgcal   74.79 neu0.5  13.02
+  endcap rho 103.9-116.0 N   722 median ecal   0.00 hcal   0.00 hgcal   86.20 neu0.5  15.78
+  endcap rho 116.0-160.3 N   700 median ecal   0.00 hcal   0.00 hgcal   93.70 neu0.5  17.05
+
+F. Same-pT check: muons with our pT 24-60 GeV, release pass k/N and our 3 GeV rho combined at the ana.py equal-efficiency cut 0.1688
+  EA(3 GeV) = 0.0205
+    W/Z       N  502  release calo  486  trk<0.25 & release  483  ours(3,rho)<0.1688  439
+    tt W      N   43  release calo   41  trk<0.25 & release   39  ours(3,rho)<0.1688   37
+    tt b      N   35  release calo   12  trk<0.25 & release    8  ours(3,rho)<0.1688    6
+    tt c      N    4  release calo    0  trk<0.25 & release    0  ours(3,rho)<0.1688    0
+    tt fake   N    1  release calo    0  trk<0.25 & release    0  ours(3,rho)<0.1688    0
+    MB fake   N    0  release calo    0  trk<0.25 & release    0  ours(3,rho)<0.1688    0
+    tt PU mu  N    0  release calo    0  trk<0.25 & release    0  ours(3,rho)<0.1688    0
+    MB PU mu  N    1  release calo    0  trk<0.25 & release    0  ours(3,rho)<0.1688    0
+    Bs b      N   12  release calo   11  trk<0.25 & release   10  ours(3,rho)<0.1688    7
+
+G. Muons where release fails but ours (3 GeV, rho, cut 0.1688) passes: release sums and our neutral sum, first 12 background rows
+  count 1524 of 3490 matched background muons
+      sample   class    pt   eta  rel_pt  rel_ecal  rel_hcal  rel_hgcal  reliso_dz005  n_0.5_0.0  n_3.0_0.0  g_0.5_0  h_0.5_0  c_0.5_0     rho
+12  BsToMuMu  bdecay  5.05  1.60    5.06      0.98      0.00      50.39           0.0       6.19        0.0     0.66     5.53    14.62   99.51
+15  BsToMuMu  bdecay  8.67  1.03    8.66      6.76      1.37       0.00           0.0       5.84        0.0     5.84     0.00    20.95  111.67
+17  BsToMuMu  bdecay  5.23  1.51    5.23      2.51      0.00      12.15           0.0       6.23        0.0     4.33     1.90    22.38  111.67
+25  BsToMuMu    none  3.87  1.55    3.87      1.24      0.00      20.32           0.0       0.00        0.0     0.00     0.00    22.83  101.91
+29  BsToMuMu  bdecay  4.48  2.22    4.47      0.00      0.00      79.11           0.0      11.13        0.0     3.73     7.40    14.91   83.01
+34  BsToMuMu  bdecay  5.71  1.84    5.72      0.00      0.00      80.15           0.0      10.29        0.0     8.65     1.64    23.69   81.78
+38  BsToMuMu  bdecay  7.14 -1.30    7.13     12.78      6.32       0.06           0.0       8.55        0.0     8.55     0.00    29.77  109.12
+39  BsToMuMu  bdecay  3.96 -1.61    3.92      1.20      0.00      36.69           0.0       3.34        0.0     0.69     2.65    21.99  112.68
+40  BsToMuMu  bdecay  3.05 -1.53    3.04      3.23      1.02      38.18           0.0      12.97        0.0     8.42     4.55    17.13  121.24
+41  BsToMuMu  bdecay  4.62 -0.82    4.62      6.36      6.50       0.00           0.0       4.07        0.0     4.07     0.00    23.39  121.24
+43  BsToMuMu  bdecay  6.52  0.80    6.53      5.36      1.76       0.00           0.0       3.45        0.0     3.45     0.00    13.63  102.20
+44  BsToMuMu    none  4.49  1.84    4.48      0.00      0.00      60.15           0.0       6.22        0.0     5.66     0.56    14.75  102.20
+
+H. Release cut written as an absolute sum: 0.41 x pT (ECAL), 0.40 x pT (HCAL), 4.70 x pT (HGCAL) at pT 5, 10, 30 GeV:
+  pT 5: ECAL < 2.0  HCAL < 2.0  HGCAL energy < 23.5 GeV
+  pT 10: ECAL < 4.1  HCAL < 4.0  HGCAL energy < 47.0 GeV
+  pT 30: ECAL < 12.3  HCAL < 12.0  HGCAL energy < 141.0 GeV

@@ -1,0 +1,18 @@
+W/Z
+  pT   0-5     N     3  release(trk&calo)     0  ours(3,rho)     0
+  pT   5-10    N    20  release(trk&calo)     7  ours(3,rho)    14
+  pT  10-20    N    73  release(trk&calo)    44  ours(3,rho)    59
+  pT  20-30    N   120  release(trk&calo)   104  ours(3,rho)   102
+  pT  30-1e+09 N   454  release(trk&calo)   446  ours(3,rho)   402
+ttbar W
+  pT   0-5     N     1  release(trk&calo)     0  ours(3,rho)     1
+  pT   5-10    N     5  release(trk&calo)     0  ours(3,rho)     4
+  pT  10-20    N     9  release(trk&calo)     6  ours(3,rho)     9
+  pT  20-30    N    19  release(trk&calo)    15  ours(3,rho)    16
+  pT  30-1e+09 N    59  release(trk&calo)    55  ours(3,rho)    53
+all backgrounds of the table (rows 3-9)
+  pT   0-5     N  1229  release(trk&calo)    22  ours(3,rho)   618
+  pT   5-10    N  1156  release(trk&calo)    83  ours(3,rho)   679
+  pT  10-20    N   346  release(trk&calo)    97  ours(3,rho)   201
+  pT  20-30    N    54  release(trk&calo)    20  ours(3,rho)    16
+  pT  30-1e+09 N    36  release(trk&calo)    11  ours(3,rho)     9
