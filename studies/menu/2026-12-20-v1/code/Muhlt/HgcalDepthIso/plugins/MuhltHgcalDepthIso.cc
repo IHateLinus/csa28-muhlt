@@ -1,8 +1,9 @@
 // HGCAL isolation of muons in four depths, menu version 1 (20 Dec 2026). A. Yagil 12:44 PT, "add such a producer", after "is the iso task
 // using 2 depths?" (the release MuonHLTHGCalLayerClusterIsolationProducer sums CE-E and CE-H and the filter cuts only on the total).
 // Reads the muon candidates and the TOPCLUS clusters of the hgcal thread, one reco::PFClusterCollection per depth (their producer
-// HGCalTowerPFClusterProducer, label hltTopclusPFClusters, instances EM1 = CE-E layers 1-10, EM2 = CE-E from 11, HAD1 = CE-H layers 1-12,
-// HAD2 = CE-H from 13; raw energies, EM scale not checked, as their message of 20 Dec about 12:15 PT says).
+// HGCalTowerPFClusterProducer, label hltTopclusPFClusters, instances EM1, EM2, HAD1, HAD2; raw energies, EM scale not checked). The depth
+// meaning comes from the tower map of the job: hgcal package v1-b17cfb1a28b has HAD2 from CE-H layer 13, the menu uses layer 8
+// (A. Yagil 20 Dec, "ok w depth of 8").
 // For each muon and each depth: sum of cluster energy (or ET, useEt) with dR(cluster, muon) in [drVeto, drMax), clusters above minEnergy.
 // The muon direction is the candidate's eta, phi at the vertex, as in the release producer (no propagation to the calorimeter).
 // No cut here and no pileup correction: the cut and any correction are chosen later from data. All cone values are placeholders.
