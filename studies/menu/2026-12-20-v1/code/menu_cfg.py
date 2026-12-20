@@ -87,10 +87,20 @@ process.muhltDiMuon178RelTrkIsoFiltered0p4 = process.hltDiMuon178RelTrkIsoFilter
 process.muhltDiMuon178RelTrkIsoFiltered0p4DzFiltered0p2 = process.hltDiMuon178RelTrkIsoFiltered0p4DzFiltered0p2.clone(
     inputTag1='muhltDiMuon178RelTrkIsoFiltered0p4', inputTag2='muhltDiMuon178RelTrkIsoFiltered0p4', originTag1=cms.VInputTag(OURS), originTag2=cms.VInputTag(OURS))
 
-reco = process.HLTMuonlocalrecoSequence + process.HLTTrackingSequence + process.muhltL3Muons
+# HLTRawToDigiSequence as in the release muon paths, so our paths stand alone (until 13:25 PT they used the digis made by the release paths)
+reco = process.HLTRawToDigiSequence + process.HLTMuonlocalrecoSequence + process.HLTTrackingSequence + process.muhltL3Muons
+# HGCAL isolation in four TOPCLUS depths (A. Yagil 12:44 PT "add such a producer"). TOPCLUS from the hgcal package
+# /ceph/users/yagil/shared/topclus/v1-b17cfb1a28b (README there), built into our area. Values only, no cut.
+# Cone values are placeholders (0.3 as our track isolation, no veto, no cluster threshold, ET), to be chosen from data.
+process.load('RecoTICL.LayerClustering.topclusClusters_cff')
+process.muhltHgcalIso = cms.EDProducer('MuhltHgcalDepthIso', candidates=cms.InputTag('muhltL3Muons'), useEt=cms.bool(True),
+    clusters=cms.VInputTag(*[cms.InputTag('hltTopclusPFClusters', d) for d in ('EM1', 'EM2', 'HAD1', 'HAD2')]),
+    names=cms.vstring('em1', 'em2', 'had1', 'had2'), drVeto=cms.vdouble(0., 0., 0., 0.), drMax=cms.vdouble(0.3, 0.3, 0.3, 0.3),
+    minEnergy=cms.vdouble(-1., -1., -1., -1.))
+hgcIso = process.hltHGCalUncalibRecHit + process.hltHGCalRecHit + process.hltHgcalRecHitTowers + process.hltTopclusPFClusters + process.muhltHgcalIso
 p = process
 p.MUHLT_HLT_IsoMu24_FromL1TkMuon = cms.Path(p.HLTBeginSequence + p.hltSingleTkMuon22L1TkMuonFilter + reco + p.muhltL3fL1TkSingleMu22L3Filtered24Q
-    + p.muhltIso025 + p.muhltL3crIsoL1TkSingleMu22L3f24QTrkIso0p25 + p.HLTEndSequence)
+    + hgcIso + p.muhltIso025 + p.muhltL3crIsoL1TkSingleMu22L3f24QTrkIso0p25 + p.HLTEndSequence)
 p.MUHLT_HLT_Mu37_Mu27_FromL1TkMuon = cms.Path(p.HLTBeginSequence + p.hltDoubleMuon7DZ1p0 + reco + p.muhltL3fL1DoubleMu155fPreFiltered27
     + p.muhltL3fL1DoubleMu155fFiltered37 + p.HLTEndSequence)
 p.MUHLT_HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon = cms.Path(p.HLTBeginSequence + p.hltDoubleTkMuon157L1TkMuonFilter + p.hltDoubleMuon7DZ1p0 + reco
@@ -103,10 +113,10 @@ keep = [x for x in process.schedule if x.label_().startswith('Phase2L1GT') or (x
 p.muhltFixL1 = cms.Path(p.muhltStubsGmtFix + p.muhltTkMuonsGmtFix)
 process.out = cms.OutputModule('PoolOutputModule', fileName=cms.untracked.string(opts.rootOut), outputCommands=cms.untracked.vstring(
     'drop *', 'keep edmTriggerResults_*_*_*', 'keep *_l1tGTAlgoBlockProducer_*_*', 'keep *_muhltL3Muons_*_*', 'keep *_muhltIso025_*_*',
-    'keep *_muhltIso040_*_*', 'keep *_hltPhase2L3Muons_*_*', 'keep *_hltPhase2L3MuonCandidates_*_*', 'keep *_muhltTkMuonsGmtFix_*_*',
+    'keep *_muhltIso040_*_*', 'keep *_muhltHgcalIso_*_*', 'keep *_hltPhase2L3Muons_*_*', 'keep *_hltPhase2L3MuonCandidates_*_*', 'keep *_muhltTkMuonsGmtFix_*_*',
     'keep *_hltTriggerSummaryAOD_*_*', 'keep *_genParticles_*_*'))
 if opts.debugKeep == 1:
-    process.out.outputCommands += ['keep *_hltHbhereco_*_*', 'keep *_hltParticleFlowClusterHCAL_*_*', 'keep *_hltParticleFlowClusterHBHE_*_*',
+    process.out.outputCommands += ['keep *_hltTopclusPFClusters_*_*', 'keep *_hltHbhereco_*_*', 'keep *_hltParticleFlowClusterHCAL_*_*', 'keep *_hltParticleFlowClusterHBHE_*_*',
                                    'keep *_hltPhase2L3MuonsHcalIso*_*_*', 'keep *_hltPhase2L3MuonsEcalIso*_*_*', 'keep *_hltParticleFlowRecHitHBHE_*_*']
 if opts.testDepthIso == 1:   # producer runs in the release IsoMu24 path right after the release ECAL isolation; decisions unchanged
     process.muhltDepthIsoTest = cms.EDProducer('MuhltHgcalDepthIso', candidates=cms.InputTag('hltPhase2L3MuonCandidates'), useEt=cms.bool(True),

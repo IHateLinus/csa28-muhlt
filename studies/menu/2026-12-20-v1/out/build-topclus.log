@@ -1,0 +1,387 @@
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+>> Subsystem BigProducts built
+>> Building CMSSW version CMSSW_20_1_0_pre5 ----
+>> Entering Package CondFormats/HGCalObjects
+>> Creating project symlinks
+>> Entering Package Muhlt/PromptMuons
+>> Entering Package Muhlt/TrackIso
+>> Entering Package Muhlt/HgcalDepthIso
+>> Entering Package RecoTICL/LayerClustering
+>> Entering Package DataFormats/HGCalReco
+>> Entering Package RecoTICL/Geometry
+>> Entering Package L1Trigger/Phase2L1GMT
+>> Leaving Package Muhlt/PromptMuons
+>> Leaving Package Muhlt/TrackIso
+>> Package Muhlt/TrackIso built
+>> Leaving Package Muhlt/HgcalDepthIso
+>> Package Muhlt/PromptMuons built
+>> Package Muhlt/HgcalDepthIso built
+Entering library rule at CondFormats/HGCalObjects
+>> Leaving Package L1Trigger/Phase2L1GMT
+>> Package L1Trigger/Phase2L1GMT built
+>> Generating CondFormat Serialization code from header file src/CondFormats/HGCalObjects/src/headers.h 
+Entering library rule at src/CondFormats/HGCalObjects/src/alpaka
+Entering library rule at src/CondFormats/HGCalObjects/src/alpaka
+Entering library rule at src/CondFormats/HGCalObjects/src/alpaka
+>> Subsystem Muhlt built
+Entering library rule at RecoTICL/LayerClustering
+Entering library rule at src/RecoTICL/LayerClustering/plugins
+Entering library rule at DataFormats/HGCalReco
+Entering library rule at src/RecoTICL/LayerClustering/plugins
+Entering library rule at src/DataFormats/HGCalReco/src/alpaka
+Entering library rule at src/RecoTICL/LayerClustering/plugins
+Entering library rule at src/DataFormats/HGCalReco/src/alpaka
+Entering library rule at src/RecoTICL/LayerClustering/plugins
+Entering library rule at src/RecoTICL/Geometry/plugins
+Entering library rule at src/RecoTICL/Geometry/plugins
+Entering library rule at src/RecoTICL/Geometry/plugins
+Entering library rule at src/RecoTICL/Geometry/test
+Entering library rule at src/RecoTICL/Geometry/test
+Entering library rule at src/RecoTICL/Geometry/test
+Entering library rule at src/RecoTICL/Geometry/test
+Entering library rule at src/DataFormats/HGCalReco/plugins
+Entering library rule at src/DataFormats/HGCalReco/plugins
+Entering library rule at src/DataFormats/HGCalReco/plugins
+Entering library rule at src/DataFormats/HGCalReco/plugins
+>> Subsystem L1Trigger built
+>> Compiling  src/CondFormats/HGCalObjects/src/HGCalAgeingCondsHost.cc
+>> Compiling  src/CondFormats/HGCalObjects/src/HGCalMappingModuleIndexer.cc
+>> Compiling  src/CondFormats/HGCalObjects/src/HGCalMappingModuleIndexerTrigger.cc
+>> Compiling  src/CondFormats/HGCalObjects/src/HGCalMappingParameterHost.cc
+>> Compiling  src/CondFormats/HGCalObjects/src/T_EventSetup_HGCalCalibrationParameterHost.cc
+>> Compiling  src/CondFormats/HGCalObjects/src/T_EventSetup_HGCalConfiguration.cc
+>> Compiling  src/CondFormats/HGCalObjects/src/T_EventSetup_HGCalMappingIndexers.cc
+>> Compiling  src/CondFormats/HGCalObjects/src/T_EventSetup_HGCalTowerMap.cc
+>> Compiling  src/CondFormats/HGCalObjects/src/T_EventSetup_TICLGeom.cc
+>> Compiling  tmp/el8_amd64_gcc14/src/CondFormats/HGCalObjects/src/CondFormatsHGCalObjects/serialization/Serialization.cc
+>> Compiling alpaka/cuda src/CondFormats/HGCalObjects/src/alpaka/HGCalAgeingCondsDevice.cc
+>> Compiling alpaka/cuda src/CondFormats/HGCalObjects/src/alpaka/HGCalMappingParameterDevice.cc
+>> Compiling alpaka/cuda src/CondFormats/HGCalObjects/src/alpaka/T_EventSetup_HGCalCalibrationParameterDevice.cc
+>> Compiling alpaka/cuda src/CondFormats/HGCalObjects/src/alpaka/T_EventSetup_HGCalTowerMapDevice.cc
+>> Compiling alpaka/cuda src/CondFormats/HGCalObjects/src/alpaka/T_EventSetup_TICLGeomDevice.cc
+>> Compiling alpaka/rocm src/CondFormats/HGCalObjects/src/alpaka/HGCalAgeingCondsDevice.cc
+>> Compiling alpaka/rocm src/CondFormats/HGCalObjects/src/alpaka/HGCalMappingParameterDevice.cc
+>> Compiling alpaka/rocm src/CondFormats/HGCalObjects/src/alpaka/T_EventSetup_HGCalCalibrationParameterDevice.cc
+>> Compiling alpaka/rocm src/CondFormats/HGCalObjects/src/alpaka/T_EventSetup_HGCalTowerMapDevice.cc
+>> Compiling alpaka/rocm src/CondFormats/HGCalObjects/src/alpaka/T_EventSetup_TICLGeomDevice.cc
+>> Compiling alpaka/serial src/CondFormats/HGCalObjects/src/alpaka/HGCalAgeingCondsDevice.cc
+>> Compiling alpaka/serial src/CondFormats/HGCalObjects/src/alpaka/HGCalMappingParameterDevice.cc
+>> Compiling alpaka/serial src/CondFormats/HGCalObjects/src/alpaka/T_EventSetup_HGCalCalibrationParameterDevice.cc
+>> Compiling alpaka/serial src/CondFormats/HGCalObjects/src/alpaka/T_EventSetup_HGCalTowerMapDevice.cc
+>> Compiling alpaka/serial src/CondFormats/HGCalObjects/src/alpaka/T_EventSetup_TICLGeomDevice.cc
+>> Compiling  src/CondFormats/HGCalObjects/test/testDenseIndexerBase.cc
+>> Compiling  src/CondFormats/HGCalObjects/test/testSerializationHGCalCondDataFormats.cc
+>> Compiling  src/RecoTICL/LayerClustering/src/HGCalLayerClusterPluginFactory.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/BarrelCLUEAlgo.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/BarrelLayerClusterProducer.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/HGCalCLUEAlgo.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/HGCalImagingAlgo.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/HGCalLayerClusterAlgoPlugins.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/HGCalLayerClusterProducer.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/HGCalLayerClustersFromSoAProducer.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/HGCalRecHitTowersCompare.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/HGCalRecHitTowersValidation.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/HGCalTowerCandidateProducer.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/HGCalTowerPFCandidateProducer.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/HGCalTowerPFClusterProducer.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/JetResponseTree.cc
+src/RecoTICL/LayerClustering/plugins/HGCalTowerPFCandidateProducer.cc: In constructor 'HGCalTowerPFCandidateProducer::HGCalTowerPFCandidateProducer(const edm::ParameterSet&)':
+src/RecoTICL/LayerClustering/plugins/HGCalTowerPFCandidateProducer.cc:216:97: warning: missing initializer for member 'HGCalTowerPFCandidateProducer::ConeBin::R' [-Wmissing-field-initializers]
+  216 |       ConeBin b{ps.getParameter<double>("etaMin"), ps.getParameter<double>("etaMax"), {}, {}, {}};
+      |                                                                                                 ^
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/PFChargedFromTracksProducer.cc
+>> Compiling edm plugin src/RecoTICL/LayerClustering/plugins/TICLLayerTileProducer.cc
+>> Compiling  src/DataFormats/HGCalReco/src/classes.cc
+>> Compiling  src/DataFormats/HGCalReco/src/throwOutOfBoundsException.cc
+>> Compiling alpaka/cuda src/RecoTICL/LayerClustering/plugins/alpaka/HGCalLayerClustersAlgoWrapper.dev.cc
+>> Compiling alpaka/cuda src/RecoTICL/LayerClustering/plugins/alpaka/HGCalLayerClustersSoAAlgoWrapper.dev.cc
+>> Compiling alpaka/cuda src/RecoTICL/LayerClustering/plugins/alpaka/HGCalRecHitTowersAlgo.dev.cc
+>> Compiling alpaka/cuda edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalRecHitTowersProducer.cc
+>> Compiling alpaka/cuda edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoALayerClustersProducer.cc
+>> Compiling alpaka/cuda src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoARecHitTowersAlgo.dev.cc
+>> Compiling alpaka/cuda edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoARecHitTowersProducer.cc
+>> Compiling alpaka/cuda edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoARecHitsLayerClustersProducer.cc
+>> Compiling alpaka/cuda edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoARecHitsProducer.cc
+>> Compiling alpaka/rocm src/RecoTICL/LayerClustering/plugins/alpaka/HGCalLayerClustersAlgoWrapper.dev.cc
+>> Compiling alpaka/rocm src/RecoTICL/LayerClustering/plugins/alpaka/HGCalLayerClustersSoAAlgoWrapper.dev.cc
+>> Compiling alpaka/rocm src/RecoTICL/LayerClustering/plugins/alpaka/HGCalRecHitTowersAlgo.dev.cc
+>> Compiling alpaka/rocm edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalRecHitTowersProducer.cc
+>> Compiling alpaka/rocm edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoALayerClustersProducer.cc
+>> Compiling alpaka/rocm src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoARecHitTowersAlgo.dev.cc
+>> Compiling alpaka/rocm edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoARecHitTowersProducer.cc
+>> Compiling alpaka/rocm edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoARecHitsLayerClustersProducer.cc
+>> Compiling alpaka/rocm edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoARecHitsProducer.cc
+>> ROCm Device Code Obj tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/plugins/RecoTICLLayerClusteringPluginsPortableROCmAsync/alpaka/HGCalLayerClustersAlgoWrapper.dev.cc.o.rocm_o 
+>> ROCm Device Code Obj tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/plugins/RecoTICLLayerClusteringPluginsPortableROCmAsync/alpaka/HGCalLayerClustersSoAAlgoWrapper.dev.cc.o.rocm_o 
+>> ROCm Device Code Obj tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/plugins/RecoTICLLayerClusteringPluginsPortableROCmAsync/alpaka/HGCalRecHitTowersAlgo.dev.cc.o.rocm_o 
+>> Compiling alpaka/serial edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalLayerClustersAlgoWrapper.dev.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalLayerClustersSoAAlgoWrapper.dev.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalRecHitTowersAlgo.dev.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalRecHitTowersProducer.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoALayerClustersProducer.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoARecHitTowersAlgo.dev.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoARecHitTowersProducer.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoARecHitsLayerClustersProducer.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/LayerClustering/plugins/alpaka/HGCalSoARecHitsProducer.cc
+>> Compiling  src/RecoTICL/LayerClustering/test/EtaPhiSearchInTile_t.cpp
+>> Compiling alpaka/cuda src/RecoTICL/LayerClustering/test/alpaka/HGCalRecHitTowers_t.dev.cc
+>> Compiling alpaka/rocm src/RecoTICL/LayerClustering/test/alpaka/HGCalRecHitTowers_t.dev.cc
+>> Compiling alpaka/serial src/RecoTICL/LayerClustering/test/alpaka/HGCalRecHitTowers_t.dev.cc
+>> Compiling alpaka/cuda edm plugin src/RecoTICL/Geometry/plugins/alpaka/HGCalTowerMapESProducer.cc
+>> Compiling alpaka/cuda edm plugin src/RecoTICL/Geometry/plugins/alpaka/TICLGeomESProducer.cc
+>> Compiling alpaka/cuda edm plugin src/RecoTICL/Geometry/plugins/alpaka/TICLGeomLayersESProducer.cc
+>> Compiling alpaka/cuda edm plugin src/RecoTICL/Geometry/plugins/alpaka/TICLGeomLookupESProducer.cc
+>> Compiling alpaka/rocm edm plugin src/RecoTICL/Geometry/plugins/alpaka/HGCalTowerMapESProducer.cc
+>> Compiling alpaka/rocm edm plugin src/RecoTICL/Geometry/plugins/alpaka/TICLGeomESProducer.cc
+>> Compiling alpaka/rocm edm plugin src/RecoTICL/Geometry/plugins/alpaka/TICLGeomLayersESProducer.cc
+>> Compiling alpaka/rocm edm plugin src/RecoTICL/Geometry/plugins/alpaka/TICLGeomLookupESProducer.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/Geometry/plugins/alpaka/HGCalTowerMapESProducer.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/Geometry/plugins/alpaka/TICLGeomESProducer.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/Geometry/plugins/alpaka/TICLGeomLayersESProducer.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/Geometry/plugins/alpaka/TICLGeomLookupESProducer.cc
+>> Compiling edm plugin src/RecoTICL/Geometry/test/TICLGeomAnalyzer.cc
+>> Compiling alpaka/cuda src/RecoTICL/Geometry/test/alpaka/TICLGeomDeviceCheck.dev.cc
+>> Compiling alpaka/cuda edm plugin src/RecoTICL/Geometry/test/alpaka/TICLGeomDeviceTest.cc
+>> Compiling alpaka/rocm src/RecoTICL/Geometry/test/alpaka/TICLGeomDeviceCheck.dev.cc
+>> Compiling alpaka/rocm edm plugin src/RecoTICL/Geometry/test/alpaka/TICLGeomDeviceTest.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/Geometry/test/alpaka/TICLGeomDeviceCheck.dev.cc
+>> Compiling alpaka/serial edm plugin src/RecoTICL/Geometry/test/alpaka/TICLGeomDeviceTest.cc
+>> Compiling edm plugin src/DataFormats/HGCalReco/plugins/TrivialSerialisation.cc
+>> Compiling alpaka/cuda edm plugin src/DataFormats/HGCalReco/plugins/alpaka/TrivialSerialisation.cc
+>> Compiling alpaka/rocm edm plugin src/DataFormats/HGCalReco/plugins/alpaka/TrivialSerialisation.cc
+>> Compiling alpaka/serial edm plugin src/DataFormats/HGCalReco/plugins/alpaka/TrivialSerialisation.cc
+>> Compiling  src/DataFormats/HGCalReco/test/EtaPhiSearchInTile_t.cpp
+>> Compiling  src/DataFormats/HGCalReco/test/HGCalTowerGrid_t.cpp
+>> Cuda Device Link tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/plugins/RecoTICLLayerClusteringPluginsPortableCudaAsync/RecoTICLLayerClusteringPluginsPortableCudaAsync_cudadlink.o 
+>> ROCm Device Code Obj tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/plugins/RecoTICLLayerClusteringPluginsPortableROCmAsync/alpaka/HGCalSoARecHitTowersAlgo.dev.cc.o.rocm_o 
+>> Cuda Device Link tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/test/alpakaTestHGCalRecHitTowersCudaAsync/alpakaTestHGCalRecHitTowersCudaAsync_cudadlink.o 
+>> ROCm Device Code Obj tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/test/alpakaTestHGCalRecHitTowersROCmAsync/alpaka/HGCalRecHitTowers_t.dev.cc.o.rocm_o 
+>> Cuda Device Link tmp/el8_amd64_gcc14/src/RecoTICL/Geometry/test/testRecoTICLGeometryPortableCudaAsync/testRecoTICLGeometryPortableCudaAsync_cudadlink.o 
+>> ROCm Device Code library tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/plugins/RecoTICLLayerClusteringPluginsPortableROCmAsync/libRecoTICLLayerClusteringPluginsPortableROCmAsync_rocm.a 
+Copying tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/plugins/RecoTICLLayerClusteringPluginsPortableROCmAsync/libRecoTICLLayerClusteringPluginsPortableROCmAsync_rocm.a to productstore area:
+>> ROCm Device Code library tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/test/alpakaTestHGCalRecHitTowersROCmAsync/libalpakaTestHGCalRecHitTowersROCmAsync_rocm.a 
+Copying tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/test/alpakaTestHGCalRecHitTowersROCmAsync/libalpakaTestHGCalRecHitTowersROCmAsync_rocm.a to productstore area:
+>> Building LCG reflex dict from header file src/CondFormats/HGCalObjects/src/classes.h
+>> Building LCG reflex dict from header file src/DataFormats/HGCalReco/src/classes.h
+>> Compiling  LCG dictionary: tmp/el8_amd64_gcc14/src/CondFormats/HGCalObjects/src/CondFormatsHGCalObjects/lcgdict/CondFormatsHGCalObjects_xr.cc
+>> Building shared library tmp/el8_amd64_gcc14/src/CondFormats/HGCalObjects/src/CondFormatsHGCalObjects/libCondFormatsHGCalObjects.so
+Copying tmp/el8_amd64_gcc14/src/CondFormats/HGCalObjects/src/CondFormatsHGCalObjects/libCondFormatsHGCalObjects.so to productstore area:
+>> Checking EDM Class Version for src/CondFormats/HGCalObjects/src/classes_def.xml in CondFormatsHGCalObjects
+@@@@ ----> OK EDM Class Version CondFormatsHGCalObjects
+>> Checking EDM Class Transients in CondFormatsHGCalObjects
+>> Compiling  LCG dictionary: tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/src/DataFormatsHGCalReco/lcgdict/DataFormatsHGCalReco_xr.cc
+>> Building LCG reflex dict from header file src/DataFormats/HGCalReco/src/alpaka/classes_cuda.h
+>> Building LCG reflex dict from header file src/DataFormats/HGCalReco/src/alpaka/classes_rocm.h
+@@@@ ----> OK EDM Class Transients CondFormatsHGCalObjects
+Leaving library rule at CondFormats/HGCalObjects
+>> ROCm Device Code Obj tmp/el8_amd64_gcc14/src/RecoTICL/Geometry/test/testRecoTICLGeometryPortableROCmAsync/alpaka/TICLGeomDeviceCheck.dev.cc.o.rocm_o 
+>> Building alpaka/cuda shared library tmp/el8_amd64_gcc14/src/CondFormats/HGCalObjects/src/alpaka/CondFormatsHGCalObjectsCudaAsync/libCondFormatsHGCalObjectsCudaAsync.so
+Copying tmp/el8_amd64_gcc14/src/CondFormats/HGCalObjects/src/alpaka/CondFormatsHGCalObjectsCudaAsync/libCondFormatsHGCalObjectsCudaAsync.so to productstore area:
+Leaving library rule at src/CondFormats/HGCalObjects/src/alpaka
+>> Building alpaka/rocm shared library tmp/el8_amd64_gcc14/src/CondFormats/HGCalObjects/src/alpaka/CondFormatsHGCalObjectsROCmAsync/libCondFormatsHGCalObjectsROCmAsync.so
+Copying tmp/el8_amd64_gcc14/src/CondFormats/HGCalObjects/src/alpaka/CondFormatsHGCalObjectsROCmAsync/libCondFormatsHGCalObjectsROCmAsync.so to productstore area:
+Leaving library rule at src/CondFormats/HGCalObjects/src/alpaka
+>> Building alpaka/serial shared library tmp/el8_amd64_gcc14/src/CondFormats/HGCalObjects/src/alpaka/CondFormatsHGCalObjectsSerialSync/libCondFormatsHGCalObjectsSerialSync.so
+Copying tmp/el8_amd64_gcc14/src/CondFormats/HGCalObjects/src/alpaka/CondFormatsHGCalObjectsSerialSync/libCondFormatsHGCalObjectsSerialSync.so to productstore area:
+Leaving library rule at src/CondFormats/HGCalObjects/src/alpaka
+>> Building binary testDenseIndexerBase
+Copying tmp/el8_amd64_gcc14/src/CondFormats/HGCalObjects/test/testDenseIndexerBase/testDenseIndexerBase to productstore area:
+>> Building binary testSerializationHGCalCondDataFormats
+>> Building shared library tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/src/RecoTICLLayerClustering/libRecoTICLLayerClustering.so
+Copying tmp/el8_amd64_gcc14/src/CondFormats/HGCalObjects/test/testSerializationHGCalCondDataFormats/testSerializationHGCalCondDataFormats to productstore area:
+>> Compiling  LCG dictionary: tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/src/alpaka/DataFormatsHGCalRecoCudaAsync/lcgdict/DataFormatsHGCalRecoCudaAsync_xr.cc
+>> Compiling  LCG dictionary: tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/src/alpaka/DataFormatsHGCalRecoROCmAsync/lcgdict/DataFormatsHGCalRecoROCmAsync_xr.cc
+Copying tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/src/RecoTICLLayerClustering/libRecoTICLLayerClustering.so to productstore area:
+Leaving library rule at RecoTICL/LayerClustering
+>> Building edm plugin tmp/el8_amd64_gcc14/src/RecoTICL/Geometry/test/testRecoTICLGeometry/libtestRecoTICLGeometry.so
+>> Building alpaka/cuda edm plugin tmp/el8_amd64_gcc14/src/RecoTICL/Geometry/test/testRecoTICLGeometryPortableCudaAsync/libtestRecoTICLGeometryPortableCudaAsync.so
+Leaving library rule at src/RecoTICL/Geometry/test
+>> ROCm Device Code library tmp/el8_amd64_gcc14/src/RecoTICL/Geometry/test/testRecoTICLGeometryPortableROCmAsync/libtestRecoTICLGeometryPortableROCmAsync_rocm.a 
+Copying tmp/el8_amd64_gcc14/src/RecoTICL/Geometry/test/testRecoTICLGeometryPortableROCmAsync/libtestRecoTICLGeometryPortableROCmAsync_rocm.a to productstore area:
+>> Building alpaka/serial edm plugin tmp/el8_amd64_gcc14/src/RecoTICL/Geometry/test/testRecoTICLGeometryPortableSerialSync/libtestRecoTICLGeometryPortableSerialSync.so
+Leaving library rule at src/RecoTICL/Geometry/test
+>> Building binary EtaPhiSearchInTileLC
+@@@@ Running EDM write config for testRecoTICLGeometry
+ticlGeomAnalyzer
+--- Registered EDM Plugin: testRecoTICLGeometry
+@@@@ Running EDM write config for testRecoTICLGeometryPortableCudaAsync
+alpaka_cuda_asyncTICLGeomDeviceTest
+--- Registered EDM Plugin: testRecoTICLGeometryPortableCudaAsync
+>> Leaving Package CondFormats/HGCalObjects
+>> Package CondFormats/HGCalObjects built
+>> Building shared library tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/src/DataFormatsHGCalReco/libDataFormatsHGCalReco.so
+>> Building alpaka/rocm edm plugin tmp/el8_amd64_gcc14/src/RecoTICL/Geometry/test/testRecoTICLGeometryPortableROCmAsync/libtestRecoTICLGeometryPortableROCmAsync.so
+Leaving library rule at src/RecoTICL/Geometry/test
+>> Subsystem CondFormats built
+@@@@ Running EDM write config for testRecoTICLGeometryPortableSerialSync
+alpaka_serial_syncTICLGeomDeviceTest
+ticlGeomDeviceTest
+--- Registered EDM Plugin: testRecoTICLGeometryPortableSerialSync
+Copying tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/src/DataFormatsHGCalReco/libDataFormatsHGCalReco.so to productstore area:
+>> Checking EDM Class Version for src/DataFormats/HGCalReco/src/classes_def.xml in DataFormatsHGCalReco
+Leaving library rule at src/RecoTICL/Geometry/test
+@@@@ Running EDM write config for testRecoTICLGeometryPortableROCmAsync
+alpaka_rocm_asyncTICLGeomDeviceTest
+--- Registered EDM Plugin: testRecoTICLGeometryPortableROCmAsync
+@@@@ ----> OK EDM Class Version DataFormatsHGCalReco
+>> Checking EDM Class Transients in DataFormatsHGCalReco
+@@@@ ----> OK EDM Class Transients DataFormatsHGCalReco
+Leaving library rule at DataFormats/HGCalReco
+>> Building edm plugin tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/plugins/RecoTICLLayerClusteringPlugins/libRecoTICLLayerClusteringPlugins.so
+>> Building alpaka/cuda shared library tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/src/alpaka/DataFormatsHGCalRecoCudaAsync/libDataFormatsHGCalRecoCudaAsync.so
+>> Building alpaka/rocm shared library tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/src/alpaka/DataFormatsHGCalRecoROCmAsync/libDataFormatsHGCalRecoROCmAsync.so
+Copying tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/src/alpaka/DataFormatsHGCalRecoCudaAsync/libDataFormatsHGCalRecoCudaAsync.so to productstore area:
+>> Checking EDM Class Version for src/DataFormats/HGCalReco/src/alpaka/classes_cuda_def.xml in DataFormatsHGCalRecoCudaAsync
+Copying tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/src/alpaka/DataFormatsHGCalRecoROCmAsync/libDataFormatsHGCalRecoROCmAsync.so to productstore area:
+>> Checking EDM Class Version for src/DataFormats/HGCalReco/src/alpaka/classes_rocm_def.xml in DataFormatsHGCalRecoROCmAsync
+@@@@ ----> OK EDM Class Version DataFormatsHGCalRecoCudaAsync
+>> Checking EDM Class Transients in DataFormatsHGCalRecoCudaAsync
+@@@@ ----> OK EDM Class Version DataFormatsHGCalRecoROCmAsync
+>> Checking EDM Class Transients in DataFormatsHGCalRecoROCmAsync
+@@@@ ----> OK EDM Class Transients DataFormatsHGCalRecoCudaAsync
+@@@@ ----> OK EDM Class Transients DataFormatsHGCalRecoROCmAsync
+Leaving library rule at src/DataFormats/HGCalReco/src/alpaka
+>> Building alpaka/serial edm plugin tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/plugins/RecoTICLLayerClusteringPluginsPortableSerialSync/libRecoTICLLayerClusteringPluginsPortableSerialSync.so
+Leaving library rule at src/DataFormats/HGCalReco/src/alpaka
+>> Building alpaka/serial binary alpakaTestHGCalRecHitTowersSerialSync
+Leaving library rule at src/RecoTICL/LayerClustering/plugins
+>> Building alpaka/serial edm plugin tmp/el8_amd64_gcc14/src/RecoTICL/Geometry/plugins/RecoTICLGeometryPluginsPortableSerialSync/libRecoTICLGeometryPluginsPortableSerialSync.so
+Copying tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/test/alpakaTestHGCalRecHitTowersSerialSync/alpakaTestHGCalRecHitTowersSerialSync to productstore area:
+Copying tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/test/EtaPhiSearchInTileLC/EtaPhiSearchInTileLC to productstore area:
+>> Building edm plugin tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/plugins/DataFormatsHGCalRecoTrivialSerialisation/libDataFormatsHGCalRecoTrivialSerialisation.so
+>> Building alpaka/serial edm plugin tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/plugins/DataFormatsHGCalRecoTrivialSerialisationPortableSerialSync/libDataFormatsHGCalRecoTrivialSerialisationPortableSerialSync.so
+Leaving library rule at src/RecoTICL/Geometry/plugins
+>> Building binary EtaPhiSearchInTile
+Copying tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/test/EtaPhiSearchInTile/EtaPhiSearchInTile to productstore area:
+>> Building binary testHGCalTowerGrid
+In function 'operator==',
+    inlined from 'CATCH2_INTERNAL_TEST_4' at src/DataFormats/HGCalReco/test/HGCalTowerGrid_t.cpp:53:11:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/catch2/3.13.0-0e9249c770c284fa988e72c55e1ffb88/include/catch2/internal/catch_decomposer.hpp:341:9: warning: 'ieta' may be used uninitialized [-Wmaybe-uninitialized]
+  341 |         CATCH_INTERNAL_DEFINE_EXPRESSION_EQUALITY_OPERATOR( eq, == )
+      |         ^
+src/DataFormats/HGCalReco/test/HGCalTowerGrid_t.cpp: In function 'CATCH2_INTERNAL_TEST_4':
+src/DataFormats/HGCalReco/test/HGCalTowerGrid_t.cpp:47:7: note: 'ieta' was declared here
+   47 |   int ieta, iphi;
+      |       ^
+In function 'operator==',
+    inlined from 'CATCH2_INTERNAL_TEST_4' at src/DataFormats/HGCalReco/test/HGCalTowerGrid_t.cpp:54:11:
+/cvmfs/cms.cern.ch/el8_amd64_gcc14/external/catch2/3.13.0-0e9249c770c284fa988e72c55e1ffb88/include/catch2/internal/catch_decomposer.hpp:341:9: warning: 'iphi' may be used uninitialized [-Wmaybe-uninitialized]
+  341 |         CATCH_INTERNAL_DEFINE_EXPRESSION_EQUALITY_OPERATOR( eq, == )
+      |         ^
+src/DataFormats/HGCalReco/test/HGCalTowerGrid_t.cpp: In function 'CATCH2_INTERNAL_TEST_4':
+src/DataFormats/HGCalReco/test/HGCalTowerGrid_t.cpp:47:13: note: 'iphi' was declared here
+   47 |   int ieta, iphi;
+      |             ^
+Leaving library rule at src/DataFormats/HGCalReco/plugins
+>> Building alpaka/cuda edm plugin tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/plugins/RecoTICLLayerClusteringPluginsPortableCudaAsync/libRecoTICLLayerClusteringPluginsPortableCudaAsync.so
+Copying tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/test/testHGCalTowerGrid/testHGCalTowerGrid to productstore area:
+>> Building alpaka/rocm edm plugin tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/plugins/RecoTICLLayerClusteringPluginsPortableROCmAsync/libRecoTICLLayerClusteringPluginsPortableROCmAsync.so
+Leaving library rule at src/DataFormats/HGCalReco/plugins
+@@@@ Running EDM write config for RecoTICLLayerClusteringPluginsPortableSerialSync
+alpaka_serial_syncHGCalSoARecHitsProducer
+hgCalSoARecHitsProducer
+alpaka_serial_syncHGCalSoARecHitsLayerClustersProducer
+hgCalSoARecHitsLayerClustersProducer
+alpaka_serial_syncHGCalSoARecHitTowersProducer
+hgCalSoARecHitTowersProducer
+alpaka_serial_syncHGCalSoALayerClustersProducer
+hgCalSoALayerClustersProducer
+alpaka_serial_syncHGCalRecHitTowersProducer
+hgCalRecHitTowersProducer
+--- Registered EDM Plugin: RecoTICLLayerClusteringPluginsPortableSerialSync
+>> Building alpaka/cuda binary alpakaTestHGCalRecHitTowersCudaAsync
+Copying tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/test/alpakaTestHGCalRecHitTowersCudaAsync/alpakaTestHGCalRecHitTowersCudaAsync to productstore area:
+>> Building alpaka/rocm binary alpakaTestHGCalRecHitTowersROCmAsync
+Copying tmp/el8_amd64_gcc14/src/RecoTICL/LayerClustering/test/alpakaTestHGCalRecHitTowersROCmAsync/alpakaTestHGCalRecHitTowersROCmAsync to productstore area:
+Leaving library rule at src/RecoTICL/LayerClustering/plugins
+>> Building alpaka/cuda edm plugin tmp/el8_amd64_gcc14/src/RecoTICL/Geometry/plugins/RecoTICLGeometryPluginsPortableCudaAsync/libRecoTICLGeometryPluginsPortableCudaAsync.so
+>> Building alpaka/rocm edm plugin tmp/el8_amd64_gcc14/src/RecoTICL/Geometry/plugins/RecoTICLGeometryPluginsPortableROCmAsync/libRecoTICLGeometryPluginsPortableROCmAsync.so
+Leaving library rule at src/RecoTICL/LayerClustering/plugins
+Leaving library rule at src/RecoTICL/Geometry/plugins
+@@@@ Running EDM write config for RecoTICLGeometryPluginsPortableSerialSync
+alpaka_serial_syncTICLGeomLookupESProducer
+ticlGeomLookupESProducer
+alpaka_serial_syncTICLGeomLayersESProducer
+ticlGeomLayersESProducer
+alpaka_serial_syncTICLGeomESProducer
+ticlGeomESProducer
+alpaka_serial_syncHGCalTowerMapESProducer
+hgCalTowerMapESProducer
+Leaving library rule at src/RecoTICL/LayerClustering/plugins
+@@@@ Running EDM write config for DataFormatsHGCalRecoTrivialSerialisation
+--- Registered EDM Plugin: DataFormatsHGCalRecoTrivialSerialisation
+>> Building alpaka/cuda edm plugin tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/plugins/DataFormatsHGCalRecoTrivialSerialisationPortableCudaAsync/libDataFormatsHGCalRecoTrivialSerialisationPortableCudaAsync.so
+--- Registered EDM Plugin: RecoTICLGeometryPluginsPortableSerialSync
+>> Building alpaka/rocm edm plugin tmp/el8_amd64_gcc14/src/DataFormats/HGCalReco/plugins/DataFormatsHGCalRecoTrivialSerialisationPortableROCmAsync/libDataFormatsHGCalRecoTrivialSerialisationPortableROCmAsync.so
+@@@@ Running EDM write config for DataFormatsHGCalRecoTrivialSerialisationPortableSerialSync
+--- Registered EDM Plugin: DataFormatsHGCalRecoTrivialSerialisationPortableSerialSync
+@@@@ Running EDM write config for RecoTICLLayerClusteringPlugins
+ticlLayerTileProducer
+jetResponseTree
+hgcalTowerPFClusterProducer
+hgCalTowerPFCandidateProducer
+hgCalTowerCandidateProducer
+hgCalRecHitTowersValidation
+hgCalRecHitTowersCompare
+hgCalLayerClustersFromSoAProducer
+hgcalLayerClusters
+barrelLayerClusters
+Leaving library rule at src/RecoTICL/Geometry/plugins
+@@@@ Running EDM write config for RecoTICLLayerClusteringPluginsPortableCudaAsync
+alpaka_cuda_asyncHGCalSoARecHitsProducer
+alpaka_cuda_asyncHGCalSoARecHitsLayerClustersProducer
+alpaka_cuda_asyncHGCalSoARecHitTowersProducer
+alpaka_cuda_asyncHGCalSoALayerClustersProducer
+alpaka_cuda_asyncHGCalRecHitTowersProducer
+--- Registered EDM Plugin: RecoTICLLayerClusteringPlugins
+--- Registered EDM Plugin: RecoTICLLayerClusteringPluginsPortableCudaAsync
+@@@@ Running EDM write config for RecoTICLLayerClusteringPluginsPortableROCmAsync
+alpaka_rocm_asyncHGCalRecHitTowersProducer
+alpaka_rocm_asyncHGCalSoALayerClustersProducer
+alpaka_rocm_asyncHGCalSoARecHitTowersProducer
+alpaka_rocm_asyncHGCalSoARecHitsLayerClustersProducer
+alpaka_rocm_asyncHGCalSoARecHitsProducer
+--- Registered EDM Plugin: RecoTICLLayerClusteringPluginsPortableROCmAsync
+@@@@ Running EDM write config for RecoTICLGeometryPluginsPortableCudaAsync
+alpaka_cuda_asyncTICLGeomLookupESProducer
+alpaka_cuda_asyncTICLGeomLayersESProducer
+alpaka_cuda_asyncTICLGeomESProducer
+alpaka_cuda_asyncHGCalTowerMapESProducer
+Leaving library rule at src/DataFormats/HGCalReco/plugins
+@@@@ Running EDM write config for RecoTICLGeometryPluginsPortableROCmAsync
+--- Registered EDM Plugin: RecoTICLGeometryPluginsPortableCudaAsync
+alpaka_rocm_asyncTICLGeomLookupESProducer
+alpaka_rocm_asyncTICLGeomLayersESProducer
+alpaka_rocm_asyncTICLGeomESProducer
+alpaka_rocm_asyncHGCalTowerMapESProducer
+@@@@ Running EDM write config for DataFormatsHGCalRecoTrivialSerialisationPortableROCmAsync
+--- Registered EDM Plugin: DataFormatsHGCalRecoTrivialSerialisationPortableROCmAsync
+>> Leaving Package RecoTICL/LayerClustering
+>> Package RecoTICL/LayerClustering built
+--- Registered EDM Plugin: RecoTICLGeometryPluginsPortableROCmAsync
+>> Leaving Package RecoTICL/Geometry
+>> Package RecoTICL/Geometry built
+>> Subsystem RecoTICL built
+Leaving library rule at src/DataFormats/HGCalReco/plugins
+@@@@ Running EDM write config for DataFormatsHGCalRecoTrivialSerialisationPortableCudaAsync
+--- Registered EDM Plugin: DataFormatsHGCalRecoTrivialSerialisationPortableCudaAsync
+>> Leaving Package DataFormats/HGCalReco
+>> Package DataFormats/HGCalReco built
+>> Subsystem DataFormats built
+gmake[1]: Entering directory '/ceph/users/yagil/muhlt/menu-v1/CMSSW_20_1_0_pre5'
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+@@@@ Refreshing Plugins:edmPluginRefresh for lib/el8_amd64_gcc14
+>> Creating project symlinks
+>> Plugins of all types refreshed.
+>> Done python_symlink
+>> Compiling python3 modules cfipython/el8_amd64_gcc14
+>> Compiling python3 modules python
+>> Compiling python3 modules src/RecoTICL/LayerClustering/python
+>> Compiling python3 modules src/L1Trigger/Phase2L1GMT/python
+>> Compiling python3 modules src/RecoTICL/Geometry/python
+>> Done generating edm plugin poisoned information
+>> All python modules compiled
+gmake[1]: Leaving directory '/ceph/users/yagil/muhlt/menu-v1/CMSSW_20_1_0_pre5'
+BUILD rc=0

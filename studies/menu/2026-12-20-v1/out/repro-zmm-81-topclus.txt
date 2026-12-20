@@ -1,0 +1,6 @@
+events 81
+pSingleTkMuon22                                    stored   57 rerun   57 differ   0 | ours 0
+pDoubleTkMuon15_7                                  stored   20 rerun   20 differ   0 | ours 0
+HLT_IsoMu24_FromL1TkMuon                           stored   45 rerun   45 differ   0 | ours 52
+HLT_Mu37_Mu27_FromL1TkMuon                         stored   12 rerun   12 differ   0 | ours 12
+HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon   stored   19 rerun   19 differ   0 | ours 18
