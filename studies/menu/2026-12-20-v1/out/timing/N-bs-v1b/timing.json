@@ -1,0 +1,219 @@
+{
+  "modules": [
+    {
+      "events": 300,
+      "label": "source",
+      "mem_alloc": 3832075,
+      "mem_free": 2024957,
+      "time_real": 2531.008006,
+      "time_thread": 2513.545767,
+      "type": "PoolSource"
+    },
+    {
+      "events": 300,
+      "label": "TriggerResults",
+      "mem_alloc": 56,
+      "mem_free": 7,
+      "time_real": 0.557402,
+      "time_thread": 0.551041,
+      "type": "TriggerResultInserter"
+    },
+    {
+      "events": 300,
+      "label": "pathN",
+      "mem_alloc": 21,
+      "mem_free": 7,
+      "time_real": 0.561266,
+      "time_thread": 0.559453,
+      "type": "PathStatusInserter"
+    },
+    {
+      "events": 300,
+      "label": "hltMuonCSCDigis",
+      "mem_alloc": 2137408,
+      "mem_free": 1484762,
+      "time_real": 1604.191144,
+      "time_thread": 1594.397541,
+      "type": "CSCDCCUnpacker"
+    },
+    {
+      "events": 300,
+      "label": "hltMuonDTDigis",
+      "mem_alloc": 16918,
+      "mem_free": 12636,
+      "time_real": 23.910745,
+      "time_thread": 23.754433,
+      "type": "DTuROSRawToDigi"
+    },
+    {
+      "events": 300,
+      "label": "hltMuonGEMDigis",
+      "mem_alloc": 3224849,
+      "mem_free": 3082810,
+      "time_real": 941.614322,
+      "time_thread": 935.154286,
+      "type": "GEMRawToDigiModule"
+    },
+    {
+      "events": 300,
+      "label": "hltCsc2DRecHits",
+      "mem_alloc": 734181,
+      "mem_free": 681456,
+      "time_real": 1117.545438,
+      "time_thread": 1110.807949,
+      "type": "CSCRecHitDProducer"
+    },
+    {
+      "events": 300,
+      "label": "hltCscSegments",
+      "mem_alloc": 1004196,
+      "mem_free": 970207,
+      "time_real": 1684.341295,
+      "time_thread": 1674.04658,
+      "type": "CSCSegmentProducer"
+    },
+    {
+      "events": 300,
+      "label": "hltDt1DRecHits",
+      "mem_alloc": 16853,
+      "mem_free": 11034,
+      "time_real": 26.991471,
+      "time_thread": 26.775806,
+      "type": "DTRecHitProducer"
+    },
+    {
+      "events": 300,
+      "label": "hltDt4DSegments",
+      "mem_alloc": 844700,
+      "mem_free": 841825,
+      "time_real": 797.598479,
+      "time_thread": 793.314769,
+      "type": "DTRecSegment4DProducer"
+    },
+    {
+      "events": 300,
+      "label": "hltGemRecHits",
+      "mem_alloc": 805545,
+      "mem_free": 672595,
+      "time_real": 1116.183519,
+      "time_thread": 1110.198804,
+      "type": "GEMRecHitProducer"
+    },
+    {
+      "events": 300,
+      "label": "hltGemSegments",
+      "mem_alloc": 3021886,
+      "mem_free": 3017559,
+      "time_real": 5369.897269,
+      "time_thread": 5341.485625,
+      "type": "GEMSegmentProducer"
+    },
+    {
+      "events": 300,
+      "label": "hltRpcRecHits",
+      "mem_alloc": 6530,
+      "mem_free": 4985,
+      "time_real": 33.666833,
+      "time_thread": 33.501943,
+      "type": "RPCRecHitProducer"
+    },
+    {
+      "events": 300,
+      "label": "muhltMuons",
+      "mem_alloc": 6579,
+      "mem_free": 2993,
+      "time_real": 17.284917,
+      "time_thread": 17.145604,
+      "type": "MuhltPromptMuons"
+    },
+    {
+      "events": 300,
+      "label": "muhltIso",
+      "mem_alloc": 167,
+      "mem_free": 96,
+      "time_real": 85.889863,
+      "time_thread": 85.425119,
+      "type": "MuhltTrackIso"
+    },
+    {
+      "events": 300,
+      "label": "out",
+      "mem_alloc": 66117,
+      "mem_free": 58661,
+      "time_real": 81.496195,
+      "time_thread": 78.564817,
+      "type": "PoolOutputModule"
+    },
+    {
+      "events": 300,
+      "label": "cleanup",
+      "mem_alloc": 9,
+      "mem_free": 2638378,
+      "time_real": 408.8463,
+      "time_thread": 405.712699,
+      "type": "cleanup"
+    },
+    {
+      "events": 300,
+      "label": "other",
+      "mem_alloc": 36121537,
+      "mem_free": 35942120,
+      "time_real": 142529.113463,
+      "time_thread": 11393.729701,
+      "type": "other"
+    },
+    {
+      "events": 300,
+      "label": "eventsetup",
+      "mem_alloc": 902699,
+      "mem_free": 806449,
+      "time_real": 1555.379112,
+      "time_thread": 1378.620452,
+      "type": "eventsetup"
+    },
+    {
+      "events": 300,
+      "label": "idle",
+      "mem_alloc": 77156,
+      "mem_free": 192630,
+      "time_real": 190.163703,
+      "time_thread": 74.76632,
+      "type": "idle"
+    }
+  ],
+  "resources": [
+    {
+      "description": "real time",
+      "name": "time_real",
+      "title": "Time",
+      "unit": "ms"
+    },
+    {
+      "description": "cpu time",
+      "name": "time_thread",
+      "title": "Time",
+      "unit": "ms"
+    },
+    {
+      "description": "allocated memory",
+      "name": "mem_alloc",
+      "title": "Memory",
+      "unit": "kB"
+    },
+    {
+      "description": "deallocated memory",
+      "name": "mem_free",
+      "title": "Memory",
+      "unit": "kB"
+    }
+  ],
+  "total": {
+    "events": 300,
+    "label": "MUN",
+    "mem_alloc": 52819491,
+    "mem_free": 52446176,
+    "time_real": 160116.240742,
+    "time_thread": 28592.058709,
+    "type": "Job"
+  }
+}

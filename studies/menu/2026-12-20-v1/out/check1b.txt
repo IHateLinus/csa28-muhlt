@@ -1,0 +1,5 @@
+N bs events 300 not in ntuple 0 tracks 570555 different station mask 0 | muons in module 446 in both 446 in one only 0 | of both: segments differ 0 L1 label differs 0 pT differs 0 | with L1 330 | events with candidates not aligned 0
+bs events 300 muons 446 isolated 380 | value differs (1e-4) 0 largest difference 9.439287325108126e-07 | decision differs 0
+N mb events 300 not in ntuple 0 tracks 557294 different station mask 0 | muons in module 49 in both 49 in one only 0 | of both: segments differ 0 L1 label differs 0 pT differs 0 | with L1 38 | events with candidates not aligned 0
+mb events 300 muons 49 isolated 32 | value differs (1e-4) 0 largest difference 1.1637616559312391e-07 | decision differs 0
+CHECKDONE
