@@ -1,0 +1,1 @@
+Go: A. Yagil, 20 Dec 13:40 PT, "do 1 now. forget 2 for now.", for menu v1 check 2 (110 one-thread jobs, ZMM 15, WToMuNu 10, TTbar 30, MinBias 55 files, studies/menu/2026-12-20-v1)
