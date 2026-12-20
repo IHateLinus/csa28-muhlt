@@ -27,6 +27,7 @@ His words, "1. yes for now. / 3. store iso for all muons / 4.take the logs out /
 ## 20 Dec 2026
 - PF calo iso production pf-calo-iso-v1 finished, 150 of 150 jobs, no failed log (seen 20 Dec 09:06 PT). First analysis committed 19 Dec 16:56 PT (studies/iso/2026-12-19-pf-calo-iso, out/ana.log), NOT CHECKED. At equal W/Z efficiency (85.7%, matched odd muons) the release track plus calo iso passes 0 to 3% of fakes and pileup muons, ours with PF neutrals (3 GeV, rho) 19 to 38%, track only 37 to 66%. Shown to him 20 Dec 09:07 PT.
 - His words, 20 Dec 09:08 PT or later, "launch agent to look t 1", answering "check the release calo definition and why it does so well". Agent launched 09:11 PT, read only, report to ~/csa28/muhlt/reviews/release-calo-iso-2026-12-20/REPORT.md.
+- Agent report 09:16 PT (reviews/release-calo-iso-2026-12-20, NOT CHECKED). The release calo decision is read correctly. Its strong rejection comes from pT, since the release sums have no pileup correction, threshold or veto and are cut on sum over pT, so muons below about 10 GeV fail almost always. In the menu it only acts above 24 GeV. In the same pT bins the release has no clear advantage. Open for him, how to compare (above 24 GeV as in the path, or in pT bins).
 - His words, same message, "tell me what I need to do for 2." (logs out of the history). Told him the allow file to write (20 Dec reply).
 
 ## Open
