@@ -1,0 +1,34 @@
+Muons pT > 24 GeV, 1.5 < |eta| < 2.4. Signal prompt: {'ZMM': 508, 'WToMuNu': 164, 'TTbar': 99} | background TTbar hadron decays: 30
+
+| variable | signal median | signal 99% | signal 99.75% | background median | background above signal 99% |
+|---|---|---|---|---|---|
+| EM front (CE-E 1-10) / pT | 0.054 | 0.339 | 0.491 | 0.303 | 14 of 30 |
+| EM back (CE-E 11+) / pT | 0.043 | 0.282 | 0.402 | 0.252 | 14 of 30 |
+| hadronic 1 (CE-H 1-12) / pT | 0.235 | 0.661 | 0.767 | 0.530 | 11 of 30 |
+| hadronic 2 (CE-H 13+) / pT | 0.023 | 0.141 | 0.209 | 0.055 | 5 of 30 |
+| sum of 4 depths / pT | 0.393 | 1.056 | 1.583 | 1.166 | 16 of 30 |
+
+Cuts from even events (signal N 372): A one cut per depth {'em1': np.float64(0.334), 'em2': np.float64(0.347), 'had1': np.float64(0.764), 'had2': np.float64(0.201)} | B sum 0.960
+
+| cut | prompt muons kept, odd events | ttbar hadron-decay muons kept, odd | same, all events | after track iso < 0.25: prompt kept, odd | hadron-decay kept, all |
+|---|---|---|---|---|---|
+| A, one cut per depth | 388 of 399, 97.2% [96.2, 98.1] | 7 of 17, 41.2% [27.5, 56.1] | 14 of 30, 46.7% [36.3, 57.3] | 384 of 393, 97.7% [96.7, 98.5] | 9 of 16, 56.2% [40.9, 70.7] |
+| B, sum of the four depths | 388 of 399, 97.2% [96.2, 98.1] | 7 of 17, 41.2% [27.5, 56.1] | 14 of 30, 46.7% [36.3, 57.3] | 384 of 393, 97.7% [96.7, 98.5] | 9 of 16, 56.2% [40.9, 70.7] |
+| none | 399 of 399, 100.0% [99.5, 100.0] | 17 of 17, 100.0% [89.8, 100.0] | 30 of 30, 100.0% [94.1, 100.0] | 393 of 393, 100.0% [99.5, 100.0] | 16 of 16, 100.0% [89.2, 100.0] |
+
+prompt muons failing cut A, odd events (sample, pT, eta, the four relative sums, track iso):
+ sample      pt    eta  r_em1  r_em2  r_had1  r_had2  trkiso
+    ZMM  28.638  2.156  0.353  0.190   0.638   0.048   0.000
+    ZMM  30.932  1.716  0.374  0.185   0.290   0.039   0.000
+    ZMM  41.585  2.146  0.040  0.033   0.345   0.219   0.000
+    ZMM  30.302 -1.796  0.796  0.386   0.549   0.084   0.000
+    ZMM  42.453 -2.170  0.115  0.070   0.225   0.214   0.000
+    ZMM  30.559  1.928  0.494  0.255   0.269   0.041   0.074
+    ZMM  30.134  1.864  0.367  0.205   0.553   0.019   0.000
+WToMuNu  33.322 -1.976  0.490  0.560   0.497   0.020   0.000
+WToMuNu  26.184 -1.955  0.004  0.025   0.876   0.066   0.651
+WToMuNu  28.825 -1.744  0.377  0.141   0.269   0.015   0.000
+  TTbar 197.168 -1.873  0.330  0.543   0.802   0.100   0.291
+
+odd prompt muons: fail A 11 fail B 11 fail both 7
+all hadron-decay muons: pass A 14 pass B 14 of 30
