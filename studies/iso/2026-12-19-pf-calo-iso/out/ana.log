@@ -1,0 +1,381 @@
+even W/Z muons 909, track iso < 0.25 keeps 900 = 99.01%  (the share every combined cut (b) keeps)
+
+Scan, odd events. % passing. trk = track iso < 0.25 alone. (a) combined < 0.25. (b) combined < cut keeping the even W/Z share of trk.
+
+thr 0.5 GeV, veto 0.0, pileup correction none, EA 0.0, cut (b) 3.0374
+  W/Z sample muons           N   965  trk  99.4  (a)  64.8  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  67.5  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)   5.7  (b)  74.9
+  ttbar c to mu X            N   224  trk  29.9  (a)   0.4  (b)  41.5
+  ttbar fakes                N   384  trk  38.8  (a)   1.6  (b)  44.3
+  MinBias fakes              N   274  trk  58.4  (a)   3.6  (b)  66.8
+  ttbar pileup muons         N   186  trk  71.5  (a)   2.7  (b)  66.7
+  MinBias pileup muons       N   289  trk  70.6  (a)   0.7  (b)  70.6
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)   8.3  (b)  80.8
+
+thr 0.5 GeV, veto 0.0, pileup correction rho, EA 0.0991, cut (b) 2.1608
+  W/Z sample muons           N   965  trk  99.4  (a)  85.2  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  88.3  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  29.1  (b)  74.4
+  ttbar c to mu X            N   224  trk  29.9  (a)  11.2  (b)  46.4
+  ttbar fakes                N   384  trk  38.8  (a)  25.5  (b)  56.0
+  MinBias fakes              N   274  trk  58.4  (a)  47.1  (b)  79.9
+  ttbar pileup muons         N   186  trk  71.5  (a)  50.5  (b)  78.0
+  MinBias pileup muons       N   289  trk  70.6  (a)  50.5  (b)  80.6
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  71.4  (b)  85.9
+
+thr 0.5 GeV, veto 0.02, pileup correction none, EA 0.0, cut (b) 3.0374
+  W/Z sample muons           N   965  trk  99.4  (a)  64.9  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  67.5  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)   5.7  (b)  74.9
+  ttbar c to mu X            N   224  trk  29.9  (a)   0.4  (b)  41.5
+  ttbar fakes                N   384  trk  38.8  (a)   1.6  (b)  44.3
+  MinBias fakes              N   274  trk  58.4  (a)   3.6  (b)  66.8
+  ttbar pileup muons         N   186  trk  71.5  (a)   2.7  (b)  66.7
+  MinBias pileup muons       N   289  trk  70.6  (a)   0.7  (b)  70.6
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)   8.4  (b)  80.9
+
+thr 0.5 GeV, veto 0.02, pileup correction rho, EA 0.0987, cut (b) 2.1642
+  W/Z sample muons           N   965  trk  99.4  (a)  85.2  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  88.3  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  29.1  (b)  74.4
+  ttbar c to mu X            N   224  trk  29.9  (a)  11.2  (b)  46.9
+  ttbar fakes                N   384  trk  38.8  (a)  25.3  (b)  56.2
+  MinBias fakes              N   274  trk  58.4  (a)  47.1  (b)  79.9
+  ttbar pileup muons         N   186  trk  71.5  (a)  50.5  (b)  78.0
+  MinBias pileup muons       N   289  trk  70.6  (a)  50.5  (b)  80.6
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  71.4  (b)  86.0
+
+thr 0.5 GeV, veto 0.05, pileup correction none, EA 0.0, cut (b) 3.0374
+  W/Z sample muons           N   965  trk  99.4  (a)  65.7  (b)  98.9
+  ttbar W muons              N   154  trk  96.8  (a)  68.8  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)   5.7  (b)  74.9
+  ttbar c to mu X            N   224  trk  29.9  (a)   0.4  (b)  43.3
+  ttbar fakes                N   384  trk  38.8  (a)   1.8  (b)  45.6
+  MinBias fakes              N   274  trk  58.4  (a)   4.0  (b)  66.8
+  ttbar pileup muons         N   186  trk  71.5  (a)   2.7  (b)  66.7
+  MinBias pileup muons       N   289  trk  70.6  (a)   0.7  (b)  71.6
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)   9.1  (b)  81.2
+
+thr 0.5 GeV, veto 0.05, pileup correction rho, EA 0.0969, cut (b) 2.1774
+  W/Z sample muons           N   965  trk  99.4  (a)  85.6  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  87.7  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  29.5  (b)  74.9
+  ttbar c to mu X            N   224  trk  29.9  (a)  12.9  (b)  49.1
+  ttbar fakes                N   384  trk  38.8  (a)  26.0  (b)  56.5
+  MinBias fakes              N   274  trk  58.4  (a)  47.1  (b)  79.9
+  ttbar pileup muons         N   186  trk  71.5  (a)  50.5  (b)  78.5
+  MinBias pileup muons       N   289  trk  70.6  (a)  50.5  (b)  81.0
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  71.4  (b)  86.2
+
+thr 0.5 GeV, veto 0.1, pileup correction none, EA 0.0, cut (b) 2.9366
+  W/Z sample muons           N   965  trk  99.4  (a)  68.7  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  70.8  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)   8.8  (b)  75.8
+  ttbar c to mu X            N   224  trk  29.9  (a)   1.8  (b)  49.6
+  ttbar fakes                N   384  trk  38.8  (a)   1.8  (b)  47.9
+  MinBias fakes              N   274  trk  58.4  (a)   5.8  (b)  68.6
+  ttbar pileup muons         N   186  trk  71.5  (a)   4.8  (b)  67.7
+  MinBias pileup muons       N   289  trk  70.6  (a)   1.0  (b)  72.0
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  10.8  (b)  81.6
+
+thr 0.5 GeV, veto 0.1, pileup correction rho, EA 0.0882, cut (b) 2.231
+  W/Z sample muons           N   965  trk  99.4  (a)  86.2  (b)  98.9
+  ttbar W muons              N   154  trk  96.8  (a)  87.7  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  31.7  (b)  77.1
+  ttbar c to mu X            N   224  trk  29.9  (a)  16.1  (b)  56.2
+  ttbar fakes                N   384  trk  38.8  (a)  26.6  (b)  56.5
+  MinBias fakes              N   274  trk  58.4  (a)  48.2  (b)  80.3
+  ttbar pileup muons         N   186  trk  71.5  (a)  51.6  (b)  78.5
+  MinBias pileup muons       N   289  trk  70.6  (a)  50.9  (b)  82.7
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  70.7  (b)  86.7
+
+thr 1.0 GeV, veto 0.0, pileup correction none, EA 0.0, cut (b) 2.9733
+  W/Z sample muons           N   965  trk  99.4  (a)  74.4  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  74.7  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  11.0  (b)  76.2
+  ttbar c to mu X            N   224  trk  29.9  (a)   1.3  (b)  44.2
+  ttbar fakes                N   384  trk  38.8  (a)   6.2  (b)  50.0
+  MinBias fakes              N   274  trk  58.4  (a)  12.8  (b)  74.8
+  ttbar pileup muons         N   186  trk  71.5  (a)  11.8  (b)  70.4
+  MinBias pileup muons       N   289  trk  70.6  (a)  11.8  (b)  74.7
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  30.5  (b)  82.4
+
+thr 1.0 GeV, veto 0.0, pileup correction rho, EA 0.0807, cut (b) 2.1692
+  W/Z sample muons           N   965  trk  99.4  (a)  84.9  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  88.3  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  29.1  (b)  74.4
+  ttbar c to mu X            N   224  trk  29.9  (a)  11.6  (b)  46.9
+  ttbar fakes                N   384  trk  38.8  (a)  25.3  (b)  56.0
+  MinBias fakes              N   274  trk  58.4  (a)  46.7  (b)  79.6
+  ttbar pileup muons         N   186  trk  71.5  (a)  50.5  (b)  77.4
+  MinBias pileup muons       N   289  trk  70.6  (a)  51.9  (b)  80.3
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  70.9  (b)  85.3
+
+thr 1.0 GeV, veto 0.02, pileup correction none, EA 0.0, cut (b) 2.9733
+  W/Z sample muons           N   965  trk  99.4  (a)  74.4  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  74.7  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  11.0  (b)  76.2
+  ttbar c to mu X            N   224  trk  29.9  (a)   1.3  (b)  44.2
+  ttbar fakes                N   384  trk  38.8  (a)   6.2  (b)  50.0
+  MinBias fakes              N   274  trk  58.4  (a)  13.1  (b)  74.8
+  ttbar pileup muons         N   186  trk  71.5  (a)  11.8  (b)  70.4
+  MinBias pileup muons       N   289  trk  70.6  (a)  11.8  (b)  74.7
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  30.7  (b)  82.4
+
+thr 1.0 GeV, veto 0.02, pileup correction rho, EA 0.0803, cut (b) 2.1726
+  W/Z sample muons           N   965  trk  99.4  (a)  84.8  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  87.7  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  29.1  (b)  74.4
+  ttbar c to mu X            N   224  trk  29.9  (a)  11.2  (b)  46.9
+  ttbar fakes                N   384  trk  38.8  (a)  25.3  (b)  56.0
+  MinBias fakes              N   274  trk  58.4  (a)  46.7  (b)  79.6
+  ttbar pileup muons         N   186  trk  71.5  (a)  50.5  (b)  77.4
+  MinBias pileup muons       N   289  trk  70.6  (a)  51.9  (b)  80.3
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  70.9  (b)  85.4
+
+thr 1.0 GeV, veto 0.05, pileup correction none, EA 0.0, cut (b) 2.9733
+  W/Z sample muons           N   965  trk  99.4  (a)  74.6  (b)  98.9
+  ttbar W muons              N   154  trk  96.8  (a)  74.7  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  12.3  (b)  76.7
+  ttbar c to mu X            N   224  trk  29.9  (a)   1.3  (b)  46.0
+  ttbar fakes                N   384  trk  38.8  (a)   6.5  (b)  50.8
+  MinBias fakes              N   274  trk  58.4  (a)  13.5  (b)  75.2
+  ttbar pileup muons         N   186  trk  71.5  (a)  12.4  (b)  70.4
+  MinBias pileup muons       N   289  trk  70.6  (a)  12.5  (b)  74.7
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  31.2  (b)  82.6
+
+thr 1.0 GeV, veto 0.05, pileup correction rho, EA 0.0787, cut (b) 2.1847
+  W/Z sample muons           N   965  trk  99.4  (a)  85.3  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  87.7  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  29.5  (b)  74.9
+  ttbar c to mu X            N   224  trk  29.9  (a)  12.5  (b)  49.1
+  ttbar fakes                N   384  trk  38.8  (a)  26.3  (b)  56.5
+  MinBias fakes              N   274  trk  58.4  (a)  46.7  (b)  79.9
+  ttbar pileup muons         N   186  trk  71.5  (a)  50.5  (b)  78.0
+  MinBias pileup muons       N   289  trk  70.6  (a)  51.6  (b)  80.6
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  70.8  (b)  85.7
+
+thr 1.0 GeV, veto 0.1, pileup correction none, EA 0.0, cut (b) 2.8725
+  W/Z sample muons           N   965  trk  99.4  (a)  76.9  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  77.3  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  14.5  (b)  78.0
+  ttbar c to mu X            N   224  trk  29.9  (a)   4.5  (b)  51.8
+  ttbar fakes                N   384  trk  38.8  (a)   6.8  (b)  51.8
+  MinBias fakes              N   274  trk  58.4  (a)  16.4  (b)  75.5
+  ttbar pileup muons         N   186  trk  71.5  (a)  15.6  (b)  72.0
+  MinBias pileup muons       N   289  trk  70.6  (a)  13.1  (b)  75.4
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  33.4  (b)  82.7
+
+thr 1.0 GeV, veto 0.1, pileup correction rho, EA 0.0717, cut (b) 2.1992
+  W/Z sample muons           N   965  trk  99.4  (a)  85.6  (b)  98.8
+  ttbar W muons              N   154  trk  96.8  (a)  87.0  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  33.0  (b)  77.1
+  ttbar c to mu X            N   224  trk  29.9  (a)  16.1  (b)  56.2
+  ttbar fakes                N   384  trk  38.8  (a)  26.6  (b)  56.8
+  MinBias fakes              N   274  trk  58.4  (a)  47.4  (b)  79.9
+  ttbar pileup muons         N   186  trk  71.5  (a)  51.1  (b)  78.5
+  MinBias pileup muons       N   289  trk  70.6  (a)  50.9  (b)  81.3
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  70.7  (b)  86.2
+
+thr 2.0 GeV, veto 0.0, pileup correction none, EA 0.0, cut (b) 2.3747
+  W/Z sample muons           N   965  trk  99.4  (a)  79.0  (b)  98.5
+  ttbar W muons              N   154  trk  96.8  (a)  81.8  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  14.5  (b)  72.7
+  ttbar c to mu X            N   224  trk  29.9  (a)   4.5  (b)  41.1
+  ttbar fakes                N   384  trk  38.8  (a)  16.1  (b)  47.7
+  MinBias fakes              N   274  trk  58.4  (a)  35.0  (b)  72.3
+  ttbar pileup muons         N   186  trk  71.5  (a)  24.2  (b)  71.5
+  MinBias pileup muons       N   289  trk  70.6  (a)  32.9  (b)  73.4
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  48.5  (b)  83.0
+
+thr 2.0 GeV, veto 0.0, pileup correction rho, EA 0.0561, cut (b) 1.9516
+  W/Z sample muons           N   965  trk  99.4  (a)  86.3  (b)  98.7
+  ttbar W muons              N   154  trk  96.8  (a)  88.3  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  28.6  (b)  73.1
+  ttbar c to mu X            N   224  trk  29.9  (a)  11.2  (b)  45.1
+  ttbar fakes                N   384  trk  38.8  (a)  25.0  (b)  54.4
+  MinBias fakes              N   274  trk  58.4  (a)  46.4  (b)  79.2
+  ttbar pileup muons         N   186  trk  71.5  (a)  51.1  (b)  78.0
+  MinBias pileup muons       N   289  trk  70.6  (a)  50.5  (b)  81.7
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  69.6  (b)  86.3
+
+thr 2.0 GeV, veto 0.02, pileup correction none, EA 0.0, cut (b) 2.3747
+  W/Z sample muons           N   965  trk  99.4  (a)  79.0  (b)  98.5
+  ttbar W muons              N   154  trk  96.8  (a)  81.8  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  14.5  (b)  72.7
+  ttbar c to mu X            N   224  trk  29.9  (a)   4.5  (b)  41.1
+  ttbar fakes                N   384  trk  38.8  (a)  16.1  (b)  47.7
+  MinBias fakes              N   274  trk  58.4  (a)  35.4  (b)  72.3
+  ttbar pileup muons         N   186  trk  71.5  (a)  24.2  (b)  71.5
+  MinBias pileup muons       N   289  trk  70.6  (a)  32.9  (b)  73.4
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  48.6  (b)  83.1
+
+thr 2.0 GeV, veto 0.02, pileup correction rho, EA 0.0557, cut (b) 1.9547
+  W/Z sample muons           N   965  trk  99.4  (a)  86.3  (b)  98.7
+  ttbar W muons              N   154  trk  96.8  (a)  88.3  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  28.6  (b)  73.1
+  ttbar c to mu X            N   224  trk  29.9  (a)  11.2  (b)  45.1
+  ttbar fakes                N   384  trk  38.8  (a)  25.0  (b)  54.4
+  MinBias fakes              N   274  trk  58.4  (a)  46.0  (b)  79.2
+  ttbar pileup muons         N   186  trk  71.5  (a)  51.1  (b)  79.0
+  MinBias pileup muons       N   289  trk  70.6  (a)  50.5  (b)  81.7
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  69.6  (b)  86.3
+
+thr 2.0 GeV, veto 0.05, pileup correction none, EA 0.0, cut (b) 2.2756
+  W/Z sample muons           N   965  trk  99.4  (a)  79.3  (b)  98.7
+  ttbar W muons              N   154  trk  96.8  (a)  81.8  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  15.4  (b)  71.4
+  ttbar c to mu X            N   224  trk  29.9  (a)   4.5  (b)  42.0
+  ttbar fakes                N   384  trk  38.8  (a)  16.7  (b)  47.4
+  MinBias fakes              N   274  trk  58.4  (a)  35.8  (b)  70.1
+  ttbar pileup muons         N   186  trk  71.5  (a)  24.7  (b)  71.0
+  MinBias pileup muons       N   289  trk  70.6  (a)  33.2  (b)  73.0
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  49.1  (b)  82.6
+
+thr 2.0 GeV, veto 0.05, pileup correction rho, EA 0.0545, cut (b) 1.8994
+  W/Z sample muons           N   965  trk  99.4  (a)  86.7  (b)  98.7
+  ttbar W muons              N   154  trk  96.8  (a)  88.3  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  29.1  (b)  73.1
+  ttbar c to mu X            N   224  trk  29.9  (a)  12.1  (b)  46.4
+  ttbar fakes                N   384  trk  38.8  (a)  25.8  (b)  54.2
+  MinBias fakes              N   274  trk  58.4  (a)  45.3  (b)  78.8
+  ttbar pileup muons         N   186  trk  71.5  (a)  51.1  (b)  79.0
+  MinBias pileup muons       N   289  trk  70.6  (a)  50.5  (b)  81.0
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  69.6  (b)  86.1
+
+thr 2.0 GeV, veto 0.1, pileup correction none, EA 0.0, cut (b) 2.2756
+  W/Z sample muons           N   965  trk  99.4  (a)  80.8  (b)  98.9
+  ttbar W muons              N   154  trk  96.8  (a)  83.1  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  18.1  (b)  74.4
+  ttbar c to mu X            N   224  trk  29.9  (a)   9.4  (b)  50.4
+  ttbar fakes                N   384  trk  38.8  (a)  17.7  (b)  49.7
+  MinBias fakes              N   274  trk  58.4  (a)  37.6  (b)  71.2
+  ttbar pileup muons         N   186  trk  71.5  (a)  26.9  (b)  72.0
+  MinBias pileup muons       N   289  trk  70.6  (a)  33.2  (b)  74.0
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  50.3  (b)  83.6
+
+thr 2.0 GeV, veto 0.1, pileup correction rho, EA 0.0494, cut (b) 1.9369
+  W/Z sample muons           N   965  trk  99.4  (a)  87.3  (b)  98.9
+  ttbar W muons              N   154  trk  96.8  (a)  89.6  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  30.0  (b)  75.3
+  ttbar c to mu X            N   224  trk  29.9  (a)  16.5  (b)  53.1
+  ttbar fakes                N   384  trk  38.8  (a)  26.6  (b)  55.2
+  MinBias fakes              N   274  trk  58.4  (a)  45.6  (b)  78.5
+  ttbar pileup muons         N   186  trk  71.5  (a)  50.5  (b)  80.6
+  MinBias pileup muons       N   289  trk  70.6  (a)  50.5  (b)  81.3
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  69.4  (b)  86.9
+
+thr 3.0 GeV, veto 0.0, pileup correction none, EA 0.0, cut (b) 1.2406
+  W/Z sample muons           N   965  trk  99.4  (a)  88.9  (b)  98.4
+  ttbar W muons              N   154  trk  96.8  (a)  90.3  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  22.9  (b)  64.8
+  ttbar c to mu X            N   224  trk  29.9  (a)   8.9  (b)  32.6
+  ttbar fakes                N   384  trk  38.8  (a)  23.4  (b)  45.6
+  MinBias fakes              N   274  trk  58.4  (a)  44.2  (b)  67.9
+  ttbar pileup muons         N   186  trk  71.5  (a)  44.6  (b)  75.8
+  MinBias pileup muons       N   289  trk  70.6  (a)  47.1  (b)  76.5
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  67.1  (b)  87.5
+
+thr 3.0 GeV, veto 0.0, pileup correction rho, EA 0.0205, cut (b) 1.0463
+  W/Z sample muons           N   965  trk  99.4  (a)  92.2  (b)  98.4
+  ttbar W muons              N   154  trk  96.8  (a)  92.2  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  28.2  (b)  62.6
+  ttbar c to mu X            N   224  trk  29.9  (a)  11.2  (b)  31.7
+  ttbar fakes                N   384  trk  38.8  (a)  24.5  (b)  45.3
+  MinBias fakes              N   274  trk  58.4  (a)  45.3  (b)  69.3
+  ttbar pileup muons         N   186  trk  71.5  (a)  52.7  (b)  79.0
+  MinBias pileup muons       N   289  trk  70.6  (a)  51.6  (b)  76.5
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  73.3  (b)  89.3
+
+thr 3.0 GeV, veto 0.02, pileup correction none, EA 0.0, cut (b) 1.1154
+  W/Z sample muons           N   965  trk  99.4  (a)  88.9  (b)  98.4
+  ttbar W muons              N   154  trk  96.8  (a)  90.3  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  22.9  (b)  61.2
+  ttbar c to mu X            N   224  trk  29.9  (a)   8.9  (b)  29.5
+  ttbar fakes                N   384  trk  38.8  (a)  23.4  (b)  41.7
+  MinBias fakes              N   274  trk  58.4  (a)  44.2  (b)  63.9
+  ttbar pileup muons         N   186  trk  71.5  (a)  44.6  (b)  72.6
+  MinBias pileup muons       N   289  trk  70.6  (a)  47.1  (b)  73.0
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  67.2  (b)  86.2
+
+thr 3.0 GeV, veto 0.02, pileup correction rho, EA 0.0201, cut (b) 0.942
+  W/Z sample muons           N   965  trk  99.4  (a)  92.0  (b)  98.3
+  ttbar W muons              N   154  trk  96.8  (a)  92.2  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  28.6  (b)  60.8
+  ttbar c to mu X            N   224  trk  29.9  (a)  11.2  (b)  30.4
+  ttbar fakes                N   384  trk  38.8  (a)  24.2  (b)  43.2
+  MinBias fakes              N   274  trk  58.4  (a)  44.9  (b)  68.2
+  ttbar pileup muons         N   186  trk  71.5  (a)  52.7  (b)  76.3
+  MinBias pileup muons       N   289  trk  70.6  (a)  51.2  (b)  75.1
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  73.1  (b)  88.4
+
+thr 3.0 GeV, veto 0.05, pileup correction none, EA 0.0, cut (b) 1.1154
+  W/Z sample muons           N   965  trk  99.4  (a)  89.3  (b)  98.5
+  ttbar W muons              N   154  trk  96.8  (a)  90.3  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  24.2  (b)  61.7
+  ttbar c to mu X            N   224  trk  29.9  (a)   9.8  (b)  30.4
+  ttbar fakes                N   384  trk  38.8  (a)  24.0  (b)  42.4
+  MinBias fakes              N   274  trk  58.4  (a)  44.2  (b)  63.9
+  ttbar pileup muons         N   186  trk  71.5  (a)  44.6  (b)  72.6
+  MinBias pileup muons       N   289  trk  70.6  (a)  47.8  (b)  74.0
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  67.5  (b)  86.5
+
+thr 3.0 GeV, veto 0.05, pileup correction rho, EA 0.0194, cut (b) 0.948
+  W/Z sample muons           N   965  trk  99.4  (a)  92.4  (b)  98.4
+  ttbar W muons              N   154  trk  96.8  (a)  92.2  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  29.5  (b)  61.2
+  ttbar c to mu X            N   224  trk  29.9  (a)  12.5  (b)  31.2
+  ttbar fakes                N   384  trk  38.8  (a)  25.0  (b)  43.8
+  MinBias fakes              N   274  trk  58.4  (a)  44.9  (b)  68.6
+  ttbar pileup muons         N   186  trk  71.5  (a)  51.6  (b)  76.3
+  MinBias pileup muons       N   289  trk  70.6  (a)  51.6  (b)  75.4
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  72.8  (b)  88.6
+
+thr 3.0 GeV, veto 0.1, pileup correction none, EA 0.0, cut (b) 1.0256
+  W/Z sample muons           N   965  trk  99.4  (a)  90.2  (b)  98.4
+  ttbar W muons              N   154  trk  96.8  (a)  90.9  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  26.4  (b)  63.4
+  ttbar c to mu X            N   224  trk  29.9  (a)  16.5  (b)  38.4
+  ttbar fakes                N   384  trk  38.8  (a)  25.0  (b)  42.7
+  MinBias fakes              N   274  trk  58.4  (a)  45.6  (b)  62.8
+  ttbar pileup muons         N   186  trk  71.5  (a)  45.2  (b)  74.2
+  MinBias pileup muons       N   289  trk  70.6  (a)  48.4  (b)  71.3
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  68.5  (b)  85.5
+
+thr 3.0 GeV, veto 0.1, pileup correction rho, EA 0.0178, cut (b) 0.9066
+  W/Z sample muons           N   965  trk  99.4  (a)  93.1  (b)  98.4
+  ttbar W muons              N   154  trk  96.8  (a)  92.2  (b)  99.4
+  ttbar b to mu X            N   227  trk  44.1  (a)  30.4  (b)  62.6
+  ttbar c to mu X            N   224  trk  29.9  (a)  18.3  (b)  37.5
+  ttbar fakes                N   384  trk  38.8  (a)  25.3  (b)  45.1
+  MinBias fakes              N   274  trk  58.4  (a)  46.0  (b)  67.2
+  ttbar pileup muons         N   186  trk  71.5  (a)  51.1  (b)  77.4
+  MinBias pileup muons       N   289  trk  70.6  (a)  50.5  (b)  75.4
+  BsToMuMu b decay (check)   N  3277  trk  92.1  (a)  72.7  (b)  88.3
+
+Release comparison, odd events, only muons with a release L3 muon within dR 0.1. % passing.
+  W/Z sample muons           N matched   670 of   965  trk  99.4  release calo  90.1  trk and release calo  89.7  ours(2.0,rho) (b)  98.1  ours(3.0,rho) (b)  97.9  ours(3.0,none) (b)  97.9
+  ttbar W muons              N matched    93 of   154  trk  95.7  release calo  84.9  trk and release calo  81.7  ours(2.0,rho) (b)  98.9  ours(3.0,rho) (b)  98.9  ours(3.0,none) (b)  98.9
+  ttbar b to mu X            N matched   134 of   227  trk  46.3  release calo  21.6  trk and release calo  14.2  ours(2.0,rho) (b)  73.1  ours(3.0,rho) (b)  63.4  ours(3.0,none) (b)  64.9
+  ttbar c to mu X            N matched   141 of   224  trk  35.5  release calo   2.1  trk and release calo   0.7  ours(2.0,rho) (b)  48.9  ours(3.0,rho) (b)  36.9  ours(3.0,none) (b)  37.6
+  ttbar fakes                N matched   106 of   384  trk  37.7  release calo   1.9  trk and release calo   0.0  ours(2.0,rho) (b)  47.2  ours(3.0,rho) (b)  42.5  ours(3.0,none) (b)  41.5
+  MinBias fakes              N matched    71 of   274  trk  57.7  release calo   2.8  trk and release calo   2.8  ours(2.0,rho) (b)  70.4  ours(3.0,rho) (b)  71.8  ours(3.0,none) (b)  69.0
+  ttbar pileup muons         N matched   111 of   186  trk  73.0  release calo   2.7  trk and release calo   0.9  ours(2.0,rho) (b)  73.9  ours(3.0,rho) (b)  78.4  ours(3.0,none) (b)  74.8
+  MinBias pileup muons       N matched   136 of   289  trk  73.5  release calo   1.5  trk and release calo   0.7  ours(2.0,rho) (b)  75.7  ours(3.0,rho) (b)  74.3  ours(3.0,none) (b)  72.8
+  BsToMuMu b decay (check)   N matched  2122 of  3277  trk  92.7  release calo  10.6  trk and release calo   9.8  ours(2.0,rho) (b)  82.4  ours(3.0,rho) (b)  86.9  ours(3.0,none) (b)  84.7
+
+Equal W/Z efficiency with the release. Even matched W/Z muons 643, track < 0.25 and release calo keep 551 = 85.7%. Every cut below keeps the same count of them.
+  track-only cut 0.0245
+  combined (2.0 GeV, rho) cut 0.4936
+  combined (3.0 GeV, rho) cut 0.1688
+  combined (3.0 GeV, none) cut 0.2350
+  W/Z sample muons           N matched   670  trk and release calo  89.7  track only  86.1  ours(2.0,rho)  87.0  ours(3.0,rho)  86.1  ours(3.0,none)  85.2
+  ttbar W muons              N matched    93  trk and release calo  81.7  track only  78.5  ours(2.0,rho)  90.3  ours(3.0,rho)  89.2  ours(3.0,none)  87.1
+  ttbar b to mu X            N matched   134  trk and release calo  14.2  track only  32.1  ours(2.0,rho)  35.8  ours(3.0,rho)  20.9  ours(3.0,none)  20.1
+  ttbar c to mu X            N matched   141  trk and release calo   0.7  track only  28.4  ours(2.0,rho)  19.9  ours(3.0,rho)  12.1  ours(3.0,none)   9.9
+  ttbar fakes                N matched   106  trk and release calo   0.0  track only  36.8  ours(2.0,rho)  29.2  ours(3.0,rho)  18.9  ours(3.0,none)  18.9
+  MinBias fakes              N matched    71  trk and release calo   2.8  track only  57.7  ours(2.0,rho)  43.7  ours(3.0,rho)  31.0  ours(3.0,none)  29.6
+  ttbar pileup muons         N matched   111  trk and release calo   0.9  track only  69.4  ours(2.0,rho)  55.9  ours(3.0,rho)  41.4  ours(3.0,none)  43.2
+  MinBias pileup muons       N matched   136  trk and release calo   0.7  track only  66.2  ours(2.0,rho)  53.7  ours(3.0,rho)  37.5  ours(3.0,none)  41.9
+  BsToMuMu b decay (check)   N matched  2122  trk and release calo   9.8  track only  84.4  ours(2.0,rho)  69.6  ours(3.0,rho)  63.1  ours(3.0,none)  61.6

@@ -1,0 +1,289 @@
+thr,veto,pu,EA,cut_b,cls,N,pass_trk,pass_a,pass_b
+0.5,0.0,none,0.0,3.0374,W/Z sample muons,965,959,625,953
+0.5,0.0,none,0.0,3.0374,ttbar W muons,154,149,104,153
+0.5,0.0,none,0.0,3.0374,ttbar b to mu X,227,100,13,170
+0.5,0.0,none,0.0,3.0374,ttbar c to mu X,224,67,1,93
+0.5,0.0,none,0.0,3.0374,ttbar fakes,384,149,6,170
+0.5,0.0,none,0.0,3.0374,MinBias fakes,274,160,10,183
+0.5,0.0,none,0.0,3.0374,ttbar pileup muons,186,133,5,124
+0.5,0.0,none,0.0,3.0374,MinBias pileup muons,289,204,2,204
+0.5,0.0,none,0.0,3.0374,BsToMuMu b decay (check),3277,3017,273,2648
+0.5,0.0,rho,0.0991,2.1608,W/Z sample muons,965,959,822,953
+0.5,0.0,rho,0.0991,2.1608,ttbar W muons,154,149,136,153
+0.5,0.0,rho,0.0991,2.1608,ttbar b to mu X,227,100,66,169
+0.5,0.0,rho,0.0991,2.1608,ttbar c to mu X,224,67,25,104
+0.5,0.0,rho,0.0991,2.1608,ttbar fakes,384,149,98,215
+0.5,0.0,rho,0.0991,2.1608,MinBias fakes,274,160,129,219
+0.5,0.0,rho,0.0991,2.1608,ttbar pileup muons,186,133,94,145
+0.5,0.0,rho,0.0991,2.1608,MinBias pileup muons,289,204,146,233
+0.5,0.0,rho,0.0991,2.1608,BsToMuMu b decay (check),3277,3017,2339,2814
+0.5,0.02,none,0.0,3.0374,W/Z sample muons,965,959,626,953
+0.5,0.02,none,0.0,3.0374,ttbar W muons,154,149,104,153
+0.5,0.02,none,0.0,3.0374,ttbar b to mu X,227,100,13,170
+0.5,0.02,none,0.0,3.0374,ttbar c to mu X,224,67,1,93
+0.5,0.02,none,0.0,3.0374,ttbar fakes,384,149,6,170
+0.5,0.02,none,0.0,3.0374,MinBias fakes,274,160,10,183
+0.5,0.02,none,0.0,3.0374,ttbar pileup muons,186,133,5,124
+0.5,0.02,none,0.0,3.0374,MinBias pileup muons,289,204,2,204
+0.5,0.02,none,0.0,3.0374,BsToMuMu b decay (check),3277,3017,275,2650
+0.5,0.02,rho,0.0987,2.1642,W/Z sample muons,965,959,822,953
+0.5,0.02,rho,0.0987,2.1642,ttbar W muons,154,149,136,153
+0.5,0.02,rho,0.0987,2.1642,ttbar b to mu X,227,100,66,169
+0.5,0.02,rho,0.0987,2.1642,ttbar c to mu X,224,67,25,105
+0.5,0.02,rho,0.0987,2.1642,ttbar fakes,384,149,97,216
+0.5,0.02,rho,0.0987,2.1642,MinBias fakes,274,160,129,219
+0.5,0.02,rho,0.0987,2.1642,ttbar pileup muons,186,133,94,145
+0.5,0.02,rho,0.0987,2.1642,MinBias pileup muons,289,204,146,233
+0.5,0.02,rho,0.0987,2.1642,BsToMuMu b decay (check),3277,3017,2340,2818
+0.5,0.05,none,0.0,3.0374,W/Z sample muons,965,959,634,954
+0.5,0.05,none,0.0,3.0374,ttbar W muons,154,149,106,153
+0.5,0.05,none,0.0,3.0374,ttbar b to mu X,227,100,13,170
+0.5,0.05,none,0.0,3.0374,ttbar c to mu X,224,67,1,97
+0.5,0.05,none,0.0,3.0374,ttbar fakes,384,149,7,175
+0.5,0.05,none,0.0,3.0374,MinBias fakes,274,160,11,183
+0.5,0.05,none,0.0,3.0374,ttbar pileup muons,186,133,5,124
+0.5,0.05,none,0.0,3.0374,MinBias pileup muons,289,204,2,207
+0.5,0.05,none,0.0,3.0374,BsToMuMu b decay (check),3277,3017,297,2660
+0.5,0.05,rho,0.0969,2.1774,W/Z sample muons,965,959,826,953
+0.5,0.05,rho,0.0969,2.1774,ttbar W muons,154,149,135,153
+0.5,0.05,rho,0.0969,2.1774,ttbar b to mu X,227,100,67,170
+0.5,0.05,rho,0.0969,2.1774,ttbar c to mu X,224,67,29,110
+0.5,0.05,rho,0.0969,2.1774,ttbar fakes,384,149,100,217
+0.5,0.05,rho,0.0969,2.1774,MinBias fakes,274,160,129,219
+0.5,0.05,rho,0.0969,2.1774,ttbar pileup muons,186,133,94,146
+0.5,0.05,rho,0.0969,2.1774,MinBias pileup muons,289,204,146,234
+0.5,0.05,rho,0.0969,2.1774,BsToMuMu b decay (check),3277,3017,2340,2825
+0.5,0.1,none,0.0,2.9366,W/Z sample muons,965,959,663,953
+0.5,0.1,none,0.0,2.9366,ttbar W muons,154,149,109,153
+0.5,0.1,none,0.0,2.9366,ttbar b to mu X,227,100,20,172
+0.5,0.1,none,0.0,2.9366,ttbar c to mu X,224,67,4,111
+0.5,0.1,none,0.0,2.9366,ttbar fakes,384,149,7,184
+0.5,0.1,none,0.0,2.9366,MinBias fakes,274,160,16,188
+0.5,0.1,none,0.0,2.9366,ttbar pileup muons,186,133,9,126
+0.5,0.1,none,0.0,2.9366,MinBias pileup muons,289,204,3,208
+0.5,0.1,none,0.0,2.9366,BsToMuMu b decay (check),3277,3017,354,2674
+0.5,0.1,rho,0.0882,2.231,W/Z sample muons,965,959,832,954
+0.5,0.1,rho,0.0882,2.231,ttbar W muons,154,149,135,153
+0.5,0.1,rho,0.0882,2.231,ttbar b to mu X,227,100,72,175
+0.5,0.1,rho,0.0882,2.231,ttbar c to mu X,224,67,36,126
+0.5,0.1,rho,0.0882,2.231,ttbar fakes,384,149,102,217
+0.5,0.1,rho,0.0882,2.231,MinBias fakes,274,160,132,220
+0.5,0.1,rho,0.0882,2.231,ttbar pileup muons,186,133,96,146
+0.5,0.1,rho,0.0882,2.231,MinBias pileup muons,289,204,147,239
+0.5,0.1,rho,0.0882,2.231,BsToMuMu b decay (check),3277,3017,2317,2841
+1.0,0.0,none,0.0,2.9733,W/Z sample muons,965,959,718,953
+1.0,0.0,none,0.0,2.9733,ttbar W muons,154,149,115,153
+1.0,0.0,none,0.0,2.9733,ttbar b to mu X,227,100,25,173
+1.0,0.0,none,0.0,2.9733,ttbar c to mu X,224,67,3,99
+1.0,0.0,none,0.0,2.9733,ttbar fakes,384,149,24,192
+1.0,0.0,none,0.0,2.9733,MinBias fakes,274,160,35,205
+1.0,0.0,none,0.0,2.9733,ttbar pileup muons,186,133,22,131
+1.0,0.0,none,0.0,2.9733,MinBias pileup muons,289,204,34,216
+1.0,0.0,none,0.0,2.9733,BsToMuMu b decay (check),3277,3017,1000,2700
+1.0,0.0,rho,0.0807,2.1692,W/Z sample muons,965,959,819,953
+1.0,0.0,rho,0.0807,2.1692,ttbar W muons,154,149,136,153
+1.0,0.0,rho,0.0807,2.1692,ttbar b to mu X,227,100,66,169
+1.0,0.0,rho,0.0807,2.1692,ttbar c to mu X,224,67,26,105
+1.0,0.0,rho,0.0807,2.1692,ttbar fakes,384,149,97,215
+1.0,0.0,rho,0.0807,2.1692,MinBias fakes,274,160,128,218
+1.0,0.0,rho,0.0807,2.1692,ttbar pileup muons,186,133,94,144
+1.0,0.0,rho,0.0807,2.1692,MinBias pileup muons,289,204,150,232
+1.0,0.0,rho,0.0807,2.1692,BsToMuMu b decay (check),3277,3017,2324,2796
+1.0,0.02,none,0.0,2.9733,W/Z sample muons,965,959,718,953
+1.0,0.02,none,0.0,2.9733,ttbar W muons,154,149,115,153
+1.0,0.02,none,0.0,2.9733,ttbar b to mu X,227,100,25,173
+1.0,0.02,none,0.0,2.9733,ttbar c to mu X,224,67,3,99
+1.0,0.02,none,0.0,2.9733,ttbar fakes,384,149,24,192
+1.0,0.02,none,0.0,2.9733,MinBias fakes,274,160,36,205
+1.0,0.02,none,0.0,2.9733,ttbar pileup muons,186,133,22,131
+1.0,0.02,none,0.0,2.9733,MinBias pileup muons,289,204,34,216
+1.0,0.02,none,0.0,2.9733,BsToMuMu b decay (check),3277,3017,1006,2700
+1.0,0.02,rho,0.0803,2.1726,W/Z sample muons,965,959,818,953
+1.0,0.02,rho,0.0803,2.1726,ttbar W muons,154,149,135,153
+1.0,0.02,rho,0.0803,2.1726,ttbar b to mu X,227,100,66,169
+1.0,0.02,rho,0.0803,2.1726,ttbar c to mu X,224,67,25,105
+1.0,0.02,rho,0.0803,2.1726,ttbar fakes,384,149,97,215
+1.0,0.02,rho,0.0803,2.1726,MinBias fakes,274,160,128,218
+1.0,0.02,rho,0.0803,2.1726,ttbar pileup muons,186,133,94,144
+1.0,0.02,rho,0.0803,2.1726,MinBias pileup muons,289,204,150,232
+1.0,0.02,rho,0.0803,2.1726,BsToMuMu b decay (check),3277,3017,2323,2799
+1.0,0.05,none,0.0,2.9733,W/Z sample muons,965,959,720,954
+1.0,0.05,none,0.0,2.9733,ttbar W muons,154,149,115,153
+1.0,0.05,none,0.0,2.9733,ttbar b to mu X,227,100,28,174
+1.0,0.05,none,0.0,2.9733,ttbar c to mu X,224,67,3,103
+1.0,0.05,none,0.0,2.9733,ttbar fakes,384,149,25,195
+1.0,0.05,none,0.0,2.9733,MinBias fakes,274,160,37,206
+1.0,0.05,none,0.0,2.9733,ttbar pileup muons,186,133,23,131
+1.0,0.05,none,0.0,2.9733,MinBias pileup muons,289,204,36,216
+1.0,0.05,none,0.0,2.9733,BsToMuMu b decay (check),3277,3017,1024,2708
+1.0,0.05,rho,0.0787,2.1847,W/Z sample muons,965,959,823,953
+1.0,0.05,rho,0.0787,2.1847,ttbar W muons,154,149,135,153
+1.0,0.05,rho,0.0787,2.1847,ttbar b to mu X,227,100,67,170
+1.0,0.05,rho,0.0787,2.1847,ttbar c to mu X,224,67,28,110
+1.0,0.05,rho,0.0787,2.1847,ttbar fakes,384,149,101,217
+1.0,0.05,rho,0.0787,2.1847,MinBias fakes,274,160,128,219
+1.0,0.05,rho,0.0787,2.1847,ttbar pileup muons,186,133,94,145
+1.0,0.05,rho,0.0787,2.1847,MinBias pileup muons,289,204,149,233
+1.0,0.05,rho,0.0787,2.1847,BsToMuMu b decay (check),3277,3017,2321,2809
+1.0,0.1,none,0.0,2.8725,W/Z sample muons,965,959,742,953
+1.0,0.1,none,0.0,2.8725,ttbar W muons,154,149,119,153
+1.0,0.1,none,0.0,2.8725,ttbar b to mu X,227,100,33,177
+1.0,0.1,none,0.0,2.8725,ttbar c to mu X,224,67,10,116
+1.0,0.1,none,0.0,2.8725,ttbar fakes,384,149,26,199
+1.0,0.1,none,0.0,2.8725,MinBias fakes,274,160,45,207
+1.0,0.1,none,0.0,2.8725,ttbar pileup muons,186,133,29,134
+1.0,0.1,none,0.0,2.8725,MinBias pileup muons,289,204,38,218
+1.0,0.1,none,0.0,2.8725,BsToMuMu b decay (check),3277,3017,1093,2711
+1.0,0.1,rho,0.0717,2.1992,W/Z sample muons,965,959,826,953
+1.0,0.1,rho,0.0717,2.1992,ttbar W muons,154,149,134,153
+1.0,0.1,rho,0.0717,2.1992,ttbar b to mu X,227,100,75,175
+1.0,0.1,rho,0.0717,2.1992,ttbar c to mu X,224,67,36,126
+1.0,0.1,rho,0.0717,2.1992,ttbar fakes,384,149,102,218
+1.0,0.1,rho,0.0717,2.1992,MinBias fakes,274,160,130,219
+1.0,0.1,rho,0.0717,2.1992,ttbar pileup muons,186,133,95,146
+1.0,0.1,rho,0.0717,2.1992,MinBias pileup muons,289,204,147,235
+1.0,0.1,rho,0.0717,2.1992,BsToMuMu b decay (check),3277,3017,2318,2826
+2.0,0.0,none,0.0,2.3747,W/Z sample muons,965,959,762,951
+2.0,0.0,none,0.0,2.3747,ttbar W muons,154,149,126,153
+2.0,0.0,none,0.0,2.3747,ttbar b to mu X,227,100,33,165
+2.0,0.0,none,0.0,2.3747,ttbar c to mu X,224,67,10,92
+2.0,0.0,none,0.0,2.3747,ttbar fakes,384,149,62,183
+2.0,0.0,none,0.0,2.3747,MinBias fakes,274,160,96,198
+2.0,0.0,none,0.0,2.3747,ttbar pileup muons,186,133,45,133
+2.0,0.0,none,0.0,2.3747,MinBias pileup muons,289,204,95,212
+2.0,0.0,none,0.0,2.3747,BsToMuMu b decay (check),3277,3017,1588,2721
+2.0,0.0,rho,0.0561,1.9516,W/Z sample muons,965,959,833,952
+2.0,0.0,rho,0.0561,1.9516,ttbar W muons,154,149,136,153
+2.0,0.0,rho,0.0561,1.9516,ttbar b to mu X,227,100,65,166
+2.0,0.0,rho,0.0561,1.9516,ttbar c to mu X,224,67,25,101
+2.0,0.0,rho,0.0561,1.9516,ttbar fakes,384,149,96,209
+2.0,0.0,rho,0.0561,1.9516,MinBias fakes,274,160,127,217
+2.0,0.0,rho,0.0561,1.9516,ttbar pileup muons,186,133,95,145
+2.0,0.0,rho,0.0561,1.9516,MinBias pileup muons,289,204,146,236
+2.0,0.0,rho,0.0561,1.9516,BsToMuMu b decay (check),3277,3017,2280,2828
+2.0,0.02,none,0.0,2.3747,W/Z sample muons,965,959,762,951
+2.0,0.02,none,0.0,2.3747,ttbar W muons,154,149,126,153
+2.0,0.02,none,0.0,2.3747,ttbar b to mu X,227,100,33,165
+2.0,0.02,none,0.0,2.3747,ttbar c to mu X,224,67,10,92
+2.0,0.02,none,0.0,2.3747,ttbar fakes,384,149,62,183
+2.0,0.02,none,0.0,2.3747,MinBias fakes,274,160,97,198
+2.0,0.02,none,0.0,2.3747,ttbar pileup muons,186,133,45,133
+2.0,0.02,none,0.0,2.3747,MinBias pileup muons,289,204,95,212
+2.0,0.02,none,0.0,2.3747,BsToMuMu b decay (check),3277,3017,1592,2723
+2.0,0.02,rho,0.0557,1.9547,W/Z sample muons,965,959,833,952
+2.0,0.02,rho,0.0557,1.9547,ttbar W muons,154,149,136,153
+2.0,0.02,rho,0.0557,1.9547,ttbar b to mu X,227,100,65,166
+2.0,0.02,rho,0.0557,1.9547,ttbar c to mu X,224,67,25,101
+2.0,0.02,rho,0.0557,1.9547,ttbar fakes,384,149,96,209
+2.0,0.02,rho,0.0557,1.9547,MinBias fakes,274,160,126,217
+2.0,0.02,rho,0.0557,1.9547,ttbar pileup muons,186,133,95,147
+2.0,0.02,rho,0.0557,1.9547,MinBias pileup muons,289,204,146,236
+2.0,0.02,rho,0.0557,1.9547,BsToMuMu b decay (check),3277,3017,2281,2829
+2.0,0.05,none,0.0,2.2756,W/Z sample muons,965,959,765,952
+2.0,0.05,none,0.0,2.2756,ttbar W muons,154,149,126,153
+2.0,0.05,none,0.0,2.2756,ttbar b to mu X,227,100,35,162
+2.0,0.05,none,0.0,2.2756,ttbar c to mu X,224,67,10,94
+2.0,0.05,none,0.0,2.2756,ttbar fakes,384,149,64,182
+2.0,0.05,none,0.0,2.2756,MinBias fakes,274,160,98,192
+2.0,0.05,none,0.0,2.2756,ttbar pileup muons,186,133,46,132
+2.0,0.05,none,0.0,2.2756,MinBias pileup muons,289,204,96,211
+2.0,0.05,none,0.0,2.2756,BsToMuMu b decay (check),3277,3017,1609,2708
+2.0,0.05,rho,0.0545,1.8994,W/Z sample muons,965,959,837,952
+2.0,0.05,rho,0.0545,1.8994,ttbar W muons,154,149,136,153
+2.0,0.05,rho,0.0545,1.8994,ttbar b to mu X,227,100,66,166
+2.0,0.05,rho,0.0545,1.8994,ttbar c to mu X,224,67,27,104
+2.0,0.05,rho,0.0545,1.8994,ttbar fakes,384,149,99,208
+2.0,0.05,rho,0.0545,1.8994,MinBias fakes,274,160,124,216
+2.0,0.05,rho,0.0545,1.8994,ttbar pileup muons,186,133,95,147
+2.0,0.05,rho,0.0545,1.8994,MinBias pileup muons,289,204,146,234
+2.0,0.05,rho,0.0545,1.8994,BsToMuMu b decay (check),3277,3017,2280,2821
+2.0,0.1,none,0.0,2.2756,W/Z sample muons,965,959,780,954
+2.0,0.1,none,0.0,2.2756,ttbar W muons,154,149,128,153
+2.0,0.1,none,0.0,2.2756,ttbar b to mu X,227,100,41,169
+2.0,0.1,none,0.0,2.2756,ttbar c to mu X,224,67,21,113
+2.0,0.1,none,0.0,2.2756,ttbar fakes,384,149,68,191
+2.0,0.1,none,0.0,2.2756,MinBias fakes,274,160,103,195
+2.0,0.1,none,0.0,2.2756,ttbar pileup muons,186,133,50,134
+2.0,0.1,none,0.0,2.2756,MinBias pileup muons,289,204,96,214
+2.0,0.1,none,0.0,2.2756,BsToMuMu b decay (check),3277,3017,1647,2739
+2.0,0.1,rho,0.0494,1.9369,W/Z sample muons,965,959,842,954
+2.0,0.1,rho,0.0494,1.9369,ttbar W muons,154,149,138,153
+2.0,0.1,rho,0.0494,1.9369,ttbar b to mu X,227,100,68,171
+2.0,0.1,rho,0.0494,1.9369,ttbar c to mu X,224,67,37,119
+2.0,0.1,rho,0.0494,1.9369,ttbar fakes,384,149,102,212
+2.0,0.1,rho,0.0494,1.9369,MinBias fakes,274,160,125,215
+2.0,0.1,rho,0.0494,1.9369,ttbar pileup muons,186,133,94,150
+2.0,0.1,rho,0.0494,1.9369,MinBias pileup muons,289,204,146,235
+2.0,0.1,rho,0.0494,1.9369,BsToMuMu b decay (check),3277,3017,2274,2847
+3.0,0.0,none,0.0,1.2406,W/Z sample muons,965,959,858,950
+3.0,0.0,none,0.0,1.2406,ttbar W muons,154,149,139,153
+3.0,0.0,none,0.0,1.2406,ttbar b to mu X,227,100,52,147
+3.0,0.0,none,0.0,1.2406,ttbar c to mu X,224,67,20,73
+3.0,0.0,none,0.0,1.2406,ttbar fakes,384,149,90,175
+3.0,0.0,none,0.0,1.2406,MinBias fakes,274,160,121,186
+3.0,0.0,none,0.0,1.2406,ttbar pileup muons,186,133,83,141
+3.0,0.0,none,0.0,1.2406,MinBias pileup muons,289,204,136,221
+3.0,0.0,none,0.0,1.2406,BsToMuMu b decay (check),3277,3017,2200,2867
+3.0,0.0,rho,0.0205,1.0463,W/Z sample muons,965,959,890,950
+3.0,0.0,rho,0.0205,1.0463,ttbar W muons,154,149,142,153
+3.0,0.0,rho,0.0205,1.0463,ttbar b to mu X,227,100,64,142
+3.0,0.0,rho,0.0205,1.0463,ttbar c to mu X,224,67,25,71
+3.0,0.0,rho,0.0205,1.0463,ttbar fakes,384,149,94,174
+3.0,0.0,rho,0.0205,1.0463,MinBias fakes,274,160,124,190
+3.0,0.0,rho,0.0205,1.0463,ttbar pileup muons,186,133,98,147
+3.0,0.0,rho,0.0205,1.0463,MinBias pileup muons,289,204,149,221
+3.0,0.0,rho,0.0205,1.0463,BsToMuMu b decay (check),3277,3017,2403,2927
+3.0,0.02,none,0.0,1.1154,W/Z sample muons,965,959,858,950
+3.0,0.02,none,0.0,1.1154,ttbar W muons,154,149,139,153
+3.0,0.02,none,0.0,1.1154,ttbar b to mu X,227,100,52,139
+3.0,0.02,none,0.0,1.1154,ttbar c to mu X,224,67,20,66
+3.0,0.02,none,0.0,1.1154,ttbar fakes,384,149,90,160
+3.0,0.02,none,0.0,1.1154,MinBias fakes,274,160,121,175
+3.0,0.02,none,0.0,1.1154,ttbar pileup muons,186,133,83,135
+3.0,0.02,none,0.0,1.1154,MinBias pileup muons,289,204,136,211
+3.0,0.02,none,0.0,1.1154,BsToMuMu b decay (check),3277,3017,2203,2826
+3.0,0.02,rho,0.0201,0.942,W/Z sample muons,965,959,888,949
+3.0,0.02,rho,0.0201,0.942,ttbar W muons,154,149,142,153
+3.0,0.02,rho,0.0201,0.942,ttbar b to mu X,227,100,65,138
+3.0,0.02,rho,0.0201,0.942,ttbar c to mu X,224,67,25,68
+3.0,0.02,rho,0.0201,0.942,ttbar fakes,384,149,93,166
+3.0,0.02,rho,0.0201,0.942,MinBias fakes,274,160,123,187
+3.0,0.02,rho,0.0201,0.942,ttbar pileup muons,186,133,98,142
+3.0,0.02,rho,0.0201,0.942,MinBias pileup muons,289,204,148,217
+3.0,0.02,rho,0.0201,0.942,BsToMuMu b decay (check),3277,3017,2397,2898
+3.0,0.05,none,0.0,1.1154,W/Z sample muons,965,959,862,951
+3.0,0.05,none,0.0,1.1154,ttbar W muons,154,149,139,153
+3.0,0.05,none,0.0,1.1154,ttbar b to mu X,227,100,55,140
+3.0,0.05,none,0.0,1.1154,ttbar c to mu X,224,67,22,68
+3.0,0.05,none,0.0,1.1154,ttbar fakes,384,149,92,163
+3.0,0.05,none,0.0,1.1154,MinBias fakes,274,160,121,175
+3.0,0.05,none,0.0,1.1154,ttbar pileup muons,186,133,83,135
+3.0,0.05,none,0.0,1.1154,MinBias pileup muons,289,204,138,214
+3.0,0.05,none,0.0,1.1154,BsToMuMu b decay (check),3277,3017,2212,2833
+3.0,0.05,rho,0.0194,0.948,W/Z sample muons,965,959,892,950
+3.0,0.05,rho,0.0194,0.948,ttbar W muons,154,149,142,153
+3.0,0.05,rho,0.0194,0.948,ttbar b to mu X,227,100,67,139
+3.0,0.05,rho,0.0194,0.948,ttbar c to mu X,224,67,28,70
+3.0,0.05,rho,0.0194,0.948,ttbar fakes,384,149,96,168
+3.0,0.05,rho,0.0194,0.948,MinBias fakes,274,160,123,188
+3.0,0.05,rho,0.0194,0.948,ttbar pileup muons,186,133,96,142
+3.0,0.05,rho,0.0194,0.948,MinBias pileup muons,289,204,149,218
+3.0,0.05,rho,0.0194,0.948,BsToMuMu b decay (check),3277,3017,2386,2903
+3.0,0.1,none,0.0,1.0256,W/Z sample muons,965,959,870,950
+3.0,0.1,none,0.0,1.0256,ttbar W muons,154,149,140,153
+3.0,0.1,none,0.0,1.0256,ttbar b to mu X,227,100,60,144
+3.0,0.1,none,0.0,1.0256,ttbar c to mu X,224,67,37,86
+3.0,0.1,none,0.0,1.0256,ttbar fakes,384,149,96,164
+3.0,0.1,none,0.0,1.0256,MinBias fakes,274,160,125,172
+3.0,0.1,none,0.0,1.0256,ttbar pileup muons,186,133,84,138
+3.0,0.1,none,0.0,1.0256,MinBias pileup muons,289,204,140,206
+3.0,0.1,none,0.0,1.0256,BsToMuMu b decay (check),3277,3017,2246,2802
+3.0,0.1,rho,0.0178,0.9066,W/Z sample muons,965,959,898,950
+3.0,0.1,rho,0.0178,0.9066,ttbar W muons,154,149,142,153
+3.0,0.1,rho,0.0178,0.9066,ttbar b to mu X,227,100,69,142
+3.0,0.1,rho,0.0178,0.9066,ttbar c to mu X,224,67,41,84
+3.0,0.1,rho,0.0178,0.9066,ttbar fakes,384,149,97,173
+3.0,0.1,rho,0.0178,0.9066,MinBias fakes,274,160,126,184
+3.0,0.1,rho,0.0178,0.9066,ttbar pileup muons,186,133,95,144
+3.0,0.1,rho,0.0178,0.9066,MinBias pileup muons,289,204,146,218
+3.0,0.1,rho,0.0178,0.9066,BsToMuMu b decay (check),3277,3017,2381,2892
