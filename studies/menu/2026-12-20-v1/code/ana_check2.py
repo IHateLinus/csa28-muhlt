@@ -5,7 +5,8 @@ Clopper-Pearson 68% intervals on the fractions. usage: ana_check2.py > ../out/ch
 import glob
 from DataFormats.FWLite import Events, Handle
 from scipy.stats import beta
-O = '/ceph/users/yagil/muhlt/menu-v1/check2'
+import os
+O = os.environ.get('CHECK2_DIR', '/ceph/users/yagil/muhlt/menu-v1/check2')  # CHECK2_DIR: test on other outputs
 S = [('ZMM', 'RelValZMM_14'), ('WToMuNu', 'RelValWToMuNu_14TeV'), ('TTbar', 'RelValTTbar_14TeV'), ('MinBias', 'RelValMinBias_14TeV')]
 P = [('IsoMu24', 'HLT_IsoMu24_FromL1TkMuon', 'pSingleTkMuon22'), ('Mu37_Mu27', 'HLT_Mu37_Mu27_FromL1TkMuon', 'pDoubleTkMuon15_7'),
      ('Mu17_Mu8', 'HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon', 'pDoubleTkMuon15_7')]

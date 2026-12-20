@@ -1,0 +1,24 @@
+== ZMM, odd events, paths deciding differently
+   2  IsoMu24    ours only     release stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40
+   3  IsoMu24    ours only     release stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70
+  11  IsoMu24    ours only     release stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk
+   3  IsoMu24    ours only     release stopped at hltL3fL1TkSingleMu22L3Filtered24Q
+   2  IsoMu24    release only  ours stopped at muhltL3fL1TkSingleMu22L3Filtered24Q
+   1  Mu17_Mu8   ours only     release stopped at hltL3fL1DoubleMu155fPreFiltered8
+   1  Mu17_Mu8   release only  ours stopped at muhltDiMuon178RelTrkIsoFiltered0p4DzFiltered0p2
+   7  Mu17_Mu8   release only  ours stopped at muhltL3fL1DoubleMu155fPreFiltered8
+   4  Mu37_Mu27  release only  ours stopped at muhltL3fL1DoubleMu155fPreFiltered27
+== WToMuNu, odd events, paths deciding differently
+   7  IsoMu24    ours only     release stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70
+   8  IsoMu24    ours only     release stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk
+   2  IsoMu24    ours only     release stopped at hltL3fL1TkSingleMu22L3Filtered24Q
+== TTbar, odd events, paths deciding differently
+   5  IsoMu24    ours only     release stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41
+   3  IsoMu24    ours only     release stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70
+  28  IsoMu24    ours only     release stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk
+   1  IsoMu24    ours only     release stopped at hltL3fL1TkSingleMu22L3Filtered24Q
+   3  IsoMu24    release only  ours stopped at muhltL3crIsoL1TkSingleMu22L3f24QTrkIso0p25
+   1  IsoMu24    release only  ours stopped at muhltL3fL1TkSingleMu22L3Filtered24Q
+   9  Mu17_Mu8   ours only     release stopped at hltDiMuon178RelTrkIsoFiltered0p4
+   3  Mu17_Mu8   ours only     release stopped at hltL3fL1DoubleMu155fPreFiltered8
+   4  Mu17_Mu8   release only  ours stopped at muhltDiMuon178RelTrkIsoFiltered0p4
