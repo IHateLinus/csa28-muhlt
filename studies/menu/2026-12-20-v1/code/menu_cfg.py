@@ -20,6 +20,7 @@ S, I, T = VarParsing.multiplicity.singleton, VarParsing.varType.int, VarParsing.
 opts = VarParsing('analysis')
 opts.register('fixL1', 1, S, I, '1 = GT and HLT read the fixed GMT tracker muons')
 opts.register('rootOut', 'out.root', S, T, 'small output')
+opts.register('testDepthIso', 0, S, I, '1 = test of MuhltHgcalDepthIso: run it on the release ECAL PF clusters and release muon candidates, cone as the release ECAL isolation, to compare with it')
 opts.register('debugKeep', 0, S, I, '1 = also keep the HCAL rechits, PF clusters and release isolation maps (reproduction debugging)')
 opts.parseArguments()
 sys.argv = sys.argv[:1]   # the driver file parses nothing, keep it from seeing our options
@@ -107,6 +108,11 @@ process.out = cms.OutputModule('PoolOutputModule', fileName=cms.untracked.string
 if opts.debugKeep == 1:
     process.out.outputCommands += ['keep *_hltHbhereco_*_*', 'keep *_hltParticleFlowClusterHCAL_*_*', 'keep *_hltParticleFlowClusterHBHE_*_*',
                                    'keep *_hltPhase2L3MuonsHcalIso*_*_*', 'keep *_hltPhase2L3MuonsEcalIso*_*_*', 'keep *_hltParticleFlowRecHitHBHE_*_*']
+if opts.testDepthIso == 1:   # producer runs in the release IsoMu24 path right after the release ECAL isolation; decisions unchanged
+    process.muhltDepthIsoTest = cms.EDProducer('MuhltHgcalDepthIso', candidates=cms.InputTag('hltPhase2L3MuonCandidates'), useEt=cms.bool(True),
+        clusters=cms.VInputTag('hltParticleFlowClusterECALUnseeded'), names=cms.vstring('ecal'), drVeto=cms.vdouble(0.), drMax=cms.vdouble(0.3), minEnergy=cms.vdouble(-1.))
+    process.HLT_IsoMu24_FromL1TkMuon.replace(process.hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000, process.hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000 + process.muhltDepthIsoTest)
+    process.out.outputCommands += ['keep *_muhltDepthIsoTest_*_*', 'keep *_hltPhase2L3MuonsEcalIso*_*_*']
 process.outPath = cms.EndPath(process.out)
 process.schedule = cms.Schedule(*([p.muhltFixL1] + keep + [getattr(p, x) for x in REL] + [getattr(p, x) for x in MINE] + [p.outPath]))
 # the GT emulation reads the GMT tracker muons; with fixL1=1 everything that names l1tTkMuonsGmt is pointed to the fixed ones
