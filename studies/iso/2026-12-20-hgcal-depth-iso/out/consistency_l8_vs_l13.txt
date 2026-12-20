@@ -1,0 +1,7 @@
+muons matched 1427 of 3408 3408
+em1 max |diff| GeV 1.1669 n >0.01 1
+em2 max |diff| GeV 0.7472 n >0.01 1
+had total max |diff| GeV 4.2144 n>0.01 1062
+had1 layer13 median 8.52 HAD1 layer8 median 6.81 | had2 l13 0.88 HAD2 l8 2.57
+endcap muons 1119 hadronic total, layer 13 minus layer 8: median 0.0 GeV, 16-84% [-0.148  0.135] | total median 11.11
+relative |diff|/total median 0.0063

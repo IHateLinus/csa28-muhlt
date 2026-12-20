@@ -64,3 +64,13 @@ for veto in (0., 0.05, 0.1):
             so, b = (sig & od).to_numpy(), bkg.to_numpy()
             print(f'| {veto} | {thr} | {"yes" if sub else "no"} | {cp(int(pa[so].sum()), int(so.sum()))} | {cp(int(pa[b].sum()), int(b.sum()))} | '
                   f'{cp(int(pb[so].sum()), int(so.sum()))} | {cp(int(pb[b].sum()), int(b.sum()))} |')
+
+# 4. one sum over a subset of depths (veto 0, no threshold, pileup subtracted), 99% from even events
+print('\n4. Sum over a subset of depths, veto 0, no threshold, pileup subtracted, 99% cut from even events')
+print('| depths | cut (sum / pT) | prompt kept, odd | background kept, all | background kept, all, after track iso < 0.25 |')
+print('|---|---|---|---|---|')
+r = iso(0., 0., True)
+for sub in (['EM1'], ['EM2'], ['HAD1'], ['HAD2'], ['EM1', 'EM2'], ['EM1', 'EM2', 'HAD2'], D):
+    v = r[sub].sum(axis=1); cut = v[sig & ev].quantile(0.99); p = (v <= cut).to_numpy()
+    so, b = (sig & od).to_numpy(), bkg.to_numpy(); bt = (bkg & (m.trkiso < 0.25)).to_numpy()
+    print(f'| {"+".join(sub)} | {cut:.3f} | {cp(int(p[so].sum()), int(so.sum()))} | {cp(int(p[b].sum()), int(b.sum()))} | {cp(int(p[bt].sum()), int(bt.sum()))} |')
