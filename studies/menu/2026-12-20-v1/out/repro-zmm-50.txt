@@ -1,0 +1,14 @@
+== fixL1=0
+events 50
+pSingleTkMuon22                                    stored   33 rerun   33 differ   0 | ours 0
+pDoubleTkMuon15_7                                  stored   10 rerun   10 differ   0 | ours 0
+HLT_IsoMu24_FromL1TkMuon                           stored   26 rerun   16 differ  10 | ours 29
+HLT_Mu37_Mu27_FromL1TkMuon                         stored    8 rerun    8 differ   0 | ours 8
+HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon   stored   10 rerun   10 differ   0 | ours 9
+== fixL1=1
+events 50
+pSingleTkMuon22                                    stored   33 rerun   38 differ   7 | ours 0
+pDoubleTkMuon15_7                                  stored   10 rerun   26 differ  16 | ours 0
+HLT_IsoMu24_FromL1TkMuon                           stored   26 rerun   16 differ  10 | ours 34
+HLT_Mu37_Mu27_FromL1TkMuon                         stored    8 rerun   17 differ   9 | ours 17
+HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon   stored   10 rerun   26 differ  16 | ours 25

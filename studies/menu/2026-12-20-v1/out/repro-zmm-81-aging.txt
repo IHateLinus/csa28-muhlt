@@ -1,0 +1,25 @@
+== fixL1=0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:16.45
+	Maximum resident set size (kbytes): 3844964
+Sun Dec 20 12:39:31 PST 2026 RUN END rc=0
+events 81
+pSingleTkMuon22                                    stored   57 rerun   57 differ   0 | ours 0
+pDoubleTkMuon15_7                                  stored   20 rerun   20 differ   0 | ours 0
+HLT_IsoMu24_FromL1TkMuon                           stored   45 rerun   45 differ   0 | ours 52
+HLT_Mu37_Mu27_FromL1TkMuon                         stored   12 rerun   12 differ   0 | ours 12
+HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon   stored   19 rerun   19 differ   0 | ours 18
+== fixL1=1
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:51.34
+	Maximum resident set size (kbytes): 3835684
+Sun Dec 20 12:39:06 PST 2026 RUN END rc=0
+events 81
+pSingleTkMuon22                                    stored   57 rerun   63 differ   8 | ours 0
+pDoubleTkMuon15_7                                  stored   20 rerun   45 differ  25 | ours 0
+HLT_IsoMu24_FromL1TkMuon                           stored   45 rerun   55 differ  10 | ours 57
+HLT_Mu37_Mu27_FromL1TkMuon                         stored   12 rerun   26 differ  14 | ours 26
+HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon   stored   19 rerun   44 differ  25 | ours 43
+12901 rerun hits 9072 sum 1078.9 stored hits 9072 sum 1078.9 only rerun 0 only stored 0 max dE common 0.0
+12903 rerun hits 9072 sum 1144.0 stored hits 9072 sum 1144.0 only rerun 0 only stored 0 max dE common 0.0
+12904 rerun hits 9072 sum 1111.8 stored hits 9072 sum 1111.8 only rerun 0 only stored 0 max dE common 0.0
+12905 rerun hits 9072 sum 1208.2 stored hits 9072 sum 1208.2 only rerun 0 only stored 0 max dE common 0.0
+12906 rerun hits 9072 sum 1057.6 stored hits 9072 sum 1057.6 only rerun 0 only stored 0 max dE common 0.0

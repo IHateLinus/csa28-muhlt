@@ -1,6 +1,9 @@
 """Menu version 1, check 2 job (20 Dec 2026). NOT CHECKED.
 Base: cmsDriver step2 -s L1P2GT,HLT:75e33 (CMSSW_20_1_0_pre5, era Phase2C26I13M9, D128, auto:phase2_realistic_T35, process MUHLT), in
-/ceph/users/yagil/muhlt/menu-v1/cfg/driver_l1p2gt_hlt.py. The L1 Global Trigger and the HLT are run again from the stored L1 objects.
+/ceph/users/yagil/muhlt/menu-v1/cfg/driver_l1p2gt_hlt_aging1000.py, with
+--customise SLHCUpgradeSimulations/Configuration/aging.customise_aging_1000 as the relval HLT step that made the samples (provenance: es_hardcode
+iLumi 1000, ECAL TL1000 tags; found 20 Dec 12:35 PT when HCAL rechits of the rerun without aging were 0.7 GeV per channel above the stored ones).
+The L1 Global Trigger and the HLT are run again from the stored L1 objects.
 A. Yagil 20 Dec about 12:09 PT, "1. A / 2. agree / skip pilot":
   fixL1=1: the GMT tracker muons are made again with the barrel stub eta fix (as studies/io-match/2026-12-15-release-fixed-l1), and the
            GT and every HLT module that reads l1tTkMuonsGmt read them instead. Release and ours see the same fixed L1.
@@ -17,9 +20,10 @@ S, I, T = VarParsing.multiplicity.singleton, VarParsing.varType.int, VarParsing.
 opts = VarParsing('analysis')
 opts.register('fixL1', 1, S, I, '1 = GT and HLT read the fixed GMT tracker muons')
 opts.register('rootOut', 'out.root', S, T, 'small output')
+opts.register('debugKeep', 0, S, I, '1 = also keep the HCAL rechits, PF clusters and release isolation maps (reproduction debugging)')
 opts.parseArguments()
 sys.argv = sys.argv[:1]   # the driver file parses nothing, keep it from seeing our options
-from driver_l1p2gt_hlt import process
+from driver_l1p2gt_hlt_aging1000 import process
 
 process.source.fileNames = cms.untracked.vstring(opts.inputFiles)
 process.source.inputCommands = cms.untracked.vstring('keep *', 'drop *_hlt*_*_HLT', 'drop *_l1tGTProducer_*_HLT', 'drop *_l1tGTAlgoBlockProducer_*_HLT')
@@ -100,6 +104,9 @@ process.out = cms.OutputModule('PoolOutputModule', fileName=cms.untracked.string
     'drop *', 'keep edmTriggerResults_*_*_*', 'keep *_l1tGTAlgoBlockProducer_*_*', 'keep *_muhltL3Muons_*_*', 'keep *_muhltIso025_*_*',
     'keep *_muhltIso040_*_*', 'keep *_hltPhase2L3Muons_*_*', 'keep *_hltPhase2L3MuonCandidates_*_*', 'keep *_muhltTkMuonsGmtFix_*_*',
     'keep *_hltTriggerSummaryAOD_*_*', 'keep *_genParticles_*_*'))
+if opts.debugKeep == 1:
+    process.out.outputCommands += ['keep *_hltHbhereco_*_*', 'keep *_hltParticleFlowClusterHCAL_*_*', 'keep *_hltParticleFlowClusterHBHE_*_*',
+                                   'keep *_hltPhase2L3MuonsHcalIso*_*_*', 'keep *_hltPhase2L3MuonsEcalIso*_*_*', 'keep *_hltParticleFlowRecHitHBHE_*_*']
 process.outPath = cms.EndPath(process.out)
 process.schedule = cms.Schedule(*([p.muhltFixL1] + keep + [getattr(p, x) for x in REL] + [getattr(p, x) for x in MINE] + [p.outPath]))
 # the GT emulation reads the GMT tracker muons; with fixL1=1 everything that names l1tTkMuonsGmt is pointed to the fixed ones
@@ -110,6 +117,7 @@ if opts.fixL1 == 1:
             continue
         repoint(getattr(process, lab), lab + '.', n)
 print('muhlt fixL1', opts.fixL1, 'repointed', len(n), ':', n)
+process.options.wantSummary = True   # per-module pass counts in the log (TrigReport)
 process.load('FWCore.MessageService.MessageLogger_cfi')
 process.MessageLogger.cerr.FwkReport.reportEvery = 20
 process.prune()
