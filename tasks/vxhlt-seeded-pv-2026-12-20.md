@@ -28,6 +28,9 @@ matched to a generated muon. z of each estimate minus the generated signal z (ge
 | L1 vertex (l1tVertexFinderEmulator) | 2.0 mm | 5.3% | 13.8% | 3.6% | 29.2% |
 | L1 tracker muon z0, scale corrected | 2.3 mm | - | 5.2% | - | 4.5% |
 
+- TTbar (433 events, muons from W and from b decays together): muon track z within 0.1 mm 82.9%, within 1 mm 97.9%, never off by
+  more than 5 mm. Menu vertex within 0.1 mm 98.2%, off by more than 5 mm 0.5%. In busy hard events the sum pT^2 vertex is already
+  right. The seeded vertex matters most in events with little else, such as W and Z.
 - The muon track alone is within 0.5 mm of the signal collision in every event. The menu vertex picks another collision in 3% (Z)
   and 8% (W) of events.
 - Averaging in nearby tracks makes it worse: at PU200 a 1 mm window around the muon holds about 48 tracks, mostly pileup.
@@ -47,6 +50,8 @@ Code and tables: IHateLinus/csa28-muhlt, studies/vertex/2026-12-20-seeded-pv (zp
 6. Time (MTD) as a second coordinate, later.
 
 ## How to judge it
+A. Yagil 20 Dec 14:35 PT, "and we will compare to truth and current menu": every seeded vertex is compared with the generated signal
+vertex (truth) and with the current menu vertex (hltOfflinePrimaryVertices[0]), on the same events.
 The fraction of events where the seeded vertex is the signal collision (for example within 1 mm, and off by more than 5 mm as
 "another collision"), against the menu vertex on the same events. The z resolution when it is right. The effect on each path's
 decisions, release against seeded, in one job.

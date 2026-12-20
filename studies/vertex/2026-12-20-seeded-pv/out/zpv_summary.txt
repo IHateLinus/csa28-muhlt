@@ -1,0 +1,30 @@
+== ZMM: 869 events with an HLT muon pT > 20 GeV, |eta| < 2.4, matched to a generated muon. z - zgen of the signal collision.
+| z estimate | N | half width 16-84% (um) | within 0.1 mm | within 0.5 mm | within 1 mm | off by more than 5 mm |
+|---|---|---|---|---|---|---|
+| L1 tracker muon z0 | 866 | 10492 | 3, 0.3% [0.2, 0.7] | 44, 5.1% [4.3, 5.9] | 76, 8.8% [7.8, 9.8] | 545, 62.9% [61.2, 64.6] |
+| HLT muon track z | 869 | 26 | 846, 97.4% [96.7, 97.9] | 869, 100.0% [99.8, 100.0] | 869, 100.0% [99.8, 100.0] | 0, 0.0% [0.0, 0.2] |
+| muon plus tracks within 1 mm, weighted mean | 869 | 67 | 683, 78.6% [77.1, 80.0] | 864, 99.4% [99.0, 99.7] | 869, 100.0% [99.8, 100.0] | 0, 0.0% [0.0, 0.2] |
+| menu vertex with largest sum pT2 | 869 | 14 | 831, 95.6% [94.8, 96.3] | 837, 96.3% [95.6, 97.0] | 841, 96.8% [96.1, 97.4] | 26, 3.0% [2.4, 3.7] |
+| L1 vertex | 869 | 2039 | 46, 5.3% [4.5, 6.2] | 194, 22.3% [20.9, 23.8] | 371, 42.7% [41.0, 44.4] | 120, 13.8% [12.6, 15.1] |
+median number of tracks in the 1 mm window: 48, median number of menu vertices: 76
+
+== WToMuNu: 360 events with an HLT muon pT > 20 GeV, |eta| < 2.4, matched to a generated muon. z - zgen of the signal collision.
+| z estimate | N | half width 16-84% (um) | within 0.1 mm | within 0.5 mm | within 1 mm | off by more than 5 mm |
+|---|---|---|---|---|---|---|
+| L1 tracker muon z0 | 359 | 11320 | 1, 0.3% [0.0, 0.9] | 13, 3.6% [2.6, 4.9] | 23, 6.4% [5.1, 8.0] | 235, 65.5% [62.8, 68.0] |
+| HLT muon track z | 360 | 28 | 351, 97.5% [96.4, 98.3] | 360, 100.0% [99.5, 100.0] | 360, 100.0% [99.5, 100.0] | 0, 0.0% [0.0, 0.5] |
+| muon plus tracks within 1 mm, weighted mean | 360 | 69 | 265, 73.6% [71.1, 76.0] | 358, 99.4% [98.7, 99.8] | 360, 100.0% [99.5, 100.0] | 0, 0.0% [0.0, 0.5] |
+| menu vertex with largest sum pT2 | 360 | 25 | 319, 88.6% [86.7, 90.3] | 327, 90.8% [89.1, 92.4] | 329, 91.4% [89.7, 92.9] | 30, 8.3% [6.9, 10.0] |
+| L1 vertex | 360 | 4212 | 13, 3.6% [2.6, 4.9] | 56, 15.6% [13.6, 17.7] | 110, 30.6% [28.1, 33.2] | 105, 29.2% [26.7, 31.7] |
+median number of tracks in the 1 mm window: 47, median number of menu vertices: 76
+
+== TTbar: 433 events with an HLT muon pT > 20 GeV, |eta| < 2.4, matched to a generated muon. z - zgen of the signal collision.
+| z estimate | N | half width 16-84% (um) | within 0.1 mm | within 0.5 mm | within 1 mm | off by more than 5 mm |
+|---|---|---|---|---|---|---|
+| L1 tracker muon z0 | 431 | 10974 | 7, 1.6% [1.0, 2.5] | 21, 4.9% [3.8, 6.1] | 38, 8.8% [7.4, 10.4] | 264, 61.3% [58.8, 63.7] |
+| HLT muon track z | 433 | 38 | 359, 82.9% [80.9, 84.7] | 413, 95.4% [94.1, 96.4] | 424, 97.9% [97.0, 98.6] | 0, 0.0% [0.0, 0.4] |
+| muon plus tracks within 1 mm, weighted mean | 433 | 62 | 359, 82.9% [80.9, 84.7] | 423, 97.7% [96.7, 98.4] | 426, 98.4% [97.5, 99.0] | 0, 0.0% [0.0, 0.4] |
+| menu vertex with largest sum pT2 | 433 | 9 | 425, 98.2% [97.3, 98.8] | 427, 98.6% [97.8, 99.2] | 430, 99.3% [98.6, 99.7] | 2, 0.5% [0.2, 1.1] |
+| L1 vertex | 433 | 855 | 39, 9.0% [7.6, 10.6] | 189, 43.6% [41.2, 46.1] | 322, 74.4% [72.1, 76.5] | 5, 1.2% [0.7, 1.9] |
+median number of tracks in the 1 mm window: 78, median number of menu vertices: 77
+
