@@ -1,0 +1,1 @@
+Go: A. Yagil, 19 Dec 16:37 PT, "ok", for PF calorimeter isolation production pf-calo-iso-v1 (150 one-thread jobs over ZMM, W, ttbar, MinBias, BsToMuMu, 40 in parallel or fewer)

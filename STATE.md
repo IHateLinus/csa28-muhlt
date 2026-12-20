@@ -1,6 +1,6 @@
 # muhlt STATE
 
-Last updated 19 Dec 2026 14:24 PT.
+Last updated 19 Dec 2026 16:40 PT.
 
 muhlt is A. Yagil's redesign of the CMS HLT muon reconstruction after Run 3. The current design and its numbers are in DESIGN.md. The session rules are in ~/csa28/muhlt/CLAUDE.md. The full STATE as it stood on 19 Dec 12:42 PT is in STATE-history.md, unchanged. A new session starts here.
 
@@ -22,6 +22,7 @@ His words, "1. yes for now. / 3. store iso for all muons / 4.take the logs out /
 - Calorimeter isolation uses HLT PF, which runs after the muon path. This replaces towers and TOCLUS of 12:53 PT. My reading, his to correct, neutral PF candidates (photons, neutral hadrons) in cone 0.3 with a pileup correction, added to the track isolation.
 - Then GEM and the rest of the DESIGN.md order.
 - 19 Dec, read 14:23 PT, "c", answering the hot-spot options of 14:13 PT. Option C, track pT used when a track is found, and a tracker track required at |eta| >= 1.5. Measured above 10 GeV only: gun 2590 of 2806 kept, MinBias 39 to 13 candidates (NOT CHECKED, studies/io-match/2026-12-19-hotspots/out/ptagree.log). In DESIGN.md item 4. The displaced and combined tables of DESIGN.md are from before it and need a rerun. The PF production (105 jobs) has no go yet.
+- 19 Dec, read 16:37 PT, "ok", answering "Can I start the production of 150 one-thread jobs over the five samples (about 3 CPU hours), at most 40 at a time?". Go line in messages/to-cc/go-pf-calo-iso-v1.txt. Started 16:38 PT into /ceph/users/yagil/muhlt/pf-calo-iso-v1/<sample>/ (one NanoAOD table file and one log per RAW file, run_all.sh runs 40 in parallel). The rerun of release HLT PF with aging 1000 (as the samples) reproduces stored rho, PF MET and sum Et exactly in 10 ZMM events, and the release iso decisions 152 of 152 in the pilot (studies/iso/2026-12-19-pf-calo-iso/out/check_*.log). Note, the probe-v15 ntuples were made without aging, which should not matter for tracks (not checked).
 
 ## Open
 1. MinBias displaced candidates without L1 above 10 GeV (point 3 of reviews/check-grey2-2026-12-19). Looked at 19 Dec, NOT CHECKED, studies/io-match/2026-12-19-hotspots. 32 of 39 are soft in-time pileup muons (1 to 3 GeV, from pion and kaon decays) given 10 to 250 GeV by our standalone fit, nearly all at |eta| 1.5 to 2.4. They repeat because the same pileup collisions are mixed into several MinBias events (also seen 14 Dec, studies/io-match/2026-12-14-duplicates-pureuse, 500 MinBias events form 445 linked groups). So MinBias events are not independent. Open, what to do about the high pT given to these muons.

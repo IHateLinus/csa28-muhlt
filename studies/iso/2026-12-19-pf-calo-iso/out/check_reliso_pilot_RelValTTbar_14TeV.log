@@ -1,0 +1,23 @@
+event 2805 hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41    muon pT 66.9  ours 0.017 -> True  release True
+event 2805 hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40    muon pT 66.9  ours 0.000 -> True  release True
+event 2805 hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70   muon pT 66.9  ours 1.306 -> True  release True
+event 2816 hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41    muon pT 77.7  ours 0.000 -> True  release True
+event 2816 hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40    muon pT 77.7  ours 0.000 -> True  release True
+event 2816 hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70   muon pT 77.7  ours 0.915 -> True  release True
+event 2820 hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41    muon pT 43.7  ours 0.150 -> True  release True
+event 2820 hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40    muon pT 43.7  ours 0.094 -> True  release True
+event 2820 hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70   muon pT 43.7  ours 0.045 -> True  release True
+event 2827 hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41    muon pT 30.0  ours 0.032 -> True  release True
+event 2827 hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40    muon pT 30.0  ours 0.000 -> True  release True
+event 2827 hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70   muon pT 30.0  ours 1.532 -> True  release True
+event 2829 hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41    muon pT 59.2  ours 0.090 -> True  release True
+event 2829 hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40    muon pT 59.2  ours 0.060 -> True  release True
+event 2829 hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70   muon pT 59.2  ours 0.000 -> True  release True
+event 2837 hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41    muon pT 61.0  ours 0.000 -> True  release True
+event 2837 hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40    muon pT 61.0  ours 0.000 -> True  release True
+event 2837 hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70   muon pT 61.0  ours 1.067 -> True  release True
+event 2840 hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41    muon pT 81.4  ours 0.057 -> True  release True
+event 2840 hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40    muon pT 81.4  ours 0.013 -> True  release True
+event 2840 hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70   muon pT 81.4  ours 0.084 -> True  release True
+decisions compared 21, different 0
+END ok

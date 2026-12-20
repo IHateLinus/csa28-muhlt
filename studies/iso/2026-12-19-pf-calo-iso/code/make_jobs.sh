@@ -3,7 +3,7 @@
 # (/ceph/users/yagil/muhlt/probe-v15-prod-v1/<sample>/*.sh). usage: make_jobs.sh <outdir> <maxEvents> [one]  ("one" = first file per sample)
 OUT=$1; N=$2; ONE=$3
 CFG=/home/users/yagil/csa28/exchange/muhlt/studies/iso/2026-12-19-pf-calo-iso/code/pf_cfg.py
-for S in RelValZMM_14 RelValWToMuNu_14TeV RelValTTbar_14TeV RelValMinBias_14TeV; do
+for S in RelValZMM_14 RelValWToMuNu_14TeV RelValTTbar_14TeV RelValMinBias_14TeV RelValBsToMuMu_14TeV; do
   mkdir -p $OUT/$S
   for sh in /ceph/users/yagil/muhlt/probe-v15-prod-v1/$S/*.sh; do
     in=$(grep -o 'inputFiles=file:[^ ]*' $sh | head -1)
