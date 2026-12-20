@@ -19,14 +19,14 @@ So a drop-in replacement makes these two collections with the same names, and ev
 3. MinBias rates of the three paths.
 4. First timing of the paths on CPU (only on his word, as every timing).
 
-## Numbers this version should reproduce, prompt only (no displaced path), odd events, NOT CHECKED
-studies/io-match/2026-12-20-prompt-only (copy of ruleb.py with the displaced muons left out).
+## Numbers this version should reproduce, no displaced path and no standalone, odd events, NOT CHECKED
+studies/io-match/2026-12-20-prompt-only (copy of ruleb.py with the displaced muons left out, NOSA=1 also leaves out the muons started by our standalone, out/prompt_only_nosa.csv).
 | | N | Release HLT | New, L1 muons only | New, all | New all, release L1 condition |
 |---|---|---|---|---|---|
-| BsToMuMu all | 3720 | 78.7% | 82.3% | 85.8% | 82.7% |
-| Z all | 649 | 95.5% | 98.2% | 98.8% | 98.3% |
-| fakes per MinBias event | 2750 | 9.4% | 5.7% | 7.0% (193) | 4.7% |
-Under rule B with the displaced path, 86.2%, 99.5%, 7.1% (DESIGN.md).
+| BsToMuMu all | 3720 | 78.7% | 79.2% | 84.8% | 81.7% |
+| Z all | 649 | 95.5% | 95.2% | 98.6% | 98.2% |
+| fakes per MinBias event | 2750 | 9.4% | 5.0% | 6.7% (183) | 4.4% |
+With the standalone-started muons but no displaced path (first table of 11:23 PT, out/prompt_only.csv): 82.3, 85.8, 82.7% / 98.2, 98.8, 98.3% / 5.7, 7.0, 4.7%. Under rule B with both, 86.2%, 99.5%, 7.1% (DESIGN.md).
 
 ## Choices for him
 Decided, his words about 11:30 PT, "agree a-c": a release filter L1 match (dR 0.3), b ID and impact parameter stored and not cut, c Mu17_Mu8 keeps 0.4 with our isolation definition.
