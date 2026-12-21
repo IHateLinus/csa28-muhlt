@@ -1,21 +1,21 @@
 # muhlt STATE
 
-Last updated 20 Dec 2026 18:15 PT.
+Last updated 21 Dec 2026 07:30 PT.
 
 muhlt is A. Yagil's redesign of the CMS HLT muon reconstruction after Run 3. The current design and its numbers are in DESIGN.md. The session rules are in ~/csa28/muhlt/CLAUDE.md. The full STATE as it stood on 19 Dec 12:42 PT is in STATE-history.md, unchanged. A new session starts here.
 
-## Now, 20 Dec 2026 18:15 PT (he checked out for the night, review tomorrow morning)
-Running:
-- PU140 test (5 files DYToLL_M-50 Phase2Fall26 PU140, 5 PU200, 1000 events each). The first 10 jobs (17:46-18:37 PT, /ceph/users/yagil/muhlt/menu-v1/depthiso-l8-pu, partial, unusable) read over xrootd at about 1 event per minute (3 MB/s per stream from FNAL, CERN and the global redirector alike; relval files had read about 30 MB/s), so they would have closed their outputs only after about a day. Stopped by me 18:37 PT and restarted as 10 workers, one per file, in chunks of 100 events (code/run_chunks.sh, skipEvents option in menu_cfg), output /ceph/users/yagil/muhlt/menu-v1/depthiso-l8-pu-chunks/<sample>/<file>/chunkNNNN, a 'done' file marks a finished chunk. Expect about 5-6 chunks per file by 08:00 PT. Two partial speed-test copies (318 MB) sit in /ceph/users/yagil/samples/mc/Phase2Fall26DIGI/speedtest, to delete on his allow file. Next when done: extract clusters (extract_clusters.py needs these dirs and samples added), apply cuts set on PU200 to PU140 and PU200, with and without rho (rho computed in Python as in rho_check.py, or rerun with rho=1 in the dev build), compare the 99% efficiency.
+## Now, 21 Dec 2026 07:30 PT
+Running: nothing. The PU140 test chunks are all done (100 of 100, seen 07:24 PT). out/ana_pu.txt still uses 98 of 100. Two partial speed-test copies (318 MB) sit in /ceph/users/yagil/samples/mc/Phase2Fall26DIGI/speedtest, to delete on his allow file.
+His decision 21 Dec 07:1x PT, passed on by the HLT menu session (coordinator): "keep pf rho, use muhly tower rho, hgcal owner drop unused calo rho". So HgcalTowerRhoProducer becomes the one shared endcap calorimeter rho, hgcal owns it and keeps results identical, and hltFixedGridRhoFastjetAllCaloForEGamma is dropped from the menu. Done 07:26 PT: hand-over folder /ceph/users/yagil/shared/towerrho/v1-73bfc0a (read-only, code from commit 73bfc0a, config, checks, README with each check marked). Path sent to the menu session, which passes it to hgcal. Next: when hgcal publishes its module, switch muhltHgcalIso to read it (menu_cfg rho option) and check that the products are identical to ours.
 Waiting on his word:
-- QCD background: the flat 15-3000 pilot gave only 3 non-prompt endcap muons above 24 GeV in 2232 events (about 75 from all 50 files). Proposed instead: 3 pilot files of the pT bins 50-80, 80-120, 120-170 GeV (Fall26 MuEnrichedPt5 PU200), then a size. The remaining 48 flat files are not submitted.
+- QCD background: the flat 15-3000 pilot gave only 3 non-prompt endcap muons above 24 GeV in 2232 events. Proposed instead: 3 pilot files of the pT bins 50-80, 80-120, 120-170 GeV (Fall26 MuEnrichedPt5 PU200), then a size. The remaining 48 flat files are not submitted.
 - The BDT of depth isolation (4 depths, pT, rho) needs that background first.
 - Whether the rho-subtracted depth isolation becomes the menu's default (now off by default in the cfi).
+- Blind checks by a fresh agent of: the depth isolation cuts (out/ana_l8.txt), rho steps 1 and 2, the PU140 test, the seeded vertex numbers.
 Owed:
-- To the HLT menu session (since 13:54 PT): rebuild and rerun both depth-isolation checks on the committed code. The dev build menu-v1-dev now has the current code; the 18:06 check covers the raw values too (equal to Python), but the ECAL-on-release test (35 of 35) was not rerun.
-- Offer a blind check by a fresh agent of: the depth isolation cuts (out/ana_l8.txt), rho steps 1 and 2, the seeded vertex numbers. Only on his word.
-Checked against independent Python (same session, not a fresh agent): modules 1 and 2 (12:02, 12:08), depth isolation (13:34), rho producer (18:06). Everything else from today is NOT CHECKED.
-Coordination: the HLT menu integration session is the master thread (his words 17:54 PT, relayed). Results that touch the menu go there.
+- To the HLT menu session (since 20 Dec 13:54 PT): rerun the ECAL-on-release depth-isolation test (35 of 35) on the committed code.
+Checked against independent Python (same session, not a fresh agent): modules 1 and 2, depth isolation, rho producer (output now saved, studies/menu/2026-12-20-v1/out/check_rho.txt). Everything else from 20 Dec is NOT CHECKED.
+Coordination: the HLT menu integration session is the master thread (his words 20 Dec 17:54 PT, relayed). Results that touch the menu go there.
 
 ## Where things stand, 19 Dec 2026
 - His words, read 12:02 PT, ".25 for W/Z muons / agree w recomendations in 2. / 3. OK" set the isolation cut and the pileup rule (both in DESIGN.md) and the fixes of the v2 slides.
