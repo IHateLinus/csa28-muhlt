@@ -1,0 +1,462 @@
+
+== event 4996 LOST, no general track: gen pT 63.5 eta +1.436 phi +0.381 vz -1.51 | first pixel vertices z -1.51, -0.50, -0.45
+  pixel tracks                   none within 0.01 (nearest 0.155)
+  initial step, before network   none within 0.01 (nearest 0.155)
+  initial step, high purity      none within 0.01 (nearest 0.155)
+  general                        none within 0.01 (nearest 0.155)
+  release L1-seeded pixel        dR 0.0002 pT   75.0 chi2/ndof  0.01 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0000 pT   64.9 chi2/ndof  0.77 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.716)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0000 pT   64.9 chi2/ndof  0.77 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXF1 PXF1 TOB1 TOB1 TOB2 TOB2 TOB3 TID1 TID1 TID2 TID2 TID3 TID3
+
+== event 5945 other: gen pT 23.9 eta -0.242 phi +0.966 vz -7.96 | first pixel vertices z -7.96, +5.66, +1.81
+  pixel tracks                   dR 0.0002 pT   24.2 chi2/ndof  1.04 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0002 pT   23.8 chi2/ndof  0.97 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | network score 0.670
+  initial step, high purity      dR 0.0002 pT   23.8 chi2/ndof  0.97 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0002 pT   23.8 chi2/ndof  0.97 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0006 pT   23.2 chi2/ndof  0.41 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0002 pT   23.8 chi2/ndof  0.98 pixel layers 4 outer layers 6 lost inside 1 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.010)
+  release outside-in             dR 0.0002 pT   24.0 chi2/ndof  0.96 pixel layers 4 outer layers 5 lost inside 0 missing inner 0
+  release merged                 dR 0.0002 pT   23.8 chi2/ndof  0.98 pixel layers 4 outer layers 6 lost inside 1 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB2 TOB2 TOB2 TOB2 TOB3 TOB3 TOB4x TOB4 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 5990 LOST, no general track: gen pT 30.7 eta -1.422 phi -0.591 vz +5.39 | first pixel vertices z +0.21, +5.39, +1.87
+  pixel tracks                   none within 0.01 (nearest 0.037)
+  initial step, before network   none within 0.01 (nearest 0.037)
+  initial step, high purity      none within 0.01 (nearest 0.037)
+  general                        none within 0.01 (nearest 0.037)
+  release L1-seeded pixel        dR 0.0005 pT   24.3 chi2/ndof  0.01 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        none within 0.01 (nearest 0.037)
+  release iter2 L1-seeded        dR 0.0002 pT   30.6 chi2/ndof  0.95 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0002 pT   30.6 chi2/ndof  0.95 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXF1 PXF1 TOB1 TOB2 TOB2 TOB3 TOB3 TID1 TID1 TID2 TID2 TID2 TID2 TID3 TID3
+
+== event 8283 other: gen pT 26.7 eta -1.310 phi +1.996 vz +3.30 | first pixel vertices z +3.30, -1.62, +4.40
+  pixel tracks                   dR 0.0003 pT   26.4 chi2/ndof  0.91 pixel layers 3 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0002 pT   26.0 chi2/ndof  2.28 pixel layers 3 outer layers 6 lost inside 0 missing inner 0 | network score 0.559
+  initial step, high purity      dR 0.0002 pT   26.0 chi2/ndof  2.28 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0002 pT   26.0 chi2/ndof  2.28 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        none within 0.01 (nearest 9.000)
+  release iter0 L1-seeded        none within 0.01 (nearest 9.000)
+  release iter2 L1-seeded        dR 0.0002 pT   26.2 chi2/ndof  1.88 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             dR 0.0003 pT   25.8 chi2/ndof  1.46 pixel layers 3 outer layers 4 lost inside 1 missing inner 0
+  release merged                 dR 0.0002 pT   26.2 chi2/ndof  1.88 pixel layers 3 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TID1 TID1 TID2 TID2
+
+== event 4805 other: gen pT 39.8 eta -0.690 phi -1.674 vz +0.66 | first pixel vertices z +0.66, -1.80, -6.13
+  pixel tracks                   dR 0.0004 pT   38.5 chi2/ndof  1.36 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0001 pT   40.2 chi2/ndof  0.74 pixel layers 3 outer layers 4 lost inside 2 missing inner 0 | network score 0.631
+  initial step, high purity      dR 0.0001 pT   40.2 chi2/ndof  0.74 pixel layers 3 outer layers 4 lost inside 2 missing inner 0
+  general                        dR 0.0001 pT   40.2 chi2/ndof  0.74 pixel layers 3 outer layers 4 lost inside 2 missing inner 0
+  release L1-seeded pixel        dR 0.0005 pT   52.3 chi2/ndof  1.70 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0001 pT   40.2 chi2/ndof  1.20 pixel layers 3 outer layers 6 lost inside 1 missing inner 0
+  release iter2 L1-seeded        dR 0.0001 pT   40.2 chi2/ndof  1.20 pixel layers 3 outer layers 6 lost inside 1 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0001 pT   40.2 chi2/ndof  1.20 pixel layers 3 outer layers 6 lost inside 1 missing inner 0 | hits PXB1 PXB2 PXB3x PXB4 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 4805 other: gen pT 42.9 eta -0.187 phi +1.432 vz +0.66 | first pixel vertices z +0.66, -1.80, -6.13
+  pixel tracks                   dR 0.0002 pT   41.7 chi2/ndof  0.70 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0000 pT   42.4 chi2/ndof  0.82 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | network score 0.685
+  initial step, high purity      dR 0.0000 pT   42.4 chi2/ndof  0.82 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0000 pT   42.4 chi2/ndof  0.82 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0009 pT   42.2 chi2/ndof  0.14 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0000 pT   42.4 chi2/ndof  0.78 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.059)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0000 pT   42.4 chi2/ndof  0.78 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 4811 other: gen pT 39.9 eta -1.573 phi -1.915 vz -6.24 | first pixel vertices z -6.24, +1.65, +4.71
+  pixel tracks                   dR 0.0001 pT   40.7 chi2/ndof  0.78 pixel layers 4 outer layers 2 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0000 pT   40.3 chi2/ndof  0.87 pixel layers 4 outer layers 5 lost inside 0 missing inner 0 | network score 0.679
+  initial step, high purity      dR 0.0000 pT   40.3 chi2/ndof  0.87 pixel layers 4 outer layers 5 lost inside 0 missing inner 0
+  general                        dR 0.0000 pT   40.3 chi2/ndof  0.87 pixel layers 4 outer layers 5 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0003 pT   35.7 chi2/ndof  0.01 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0000 pT   40.3 chi2/ndof  0.87 pixel layers 4 outer layers 5 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.043)
+  release outside-in             none within 0.01 (nearest 3.265)
+  release merged                 dR 0.0000 pT   40.3 chi2/ndof  0.87 pixel layers 4 outer layers 5 lost inside 0 missing inner 0 | hits PXB1 PXF1 PXF1 PXF2 PXF3 TOB1 TOB1 TOB2 TOB2 TID1 TID1 TID2 TID2 TID3 TID3 TID4 TID4
+
+== event 4811 other: gen pT 36.3 eta -0.269 phi +1.174 vz -6.24 | first pixel vertices z -6.24, +1.65, +4.71
+  pixel tracks                   dR 0.0001 pT   35.4 chi2/ndof  0.56 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0001 pT   36.1 chi2/ndof  1.04 pixel layers 3 outer layers 6 lost inside 0 missing inner 0 | network score 0.666
+  initial step, high purity      dR 0.0001 pT   36.1 chi2/ndof  1.04 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0001 pT   36.1 chi2/ndof  1.04 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0004 pT   33.9 chi2/ndof  0.14 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0002 pT   36.0 chi2/ndof  1.01 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.013)
+  release outside-in             none within 0.01 (nearest 0.151)
+  release merged                 dR 0.0002 pT   36.0 chi2/ndof  1.01 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 4877 other: gen pT 37.0 eta -2.364 phi +1.166 vz -4.74 | first pixel vertices z -4.74, +2.82, -0.15
+  pixel tracks                   dR 0.0005 pT   39.7 chi2/ndof  0.56 pixel layers 7 outer layers 0 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0003 pT   36.2 chi2/ndof  1.09 pixel layers 7 outer layers 3 lost inside 0 missing inner 0 | network score 0.698
+  initial step, high purity      dR 0.0003 pT   36.2 chi2/ndof  1.09 pixel layers 7 outer layers 3 lost inside 0 missing inner 0
+  general                        dR 0.0003 pT   36.2 chi2/ndof  1.09 pixel layers 7 outer layers 3 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0036 pT   22.4 chi2/ndof  0.11 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        none within 0.01 (nearest 2.373)
+  release iter2 L1-seeded        dR 0.0003 pT   36.4 chi2/ndof  1.27 pixel layers 7 outer layers 2 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 3.135)
+  release merged                 dR 0.0003 pT   36.4 chi2/ndof  1.27 pixel layers 7 outer layers 2 lost inside 0 missing inner 0 | hits PXB1 PXF1 PXF2 PXF3 PXF3 PXF3 PXF4 PXF4 PXF5 PXF6 PXF6 TID2 TID2 TID2 TID2 TID3 TID3 TID4 TID4 TID4 TID4 TID5 TID5
+
+== event 4877 LOST, no general track: gen pT 34.4 eta -1.370 phi -2.123 vz -4.74 | first pixel vertices z -4.74, +2.82, -0.15
+  pixel tracks                   none within 0.01 (nearest 0.136)
+  initial step, before network   none within 0.01 (nearest 0.136)
+  initial step, high purity      none within 0.01 (nearest 0.136)
+  general                        none within 0.01 (nearest 0.136)
+  release L1-seeded pixel        none within 0.01 (nearest 1.010)
+  release iter0 L1-seeded        none within 0.01 (nearest 1.081)
+  release iter2 L1-seeded        none within 0.01 (nearest 3.154)
+  release outside-in             dR 0.0002 pT   33.6 chi2/ndof  0.74 pixel layers 3 outer layers 5 lost inside 0 missing inner 0
+  release merged                 dR 0.0002 pT   33.6 chi2/ndof  0.74 pixel layers 3 outer layers 5 lost inside 0 missing inner 0 | hits PXB1 PXF1 PXF2 TOB1 TOB2 TOB3 TID1 TID2
+
+== event 3275 other: gen pT 52.6 eta +0.044 phi +2.180 vz -13.02 | first pixel vertices z +2.38, +4.18, +2.04
+  pixel tracks                   none within 0.01 (nearest 0.176)
+  initial step, before network   dR 0.0006 pT   51.8 chi2/ndof  0.64 pixel layers 3 outer layers 6 lost inside 0 missing inner 0 | network score 0.689
+  initial step, high purity      dR 0.0006 pT   51.8 chi2/ndof  0.64 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0006 pT   51.8 chi2/ndof  0.64 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        none within 0.01 (nearest 2.763)
+  release iter0 L1-seeded        none within 0.01 (nearest 2.764)
+  release iter2 L1-seeded        dR 0.0006 pT   51.8 chi2/ndof  0.61 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0006 pT   51.8 chi2/ndof  0.61 pixel layers 3 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB4 TOB1 TOB1 TOB2 TOB2 TOB2 TOB2 TOB3 TOB3 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6 TOB6 TOB6
+
+== event 3275 LOST, no general track: gen pT 34.1 eta -0.791 phi -0.751 vz -13.02 | first pixel vertices z +2.38, +4.18, +2.04
+  pixel tracks                   none within 0.01 (nearest 0.081)
+  initial step, before network   none within 0.01 (nearest 0.081)
+  initial step, high purity      none within 0.01 (nearest 0.081)
+  general                        none within 0.01 (nearest 0.081)
+  release L1-seeded pixel        none within 0.01 (nearest 1.724)
+  release iter0 L1-seeded        none within 0.01 (nearest 1.724)
+  release iter2 L1-seeded        dR 0.0002 pT   33.6 chi2/ndof  0.82 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0002 pT   33.6 chi2/ndof  0.82 pixel layers 3 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXF1 TOB1 TOB1 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 4173 other: gen pT 29.2 eta -0.573 phi +0.818 vz -3.44 | first pixel vertices z -3.44, -2.14, -0.60
+  pixel tracks                   dR 0.0004 pT   29.1 chi2/ndof  0.78 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0003 pT   29.5 chi2/ndof  0.91 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | network score 0.679
+  initial step, high purity      dR 0.0003 pT   29.5 chi2/ndof  0.91 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0003 pT   29.5 chi2/ndof  0.91 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        none within 0.01 (nearest 2.989)
+  release iter0 L1-seeded        none within 0.01 (nearest 2.986)
+  release iter2 L1-seeded        dR 0.0003 pT   29.5 chi2/ndof  0.92 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0003 pT   29.5 chi2/ndof  0.92 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB2 TOB2 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 4173 other: gen pT 31.0 eta +1.491 phi -3.014 vz -3.44 | first pixel vertices z -3.44, -2.14, -0.60
+  pixel tracks                   dR 0.0002 pT   28.4 chi2/ndof  1.71 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0002 pT   28.1 chi2/ndof  2.39 pixel layers 4 outer layers 3 lost inside 0 missing inner 0 | network score 0.417
+  initial step, high purity      dR 0.0002 pT   28.1 chi2/ndof  2.39 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  general                        dR 0.0002 pT   28.1 chi2/ndof  2.39 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0003 pT   32.7 chi2/ndof  0.05 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0001 pT   31.0 chi2/ndof  0.52 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.053)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0001 pT   31.0 chi2/ndof  0.52 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXF1 TOB1 TOB1 TOB2 TOB2 TOB3 TID1 TID1 TID2 TID2 TID3 TID3 TID4 TID4
+
+== event 4197 LOST, no general track: gen pT 35.7 eta -1.063 phi +1.948 vz +3.81 | first pixel vertices z +3.80, +3.81, +1.92
+  pixel tracks                   dR 0.0018 pT   27.7 chi2/ndof  3.97 pixel layers 3 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0033 pT   25.3 chi2/ndof  2.28 pixel layers 1 outer layers 3 lost inside 0 missing inner 3 | network score 0.303
+  initial step, high purity      none within 0.01 (nearest 0.167)
+  general                        none within 0.01 (nearest 0.167)
+  release L1-seeded pixel        none within 0.01 (nearest 0.014)
+  release iter0 L1-seeded        dR 0.0001 pT   35.5 chi2/ndof  0.99 pixel layers 4 outer layers 5 lost inside 1 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.028)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0001 pT   35.5 chi2/ndof  0.99 pixel layers 4 outer layers 5 lost inside 1 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1x TOB2 TOB2 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TID1 TID1
+
+== event 7615 LOST, no general track: gen pT 122.4 eta +1.252 phi -2.425 vz +5.35 | first pixel vertices z +5.36, +0.27, +0.00
+  pixel tracks                   none within 0.01 (nearest 0.024)
+  initial step, before network   none within 0.01 (nearest 0.025)
+  initial step, high purity      none within 0.01 (nearest 0.025)
+  general                        none within 0.01 (nearest 0.025)
+  release L1-seeded pixel        none within 0.01 (nearest 1.881)
+  release iter0 L1-seeded        none within 0.01 (nearest 1.882)
+  release iter2 L1-seeded        none within 0.01 (nearest 0.013)
+  release outside-in             dR 0.0001 pT  125.0 chi2/ndof  0.66 pixel layers 2 outer layers 6 lost inside 0 missing inner 0
+  release merged                 dR 0.0001 pT  125.0 chi2/ndof  0.66 pixel layers 2 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXF1 TOB1 TOB2 TOB3 TOB4 TID1 TID2
+
+== event 3485 other: gen pT 45.3 eta -1.260 phi -1.230 vz +1.37 | first pixel vertices z +1.36, -1.07, -7.32
+  pixel tracks                   dR 0.0002 pT   46.2 chi2/ndof  0.57 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0001 pT   46.1 chi2/ndof  0.61 pixel layers 3 outer layers 6 lost inside 1 missing inner 0 | network score 0.690
+  initial step, high purity      dR 0.0001 pT   46.1 chi2/ndof  0.61 pixel layers 3 outer layers 6 lost inside 1 missing inner 0
+  general                        dR 0.0001 pT   46.1 chi2/ndof  0.61 pixel layers 3 outer layers 6 lost inside 1 missing inner 0
+  release L1-seeded pixel        dR 0.0001 pT   43.6 chi2/ndof  0.14 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0001 pT   46.2 chi2/ndof  0.71 pixel layers 4 outer layers 6 lost inside 1 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 1.642)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0001 pT   46.2 chi2/ndof  0.71 pixel layers 4 outer layers 6 lost inside 1 missing inner 0 | hits PXB1 PXB2 PXB3 PXF1 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4x TOB4 TID1 TID1 TID1 TID1 TID2 TID2
+
+== event 3485 LOST, no general track: gen pT 45.3 eta -1.001 phi +1.994 vz +1.37 | first pixel vertices z +1.36, -1.07, -7.32
+  pixel tracks                   none within 0.01 (nearest 0.051)
+  initial step, before network   none within 0.01 (nearest 0.052)
+  initial step, high purity      none within 0.01 (nearest 0.052)
+  general                        none within 0.01 (nearest 0.052)
+  release L1-seeded pixel        none within 0.01 (nearest 1.445)
+  release iter0 L1-seeded        none within 0.01 (nearest 1.444)
+  release iter2 L1-seeded        dR 0.0005 pT   45.3 chi2/ndof  0.93 pixel layers 3 outer layers 5 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0005 pT   45.3 chi2/ndof  0.93 pixel layers 3 outer layers 5 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 TOB1 TOB1 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5
+
+== event 4234 other: gen pT 46.9 eta +2.188 phi -0.332 vz -3.58 | first pixel vertices z -3.58, +4.30, +2.01
+  pixel tracks                   dR 0.0003 pT   56.8 chi2/ndof  0.53 pixel layers 6 outer layers 1 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0001 pT   49.2 chi2/ndof  0.95 pixel layers 6 outer layers 4 lost inside 0 missing inner 0 | network score 0.682
+  initial step, high purity      dR 0.0001 pT   49.2 chi2/ndof  0.95 pixel layers 6 outer layers 4 lost inside 0 missing inner 0
+  general                        dR 0.0001 pT   49.2 chi2/ndof  0.95 pixel layers 6 outer layers 4 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0024 pT   65.2 chi2/ndof  0.18 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0001 pT   48.7 chi2/ndof  1.11 pixel layers 6 outer layers 4 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 2.667)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0001 pT   48.7 chi2/ndof  1.11 pixel layers 6 outer layers 4 lost inside 0 missing inner 0 | hits PXB1 PXF1 PXF2 PXF3 PXF4 PXF5 TOB1 TOB1 TID1 TID1 TID2 TID2 TID3 TID3 TID4 TID4 TID5 TID5
+
+== event 4234 other: gen pT 46.9 eta +1.991 phi +2.810 vz -3.58 | first pixel vertices z -3.58, +4.30, +2.01
+  pixel tracks                   dR 0.0000 pT   43.8 chi2/ndof  0.74 pixel layers 6 outer layers 1 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0001 pT   45.1 chi2/ndof  0.88 pixel layers 5 outer layers 4 lost inside 0 missing inner 1 | network score 0.683
+  initial step, high purity      dR 0.0001 pT   45.1 chi2/ndof  0.88 pixel layers 5 outer layers 4 lost inside 0 missing inner 1
+  general                        dR 0.0001 pT   45.1 chi2/ndof  0.88 pixel layers 5 outer layers 4 lost inside 0 missing inner 1
+  release L1-seeded pixel        dR 0.0013 pT 10000.0 chi2/ndof  0.43 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0001 pT   45.1 chi2/ndof  0.79 pixel layers 6 outer layers 4 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.030)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0001 pT   45.1 chi2/ndof  0.79 pixel layers 6 outer layers 4 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXF1 PXF2 PXF3 PXF3 PXF4 TOB1 TOB1 TOB1 TOB1 TID1 TID1 TID2 TID2 TID3 TID3 TID4 TID4 TID5 TID5 TID5 TID5
+
+== event 4728 LOST, no general track: gen pT 35.3 eta +0.546 phi +0.419 vz +2.64 | first pixel vertices z +2.64, +0.91, -3.52
+  pixel tracks                   dR 0.0002 pT   34.2 chi2/ndof  0.10 pixel layers 3 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0003 pT   34.1 chi2/ndof  0.44 pixel layers 3 outer layers 1 lost inside 0 missing inner 0 | network score 0.252
+  initial step, high purity      none within 0.01 (nearest 0.040)
+  general                        none within 0.01 (nearest 0.040)
+  release L1-seeded pixel        none within 0.01 (nearest 2.162)
+  release iter0 L1-seeded        none within 0.01 (nearest 2.182)
+  release iter2 L1-seeded        dR 0.0002 pT   35.0 chi2/ndof  0.72 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0002 pT   35.0 chi2/ndof  0.72 pixel layers 3 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 4728 other: gen pT 41.7 eta -0.595 phi -2.497 vz +2.64 | first pixel vertices z +2.64, +0.91, -3.52
+  pixel tracks                   dR 0.0003 pT   40.5 chi2/ndof  0.89 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0001 pT   41.9 chi2/ndof  0.94 pixel layers 3 outer layers 6 lost inside 0 missing inner 0 | network score 0.674
+  initial step, high purity      dR 0.0001 pT   41.9 chi2/ndof  0.94 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0001 pT   41.9 chi2/ndof  0.94 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0003 pT   46.1 chi2/ndof  0.14 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        none within 0.01 (nearest 3.065)
+  release iter2 L1-seeded        dR 0.0001 pT   41.8 chi2/ndof  0.91 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0001 pT   41.8 chi2/ndof  0.91 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 14909 other: gen pT 31.7 eta +2.181 phi -2.426 vz -2.37 | first pixel vertices z -2.37, -0.98, -0.39
+  pixel tracks                   dR 0.0003 pT   31.7 chi2/ndof  0.61 pixel layers 6 outer layers 1 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0005 pT   33.8 chi2/ndof  0.92 pixel layers 6 outer layers 4 lost inside 0 missing inner 0 | network score 0.691
+  initial step, high purity      dR 0.0005 pT   33.8 chi2/ndof  0.92 pixel layers 6 outer layers 4 lost inside 0 missing inner 0
+  general                        dR 0.0005 pT   33.8 chi2/ndof  0.92 pixel layers 6 outer layers 4 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0007 pT   23.2 chi2/ndof  0.41 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0005 pT   34.0 chi2/ndof  0.99 pixel layers 5 outer layers 4 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.761)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0005 pT   34.0 chi2/ndof  0.99 pixel layers 5 outer layers 4 lost inside 0 missing inner 0 | hits PXB1 PXF1 PXF1 PXF2 PXF3 PXF4 PXF4 TOB1 TOB1 TID1 TID1 TID2 TID2 TID3 TID3 TID4 TID4 TID5 TID5
+
+== event 14909 other: gen pT 34.8 eta +0.951 phi +0.746 vz -2.37 | first pixel vertices z -2.37, -0.98, -0.39
+  pixel tracks                   dR 0.0002 pT   35.2 chi2/ndof  0.41 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0002 pT   34.6 chi2/ndof  0.77 pixel layers 4 outer layers 5 lost inside 0 missing inner 0 | network score 0.681
+  initial step, high purity      dR 0.0002 pT   34.6 chi2/ndof  0.77 pixel layers 4 outer layers 5 lost inside 0 missing inner 0
+  general                        dR 0.0002 pT   34.6 chi2/ndof  0.77 pixel layers 4 outer layers 5 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0001 pT   36.3 chi2/ndof  0.04 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0002 pT   34.6 chi2/ndof  0.73 pixel layers 4 outer layers 5 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.039)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0002 pT   34.6 chi2/ndof  0.73 pixel layers 4 outer layers 5 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5
+
+== event 7203 LOST, no general track: gen pT 34.2 eta +1.314 phi -1.519 vz -5.20 | first pixel vertices z -5.20, -3.07, +2.44
+  pixel tracks                   none within 0.01 (nearest 0.123)
+  initial step, before network   none within 0.01 (nearest 0.123)
+  initial step, high purity      none within 0.01 (nearest 0.123)
+  general                        none within 0.01 (nearest 0.123)
+  release L1-seeded pixel        none within 0.01 (nearest 3.201)
+  release iter0 L1-seeded        none within 0.01 (nearest 3.200)
+  release iter2 L1-seeded        dR 0.0001 pT   33.5 chi2/ndof  0.64 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             dR 0.0002 pT   33.3 chi2/ndof  0.39 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  release merged                 dR 0.0001 pT   33.5 chi2/ndof  0.64 pixel layers 3 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 TOB1 TOB1 TOB2 TOB3 TOB3 TOB4 TOB4 TID1 TID1 TID2 TID2
+
+== event 7203 other: gen pT 22.7 eta -0.815 phi +1.610 vz -5.20 | first pixel vertices z -5.20, -3.07, +2.44
+  pixel tracks                   dR 0.0003 pT   22.4 chi2/ndof  0.73 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0001 pT   22.5 chi2/ndof  0.83 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | network score 0.682
+  initial step, high purity      dR 0.0001 pT   22.5 chi2/ndof  0.83 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0001 pT   22.5 chi2/ndof  0.83 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0006 pT   23.5 chi2/ndof  0.63 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0001 pT   22.5 chi2/ndof  0.82 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.011)
+  release outside-in             dR 0.0001 pT   22.4 chi2/ndof  0.52 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  release merged                 dR 0.0001 pT   22.5 chi2/ndof  0.82 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 1727 other: gen pT 40.5 eta +0.790 phi -2.570 vz -4.12 | first pixel vertices z -4.12, +0.27, -0.23
+  pixel tracks                   dR 0.0002 pT   40.2 chi2/ndof  0.45 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0001 pT   40.6 chi2/ndof  0.73 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | network score 0.686
+  initial step, high purity      dR 0.0001 pT   40.6 chi2/ndof  0.73 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0001 pT   40.6 chi2/ndof  0.73 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0009 pT   33.2 chi2/ndof  0.33 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0001 pT   40.6 chi2/ndof  0.77 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.038)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0001 pT   40.6 chi2/ndof  0.77 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 1727 other: gen pT 41.3 eta +1.530 phi +0.516 vz -4.12 | first pixel vertices z -4.12, +0.27, -0.23
+  pixel tracks                   dR 0.0003 pT   40.8 chi2/ndof  0.19 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0004 pT   37.9 chi2/ndof  2.33 pixel layers 4 outer layers 4 lost inside 0 missing inner 0 | network score 0.473
+  initial step, high purity      dR 0.0004 pT   37.9 chi2/ndof  2.33 pixel layers 4 outer layers 4 lost inside 0 missing inner 0
+  general                        dR 0.0004 pT   37.9 chi2/ndof  2.33 pixel layers 4 outer layers 4 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0015 pT    1.1 chi2/ndof  3.86 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0055 pT    1.2 chi2/ndof  0.82 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release iter2 L1-seeded        dR 0.0002 pT   41.6 chi2/ndof  0.78 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0002 pT   41.6 chi2/ndof  0.78 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXF1 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TID1 TID1 TID2 TID3 TID3 TID4 TID4
+
+== event 1757 other: gen pT 41.7 eta -1.815 phi -1.785 vz -12.96 | first pixel vertices z -6.89, +3.90, -0.87
+  pixel tracks                   none within 0.01 (nearest 0.058)
+  initial step, before network   dR 0.0003 pT   43.6 chi2/ndof  0.94 pixel layers 4 outer layers 4 lost inside 0 missing inner 0 | network score 0.671
+  initial step, high purity      dR 0.0003 pT   43.6 chi2/ndof  0.94 pixel layers 4 outer layers 4 lost inside 0 missing inner 0
+  general                        dR 0.0003 pT   43.6 chi2/ndof  0.94 pixel layers 4 outer layers 4 lost inside 0 missing inner 0
+  release L1-seeded pixel        none within 0.01 (nearest 0.112)
+  release iter0 L1-seeded        none within 0.01 (nearest 1.730)
+  release iter2 L1-seeded        dR 0.0002 pT   43.9 chi2/ndof  1.00 pixel layers 4 outer layers 4 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0002 pT   43.9 chi2/ndof  1.00 pixel layers 4 outer layers 4 lost inside 0 missing inner 0 | hits PXF1 PXF2 PXF3 PXF4 PXF4 TOB1 TOB1 TID1 TID1 TID2 TID2 TID3 TID3 TID3 TID3 TID4 TID4 TID5 TID5
+
+== event 1757 LOST, no general track: gen pT 57.2 eta -1.742 phi +0.740 vz -12.96 | first pixel vertices z -6.89, +3.90, -0.87
+  pixel tracks                   none within 0.01 (nearest 0.068)
+  initial step, before network   none within 0.01 (nearest 0.068)
+  initial step, high purity      none within 0.01 (nearest 0.068)
+  general                        none within 0.01 (nearest 0.068)
+  release L1-seeded pixel        none within 0.01 (nearest 0.772)
+  release iter0 L1-seeded        none within 0.01 (nearest 0.772)
+  release iter2 L1-seeded        dR 0.0002 pT   57.6 chi2/ndof  0.99 pixel layers 4 outer layers 4 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0002 pT   57.6 chi2/ndof  0.99 pixel layers 4 outer layers 4 lost inside 0 missing inner 0 | hits PXF1 PXF2 PXF3 PXF4 TOB1 TOB1 TOB2 TOB2 TID1 TID1 TID2 TID2 TID4 TID4 TID5 TID5
+
+== event 12453 other: gen pT 45.4 eta -0.808 phi -1.576 vz +1.97 | first pixel vertices z +1.97, +1.15, +1.84
+  pixel tracks                   dR 0.0001 pT   46.4 chi2/ndof  1.33 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0001 pT   45.6 chi2/ndof  0.81 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | network score 0.680
+  initial step, high purity      dR 0.0001 pT   45.6 chi2/ndof  0.81 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0001 pT   45.6 chi2/ndof  0.81 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0004 pT   37.7 chi2/ndof  0.04 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0001 pT   45.6 chi2/ndof  0.81 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.032)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0001 pT   45.6 chi2/ndof  0.81 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB1 PXB2 PXB2 PXB3 PXB3 PXB4 PXB4 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 12453 LOST, no general track: gen pT 45.3 eta -1.000 phi +1.612 vz +1.97 | first pixel vertices z +1.97, +1.15, +1.84
+  pixel tracks                   none within 0.01 (nearest 0.011)
+  initial step, before network   none within 0.01 (nearest 0.011)
+  initial step, high purity      none within 0.01 (nearest 0.011)
+  general                        none within 0.01 (nearest 0.011)
+  release L1-seeded pixel        none within 0.01 (nearest 1.469)
+  release iter0 L1-seeded        none within 0.01 (nearest 3.101)
+  release iter2 L1-seeded        dR 0.0000 pT   45.5 chi2/ndof  0.27 pixel layers 3 outer layers 5 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0000 pT   45.5 chi2/ndof  0.27 pixel layers 3 outer layers 5 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB4 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5
+
+== event 9078 other: gen pT 36.7 eta +0.219 phi +1.604 vz +3.78 | first pixel vertices z +3.78, -2.38, +0.96
+  pixel tracks                   dR 0.0011 pT   36.5 chi2/ndof  0.72 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0003 pT   36.2 chi2/ndof  0.77 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | network score 0.683
+  initial step, high purity      dR 0.0003 pT   36.2 chi2/ndof  0.77 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0003 pT   36.2 chi2/ndof  0.77 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0004 pT   43.8 chi2/ndof  1.26 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0003 pT   36.2 chi2/ndof  0.77 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.076)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0003 pT   36.2 chi2/ndof  0.77 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 9078 other: gen pT 43.4 eta -0.701 phi -1.628 vz +3.78 | first pixel vertices z +3.78, -2.38, +0.96
+  pixel tracks                   dR 0.0002 pT   43.2 chi2/ndof  0.91 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0002 pT   42.9 chi2/ndof  0.64 pixel layers 4 outer layers 4 lost inside 0 missing inner 0 | network score 0.606
+  initial step, high purity      dR 0.0002 pT   42.9 chi2/ndof  0.64 pixel layers 4 outer layers 4 lost inside 0 missing inner 0
+  general                        dR 0.0002 pT   42.9 chi2/ndof  0.64 pixel layers 4 outer layers 4 lost inside 0 missing inner 0
+  release L1-seeded pixel        none within 0.01 (nearest 3.187)
+  release iter0 L1-seeded        none within 0.01 (nearest 3.187)
+  release iter2 L1-seeded        dR 0.0002 pT   43.2 chi2/ndof  0.80 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0002 pT   43.2 chi2/ndof  0.80 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB1 TOB1 TOB2 TOB2 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB6 TOB6
+
+== event 9098 other: gen pT 28.4 eta -1.711 phi +0.483 vz -6.55 | first pixel vertices z -6.51, -6.55, -0.25
+  pixel tracks                   dR 0.0006 pT   22.5 chi2/ndof  0.39 pixel layers 4 outer layers 2 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0006 pT   21.8 chi2/ndof  2.51 pixel layers 4 outer layers 2 lost inside 0 missing inner 0 | network score 0.408
+  initial step, high purity      dR 0.0006 pT   21.8 chi2/ndof  2.51 pixel layers 4 outer layers 2 lost inside 0 missing inner 0
+  general                        dR 0.0006 pT   21.8 chi2/ndof  2.51 pixel layers 4 outer layers 2 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0002 pT   25.8 chi2/ndof  0.04 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0003 pT   29.0 chi2/ndof  1.12 pixel layers 4 outer layers 5 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.039)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0003 pT   29.0 chi2/ndof  1.12 pixel layers 4 outer layers 5 lost inside 0 missing inner 0 | hits PXB1 PXF1 PXF1 PXF2 PXF2 PXF3 TOB1 TOB1 TOB2 TOB2 TOB2 TOB2 TID1 TID1 TID2 TID3 TID3 TID4 TID4 TID4 TID4 TID5 TID5
+
+== event 8674 LOST, no general track: gen pT 43.8 eta +1.272 phi -0.153 vz +5.43 | first pixel vertices z +5.27, +5.43, -1.89
+  pixel tracks                   none within 0.01 (nearest 0.079)
+  initial step, before network   none within 0.01 (nearest 0.079)
+  initial step, high purity      none within 0.01 (nearest 0.079)
+  general                        none within 0.01 (nearest 0.079)
+  release L1-seeded pixel        none within 0.01 (nearest 0.770)
+  release iter0 L1-seeded        none within 0.01 (nearest 0.769)
+  release iter2 L1-seeded        dR 0.0001 pT   43.4 chi2/ndof  0.60 pixel layers 3 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0001 pT   43.4 chi2/ndof  0.60 pixel layers 3 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXF1 TOB1 TOB1 TOB2 TOB3 TOB3 TOB4 TOB4 TID1 TID1 TID2 TID2 TID2
+
+== event 8674 other: gen pT 43.8 eta +0.698 phi +3.136 vz +5.43 | first pixel vertices z +5.27, +5.43, -1.89
+  pixel tracks                   dR 0.0000 pT   44.3 chi2/ndof  0.76 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0001 pT   44.0 chi2/ndof  0.90 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | network score 0.679
+  initial step, high purity      dR 0.0001 pT   44.0 chi2/ndof  0.90 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0001 pT   44.0 chi2/ndof  0.90 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0001 pT   40.0 chi2/ndof  0.31 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0001 pT   44.0 chi2/ndof  0.88 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.095)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0001 pT   44.0 chi2/ndof  0.88 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB2 TOB2 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB5 TOB5 TOB6 TOB6
+
+== event 5450 other: gen pT 31.5 eta +0.237 phi +1.918 vz +7.62 | first pixel vertices z +7.62, +0.06, -0.43
+  pixel tracks                   dR 0.0003 pT   31.2 chi2/ndof  1.56 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0002 pT   31.5 chi2/ndof  0.92 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | network score 0.676
+  initial step, high purity      dR 0.0002 pT   31.5 chi2/ndof  0.92 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0002 pT   31.5 chi2/ndof  0.92 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0005 pT   28.0 chi2/ndof  1.17 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        none within 0.01 (nearest 1.698)
+  release iter2 L1-seeded        dR 0.0002 pT   31.5 chi2/ndof  0.95 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0002 pT   31.5 chi2/ndof  0.95 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 5450 other: gen pT 44.3 eta +0.266 phi -1.027 vz +7.62 | first pixel vertices z +7.62, +0.06, -0.43
+  pixel tracks                   dR 0.0001 pT   44.8 chi2/ndof  0.68 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0002 pT   44.1 chi2/ndof  0.75 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | network score 0.684
+  initial step, high purity      dR 0.0002 pT   44.1 chi2/ndof  0.75 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0002 pT   44.1 chi2/ndof  0.75 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        none within 0.01 (nearest 0.010)
+  release iter0 L1-seeded        none within 0.01 (nearest 2.980)
+  release iter2 L1-seeded        dR 0.0002 pT   44.1 chi2/ndof  0.78 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0002 pT   44.1 chi2/ndof  0.78 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 13665 other: gen pT 49.6 eta +0.230 phi +2.545 vz +3.32 | first pixel vertices z +3.32, -4.75, -0.38
+  pixel tracks                   dR 0.0001 pT   50.8 chi2/ndof  1.31 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0003 pT   49.7 chi2/ndof  0.82 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | network score 0.680
+  initial step, high purity      dR 0.0003 pT   49.7 chi2/ndof  0.82 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  general                        dR 0.0003 pT   49.7 chi2/ndof  0.82 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release L1-seeded pixel        dR 0.0008 pT   75.9 chi2/ndof  0.24 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0003 pT   49.7 chi2/ndof  0.86 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.093)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0003 pT   49.7 chi2/ndof  0.86 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+== event 13665 other: gen pT 41.1 eta +0.200 phi -0.379 vz +3.32 | first pixel vertices z +3.32, -4.75, -0.38
+  pixel tracks                   dR 0.0004 pT   41.1 chi2/ndof  1.16 pixel layers 4 outer layers 3 lost inside 0 missing inner 0
+  initial step, before network   dR 0.0003 pT   41.2 chi2/ndof  1.09 pixel layers 4 outer layers 6 lost inside 1 missing inner 0 | network score 0.659
+  initial step, high purity      dR 0.0003 pT   41.2 chi2/ndof  1.09 pixel layers 4 outer layers 6 lost inside 1 missing inner 0
+  general                        dR 0.0003 pT   41.2 chi2/ndof  1.09 pixel layers 4 outer layers 6 lost inside 1 missing inner 0
+  release L1-seeded pixel        dR 0.0019 pT   47.2 chi2/ndof  0.93 pixel layers 4 outer layers 0 lost inside 0 missing inner 0
+  release iter0 L1-seeded        dR 0.0003 pT   41.2 chi2/ndof  1.02 pixel layers 4 outer layers 6 lost inside 0 missing inner 0
+  release iter2 L1-seeded        none within 0.01 (nearest 0.022)
+  release outside-in             none within 0.01 (nearest 9.000)
+  release merged                 dR 0.0003 pT   41.2 chi2/ndof  1.02 pixel layers 4 outer layers 6 lost inside 0 missing inner 0 | hits PXB1 PXB2 PXB3 PXB4 TOB1 TOB1 TOB1 TOB2 TOB2 TOB3 TOB3 TOB4 TOB4 TOB5 TOB5 TOB6 TOB6
+
+Found within dR 0.01, per collection: lost muons (no general track) | other muons
+  pixel tracks                     2 of  12 |  27 of  29
+  initial step, before network     2 of  12 |  29 of  29
+  initial step, high purity        0 of  12 |  29 of  29
+  general                          0 of  12 |  29 of  29
+  release L1-seeded pixel          2 of  12 |  23 of  29
+  release iter0 L1-seeded          2 of  12 |  20 of  29
+  release iter2 L1-seeded          8 of  12 |  11 of  29
+  release outside-in               3 of  12 |   3 of  29
+  release merged                  12 of  12 |  29 of  29

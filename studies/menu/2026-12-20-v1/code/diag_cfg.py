@@ -11,3 +11,6 @@ import FWCore.ParameterSet.Config as cms
 process.source.fileNames = cms.untracked.vstring(*lines[0].split())
 process.source.eventsToProcess = cms.untracked.VEventRange(*[f'{e}-{e}' for e in lines[1].split()])
 process.out.outputCommands += ['keep *_hltGeneralTracks_*_*', 'keep *_hltDt4DSegments_*_*', 'keep *_hltCscSegments_*_*']
+import os
+if os.environ.get('KEEP_TRACKING') == '1':   # 21 Dec 14:2x PT, his "why does tracking miss these tracks?": every track collection of the job and the initial step classifier scores
+    process.out.outputCommands += ['keep recoTracks_*_*_MUHLT', 'keep *_hltInitialStepTrackTorchClassifierOutput_*_*', 'keep *_hltPhase2PixelTracks_*_*', 'keep *_hltPhase2PixelVertices_*_*', 'keep *_hltOfflinePrimaryVertices_*_*']

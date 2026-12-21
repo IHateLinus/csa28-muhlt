@@ -1,4 +1,5 @@
 #include <set>
+#include <sstream>
 // Prompt muons of our design for the menu, version 1 (20 Dec 2026). Copy of MuhltLightMatchV3 (studies/timing/2026-12-16-module-v3), changes marked V1.
 // A. Yagil 20 Dec: first menu version without standalone and GEM, drop-in for HLT_IsoMu24, Mu37_Mu27, Mu17_Mu8 (studies/menu/2026-12-20-plan/PLAN.md).
 // Muon = HLT general track, pT > ptMin, matched to DT and CSC segments (z table, cut scale 0.95, 12.5 ns), station rule: with an L1 tracker muon
@@ -50,7 +51,8 @@ public:
         csc_(consumes(p.getParameter<edm::InputTag>("cscSegments"))), l1_(consumes(p.getParameter<edm::InputTag>("l1TkMuons"))),
         ptMin_(p.getParameter<double>("ptMin")), l1PtMin_(p.getParameter<double>("l1PtMin")), l1DR2_(std::pow(p.getParameter<double>("l1DR"), 2)),
         window_(p.getParameter<double>("timeWindow")), t0DT_(p.getParameter<double>("timeOffsetDT")), t0CSC_(p.getParameter<double>("timeOffsetCSC")),
-        maxChi2_(p.getParameter<double>("maxChi2")), chi2PtMax_(p.getParameter<double>("chi2PtMax")) {  // V1
+        maxChi2_(p.getParameter<double>("maxChi2")), chi2PtMax_(p.getParameter<double>("chi2PtMax")),
+        debug_(p.existsAs<bool>("debug") && p.getParameter<bool>("debug")) {  // V1. debug (21 Dec, diagnostic only): why barrel tracks above 15 GeV match no station
     produces<reco::MuonCollection>(); produces<reco::RecoChargedCandidateCollection>(); produces<std::vector<int>>("stations"); produces<std::vector<int>>("l1");
     const auto name = p.getParameter<std::string>("tables");
     std::ifstream f(name);
@@ -77,7 +79,14 @@ public:
     auto l1i = std::make_unique<std::vector<int>>();
     seg_.clear();
     int key = -1;
-    for (const auto& s : *dts) { ++key; if (!s.hasPhi()) continue; const float t = s.phiSegment()->t0(); if (t == 0.f || t <= -998.f || std::abs(t - t0DT_) <= window_) add(s, s.chamberId().rawId(), s.hasZed(), key); }
+    std::ostringstream late;  // debug only: DT segments left out by the time window or for having no phi projection
+    for (const auto& s : *dts) {
+      ++key;
+      if (!s.hasPhi()) { if (debug_) late << " " << s.chamberId().rawId() << ":nophi"; continue; }
+      const float t = s.phiSegment()->t0();
+      if (t == 0.f || t <= -998.f || std::abs(t - t0DT_) <= window_) add(s, s.chamberId().rawId(), s.hasZed(), key);
+      else if (debug_) late << " " << s.chamberId().rawId() << ":t0=" << t;
+    }
     key = -1;
     for (const auto& s : *cscs) { ++key; if (std::abs(s.time() - t0CSC_) <= window_) add(s, s.cscDetId().chamberId().rawId(), true, key); }
     ++nEv_;
@@ -93,29 +102,37 @@ public:
         const float ph = phi + q * poly(c.a, u); d[k][0] = std::cos(ph); d[k][1] = std::sin(ph); d[k][2] = sh * stretch(c.b, u);
       }
       int mask = 0; hit_.clear();
+      const bool dbg = debug_ && pt > 15 && ae < 0.4f; std::ostringstream why;  // debug only
       for (const Seg& s : seg_) {
         const Chamber& c = *s.c; const Cell& ce = cell_[c.t][b]; if (!ce.ok) continue;
         ++nPair_;
         const float* v = d[c.t]; const float w2 = c.p[2] - dz;
         const float l = (c.r[2][0] * c.p[0] + c.r[2][1] * c.p[1] + c.r[2][2] * w2) / (c.r[2][0] * v[0] + c.r[2][1] * v[1] + c.r[2][2] * v[2]);
-        if (!(l > 0)) continue;
+        if (!(l > 0)) { if (dbg && c.s < 4) why << " [MB" << c.s + 1 << " id " << s.id << " behind]"; continue; }
         const float g0 = v[0] * l - c.p[0], g1 = v[1] * l - c.p[1], g2 = v[2] * l - w2;
         const float x = c.r[0][0] * g0 + c.r[0][1] * g1 + c.r[0][2] * g2, dx = s.x - x;
-        if (std::abs(dx) >= MAXDX) continue;
+        if (std::abs(dx) >= MAXDX) { if (dbg && c.s < 4 && std::abs(dx) < 100) why << " [MB" << c.s + 1 << " id " << s.id << " dx " << dx << " >= MAXDX]"; continue; }
         const float y = c.r[1][0] * g0 + c.r[1][1] * g1 + c.r[1][2] * g2, hw = c.hb + (c.ht - c.hb) * std::clamp((y + c.hl) / (2 * c.hl), 0.f, 1.f);
-        if (std::abs(y) >= c.hl + EDGE || std::abs(x) >= hw + EDGE) continue;
         const auto& ct = cut_[cb][cr][c.s]; const float dy = s.y - y, u2 = u * u, sx2 = ce.s[0] + ce.s[1] * u2, sy2 = ce.s[2] + ce.s[3] * u2;
-        if (dx * dx >= ct[0] * ct[0] * (sx2 + s.ex2)) continue;
-        if (s.my && dy * dy >= ct[1] * ct[1] * (sy2 + s.ey2)) continue;
+        const char* fail = (std::abs(y) >= c.hl + EDGE || std::abs(x) >= hw + EDGE) ? "outside chamber"
+                           : dx * dx >= ct[0] * ct[0] * (sx2 + s.ex2) ? "dx" : (s.my && dy * dy >= ct[1] * ct[1] * (sy2 + s.ey2)) ? "dy" : nullptr;
+        if (fail) {
+          if (dbg && c.s < 4) why << " [MB" << c.s + 1 << " id " << s.id << " " << fail << ": track x " << x << " y " << y << ", chamber half length " << c.hl
+                                  << " half width " << hw << ", segment x " << s.x << " y " << s.y << " hasZ " << s.my << ", dx " << dx << " dy " << dy << "]";
+          continue;
+        }
         // direction, only for the few pairs left
         const float pd = phi + q * poly(ce.ad, u), e0 = std::cos(pd), e1 = std::sin(pd), e2 = sh * stretch(ce.bd, u), ez = c.r[2][0] * e0 + c.r[2][1] * e1 + c.r[2][2] * e2;
         const float lx = (c.r[0][0] * e0 + c.r[0][1] * e1 + c.r[0][2] * e2) / ez, ly = (c.r[1][0] * e0 + c.r[1][1] * e1 + c.r[1][2] * e2) / ez;
         const float sdx2 = ce.sd[0] + ce.sd[1] * u2, sdy2 = ce.sd[2] + ce.sd[3] * u2, ddx = s.dx - lx, ddy = s.dy - ly;
-        if (ddx * ddx >= ct[2] * ct[2] * (sdx2 + s.edx2)) continue;
-        if (s.my && ddy * ddy >= ct[3] * ct[3] * (sdy2 + s.edy2)) continue;
+        if (ddx * ddx >= ct[2] * ct[2] * (sdx2 + s.edx2)) { if (dbg && c.s < 4) why << " [MB" << c.s + 1 << " id " << s.id << " ddx " << ddx << "]"; continue; }
+        if (s.my && ddy * ddy >= ct[3] * ct[3] * (sdy2 + s.edy2)) { if (dbg && c.s < 4) why << " [MB" << c.s + 1 << " id " << s.id << " ddy " << ddy << "]"; continue; }
         mask |= 1 << c.s; hit_.push_back({&s, x, y, hw, lx, ly, sx2, sy2, sdx2, sdy2});
       }
       (*st)[i] = mask;
+      if (dbg && mask == 0)
+        edm::LogPrint("MuhltPromptMuons") << "DEBUG no station: event " << ev.id().event() << " track " << i << " pT " << pt << " eta " << eta << " phi " << phi
+                                         << " dz " << dz << " segments in time " << seg_.size() << " |" << why.str() << " | DT segments left out (chamber id:reason):" << late.str();
       const int ns = __builtin_popcount(mask);
       if (ns < (cr == 2 ? 2 : 1)) continue;
       if (pt <= chi2PtMax_ && t.chi2() / std::max(t.ndof(), 1.) >= maxChi2_) continue;  // V1, after the station mask so "stations" stays the matching of every track, track chi2/ndof, ndof at least 1 as the python (trackfit.py, nol1.py)
@@ -169,7 +186,7 @@ private:
     return mu;
   }
   edm::EDGetTokenT<reco::TrackCollection> trk_; edm::EDGetTokenT<DTRecSegment4DCollection> dt_; edm::EDGetTokenT<CSCSegmentCollection> csc_; edm::EDGetTokenT<l1t::TrackerMuonCollection> l1_;
-  double ptMin_, l1PtMin_; float l1DR2_, window_, t0DT_, t0CSC_; double maxChi2_, chi2PtMax_; std::unordered_map<uint32_t, Chamber> ch_; Cell cell_[NT][NE]; float cut_[5][3][8][4]; std::vector<Seg> seg_; std::vector<Hit> hit_;
+  double ptMin_, l1PtMin_; float l1DR2_, window_, t0DT_, t0CSC_; double maxChi2_, chi2PtMax_; bool debug_ = false; std::unordered_map<uint32_t, Chamber> ch_; Cell cell_[NT][NE]; float cut_[5][3][8][4]; std::vector<Seg> seg_; std::vector<Hit> hit_;
   long nEv_ = 0, nTrk_ = 0, nSeg_ = 0, nPair_ = 0, nFound_ = 0, nL1_ = 0;
 };
 DEFINE_FWK_MODULE(MuhltPromptMuons);
