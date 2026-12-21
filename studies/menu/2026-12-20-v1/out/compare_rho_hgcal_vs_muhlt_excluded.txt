@@ -1,0 +1,17 @@
+events A 40, B 40, common 40
+rho_tower      values   196  not identical   46  largest abs difference 9.59  events present in only one run or length differs 12
+rho_EM1        values   196  not identical   46  largest abs difference 2.12  events present in only one run or length differs 12
+rho_EM2        values   196  not identical   46  largest abs difference 1.53  events present in only one run or length differs 12
+rho_HAD1       values   196  not identical   46  largest abs difference 4.86  events present in only one run or length differs 12
+rho_HAD2       values   196  not identical   46  largest abs difference 1.08  events present in only one run or length differs 12
+rho_etaEdges   values   224  not identical    0  largest abs difference 0  events present in only one run or length differs 12
+iso_em1        values    54  not identical    0  largest abs difference 0  events present in only one run or length differs 0
+iso_em1Sub     values    54  not identical   17  largest abs difference 0.63  events present in only one run or length differs 0
+iso_em2        values    54  not identical    0  largest abs difference 0  events present in only one run or length differs 0
+iso_em2Sub     values    54  not identical   17  largest abs difference 0.446  events present in only one run or length differs 0
+iso_had1       values    54  not identical    0  largest abs difference 0  events present in only one run or length differs 0
+iso_had1Sub    values    54  not identical   17  largest abs difference 1.53  events present in only one run or length differs 0
+iso_had2       values    54  not identical    0  largest abs difference 0  events present in only one run or length differs 0
+iso_had2Sub    values    54  not identical   17  largest abs difference 0.338  events present in only one run or length differs 0
+iso_           values    54  not identical    0  largest abs difference 0  events present in only one run or length differs 0
+iso_sumSub     values    54  not identical   17  largest abs difference 2.94  events present in only one run or length differs 0
