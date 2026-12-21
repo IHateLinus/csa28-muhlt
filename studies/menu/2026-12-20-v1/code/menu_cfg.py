@@ -23,6 +23,7 @@ opts.register('rootOut', 'out.root', S, T, 'small output')
 opts.register('testDepthIso', 0, S, I, '1 = test of MuhltHgcalDepthIso: run it on the release ECAL PF clusters and release muon candidates, cone as the release ECAL isolation, to compare with it')
 opts.register('skipEvents', 0, S, I, 'events to skip at the start of the input (chunked jobs)')
 opts.register('rho', 0, S, I, '1 = HGCAL tower rho (HLTPileup/TowerRho) and rho-subtracted depth isolation (needs the build with HLTPileup, menu-v1-dev)')
+opts.register('rhoHgcal', 0, S, I, '1 (with rho=1) = take the tower rho from hgcal (RecoTICL.LayerClustering, build menu-v1-v3rho), exclude empty (A. Yagil 21 Dec 2026)')
 opts.register('rhoAll', 0, S, I, '1 (with rho=1) = tower rho with exclude empty, on its own path that runs in every event (identity test for hgcal, 21 Dec 2026)')
 opts.register('keepTopclus', 0, S, I, '1 = also keep the TOPCLUS per-depth clusters (EM1, EM2, HAD1, HAD2) for the isolation study')
 opts.register('debugKeep', 0, S, I, '1 = also keep the HCAL rechits, PF clusters and release isolation maps (reproduction debugging)')
@@ -111,8 +112,13 @@ hgcIso = process.hltHGCalUncalibRecHit + process.hltHGCalRecHit + process.hltHgc
 if opts.rho == 1:
     # A. Yagil 20 Dec 2026 "go into v1 but make it its own producer". Scales: average pileup-cone ET over tower prediction per depth, even
     # events (studies/iso/2026-12-20-hgcal-depth-iso/out/rho_check.txt).
-    process.load('HLTPileup.TowerRho.hgcalTowerRho_cfi')
-    process.hltHgcalTowerRho = process.hgcalTowerRho.clone(exclude=cms.VInputTag('muhltL3Muons'))
+    if opts.rhoHgcal == 1:
+        # hgcal owns the shared tower rho (A. Yagil 21 Dec 2026, "keep pf rho, use muhly tower rho, hgcal owner drop unused calo rho"); exclude empty
+        process.load('RecoTICL.LayerClustering.hgcalTowerRho_cfi')
+        process.hltHgcalTowerRho = process.hgcalTowerRho.clone()
+    else:
+        process.load('HLTPileup.TowerRho.hgcalTowerRho_cfi')
+        process.hltHgcalTowerRho = process.hgcalTowerRho.clone(exclude=cms.VInputTag('muhltL3Muons'))
     process.muhltHgcalIso.rho = 'hltHgcalTowerRho'
     process.muhltHgcalIso.rhoScale = [1.05, 1.03, 1.11, 1.11]
     hgcIso = process.hltHGCalUncalibRecHit + process.hltHGCalRecHit + process.hltHgcalRecHitTowers + process.hltTopclusPFClusters + process.hltHgcalTowerRho + process.muhltHgcalIso
