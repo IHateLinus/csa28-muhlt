@@ -1,5 +1,6 @@
-QCD MuEnrichedPt5 PU200 pT-binned pilot, one file per bin, build menu-v1-v3rho (rho on), code 418cd71, data /ceph/users/yagil/muhlt/menu-v1-v3rho/depthiso-qcd-ptbinned-418cd71. code/count_qcd_pilot.py, 21 Dec 10:25 PT. NOT CHECKED. 120-170 still running (slow xrootd read from CERN).
+QCD MuEnrichedPt5 PU200 pT-binned pilot, one file per bin, build menu-v1-v3rho (rho on), code 418cd71, data /ceph/users/yagil/muhlt/menu-v1-v3rho/depthiso-qcd-ptbinned-418cd71. code/count_qcd_pilot.py, 21 Dec 10:45 PT, all 3 jobs rc 0 (120-170 slow xrootd from CERN, 51 min). NOT CHECKED.
 | pT bin | events read | events with our IsoMu24 pT filter passed | muons pT > 24, 1.5 < abs(eta) < 2.4 | hadron decay (gen 0) | prompt (1) | tau (2) | no gen muon (-1) |
 |---|---|---|---|---|---|---|---|
+| QCD_Pt-120to170_MuEnrichedPt5 | 995 | 108 | 24 | 24 | 0 | 0 | 0 |
 | QCD_Pt-50to80_MuEnrichedPt5 | 1102 | 46 | 15 | 14 | 0 | 0 | 1 |
 | QCD_Pt-80to120_MuEnrichedPt5 | 996 | 78 | 20 | 19 | 0 | 0 | 1 |
