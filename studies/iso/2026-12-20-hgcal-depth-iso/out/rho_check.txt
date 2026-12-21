@@ -1,0 +1,20 @@
+pileup cones: 2723 (odd 1368), events used for shares (even): 1368
+
+Depth shares of the tower density per band (even events)
+| abs(eta) band | EM1 | EM2 | HAD1 | HAD2 |
+|---|---|---|---|---|
+| 1.5-1.7 | 0.246 | 0.159 | 0.394 | 0.201 |
+| 1.7-1.9 | 0.221 | 0.160 | 0.507 | 0.112 |
+| 1.9-2.1 | 0.188 | 0.149 | 0.519 | 0.144 |
+| 2.1-2.3 | 0.143 | 0.119 | 0.569 | 0.169 |
+| 2.3-2.5 | 0.092 | 0.079 | 0.627 | 0.202 |
+
+Odd-event pileup cones, per depth. Scale = average cone ET / average prediction, set on even cones and applied to odd ones.
+RMS (GeV): of the cone ET around its band average (no correction) | of cone ET minus scaled prediction
+| depth | N cones (odd) | average cone ET | tower-median prediction, scale | RMS no correction | RMS minus tower prediction | per-depth mean prediction, scale | RMS minus per-depth mean prediction |
+|---|---|---|---|---|---|---|---|
+| EM1 | 1368 | 2.72 | 1.05 | 2.72 | 2.67 | 0.93 | 2.66 |
+| EM2 | 1368 | 2.06 | 1.03 | 2.03 | 2.00 | 0.92 | 1.98 |
+| HAD1 | 1368 | 7.87 | 1.11 | 2.84 | 3.00 | 0.99 | 2.82 |
+| HAD2 | 1368 | 2.43 | 1.11 | 1.44 | 1.45 | 0.99 | 1.41 |
+END rc=0
