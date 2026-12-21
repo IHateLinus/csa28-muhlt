@@ -12,7 +12,9 @@ His words, read about 09:50 PT, answering the start report of 09:47 PT: "run the
 - 4. Delete list for the two speed-test copies in ~/csa28/muhlt/speedtest-copies.txt. His step: cp ~/csa28/muhlt/speedtest-copies.txt ~/csa28/guardrails-allow/delete-muhlt-speedtest-copies
 - The HLT menu session is the master thread (his words above). CLAUDE.md still says no conductor. Change proposed to him, not made.
 - Owed check for the menu session. First run 09:53 PT failed at start: the test module in menu_cfg.py lacked the 'rho' parameter that the producer requires since 20 Dec 18:06 (the package cfi has it). Fixed, commit ebc5137, rerun 09:54 PT into /ceph/users/yagil/muhlt/menu-v1-v3rho/check-depthiso-ebc5137 (40 ZMM PU200 events, same file as the rho checks).
-- Live page: to be kept up to date (his words).
+- Owed check result 09:57 PT: 84 of 84 muons equal to the release ECAL isolation, largest difference 0.0 GeV (studies/menu/2026-12-20-v1/out/check_depthiso_ebc5137.txt). Sent to the HLT menu session 09:58 PT, with his rho decision. Checked by us only.
+- Live page 'muhlt live' updated 09:59 PT with an entry for 20-21 Dec (menu v1 check 2, depth isolation, rho, PU140, his decision, the producer check, the QCD pilot). Text only, no plots yet.
+- Watcher on the QCD pilot (background, ends at ALL DONE or after 25 min).
 
 ## Handoff, 21 Dec 2026 09:41 PT (his words "prepare handoff please", read 09:41 PT)
 A fresh session starts here. The old session was summarized once and broke rules twice. On 20 Dec it tried an rm without an allow file (guard rail 3 blocked it), and at 19:09 PT it compared a raw cut with a subtracted one (corrected). Numbers below are from the files named. Re-derive them before using them again. All repo paths are relative to ~/csa28/exchange/muhlt.
