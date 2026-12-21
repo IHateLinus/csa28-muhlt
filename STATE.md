@@ -4,6 +4,16 @@ Last updated 21 Dec 2026, handoff written 09:41 PT and fixed 09:5x PT after a fr
 
 muhlt is A. Yagil's redesign of the CMS HLT muon reconstruction after Run 3. The current design and its numbers are in DESIGN.md. The session rules are in ~/csa28/muhlt/CLAUDE.md. The full STATE as it stood on 19 Dec 12:42 PT is in STATE-history.md, unchanged. A new session starts here.
 
+## New session, 21 Dec 2026 from 09:47 PT
+His words, read about 09:50 PT, answering the start report of 09:47 PT: "run the owed depth-iso check for the menu session / 1. yes / 2. mu-enriched samples / 3. later / 4. send allow file command / HLT menu is the master / keep live page up to date".
+- 1. Rho-subtracted depth isolation is the menu default. Done: menu_cfg.py defaults rho=1 rhoHgcal=1, run_menu.sh defaults to build menu-v1-v3rho with RHO=1 RHOHG=1 (commit 418cd71). RHO=0 gives the old behaviour. Still no cut on any depth isolation.
+- 2. QCD background from the pT-binned MuEnrichedPt5 samples (Phase2Fall26DIGI PU200, v1-v2). Pilot started 09:53 PT: one file each of 50-80 (1102 events), 80-120 (996), 120-170 (995), keepTopclus=1, rho on, 3 one-thread jobs, /ceph/users/yagil/muhlt/menu-v1-v3rho/depthiso-qcd-ptbinned-418cd71 (pilot.txt, run_list.sh, pilot.log). The datasets have 61, 40, 61 files (68987, 38737, 57973 events). A larger run needs his go after the pilot.
+- 3. Blind checks later.
+- 4. Delete list for the two speed-test copies in ~/csa28/muhlt/speedtest-copies.txt. His step: cp ~/csa28/muhlt/speedtest-copies.txt ~/csa28/guardrails-allow/delete-muhlt-speedtest-copies
+- The HLT menu session is the master thread (his words above). CLAUDE.md still says no conductor. Change proposed to him, not made.
+- Owed check for the menu session. First run 09:53 PT failed at start: the test module in menu_cfg.py lacked the 'rho' parameter that the producer requires since 20 Dec 18:06 (the package cfi has it). Fixed, commit ebc5137, rerun 09:54 PT into /ceph/users/yagil/muhlt/menu-v1-v3rho/check-depthiso-ebc5137 (40 ZMM PU200 events, same file as the rho checks).
+- Live page: to be kept up to date (his words).
+
 ## Handoff, 21 Dec 2026 09:41 PT (his words "prepare handoff please", read 09:41 PT)
 A fresh session starts here. The old session was summarized once and broke rules twice. On 20 Dec it tried an rm without an allow file (guard rail 3 blocked it), and at 19:09 PT it compared a raw cut with a subtracted one (corrected). Numbers below are from the files named. Re-derive them before using them again. All repo paths are relative to ~/csa28/exchange/muhlt.
 First steps for the new session: load the skills, read this section, report to him in a few lines and wait. Nothing has a priority set by him. My recommendation is his word on the rho default and on the QCD pilot, since the BDT and the cut tuning wait on them.

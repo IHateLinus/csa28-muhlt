@@ -1,0 +1,4 @@
+Rerun of the MuhltHgcalDepthIso test on committed code ebc5137, build menu-v1-v3rho (TOPCLUS v3, rho on by default), 21 Dec 2026 09:54-09:57 PT.
+40 ZMM PU200 events, file 1245615f-b2fc-440e-823f-ecccc9090891.root, fixL1=1, testDepthIso=1. Output /ceph/users/yagil/muhlt/menu-v1-v3rho/check-depthiso-ebc5137 (rc 0).
+MuhltHgcalDepthIso on hltParticleFlowClusterECALUnseeded, cone 0.3, no veto, no threshold, ET, against hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000, code/check_depthiso.py:
+muons 84 differ (1e-3 relative) 0 largest difference GeV 0.0
