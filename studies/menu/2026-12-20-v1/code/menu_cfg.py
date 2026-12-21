@@ -152,7 +152,7 @@ if opts.debugKeep == 1:
                                    'keep *_hltPhase2L3MuonsHcalIso*_*_*', 'keep *_hltPhase2L3MuonsEcalIso*_*_*', 'keep *_hltParticleFlowRecHitHBHE_*_*']
 if opts.testDepthIso == 1:   # producer runs in the release IsoMu24 path right after the release ECAL isolation; decisions unchanged
     process.muhltDepthIsoTest = cms.EDProducer('MuhltHgcalDepthIso', candidates=cms.InputTag('hltPhase2L3MuonCandidates'), useEt=cms.bool(True),
-        clusters=cms.VInputTag('hltParticleFlowClusterECALUnseeded'), names=cms.vstring('ecal'), drVeto=cms.vdouble(0.), drMax=cms.vdouble(0.3), minEnergy=cms.vdouble(-1.))
+        clusters=cms.VInputTag('hltParticleFlowClusterECALUnseeded'), names=cms.vstring('ecal'), drVeto=cms.vdouble(0.), drMax=cms.vdouble(0.3), minEnergy=cms.vdouble(-1.), rho=cms.string(''))   # no rho subtraction in the test (parameter required since 20 Dec 18:06)
     process.HLT_IsoMu24_FromL1TkMuon.replace(process.hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000, process.hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000 + process.muhltDepthIsoTest)
     process.out.outputCommands += ['keep *_muhltDepthIsoTest_*_*', 'keep *_hltPhase2L3MuonsEcalIso*_*_*']
 process.outPath = cms.EndPath(process.out)
