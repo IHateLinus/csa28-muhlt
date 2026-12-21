@@ -55,7 +55,7 @@ for f in sorted(glob.glob(f'{sys.argv[1]}/*/*/out.root')):
 with open(f'{OUT}/qcd_muons.csv', 'w') as o:
     o.write('bin,event,pt,eta,iso_raw,iso_sub_menu,trkiso\n')
     for r in rows:
-        o.write(','.join(str(x) if isinstance(x, str) else f'{x:.5g}' for x in r) + '\n')
+        o.write(','.join(str(x) if isinstance(x, (str, int)) else f'{x:.5g}' for x in r) + '\n')   # event as integer (fixed 21 Dec 12:4x, was rounded)
 print('| pT bin | background muons | kept by raw cut iso < 1.260 |\n|---|---|---|')
 for b in sorted({r[0] for r in rows}, key=lambda x: int(x.split('to')[0].replace('Pt-', ''))) + ['all']:
     v = np.array([r[4] for r in rows if b == 'all' or r[0] == b])

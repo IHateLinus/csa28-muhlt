@@ -1,0 +1,26 @@
+Track isolation and HGCAL depth isolation tuned together (21 Dec 2026, A. Yagil "yes, tune both cuts together"). NOT CHECKED.
+Signal: prompt endcap muons of the rho-on RelVal rerun (ZMM, W; out/sig_rho_muons.csv). Background: QCD MuEnrichedPt5 hadron-decay
+muons (out/qcd_muons.csv). Both: pT > 24 GeV, 1.5 < abs(eta) < 2.4, same build (menu-v1-v3rho, rho on).
+Target: the prompt efficiency of the separate cuts (track < 0.25 and raw HGCAL < 1.26), 98.8% (out/both_iso.txt).
+Tuning on even events of signal and background: for each track cut t on a grid (0.100 to 0.300 in steps of 0.025), the HGCAL cut h is the loosest that gives the target
+even-event prompt efficiency with t; the pair with the fewest even background muons kept wins. Result on odd events of both.
+Done for the raw HGCAL sum and for the menu's rho-subtracted sum. The separate cuts are shown on the same odd muons for comparison.
+
+prompt muons: even 325, odd 347 ({'RelValZMM_14': np.int64(508), 'RelValWToMuNu_14TeV': np.int64(164)}); QCD muons: even 310, odd 304
+
+| cuts | how set | prompt kept, odd | QCD kept, odd | QCD kept, all |
+|---|---|---|---|---|
+| track < 0.250, raw HGCAL < 1.260 | separate (as decided, 99% raw) | 343 of 347, 98.8% [97.9, 99.4] | 88 of 304, 28.9% [26.3, 31.8] | 176 of 614, 28.7% [26.8, 30.6] |
+| track < 0.150, raw HGCAL < 1.175 | together, even events | 340 of 347, 98.0% [96.9, 98.7] | 61 of 304, 20.1% [17.7, 22.6] | 118 of 614, 19.2% [17.6, 20.9] |
+| track < 0.150, rho-subtracted HGCAL < 0.549 | together, even events | 338 of 347, 97.4% [96.3, 98.2] | 50 of 304, 16.4% [14.3, 18.8] | 97 of 614, 15.8% [14.3, 17.4] |
+
+Scan of the target efficiency. Each cell: odd prompt kept % / odd QCD kept % (cuts tuned on even events).
+| target | track 0.250 fixed, raw HGCAL | together, raw HGCAL | together, rho-subtracted HGCAL |
+|---|---|---|---|
+| 95.0% | 96.0 / 13.8 (t 0.250, h 0.867) | 95.7 / 8.2 (t 0.100, h 0.880) | 94.2 / 8.6 (t 0.100, h 0.311) |
+| 96.0% | 96.3 / 14.5 (t 0.250, h 0.881) | 96.0 / 9.9 (t 0.100, h 0.922) | 95.1 / 8.9 (t 0.100, h 0.349) |
+| 97.0% | 96.8 / 18.8 (t 0.250, h 0.941) | 96.3 / 10.9 (t 0.100, h 0.946) | 96.0 / 10.2 (t 0.100, h 0.445) |
+| 97.5% | 96.8 / 19.1 (t 0.250, h 0.944) | 96.3 / 11.8 (t 0.100, h 0.954) | 96.0 / 10.2 (t 0.100, h 0.451) |
+| 98.0% | 96.8 / 20.1 (t 0.250, h 0.954) | 96.8 / 14.1 (t 0.125, h 0.968) | 97.1 / 12.2 (t 0.100, h 0.532) |
+| 98.5% | 97.4 / 21.1 (t 0.250, h 1.005) | 97.1 / 16.1 (t 0.150, h 1.005) | 97.1 / 14.5 (t 0.125, h 0.549) |
+| 99.0% | 98.6 / 26.6 (t 0.250, h 1.175) | 98.0 / 20.1 (t 0.150, h 1.175) | 97.4 / 16.4 (t 0.150, h 0.549) |
