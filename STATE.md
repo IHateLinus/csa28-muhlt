@@ -1,45 +1,47 @@
 # muhlt STATE
 
-Last updated 21 Dec 2026 09:4x PT (handoff).
+Last updated 21 Dec 2026, handoff written 09:41 PT and fixed 09:5x PT after a fresh reader.
 
 muhlt is A. Yagil's redesign of the CMS HLT muon reconstruction after Run 3. The current design and its numbers are in DESIGN.md. The session rules are in ~/csa28/muhlt/CLAUDE.md. The full STATE as it stood on 19 Dec 12:42 PT is in STATE-history.md, unchanged. A new session starts here.
 
-## Handoff, 21 Dec 2026 09:4x PT (his words 09:4x PT "prepare handoff please")
-A fresh session starts here. The old session was summarized once and broke rules twice. On 20 Dec it tried an rm without an allow file (guard rail 3 blocked it), and at 19:09 PT it compared a raw cut with a subtracted one (corrected). Numbers below are from the files named. Re-derive them before using them again.
+## Handoff, 21 Dec 2026 09:41 PT (his words "prepare handoff please", read 09:41 PT)
+A fresh session starts here. The old session was summarized once and broke rules twice. On 20 Dec it tried an rm without an allow file (guard rail 3 blocked it), and at 19:09 PT it compared a raw cut with a subtracted one (corrected). Numbers below are from the files named. Re-derive them before using them again. All repo paths are relative to ~/csa28/exchange/muhlt.
+First steps for the new session: load the skills, read this section, report to him in a few lines and wait. Nothing has a priority set by him. My recommendation is his word on the rho default and on the QCD pilot, since the BDT and the cut tuning wait on them.
+Terms: ZMM, W, TTbar = the RelVal samples of CMSSW_20_1_0_pre5 PU200, geometry D128. TOPCLUS = hgcal's HGCAL tower clustering, v1, v2, v3 = its read-only versions in /ceph/users/yagil/shared/topclus. had2FirstLayer = first CE-H layer of the HAD2 depth. A tile = one abs(eta) band x one phi sector of one endcap.
 
 Running: nothing (checked 09:41 PT). No watcher is needed.
 
-What v1 of the menu is. Our muon reconstruction in HLT_75e33 for three paths (IsoMu24, Mu37_Mu27, Mu17_Mu8 TrkIsoVVL DZ). Decisions use our track isolation. HGCAL depth isolation (four TOPCLUS depths EM1, EM2, HAD1, HAD2, hadronic split at layer 8) is computed and stored, with no cut. Code in studies/menu/2026-12-20-v1/code (menu_cfg.py, run_menu.sh, Muhlt/).
+What v1 of the menu is. Our muon reconstruction in HLT_75e33 for three paths (IsoMu24, Mu37_Mu27, Mu17_Mu8 TrkIsoVVL DZ). Decisions use our track isolation. HGCAL depth isolation (four TOPCLUS depths EM1, EM2, HAD1, HAD2, hadronic split at layer 8) is computed and stored, with no cut. Code in studies/menu/2026-12-20-v1/code (menu_cfg.py, run_menu.sh, Muhlt/). Below, code/ and out/ mean that folder's code/ and out/.
 
 Builds (all CMSSW_20_1_0_pre5, CPU):
 - /ceph/users/yagil/muhlt/menu-v1. TOPCLUS v1 with had2FirstLayer = 8 set in menu_cfg. No rho. All 20 Dec productions.
 - /ceph/users/yagil/muhlt/menu-v1-dev. TOPCLUS v2 plus our own HLTPileup/TowerRho (symlink). Kept for the record. Do not add hgcal's v3 package here, or the plugin is defined twice.
 - /ceph/users/yagil/muhlt/menu-v1-v3rho. The current one. TOPCLUS v3-61e32d021dd from /ceph/users/yagil/shared/topclus (hgcal), which carries the tower rho. No HLTPileup. Build script code/build_v3.sh, rc=0 on 21 Dec 07:59 PT.
-- Run: BUILD=<area>/CMSSW_20_1_0_pre5 RHO=1 RHOHG=1 bash run_menu.sh <outdir> <file> 1 <nevents>. RHOALL=1 also puts rho on its own path in every event (test only). KTC=1 keeps the TOPCLUS clusters. SKIP=n skips events.
+- Run: BUILD=<area>/CMSSW_20_1_0_pre5 RHO=1 RHOHG=1 bash code/run_menu.sh <outdir> <file> 1 <nevents>. The env vars set menu_cfg options: RHO -> rho (1 = run the tower rho and also store the rho-subtracted maps <depth>Sub and sumSub next to the raw ones; no cut uses either), RHOHG -> rhoHgcal (take rho from hgcal's package), RHOALL -> rhoAll (rho also on its own path, so it runs in every event; for test tables), KTC -> keepTopclus, SKIP -> skipEvents. Without RHO=1 no rho is run, which is the default.
 
 Tower rho, done 21 Dec. His decision 07:1x PT, passed on by the HLT menu session: "keep pf rho, use muhly tower rho, hgcal owner drop unused calo rho".
-- Method. Tower ET = the four TOPCLUS depths summed per tile (7 abs(eta) bands of 0.2 from 1.5, 12 phi sectors, each endcap). Tower rho = median of tile ET over area per band. Depth rho = tower rho x a fixed depth share per band. Exclude empty, so it is the same for every path.
+- Method. Tower ET = the four TOPCLUS depths summed per tile (7 abs(eta) bands of 0.2 from 1.5, 12 phi sectors, each endcap). Tower rho = median of tile ET over area per band. Depth rho = tower rho x a fixed depth share per band. The module option exclude lists objects whose nearby tiles (dR < 0.4) are left out of the median. Exclude empty = nothing left out, so rho is the same for every path. Our first version left out tiles near our L3 muons ("muon-excluded").
 - hgcal owns the code now (RecoTICL/LayerClustering in TOPCLUS v3). Our hand-over folders, read-only: /ceph/users/yagil/shared/towerrho/v1-73bfc0a and v1-73bfc0a-noexclude.
 - muhltHgcalIso reads hgcal's hltHgcalTowerRho (menu_cfg rho=1 rhoHgcal=1). Rho subtraction is OFF by default. Making it the default is his word.
-- Check 08:06 PT, same 40 ZMM PU200 events. hgcal's rho and all 54 muons' isolation values are bit for bit equal to our exclude-empty run (studies/menu/2026-12-20-v1/out/compare_rho_hgcal_vs_muhlt.txt). Against our earlier muon-excluded rho, raw is equal and rho-subtracted differs for 17 of 54 muons, at most 2.94 GeV in the four-depth sum (compare_rho_hgcal_vs_muhlt_excluded.txt). Same session, no fresh agent.
+- Check 08:06 PT, same 40 ZMM PU200 events. hgcal's rho and all 54 muons' isolation values are bit for bit equal to our exclude-empty run (studies/menu/2026-12-20-v1/out/compare_rho_hgcal_vs_muhlt.txt). Against our earlier muon-excluded rho, raw is equal and rho-subtracted differs for 17 of 54 muons, at most 2.94 GeV in the four-depth sum (compare_rho_hgcal_vs_muhlt_excluded.txt). Checked by the same session only, so not independent.
 
 Depth isolation results, all NOT CHECKED (studies/iso/2026-12-20-hgcal-depth-iso/out):
 - ana_l8.txt. 1475 prompt endcap muons (ZMM 1050, W 326, TTbar 99), pT > 24. The 99% cut from even events keeps 98.0-99.6% on odd ones (743). Background only 30 TTbar muons, too few to rank options.
-- rho_proto.txt, rho_check.txt, rho_noexclude.txt. Why towers of all depths and the median. Rho matches the average pileup cone ET to 3-11%. At fixed PU200 it does not reduce the cone-to-cone spread. Leaving out tiles near muons changes rho by 0.5% or less per band.
+- Rho step 1 (rho_proto.txt, choice of method), step 2 (rho_check.txt, scale and depth shares), and rho_noexclude.txt. Why towers of all depths and the median. Rho matches the average pileup cone ET to 3-11%. At fixed PU200 it does not reduce the cone-to-cone spread. Leaving out tiles near muons changes rho by 0.5% or less per band.
 - ana_pu.txt, PU140 against PU200 (DYToLL M-50 Phase2Fall26, all 100 chunks, 608 and 585 prompt endcap muons). Four depths over pT, PU140 minus PU200, at the 90% point: raw -0.188 +- 0.020, rho subtracted -0.027 +- 0.015. For EM1+EM2 alone rho removes about half the shift. The 99% statements rest on 275 even PU200 muons, too few.
 - So rho keeps the isolation stable when the pileup level changes. It does not sharpen it at fixed pileup.
 
 Waiting on his word:
 - Whether rho-subtracted depth isolation becomes the menu default.
-- QCD background for the depth isolation. The flat 15-3000 pilot (2 files, /ceph/users/yagil/muhlt/menu-v1/depthiso-l8-qcd) gave 3 non-prompt endcap muons above 24 GeV in 2232 events, about 15 min per file. Proposed: 3 pilot files of MuEnrichedPt5 PU200 pT 50-80, 80-120, 120-170 GeV, then a size. The other 48 flat files are not submitted (go-depthiso-qcd.txt covers only that flat run).
+- QCD background for the depth isolation. The flat 15-3000 pilot (2 files, /ceph/users/yagil/muhlt/menu-v1/depthiso-l8-qcd) gave 3 non-prompt endcap muons above 24 GeV in 2232 events, about 15 min per file. Proposed: 3 pilot files of MuEnrichedPt5 PU200 pT 50-80, 80-120, 120-170 GeV, then a size. The other 48 flat files are covered by his go of 20 Dec 17:35 PT (messages/to-cc/go-depthiso-qcd.txt, pilot then 50 flat files), but I held them because the yield is too low. Ask him before running them or the pT-binned pilot.
 - The BDT (4 depths, pT, rho). Needs that background first.
 - Blind checks by a fresh agent: depth isolation cuts (ana_l8.txt), rho steps 1 and 2, the PU140 test, the switch to hgcal's rho, the seeded vertex numbers (studies/vertex/2026-12-20-seeded-pv).
 - His allow file for the two partial speed-test copies (318 MB) in /ceph/users/yagil/samples/mc/Phase2Fall26DIGI/speedtest.
-Owed to the HLT menu session (since 20 Dec 13:54 PT): rerun the ECAL-on-release depth-isolation test (35 of 35) on the committed code.
+Owed to the HLT menu session (since 20 Dec 13:54 PT): rerun on the committed code the test that runs MuhltHgcalDepthIso on the release ECAL PF clusters and release muons with the release ECAL cone (menu_cfg testDepthIso=1, run_menu.sh TDI=1). On 20 Dec it equalled the release ECAL isolation for 35 of 35 muons (out/check_depthiso.txt). Report to the menu session.
 Not done: the live page 'muhlt live' has nothing from 20 or 21 Dec. There are no slides of menu v1, depth isolation or rho.
 
 Coordination.
-- The HLT menu session is the master thread (his words 20 Dec 17:54 PT, relayed). It is now named "HANDOFF-2026-12-21.md first steps" [fafee5]. Results that touch the menu go there, by SendMessage.
+- The HLT menu session is the master thread (his words 20 Dec 17:54 PT, relayed by that session). CLAUDE.md still says there is no conductor. Ask him whether this arrangement continues. It is now named "HANDOFF-2026-12-21.md first steps" [fafee5]. Results that touch the menu go there with the SendMessage tool (ListAgents shows the sessions on this machine, the [tag] is part of the address).
 - hgcal [4b147e] gets things only through the shared archive /ceph/users/yagil/shared. muhlt may not open /ceph/users/yagil/hgcal-pf or other hgcal areas.
 - The vxhlt session [cbc541] has the seeded vertex task (tasks/vxhlt-seeded-pv-2026-12-20.md). Its progress is not tracked here.
 
@@ -56,7 +58,7 @@ Coordination.
 His words, "1. yes for now. / 3. store iso for all muons / 4.take the logs out / 2. y / measure cal iso. can use PF as it will be run after the muon path. / do GEM etc."
 - 1, slides v5. Accepted for now.
 - 3, timing choice. Isolation is computed and stored for every muon. The other timing choice (standalone muon in every event, 48 ms) is still open.
-- 4. Take the two big logs (Open 12) out of the git history, with a force push. Copies kept in /ceph/users/yagil/muhlt/pushed-by-mistake-2026-12-14-l1-fix-misses (13:49 PT). Removing them from the repo needs his delete allow file.
+- 4. Take the two big logs (Open 12) out of the git history, with a force push. Copies kept in /ceph/users/yagil/muhlt/pushed-by-mistake-2026-12-14-l1-fix-misses (13:49 PT). Removing them from the repo needs his delete allow file. Done 20 Dec 10:34 PT (Open 12).
 - 2. Fix the MinBias hot spots (Open 1) by asking that the standalone pT agrees with the tracker track pT. Form and cut not yet set.
 - Calorimeter isolation uses HLT PF, which runs after the muon path. This replaces towers and TOCLUS of 12:53 PT. My reading, his to correct, neutral PF candidates (photons, neutral hadrons) in cone 0.3 with a pileup correction, added to the track isolation.
 - Then GEM and the rest of the DESIGN.md order.
@@ -105,7 +107,7 @@ His words, "1. yes for now. / 3. store iso for all muons / 4.take the logs out /
 2. Next steps of the design, in his order (DESIGN.md "Later"). GEM as a separate item, then timing, then ID and isolation of displaced muons. Timing waits until the missing parts are settled (17 Dec, his words below). Missing parts then were fit, ID and isolation; prompt fit, ID and track isolation are now done, calorimeter isolation and displaced ID and isolation are not. Two timing choices of 15 Dec are still his. Isolation around every muon or only after a muon above 24 GeV. The standalone muon in every event or not (48 ms).
 2b. GEM, starting facts. In HLT_75e33 GE1/1 and GE2/1 build no segments (enableGE12 default False). His words 14 Dec about 11:48 PT, "good catch. remove GE1/2". GEM segments cost 19.5 ms (15 Dec timing) to 23 ms (15 Dec two-path run), and our matching does not use them.
 3. Not done, raised by reviews and never decided. Rates in Hz and CPU time (fresh reader of the v2 slides, 17 Dec 18:56). Muons found at equal fakes (handoff of 15 Dec 22:28). Trigger rate and the cost of the global tracking (reader of the results slides, 15 Dec 18:30).
-4. Calorimeter isolation. His 15 Dec decisions (below) set towers, TOCLUS and a cheap PF-like subtraction. Defined 19 Dec (below). Nothing is measured. DESIGN.md has track isolation only.
+4. Calorimeter isolation. His 15 Dec decisions (below) set towers, TOCLUS and a cheap PF-like subtraction. Defined 19 Dec (below). Measured since: PF calo isolation (20 Dec, studies/iso/2026-12-19-pf-calo-iso) and HGCAL depth isolation (20-21 Dec, handoff above), both NOT CHECKED. DESIGN.md has track isolation only.
 5. Isolation of Upsilon muons was not run (DESIGN.md table).
 6. MinBias has only 0.14 L1 standalone muons per event against 2.6 L1 tracker muons, not understood (checker, 17 Dec 09:23, reviews/check-three-stations-2026-12-17).
 7. Displaced tracker tracks may be wrong at pileup 200. Raised 17 Dec 13:28 (studies/io-match/2026-12-17-displaced-track). The displaced numbers come from a gun without pileup. The central displaced file uses the track selection of CMSSW_20_0_0_patch2 and does not test our release (15 Dec 15:24). Ours has a 12.5 ns segment cut and offline has none (17 Dec checker).
@@ -196,7 +198,7 @@ Replaced, listed to avoid confusion.
 - amap.values() returns a dict {index: value}, and list() of it gives the indices. Caught 21 Dec before reporting, by a cross-check that did not fit.
 - A watcher that greps a build log must match the exact end line (^BUILD rc=). A loose pattern ("missing") stopped on a compiler warning.
 - git and python commands in the exchange repo often come back with "Repeat the identical Bash call once now". Repeat it. A blocked call did not run, so check with grep before rerunning an edit that is not idempotent.
-- The rho module sits after the L3 muons in the muon path, so there it runs only in events that reach them (28 of 40 in the test file). Use RHOALL=1 for an every-event table.
+- The rho module sits after the L3 muons in the muon path, so there it runs only in events that reach them (28 of 40 in the test file). For a table of every event, as in a test, use RHOALL=1.
 
 ## Where files are
 - Record repo ~/csa28/exchange/muhlt (IHateLinus/csa28-muhlt). Work area ~/csa28/muhlt.
