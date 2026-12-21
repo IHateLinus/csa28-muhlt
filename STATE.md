@@ -232,9 +232,10 @@ Its standing instruction, said "yes" to by A. Yagil about 10:1x PT (relayed by i
 
 Quiet rule, his words relayed by the menu session 21 Dec 10:3x PT ("can you avoid dumping all your internal work on the screen and share only what I need to see/do?", "but not all these diffs", "you still put onthis screen git interactions", "also make it a rule for them. so there is less clutter."): write to him only to decide, act or when a result is in, short, no step narration. Tool output to files, one short line printed. A diff he must approve is still shown. STATE.md and git in one quiet batch about every 30 min or after his decision. Messages to the menu session one line.
 
+Decision 21 Dec 10:46 PT, his "yes please" to the 10:45 PT questions (go for 30 QCD jobs, yes to the CLAUDE.md change). CLAUDE.md now names the HLT menu session as the master thread (edited 10:47 PT).
+
 ## OPEN with him
-- QCD MuEnriched pilot done 10:44 PT, 3 of 3 rc 0. Hadron-decay endcap muons above 24 GeV per file: 50-80 14, 80-120 19, 120-170 24 (out/qcd_pilot_counts.txt of the depth-iso study, NOT CHECKED). Proposed 10:25 PT: 15 more files each of 50-80 and 80-120 (30 jobs, 15 at a time), 120-170 sized after its pilot. His go needed.
-- CLAUDE.md master line: the menu session relayed his "yes, ask them to change the CLAUDE.md line" (10:2x PT). Diff shown to him here, waiting for his word in this thread before editing.
+- QCD MuEnriched pilot done 10:44 PT, 3 of 3 rc 0. Hadron-decay endcap muons above 24 GeV per file: 50-80 14, 80-120 19, 120-170 24 (out/qcd_pilot_counts.txt of the depth-iso study, NOT CHECKED). His "yes please" 10:46 PT (messages/to-cc/go-depthiso-qcd-ptbinned.txt): 10 more files per bin, 30 jobs, 15 in parallel, running since 10:47 PT (run1.txt, run1.log in the same folder). Watcher on it.
 - Delete permission for the two speed-test copies. His step is the cp command in the 09:59 PT reply (list file ~/csa28/muhlt/speedtest-copies.txt).
 - Plots of the depth isolation and the PU140 test for the live page. His word.
 - Blind checks (depth isolation cuts, rho steps, PU140, hgcal rho switch, seeded vertex). He said "later".
