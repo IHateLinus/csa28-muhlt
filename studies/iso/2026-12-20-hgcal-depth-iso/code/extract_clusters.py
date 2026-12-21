@@ -11,7 +11,8 @@ usage: extract_clusters.py"""
 import glob, math, csv, sys
 from DataFormats.FWLite import Events, Handle
 sys.path.insert(0, '/home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-20-v1/code')
-O = '/ceph/users/yagil/muhlt/menu-v1/depthiso-l8'
+O = '/ceph/users/yagil/muhlt/menu-v1/depthiso-l8'  # local files (55 jobs, 15:01 PT)
+O2 = '/ceph/users/yagil/muhlt/menu-v1/depthiso-l8-grid'  # 15 ZMM + 10 W more files read from the grid (17:02-17:25 PT)
 OUT = '/home/users/yagil/csa28/exchange/muhlt/studies/iso/2026-12-20-hgcal-depth-iso/out'
 S = [('ZMM', 'RelValZMM_14'), ('WToMuNu', 'RelValWToMuNu_14TeV'), ('TTbar', 'RelValTTbar_14TeV')]
 D = ['EM1', 'EM2', 'HAD1', 'HAD2']
@@ -30,7 +31,7 @@ def dr(a, b, c, d):
 key = 0; n = {}
 for sn, sd in S:
     n[sn] = [0, 0]
-    for f in sorted(glob.glob(f'{O}/{sd}/*/out.root')):
+    for f in sorted(glob.glob(f'{O}/{sd}/*/out.root')) + sorted(glob.glob(f'{O2}/{sd}/*/out.root')):
         for e in Events(f):
             e.getByLabel('hltTopclusPFClusters', 'EM1', hk)
             if not hk.isValid():
