@@ -1,0 +1,6 @@
+QCD_Pt-15to3000_MuEnrichedPt5 Phase2Fall26DIGI PU200 (CMSSW_20_0_0_patch2, 200X_mcRun4_realistic_v1), file 493ab07a-..., against RelValZMM_14 20_1_0_pre5 PU D128, 3 events each through menu_cfg.py (geocheck_cfg.py), rc 0 both, no exceptions.
+tracker | zmm ev2 vs zmm ev1: 1166 of 24621 (4.7%) not in the other | qcd ev vs zmm ev1: 1198 of 24700 (4.9%) not in the other | qcd ev vs zmm ev2: 1270 of 24700 (5.1%) not in the other
+HGCEERecHits | zmm ev2 vs zmm ev1: 720 of 14270 (5.0%) not in the other | qcd ev vs zmm ev1: 731 of 14278 (5.1%) not in the other | qcd ev vs zmm ev2: 839 of 14278 (5.9%) not in the other
+HGCHEFRecHits | zmm ev2 vs zmm ev1: 1562 of 5327 (29.3%) not in the other | qcd ev vs zmm ev1: 1451 of 5176 (28.0%) not in the other | qcd ev vs zmm ev2: 1419 of 5176 (27.4%) not in the other
+HGCHEBRecHits | zmm ev2 vs zmm ev1: 152 of 283 (53.7%) not in the other | qcd ev vs zmm ev1: 158 of 306 (51.6%) not in the other | qcd ev vs zmm ev2: 162 of 306 (52.9%) not in the other
+ids (tracker modules; HGCAL silicon wafers; scintillator ring-layer) seen in qcd but never in either zmm event: {'tracker': 298, 'HGCEERecHits': 235, 'HGCHEFRecHits': 788, 'HGCHEBRecHits': 90}
