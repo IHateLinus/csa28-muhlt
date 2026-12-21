@@ -226,3 +226,17 @@ Replaced, listed to avoid confusion.
 - Live page 'muhlt live', slug 8799bf4e-1ca0-4779-af78-658160b43fc9. Before 19 Dec it was made by code/pages/make_live.py from ~/csa28/muhlt/pages/live/spec.json (general generator ~/csa28/exchange/tools/make_live.py, not committed to the shared repo, commit only on his word). Since 19 Dec it is edited directly, with slide images as files of the page (img/2026-12-19-v4, img/2026-12-19-v5), so spec.json is behind. URL https://claude.ai/artifact/HkBd8YwgD3k5nHQ4iTr6JL.
 - Menu v1 code studies/menu/2026-12-20-v1 (builds listed in the handoff above). Depth isolation studies/iso/2026-12-20-hgcal-depth-iso. Seeded vertex studies/vertex/2026-12-20-seeded-pv. Data /ceph/users/yagil/muhlt/menu-v1/depthiso-l8, depthiso-l8-grid, depthiso-l8-qcd, depthiso-l8-pu-chunks (depthiso-l8-pu is partial and unusable). 40-event rho tests /ceph/users/yagil/muhlt/menu-v1-dev/test-rho and test-rho-noexclude, /ceph/users/yagil/muhlt/menu-v1-v3rho/test-rho-hgcal.
 - His design documents in inputs-from-ayagil/. Go files in messages/to-cc/. Compare hook code/compare-gate.
+
+## Coordination with the HLT menu session (master), from 21 Dec 10:13 PT
+Its standing instruction, said "yes" to by A. Yagil about 10:1x PT (relayed by it). One line to it per decision of his in this thread, with his words, the clock time and the question. Anything that touches another thread or the menu goes to it first. These two lists stay current. One short line to it when something is needed from another thread or a result is finished. It reports that our ebc5137 depth isolation with rho on is in the menu, and its known-answer test passed at 10:12 PT (81 ZMM, 73 paths identical).
+
+## OPEN with him
+- QCD MuEnriched pilot (pT 50-80, 80-120, 120-170 GeV), running since 09:53 PT. Then a run size for his go.
+- Delete permission for the two speed-test copies. His step is the cp command in the 09:59 PT reply (list file ~/csa28/muhlt/speedtest-copies.txt).
+- CLAUDE.md line "There is no conductor" to be replaced by the HLT-menu-master line (draft in the 09:59 PT reply). His word.
+- Plots of the depth isolation and the PU140 test for the live page. His word.
+- Blind checks (depth isolation cuts, rho steps, PU140, hgcal rho switch, seeded vertex). He said "later".
+- Open items 1 to 14 in "Open" above.
+
+## NEED from others
+- Nothing now.
