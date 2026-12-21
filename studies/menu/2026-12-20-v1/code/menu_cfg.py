@@ -23,6 +23,7 @@ opts.register('rootOut', 'out.root', S, T, 'small output')
 opts.register('testDepthIso', 0, S, I, '1 = test of MuhltHgcalDepthIso: run it on the release ECAL PF clusters and release muon candidates, cone as the release ECAL isolation, to compare with it')
 opts.register('skipEvents', 0, S, I, 'events to skip at the start of the input (chunked jobs)')
 opts.register('rho', 0, S, I, '1 = HGCAL tower rho (HLTPileup/TowerRho) and rho-subtracted depth isolation (needs the build with HLTPileup, menu-v1-dev)')
+opts.register('rhoAll', 0, S, I, '1 (with rho=1) = tower rho with exclude empty, on its own path that runs in every event (identity test for hgcal, 21 Dec 2026)')
 opts.register('keepTopclus', 0, S, I, '1 = also keep the TOPCLUS per-depth clusters (EM1, EM2, HAD1, HAD2) for the isolation study')
 opts.register('debugKeep', 0, S, I, '1 = also keep the HCAL rechits, PF clusters and release isolation maps (reproduction debugging)')
 opts.parseArguments()
@@ -128,6 +129,11 @@ MINE = ['MUHLT_' + x for x in REL]
 # schedule: the GT paths of the driver (Phase2L1GT* and the p* seeds), the release paths, ours
 keep = [x for x in process.schedule if x.label_().startswith('Phase2L1GT') or (x.label_().startswith('p') and not x.label_().startswith('pathN'))]
 p.muhltFixL1 = cms.Path(p.muhltStubsGmtFix + p.muhltTkMuonsGmtFix)
+if opts.rho == 1 and opts.rhoAll == 1:
+    # identity test for hgcal (HLT menu session request, 21 Dec 2026 07:3x PT): path-independent rho, run in every event
+    process.hltHgcalTowerRho.exclude = cms.VInputTag()
+    p.muhltRhoAll = cms.Path(p.HLTBeginSequence + p.hltHgcalDigis + p.hltHGCalUncalibRecHit + p.hltHGCalRecHit + p.hltHgcalRecHitTowers + p.hltTopclusPFClusters + p.hltHgcalTowerRho)
+    keep = keep + [p.muhltRhoAll]
 process.out = cms.OutputModule('PoolOutputModule', fileName=cms.untracked.string(opts.rootOut), outputCommands=cms.untracked.vstring(
     'drop *', 'keep edmTriggerResults_*_*_*', 'keep *_l1tGTAlgoBlockProducer_*_*', 'keep *_muhltL3Muons_*_*', 'keep *_muhltIso025_*_*',
     'keep *_muhltIso040_*_*', 'keep *_muhltHgcalIso_*_*', 'keep *_hltHgcalTowerRho_*_*', 'keep *_hltPhase2L3Muons_*_*', 'keep *_hltPhase2L3MuonCandidates_*_*', 'keep *_muhltTkMuonsGmtFix_*_*',
