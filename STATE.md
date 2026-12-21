@@ -234,10 +234,11 @@ Quiet rule, his words relayed by the menu session 21 Dec 10:3x PT ("can you avoi
 
 Decision 21 Dec 10:46 PT, his "yes please" to the 10:45 PT questions (go for 30 QCD jobs, yes to the CLAUDE.md change). CLAUDE.md now names the HLT menu session as the master thread (edited 10:47 PT).
 
+Live page plots, his words "make live page plots and refresh command" (read 10:48 PT): code/plots_live.py of the depth-iso study makes out/depthiso_sig_bkg.png (from l8_*.csv) and out/depthiso_pu140.png (from out/pu_muons.csv, now written by ana_pu.py; the rerun reproduced ana_pu.txt exactly). Numbers equal ana_l8.txt and ana_pu.txt, NOT CHECKED. On the live page 10:54 PT (copies in ~/csa28/muhlt/pages/live/img/2026-12-21 for upload).
+
 ## OPEN with him
 - QCD MuEnriched pilot done 10:44 PT, 3 of 3 rc 0. Hadron-decay endcap muons above 24 GeV per file: 50-80 14, 80-120 19, 120-170 24 (out/qcd_pilot_counts.txt of the depth-iso study, NOT CHECKED). His "yes please" 10:46 PT (messages/to-cc/go-depthiso-qcd-ptbinned.txt): 10 more files per bin, 30 jobs, 15 in parallel, running since 10:47 PT (run1.txt, run1.log in the same folder). Watcher on it.
 - Delete permission for the two speed-test copies. His step is the cp command in the 09:59 PT reply (list file ~/csa28/muhlt/speedtest-copies.txt).
-- Plots of the depth isolation and the PU140 test for the live page. His word.
 - Blind checks (depth isolation cuts, rho steps, PU140, hgcal rho switch, seeded vertex). He said "later".
 - Open items 1 to 14 in "Open" above.
 

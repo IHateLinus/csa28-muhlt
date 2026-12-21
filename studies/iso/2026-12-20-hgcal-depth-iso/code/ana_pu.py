@@ -62,6 +62,9 @@ for pu in ('PU140', 'PU200'):
                 sub = raw - SCALE * tower[b] * SH[b] * math.pi * 0.09
                 rows.append((pu == 'PU140', odd, c.pt(), *raw, *sub))
 r = np.array(rows)
+# per-muon table for the plots (21 Dec 2026): pu140 flag, odd event, pT, raw ET per depth, rho-subtracted ET per depth (GeV, cone 0.3)
+np.savetxt('/home/users/yagil/csa28/exchange/muhlt/studies/iso/2026-12-20-hgcal-depth-iso/out/pu_muons.csv', r, delimiter=',', fmt='%.5g',
+           header='pu140,odd,pt,' + ','.join(f'raw_{d}' for d in D) + ',' + ','.join(f'sub_{d}' for d in D), comments='')
 
 
 def cp(k, n):
