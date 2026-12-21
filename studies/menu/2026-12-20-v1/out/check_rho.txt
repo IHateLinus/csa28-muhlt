@@ -1,0 +1,2 @@
+events 28, muons 54. Largest difference C++ against Python: tower rho and depth rho relative, isolation values in GeV
+{'tower': '1.71e-15', 'depth rho': '1.75e-15', 'raw': '2.07e-06', 'sub': '2.15e-06', 'sumSub': '1.37e-06'}
