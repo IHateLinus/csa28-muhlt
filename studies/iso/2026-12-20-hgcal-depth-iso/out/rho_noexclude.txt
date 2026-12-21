@@ -1,0 +1,9 @@
+ZMM, 400 events. Tower rho without exclusion minus with exclusion, relative, per band: mean, and 16-84% range
+  1.5-1.7: mean +0.005, 16-84% [-0.006, +0.026]
+  1.7-1.9: mean +0.005, 16-84% [-0.004, +0.019]
+  1.9-2.1: mean +0.004, 16-84% [+0.000, +0.014]
+  2.1-2.3: mean -0.000, 16-84% [-0.002, +0.000]
+  2.3-2.5: mean -0.001, 16-84% [+0.000, +0.000]
+  2.5-2.7: mean -0.000, 16-84% [+0.000, +0.000]
+  2.7-2.9: mean -0.000, 16-84% [+0.000, +0.000]
+In the band of each endcap muon above 24 GeV (218 muons), difference of rho x pi 0.3^2 summed over depths: mean +0.095 GeV, 16/50/84% -0.213 / +0.000 / +0.592 GeV, largest 2.763 GeV
