@@ -231,9 +231,9 @@ Replaced, listed to avoid confusion.
 Its standing instruction, said "yes" to by A. Yagil about 10:1x PT (relayed by it). One line to it per decision of his in this thread, with his words, the clock time and the question. Anything that touches another thread or the menu goes to it first. These two lists stay current. One short line to it when something is needed from another thread or a result is finished. It reports that our ebc5137 depth isolation with rho on is in the menu, and its known-answer test passed at 10:12 PT (81 ZMM, 73 paths identical).
 
 ## OPEN with him
-- QCD MuEnriched pilot (pT 50-80, 80-120, 120-170 GeV), running since 09:53 PT. Then a run size for his go.
+- QCD MuEnriched pilot. 50-80 and 80-120 done 10:15 PT (14 and 19 hadron-decay endcap muons above 24 GeV per file, out/qcd_pilot_counts.txt of the depth-iso study, NOT CHECKED). 120-170 still running (slow xrootd). Run size proposed to him 10:2x PT, his go needed.
+- CLAUDE.md master line: the menu session relayed his "yes, ask them to change the CLAUDE.md line" (10:2x PT). Diff shown to him here, waiting for his word in this thread before editing.
 - Delete permission for the two speed-test copies. His step is the cp command in the 09:59 PT reply (list file ~/csa28/muhlt/speedtest-copies.txt).
-- CLAUDE.md line "There is no conductor" to be replaced by the HLT-menu-master line (draft in the 09:59 PT reply). His word.
 - Plots of the depth isolation and the PU140 test for the live page. His word.
 - Blind checks (depth isolation cuts, rho steps, PU140, hgcal rho switch, seeded vertex). He said "later".
 - Open items 1 to 14 in "Open" above.
