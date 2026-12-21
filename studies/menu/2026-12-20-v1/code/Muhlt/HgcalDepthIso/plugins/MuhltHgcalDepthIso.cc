@@ -9,6 +9,10 @@
 // No cut here and no pileup correction: the cut and any correction are chosen later from data. All cone values are placeholders.
 // Output, keyed by the candidates: edm::AssociationMap<OneToValue<RecoChargedCandidateCollection, float>> (the type the release calorimeter
 // isolation producers write and HLTMuonGenericFilter reads), one per depth ("em1", "em2", "had1", "had2") and their sum (no instance name).
+// Pileup subtraction (20 Dec 2026, A. Yagil "go into v1 but make it its own producer"): if 'rho' names a HgcalTowerRhoProducer module, also
+// "<name>Sub" per depth and "sumSub": value - rhoScale x depth rho (band of abs(eta) of the muon) x pi (drMax^2 - drVeto^2). A muon
+// outside the rho bands gets nothing subtracted. Raw values are kept as before.
+#include <algorithm>
 #include <cmath>
 #include <string>
 #include <vector>
@@ -29,6 +33,8 @@ class MuhltHgcalDepthIso : public edm::global::EDProducer<> {
 public:
   explicit MuhltHgcalDepthIso(const edm::ParameterSet& p)
       : cand_(consumes(p.getParameter<edm::InputTag>("candidates"))), useEt_(p.getParameter<bool>("useEt")) {
+    const auto rho = p.getParameter<std::string>("rho");
+    useRho_ = !rho.empty();
     const auto tags = p.getParameter<std::vector<edm::InputTag>>("clusters");
     const auto vetos = p.getParameter<std::vector<double>>("drVeto");
     const auto maxs = p.getParameter<std::vector<double>>("drMax");
@@ -41,10 +47,27 @@ public:
       produces<Map>(names_[i]);
     }
     produces<Map>();
+    if (useRho_) {
+      const auto rn = p.getParameter<std::vector<std::string>>("rhoNames"); rhoScale_ = p.getParameter<std::vector<double>>("rhoScale");
+      if (rn.size() != names_.size() || rhoScale_.size() != names_.size())
+        throw cms::Exception("MuhltHgcalDepthIso") << "rhoNames, rhoScale must have the same length as names";
+      for (size_t i = 0; i < rn.size(); ++i) { rhoTok_.push_back(consumes<std::vector<double>>(edm::InputTag(rho, rn[i]))); produces<Map>(names_[i] + "Sub"); }
+      edgeTok_ = consumes<std::vector<double>>(edm::InputTag(rho, "etaEdges"));
+      produces<Map>("sumSub");
+    }
   }
   void produce(edm::StreamID, edm::Event& ev, const edm::EventSetup&) const override {
     const auto cands = ev.getHandle(cand_);
-    std::vector<float> tot(cands->size(), 0.f);
+    std::vector<float> tot(cands->size(), 0.f), totSub(cands->size(), 0.f);
+    std::vector<int> band(cands->size(), -1);
+    std::vector<double> edges;
+    if (useRho_) {
+      edges = ev.get(edgeTok_);
+      for (size_t i = 0; i < cands->size(); ++i) {
+        const double a = std::abs((*cands)[i].eta());
+        if (a >= edges.front() && a < edges.back()) band[i] = std::upper_bound(edges.begin(), edges.end(), a) - edges.begin() - 1;
+      }
+    }
     for (size_t d = 0; d < tok_.size(); ++d) {
       const auto& cl = ev.get(tok_[d]);
       std::vector<float> s(cands->size(), 0.f);
@@ -58,8 +81,19 @@ public:
         tot[i] += s[i];
       }
       put(ev, cands, s, names_[d]);
+      if (useRho_) {
+        const auto& r = ev.get(rhoTok_[d]);
+        const double area = M_PI * (max2_[d] - veto2_[d]);
+        std::vector<float> sub(s);
+        for (size_t i = 0; i < cands->size(); ++i) {
+          if (band[i] >= 0) sub[i] -= rhoScale_[d] * r[band[i]] * area;
+          totSub[i] += sub[i];
+        }
+        put(ev, cands, sub, names_[d] + "Sub");
+      }
     }
     put(ev, cands, tot, "");
+    if (useRho_) put(ev, cands, totSub, "sumSub");
   }
 private:
   static void put(edm::Event& ev, const edm::Handle<reco::RecoChargedCandidateCollection>& h, const std::vector<float>& v, const std::string& n) {
@@ -72,5 +106,9 @@ private:
   std::vector<std::string> names_;
   std::vector<double> veto2_, max2_, minE_;
   bool useEt_;
+  bool useRho_;
+  std::vector<double> rhoScale_;
+  std::vector<edm::EDGetTokenT<std::vector<double>>> rhoTok_;
+  edm::EDGetTokenT<std::vector<double>> edgeTok_;
 };
 DEFINE_FWK_MODULE(MuhltHgcalDepthIso);

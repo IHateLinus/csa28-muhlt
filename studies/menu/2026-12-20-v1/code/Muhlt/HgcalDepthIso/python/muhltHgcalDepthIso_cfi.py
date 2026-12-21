@@ -13,5 +13,10 @@ muhltHgcalDepthIso = cms.EDProducer('MuhltHgcalDepthIso',
     drVeto = cms.vdouble(0., 0., 0., 0.),
     drMax = cms.vdouble(0.3, 0.3, 0.3, 0.3),
     minEnergy = cms.vdouble(-1., -1., -1., -1.),
-    useEt = cms.bool(True)
+    useEt = cms.bool(True),
+    # pileup subtraction (20 Dec 2026): label of a HgcalTowerRhoProducer module (HLTPileup/TowerRho), '' = off (default, as before).
+    # When on, also writes '<name>Sub' and 'sumSub'. rhoNames: its depth instances, rhoScale: per-depth scale (see HLTPileup/TowerRho).
+    rho = cms.string(''),
+    rhoNames = cms.vstring('EM1', 'EM2', 'HAD1', 'HAD2'),
+    rhoScale = cms.vdouble(1., 1., 1., 1.)
 )

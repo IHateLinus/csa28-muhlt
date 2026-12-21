@@ -21,6 +21,7 @@ opts = VarParsing('analysis')
 opts.register('fixL1', 1, S, I, '1 = GT and HLT read the fixed GMT tracker muons')
 opts.register('rootOut', 'out.root', S, T, 'small output')
 opts.register('testDepthIso', 0, S, I, '1 = test of MuhltHgcalDepthIso: run it on the release ECAL PF clusters and release muon candidates, cone as the release ECAL isolation, to compare with it')
+opts.register('rho', 0, S, I, '1 = HGCAL tower rho (HLTPileup/TowerRho) and rho-subtracted depth isolation (needs the build with HLTPileup, menu-v1-dev)')
 opts.register('keepTopclus', 0, S, I, '1 = also keep the TOPCLUS per-depth clusters (EM1, EM2, HAD1, HAD2) for the isolation study')
 opts.register('debugKeep', 0, S, I, '1 = also keep the HCAL rechits, PF clusters and release isolation maps (reproduction debugging)')
 opts.parseArguments()
@@ -100,8 +101,17 @@ process.hltHgcalTowerMapESProducer.had2FirstLayer = 8
 process.muhltHgcalIso = cms.EDProducer('MuhltHgcalDepthIso', candidates=cms.InputTag('muhltL3Muons'), useEt=cms.bool(True),
     clusters=cms.VInputTag(*[cms.InputTag('hltTopclusPFClusters', d) for d in ('EM1', 'EM2', 'HAD1', 'HAD2')]),
     names=cms.vstring('em1', 'em2', 'had1', 'had2'), drVeto=cms.vdouble(0., 0., 0., 0.), drMax=cms.vdouble(0.3, 0.3, 0.3, 0.3),
-    minEnergy=cms.vdouble(-1., -1., -1., -1.))
+    minEnergy=cms.vdouble(-1., -1., -1., -1.), rho=cms.string(''), rhoNames=cms.vstring('EM1', 'EM2', 'HAD1', 'HAD2'),
+    rhoScale=cms.vdouble(1., 1., 1., 1.))
 hgcIso = process.hltHGCalUncalibRecHit + process.hltHGCalRecHit + process.hltHgcalRecHitTowers + process.hltTopclusPFClusters + process.muhltHgcalIso
+if opts.rho == 1:
+    # A. Yagil 20 Dec 2026 "go into v1 but make it its own producer". Scales: average pileup-cone ET over tower prediction per depth, even
+    # events (studies/iso/2026-12-20-hgcal-depth-iso/out/rho_check.txt).
+    process.load('HLTPileup.TowerRho.hgcalTowerRho_cfi')
+    process.hltHgcalTowerRho = process.hgcalTowerRho.clone(exclude=cms.VInputTag('muhltL3Muons'))
+    process.muhltHgcalIso.rho = 'hltHgcalTowerRho'
+    process.muhltHgcalIso.rhoScale = [1.05, 1.03, 1.11, 1.11]
+    hgcIso = process.hltHGCalUncalibRecHit + process.hltHGCalRecHit + process.hltHgcalRecHitTowers + process.hltTopclusPFClusters + process.hltHgcalTowerRho + process.muhltHgcalIso
 p = process
 p.MUHLT_HLT_IsoMu24_FromL1TkMuon = cms.Path(p.HLTBeginSequence + p.hltSingleTkMuon22L1TkMuonFilter + reco + p.muhltL3fL1TkSingleMu22L3Filtered24Q
     + hgcIso + p.muhltIso025 + p.muhltL3crIsoL1TkSingleMu22L3f24QTrkIso0p25 + p.HLTEndSequence)
@@ -117,7 +127,7 @@ keep = [x for x in process.schedule if x.label_().startswith('Phase2L1GT') or (x
 p.muhltFixL1 = cms.Path(p.muhltStubsGmtFix + p.muhltTkMuonsGmtFix)
 process.out = cms.OutputModule('PoolOutputModule', fileName=cms.untracked.string(opts.rootOut), outputCommands=cms.untracked.vstring(
     'drop *', 'keep edmTriggerResults_*_*_*', 'keep *_l1tGTAlgoBlockProducer_*_*', 'keep *_muhltL3Muons_*_*', 'keep *_muhltIso025_*_*',
-    'keep *_muhltIso040_*_*', 'keep *_muhltHgcalIso_*_*', 'keep *_hltPhase2L3Muons_*_*', 'keep *_hltPhase2L3MuonCandidates_*_*', 'keep *_muhltTkMuonsGmtFix_*_*',
+    'keep *_muhltIso040_*_*', 'keep *_muhltHgcalIso_*_*', 'keep *_hltHgcalTowerRho_*_*', 'keep *_hltPhase2L3Muons_*_*', 'keep *_hltPhase2L3MuonCandidates_*_*', 'keep *_muhltTkMuonsGmtFix_*_*',
     'keep *_hltTriggerSummaryAOD_*_*', 'keep *_genParticles_*_*'))
 if opts.keepTopclus == 1:
     process.out.outputCommands += ['keep recoPFClusters_hltTopclusPFClusters_EM1_*', 'keep recoPFClusters_hltTopclusPFClusters_EM2_*',

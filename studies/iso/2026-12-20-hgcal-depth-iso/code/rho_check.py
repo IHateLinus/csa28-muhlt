@@ -69,7 +69,7 @@ share = bm[:, :, :4].mean(axis=0) / bm[:, :, 4].mean(axis=0)[:, None]   # [band,
 print(f'pileup cones: {len(r) // 4} (odd {int(r[r[:, 0] == 1].shape[0] / 4)}), events used for shares (even): {len(bm)}')
 print('\nDepth shares of the tower density per band (even events)')
 print('| abs(eta) band | ' + ' | '.join(D) + ' |\n|---|---|---|---|---|')
-for b in range(5):
+for b in range(NB):
     print(f'| {EB[b]:.1f}-{EB[b + 1]:.1f} | ' + ' | '.join(f'{share[b, j]:.3f}' for j in range(4)) + ' |')
 print('\nOdd-event pileup cones, per depth. Scale = average cone ET / average prediction, set on even cones and applied to odd ones.')
 print('RMS (GeV): of the cone ET around its band average (no correction) | of cone ET minus scaled prediction')
@@ -84,3 +84,5 @@ for j, d in enumerate(D):
     rms0 = np.sqrt(np.mean((od[:, 3] - bavg[od[:, 1].astype(int)]) ** 2))
     rmst = np.sqrt(np.mean((od[:, 3] - st * pt(od)) ** 2)); rmsm = np.sqrt(np.mean((od[:, 3] - sm * pm(od)) ** 2))
     print(f'| {d} | {len(od)} | {od[:, 3].mean():.2f} | {st:.2f} | {rms0:.2f} | {rmst:.2f} | {sm:.2f} | {rmsm:.2f} |')
+print('\nFor the producer configuration (shares band-major, depth order EM1 EM2 HAD1 HAD2; scales tower-median, even events):')
+print('shares = [' + ', '.join(f'{share[b, j]:.4f}' for b in range(NB) for j in range(4)) + ']')

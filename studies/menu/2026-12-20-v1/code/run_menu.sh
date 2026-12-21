@@ -3,10 +3,10 @@
 D=$1; IN=$2; FIX=$3; N=$4
 case $IN in root://*) SRC=$IN ;; *) SRC=file:$IN ;; esac   # an xrootd URL is passed as is
 source /cvmfs/cms.cern.ch/cmsset_default.sh
-cd /ceph/users/yagil/muhlt/menu-v1/CMSSW_20_1_0_pre5/src && eval $(scramv1 runtime -sh)
+cd ${BUILD:-/ceph/users/yagil/muhlt/menu-v1/CMSSW_20_1_0_pre5}/src && eval $(scramv1 runtime -sh)
 export CUDA_VISIBLE_DEVICES="" OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 mkdir -p $D; cd $D
 echo "$(date) RUN START $IN fixL1=$FIX maxEvents=$N"
-/usr/bin/time -v nice -n 19 cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-20-v1/code/menu_cfg.py inputFiles=$SRC maxEvents=$N fixL1=$FIX rootOut=out.root debugKeep=${DBG:-0} testDepthIso=${TDI:-0} keepTopclus=${KTC:-0}
+/usr/bin/time -v nice -n 19 cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-20-v1/code/menu_cfg.py inputFiles=$SRC maxEvents=$N fixL1=$FIX rootOut=out.root debugKeep=${DBG:-0} testDepthIso=${TDI:-0} keepTopclus=${KTC:-0} rho=${RHO:-0}
 RC=$?
 echo "$(date) RUN END rc=$RC"
