@@ -21,6 +21,7 @@ opts = VarParsing('analysis')
 opts.register('fixL1', 1, S, I, '1 = GT and HLT read the fixed GMT tracker muons')
 opts.register('rootOut', 'out.root', S, T, 'small output')
 opts.register('testDepthIso', 0, S, I, '1 = test of MuhltHgcalDepthIso: run it on the release ECAL PF clusters and release muon candidates, cone as the release ECAL isolation, to compare with it')
+opts.register('skipEvents', 0, S, I, 'events to skip at the start of the input (chunked jobs)')
 opts.register('rho', 0, S, I, '1 = HGCAL tower rho (HLTPileup/TowerRho) and rho-subtracted depth isolation (needs the build with HLTPileup, menu-v1-dev)')
 opts.register('keepTopclus', 0, S, I, '1 = also keep the TOPCLUS per-depth clusters (EM1, EM2, HAD1, HAD2) for the isolation study')
 opts.register('debugKeep', 0, S, I, '1 = also keep the HCAL rechits, PF clusters and release isolation maps (reproduction debugging)')
@@ -32,6 +33,8 @@ process.source.fileNames = cms.untracked.vstring(opts.inputFiles)
 process.source.inputCommands = cms.untracked.vstring('keep *', 'drop *_hlt*_*_HLT', 'drop *_l1tGTProducer_*_HLT', 'drop *_l1tGTAlgoBlockProducer_*_HLT')
 process.source.dropDescendantsOfDroppedBranches = cms.untracked.bool(False)
 process.maxEvents.input = opts.maxEvents
+if opts.skipEvents > 0:
+    process.source.skipEvents = cms.untracked.uint32(opts.skipEvents)
 process.options.numberOfThreads = 1
 process.options.numberOfStreams = 1
 process.options.accelerators = ['cpu']
