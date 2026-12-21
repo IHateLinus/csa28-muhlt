@@ -1,0 +1,141 @@
+  L1 seed fired: True
+
+== Mu37_Mu27 event 4805 (03e1cd6c), release fires, ours fails
+  gen      pT   39.8 eta -0.69 phi -1.67
+  gen      pT   42.9 eta -0.19 phi +1.43
+  L1 tkmu  pT   42.3 eta -0.19 phi +1.43
+  L1 tkmu  pT   40.1 eta -0.69 phi -1.67
+  release  pT   42.4 eta -0.19 phi +1.43 dR(L1) 0.00 stations 1 PASS
+  release  pT   40.2 eta -0.69 phi -1.67 dR(L1) 0.00 stations 4 PASS
+  release  pT    2.4 eta +1.83 phi +0.32 dR(L1) 2.30 stations 1 fail
+  ours     pT   40.2 eta -0.69 phi -1.67 dR(L1) 0.00 stations 4 PASS
+  L1 seed fired: True
+
+== Mu17_Mu8 event 4805 (03e1cd6c), release fires, ours fails
+  gen      pT   39.8 eta -0.69 phi -1.67
+  gen      pT   42.9 eta -0.19 phi +1.43
+  L1 tkmu  pT   42.3 eta -0.19 phi +1.43
+  L1 tkmu  pT   40.1 eta -0.69 phi -1.67
+  release  pT   42.4 eta -0.19 phi +1.43 dR(L1) 0.00 stations 1 PASS
+  release  pT   40.2 eta -0.69 phi -1.67 dR(L1) 0.00 stations 4 PASS
+  release  pT    2.4 eta +1.83 phi +0.32 dR(L1) 2.30 stations 1 fail
+  ours     pT   40.2 eta -0.69 phi -1.67 dR(L1) 0.00 stations 4 PASS
+  L1 seed fired: True
+
+== Mu37_Mu27 event 4811 (03e1cd6c), release fires, ours fails
+  gen      pT   39.9 eta -1.57 phi -1.91
+  gen      pT   36.3 eta -0.27 phi +1.17
+  L1 tkmu  pT   39.7 eta -1.57 phi -1.91
+  L1 tkmu  pT   35.8 eta -0.27 phi +1.17
+  L1 tkmu  pT   11.4 eta -1.62 phi -3.07
+  release  pT   40.3 eta -1.57 phi -1.91 dR(L1) 0.00 stations 3 PASS
+  release  pT   11.3 eta -1.63 phi -3.07 dR(L1) 0.00 stations 4 fail
+  release  pT   36.0 eta -0.27 phi +1.17 dR(L1) 0.00 stations 1 PASS
+  ours     pT   11.3 eta -1.63 phi -3.07 dR(L1) 0.00 stations 4 fail
+  ours     pT   40.3 eta -1.57 phi -1.91 dR(L1) 0.00 stations 3 PASS
+  L1 seed fired: True
+
+== Mu17_Mu8 event 4811 (03e1cd6c), release fires, ours fails
+  gen      pT   39.9 eta -1.57 phi -1.91
+  gen      pT   36.3 eta -0.27 phi +1.17
+  L1 tkmu  pT   39.7 eta -1.57 phi -1.91
+  L1 tkmu  pT   35.8 eta -0.27 phi +1.17
+  L1 tkmu  pT   11.4 eta -1.62 phi -3.07
+  release  pT   40.3 eta -1.57 phi -1.91 dR(L1) 0.00 stations 3 PASS
+  release  pT   11.3 eta -1.63 phi -3.07 dR(L1) 0.00 stations 4 PASS
+  release  pT   36.0 eta -0.27 phi +1.17 dR(L1) 0.00 stations 1 PASS
+  ours     pT   11.3 eta -1.63 phi -3.07 dR(L1) 0.00 stations 4 PASS
+  ours     pT   40.3 eta -1.57 phi -1.91 dR(L1) 0.00 stations 3 PASS
+  L1 seed fired: True
+
+== Mu17_Mu8 event 4877 (03e1cd6c), release fires, ours fails
+  gen      pT   37.0 eta -2.36 phi +1.17
+  gen      pT   34.4 eta -1.37 phi -2.12
+  L1 tkmu  pT   38.1 eta -2.36 phi +1.17
+  L1 tkmu  pT   35.4 eta -1.38 phi -2.12
+  release  pT   36.4 eta -2.36 phi +1.17 dR(L1) 0.00 stations 4 PASS
+  release  pT   33.6 eta -1.37 phi -2.12 dR(L1) 0.01 stations 4 PASS
+  ours     pT   36.2 eta -2.36 phi +1.17 dR(L1) 0.00 stations 4 PASS
+  L1 seed fired: True
+
+== Mu37_Mu27 event 3275 (0a6e824d), release fires, ours fails
+  gen      pT   52.6 eta +0.04 phi +2.18
+  gen      pT   34.1 eta -0.79 phi -0.75
+  L1 tkmu  pT   50.9 eta +0.04 phi +2.18
+  L1 tkmu  pT   33.7 eta -0.79 phi -0.75
+  release  pT   51.8 eta +0.04 phi +2.18 dR(L1) 0.00 stations 4 PASS
+  release  pT   33.6 eta -0.79 phi -0.75 dR(L1) 0.00 stations 1 PASS
+  release  pT    3.2 eta -2.25 phi +0.62 dR(L1) 2.00 stations 2 fail
+  ours     pT   51.8 eta +0.04 phi +2.18 dR(L1) 0.00 stations 3 PASS
+  ours     pT    6.8 eta +0.01 phi +2.64 dR(L1) 0.46 stations 2 fail
+  L1 seed fired: True
+
+== Mu17_Mu8 event 3275 (0a6e824d), release fires, ours fails
+  gen      pT   52.6 eta +0.04 phi +2.18
+  gen      pT   34.1 eta -0.79 phi -0.75
+  L1 tkmu  pT   50.9 eta +0.04 phi +2.18
+  L1 tkmu  pT   33.7 eta -0.79 phi -0.75
+  release  pT   51.8 eta +0.04 phi +2.18 dR(L1) 0.00 stations 4 PASS
+  release  pT   33.6 eta -0.79 phi -0.75 dR(L1) 0.00 stations 1 PASS
+  release  pT    3.2 eta -2.25 phi +0.62 dR(L1) 2.00 stations 2 fail
+  ours     pT   51.8 eta +0.04 phi +2.18 dR(L1) 0.00 stations 3 PASS
+  ours     pT    6.8 eta +0.01 phi +2.64 dR(L1) 0.46 stations 2 fail
+  L1 seed fired: True
+
+== Mu17_Mu8 event 4173 (0bbe00be), release fires, ours fails
+  gen      pT   29.2 eta -0.57 phi +0.82
+  gen      pT   31.0 eta +1.49 phi -3.01
+  L1 tkmu  pT   31.4 eta +1.49 phi -3.01
+  L1 tkmu  pT   29.9 eta -0.57 phi +0.82
+  release  pT   31.0 eta +1.49 phi -3.01 dR(L1) 0.00 stations 4 PASS
+  release  pT   29.5 eta -0.57 phi +0.82 dR(L1) 0.00 stations 4 PASS
+  release  pT    2.1 eta -1.80 phi -1.98 dR(L1) 3.06 stations 3 fail
+  ours     pT   29.5 eta -0.57 phi +0.82 dR(L1) 0.00 stations 4 PASS
+  L1 seed fired: True
+
+== Mu17_Mu8 event 7615 (0f4eeab5), release fires, ours fails
+  gen      pT   15.2 eta -0.62 phi -2.62
+  gen      pT  122.4 eta +1.25 phi -2.42
+  L1 tkmu  pT  134.1 eta +1.25 phi -2.43
+  L1 tkmu  pT   15.1 eta -0.62 phi -2.62
+  release  pT  125.0 eta +1.25 phi -2.42 dR(L1) 0.00 stations 4 PASS
+  release  pT   15.2 eta -0.62 phi -2.62 dR(L1) 0.00 stations 4 PASS
+  ours     pT   15.2 eta -0.62 phi -2.62 dR(L1) 0.00 stations 4 PASS
+  L1 seed fired: True
+
+== Mu37_Mu27 event 3485 (110e2328), release fires, ours fails
+  gen      pT   45.3 eta -1.26 phi -1.23
+  gen      pT   45.3 eta -1.00 phi +1.99
+  L1 tkmu  pT   46.2 eta -1.26 phi -1.23
+  L1 tkmu  pT   45.8 eta -1.00 phi +1.99
+  release  pT   46.2 eta -1.26 phi -1.23 dR(L1) 0.00 stations 4 PASS
+  release  pT   45.3 eta -1.00 phi +1.99 dR(L1) 0.00 stations 3 PASS
+  release  pT    2.7 eta -2.25 phi +0.08 dR(L1) 1.64 stations 4 fail
+  ours     pT   46.1 eta -1.26 phi -1.23 dR(L1) 0.00 stations 4 PASS
+  L1 seed fired: True
+
+== Mu17_Mu8 event 3485 (110e2328), release fires, ours fails
+  gen      pT   45.3 eta -1.26 phi -1.23
+  gen      pT   45.3 eta -1.00 phi +1.99
+  L1 tkmu  pT   46.2 eta -1.26 phi -1.23
+  L1 tkmu  pT   45.8 eta -1.00 phi +1.99
+  release  pT   46.2 eta -1.26 phi -1.23 dR(L1) 0.00 stations 4 PASS
+  release  pT   45.3 eta -1.00 phi +1.99 dR(L1) 0.00 stations 3 PASS
+  release  pT    2.7 eta -2.25 phi +0.08 dR(L1) 1.64 stations 4 fail
+  ours     pT   46.1 eta -1.26 phi -1.23 dR(L1) 0.00 stations 4 PASS
+  L1 seed fired: True
+
+== Mu17_Mu8 event 12903 (1245615f), release fires, ours fails
+  gen      pT   50.9 eta -1.09 phi -0.15
+  gen      pT   46.4 eta -0.95 phi +2.28
+  L1 tkmu  pT   51.7 eta -1.09 phi -0.15
+  L1 tkmu  pT   46.6 eta -0.95 phi +2.28
+  release  pT   50.8 eta -1.09 phi -0.15 dR(L1) 0.00 stations 2 PASS
+  release  pT   46.5 eta -0.95 phi +2.28 dR(L1) 0.00 stations 3 PASS
+  release  pT    3.9 eta +2.17 phi -1.11 dR(L1) 3.40 stations 1 fail
+  release  pT    3.0 eta -2.31 phi -1.59 dR(L1) 1.89 stations 1 fail
+  release  pT    2.5 eta -2.30 phi -1.38 dR(L1) 1.72 stations 4 fail
+  ours     pT   50.8 eta -1.09 phi -0.15 dR(L1) 0.00 stations 2 PASS
+  ours     pT   46.2 eta -0.95 phi +2.28 dR(L1) 0.00 stations 3 PASS
+
+12 path decisions
