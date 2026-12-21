@@ -1,0 +1,17 @@
+Track isolation and HGCAL depth isolation together (21 Dec 2026, A. Yagil "1 is the key and we should definitely use both sensibly").
+NOT CHECKED. Cuts as decided or derived before, no new tuning: our track isolation < 0.25 (his decision of 19 Dec) and the raw four-depth
+HGCAL isolation < 1.260 (99% of even-event prompt muons, plots_live.py). Muons pT > 24 GeV, 1.5 < abs(eta) < 2.4.
+Prompt muons: RelVal ZMM, W, ttbar PU200, odd events (out/l8_muons.csv, out/depthiso_sig_bkg.csv). Background: QCD MuEnrichedPt5 PU200
+hadron-decay muons (out/qcd_muons.csv), and ttbar hadron-decay muons (30). Fractions with 68% Clopper-Pearson intervals.
+
+| muons | N | track iso < 0.25 | HGCAL iso < 1.26 | both |
+|---|---|---|---|---|
+| prompt muons, odd events (ZMM, W, ttbar) | 743 | 737, 99.2% [98.7, 99.5] | 739, 99.5% [99.0, 99.7] | 734, 98.8% [98.2, 99.2] |
+| QCD MuEnriched 50to80 GeV, hadron decays | 123 | 76, 61.8% [56.9, 66.4] | 86, 69.9% [65.2, 74.2] | 59, 48.0% [43.1, 52.9] |
+| QCD MuEnriched 80to120 GeV, hadron decays | 210 | 105, 50.0% [46.3, 53.7] | 93, 44.3% [40.7, 48.0] | 61, 29.0% [25.8, 32.5] |
+| QCD MuEnriched 120to170 GeV, hadron decays | 281 | 116, 41.3% [38.2, 44.4] | 93, 33.1% [30.2, 36.1] | 56, 19.9% [17.5, 22.6] |
+| QCD MuEnriched all three bins, hadron decays | 614 | 297, 48.4% [46.3, 50.5] | 272, 44.3% [42.2, 46.4] | 176, 28.7% [26.8, 30.6] |
+| ttbar hadron decays | 30 | 16, 53.3% [42.7, 63.7] | 16, 53.3% [42.7, 63.7] | 11, 36.7% [27.0, 47.4] |
+
+QCD muons that pass the track isolation: 297. The HGCAL cut keeps 176, 59.3% [56.2, 62.2] of them.
+Prompt muons that pass the track isolation: 737. The HGCAL cut keeps 734, 99.6% [99.2, 99.8] of them.

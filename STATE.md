@@ -240,6 +240,9 @@ Speed-test copies (test.root, t.root, 318 MB) deleted 10:5x PT with his allow fi
 
 Menu master renamed 12:00 PT to "HANDOFF-2026-12-21-v2.md first steps".
 
+His words 12:1x PT "1 is the key and we should definitely use both sensibly" (track iso and HGCAL depth iso together), then "2" and "ok" 12:26 PT (go for the signal rerun with rho on, 25 local ZMM/W files, messages/to-cc/go-depthiso-sig-rho.txt; I had said "about 25 jobs" but the full signal set is 80 files, told him). Running since 12:27 PT, /ceph/users/yagil/muhlt/menu-v1-v3rho/depthiso-sig-rho-ebc5137, watcher on it.
+Both isolations, out/both_iso.txt (code/both_iso.py), NOT CHECKED, cuts as decided (track 0.25) and the raw HGCAL 99% cut 1.26, no joint tuning: odd prompt kept 737/743 track, 739 HGCAL, 734 both. QCD (614) kept 48.4% track, 44.3% HGCAL, 28.7% both. Of QCD passing track iso, HGCAL keeps 59.3%.
+
 ## OPEN with him
 - QCD MuEnriched run done 12:10 PT, 33 of 33 rc 0 (11 files per bin). Hadron-decay endcap muons above 24 GeV: 50-80 123, 80-120 210, 120-170 281, total 614 (out/qcd_counts.txt, out/qcd_muons.csv of the depth-iso study, NOT CHECKED). The raw four-depth 99% cut (1.260, keeps 739 of 743 odd prompt muons) keeps 272 of 614 = 44.3 +- 2.0% (by bin 69.9, 44.3, 33.1%). Not yet done: rho-subtracted comparison, because the RelVal signal tables have no menu rho (needs a signal rerun with rho on, his word).
 - Blind checks (depth isolation cuts, rho steps, PU140, hgcal rho switch, seeded vertex). He said "later".

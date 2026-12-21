@@ -15,6 +15,7 @@ OUT = '/home/users/yagil/csa28/exchange/muhlt/studies/iso/2026-12-20-hgcal-depth
 CUT = 1.260
 D = ['EM1', 'EM2', 'HAD1', 'HAD2']
 T = 'edm::AssociationMap<edm::OneToValue<vector<reco::io_v1::RecoChargedCandidate>,float,unsigned int> >'
+hv = Handle('edm::ValueMap<float>')
 hc, hg, hk, hm = (Handle('std::vector<reco::io_v1::RecoChargedCandidate>'), Handle('std::vector<reco::io_v1::GenParticle>'),
                   Handle('std::vector<reco::io_v1::PFCluster>'), Handle(T))
 
@@ -36,6 +37,7 @@ for f in sorted(glob.glob(f'{sys.argv[1]}/*/*/out.root')):
             cl += [(k.eta(), k.phi(), k.energy() / math.cosh(k.eta())) for k in hk.product()]
         e.getByLabel('muhltL3Muons', hc); cands = list(hc.product())
         e.getByLabel('muhltHgcalIso', 'sumSub', hm); sub = values(hm.product(), cands) if hm.isValid() else {}
+        e.getByLabel('muhltIso025', 'value', hv)   # our track isolation, as extract_clusters.py (21 Dec 2026, A. Yagil "1 is the key")
         e.getByLabel('genParticles', hg)
         gm = [g for g in hg.product() if abs(g.pdgId()) == 13 and g.status() == 1]
         for i, c in enumerate(cands):
@@ -49,9 +51,9 @@ for f in sorted(glob.glob(f'{sys.argv[1]}/*/*/out.root')):
             if best is None or best[1].isPromptFinalState() or best[1].isDirectPromptTauDecayProductFinalState():
                 continue
             iso = sum(et for eta, phi, et in cl if dr(eta, phi, c.eta(), c.phi()) < 0.3) / c.pt()
-            rows.append((b, e.eventAuxiliary().event(), c.pt(), c.eta(), iso, sub.get(i, float('nan')) / c.pt()))
+            rows.append((b, e.eventAuxiliary().event(), c.pt(), c.eta(), iso, sub.get(i, float('nan')) / c.pt(), hv.product().get(i)))
 with open(f'{OUT}/qcd_muons.csv', 'w') as o:
-    o.write('bin,event,pt,eta,iso_raw,iso_sub_menu\n')
+    o.write('bin,event,pt,eta,iso_raw,iso_sub_menu,trkiso\n')
     for r in rows:
         o.write(','.join(str(x) if isinstance(x, str) else f'{x:.5g}' for x in r) + '\n')
 print('| pT bin | background muons | kept by raw cut iso < 1.260 |\n|---|---|---|')
