@@ -41,7 +41,7 @@ Owed to the HLT menu session (since 20 Dec 13:54 PT): rerun on the committed cod
 Not done: the live page 'muhlt live' has nothing from 20 or 21 Dec. There are no slides of menu v1, depth isolation or rho.
 
 Coordination.
-- The HLT menu session is the master thread (his words 20 Dec 17:54 PT, relayed by that session). CLAUDE.md still says there is no conductor. Ask him whether this arrangement continues. It is now named "HANDOFF-2026-12-21.md first steps" [fafee5]. Results that touch the menu go there with the SendMessage tool (ListAgents shows the sessions on this machine, the [tag] is part of the address).
+- The HLT menu session is the master thread (his words 20 Dec 17:54 PT, relayed by that session: "you are the master thread. in charge of and coordinatiung the others."). CLAUDE.md still says there is no conductor. Ask him whether this arrangement continues. It is now named "HANDOFF-2026-12-21.md first steps" [fafee5]. Results that touch the menu go there with the SendMessage tool (ListAgents shows the sessions on this machine, the [tag] is part of the address).
 - hgcal [4b147e] gets things only through the shared archive /ceph/users/yagil/shared. muhlt may not open /ceph/users/yagil/hgcal-pf or other hgcal areas.
 - The vxhlt session [cbc541] has the seeded vertex task (tasks/vxhlt-seeded-pv-2026-12-20.md). Its progress is not tracked here.
 
