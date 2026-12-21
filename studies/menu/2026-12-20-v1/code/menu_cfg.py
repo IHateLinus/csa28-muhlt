@@ -74,6 +74,9 @@ process.muhltL3Muons = cms.EDProducer('MuhltPromptMuons', tracks=cms.InputTag('h
     tables=cms.string('/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-16-z-table/out/tables-scale0.95.txt'))
 iso = dict(candidates=cms.InputTag('muhltL3Muons'), tracks=cms.InputTag('hltGeneralTracks'), coneDR=cms.double(0.3), trackPtMin=cms.double(0.8), maxDz=cms.double(0.05))
 process.muhltIso025 = cms.EDProducer('MuhltTrackIso', cut=cms.double(0.25), **iso)
+if opts.rho == 1:   # endcap rule, A. Yagil 21 Dec 2026 "agree": |eta| >= 1.5 track < 0.15 and rho-subtracted HGCAL / pT < 0.738; barrel stays 0.25
+    process.muhltIso025.hgcal = cms.InputTag('muhltHgcalIso', 'sumSub')
+    process.muhltIso025.endcapEtaMin = cms.double(1.5); process.muhltIso025.endcapCut = cms.double(0.15); process.muhltIso025.hgcalCut = cms.double(0.738)
 process.muhltIso040 = cms.EDProducer('MuhltTrackIso', cut=cms.double(0.40), **iso)
 OURS = cms.InputTag('muhltL3Muons')
 

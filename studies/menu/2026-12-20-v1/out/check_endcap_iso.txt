@@ -1,0 +1,1 @@
+Endcap isolation rule check, 21 Dec 13:29 PT, 40 ZMM PU200 events (file 1245615f), build menu-v1-v3rho, output /ceph/users/yagil/muhlt/menu-v1-v3rho/check-endcap-iso. code/check_endcap_iso.py: region: muons, isolated by the module, disagree with the rule: {'barrel': [34, 33, 0], 'endcap': [20, 19, 0]}
