@@ -624,3 +624,19 @@ Waiting on him:
 
 ## 15 Dec, 22:17 PT (new session since 22:14)
 - Read 22:17 PT, his word "junk", to my proposal to trace the 3547 against 3549 barrel muons of slide 12. [D] Dropped, not to be proposed again. Slide 12 stays in backup, marked not checked.
+
+
+## STATE "Now" section as of 21 Dec 2026 08:06 PT, replaced by the handoff of 09:4x PT
+## Now, 21 Dec 2026 07:30 PT
+Running: nothing. The PU140 test chunks are all done (100 of 100, seen 07:24 PT). out/ana_pu.txt now uses all 100 (07:29 PT), no material change. Two partial speed-test copies (318 MB) sit in /ceph/users/yagil/samples/mc/Phase2Fall26DIGI/speedtest, to delete on his allow file.
+His decision 21 Dec 07:1x PT, passed on by the HLT menu session (coordinator): "keep pf rho, use muhly tower rho, hgcal owner drop unused calo rho". So HgcalTowerRhoProducer becomes the one shared endcap calorimeter rho, hgcal owns it and keeps results identical, and hltFixedGridRhoFastjetAllCaloForEGamma is dropped from the menu. Done 07:26 PT: hand-over folder /ceph/users/yagil/shared/towerrho/v1-73bfc0a (read-only, code from commit 73bfc0a, config, checks, README with each check marked). Path sent to the menu session, which passes it to hgcal. 07:35 PT also /ceph/users/yagil/shared/towerrho/v1-73bfc0a-noexclude (40-event table with exclude empty, rho on its own path in every event, menu_cfg rhoAll=1), on the menu session's request. When we switch, our HLTPileup/TowerRho leaves the build (else the plugin is defined twice). 07:4x PT the menu session reports hgcal's module ready (hgcal-pf build, commit 61e32d021dd, RecoTICL/LayerClustering, equal to our 40-event exclude-empty table on 1400 values). We may not open hgcal-pf, so I asked for it in /ceph/users/yagil/shared/topclus/v3-61e32d021dd. Then: a new build area with that RecoTICL and without HLTPileup, menu_cfg loads RecoTICL.LayerClustering.hgcalTowerRho_cfi (exclude empty), rerun the 40 events and compare. 08:1x PT switch done: build /ceph/users/yagil/muhlt/menu-v1-v3rho (TOPCLUS v3-61e32d021dd, no HLTPileup, rc=0), menu_cfg rho=1 rhoHgcal=1 (rhoAll=1 for the 40-event test). Same 40 ZMM events: hgcal rho and all muhltHgcalIso values bit for bit equal to our exclude-empty run (out/compare_rho_hgcal_vs_muhlt.txt). Against our muon-excluded run, raw equal, rho-subtracted values differ for 17 of 54 muons, largest 2.94 GeV in sumSub (out/compare_rho_hgcal_vs_muhlt_excluded.txt). Old step (kept for the record): when hgcal publishes its module, switch muhltHgcalIso to read it (menu_cfg rho option) and check that the products are identical to ours.
+Waiting on his word:
+- QCD background: the flat 15-3000 pilot gave only 3 non-prompt endcap muons above 24 GeV in 2232 events. Proposed instead: 3 pilot files of the pT bins 50-80, 80-120, 120-170 GeV (Fall26 MuEnrichedPt5 PU200), then a size. The remaining 48 flat files are not submitted.
+- The BDT of depth isolation (4 depths, pT, rho) needs that background first.
+- Whether the rho-subtracted depth isolation becomes the menu's default (now off by default in the cfi).
+- Blind checks by a fresh agent of: the depth isolation cuts (out/ana_l8.txt), rho steps 1 and 2, the PU140 test, the seeded vertex numbers.
+Owed:
+- To the HLT menu session (since 20 Dec 13:54 PT): rerun the ECAL-on-release depth-isolation test (35 of 35) on the committed code.
+Checked against independent Python (same session, not a fresh agent): modules 1 and 2, depth isolation, rho producer (output now saved, studies/menu/2026-12-20-v1/out/check_rho.txt). Everything else from 20 Dec is NOT CHECKED.
+Coordination: the HLT menu integration session is the master thread (his words 20 Dec 17:54 PT, relayed). Results that touch the menu go there.
+
