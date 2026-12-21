@@ -1,0 +1,152 @@
+
+== RelValWToMuNu_14TeV event 4996: gen pT 63.5 eta +1.436 phi +0.381   (tracks 1631, station masks 1631)
+  track 1084 dR 0.1549 pT    3.0 chi2/ndof  1.14 hits 17 stations none | nearest L1 dR 0.152 pT 64.5
+  track 1072 dR 0.1587 pT    1.4 chi2/ndof  1.56 hits 18 stations none | nearest L1 dR 0.154 pT 64.5
+  cause: no general track within dR 0.01
+  release L3 dR 0.0000 pT 64.9 matched stations 4
+
+== RelValWToMuNu_14TeV event 5945: gen pT 23.9 eta -0.242 phi +0.966   (tracks 2124, station masks 2124)
+  track  993 dR 0.0002 pT   23.8 chi2/ndof  0.97 hits 17 stations none | nearest L1 dR 0.001 pT 23.9
+  track 1039 dR 0.1155 pT    2.1 chi2/ndof  0.94 hits 17 stations none | nearest L1 dR 0.115 pT 23.9
+  cause: segment stations 0, need 1
+  release L3 dR 0.0002 pT 23.8 matched stations 1
+
+== RelValWToMuNu_14TeV event 5990: gen pT 30.7 eta -1.422 phi -0.591   (tracks 2206, station masks 2206)
+  track  770 dR 0.0375 pT    1.8 chi2/ndof  0.62 hits 19 stations none | nearest L1 dR 0.039 pT 31.2
+  track  746 dR 0.1109 pT    1.3 chi2/ndof  2.25 hits 11 stations none | nearest L1 dR 0.112 pT 31.2
+  cause: no general track within dR 0.01
+  release L3 dR 0.0002 pT 30.6 matched stations 3
+
+== RelValWToMuNu_14TeV event 8283: gen pT 26.7 eta -1.310 phi +1.996   (tracks 1315, station masks 1315)
+  track  499 dR 0.0002 pT   26.0 chi2/ndof  2.28 hits 16 stations ME1 ME2 ME3 ME4 | nearest L1 dR 0.001 pT 26.4
+  track  443 dR 0.2996 pT    1.1 chi2/ndof  0.68 hits 19 stations none | nearest L1 dR 0.299 pT 26.4
+  cause: chi2/ndof above 2.04
+  release L3 dR 0.0002 pT 26.2 matched stations 4
+
+== RelValZMM_14 event 4805: gen pT 42.9 eta -0.187 phi +1.432   (tracks 1816, station masks 1816)
+  track  864 dR 0.0000 pT   42.4 chi2/ndof  0.82 hits 18 stations none | nearest L1 dR 0.003 pT 42.3
+  track  847 dR 0.2050 pT    1.0 chi2/ndof  1.40 hits 15 stations none | nearest L1 dR 0.203 pT 42.3
+  cause: segment stations 0, need 1
+  release L3 dR 0.0000 pT 42.4 matched stations 1
+
+== RelValZMM_14 event 4811: gen pT 36.3 eta -0.269 phi +1.174   (tracks 1850, station masks 1850)
+  track  900 dR 0.0001 pT   36.1 chi2/ndof  1.04 hits 15 stations none | nearest L1 dR 0.002 pT 35.8
+  track  901 dR 0.1470 pT    2.6 chi2/ndof  0.87 hits 15 stations none | nearest L1 dR 0.148 pT 35.8
+  cause: segment stations 0, need 1
+  release L3 dR 0.0002 pT 36.0 matched stations 1
+
+== RelValZMM_14 event 4877: gen pT 34.4 eta -1.370 phi -2.123   (tracks 1911, station masks 1911)
+  track  605 dR 0.1363 pT    1.1 chi2/ndof  0.80 hits 18 stations none | nearest L1 dR 0.127 pT 35.5
+  track  690 dR 0.1578 pT    1.3 chi2/ndof  1.11 hits 17 stations none | nearest L1 dR 0.167 pT 35.5
+  cause: no general track within dR 0.01
+  release L3 dR 0.0002 pT 33.6 matched stations 4
+
+== RelValZMM_14 event 3275: gen pT 34.1 eta -0.791 phi -0.751   (tracks 1920, station masks 1920)
+  track  748 dR 0.0808 pT    2.4 chi2/ndof  1.02 hits 17 stations none | nearest L1 dR 0.081 pT 33.7
+  track  763 dR 0.1671 pT    1.4 chi2/ndof  0.94 hits 16 stations none | nearest L1 dR 0.167 pT 33.7
+  cause: no general track within dR 0.01
+  release L3 dR 0.0002 pT 33.6 matched stations 1
+
+== RelValZMM_14 event 4173: gen pT 31.0 eta +1.491 phi -3.014   (tracks 1284, station masks 1284)
+  track  862 dR 0.0002 pT   28.1 chi2/ndof  2.39 hits  7 stations ME2 ME3 ME4 | nearest L1 dR 0.001 pT 31.3
+  track  892 dR 0.0960 pT    1.5 chi2/ndof  1.14 hits 18 stations none | nearest L1 dR 0.095 pT 31.3
+  cause: chi2/ndof above 2.04
+  release L3 dR 0.0001 pT 31.0 matched stations 4
+
+== RelValZMM_14 event 4197: gen pT 35.7 eta -1.063 phi +1.948   (tracks 2049, station masks 2049)
+  track  739 dR 0.1674 pT    0.9 chi2/ndof  1.08 hits 16 stations none | nearest L1 dR 0.168 pT 35.5
+  track  841 dR 0.1822 pT    1.0 chi2/ndof  1.35 hits 15 stations none | nearest L1 dR 0.185 pT 35.5
+  cause: no general track within dR 0.01
+  release L3 dR 0.0001 pT 35.5 matched stations 3
+
+== RelValZMM_14 event 7615: gen pT 122.4 eta +1.252 phi -2.425   (tracks 1471, station masks 1471)
+  track  965 dR 0.0246 pT    1.0 chi2/ndof  0.72 hits 17 stations none | nearest L1 dR 0.026 pT 134.5
+  track  970 dR 0.1175 pT    1.2 chi2/ndof  0.56 hits  8 stations none | nearest L1 dR 0.117 pT 134.5
+  cause: no general track within dR 0.01
+  release L3 dR 0.0001 pT 125.0 matched stations 4
+
+== RelValZMM_14 event 3485: gen pT 45.3 eta -1.001 phi +1.994   (tracks 1941, station masks 1941)
+  track  769 dR 0.0522 pT    1.3 chi2/ndof  0.63 hits 17 stations none | nearest L1 dR 0.051 pT 45.9
+  track  771 dR 0.0843 pT    1.5 chi2/ndof  0.75 hits 13 stations none | nearest L1 dR 0.083 pT 45.9
+  cause: no general track within dR 0.01
+  release L3 dR 0.0005 pT 45.3 matched stations 3
+
+== RelValZMM_14 event 4234: gen pT 46.9 eta +2.188 phi -0.332   (tracks 2423, station masks 2423)
+  track 1892 dR 0.0001 pT   49.2 chi2/ndof  0.95 hits 20 stations ME1 | nearest L1 dR 0.001 pT 48.8
+  track 1931 dR 0.0212 pT    0.9 chi2/ndof  0.72 hits 12 stations none | nearest L1 dR 0.021 pT 48.8
+  cause: segment stations 1, need 2
+  release L3 dR 0.0001 pT 48.7 matched stations 2
+
+== RelValZMM_14 event 4728: gen pT 35.3 eta +0.546 phi +0.419   (tracks 1633, station masks 1633)
+  track  923 dR 0.0398 pT    2.5 chi2/ndof  1.07 hits 17 stations none | nearest L1 dR 0.040 pT 35.3
+  track  938 dR 0.0789 pT    1.8 chi2/ndof  0.91 hits 17 stations none | nearest L1 dR 0.079 pT 35.3
+  cause: no general track within dR 0.01
+  release L3 dR 0.0002 pT 35.0 matched stations 4
+
+== RelValZMM_14 event 14909: gen pT 31.7 eta +2.181 phi -2.426   (tracks 1854, station masks 1854)
+  track 1421 dR 0.0005 pT   33.8 chi2/ndof  0.92 hits 20 stations ME2 | nearest L1 dR 0.002 pT 34.4
+  track 1423 dR 0.0251 pT    1.2 chi2/ndof  1.33 hits 17 stations none | nearest L1 dR 0.026 pT 34.4
+  cause: segment stations 1, need 2
+  release L3 dR 0.0005 pT 34.0 matched stations 2
+
+== RelValZMM_14 event 7203: gen pT 34.2 eta +1.314 phi -1.519   (tracks 1628, station masks 1628)
+  track 1021 dR 0.1230 pT    1.3 chi2/ndof  6.26 hits 18 stations none | nearest L1 dR 0.122 pT 33.8
+  track 1022 dR 0.1575 pT    1.5 chi2/ndof  0.94 hits 15 stations none | nearest L1 dR 0.157 pT 33.8
+  cause: no general track within dR 0.01
+  release L3 dR 0.0001 pT 33.5 matched stations 4
+
+== RelValZMM_14 event 1727: gen pT 41.3 eta +1.530 phi +0.516   (tracks 1994, station masks 1994)
+  track 1389 dR 0.0004 pT   37.9 chi2/ndof  2.33 hits 11 stations ME1 ME2 ME3 ME4 | nearest L1 dR 0.001 pT 41.3
+  track 1415 dR 0.0055 pT    1.2 chi2/ndof  0.78 hits 20 stations none | nearest L1 dR 0.006 pT 41.3
+  cause: chi2/ndof above 2.04
+  release L3 dR 0.0002 pT 41.6 matched stations 4
+
+== RelValZMM_14 event 1757: gen pT 57.2 eta -1.742 phi +0.740   (tracks 1845, station masks 1845)
+  track  534 dR 0.0683 pT    2.2 chi2/ndof  1.43 hits 20 stations none | nearest L1 dR 0.067 pT 58.0
+  track  510 dR 0.1024 pT    3.2 chi2/ndof  0.78 hits 27 stations none | nearest L1 dR 0.102 pT 58.0
+  cause: no general track within dR 0.01
+  release L3 dR 0.0002 pT 57.6 matched stations 3
+
+== RelValZMM_14 event 12453: gen pT 45.3 eta -1.000 phi +1.612   (tracks 1790, station masks 1790)
+  track  701 dR 0.0107 pT    2.2 chi2/ndof  0.99 hits  9 stations none | nearest L1 dR 0.012 pT 46.0
+  track  697 dR 0.0214 pT    1.1 chi2/ndof  1.08 hits 16 stations none | nearest L1 dR 0.023 pT 46.0
+  cause: no general track within dR 0.01
+  release L3 dR 0.0000 pT 45.5 matched stations 3
+
+== RelValZMM_14 event 9078: gen pT 36.7 eta +0.219 phi +1.604   (tracks 1756, station masks 1756)
+  track  938 dR 0.0003 pT   36.2 chi2/ndof  0.77 hits 16 stations none | nearest L1 dR 0.001 pT 36.6
+  track  941 dR 0.0758 pT    1.0 chi2/ndof  1.33 hits 17 stations none | nearest L1 dR 0.075 pT 36.6
+  cause: segment stations 0, need 1
+  release L3 dR 0.0003 pT 36.2 matched stations 2
+
+== RelValZMM_14 event 9098: gen pT 28.4 eta -1.711 phi +0.483   (tracks 1906, station masks 1906)
+  track  547 dR 0.0006 pT   21.8 chi2/ndof  2.51 hits  8 stations ME2 | nearest L1 dR 0.006 pT 29.1
+  track  500 dR 0.1137 pT    1.0 chi2/ndof  1.00 hits 19 stations none | nearest L1 dR 0.109 pT 29.1
+  cause: chi2/ndof above 2.04
+  release L3 dR 0.0003 pT 29.0 matched stations 3
+
+== RelValZMM_14 event 8674: gen pT 43.8 eta +1.272 phi -0.153   (tracks 2182, station masks 2182)
+  track 1442 dR 0.0794 pT    1.2 chi2/ndof  1.51 hits 18 stations none | nearest L1 dR 0.079 pT 43.6
+  track 1449 dR 0.0952 pT    1.0 chi2/ndof  0.59 hits 16 stations none | nearest L1 dR 0.094 pT 43.6
+  cause: no general track within dR 0.01
+  release L3 dR 0.0001 pT 43.4 matched stations 4
+
+== RelValZMM_14 event 5450: gen pT 31.5 eta +0.237 phi +1.918   (tracks 2203, station masks 2203)
+  track 1183 dR 0.0002 pT   31.5 chi2/ndof  0.92 hits 17 stations none | nearest L1 dR 0.003 pT 31.8
+  track 1163 dR 0.0828 pT    1.2 chi2/ndof  0.85 hits 17 stations none | nearest L1 dR 0.080 pT 31.8
+  cause: segment stations 0, need 1
+  release L3 dR 0.0002 pT 31.5 matched stations 1
+
+== RelValZMM_14 event 13665: gen pT 41.1 eta +0.200 phi -0.379   (tracks 1883, station masks 1883)
+  track 1001 dR 0.0003 pT   41.2 chi2/ndof  1.09 hits 16 stations none | nearest L1 dR 0.005 pT 41.1
+  track  999 dR 0.0463 pT    1.2 chi2/ndof  1.27 hits 18 stations none | nearest L1 dR 0.041 pT 41.1
+  cause: segment stations 0, need 1
+  release L3 dR 0.0003 pT 41.2 matched stations 2
+
+causes (first failing step):
+    4  chi2/ndof above 2.04  |eta| 1.31 1.49 1.53 1.71
+   12  no general track within dR 0.01  |eta| 1.44 1.42 1.37 0.79 1.06 1.25 1.00 0.55 1.31 1.74 1.00 1.27
+    6  segment stations 0  |eta| 0.24 0.19 0.27 0.22 0.24 0.20
+    2  segment stations 1  |eta| 2.19 2.18
+
+lost muons found in the diagnostic output: 24 of 24; missing: []
