@@ -236,9 +236,12 @@ Decision 21 Dec 10:46 PT, his "yes please" to the 10:45 PT questions (go for 30 
 
 Live page plots, his words "make live page plots and refresh command" (read 10:48 PT): code/plots_live.py of the depth-iso study makes out/depthiso_sig_bkg.png (from l8_*.csv) and out/depthiso_pu140.png (from out/pu_muons.csv, now written by ana_pu.py; the rerun reproduced ana_pu.txt exactly). Numbers equal ana_l8.txt and ana_pu.txt, NOT CHECKED. On the live page 10:54 PT (copies in ~/csa28/muhlt/pages/live/img/2026-12-21 for upload).
 
+Speed-test copies (test.root, t.root, 318 MB) deleted 10:5x PT with his allow file delete-muhlt-speedtest-copies. The folder speedtest is now empty.
+
+Menu master renamed 12:00 PT to "HANDOFF-2026-12-21-v2.md first steps".
+
 ## OPEN with him
-- QCD MuEnriched pilot done 10:44 PT, 3 of 3 rc 0. Hadron-decay endcap muons above 24 GeV per file: 50-80 14, 80-120 19, 120-170 24 (out/qcd_pilot_counts.txt of the depth-iso study, NOT CHECKED). His "yes please" 10:46 PT (messages/to-cc/go-depthiso-qcd-ptbinned.txt): 10 more files per bin, 30 jobs, 15 in parallel, running since 10:47 PT (run1.txt, run1.log in the same folder). Watcher on it.
-- Delete permission for the two speed-test copies. His step is the cp command in the 09:59 PT reply (list file ~/csa28/muhlt/speedtest-copies.txt).
+- QCD MuEnriched run done 12:10 PT, 33 of 33 rc 0 (11 files per bin). Hadron-decay endcap muons above 24 GeV: 50-80 123, 80-120 210, 120-170 281, total 614 (out/qcd_counts.txt, out/qcd_muons.csv of the depth-iso study, NOT CHECKED). The raw four-depth 99% cut (1.260, keeps 739 of 743 odd prompt muons) keeps 272 of 614 = 44.3 +- 2.0% (by bin 69.9, 44.3, 33.1%). Not yet done: rho-subtracted comparison, because the RelVal signal tables have no menu rho (needs a signal rerun with rho on, his word).
 - Blind checks (depth isolation cuts, rho steps, PU140, hgcal rho switch, seeded vertex). He said "later".
 - Open items 1 to 14 in "Open" above.
 

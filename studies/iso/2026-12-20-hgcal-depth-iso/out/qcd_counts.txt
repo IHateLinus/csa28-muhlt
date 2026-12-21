@@ -1,0 +1,43 @@
+QCD MuEnrichedPt5 PU200 pT-binned, 11 files per bin (pilot + run1), 33 of 33 jobs rc 0 (12:10 PT), build menu-v1-v3rho, data /ceph/users/yagil/muhlt/menu-v1-v3rho/depthiso-qcd-ptbinned-418cd71. code/count_qcd_pilot.py and code/qcd_iso.py, 21 Dec 12:13 PT. NOT CHECKED.
+| pT bin | events read | events with our IsoMu24 pT filter passed | muons pT > 24, 1.5 < abs(eta) < 2.4 | hadron decay (gen 0) | prompt (1) | tau (2) | no gen muon (-1) |
+|---|---|---|---|---|---|---|---|
+| QCD_Pt-120to170_MuEnrichedPt5 | 995 | 108 | 24 | 24 | 0 | 0 | 0 |
+| QCD_Pt-120to170_MuEnrichedPt5 | 976 | 98 | 17 | 17 | 0 | 0 | 0 |
+| QCD_Pt-120to170_MuEnrichedPt5 | 922 | 96 | 35 | 35 | 0 | 0 | 0 |
+| QCD_Pt-120to170_MuEnrichedPt5 | 963 | 125 | 22 | 22 | 0 | 0 | 0 |
+| QCD_Pt-120to170_MuEnrichedPt5 | 932 | 108 | 31 | 31 | 0 | 0 | 0 |
+| QCD_Pt-120to170_MuEnrichedPt5 | 959 | 119 | 38 | 36 | 0 | 0 | 2 |
+| QCD_Pt-120to170_MuEnrichedPt5 | 986 | 118 | 24 | 24 | 0 | 0 | 0 |
+| QCD_Pt-120to170_MuEnrichedPt5 | 1010 | 116 | 22 | 22 | 0 | 0 | 0 |
+| QCD_Pt-120to170_MuEnrichedPt5 | 960 | 117 | 25 | 25 | 0 | 0 | 0 |
+| QCD_Pt-120to170_MuEnrichedPt5 | 1010 | 119 | 20 | 19 | 0 | 0 | 1 |
+| QCD_Pt-120to170_MuEnrichedPt5 | 975 | 109 | 26 | 26 | 0 | 0 | 0 |
+| QCD_Pt-50to80_MuEnrichedPt5 | 1102 | 46 | 15 | 14 | 0 | 0 | 1 |
+| QCD_Pt-50to80_MuEnrichedPt5 | 1154 | 36 | 7 | 7 | 0 | 0 | 0 |
+| QCD_Pt-50to80_MuEnrichedPt5 | 1157 | 35 | 10 | 8 | 1 | 0 | 1 |
+| QCD_Pt-50to80_MuEnrichedPt5 | 1162 | 38 | 12 | 12 | 0 | 0 | 0 |
+| QCD_Pt-50to80_MuEnrichedPt5 | 1111 | 39 | 11 | 11 | 0 | 0 | 0 |
+| QCD_Pt-50to80_MuEnrichedPt5 | 1159 | 42 | 7 | 7 | 0 | 0 | 0 |
+| QCD_Pt-50to80_MuEnrichedPt5 | 1084 | 46 | 11 | 11 | 0 | 0 | 0 |
+| QCD_Pt-50to80_MuEnrichedPt5 | 1059 | 37 | 16 | 16 | 0 | 0 | 0 |
+| QCD_Pt-50to80_MuEnrichedPt5 | 1134 | 33 | 11 | 11 | 0 | 0 | 0 |
+| QCD_Pt-50to80_MuEnrichedPt5 | 1188 | 40 | 12 | 12 | 0 | 0 | 0 |
+| QCD_Pt-50to80_MuEnrichedPt5 | 1130 | 43 | 14 | 14 | 0 | 0 | 0 |
+| QCD_Pt-80to120_MuEnrichedPt5 | 996 | 78 | 20 | 19 | 0 | 0 | 1 |
+| QCD_Pt-80to120_MuEnrichedPt5 | 1004 | 81 | 22 | 21 | 0 | 0 | 1 |
+| QCD_Pt-80to120_MuEnrichedPt5 | 964 | 75 | 25 | 25 | 0 | 0 | 0 |
+| QCD_Pt-80to120_MuEnrichedPt5 | 958 | 77 | 17 | 17 | 0 | 0 | 0 |
+| QCD_Pt-80to120_MuEnrichedPt5 | 1036 | 71 | 19 | 19 | 0 | 0 | 0 |
+| QCD_Pt-80to120_MuEnrichedPt5 | 973 | 68 | 11 | 11 | 0 | 0 | 0 |
+| QCD_Pt-80to120_MuEnrichedPt5 | 900 | 65 | 15 | 15 | 0 | 0 | 0 |
+| QCD_Pt-80to120_MuEnrichedPt5 | 958 | 79 | 18 | 18 | 0 | 0 | 0 |
+| QCD_Pt-80to120_MuEnrichedPt5 | 962 | 73 | 25 | 24 | 1 | 0 | 0 |
+| QCD_Pt-80to120_MuEnrichedPt5 | 975 | 82 | 21 | 21 | 0 | 0 | 0 |
+| QCD_Pt-80to120_MuEnrichedPt5 | 910 | 69 | 20 | 20 | 0 | 0 | 0 |
+
+| pT bin | background muons | kept by raw cut iso < 1.260 |
+|---|---|---|
+| Pt-50to80 | 123 | 86, 69.9% |
+| Pt-80to120 | 210 | 93, 44.3% |
+| Pt-120to170 | 281 | 93, 33.1% |
+| all | 614 | 272, 44.3% |
