@@ -1,0 +1,13 @@
+events read: {'PU140': 3200, 'PU200': 2300}; prompt endcap muons above 24 GeV: PU140 377, PU200 280
+PU140: mean tower rho per band (GeV per unit area), 729 events: 1.5-1.7 20.2, 1.7-1.9 31.8, 1.9-2.1 33.6, 2.1-2.3 39.8, 2.3-2.5 45.5, 2.5-2.7 40.3, 2.7-2.9 45.5
+PU200: mean tower rho per band (GeV per unit area), 534 events: 1.5-1.7 32.8, 1.7-1.9 51.1, 1.9-2.1 52.5, 2.1-2.3 61.6, 2.3-2.5 69.0, 2.5-2.7 59.6, 2.7-2.9 65.9
+
+Cut at the 99% point of PU200 even-event prompt muons. Kept: PU200 odd events, PU140 all events.
+| isolation variable (ET / pT, cone 0.3) | cut | PU200 kept | PU140 kept |
+|---|---|---|---|
+| all four, raw | 1.162 | 126 of 126, 100.0% [98.6, 100.0] | 377 of 377, 100.0% [99.5, 100.0] |
+| all four, rho subtracted | 0.442 | 123 of 126, 97.6% [95.4, 98.9] | 370 of 377, 98.1% [97.2, 98.8] |
+| EM1+EM2+HAD2, raw | 0.647 | 124 of 126, 98.4% [96.4, 99.4] | 374 of 377, 99.2% [98.4, 99.6] |
+| EM1+EM2+HAD2, rho subtracted | 0.351 | 124 of 126, 98.4% [96.4, 99.4] | 373 of 377, 98.9% [98.1, 99.4] |
+| EM1+EM2, raw | 0.504 | 125 of 126, 99.2% [97.4, 99.9] | 374 of 377, 99.2% [98.4, 99.6] |
+| EM1+EM2, rho subtracted | 0.310 | 125 of 126, 99.2% [97.4, 99.9] | 373 of 377, 98.9% [98.1, 99.4] |

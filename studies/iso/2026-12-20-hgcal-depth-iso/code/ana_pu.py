@@ -84,3 +84,18 @@ print('| isolation variable (ET / pT, cone 0.3) | cut | PU200 kept | PU140 kept 
 for name, v in sets:
     c = np.quantile(v[tr], 0.99)
     print(f'| {name} | {c:.3f} | {cp(int((v[t200] <= c).sum()), int(t200.sum()))} | {cp(int((v[t140] <= c).sum()), int(t140.sum()))} |')
+
+# The 99% point rests on a few muons here, so also compare the distributions: quantiles at PU140 and PU200 (all events), and their
+# difference. If rho removes the pileup dependence, the rho-subtracted quantiles agree between the two pileup levels.
+a200 = r[:, 0] == 0; a140 = r[:, 0] == 1
+print('\nQuantiles of each variable (ET / pT) at PU200 and PU140, all events; difference PU140 - PU200 with its bootstrap 68% half width')
+print('| isolation variable | median PU200 / PU140 / diff | 90% PU200 / PU140 / diff | 95% PU200 / PU140 / diff |\n|---|---|---|---|')
+rng = np.random.default_rng(1)
+for name, v in sets:
+    cells = []
+    for q in (0.5, 0.9, 0.95):
+        x2, x1 = v[a200], v[a140]
+        bs = [np.quantile(rng.choice(x1, len(x1)), q) - np.quantile(rng.choice(x2, len(x2)), q) for _ in range(300)]
+        lo, hi = np.percentile(bs, [16, 84])
+        cells.append(f'{np.quantile(x2, q):.3f} / {np.quantile(x1, q):.3f} / {np.quantile(x1, q) - np.quantile(x2, q):+.3f} +- {(hi - lo) / 2:.3f}')
+    print(f'| {name} | ' + ' | '.join(cells) + ' |')
