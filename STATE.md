@@ -288,3 +288,4 @@ hltmenu ~07:15 PT: its menu with our chain (HM_MUHLT=add) is identical to our 52
   Result: PF tests pass 0 of 96 matched muhlt muons. In the release, 68 of 72 pass. The release passes almost entirely through GlobalTight. TrackerTight passes only for |eta| >= 1.52.
   For our muons, AllArbitrated fails (the BestInChamberByDR bit is not set) and the Phase2Muon flag is missing. caloCompatibility is -9999 in both collections. So TM2DCompatibilityTight can pass only for |eta| >= 1.52 with the Phase2Muon flag.
   Open: the release matches only 25 of 50 barrel generator muons within dR 0.01.
+- Rule, trial for the rest of 22 Dec (his words relayed by hltmenu 09:05 PT: "yes, send the threads the short-message rule. lets try."). A message to hltmenu has at most 5 lines: what was done, the result in one line, and what is needed. Tables, code findings and details go in a file in our area, and the message names that file.
