@@ -255,7 +255,13 @@ LATER: barrel calorimeter isolation joint tuning (his "agree (a) record check la
 
 His "agree. need more stats for this fix." (13:5x PT, via the menu session): loss count out/l3_loss.txt, 24 of 4191 release-found Z/W muons lost (0.6%), NOT CHECKED. His "yes, run the diagnostic job" 14:0x PT: one job on the 24 events, /ceph/users/yagil/muhlt/menu-v1-v3rho/diag-lost-muons-1fa6cd3, rc 0 14:09. Causes out/diag_lost.txt: 12 no general track, 6 no segment in the DT wheel gap |eta| 0.19-0.27, 4 chi2 > 2.04, 2 one CSC station near |eta| 2.18. Fix choices wait for his word.
 
+His "1 is bad. why does tracking miss these tracks? whats special about them?" and "2 & 3 are OK" (21 Dec ~14:1x PT, answering fixes 1 recovery with release L1-seeded tracks, 2 DT wheel-gap matching, 3 looser chi2 for L1-matched tracks). Tracking diagnosis out/diag_tracking.txt NOT CHECKED: 10 of 12 no-general-track muons have no pixel track, 9 of 12 only 3 pixel layers in the barrel-forward transition, 2 dropped by the network. Outside-in check out/diag_oi.txt (his question 16:10 PT): release outside-in runs only on standalones not matched by inside-out, 9 never given to it, 3 given and all 3 found.
+Relayed by the menu session, his words 16:15 PT: "muhlt is correct." and "this tracking issue is fixed w more recent tracking. note to check later." So no recovery step now.
+Relayed, his words 16:16 PT: "for now fix the other losses as agreed" then "including the chi2". Fix the wheel gap (6), chi2 (4) and the 2 one-CSC-station muons (tell him what it takes first if not straightforward), then rerun the lost-muon count and the iso blind-check numbers on the same events.
+Fix 2 debug run 16:10 PT (out/diag_wheelgap_debug.txt): all 6 have a nearby segment, failing MB1 position (5-38 cm), bending direction, or theta-view direction (3 of 6, MB2, 0.39-1.0). Not the time window.
+
 ## OPEN with him
+- LATER: recheck the 12 lost muons in the pixel barrel-forward transition with the more recent tracking (his 21 Dec 16:15 PT "note to check later").
 - QCD MuEnriched run done 12:10 PT, 33 of 33 rc 0 (11 files per bin). Hadron-decay endcap muons above 24 GeV: 50-80 123, 80-120 210, 120-170 281, total 614 (out/qcd_counts.txt, out/qcd_muons.csv of the depth-iso study, NOT CHECKED). The raw four-depth 99% cut (1.260, keeps 739 of 743 odd prompt muons) keeps 272 of 614 = 44.3 +- 2.0% (by bin 69.9, 44.3, 33.1%). Not yet done: rho-subtracted comparison, because the RelVal signal tables have no menu rho (needs a signal rerun with rho on, his word).
 - Blind checks (depth isolation cuts, rho steps, PU140, hgcal rho switch, seeded vertex). He said "later".
 - Open items 1 to 14 in "Open" above.
