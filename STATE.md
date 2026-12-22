@@ -269,6 +269,8 @@ Relayed by hltmenu 05:55 PT, his words 22 Dec ~05:54 PT: "b and review later on 
 
 Relayed by hltmenu 06:02 PT, his words 22 Dec ~06:01 PT: "OK w muhlt recommendation 0f 2.1 threshold" (after seeing 2.1: 11 of 12 at ~+52 summed, 1.24: 12 of 12 at +88). f70342c stands; hltmenu integrates from menu-v1-v3rho. Note: my 21:07 recommendation was to leave the one-station rule out; 2.1 was option (b). LATER (bigger-sample review): run the 2.1 combination side by side; the 12th muon (eta -1.71, chi2 plus one CSC station). Do not rebuild menu-v1-v3rho while hltmenu runs from it.
 
+Relayed by hltmenu 06:05 PT, his words 22 Dec ~06:05 PT: "leave it out" (the one-station rule, after my correction). Default now gap 1.25 and chi2 2.6 only: from the pilot 9 of 12 recovered (6 gap, 3 chi2), summed QCD cost about +26 of 4056 above 20 GeV (5 + 21, NOT CHECKED, this pair not run side by side). No rebuild needed (config only).
+
 ## OPEN with him
 - LATER: recheck the 12 lost muons in the pixel barrel-forward transition with the more recent tracking (his 21 Dec 16:15 PT "note to check later").
 - QCD MuEnriched run done 12:10 PT, 33 of 33 rc 0 (11 files per bin). Hadron-decay endcap muons above 24 GeV: 50-80 123, 80-120 210, 120-170 281, total 614 (out/qcd_counts.txt, out/qcd_muons.csv of the depth-iso study, NOT CHECKED). The raw four-depth 99% cut (1.260, keeps 739 of 743 odd prompt muons) keeps 272 of 614 = 44.3 +- 2.0% (by bin 69.9, 44.3, 33.1%). Not yet done: rho-subtracted comparison, because the RelVal signal tables have no menu rho (needs a signal rerun with rho on, his word).
