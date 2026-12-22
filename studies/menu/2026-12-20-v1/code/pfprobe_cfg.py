@@ -18,6 +18,7 @@ process.muhltGlobalMuons = cms.EDProducer('MuhltGlobalFit',
     propagator=cms.string('hltESPSmartPropagatorAny'),
     rescaleError=cms.double(100.),                                      # seed errors x100, as the release seed transformer
     minMuonHits=cms.int32(3),                                           # the fitter's own minHits
+    debug=cms.bool(__import__('os').environ.get('GFDEBUG', '0') == '1'),  # GFDEBUG=1: one GFDEBUG line per muon in the log
     ServiceParameters=cms.PSet(Propagators=cms.untracked.vstring('hltESPSmartPropagatorAny', 'SteppingHelixPropagatorAny',
                                                                   'hltESPSmartPropagator', 'hltESPSteppingHelixPropagatorOpposite'),
                                RPCLayers=cms.bool(True), UseMuonNavigation=cms.untracked.bool(True)),

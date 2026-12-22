@@ -54,7 +54,8 @@ public:
         topoToken_(esConsumes()),
         propName_(p.getParameter<std::string>("propagator")),
         errScale_(p.getParameter<double>("rescaleError")),
-        minMuonHits_(p.getParameter<int>("minMuonHits")) {
+        minMuonHits_(p.getParameter<int>("minMuonHits")),
+        debug_(p.existsAs<bool>("debug") ? p.getParameter<bool>("debug") : false) {
     service_ = std::make_unique<MuonServiceProxy>(p.getParameter<edm::ParameterSet>("ServiceParameters"), consumesCollector());
     edm::ParameterSet lp = p.getParameter<edm::ParameterSet>("TrackLoaderParameters");
     auto cc = consumesCollector();
@@ -88,8 +89,11 @@ public:
       const reco::Muon& m = mus[i];
       // muon rechits: the 1D DT hits and 2D CSC hits of the matched segments (as MuonTrackLoader::unpackHit)
       Trajectory::ConstRecHitContainer muHits;
+      // one segment per chamber, the one closest to the track's extrapolated position (two segments of one chamber in the same fit
+      // gave chi2/ndof 13 to 12000, 22 Dec 10:37 PT, out/globalfit_result.md)
       for (const auto& ch : m.matches())
         for (const auto& s : ch.segmentMatches) {
+          if (&s != &ch.segmentMatches[best(ch)]) continue;
           const TrackingRecHit* seg = nullptr;
           if (s.dtSegmentRef.isNonnull()) seg = &*s.dtSegmentRef;
           else if (s.cscSegmentRef.isNonnull()) seg = &*s.cscSegmentRef;
@@ -104,16 +108,54 @@ public:
       Trajectory::ConstRecHitContainer tkHits;
       for (auto it = tk.recHitsBegin(); it != tk.recHitsEnd(); ++it)
         if ((*it)->isValid()) tkHits.push_back(tkBuilder.build(&**it));
-      auto byR = [](const auto& a, const auto& b) { return a->globalPosition().mag() < b->globalPosition().mag(); };
-      std::sort(muHits.begin(), muHits.end(), byR);
-      std::sort(tkHits.begin(), tkHits.end(), byR);
+      // Order the hits along the track by where their detector plane crosses the straight line from the track's vertex along its
+      // direction. The 1D DT hits and strip hits carry the wire or strip centre as position, so ordering by |position| put hits of
+      // one chamber out of order and the KF fit stopped at the first backward step (instrumented 22 Dec 10:28 PT, out/globalfit_result.md).
+      const GlobalPoint v(tk.vx(), tk.vy(), tk.vz());
+      const GlobalVector d = GlobalVector(tk.px(), tk.py(), tk.pz()).unit();
+      auto along = [&](const TransientTrackingRecHit::ConstRecHitPointer& h) {
+        const auto& sf = h->det()->surface();
+        const GlobalVector n = sf.toGlobal(LocalVector(0, 0, 1));
+        const double nd = n.dot(d);
+        if (std::abs(nd) < 1e-3) return double((h->globalPosition() - v).mag());  // plane along the line: fall back to the hit
+        return double(n.dot(sf.position() - v) / nd);
+      };
+      auto byPath = [&](const auto& a, const auto& b) { return along(a) < along(b); };
+      std::sort(muHits.begin(), muHits.end(), byPath);
+      std::sort(tkHits.begin(), tkHits.end(), byPath);
       // standalone: muon hits only, from the tracker track's outer state
       auto sa = fit(*fitter, *prop, trajectoryStateTransform::outerStateOnSurface(tk, geom, field), muHits);
+      const std::string saInfo = sa ? std::to_string(sa->foundHits()) + " found" : "none";
       if (sa) { saTraj.push_back(std::move(sa)); saOf.push_back(i); } else ++nSaFail_;
       // combined: tracker hits then muon hits, from the tracker track's inner state
       Trajectory::ConstRecHitContainer all(tkHits);
       all.insert(all.end(), muHits.begin(), muHits.end());
       auto glb = fit(*fitter, *prop, trajectoryStateTransform::innerStateOnSurface(tk, geom, field), all);
+      if (debug_) {  // instrument (hltmenu 10:23 PT go): where do barrel combined fits lose their muon hits?
+        auto nMu = [](const Trajectory& t) {
+          int n = 0;
+          for (const auto& tm : t.measurements())
+            n += tm.recHit()->isValid() && tm.recHit()->geographicalId().det() == DetId::Muon;
+          return n;
+        };
+        // the step from the last tracker hit to the first muon hit, done alone with the service propagator and the fitter's own
+        std::string step = "-";
+        if (glb && !tkHits.empty()) {
+          TrajectoryStateOnSurface last;
+          for (const auto& tm : glb->measurements())
+            if (tm.recHit()->geographicalId().det() == DetId::Tracker && tm.updatedState().isValid()) last = tm.updatedState();
+          if (last.isValid()) {
+            const auto& s1 = muHits.front()->det()->surface();
+            step = std::string("prop ") + (prop->propagate(last, s1).isValid() ? "ok" : "FAIL") + ", last tk r " + std::to_string(last.globalPosition().perp()) + " first mu r " +
+                   std::to_string(muHits.front()->globalPosition().perp()) + " z " + std::to_string(muHits.front()->globalPosition().z());
+          }
+        }
+        edm::LogPrint("MuhltGlobalFit") << "GFDEBUG event " << e.id().event() << " muon pt " << m.pt() << " eta " << m.eta()
+                                        << " | hits given tk " << tkHits.size() << " mu " << muHits.size() << " | SA traj "
+                                        << saInfo
+                                        << " | GLB traj " << (glb ? std::to_string(glb->foundHits()) + " found, mu " + std::to_string(nMu(*glb)) + ", chi2/ndof " + std::to_string(glb->chiSquared() / std::max(1, glb->ndof())) : "none")
+                                        << " | " << step;
+      }
       if (glb) { glbTraj.push_back(std::move(glb)); glbOf.push_back(i); } else ++nGlbFail_;
     }
     auto saH = loader_->loadTracks(saTraj, e, topo, "sa");
@@ -131,7 +173,7 @@ public:
       std::vector<reco::MuonChamberMatch> cm = m.matches();
       for (auto& k : cm)
         if (!k.segmentMatches.empty())
-          k.segmentMatches.front().mask |= reco::MuonSegmentMatch::BestInChamberByDR | reco::MuonSegmentMatch::BelongsToTrackByDR;
+          k.segmentMatches[best(k)].mask |= reco::MuonSegmentMatch::BestInChamberByDR | reco::MuonSegmentMatch::BelongsToTrackByDR;
       m.setMatches(cm);
       out->push_back(m);
     }
@@ -149,6 +191,17 @@ public:
   }
 
 private:
+  // index of the segment closest to the track's extrapolated position in the chamber (local x, y)
+  static unsigned best(const reco::MuonChamberMatch& k) {
+    unsigned b = 0;
+    float bd = 1e30;
+    for (unsigned j = 0; j < k.segmentMatches.size(); ++j) {
+      const auto& s = k.segmentMatches[j];
+      const float dd = (s.x - k.x) * (s.x - k.x) + (s.hasZed() ? (s.y - k.y) * (s.y - k.y) : 0.f);
+      if (dd < bd) { bd = dd; b = j; }
+    }
+    return b;
+  }
   static void unpack(const TrackingRecHit* h, std::vector<const TrackingRecHit*>& out) {
     std::vector<const TrackingRecHit*> sub = h->recHits();
     if (sub.empty()) { out.push_back(h); return; }
@@ -197,6 +250,7 @@ private:
   std::string propName_;
   double errScale_;
   int minMuonHits_;
+  bool debug_;
   std::unique_ptr<MuonServiceProxy> service_;
   std::unique_ptr<MuonTrackLoader> loader_;
   unsigned long nMu_ = 0, nSa_ = 0, nGlb_ = 0, nFewHits_ = 0, nSaFail_ = 0, nGlbFail_ = 0, nSkippedByLoader_ = 0;

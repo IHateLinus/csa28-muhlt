@@ -301,3 +301,6 @@ hltmenu ~07:15 PT: its menu with our chain (HM_MUHLT=add) is identical to our 52
   PF muon: endcap 100% (the same as the release). Barrel 27 of 57 against the release's 47 of 56 (fixed L1). PF loose muon equals the release.
   Path counts unchanged, p4 unchanged, about 2.3-2.6 ms per event.
   Open: in 16 barrel muons the global track has no muon hits (the combined fit loses them). Instrumenting needs one 10-event job, waiting for the 32-thread limit (hltmenu has 7 x 16 threads running at 09:57 PT).
+- MuhltGlobalFit version 3, 22 Dec 10:44 PT, in out/globalfit_result_v3.md (replaces version 1), not checked. Two fixes were found by instrumenting: the hit order along the track, and one segment per chamber.
+  Fixed L1, PF muon: barrel 42/57 against the release's 47/56, endcap 48/48 against 47/47. PF loose muon 52/57 and 46/48, above the release.
+  14 of the 15 remaining barrel failures have only 2 chambers (PF's rule, which the release also fails 9 times). Paths and p4 unchanged, 2.3 ms per event.
