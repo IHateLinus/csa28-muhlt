@@ -18,7 +18,7 @@ TESTS = [('PF muon (isMuon)', lambda r: r['isMuon'] == '1'), ('PF loose muon (is
          ('TrackerTight part: ptError/pt < 0.10', lambda r: 0 <= float(r['ptErrOverPt']) < 0.10),
          ('Phase2Muon flag set', lambda r: r['isPhase2Muon'] == '1')]
 REG = [('barrel |eta|<1.2', lambda r: abs(float(r['genEta'])) < 1.2), ('endcap 1.2-2.4', lambda r: abs(float(r['genEta'])) >= 1.2)]
-for coll in ['hltPhase2L3Muons', 'muhltL3Muons']:
+for coll in ['hltPhase2L3Muons', 'muhltL3Muons', 'muhltGlobalMuons']:
     rc = [r for r in rows if r['coll'] == coll]
     print(f'\n{coll}')
     for name, sel in REG:

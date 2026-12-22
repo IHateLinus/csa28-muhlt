@@ -9,7 +9,27 @@ sys.argv = ['menu_cfg.py', _fix[-1], 'rootOut=out.root'] + [a for a in sys.argv[
 sys.path.insert(0, '/home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-20-v1/code')
 from menu_cfg import *   # noqa: F401,F403
 import FWCore.ParameterSet.Config as cms
+# MuhltGlobalFit (22 Dec, his "1. yes / tracker track and revisit ;later"): muhltL3Muons with standalone and global fits, read by the probe
+process.muhltGlobalMuons = cms.EDProducer('MuhltGlobalFit',
+    muons=cms.InputTag('muhltL3Muons'),
+    fitter=cms.string('hltESPL3MuKFTrajectoryFitter'),                 # the release global refit's fitter (hltPhase2L3GlbMuon)
+    trackerRecHitBuilder=cms.string('hltESPTTRHBuilderWithTrackAngle'),
+    muonRecHitBuilder=cms.string('hltESPMuonTransientTrackingRecHitBuilder'),
+    propagator=cms.string('hltESPSmartPropagatorAny'),
+    rescaleError=cms.double(100.),                                      # seed errors x100, as the release seed transformer
+    minMuonHits=cms.int32(3),                                           # the fitter's own minHits
+    ServiceParameters=cms.PSet(Propagators=cms.untracked.vstring('hltESPSmartPropagatorAny', 'SteppingHelixPropagatorAny',
+                                                                  'hltESPSmartPropagator', 'hltESPSteppingHelixPropagatorOpposite'),
+                               RPCLayers=cms.bool(True), UseMuonNavigation=cms.untracked.bool(True)),
+    TrackLoaderParameters=cms.PSet(   # as hltPhase2L3GlbMuon, without the L2-seeded instance and without trajectories in the event
+        DoSmoothing=cms.bool(True), PutTrajectoryIntoEvent=cms.untracked.bool(False),
+        MuonUpdatorAtVertexParameters=cms.PSet(BeamSpotPositionErrors=cms.vdouble(0.1, 0.1, 5.3), MaxChi2=cms.double(1000000.0),
+                                               Propagator=cms.string('hltESPSteppingHelixPropagatorOpposite')),
+        PutTkTrackIntoEvent=cms.untracked.bool(False), SmoothTkTrack=cms.untracked.bool(False),
+        Smoother=cms.string('hltESPKFTrajectorySmootherForMuonTrackLoader'), TTRHBuilder=cms.string('hltESPTTRHBuilderWithTrackAngle'),
+        VertexConstraint=cms.bool(False), beamSpot=cms.InputTag('hltOnlineBeamSpot')))
 process.pfProbe = cms.EDAnalyzer('MuhltPFMuonIdProbe', gen=cms.InputTag('genParticles'),
-                                 muonLabels=cms.vstring('hltPhase2L3Muons', 'muhltL3Muons'))
-process.pfProbeEnd = cms.EndPath(process.pfProbe)
+                                 muonLabels=cms.vstring('hltPhase2L3Muons', 'muhltL3Muons', 'muhltGlobalMuons'))
+process.pfProbeEnd = cms.EndPath(process.pfProbe, cms.Task(process.muhltGlobalMuons))
+process.out.outputCommands += ['keep *_muhltGlobalMuons_*_*']
 process.schedule.append(process.pfProbeEnd)

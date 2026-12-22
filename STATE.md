@@ -296,3 +296,8 @@ hltmenu ~07:15 PT: its menu with our chain (HM_MUHLT=add) is identical to our 52
 - 22 Dec 09:19 PT, relayed by hltmenu: his decision that after the full path comparison, ZMM, WToMuNu and ZpToMM are rerun in both menus with the fixed L1 tracker muons (about 6 jobs, in the hltmenu area). Our part: the how-to in out/fixed_l1_howto.md, sent 09:32 PT. Nothing run by us.
 - 22 Dec 09:34 PT, relayed by hltmenu, his question: "why cant we just run the global fit on ALL muhlt muons except the SA ones?". The answer is out/global_fit_design.md: feasible with the menu's KF fitters, about 1-4 ms per event estimated, a new producer after muhltL3Muons. Not built, waiting for his agreement.
 - 22 Dec 09:40 PT, relayed by hltmenu, his answer to global_fit_design.md: "1. yes / tracker track and revisit ;later". Build MuhltGlobalFit as designed. The p4 stays the tracker track, to be revisited later with ZpToMM. Validate with the PF probe and one timing job.
+- 22 Dec 09:55 PT, hltmenu relays his limit for all threads: "can you set our max usage of cgpu1 threads to 32". It covers all yagil jobs on cgpu-1 together. Start no new job or build while the total is 32 threads or more, checked with ps before each start.
+- MuhltGlobalFit built and run 09:49-09:55 PT. Result in out/globalfit_result.md, not checked.
+  PF muon: endcap 100% (the same as the release). Barrel 27 of 57 against the release's 47 of 56 (fixed L1). PF loose muon equals the release.
+  Path counts unchanged, p4 unchanged, about 2.3-2.6 ms per event.
+  Open: in 16 barrel muons the global track has no muon hits (the combined fit loses them). Instrumenting needs one 10-event job, waiting for the 32-thread limit (hltmenu has 7 x 16 threads running at 09:57 PT).
