@@ -118,15 +118,16 @@ public:
                            : dx * dx >= ct[0] * ct[0] * (sx2 + s.ex2) ? "dx" : (s.my && dy * dy >= ct[1] * ct[1] * (sy2 + s.ey2)) ? "dy" : nullptr;
         if (fail) {
           if (dbg && c.s < 4) why << " [MB" << c.s + 1 << " id " << s.id << " " << fail << ": track x " << x << " y " << y << ", chamber half length " << c.hl
-                                  << " half width " << hw << ", segment x " << s.x << " y " << s.y << " hasZ " << s.my << ", dx " << dx << " dy " << dy << "]";
+                                  << " half width " << hw << ", segment x " << s.x << " y " << s.y << " hasZ " << s.my << ", dx " << dx << " dy " << dy
+                                  << ", dx/cut " << std::abs(dx) / (ct[0] * std::sqrt(sx2 + s.ex2)) << " dy/cut " << (s.my ? std::abs(dy) / (ct[1] * std::sqrt(sy2 + s.ey2)) : 0.f) << "]";
           continue;
         }
         // direction, only for the few pairs left
         const float pd = phi + q * poly(ce.ad, u), e0 = std::cos(pd), e1 = std::sin(pd), e2 = sh * stretch(ce.bd, u), ez = c.r[2][0] * e0 + c.r[2][1] * e1 + c.r[2][2] * e2;
         const float lx = (c.r[0][0] * e0 + c.r[0][1] * e1 + c.r[0][2] * e2) / ez, ly = (c.r[1][0] * e0 + c.r[1][1] * e1 + c.r[1][2] * e2) / ez;
         const float sdx2 = ce.sd[0] + ce.sd[1] * u2, sdy2 = ce.sd[2] + ce.sd[3] * u2, ddx = s.dx - lx, ddy = s.dy - ly;
-        if (ddx * ddx >= ct[2] * ct[2] * (sdx2 + s.edx2)) { if (dbg && c.s < 4) why << " [MB" << c.s + 1 << " id " << s.id << " ddx " << ddx << "]"; continue; }
-        if (s.my && ddy * ddy >= ct[3] * ct[3] * (sdy2 + s.edy2)) { if (dbg && c.s < 4) why << " [MB" << c.s + 1 << " id " << s.id << " ddy " << ddy << "]"; continue; }
+        if (ddx * ddx >= ct[2] * ct[2] * (sdx2 + s.edx2)) { if (dbg && c.s < 4) why << " [MB" << c.s + 1 << " id " << s.id << " ddx " << ddx << " ddx/cut " << std::abs(ddx) / (ct[2] * std::sqrt(sdx2 + s.edx2)) << "]"; continue; }
+        if (s.my && ddy * ddy >= ct[3] * ct[3] * (sdy2 + s.edy2)) { if (dbg && c.s < 4) why << " [MB" << c.s + 1 << " id " << s.id << " ddy " << ddy << " ddy/cut " << std::abs(ddy) / (ct[3] * std::sqrt(sdy2 + s.edy2)) << "]"; continue; }
         mask |= 1 << c.s; hit_.push_back({&s, x, y, hw, lx, ly, sx2, sy2, sdx2, sdy2});
       }
       (*st)[i] = mask;
