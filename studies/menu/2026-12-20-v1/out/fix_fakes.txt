@@ -1,0 +1,72 @@
+
+== QCD_Pt-120to170_MuEnrichedPt5, 10688 events. fxBase = muons of today's rule; other rows = extra muons the version adds, by nearest generator particle
+fxBase pT > 3: 12892
+fxGap125 pT > 3: 24 (prompt muon 0, muon from hadron decay 6, charged hadron 11, nothing 7)
+fxGap150 pT > 3: 34 (prompt muon 0, muon from hadron decay 7, charged hadron 16, nothing 11)
+fxChi26 pT > 3: 151 (prompt muon 0, muon from hadron decay 92, charged hadron 21, nothing 38)
+fxChi30 pT > 3: 209 (prompt muon 0, muon from hadron decay 128, charged hadron 28, nothing 53)
+fxOne124 pT > 3: 659 (prompt muon 0, muon from hadron decay 36, charged hadron 229, nothing 394)
+fxOne21 pT > 3: 225 (prompt muon 0, muon from hadron decay 7, charged hadron 70, nothing 148)
+fxAll pT > 3: 845 (prompt muon 0, muon from hadron decay 135, charged hadron 266, nothing 444)
+fxBase pT > 20: 1891
+fxGap125 pT > 20: 5 (prompt muon 0, muon from hadron decay 2, charged hadron 3, nothing 0)
+fxGap150 pT > 20: 6 (prompt muon 0, muon from hadron decay 2, charged hadron 4, nothing 0)
+fxChi26 pT > 20: 6 (prompt muon 0, muon from hadron decay 5, charged hadron 1, nothing 0)
+fxChi30 pT > 20: 8 (prompt muon 0, muon from hadron decay 6, charged hadron 2, nothing 0)
+fxOne124 pT > 20: 32 (prompt muon 0, muon from hadron decay 1, charged hadron 31, nothing 0)
+fxOne21 pT > 20: 16 (prompt muon 0, muon from hadron decay 0, charged hadron 16, nothing 0)
+fxAll pT > 20: 44 (prompt muon 0, muon from hadron decay 8, charged hadron 36, nothing 0)
+
+== QCD_Pt-50to80_MuEnrichedPt5, 12440 events. fxBase = muons of today's rule; other rows = extra muons the version adds, by nearest generator particle
+fxBase pT > 3: 13705
+fxGap125 pT > 3: 11 (prompt muon 0, muon from hadron decay 2, charged hadron 6, nothing 3)
+fxGap150 pT > 3: 21 (prompt muon 0, muon from hadron decay 4, charged hadron 7, nothing 10)
+fxChi26 pT > 3: 147 (prompt muon 1, muon from hadron decay 96, charged hadron 12, nothing 38)
+fxChi30 pT > 3: 203 (prompt muon 1, muon from hadron decay 130, charged hadron 17, nothing 55)
+fxOne124 pT > 3: 621 (prompt muon 0, muon from hadron decay 57, charged hadron 119, nothing 445)
+fxOne21 pT > 3: 256 (prompt muon 0, muon from hadron decay 19, charged hadron 39, nothing 198)
+fxAll pT > 3: 784 (prompt muon 1, muon from hadron decay 156, charged hadron 138, nothing 489)
+fxBase pT > 20: 843
+fxGap125 pT > 20: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
+fxGap150 pT > 20: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
+fxChi26 pT > 20: 4 (prompt muon 0, muon from hadron decay 3, charged hadron 1, nothing 0)
+fxChi30 pT > 20: 5 (prompt muon 0, muon from hadron decay 4, charged hadron 1, nothing 0)
+fxOne124 pT > 20: 10 (prompt muon 0, muon from hadron decay 2, charged hadron 4, nothing 4)
+fxOne21 pT > 20: 3 (prompt muon 0, muon from hadron decay 1, charged hadron 2, nothing 0)
+fxAll pT > 20: 14 (prompt muon 0, muon from hadron decay 5, charged hadron 5, nothing 4)
+
+== QCD_Pt-80to120_MuEnrichedPt5, 10636 events. fxBase = muons of today's rule; other rows = extra muons the version adds, by nearest generator particle
+fxBase pT > 3: 12237
+fxGap125 pT > 3: 11 (prompt muon 0, muon from hadron decay 2, charged hadron 7, nothing 2)
+fxGap150 pT > 3: 20 (prompt muon 0, muon from hadron decay 3, charged hadron 11, nothing 6)
+fxChi26 pT > 3: 159 (prompt muon 0, muon from hadron decay 98, charged hadron 15, nothing 46)
+fxChi30 pT > 3: 221 (prompt muon 0, muon from hadron decay 135, charged hadron 22, nothing 64)
+fxOne124 pT > 3: 630 (prompt muon 0, muon from hadron decay 47, charged hadron 182, nothing 401)
+fxOne21 pT > 3: 219 (prompt muon 0, muon from hadron decay 17, charged hadron 55, nothing 147)
+fxAll pT > 3: 808 (prompt muon 0, muon from hadron decay 147, charged hadron 207, nothing 454)
+fxBase pT > 20: 1322
+fxGap125 pT > 20: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
+fxGap150 pT > 20: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
+fxChi26 pT > 20: 11 (prompt muon 0, muon from hadron decay 10, charged hadron 1, nothing 0)
+fxChi30 pT > 20: 11 (prompt muon 0, muon from hadron decay 10, charged hadron 1, nothing 0)
+fxOne124 pT > 20: 19 (prompt muon 0, muon from hadron decay 4, charged hadron 15, nothing 0)
+fxOne21 pT > 20: 7 (prompt muon 0, muon from hadron decay 2, charged hadron 5, nothing 0)
+fxAll pT > 20: 30 (prompt muon 0, muon from hadron decay 14, charged hadron 16, nothing 0)
+
+== RelValMinBias_14TeV, 500 events. fxBase = muons of today's rule; other rows = extra muons the version adds, by nearest generator particle
+fxBase pT > 3: 90
+fxGap125 pT > 3: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
+fxGap150 pT > 3: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
+fxChi26 pT > 3: 3 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 3)
+fxChi30 pT > 3: 4 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 4)
+fxOne124 pT > 3: 16 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 16)
+fxOne21 pT > 3: 8 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 8)
+fxAll pT > 3: 20 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 20)
+fxBase pT > 20: 2
+fxGap125 pT > 20: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
+fxGap150 pT > 20: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
+fxChi26 pT > 20: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
+fxChi30 pT > 20: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
+fxOne124 pT > 20: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
+fxOne21 pT > 20: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
+fxAll pT > 20: 0 (prompt muon 0, muon from hadron decay 0, charged hadron 0, nothing 0)
