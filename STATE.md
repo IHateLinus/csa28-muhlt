@@ -289,3 +289,7 @@ hltmenu ~07:15 PT: its menu with our chain (HM_MUHLT=add) is identical to our 52
   For our muons, AllArbitrated fails (the BestInChamberByDR bit is not set) and the Phase2Muon flag is missing. caloCompatibility is -9999 in both collections. So TM2DCompatibilityTight can pass only for |eta| >= 1.52 with the Phase2Muon flag.
   Open: the release matches only 25 of 50 barrel generator muons within dR 0.01.
 - Rule, trial for the rest of 22 Dec (his words relayed by hltmenu 09:05 PT: "yes, send the threads the short-message rule. lets try."). A message to hltmenu has at most 5 lines: what was done, the result in one line, and what is needed. Tables, code findings and details go in a file in our area, and the message names that file.
+- 22 Dec 09:07 PT hltmenu, his "ok, go w muhlt two steps but the 1st one is critical".
+  Step 1: today's L3 chain lacks 25 of 50 barrel Z muons in the probe because the menu (fixL1=0) reads the stored L1 tracker muons, which have the barrel eta bug (23 of 25 have no stored L1 within deta 0.1, and the fixed L1 has one).
+  With the fixed L1 (probe rerun fixL1=1), today's L3 has 56 barrel muons matched, and the PF fractions are unchanged (barrel 84%, endcap 100%; ours 0).
+  Details in out/pf_step1_release_barrel.md. Step 2 estimate from the 15 Dec timing: global muons cost about 3.8 ms (L1-seeded L2 + global fit) or about 50 ms (all-segments standalone + global fit). Details in out/pf_step2_global_cost.md. Both NOT CHECKED.

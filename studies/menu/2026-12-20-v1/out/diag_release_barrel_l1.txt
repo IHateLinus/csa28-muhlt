@@ -1,0 +1,58 @@
+
+== barrel generator muons WITHOUT a today L3 muon within dR 0.01: 25
+   stored L1 (menu, fixL1=0): nearest L1 tracker muon with |deta| < 0.1: 2 of 25
+   fixed L1: nearest L1 tracker muon with |deta| < 0.1: 23 of 25
+   event 12904 pT 29.7 eta +0.240 | stored L1 dR 2.052 deta 2.047 | fixed L1 dR 0.003 deta 0.003
+   event 12907 pT 31.7 eta -0.443 | stored L1 dR 1.531 deta 1.200 | fixed L1 dR 1.571 deta 0.016
+   event 12908 pT 24.7 eta -0.082 | stored L1 dR 1.639 deta 0.746 | fixed L1 dR 0.002 deta 0.002
+   event 12914 pT 43.2 eta +0.073 | stored L1 dR 1.962 deta 1.684 | fixed L1 dR 0.004 deta 0.004
+   event 12918 pT 24.5 eta -0.615 | stored L1 dR 2.577 deta 2.561 | fixed L1 dR 0.000 deta 0.000
+   event 12919 pT 36.5 eta -0.091 | stored L1 dR 1.187 deta 1.169 | fixed L1 dR 0.000 deta 0.000
+   event 12920 pT 22.7 eta -0.484 | stored L1 dR 1.733 deta 0.935 | fixed L1 dR 0.001 deta 0.001
+   event 12921 pT 27.1 eta +0.545 | stored L1 dR 0.003 deta 0.003 | fixed L1 dR 1.232 deta 0.231
+   event 12922 pT 39.3 eta +0.273 | stored L1 dR 1.765 deta 1.734 | fixed L1 dR 0.000 deta 0.000
+   event 12939 pT 37.5 eta -0.516 | stored L1 dR 1.500 deta 1.406 | fixed L1 dR 0.001 deta 0.001
+   event 12941 pT 24.6 eta -0.324 | stored L1 dR 2.167 deta 1.920 | fixed L1 dR 0.004 deta 0.004
+   event 12945 pT 29.1 eta -0.059 | stored L1 dR 2.023 deta 1.439 | fixed L1 dR 0.001 deta 0.001
+   event 12948 pT 38.8 eta -0.834 | stored L1 dR 2.257 deta 1.574 | fixed L1 dR 0.001 deta 0.001
+   event 12951 pT 32.4 eta -0.291 | stored L1 dR 2.099 deta 2.030 | fixed L1 dR 0.002 deta 0.002
+   event 12959 pT 60.9 eta +0.290 | stored L1 dR 1.111 deta 0.863 | fixed L1 dR 0.000 deta 0.000
+   event 12961 pT 46.5 eta -0.111 | stored L1 dR 2.157 deta 0.354 | fixed L1 dR 0.001 deta 0.001
+   event 12964 pT 40.7 eta +0.172 | stored L1 dR 1.127 deta 0.000 | fixed L1 dR 0.006 deta 0.006
+   event 12967 pT 27.3 eta +0.362 | stored L1 dR 0.792 deta 0.354 | fixed L1 dR 0.000 deta 0.000
+   event 12968 pT 34.8 eta -0.403 | stored L1 dR 2.142 deta 1.876 | fixed L1 dR 0.002 deta 0.002
+   event 12979 pT 66.0 eta -0.171 | stored L1 dR 1.258 deta 1.018 | fixed L1 dR 0.001 deta 0.001
+   event 12983 pT 28.3 eta -0.713 | stored L1 dR 1.034 deta 0.813 | fixed L1 dR 0.000 deta 0.000
+   event 12987 pT 25.9 eta +0.091 | stored L1 dR 1.850 deta 1.097 | fixed L1 dR 0.000 deta 0.000
+   event 12992 pT 39.5 eta -0.736 | stored L1 dR 3.106 deta 0.533 | fixed L1 dR 3.106 deta 0.533
+   event 12993 pT 54.2 eta -0.846 | stored L1 dR 1.314 deta 0.477 | fixed L1 dR 0.001 deta 0.001
+   event 12999 pT 53.0 eta -0.337 | stored L1 dR 1.770 deta 0.961 | fixed L1 dR 0.002 deta 0.002
+
+== barrel generator muons WITH a today L3 muon within dR 0.01: 25
+   stored L1 (menu, fixL1=0): nearest L1 tracker muon with |deta| < 0.1: 25 of 25
+   fixed L1: nearest L1 tracker muon with |deta| < 0.1: 25 of 25
+   event 12903 pT 50.9 eta -1.094 | stored L1 dR 0.001 deta 0.001 | fixed L1 dR 0.001 deta 0.001
+   event 12903 pT 46.4 eta -0.954 | stored L1 dR 0.003 deta 0.003 | fixed L1 dR 0.003 deta 0.003
+   event 12904 pT 37.9 eta -1.053 | stored L1 dR 0.001 deta 0.001 | fixed L1 dR 0.001 deta 0.001
+   event 12905 pT 66.4 eta +0.588 | stored L1 dR 0.006 deta 0.006 | fixed L1 dR 0.006 deta 0.006
+   event 12911 pT 72.8 eta +0.017 | stored L1 dR 0.001 deta 0.001 | fixed L1 dR 0.001 deta 0.001
+   event 12913 pT 34.4 eta -0.622 | stored L1 dR 0.000 deta 0.000 | fixed L1 dR 0.000 deta 0.000
+   event 12913 pT 33.7 eta +0.963 | stored L1 dR 0.004 deta 0.004 | fixed L1 dR 0.004 deta 0.004
+   event 12919 pT 44.7 eta +0.630 | stored L1 dR 0.000 deta 0.000 | fixed L1 dR 0.000 deta 0.000
+   event 12932 pT 34.0 eta +0.923 | stored L1 dR 0.000 deta 0.000 | fixed L1 dR 0.000 deta 0.000
+   event 12957 pT 38.7 eta -0.312 | stored L1 dR 0.004 deta 0.004 | fixed L1 dR 0.004 deta 0.004
+   event 12961 pT 47.3 eta -0.554 | stored L1 dR 0.002 deta 0.002 | fixed L1 dR 0.002 deta 0.002
+   event 12964 pT 54.4 eta +0.005 | stored L1 dR 0.003 deta 0.003 | fixed L1 dR 0.003 deta 0.003
+   event 12965 pT 22.1 eta -0.588 | stored L1 dR 0.001 deta 0.001 | fixed L1 dR 0.001 deta 0.001
+   event 12966 pT 37.6 eta +1.132 | stored L1 dR 0.000 deta 0.000 | fixed L1 dR 0.000 deta 0.000
+   event 12968 pT 42.5 eta +0.848 | stored L1 dR 0.003 deta 0.003 | fixed L1 dR 0.003 deta 0.003
+   event 12973 pT 61.0 eta +0.363 | stored L1 dR 0.001 deta 0.001 | fixed L1 dR 0.001 deta 0.001
+   event 12974 pT 28.5 eta -1.116 | stored L1 dR 0.004 deta 0.004 | fixed L1 dR 0.004 deta 0.004
+   event 12975 pT 60.2 eta -0.205 | stored L1 dR 0.001 deta 0.001 | fixed L1 dR 0.001 deta 0.001
+   event 12979 pT 24.8 eta +0.681 | stored L1 dR 0.002 deta 0.002 | fixed L1 dR 0.002 deta 0.002
+   event 12981 pT 24.8 eta +0.270 | stored L1 dR 0.001 deta 0.001 | fixed L1 dR 0.001 deta 0.001
+   event 12982 pT 23.2 eta -1.105 | stored L1 dR 0.003 deta 0.003 | fixed L1 dR 0.003 deta 0.003
+   event 12991 pT 38.6 eta +0.765 | stored L1 dR 0.001 deta 0.001 | fixed L1 dR 0.001 deta 0.001
+   event 12991 pT 37.5 eta +1.021 | stored L1 dR 0.003 deta 0.003 | fixed L1 dR 0.003 deta 0.003
+   event 12997 pT 32.4 eta -1.076 | stored L1 dR 0.004 deta 0.004 | fixed L1 dR 0.004 deta 0.004
+   event 12999 pT 32.8 eta +0.715 | stored L1 dR 0.005 deta 0.005 | fixed L1 dR 0.005 deta 0.005
