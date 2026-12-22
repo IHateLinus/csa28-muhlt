@@ -14,3 +14,5 @@ process.out.outputCommands += ['keep *_hltGeneralTracks_*_*', 'keep *_hltDt4DSeg
 import os
 if os.environ.get('KEEP_TRACKING') == '1':   # 21 Dec 14:2x PT, his "why does tracking miss these tracks?": every track collection of the job and the initial step classifier scores
     process.out.outputCommands += ['keep recoTracks_*_*_MUHLT', 'keep *_hltInitialStepTrackTorchClassifierOutput_*_*', 'keep *_hltPhase2PixelTracks_*_*', 'keep *_hltPhase2PixelVertices_*_*', 'keep *_hltOfflinePrimaryVertices_*_*']
+if os.environ.get('MUHLT_DEBUG') == '1':   # 21 Dec 16:0x PT, fix 2 approved "2 & 3 are OK": print why barrel tracks above 15 GeV match no DT segment
+    process.muhltL3Muons.debug = cms.bool(True)
