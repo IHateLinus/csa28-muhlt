@@ -1,4 +1,4 @@
-# CPU cost of making muhlt muons global (a standalone track plus a combined fit). 22 Dec 2026, 09:20 PT. ESTIMATE [I] from existing timing, NOT CHECKED
+# CPU cost of making muhlt muons global (a standalone track plus a combined fit). 22 Dec 2026, 09:16 PT. ESTIMATE [I] from existing timing, NOT CHECKED
 
 Asked by hltmenu 09:07 PT, step 2. No new job was run.
 Source: studies/timing/2026-12-15-two-chains (out/modules.csv). 300 BsToMuMu PU200 events, first left out, every module on every event with no filters. CMSSW_20_1_0_pre5 (plain), D128, 1 thread, cgpu-1. Mean of 2 repeats, which agree within 4%.
