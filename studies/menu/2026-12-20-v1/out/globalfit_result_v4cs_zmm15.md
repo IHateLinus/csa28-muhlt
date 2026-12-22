@@ -1,4 +1,4 @@
-# PF muon ID of muhlt muons with MuhltGlobalFit V4 (chamber search on), full ZMM, 22 Dec 2026 14:46 PT. NOT CHECKED.
+# PF muon ID of muhlt muons with MuhltGlobalFit V4 (chamber search on), full ZMM, 22 Dec 2026 14:44 PT. NOT CHECKED.
 
 Asked: his "yes, chamber search first, then port types 2 and 3" (relayed by the master 14:0x PT). Step 1 of 3.
 Change from V3: the chamber matches PF reads are made by the release's own search (TrackDetectorAssociator on our tracker track,
