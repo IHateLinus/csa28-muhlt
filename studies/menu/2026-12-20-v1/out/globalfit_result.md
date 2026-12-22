@@ -38,7 +38,10 @@ Full tables: out/globalfit_probe_fixL1-0.txt and -1.txt. Per muon: out/globalfit
 - 30 of our barrel muons fail GlobalTight. 14 have only 2 arbitrated chambers, which the release also fails (9 of its 9 failures have nMatches 2).
 - 16 have 3 or 4 chambers but fail GlobalMuonPromptTight. Their global track has 0 valid muon hits: ndof about 13, a tracker-only fit. Their standalone track has about 30 muon hits each.
 - This happens to 16 of 57 barrel global tracks with pT > 20 and 1 of 47 endcap ones (fixed L1).
-- So in those barrel muons the combined fit loses every muon hit after the tracker part. The candidates are a propagation failure from the last tracker hit to the first DT hit, which ends the KF fit early, or the estimator (chi2 30) rejecting the DT hits. The next step is to instrument the fit (one 10-event job).
+- So in those barrel muons the combined fit loses every muon hit after the tracker part.
+- Code reading (KFTrajectoryFitter.cc lines 83-99 and 126-156). The fitter has no chi2 cut on hits, so the estimator is ruled out. It stops silently and keeps the tracker part when the propagation to the next hit fails. It logs FailedUpdate, TrajectoryNaN or TrajectoryNotPosDef when an update fails, and none of these appear in the job logs.
+- The candidates left are a propagation failure from the tracker to the first DT hit, or the track loader's smoother.
+- The next step is to instrument the fit: valid muon hits in each fitted trajectory before the loader, and whether the propagation fails (one 10-event job).
 
 ## CPU [M, one job each on a loaded machine, NOT CHECKED]
 | module | stored L1, ms per event where muhltL3Muons ran | fixed L1 |
