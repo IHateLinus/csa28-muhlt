@@ -284,3 +284,7 @@ hltmenu ~07:15 PT: its menu with our chain (HM_MUHLT=add) is identical to our 52
 
 ## NEED from others
 - Nothing now.
+- PF probe run 22 Dec 08:56-09:00 PT, one job, rc 0. It is in /ceph/users/yagil/muhlt/menu-v1-52259/pfprobe-c4416d2-52259-fixL1-0. Code: code/Muhlt/PFProbe, code/pfprobe_cfg.py, code/pfprobe_table.py. Output: out/pfprobe.txt, out/pfprobe_muons.csv. Not checked.
+  Result: PF tests pass 0 of 96 matched muhlt muons. In the release, 68 of 72 pass. The release passes almost entirely through GlobalTight. TrackerTight passes only for |eta| >= 1.52.
+  For our muons, AllArbitrated fails (the BestInChamberByDR bit is not set) and the Phase2Muon flag is missing. caloCompatibility is -9999 in both collections. So TM2DCompatibilityTight can pass only for |eta| >= 1.52 with the Phase2Muon flag.
+  Open: the release matches only 25 of 50 barrel generator muons within dR 0.01.

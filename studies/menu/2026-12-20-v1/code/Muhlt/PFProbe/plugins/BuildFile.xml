@@ -1,0 +1,11 @@
+<use name="FWCore/Framework"/>
+<use name="FWCore/ParameterSet"/>
+<use name="FWCore/MessageLogger"/>
+<use name="DataFormats/MuonReco"/>
+<use name="DataFormats/TrackReco"/>
+<use name="DataFormats/HepMCCandidate"/>
+<use name="DataFormats/Math"/>
+<use name="RecoParticleFlow/PFProducer"/>
+<library file="*.cc" name="MuhltPFProbePlugins">
+  <flags EDM_PLUGIN="1"/>
+</library>
