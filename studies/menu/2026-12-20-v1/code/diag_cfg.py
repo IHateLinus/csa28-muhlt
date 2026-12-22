@@ -4,7 +4,7 @@ and also keeping the HLT general tracks and the DT and CSC segments. Event IDs c
 usage: cmsRun diag_cfg.py inputs=<file with two lines: input files, run:lumi:event list>"""
 import sys
 lines = open([a.split('=', 1)[1] for a in sys.argv if a.startswith('inputs=')][0]).read().split('\n')
-sys.argv = ['menu_cfg.py', 'fixL1=1', 'maxEvents=-1', 'rootOut=out.root', 'inputFiles=' + lines[0].split()[0]]
+sys.argv = ['menu_cfg.py', 'fixL1=1', 'maxEvents=-1', 'rootOut=out.root', 'inputFiles=' + lines[0].split()[0]] + (['fixVariants=1'] if __import__('os').environ.get('FIXVAR') == '1' else [])   # FIXVAR=1: the loosened clones side by side (21 Dec)
 sys.path.insert(0, '/home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-20-v1/code')
 from menu_cfg import *   # noqa: F401,F403
 import FWCore.ParameterSet.Config as cms

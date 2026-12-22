@@ -9,6 +9,9 @@
 //   (hltPhase2L3MuonCandidates), one candidate per muon in the same order, as HLTMuonTrkL1TkMuFilter requires. The trigger L1 match is
 //   done by that filter (dR 0.3 to the L1 seed objects, his "agree a-c" of 20 Dec), the "l1" vector here is only the station rule's L1.
 // Also: "stations" vector<int> per input track, bit mask of the stations that pass (bit 0-3 MB1-4, 4-7 ME1-4). "l1" vector<int> per muon.
+// V2 (21 Dec, his "2 & 3 are OK", "for now fix the other losses as agreed", "including the chi2"): three options for tracks with an L1 tracker
+//   muon, all off by default (defaults keep V1 exactly). gapScale: all matching cuts times gapScale at gapEtaMin <= |eta| < gapEtaMax (DT wheel 0/1 gap).
+//   maxChi2L1: chi2/ndof cut for L1-matched tracks. oneStationL1EtaMin: one station is enough with L1 at |eta| >= this value (endcap).
 // FIXME: segment arbitration flags are not set (a segment can belong to several muons), so selectors that ask for arbitrated segments find none.
 // FIXME: no calorimeter energy, no quality, no standalone or global fit in the object. ID score and impact parameter not yet stored (plan module 1, next step).
 #include <algorithm>
@@ -52,7 +55,10 @@ public:
         ptMin_(p.getParameter<double>("ptMin")), l1PtMin_(p.getParameter<double>("l1PtMin")), l1DR2_(std::pow(p.getParameter<double>("l1DR"), 2)),
         window_(p.getParameter<double>("timeWindow")), t0DT_(p.getParameter<double>("timeOffsetDT")), t0CSC_(p.getParameter<double>("timeOffsetCSC")),
         maxChi2_(p.getParameter<double>("maxChi2")), chi2PtMax_(p.getParameter<double>("chi2PtMax")),
-        debug_(p.existsAs<bool>("debug") && p.getParameter<bool>("debug")) {  // V1. debug (21 Dec, diagnostic only): why barrel tracks above 15 GeV match no station
+        debug_(p.existsAs<bool>("debug") && p.getParameter<bool>("debug")),
+        gapScale_(p.existsAs<double>("gapScale") ? p.getParameter<double>("gapScale") : 1.), gapEtaMin_(p.existsAs<double>("gapEtaMin") ? p.getParameter<double>("gapEtaMin") : 0.),
+        gapEtaMax_(p.existsAs<double>("gapEtaMax") ? p.getParameter<double>("gapEtaMax") : 0.), maxChi2L1_(p.existsAs<double>("maxChi2L1") ? p.getParameter<double>("maxChi2L1") : maxChi2_),
+        oneStL1EtaMin_(p.existsAs<double>("oneStationL1EtaMin") ? p.getParameter<double>("oneStationL1EtaMin") : 99.) {  // V2 options, defaults = V1  // V1. debug (21 Dec, diagnostic only): why barrel tracks above 15 GeV match no station
     produces<reco::MuonCollection>(); produces<reco::RecoChargedCandidateCollection>(); produces<std::vector<int>>("stations"); produces<std::vector<int>>("l1");
     const auto name = p.getParameter<std::string>("tables");
     std::ifstream f(name);
@@ -101,6 +107,10 @@ public:
         const Cell& c = cell_[k][b]; if (!c.ok) continue;
         const float ph = phi + q * poly(c.a, u); d[k][0] = std::cos(ph); d[k][1] = std::sin(ph); d[k][2] = sh * stretch(c.b, u);
       }
+      int best = -1; float bd = l1DR2_;  // V2: L1 match before the segment loop (was after the chi2 cut, same result)
+      for (size_t j = 0; j < l1.size(); ++j)
+        if (l1[j].phPt() > l1PtMin_) { const float r2 = reco::deltaR2(eta, phi, float(l1[j].phEta()), float(l1[j].phPhi())); if (r2 < bd) { bd = r2; best = j; } }
+      const float gs = (best >= 0 && ae >= gapEtaMin_ && ae < gapEtaMax_) ? gapScale_ : 1.f;  // V2 wheel gap
       int mask = 0; hit_.clear();
       const bool dbg = debug_ && pt > 15 && ae < 0.4f; std::ostringstream why;  // debug only
       for (const Seg& s : seg_) {
@@ -113,7 +123,7 @@ public:
         const float x = c.r[0][0] * g0 + c.r[0][1] * g1 + c.r[0][2] * g2, dx = s.x - x;
         if (std::abs(dx) >= MAXDX) { if (dbg && c.s < 4 && std::abs(dx) < 100) why << " [MB" << c.s + 1 << " id " << s.id << " dx " << dx << " >= MAXDX]"; continue; }
         const float y = c.r[1][0] * g0 + c.r[1][1] * g1 + c.r[1][2] * g2, hw = c.hb + (c.ht - c.hb) * std::clamp((y + c.hl) / (2 * c.hl), 0.f, 1.f);
-        const auto& ct = cut_[cb][cr][c.s]; const float dy = s.y - y, u2 = u * u, sx2 = ce.s[0] + ce.s[1] * u2, sy2 = ce.s[2] + ce.s[3] * u2;
+        const float* ct0 = cut_[cb][cr][c.s]; const float ct[4] = {ct0[0] * gs, ct0[1] * gs, ct0[2] * gs, ct0[3] * gs}; const float dy = s.y - y, u2 = u * u, sx2 = ce.s[0] + ce.s[1] * u2, sy2 = ce.s[2] + ce.s[3] * u2;
         const char* fail = (std::abs(y) >= c.hl + EDGE || std::abs(x) >= hw + EDGE) ? "outside chamber"
                            : dx * dx >= ct[0] * ct[0] * (sx2 + s.ex2) ? "dx" : (s.my && dy * dy >= ct[1] * ct[1] * (sy2 + s.ey2)) ? "dy" : nullptr;
         if (fail) {
@@ -135,11 +145,8 @@ public:
         edm::LogPrint("MuhltPromptMuons") << "DEBUG no station: event " << ev.id().event() << " track " << i << " pT " << pt << " eta " << eta << " phi " << phi
                                          << " dz " << dz << " segments in time " << seg_.size() << " |" << why.str() << " | DT segments left out (chamber id:reason):" << late.str();
       const int ns = __builtin_popcount(mask);
-      if (ns < (cr == 2 ? 2 : 1)) continue;
-      if (pt <= chi2PtMax_ && t.chi2() / std::max(t.ndof(), 1.) >= maxChi2_) continue;  // V1, after the station mask so "stations" stays the matching of every track, track chi2/ndof, ndof at least 1 as the python (trackfit.py, nol1.py)
-      int best = -1; float bd = l1DR2_;
-      for (size_t j = 0; j < l1.size(); ++j)
-        if (l1[j].phPt() > l1PtMin_) { const float r2 = reco::deltaR2(eta, phi, float(l1[j].phEta()), float(l1[j].phPhi())); if (r2 < bd) { bd = r2; best = j; } }
+      if (ns < (cr == 2 && !(best >= 0 && ae >= oneStL1EtaMin_) ? 2 : 1)) continue;  // V2 one station with L1 at |eta| >= oneStationL1EtaMin
+      if (pt <= chi2PtMax_ && t.chi2() / std::max(t.ndof(), 1.) >= (best >= 0 ? maxChi2L1_ : maxChi2_)) continue;  // V2 maxChi2L1  // V1, after the station mask so "stations" stays the matching of every track, track chi2/ndof, ndof at least 1 as the python (trackfit.py, nol1.py)
       if (best < 0 && ns < 2) continue;
       ++nFound_;
       out->push_back(muon(t, reco::TrackRef(tracks, i), dts, cscs));
@@ -187,7 +194,7 @@ private:
     return mu;
   }
   edm::EDGetTokenT<reco::TrackCollection> trk_; edm::EDGetTokenT<DTRecSegment4DCollection> dt_; edm::EDGetTokenT<CSCSegmentCollection> csc_; edm::EDGetTokenT<l1t::TrackerMuonCollection> l1_;
-  double ptMin_, l1PtMin_; float l1DR2_, window_, t0DT_, t0CSC_; double maxChi2_, chi2PtMax_; bool debug_ = false; std::unordered_map<uint32_t, Chamber> ch_; Cell cell_[NT][NE]; float cut_[5][3][8][4]; std::vector<Seg> seg_; std::vector<Hit> hit_;
+  double ptMin_, l1PtMin_; float l1DR2_, window_, t0DT_, t0CSC_; double maxChi2_, chi2PtMax_; bool debug_ = false; double gapScale_, gapEtaMin_, gapEtaMax_, maxChi2L1_, oneStL1EtaMin_; std::unordered_map<uint32_t, Chamber> ch_; Cell cell_[NT][NE]; float cut_[5][3][8][4]; std::vector<Seg> seg_; std::vector<Hit> hit_;
   long nEv_ = 0, nTrk_ = 0, nSeg_ = 0, nPair_ = 0, nFound_ = 0, nL1_ = 0;
 };
 DEFINE_FWK_MODULE(MuhltPromptMuons);

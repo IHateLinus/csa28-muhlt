@@ -27,6 +27,7 @@ opts.register('rhoHgcal', 1, S, I, '1 (with rho=1) = take the tower rho from hgc
 opts.register('rhoAll', 0, S, I, '1 (with rho=1) = tower rho with exclude empty, on its own path that runs in every event (identity test for hgcal, 21 Dec 2026)')
 opts.register('keepTopclus', 0, S, I, '1 = also keep the TOPCLUS per-depth clusters (EM1, EM2, HAD1, HAD2) for the isolation study')
 opts.register('debugKeep', 0, S, I, '1 = also keep the HCAL rechits, PF clusters and release isolation maps (reproduction debugging)')
+opts.register('fixVariants', 0, S, I, '1 = also run the loosened clones of muhltL3Muons (gap, chi2, one CSC station) side by side, in every event, for the fake cost (A. Yagil 21 Dec "go, run the QCD and MinBias side by side")')
 opts.parseArguments()
 sys.argv = sys.argv[:1]   # the driver file parses nothing, keep it from seeing our options
 from driver_l1p2gt_hlt_aging1000 import process
@@ -143,8 +144,20 @@ if opts.rho == 1 and opts.rhoAll == 1:
     process.hltHgcalTowerRho.exclude = cms.VInputTag()
     p.muhltRhoAll = cms.Path(p.HLTBeginSequence + p.hltHgcalDigis + p.hltHGCalUncalibRecHit + p.hltHGCalRecHit + p.hltHgcalRecHitTowers + p.hltTopclusPFClusters + p.hltHgcalTowerRho)
     keep = keep + [p.muhltRhoAll]
+if opts.fixVariants == 1:   # 21 Dec 2026, fake cost of the lost-muon fixes. Values to scan, his to choose: gap scale at 0.15 <= |eta| < 0.30, chi2 for L1-matched, one station with L1 above |eta|
+    V = dict(fxBase={}, fxGap125=dict(gapScale=1.25), fxGap150=dict(gapScale=1.5), fxChi26=dict(maxChi2L1=2.6), fxChi30=dict(maxChi2L1=3.0),
+             fxOne124=dict(oneStationL1EtaMin=1.24), fxOne21=dict(oneStationL1EtaMin=2.1), fxAll=dict(gapScale=1.25, maxChi2L1=2.6, oneStationL1EtaMin=1.24))
+    for k, v in V.items():
+        m = process.muhltL3Muons.clone(**{x: cms.double(y) for x, y in v.items()})
+        if 'gapScale' in v:
+            m.gapEtaMin = cms.double(0.15); m.gapEtaMax = cms.double(0.30)
+        setattr(process, k, m)
+    fx = cms.Sequence(process.fxBase)
+    for k in list(V)[1:]:
+        fx += getattr(process, k)
+    process.muhltFixVariants = cms.Path(process.HLTRawToDigiSequence + process.HLTMuonlocalrecoSequence + process.HLTTrackingSequence + fx)
 process.out = cms.OutputModule('PoolOutputModule', fileName=cms.untracked.string(opts.rootOut), outputCommands=cms.untracked.vstring(
-    'drop *', 'keep edmTriggerResults_*_*_*', 'keep *_l1tGTAlgoBlockProducer_*_*', 'keep *_muhltL3Muons_*_*', 'keep *_muhltIso025_*_*',
+    'drop *', 'keep edmTriggerResults_*_*_*', 'keep *_l1tGTAlgoBlockProducer_*_*', 'keep *_muhltL3Muons_*_*', 'keep recoMuons_fx*_*_*', 'keep *_fx*_l1_*', 'keep *_muhltIso025_*_*',
     'keep *_muhltIso040_*_*', 'keep *_muhltHgcalIso_*_*', 'keep *_hltHgcalTowerRho_*_*', 'keep *_hltPhase2L3Muons_*_*', 'keep *_hltPhase2L3MuonCandidates_*_*', 'keep *_muhltTkMuonsGmtFix_*_*',
     'keep *_hltTriggerSummaryAOD_*_*', 'keep *_genParticles_*_*'))
 if opts.keepTopclus == 1:
@@ -159,7 +172,7 @@ if opts.testDepthIso == 1:   # producer runs in the release IsoMu24 path right a
     process.HLT_IsoMu24_FromL1TkMuon.replace(process.hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000, process.hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000 + process.muhltDepthIsoTest)
     process.out.outputCommands += ['keep *_muhltDepthIsoTest_*_*', 'keep *_hltPhase2L3MuonsEcalIso*_*_*']
 process.outPath = cms.EndPath(process.out)
-process.schedule = cms.Schedule(*([p.muhltFixL1] + keep + [getattr(p, x) for x in REL] + [getattr(p, x) for x in MINE] + [p.outPath]))
+process.schedule = cms.Schedule(*([p.muhltFixL1] + keep + [getattr(p, x) for x in REL] + [getattr(p, x) for x in MINE] + ([p.muhltFixVariants] if opts.fixVariants == 1 else []) + [p.outPath]))
 # the GT emulation reads the GMT tracker muons; with fixL1=1 everything that names l1tTkMuonsGmt is pointed to the fixed ones
 n = []
 if opts.fixL1 == 1:
