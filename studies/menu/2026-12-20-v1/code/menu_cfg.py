@@ -27,6 +27,7 @@ opts.register('rhoHgcal', 1, S, I, '1 (with rho=1) = take the tower rho from hgc
 opts.register('rhoAll', 0, S, I, '1 (with rho=1) = tower rho with exclude empty, on its own path that runs in every event (identity test for hgcal, 21 Dec 2026)')
 opts.register('keepTopclus', 0, S, I, '1 = also keep the TOPCLUS per-depth clusters (EM1, EM2, HAD1, HAD2) for the isolation study')
 opts.register('debugKeep', 0, S, I, '1 = also keep the HCAL rechits, PF clusters and release isolation maps (reproduction debugging)')
+opts.register('lostFixes', 1, S, I, '1 = the three lost-muon fixes for L1-matched tracks, default since A. Yagil 22 Dec 2026 ~05:54 PT "b and review later on bigger sample and later w new tracking": wheel-gap cuts x1.25 at 0.15 <= |eta| < 0.30, chi2/ndof < 2.6, one CSC station at |eta| >= 2.1; 0 = V1 rule')
 opts.register('fixVariants', 0, S, I, '1 = also run the loosened clones of muhltL3Muons (gap, chi2, one CSC station) side by side, in every event, for the fake cost (A. Yagil 21 Dec "go, run the QCD and MinBias side by side")')
 opts.parseArguments()
 sys.argv = sys.argv[:1]   # the driver file parses nothing, keep it from seeing our options
@@ -73,6 +74,10 @@ process.muhltL3Muons = cms.EDProducer('MuhltPromptMuons', tracks=cms.InputTag('h
     cscSegments=cms.InputTag('hltCscSegments'), l1TkMuons=L1, ptMin=cms.double(3.0), l1PtMin=cms.double(2.0), l1DR=cms.double(0.025),
     timeWindow=cms.double(12.5), timeOffsetDT=cms.double(-0.014), timeOffsetCSC=cms.double(-0.174), maxChi2=cms.double(2.04), chi2PtMax=cms.double(200.),
     tables=cms.string('/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-16-z-table/out/tables-scale0.95.txt'))
+FIXES = dict(gapScale=1.25, gapEtaMin=0.15, gapEtaMax=0.30, maxChi2L1=2.6, oneStationL1EtaMin=2.1)   # lostFixes, his "b" 22 Dec ~05:54 PT
+if opts.lostFixes == 1:
+    for x, y in FIXES.items():
+        setattr(process.muhltL3Muons, x, cms.double(y))
 iso = dict(candidates=cms.InputTag('muhltL3Muons'), tracks=cms.InputTag('hltGeneralTracks'), coneDR=cms.double(0.3), trackPtMin=cms.double(0.8), maxDz=cms.double(0.05))
 process.muhltIso025 = cms.EDProducer('MuhltTrackIso', cut=cms.double(0.25), **iso)
 if opts.rho == 1:   # endcap rule, A. Yagil 21 Dec 2026 "agree": |eta| >= 1.5 track < 0.15 and rho-subtracted HGCAL / pT < 0.738; barrel stays 0.25
@@ -148,7 +153,7 @@ if opts.fixVariants == 1:   # 21 Dec 2026, fake cost of the lost-muon fixes. Val
     V = dict(fxBase={}, fxGap125=dict(gapScale=1.25), fxGap150=dict(gapScale=1.5), fxChi26=dict(maxChi2L1=2.6), fxChi30=dict(maxChi2L1=3.0),
              fxOne124=dict(oneStationL1EtaMin=1.24), fxOne21=dict(oneStationL1EtaMin=2.1), fxAll=dict(gapScale=1.25, maxChi2L1=2.6, oneStationL1EtaMin=1.24))
     for k, v in V.items():
-        m = process.muhltL3Muons.clone(**{x: cms.double(y) for x, y in v.items()})
+        m = process.muhltL3Muons.clone(**{x: cms.double(y) for x, y in {**dict(gapScale=1.0, gapEtaMin=0.0, gapEtaMax=0.0, maxChi2L1=2.04, oneStationL1EtaMin=99.0), **v}.items()})   # each version from the V1 rule, whatever lostFixes is
         if 'gapScale' in v:
             m.gapEtaMin = cms.double(0.15); m.gapEtaMax = cms.double(0.30)
         setattr(process, k, m)

@@ -265,6 +265,8 @@ His "what is the cost in fakes for these fixes" then "go, run the QCD and MinBia
 
 Fake cost done 21:07 PT, 38 of 38 rc 0 (out/fix_fakes.txt, NOT CHECKED). QCD MuEnriched 33,764 events, candidates above 20 GeV: today's rule 4056; extra gap x1.25 +5, x1.5 +6, chi2 2.6 +21, 3.0 +24, one station |eta|>=2.1 +26, >=1.24 +61 (50 charged hadrons), all three +88. Signal gained of 4374: gap 6, chi2 3, one station 2, all 12. MinBias 500 events: nothing above 20 GeV. Waits for his values.
 
+Relayed by hltmenu 05:55 PT, his words 22 Dec ~05:54 PT: "b and review later on bigger sample and later w new tracking", answering (b) merge with all three fixes (gap 1.25, chi2 2.6, one CSC station with L1 at |eta| >= 2.1). Now the default in menu_cfg (lostFixes=1, lostFixes=0 = V1). This exact combination was not run side by side (fxAll had 1.24): from the pilot it recovers 11 of the 12 (the eta -1.71 chi2 muon also needs one station below 2.1). LATER: review on a bigger sample; review with the newer tracking together with the 12 transition muons.
+
 ## OPEN with him
 - LATER: recheck the 12 lost muons in the pixel barrel-forward transition with the more recent tracking (his 21 Dec 16:15 PT "note to check later").
 - QCD MuEnriched run done 12:10 PT, 33 of 33 rc 0 (11 files per bin). Hadron-decay endcap muons above 24 GeV: 50-80 123, 80-120 210, 120-170 281, total 614 (out/qcd_counts.txt, out/qcd_muons.csv of the depth-iso study, NOT CHECKED). The raw four-depth 99% cut (1.260, keeps 739 of 743 odd prompt muons) keeps 272 of 614 = 44.3 +- 2.0% (by bin 69.9, 44.3, 33.1%). Not yet done: rho-subtracted comparison, because the RelVal signal tables have no menu rho (needs a signal rerun with rho on, his word).
