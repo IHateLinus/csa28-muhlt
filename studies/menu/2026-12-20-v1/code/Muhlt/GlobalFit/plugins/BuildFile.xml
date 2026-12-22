@@ -19,6 +19,9 @@
 <use name="TrackingTools/TransientTrackingRecHit"/>
 <use name="TrackingTools/GeomPropagators"/>
 <use name="TrackingTools/PatternTools"/>
+<use name="TrackingTools/TrackAssociator"/>
+<use name="RecoMuon/MuonIdentification"/>
+<use name="DataFormats/MuonDetId"/>
 <library file="*.cc" name="MuhltGlobalFitPlugins">
   <flags EDM_PLUGIN="1"/>
 </library>

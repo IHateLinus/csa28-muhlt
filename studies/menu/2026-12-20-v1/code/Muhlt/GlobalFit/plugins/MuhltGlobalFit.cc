@@ -8,7 +8,15 @@
 //   (PF's arbitrated-match count reads these bits; our matching already decided that every matched segment belongs to the track).
 // The muon p4, vertex, charge and bestTrack stay the tracker track (his "tracker track and revisit later").
 // The input collection muhltL3Muons and the paths that read it are not changed.
+// V4 (22 Dec 2026, his "yes, chamber search first, then port types 2 and 3", relayed by hltmenu 14:0x PT), chamberSearch=True:
+//   the chamber matches of the output muons are replaced by the release's own search: TrackDetectorAssociator on the muon's tracker
+//   track (direction Any, SteppingHelixPropagatorAny, the release's TrackAssociatorParameters), DT and CSC segments kept with
+//   |dx| < maxAbsDx or pull x < maxAbsPullX, and the same for y, then the arbitration of MuonIdProducer::fillArbitrationInfo among
+//   the muons of this collection (BelongsToTrack*, Arbitrated, BestInChamber*, BestInStation*). As MuonIdProducer::fillMuonId and
+//   fillArbitrationInfo of CMSSW_20_1_0_pre5, copied. The fits above still use the segments of our own matching (unchanged).
+//   FIXME: no GEM or ME0 matches and no ME1/a duplicate cleaning (arbClean), both endcap only. chamberSearch=False keeps V3 exactly.
 #include <algorithm>
+#include <cmath>
 #include <memory>
 #include "FWCore/Framework/interface/stream/EDProducer.h"
 #include "FWCore/Framework/interface/Event.h"
@@ -41,6 +49,10 @@
 #include "TrackingTools/TransientTrackingRecHit/interface/TransientTrackingRecHitBuilder.h"
 #include "TrackingTools/GeomPropagators/interface/Propagator.h"
 #include "TrackingTools/PatternTools/interface/Trajectory.h"
+#include "TrackingTools/TrackAssociator/interface/TrackDetectorAssociator.h"
+#include "TrackingTools/TrackAssociator/interface/TrackAssociatorParameters.h"
+#include "RecoMuon/MuonIdentification/interface/MuonArbitrationMethods.h"
+#include "DataFormats/MuonDetId/interface/MuonSubdetId.h"
 
 class MuhltGlobalFit : public edm::stream::EDProducer<> {
 public:
@@ -55,7 +67,17 @@ public:
         propName_(p.getParameter<std::string>("propagator")),
         errScale_(p.getParameter<double>("rescaleError")),
         minMuonHits_(p.getParameter<int>("minMuonHits")),
-        debug_(p.existsAs<bool>("debug") ? p.getParameter<bool>("debug") : false) {
+        debug_(p.existsAs<bool>("debug") ? p.getParameter<bool>("debug") : false),
+        chamberSearch_(p.existsAs<bool>("chamberSearch") ? p.getParameter<bool>("chamberSearch") : false) {
+    if (chamberSearch_) {
+      auto ic = consumesCollector();
+      assocPars_.loadParameters(p.getParameter<edm::ParameterSet>("TrackAssociatorParameters"), ic);
+      assocPropToken_ = esConsumes(edm::ESInputTag("", "SteppingHelixPropagatorAny"));
+      maxAbsDx_ = p.getParameter<double>("maxAbsDx");
+      maxAbsPullX2_ = std::pow(p.getParameter<double>("maxAbsPullX"), 2);
+      maxAbsDy_ = p.getParameter<double>("maxAbsDy");
+      maxAbsPullY2_ = std::pow(p.getParameter<double>("maxAbsPullY"), 2);
+    }
     service_ = std::make_unique<MuonServiceProxy>(p.getParameter<edm::ParameterSet>("ServiceParameters"), consumesCollector());
     edm::ParameterSet lp = p.getParameter<edm::ParameterSet>("TrackLoaderParameters");
     auto cc = consumesCollector();
@@ -178,6 +200,15 @@ public:
       out->push_back(m);
     }
     nMu_ += mus.size();
+    if (chamberSearch_) {
+      assoc_.setPropagator(&es.getData(assocPropToken_));
+      for (auto& m : *out) {
+        m.setMatches(search(e, es, *m.innerTrack()));
+        for (const auto& k : m.matches()) nChSearch_ += !k.segmentMatches.empty();
+      }
+      arbitrate(*out);
+      for (const auto& m : *out) nChArb_ += m.numberOfMatches(reco::Muon::SegmentAndTrackArbitration);
+    }
     for (int x : glbTk) nGlb_ += (x >= 0);
     for (int x : saTk) nSa_ += (x >= 0);
     e.put(std::move(out));
@@ -187,10 +218,103 @@ public:
     edm::LogPrint("MuhltGlobalFit") << "MuhltGlobalFit summary: muons " << nMu_ << ", with standalone track " << nSa_ << ", with global track "
                                     << nGlb_ << "; skipped for fewer than " << minMuonHits_ << " muon hits " << nFewHits_
                                     << "; standalone fit failed " << nSaFail_ << ", combined fit failed " << nGlbFail_
-                                    << "; events with a track dropped by the loader " << nSkippedByLoader_;
+                                    << "; events with a track dropped by the loader " << nSkippedByLoader_
+                                    << "; chamber search " << (chamberSearch_ ? "on" : "off") << ", chambers with a segment " << nChSearch_
+                                    << ", arbitrated chambers " << nChArb_;
   }
 
 private:
+  // MuonIdProducer::fillMuonId, muon match part, DT and CSC only (CMSSW_20_1_0_pre5)
+  std::vector<reco::MuonChamberMatch> search(edm::Event& e, const edm::EventSetup& es, const reco::Track& trk) {
+    std::vector<reco::MuonChamberMatch> res;
+    TrackDetMatchInfo info = assoc_.associate(e, es, trk, assocPars_, TrackDetectorAssociator::Any);
+    for (const auto& chamber : info.chambers) {
+      if (chamber.id.subdetId() != MuonSubdetId::DT && chamber.id.subdetId() != MuonSubdetId::CSC) continue;  // FIXME: GEM, ME0, RPC not used
+      reco::MuonChamberMatch mc;
+      const auto& lErr = chamber.tState.localError();
+      const auto& lPos = chamber.tState.localPosition();
+      const auto& lDir = chamber.tState.localDirection();
+      const auto& le = lErr.positionError();
+      mc.x = lPos.x(); mc.y = lPos.y(); mc.xErr = std::sqrt(le.xx()); mc.yErr = std::sqrt(le.yy());
+      mc.dXdZ = lDir.z() != 0 ? lDir.x() / lDir.z() : 9999; mc.dYdZ = lDir.z() != 0 ? lDir.y() / lDir.z() : 9999;
+      AlgebraicSymMatrix55 cov = lErr.matrix();
+      mc.dXdZErr = cov(1, 1) > 0 ? std::sqrt(cov(1, 1)) : 0; mc.dYdZErr = cov(2, 2) > 0 ? std::sqrt(cov(2, 2)) : 0;
+      mc.edgeX = chamber.localDistanceX; mc.edgeY = chamber.localDistanceY; mc.id = chamber.id; mc.dPhidZ = 9999;
+      for (const auto& sg : chamber.segments) {
+        reco::MuonSegmentMatch ms;
+        ms.x = sg.segmentLocalPosition.x(); ms.y = sg.segmentLocalPosition.y();
+        ms.dXdZ = sg.segmentLocalDirection.z() ? sg.segmentLocalDirection.x() / sg.segmentLocalDirection.z() : 0;
+        ms.dYdZ = sg.segmentLocalDirection.z() ? sg.segmentLocalDirection.y() / sg.segmentLocalDirection.z() : 0;
+        ms.xErr = sg.segmentLocalErrorXX > 0 ? std::sqrt(sg.segmentLocalErrorXX) : 0;
+        ms.yErr = sg.segmentLocalErrorYY > 0 ? std::sqrt(sg.segmentLocalErrorYY) : 0;
+        ms.dXdZErr = sg.segmentLocalErrorDxDz > 0 ? std::sqrt(sg.segmentLocalErrorDxDz) : 0;
+        ms.dYdZErr = sg.segmentLocalErrorDyDz > 0 ? std::sqrt(sg.segmentLocalErrorDyDz) : 0;
+        ms.t0 = sg.t0; ms.mask = 0; ms.dtSegmentRef = sg.dtSegmentRef; ms.cscSegmentRef = sg.cscSegmentRef;
+        ms.hasZed_ = sg.hasZed; ms.hasPhi_ = sg.hasPhi; ms.dPhidZ = 9999;
+        const double dx = std::abs(ms.x - mc.x), dy = std::abs(ms.y - mc.y);
+        bool okx = dx < maxAbsDx_, oky = dy < maxAbsDy_;
+        if (!okx && ms.xErr > 0 && mc.xErr > 0) okx = dx * dx < maxAbsPullX2_ * (ms.xErr * ms.xErr + mc.xErr * mc.xErr);
+        if (!oky && ms.yErr > 0 && mc.yErr > 0) oky = dy * dy < maxAbsPullY2_ * (ms.yErr * ms.yErr + mc.yErr * mc.yErr);
+        if (okx && oky) mc.segmentMatches.push_back(ms);
+      }
+      res.push_back(mc);
+    }
+    return res;
+  }
+  static bool approxEqual(double a, double b) { return std::abs(a - b) < 1e-3; }
+  // MuonIdProducer::fillArbitrationInfo for tracker muons (all muons here have a tracker track), without the ME1/a cleaning
+  static void arbitrate(reco::MuonCollection& mus) {
+    typedef std::vector<std::pair<reco::MuonChamberMatch*, reco::MuonSegmentMatch*>> Pairs;
+    using M = reco::MuonSegmentMatch;
+    auto flag = [](Pairs& v, const std::vector<unsigned>& fl) {
+      if (v.size() == 1) { for (unsigned f : fl) v.front().second->setMask(f); return; }
+      for (unsigned f : fl) {
+        if (f == M::BelongsToTrackByDX_DPhiDZ || f == M::BestInChamberByDX_DPhiDZ || f == M::BestInStationByDX_DPhiDZ)
+          std::sort(v.begin(), v.end(), SortMuonSegmentMatches(f, 0.45, 0.00003));   // MuonIdProducer defaults dxNorm, dDphiDzNorm FIXME: read from the release config
+        else
+          std::sort(v.begin(), v.end(), SortMuonSegmentMatches(f));
+        v.front().second->setMask(f);
+      }
+    };
+    const std::vector<unsigned> belongs{M::BelongsToTrackByDRSlope, M::BelongsToTrackByDXSlope, M::BelongsToTrackByDR, M::BelongsToTrackByDX, M::BelongsToTrackByDX_DPhiDZ};
+    const std::vector<unsigned> inCh{M::BestInChamberByDRSlope, M::BestInChamberByDXSlope, M::BestInChamberByDR, M::BestInChamberByDX, M::BestInChamberByDX_DPhiDZ};
+    const std::vector<unsigned> inSt{M::BestInStationByDRSlope, M::BestInStationByDXSlope, M::BestInStationByDR, M::BestInStationByDX, M::BestInStationByDX_DPhiDZ};
+    Pairs chamberPairs, stationPairs, arb;
+    for (unsigned i1 = 0; i1 < mus.size(); ++i1) {
+      auto& mu1 = mus[i1];
+      for (auto& ch1 : mu1.matches()) {
+        if (ch1.segmentMatches.empty()) continue;
+        chamberPairs.clear();
+        for (auto& s1 : ch1.segmentMatches) {
+          chamberPairs.emplace_back(&ch1, &s1);
+          if (s1.isMask()) continue;
+          arb.clear();
+          arb.emplace_back(&ch1, &s1);
+          for (unsigned i2 = i1 + 1; i2 < mus.size(); ++i2)
+            for (auto& ch2 : mus[i2].matches())
+              for (auto& s2 : ch2.segmentMatches) {
+                if (s2.isMask()) continue;
+                if (approxEqual(s2.x, s1.x) && approxEqual(s2.y, s1.y) && approxEqual(s2.dXdZ, s1.dXdZ) && approxEqual(s2.dYdZ, s1.dYdZ) &&
+                    approxEqual(s2.xErr, s1.xErr) && approxEqual(s2.yErr, s1.yErr) && approxEqual(s2.dXdZErr, s1.dXdZErr) &&
+                    approxEqual(s2.dYdZErr, s1.dYdZErr))
+                  arb.emplace_back(&ch2, &s2);
+              }
+          if (arb.size() == 1) { flag(arb, belongs); arb.front().second->setMask(M::Arbitrated); }
+          else { flag(arb, belongs); for (auto& a : arb) a.second->setMask(M::Arbitrated); }
+        }
+        flag(chamberPairs, inCh);
+      }
+      for (int st = 1; st < 5; ++st)
+        for (int det = 1; det <= 5; ++det) {
+          stationPairs.clear();
+          for (auto& ch : mu1.matches()) {
+            if (!(ch.station() == st && ch.detector() == det)) continue;
+            for (auto& s : ch.segmentMatches) stationPairs.emplace_back(&ch, &s);
+          }
+          if (!stationPairs.empty()) flag(stationPairs, inSt);
+        }
+    }
+  }
   // index of the segment closest to the track's extrapolated position in the chamber (local x, y)
   static unsigned best(const reco::MuonChamberMatch& k) {
     unsigned b = 0;
@@ -251,6 +375,12 @@ private:
   double errScale_;
   int minMuonHits_;
   bool debug_;
+  bool chamberSearch_;
+  TrackDetectorAssociator assoc_;
+  TrackAssociatorParameters assocPars_;
+  edm::ESGetToken<Propagator, TrackingComponentsRecord> assocPropToken_;
+  double maxAbsDx_ = 0, maxAbsPullX2_ = 0, maxAbsDy_ = 0, maxAbsPullY2_ = 0;
+  unsigned long nChSearch_ = 0, nChArb_ = 0;
   std::unique_ptr<MuonServiceProxy> service_;
   std::unique_ptr<MuonTrackLoader> loader_;
   unsigned long nMu_ = 0, nSa_ = 0, nGlb_ = 0, nFewHits_ = 0, nSaFail_ = 0, nGlbFail_ = 0, nSkippedByLoader_ = 0;
