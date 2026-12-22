@@ -1,0 +1,29 @@
+event 4996 eta +1.436 pT 63.5 | no general track within dR 0.01 | found by: none
+event 5945 eta -0.242 pT 23.9 | segment stations 0, need 1 | found by: fxGap125 fxGap150 fxAll
+event 5990 eta -1.422 pT 30.7 | no general track within dR 0.01 | found by: none
+event 8283 eta -1.310 pT 26.7 | chi2/ndof above 2.04 | found by: fxChi26 fxChi30 fxAll
+event 4805 eta -0.187 pT 42.9 | segment stations 0, need 1 | found by: fxGap125 fxGap150 fxAll
+event 4811 eta -0.269 pT 36.3 | segment stations 0, need 1 | found by: fxGap125 fxGap150 fxAll
+event 4877 eta -1.370 pT 34.4 | no general track within dR 0.01 | found by: none
+event 3275 eta -0.791 pT 34.1 | no general track within dR 0.01 | found by: none
+event 4173 eta +1.491 pT 31.0 | chi2/ndof above 2.04 | found by: fxChi26 fxChi30 fxAll
+event 4197 eta -1.063 pT 35.7 | no general track within dR 0.01 | found by: none
+event 7615 eta +1.252 pT 122.4 | no general track within dR 0.01 | found by: none
+event 3485 eta -1.001 pT 45.3 | no general track within dR 0.01 | found by: none
+event 4234 eta +2.188 pT 46.9 | segment stations 1, need 2 | found by: fxOne124 fxOne21 fxAll
+event 4728 eta +0.546 pT 35.3 | no general track within dR 0.01 | found by: none
+event 14909 eta +2.181 pT 31.7 | segment stations 1, need 2 | found by: fxOne124 fxOne21 fxAll
+event 7203 eta +1.314 pT 34.2 | no general track within dR 0.01 | found by: none
+event 1727 eta +1.530 pT 41.3 | chi2/ndof above 2.04 | found by: fxChi26 fxChi30 fxAll
+event 1757 eta -1.742 pT 57.2 | no general track within dR 0.01 | found by: none
+event 12453 eta -1.000 pT 45.3 | no general track within dR 0.01 | found by: none
+event 9078 eta +0.219 pT 36.7 | segment stations 0, need 1 | found by: fxGap125 fxGap150 fxAll
+event 9098 eta -1.711 pT 28.4 | chi2/ndof above 2.04 | found by: fxAll
+event 8674 eta +1.272 pT 43.8 | no general track within dR 0.01 | found by: none
+event 5450 eta +0.237 pT 31.5 | segment stations 0, need 1 | found by: fxGap125 fxGap150 fxAll
+event 13665 eta +0.200 pT 41.1 | segment stations 0, need 1 | found by: fxGap125 fxGap150 fxAll
+lost muons seen 24 of 24
+chi2/ndof above 2.04: fxBase 0 fxGap125 0 fxGap150 0 fxChi26 3 fxChi30 3 fxOne124 0 fxOne21 0 fxAll 4
+no general track within dR 0.01: fxBase 0 fxGap125 0 fxGap150 0 fxChi26 0 fxChi30 0 fxOne124 0 fxOne21 0 fxAll 0
+segment stations 0, need 1: fxBase 0 fxGap125 6 fxGap150 6 fxChi26 0 fxChi30 0 fxOne124 0 fxOne21 0 fxAll 6
+segment stations 1, need 2: fxBase 0 fxGap125 0 fxGap150 0 fxChi26 0 fxChi30 0 fxOne124 2 fxOne21 2 fxAll 2
