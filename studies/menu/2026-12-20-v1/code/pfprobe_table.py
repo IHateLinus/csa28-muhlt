@@ -28,3 +28,8 @@ for coll in ['hltPhase2L3Muons', 'muhltL3Muons', 'muhltGlobalMuons']:
         for t, f in TESTS:
             n = sum(f(r) for r in m)
             print(f'    {t:45s} {n:4d} of {len(m)}' + (f'  ({100 * n / len(m):.0f}%)' if m else ''))
+        for t, f in TESTS[:3]:
+            fail = [r for r in m if not f(r)]
+            nm = {}
+            for r in fail: nm[r['nMatchesArb']] = nm.get(r['nMatchesArb'], 0) + 1
+            print(f'    failing {t}: {len(fail)}, by number of arbitrated chambers ' + ', '.join(f'{k}: {nm[k]}' for k in sorted(nm, key=int)))

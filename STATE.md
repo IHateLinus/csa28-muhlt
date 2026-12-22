@@ -304,3 +304,5 @@ hltmenu ~07:15 PT: its menu with our chain (HM_MUHLT=add) is identical to our 52
 - MuhltGlobalFit version 3, 22 Dec 10:44 PT, in out/globalfit_result_v3.md (replaces version 1), not checked. Two fixes were found by instrumenting: the hit order along the track, and one segment per chamber.
   Fixed L1, PF muon: barrel 42/57 against the release's 47/56, endcap 48/48 against 47/47. PF loose muon 52/57 and 46/48, above the release.
   14 of the 15 remaining barrel failures have only 2 chambers (PF's rule, which the release also fails 9 times). Paths and p4 unchanged, 2.3 ms per event.
+- 22 Dec 11:13 PT, his decision relayed by the master: "yes to both, efficiencies and PF muons on full ZMM". Do not chase the 2-chamber gap on 81 events. Measure the PF muon and PF loose muon fractions, ours (v3 global fit) and the release's, on the full ZMM D128 PU200 sample (15 files) with the fixed L1, with the counts of 2-chamber failures.
+  Running since 11:46 PT: 8 one-thread jobs in /ceph/users/yagil/muhlt/menu-v1-52259/globalfit-v3-zmm15-fixL1-1/job0..7. pfprobe_table.py now also counts failures by number of arbitrated chambers.
