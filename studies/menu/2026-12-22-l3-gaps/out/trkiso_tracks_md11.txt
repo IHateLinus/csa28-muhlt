@@ -1,0 +1,42 @@
+event 287737: release candidate pT 29.8 eta -1.02 vz +3.762 dxy(bs) +0.0213 | release iso stored 0.139 recomputed 0.139 | our muon track pT 29.8 dz +3.762 (dR 0.0000) ours recomputed 0.000
+  release tracks summed: pT, dR, vz - muon vz, dxy(bs) | the same track in hltGeneralTracks (dR < 0.01, pT within 5%): pT>0.8, |dz - muon dz| < 0.05 -> counted by ours
+      4.13 0.173 -0.138 -0.1274 | in general tracks, dz - muon dz -0.138 -> not counted
+  ours counts 0 tracks, of which not in the release sum: 
+event 295365: release candidate pT 26.8 eta -0.31 vz -2.050 dxy(bs) +0.0087 | release iso stored 0.669 recomputed 0.669 | our muon track pT 26.8 dz -2.050 (dR 0.0000) ours recomputed 0.050
+  release tracks summed: pT, dR, vz - muon vz, dxy(bs) | the same track in hltGeneralTracks (dR < 0.01, pT within 5%): pT>0.8, |dz - muon dz| < 0.05 -> counted by ours
+      8.43 0.137 -0.079 +0.0397 | in general tracks, dz - muon dz -0.079 -> not counted
+      3.29 0.200 -0.128 -0.0277 | in general tracks, dz - muon dz -0.128 -> not counted
+      2.01 0.212 -0.073 -0.0826 | in general tracks, dz - muon dz -0.073 -> not counted
+      1.46 0.156 -0.084 -0.0112 | in general tracks, dz - muon dz -0.070 -> not counted
+      1.37 0.164 -0.091 -0.0126 | in general tracks, dz - muon dz -0.091 -> not counted
+      1.35 0.276 -0.031 +0.0046 | in general tracks, dz - muon dz -0.031 -> counted
+  ours counts 1 tracks, of which not in the release sum: 
+event 308993: release candidate pT 30.6 eta -0.00 vz -0.009 dxy(bs) +0.0496 | release iso stored 0.111 recomputed 0.337 | our muon track pT 30.6 dz -0.009 (dR 0.0000) ours recomputed 0.192
+  release tracks summed: pT, dR, vz - muon vz, dxy(bs) | the same track in hltGeneralTracks (dR < 0.01, pT within 5%): pT>0.8, |dz - muon dz| < 0.05 -> counted by ours
+      6.91 0.296 +0.006 +0.0037 | in general tracks, dz - muon dz +0.006 -> counted
+      3.38 0.074 +0.041 +0.0140 | in general tracks, dz - muon dz +0.041 -> counted
+  ours counts 2 tracks, of which not in the release sum: 2.50
+event 311181: release candidate pT 44.4 eta -1.36 vz +0.772 dxy(bs) +0.0278 | release iso stored 0.806 recomputed 0.806 | our muon track pT 43.8 dz +0.772 (dR 0.0000) ours recomputed 0.222
+  release tracks summed: pT, dR, vz - muon vz, dxy(bs) | the same track in hltGeneralTracks (dR < 0.01, pT within 5%): pT>0.8, |dz - muon dz| < 0.05 -> counted by ours
+     13.35 0.035 +0.083 +0.0392 | in general tracks, dz - muon dz +0.083 -> not counted
+     11.60 0.084 -0.123 -0.0551 | not in general tracks
+      6.76 0.171 +0.040 -0.1056 | in general tracks, dz - muon dz +0.040 -> counted
+      2.96 0.090 +0.018 +0.0072 | in general tracks, dz - muon dz +0.018 -> counted
+      1.13 0.181 -0.194 -0.0060 | in general tracks, dz - muon dz -0.194 -> not counted
+  ours counts 2 tracks, of which not in the release sum: 
+event 315828: release candidate pT 54.0 eta +0.61 vz -5.758 dxy(bs) +0.0023 | release iso stored 0.560 recomputed 0.560 | our muon track pT 54.0 dz -5.758 (dR 0.0000) ours recomputed 0.230
+  release tracks summed: pT, dR, vz - muon vz, dxy(bs) | the same track in hltGeneralTracks (dR < 0.01, pT within 5%): pT>0.8, |dz - muon dz| < 0.05 -> counted by ours
+      8.93 0.091 +0.094 +0.0844 | in general tracks, dz - muon dz +0.094 -> not counted
+      6.60 0.045 +0.028 +0.0011 | in general tracks, dz - muon dz +0.028 -> counted
+      5.63 0.083 +0.105 -0.0221 | in general tracks, dz - muon dz +0.105 -> not counted
+      3.92 0.035 +0.032 +0.0029 | in general tracks, dz - muon dz +0.032 -> counted
+      3.27 0.078 +0.085 +0.0127 | in general tracks, dz - muon dz +0.085 -> not counted
+      1.86 0.110 +0.034 -0.0013 | in general tracks, dz - muon dz +0.034 -> counted
+  ours counts 3 tracks, of which not in the release sum: 
+event 316282: release candidate pT 32.3 eta -0.55 vz +4.513 dxy(bs) +0.0365 | release iso stored 0.468 recomputed 0.468 | our muon track pT 32.3 dz +4.513 (dR 0.0000) ours recomputed 0.000
+  release tracks summed: pT, dR, vz - muon vz, dxy(bs) | the same track in hltGeneralTracks (dR < 0.01, pT within 5%): pT>0.8, |dz - muon dz| < 0.05 -> counted by ours
+      6.03 0.089 -0.073 -0.0004 | in general tracks, dz - muon dz -0.073 -> not counted
+      4.43 0.119 -0.181 -0.0005 | in general tracks, dz - muon dz -0.181 -> not counted
+      3.18 0.130 -0.198 +0.0722 | in general tracks, dz - muon dz -0.198 -> not counted
+      1.47 0.135 -0.151 -0.0278 | in general tracks, dz - muon dz -0.151 -> not counted
+  ours counts 0 tracks, of which not in the release sum: 
