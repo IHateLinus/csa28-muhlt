@@ -154,3 +154,10 @@ Generator muons (pT > 3, |eta| < 2.4) with a DeepTau-loose HPS tau within dR < 0
 | QCD MuEnr 80-120 (Fall26, 20_0_0_patch2) | HLT_IsoMu24_FromL1TkMuon | 300 | 0 | 6 | 0 | 0 | 6 |
 | QCD MuEnr 80-120 (Fall26, 20_0_0_patch2) | HLT_LooseDeepTauPFTauHPS150_L1NN_eta2p1 | 300 | 1 | 1 | 1 | 0 | 0 |
 | QCD MuEnr 80-120 (Fall26, 20_0_0_patch2) | HLT_Mu50_FromL1TkMuon | 300 | 1 | 1 | 1 | 0 | 0 |
+
+## 6. Blind recompute (the master's fresh agent, MD-10, 22 Dec 23:3x PT, report ~/csa28/hltmenu/reviews/studyB-blind-2026-12-22/REPORT.md)
+- Path accepts: identical in every sample. PF muon fractions: within these tables (ZMM above 20 GeV, any PF muon within 0.01: 7/197 and 181/197; nearest charged candidate: 1/197 and 181/197).
+- Taus near muons. The blind count is per tau: loose DeepTau taus (hltHpsSelectedPFTauLooseTauWPDeepTau) with any status 1 generator muon above 3 GeV within dR 0.3, no eta cut.
+  The table above is per generator muon: muons with pT > 3, |eta| < 2.4, with a tau within dR 0.1, split prompt and not prompt.
+  Summed over prompt and not prompt, this table gives TTbar R 65, M 56 (blind 65 and 58), QCD 50-80 41 and 32 (blind 40 and 31), QCD 80-120 46 and 30 (blind 46 and 31). The differences of at most 2 come from the dR and the per-tau counting.
+- ZMM: 145 of 147 loose DeepTau taus sit on a generator muon in both menus (blind). The prompt-muon fakes do not change with our muons.
