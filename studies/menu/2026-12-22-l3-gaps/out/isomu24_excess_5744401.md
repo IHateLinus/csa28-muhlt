@@ -38,6 +38,25 @@ Where the release path stopped (the TriggerResults index):
 - The other 5 QCD events fail the release HGCAL isolation (2, endcap, release sum 143 and 162 GeV, passed by our HGCAL cut on the subtracted sum) or the release track isolation (3, our track isolation 0.00 to 0.22, below our cut 0.25). MD-2 does not touch these.
 - In ZMM and TTbar, 5 of the 10 extra events are prompt muons from Z or W that the release rejects. These are efficiency gains on our side at the same time as the QCD excess. The study B samples are too small to set the operating point (10 events).
 
-## Not done
-- The release ECAL, HCAL and track isolation values are not stored in the study B outputs, only the HGCAL map. The values for these 20 events need a small rerun with those maps kept (about 20 events). That is a new job, so it waits for the master's word.
-- No blind recompute yet (see the message to the master).
+## Release isolation values of the 20 events (MD-9 rerun, 22 Dec 23:30 PT). NOT CHECKED.
+- Rerun of the 20 events on side R with the release maps kept (MD-9, the master's go 23:31 PT).
+  - Output: /ceph/users/yagil/muhlt/studyB-isorerun-9960e4d and -db60ddc.
+  - Code: code/run_isorerun.sh, code/read_isorerun.py.
+  - Per-event values: isomu24_isorerun_values.txt. Our track isolation values: isomu24_excess_5744401.txt.
+- The release path stops at the same filter as in study B in all 20 events.
+
+How many of the 20 fail each release cut (any cut, not only the first one that stops the path). The 1 TTbar event with no release muon is left out.
+
+| release cut | QCD (10, all not prompt) | ZMM (3, prompt) | TTbar (6: 2 prompt, 4 not prompt) |
+|---|---|---|---|
+| ECAL / pT > 0.41 or HCAL / pT > 0.40 | 5 | 1 | 3 (all not prompt) |
+| track isolation > 0.07 | 9 | 1 | 4 (2 prompt) |
+| HGCAL (endcap, sum 143 to 183 GeV) | 2 | 1 | 0 |
+
+- ECAL and HCAL isolation as in the release (MD-2, B1) would reject 5 of the 10 extra QCD events. It would also reject 1 of the 5 extra prompt muons (ZMM, HCAL 0.68).
+- The release track isolation alone rejects 9 of the 10 QCD events, and ours passes them.
+  - For the same muons, ours is often much smaller. Release 0.67, 0.81, 0.47 and 0.56 against ours 0.05, 0.22, 0.00 and 0.23, in events 295365, 311181, 316282 and 315828.
+  - The two track isolations differ in definition. The release uses regional muon tracks, dR 0.3, veto 0.005, dz 0.25. Ours is MuhltTrackIso.
+  - Why they differ this much for non-prompt muons is not studied.
+- The samples are small, 10 QCD events. They show where the difference comes from. They do not give the rate.
+- Blind recompute of study B: done by the master (MD-10), see studyB_result_5744401.md section 6. These isolation values are not blind-checked.

@@ -1,0 +1,48 @@
+## qcd50_0326ba84: no output
+## qcd80_04b9fb46: no output
+event 2811 lumi 29: release IsoMu24 fail, stopped at hltL3fL1TkSingleMu22L3Filtered24Q
+event 2824 lumi 29: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk
+  release L3 pT 27.1 eta +0.47 | ECAL 0.396 (cut 0.41) | HCAL 0.000 (cut 0.4) | HGCAL 0.00 GeV | track 0.126 (cut 0.07)
+event 2891 lumi 29: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk
+  release L3 pT 50.5 eta +0.52 | ECAL 0.143 (cut 0.41) | HCAL 0.248 (cut 0.4) | HGCAL 0.00 GeV | track 0.110 (cut 0.07)
+## tt_013c3a1c: events 3
+event 7594 lumi 76: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk
+  release L3 pT 46.5 eta -0.34 | ECAL 0.141 (cut 0.41) | HCAL 0.299 (cut 0.4) | HGCAL 0.00 GeV | track 0.111 (cut 0.07)
+## tt_03051ea8: events 1
+event 6508 lumi 66: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41
+  release L3 pT 28.8 eta +0.54 | ECAL 0.829 (cut 0.41) | HCAL 0.952 (cut 0.4) | HGCAL 0.00 GeV | track 0.000 (cut 0.07)
+event 6531 lumi 66: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41
+  release L3 pT 34.0 eta +0.56 | ECAL 1.190 (cut 0.41) | HCAL 0.438 (cut 0.4) | HGCAL 0.00 GeV | track 0.083 (cut 0.07)
+event 6586 lumi 66: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41
+  release L3 pT 27.7 eta +1.20 | ECAL 0.602 (cut 0.41) | HCAL 1.255 (cut 0.4) | HGCAL 0.22 GeV | track 0.594 (cut 0.07)
+## tt_07fe1bbd: events 3
+event 10201 lumi 103: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40
+  release L3 pT 27.3 eta +0.87 | ECAL 0.227 (cut 0.41) | HCAL 0.675 (cut 0.4) | HGCAL 0.00 GeV | track 0.000 (cut 0.07)
+## zmm_040171cf: events 1
+event 12980 lumi 130: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70
+  release L3 pT 27.3 eta -2.32 | ECAL 0.000 (cut 0.41) | HCAL 0.000 (cut 0.4) | HGCAL 182.56 GeV | track 0.000 (cut 0.07)
+event 12997 lumi 130: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk
+  release L3 pT 32.8 eta -1.08 | ECAL 0.111 (cut 0.41) | HCAL 0.026 (cut 0.4) | HGCAL 0.00 GeV | track 0.090 (cut 0.07)
+## zmm_1245615f: events 2
+event 287737 lumi 7: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk
+  release L3 pT 29.8 eta -1.02 | ECAL 0.395 (cut 0.41) | HCAL 0.067 (cut 0.4) | HGCAL 0.00 GeV | track 0.139 (cut 0.07)
+event 287906 lumi 7: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70
+  release L3 pT 28.0 eta +2.35 | ECAL 0.000 (cut 0.41) | HCAL 0.000 (cut 0.4) | HGCAL 161.59 GeV | track 0.226 (cut 0.07)
+event 294486 lumi 7: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70
+  release L3 pT 27.5 eta -2.35 | ECAL 0.000 (cut 0.41) | HCAL 0.000 (cut 0.4) | HGCAL 143.18 GeV | track 0.237 (cut 0.07)
+event 295365 lumi 7: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk
+  release L3 pT 26.8 eta -0.31 | ECAL 0.326 (cut 0.41) | HCAL 0.000 (cut 0.4) | HGCAL 0.00 GeV | track 0.669 (cut 0.07)
+## qcd50_0326ba84: events 4
+event 308993 lumi 13: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41
+  release L3 pT 30.6 eta -0.00 | ECAL 0.661 (cut 0.41) | HCAL 0.000 (cut 0.4) | HGCAL 0.00 GeV | track 0.111 (cut 0.07)
+event 311181 lumi 13: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk
+  release L3 pT 44.4 eta -1.36 | ECAL 0.321 (cut 0.41) | HCAL 0.300 (cut 0.4) | HGCAL 15.94 GeV | track 0.806 (cut 0.07)
+event 311597 lumi 13: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41
+  release L3 pT 36.8 eta -1.10 | ECAL 1.004 (cut 0.41) | HCAL 0.109 (cut 0.4) | HGCAL 0.00 GeV | track 0.161 (cut 0.07)
+event 314678 lumi 13: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41
+  release L3 pT 39.2 eta +1.31 | ECAL 0.464 (cut 0.41) | HCAL 0.723 (cut 0.4) | HGCAL 4.30 GeV | track 0.032 (cut 0.07)
+event 315828 lumi 13: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41
+  release L3 pT 54.0 eta +0.61 | ECAL 0.681 (cut 0.41) | HCAL 0.109 (cut 0.4) | HGCAL 0.00 GeV | track 0.560 (cut 0.07)
+event 316282 lumi 13: release IsoMu24 fail, stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40
+  release L3 pT 32.3 eta -0.55 | ECAL 0.135 (cut 0.41) | HCAL 0.599 (cut 0.4) | HGCAL 0.00 GeV | track 0.468 (cut 0.07)
+## qcd80_04b9fb46: events 6
