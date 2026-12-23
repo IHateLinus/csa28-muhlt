@@ -7,6 +7,6 @@ cd ${BUILD:-/ceph/users/yagil/muhlt/menu-v1-v3rho/CMSSW_20_1_0_pre5}/src && eval
 export CUDA_VISIBLE_DEVICES="" OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 mkdir -p $D; cd $D
 echo "$(date) RUN START $IN fixL1=$FIX maxEvents=$N"
-/usr/bin/time -v nice -n 19 cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-20-v1/code/menu_cfg.py inputFiles=$SRC maxEvents=$N fixL1=$FIX rootOut=out.root debugKeep=${DBG:-0} testDepthIso=${TDI:-0} keepTopclus=${KTC:-0} rho=${RHO:-1} rhoAll=${RHOALL:-0} rhoHgcal=${RHOHG:-1} skipEvents=${SKIP:-0} fixVariants=${FIXVAR:-0} lostFixes=${LOSTFIX:-1} type2=${TYPE2:-0} type2Dump=${T2DUMP:-} type2All=${T2ALL:-0}
+/usr/bin/time -v nice -n 19 cmsRun /home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-20-v1/code/menu_cfg.py inputFiles=$SRC maxEvents=$N fixL1=$FIX rootOut=out.root debugKeep=${DBG:-0} testDepthIso=${TDI:-0} keepTopclus=${KTC:-0} rho=${RHO:-1} rhoAll=${RHOALL:-0} rhoHgcal=${RHOHG:-1} skipEvents=${SKIP:-0} fixVariants=${FIXVAR:-0} lostFixes=${LOSTFIX:-1} type2=${TYPE2:-0} type2Dump=${T2DUMP:-} type2All=${T2ALL:-0} morePaths=${MORE:-0}
 RC=$?
 echo "$(date) RUN END rc=$RC"

@@ -32,6 +32,7 @@ opts.register('fixVariants', 0, S, I, '1 = also run the loosened clones of muhlt
 opts.register('type2', 0, S, I, '1 = type 2 muons (L1 standalone, our standalone with the beam spot, HLT track), MuhltPromptMuons V3, plan studies/menu/2026-12-22-type2/PLAN.md agreed by A. Yagil 22 Dec 18:22 PT; 0 = V2')
 opts.register('type2All', 0, S, I, '1 = also run muhltL3Muons on its own path in every event (for the type 2 check against the python, which uses every event)')
 opts.register('type2Dump', '', S, T, 'file for the type-2 standalone dump (check against the python)')
+opts.register('morePaths', 0, S, I, '1 = also the release paths Mu50, TriMu_10_5_5_DZ and IsoMu20+tau, and ours (MUHLT_), plus the IsoMu20 muon leg alone for both (L3 gaps plan 22 Dec, A. Yagil "yes, check and PF end to end" 21:19 PT via the HLT menu session)')
 opts.parseArguments()
 sys.argv = sys.argv[:1]   # the driver file parses nothing, keep it from seeing our options
 from driver_l1p2gt_hlt_aging1000 import process
@@ -147,6 +148,38 @@ p.MUHLT_HLT_Mu37_Mu27_FromL1TkMuon = cms.Path(p.HLTBeginSequence + p.hltDoubleMu
 p.MUHLT_HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon = cms.Path(p.HLTBeginSequence + p.hltDoubleTkMuon157L1TkMuonFilter + p.hltDoubleMuon7DZ1p0 + reco
     + p.muhltL3fL1DoubleMu155fPreFiltered8 + p.muhltL3fL1DoubleMu155fFiltered17 + p.muhltIso040 + p.muhltDiMuon178RelTrkIsoFiltered0p4
     + p.muhltDiMuon178RelTrkIsoFiltered0p4DzFiltered0p2 + p.HLTEndSequence)
+if opts.morePaths == 1:
+    # L3 gaps plan (studies/menu/2026-12-22-l3-gaps/PLAN.md). Type 1 serves every L3 filter (each matches an L1 tracker muon of its seed).
+    # The release filters are cloned and pointed at our muons, as for the three paths above. Mu50 and TriMu are muon filters only.
+    # IsoMu20 muon leg: our track isolation 0.25 with the HGCAL depth rule (muhltIso025, as our IsoMu24), the release ECAL and HCAL
+    # isolation filters left out as in IsoMu24 (A. Yagil 20 Dec, "agree"). The pT 20 and |eta| < 2.1 cuts stay the release filter's.
+    # FIXME: the tau leg of MUHLT_ IsoMu20 still runs the release PF, which reads the release L3 muons. Study B (PF on our muons) changes that.
+    REL += ['HLT_Mu50_FromL1TkMuon', 'HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 'HLT_IsoMu20_eta2p1_LooseDeepTauPFTauHPS27_eta2p1_CrossL1']
+    p.muhltL3fL1TkSingleMu22L3Filtered50Q = l3('hltL3fL1TkSingleMu22L3Filtered50Q')
+    p.muhltL3fL1TkTripleMu533PreFiltered555 = l3('hltL3fL1TkTripleMu533PreFiltered555')
+    p.muhltL3fL1TkTripleMu533L3Filtered1055 = l3('hltL3fL1TkTripleMu533L3Filtered1055')
+    p.muhltL3fL1TkTripleMu533L31055DZFiltered0p2 = p.hltL3fL1TkTripleMu533L31055DZFiltered0p2.clone(   # inputs as the release: the 5,5,5 filter
+        inputTag1='muhltL3fL1TkTripleMu533PreFiltered555', inputTag2='muhltL3fL1TkTripleMu533PreFiltered555', originTag1=cms.VInputTag(OURS), originTag2=cms.VInputTag(OURS))
+    p.muhltL3fL1TkSingleMu18Filtered20 = l3('hltL3fL1TkSingleMu18Filtered20')
+    p.muhltL3crIsoL1TkSingleMu18f20TrkIso0p25 = p.hltL3crIsoL1TkSingleMu22TrkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk.clone(
+        CandTag=OURS, DepTag=cms.VInputTag('muhltIso025'), PreviousCandTag='muhltL3fL1TkSingleMu18Filtered20')
+    p.MUHLT_HLT_Mu50_FromL1TkMuon = cms.Path(p.HLTBeginSequence + p.hltSingleTkMuon22L1TkMuonFilter + reco + p.muhltL3fL1TkSingleMu22L3Filtered50Q + p.HLTEndSequence)
+    p.MUHLT_HLT_TriMu_10_5_5_DZ_FromL1TkMuon = cms.Path(p.HLTBeginSequence + p.hltTripleMuon3DZ1p0 + p.hltTripleMuon3DR0 + reco
+        + p.muhltL3fL1TkTripleMu533PreFiltered555 + p.muhltL3fL1TkTripleMu533L3Filtered1055 + p.muhltL3fL1TkTripleMu533L31055DZFiltered0p2 + p.HLTEndSequence)
+    leg = p.muhltL3fL1TkSingleMu18Filtered20 + hgcIso + p.muhltIso025 + p.muhltL3crIsoL1TkSingleMu18f20TrkIso0p25
+    tau = (p.HLTLocalrecoSequence + p.HLTTICLLocalRecoSequence + p.HLTMuonsSequence + p.HLTParticleFlowSequence + p.HLTAK4PFJetsReconstruction
+        + p.hltAK4PFJetsForTaus + p.HLTPFTauHPS + p.HLTHPSDeepTauPFTauSequence + p.hltHpsSelectedPFTauLooseTauWPDeepTau + p.hltHpsPFTau27LooseTauWPDeepTau)
+    p.MUHLT_HLT_IsoMu20_eta2p1_LooseDeepTauPFTauHPS27_eta2p1_CrossL1 = cms.Path(p.HLTBeginSequence + p.hltPuppiTauTkMuon4218L1TkFilter + reco + leg + tau + p.HLTEndSequence)
+    # the muon leg alone, release and ours, so the leg is compared without the tau leg (the release one is the release path cut before the taus)
+    p.LEG_HLT_IsoMu20 = cms.Path(p.HLTBeginSequence + p.hltPuppiTauTkMuon4218L1TkFilter + p.HLTRawToDigiSequence + p.HLTLocalrecoSequence
+        + p.HLTTICLLocalRecoSequence + p.HLTTrackingSequence + p.HLTMuonsSequence + p.HLTParticleFlowSequence + p.hltParticleFlowRecHitECALUnseeded
+        + p.hltParticleFlowClusterECALUncorrectedUnseeded + p.hltParticleFlowClusterECALUnseeded + p.hltFixedGridRhoFastjetAllCaloForEGamma
+        + p.hltPhase2L3MuonCandidates + p.hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000 + p.hltPhase2L3MuonsHcalIsodR0p3dRVeto0p000
+        + p.hltPhase2L3MuonsHgcalLCIsodR0p2dRVetoEM0p00dRVetoHad0p02minEEM0p00minEHad0p00 + p.hltL3fL1TkSingleMu18Filtered20
+        + p.hltL3crIsoL1TkSingleMu22EcalIso0p41 + p.hltL3crIsoL1TkSingleMu22HcalIso0p40 + p.hltL3crIsoL1TkSingleMu22HgcalIso4p70
+        + p.HLTPhase2L3MuonGeneralTracksSequence + p.hltPhase2L3MuonsTrkIsoRegionalNewdR0p3dRVeto0p005dz0p25dr0p20ChisqInfPtMin0p0Cut0p07
+        + p.hltL3crIsoL1TkSingleMu22TrkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk + p.HLTEndSequence)
+    p.MUHLT_LEG_HLT_IsoMu20 = cms.Path(p.HLTBeginSequence + p.hltPuppiTauTkMuon4218L1TkFilter + reco + leg + p.HLTEndSequence)
 MINE = ['MUHLT_' + x for x in REL]
 
 # schedule: the GT paths of the driver (Phase2L1GT* and the p* seeds), the release paths, ours
@@ -187,7 +220,7 @@ if opts.testDepthIso == 1:   # producer runs in the release IsoMu24 path right a
     process.HLT_IsoMu24_FromL1TkMuon.replace(process.hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000, process.hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000 + process.muhltDepthIsoTest)
     process.out.outputCommands += ['keep *_muhltDepthIsoTest_*_*', 'keep *_hltPhase2L3MuonsEcalIso*_*_*']
 process.outPath = cms.EndPath(process.out)
-process.schedule = cms.Schedule(*([p.muhltFixL1] + keep + [getattr(p, x) for x in REL] + [getattr(p, x) for x in MINE] + ([p.muhltFixVariants] if opts.fixVariants == 1 else []) + ([p.muhltAllEvents] if opts.type2All == 1 else []) + [p.outPath]))
+process.schedule = cms.Schedule(*([p.muhltFixL1] + keep + [getattr(p, x) for x in REL] + [getattr(p, x) for x in MINE] + ([p.LEG_HLT_IsoMu20, p.MUHLT_LEG_HLT_IsoMu20] if opts.morePaths == 1 else []) + ([p.muhltFixVariants] if opts.fixVariants == 1 else []) + ([p.muhltAllEvents] if opts.type2All == 1 else []) + [p.outPath]))
 # the GT emulation reads the GMT tracker muons; with fixL1=1 everything that names l1tTkMuonsGmt is pointed to the fixed ones
 n = []
 if opts.fixL1 == 1:
