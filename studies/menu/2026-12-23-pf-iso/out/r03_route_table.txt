@@ -1,0 +1,17 @@
+PF route state today | gen class | N | global | PF muon today | iso route, release R03 def | of which not PF today | iso route, our def | of which not PF today
+all | all | 1224 | 1188 | 1002 | 438 | 48 | 561 | 62
+all | prompt | 315 | 315 | 288 | 282 | 22 | 293 | 24
+all | nonprompt | 642 | 632 | 553 | 58 | 5 | 152 | 11
+all | nomatch | 267 | 241 | 161 | 98 | 21 | 116 | 27
+tight | all | 966 | 966 | 966 | 382 | 0 | 487 | 0
+tight | prompt | 282 | 282 | 282 | 255 | 0 | 264 | 0
+tight | nonprompt | 529 | 529 | 529 | 53 | 0 | 137 | 0
+tight | nomatch | 155 | 155 | 155 | 74 | 0 | 86 | 0
+looseonly | all | 128 | 124 | 36 | 34 | 26 | 46 | 34
+looseonly | prompt | 25 | 25 | 6 | 19 | 14 | 21 | 16
+looseonly | nonprompt | 61 | 60 | 24 | 1 | 1 | 9 | 5
+looseonly | nomatch | 42 | 39 | 6 | 14 | 11 | 16 | 13
+neither | all | 130 | 98 | 0 | 22 | 22 | 28 | 28
+neither | prompt | 8 | 8 | 0 | 8 | 8 | 8 | 8
+neither | nonprompt | 52 | 43 | 0 | 4 | 4 | 6 | 6
+neither | nomatch | 70 | 47 | 0 | 10 | 10 | 14 | 14

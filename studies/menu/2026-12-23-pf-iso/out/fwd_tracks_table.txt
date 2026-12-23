@@ -1,0 +1,11 @@
+generator muons, status 1, all 7 study B dirs, side M files | HLT general track dR<0.01 and pT within 20% | our muon (muhltGlobalMuons) dR<0.1
+pT 3-20 |eta| 0-2.0 | N 663 | track 516 | our muon 524
+pT 3-20 |eta| 2.0-2.4 | N 57 | track 53 | our muon 51
+pT 3-20 |eta| 2.4-2.8 | N 23 | track 20 | our muon 2
+pT 3-20 |eta| 2.8-3.0 | N 3 | track 3 | our muon 0
+pT 3-20 |eta| 3.0-4.0 | N 18 | track 17 | our muon 0
+pT 20+ |eta| 0-2.0 | N 313 | track 312 | our muon 305
+pT 20+ |eta| 2.0-2.4 | N 39 | track 39 | our muon 39
+pT 20+ |eta| 2.4-2.8 | N 24 | track 20 | our muon 1
+pT 20+ |eta| 2.8-3.0 | N 10 | track 10 | our muon 0
+pT 20+ |eta| 3.0-4.0 | N 48 | track 42 | our muon 0
