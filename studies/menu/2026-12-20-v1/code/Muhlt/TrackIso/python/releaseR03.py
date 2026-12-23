@@ -16,15 +16,22 @@ def apply(process, names=('muhltIso025', 'muhltIso040')):
 # "I'd go with .1 for both" (relayed by hltmenu): release R03 track sum / pT < 0.1 for IsoMu24 and IsoMu20+tau, barrel and endcap.
 # Both legs read muhltIso025 (filters muhltL3crIsoL1TkSingleMu22L3f24QTrkIso0p25, muhltL3crIsoL1TkSingleMu18f20TrkIso0p25).
 # muhltIso040 (Mu17_Mu8, cut 0.4) is left as it is: not covered by the scan and not decided.
-# The endcap HGCAL depth cut (hgcalCut 0.738 at |eta| >= 1.5) is kept as today unless dropHgcal=True: whether it stays is open for his word.
-# FIXME: with dropHgcal=True muhltHgcalIso still runs on the paths with no reader left; remove it from the sequence in the same step.
-def workingPointB(process, cut=0.1, dropHgcal=False):
+# The endcap HGCAL depth cut (hgcalCut 0.738 at |eta| >= 1.5) is dropped by default: his 12:05 PT "y" (relayed by hltmenu) to dropping it under
+# track-only isolation (his 12:0x "track only for now, revisit calo later"; data studies/iso/2026-12-22-calo-iso-design/out/hgcal_keep_5815a3c.txt).
+# muhltHgcalIso then has no reader in the menu and is removed from every HLT_ path. It stays in our diagnostic path muhltEveryEvent.
+# FIXME: its inputs (HGCAL rechit towers, tower rho) are left in place; whether another module still needs them is not checked here.
+def workingPointB(process, cut=0.1, dropHgcal=True):
     apply(process, names=('muhltIso025',))
     m = process.muhltIso025
     m.cut = cms.double(cut)
     if hasattr(m, 'hgcal'):
         if dropHgcal:
             for p in ('hgcal', 'endcapCut', 'endcapEtaMin', 'hgcalCut'): delattr(m, p)
+            if hasattr(process, 'muhltHgcalIso'):
+                for pn, pa in process.paths_().items():
+                    if pn.startswith('HLT_') and 'muhltHgcalIso' in pa.moduleNames():
+                        pa.remove(process.muhltHgcalIso)
+                        print("muhlt workingPointB: muhltHgcalIso removed from", pn)
         else:
             m.endcapCut = cms.double(cut)
     print("muhlt workingPointB: muhltIso025 releaseR03 cut %g, endcap %s" % (cut, "track only" if not hasattr(m, 'hgcal')

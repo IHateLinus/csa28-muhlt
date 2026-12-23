@@ -1,4 +1,9 @@
-muhlt workingPointB: muhltIso025 releaseR03 cut 0.1, endcap track < 0.1 and HGCAL depth < 0.738
+muhlt workingPointB: muhltHgcalIso removed from HLT_IsoMu24_FromL1TkMuon
+muhlt workingPointB: muhltHgcalIso removed from HLT_IsoMu20_eta2p1_LooseDeepTauPFTauHPS27_eta2p1_CrossL1
+muhlt workingPointB: muhltIso025 releaseR03 cut 0.1, endcap track only
+paths with muhltHgcalIso before: ['HLT_IsoMu20_eta2p1_LooseDeepTauPFTauHPS27_eta2p1_CrossL1', 'HLT_IsoMu24_FromL1TkMuon', 'muhltEveryEvent']
+paths with muhltHgcalIso after: ['muhltEveryEvent']
+readers of muhltHgcalIso after: []
 ===== muhltIso025 CHANGED
 cms.EDProducer("MuhltTrackIso",
     TrackExtractorPSet = cms.PSet(
@@ -19,10 +24,6 @@ cms.EDProducer("MuhltTrackIso",
     candidates = cms.InputTag("muhltL3Muons"),
     coneDR = cms.double(0.3),
     cut = cms.double(0.1),
-    endcapCut = cms.double(0.1),
-    endcapEtaMin = cms.double(1.5),
-    hgcal = cms.InputTag("muhltHgcalIso","sumSub"),
-    hgcalCut = cms.double(0.738),
     maxDz = cms.double(0.05),
     releaseR03 = cms.bool(True),
     trackPtMin = cms.double(0.8),
