@@ -1,0 +1,116 @@
+IsoMu24 barrel track R03+calo target 0.500 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0260 0.2275 prompt 378/707 bkg rejected 87/87
+IsoMu24 barrel track R03+calo target 0.600 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.1107 0.2294 prompt 467/707 bkg rejected 87/87
+IsoMu24 barrel track R03+calo target 0.700 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0498 0.2990 prompt 520/707 bkg rejected 87/87
+IsoMu24 barrel track R03+calo target 0.800 calo 'B1 veto 0.01 thr 1 k 0' cuts 0.0361 0.2672 prompt 564/707 bkg rejected 87/87
+IsoMu24 barrel track R03+calo target 0.850 calo 'B1 veto 0.01 thr 0 k 0' cuts 0.0643 0.3843 prompt 603/707 bkg rejected 87/87
+IsoMu24 barrel track R03+calo target 0.900 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0600 0.3605 prompt 630/707 bkg rejected 86/87
+IsoMu24 barrel track R03+calo target 0.930 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0931 0.4693 prompt 659/707 bkg rejected 85/87
+IsoMu24 barrel track R03+calo target 0.950 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0744 0.6509 prompt 654/707 bkg rejected 84/87
+IsoMu24 barrel track R03+calo target 0.960 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0923 0.4855 prompt 673/707 bkg rejected 83/87
+IsoMu24 barrel track R03+calo target 0.970 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0931 0.6509 prompt 675/707 bkg rejected 83/87
+IsoMu24 barrel track R03+calo target 0.980 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.1265 0.6509 prompt 688/707 bkg rejected 81/87
+IsoMu24 barrel track R03+calo target 0.990 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.1640 0.7602 prompt 694/707 bkg rejected 75/87
+IsoMu24 barrel track R03+calo target 0.995 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.3946 0.7602 prompt 700/707 bkg rejected 66/87
+IsoMu24 barrel track R03 only 0.97-even cut 0.0891 prompt 678/707 bkg rejected 82/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.500 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0000 0.2200 prompt 371/707 bkg rejected 87/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.600 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0863 0.2294 prompt 464/707 bkg rejected 87/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.700 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0000 0.3330 prompt 508/707 bkg rejected 87/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.800 calo 'B1 veto 0.01 thr 1 k 0' cuts 0.0227 0.2672 prompt 560/707 bkg rejected 87/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.850 calo 'B1 veto 0.01 thr 0 k 0' cuts 0.0291 0.4610 prompt 594/707 bkg rejected 87/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.900 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0392 0.3605 prompt 629/707 bkg rejected 85/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.930 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0840 0.4679 prompt 659/707 bkg rejected 85/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.950 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0498 0.6509 prompt 651/707 bkg rejected 83/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.960 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0572 0.5566 prompt 660/707 bkg rejected 81/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.970 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0744 0.6509 prompt 666/707 bkg rejected 81/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.980 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0923 0.7073 prompt 682/707 bkg rejected 80/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.990 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.1640 0.7602 prompt 695/707 bkg rejected 74/87
+IsoMu24 barrel track MuhltTrackIso+calo target 0.995 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.3676 0.7602 prompt 699/707 bkg rejected 59/87
+IsoMu24 barrel track MuhltTrackIso only 0.97-even cut 0.0664 prompt 669/707 bkg rejected 77/87
+IsoMu24 barrel menu today prompt 702/707 bkg rejected 57/87
+IsoMu24 endcap track R03+calo target 0.500 calo 'HGCAL depth (menu)' cuts 0.0000 0.0951 prompt 189/345 bkg rejected 21/22
+IsoMu24 endcap track R03+calo target 0.600 calo 'HGCAL depth (menu)' cuts 0.0000 0.1915 prompt 219/345 bkg rejected 21/22
+IsoMu24 endcap track R03+calo target 0.700 calo 'HGCAL depth (menu)' cuts 0.0153 0.5245 prompt 240/345 bkg rejected 21/22
+IsoMu24 endcap track R03+calo target 0.800 calo 'HGCAL depth (menu)' cuts 0.0306 0.5485 prompt 273/345 bkg rejected 21/22
+IsoMu24 endcap track R03+calo target 0.850 calo 'HGCAL depth (menu)' cuts 0.0371 0.5485 prompt 286/345 bkg rejected 21/22
+IsoMu24 endcap track R03+calo target 0.900 calo 'HGCAL depth (menu)' cuts 0.0487 0.5485 prompt 302/345 bkg rejected 21/22
+IsoMu24 endcap track R03+calo target 0.930 calo 'HGCAL depth (menu)' cuts 0.0732 0.3492 prompt 311/345 bkg rejected 21/22
+IsoMu24 endcap track R03+calo target 0.950 calo 'HGCAL depth (menu)' cuts 0.0854 0.3846 prompt 316/345 bkg rejected 21/22
+IsoMu24 endcap track R03+calo target 0.960 calo 'HGCAL depth (menu)' cuts 0.1333 0.3846 prompt 327/345 bkg rejected 21/22
+IsoMu24 endcap track R03+calo target 0.970 calo 'HGCAL depth (menu)' cuts 0.1333 0.4512 prompt 329/345 bkg rejected 21/22
+IsoMu24 endcap track R03+calo target 0.980 calo 'HGCAL depth (menu)' cuts 0.1721 0.4512 prompt 330/345 bkg rejected 19/22
+IsoMu24 endcap track R03+calo target 0.990 calo 'HGCAL depth (menu)' cuts 0.1721 0.5485 prompt 334/345 bkg rejected 19/22
+IsoMu24 endcap track R03+calo target 0.995 calo 'HGCAL depth (menu)' cuts 0.2756 0.5485 prompt 336/345 bkg rejected 18/22
+IsoMu24 endcap track R03 only 0.97-even cut 0.1005 prompt 332/345 bkg rejected 19/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.500 calo 'HGCAL depth (menu)' cuts 0.0000 0.0409 prompt 178/345 bkg rejected 21/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.600 calo 'HGCAL depth (menu)' cuts 0.0000 0.0896 prompt 216/345 bkg rejected 21/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.700 calo 'HGCAL depth (menu)' cuts 0.0000 0.1531 prompt 246/345 bkg rejected 20/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.800 calo 'HGCAL depth (menu)' cuts 0.0000 0.2518 prompt 268/345 bkg rejected 20/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.850 calo 'HGCAL depth (menu)' cuts 0.0226 0.3846 prompt 282/345 bkg rejected 20/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.900 calo 'HGCAL depth (menu)' cuts 0.0306 0.4512 prompt 295/345 bkg rejected 19/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.930 calo 'HGCAL depth (menu)' cuts 0.0407 0.3846 prompt 309/345 bkg rejected 20/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.950 calo 'HGCAL depth (menu)' cuts 0.0547 0.3846 prompt 313/345 bkg rejected 20/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.960 calo 'HGCAL depth (menu)' cuts 0.0609 0.4512 prompt 320/345 bkg rejected 19/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.970 calo 'HGCAL depth (menu)' cuts 0.0609 0.5485 prompt 324/345 bkg rejected 19/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.980 calo 'HGCAL depth (menu)' cuts 0.0715 0.5485 prompt 328/345 bkg rejected 19/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.990 calo 'HGCAL depth (menu)' cuts 0.1173 0.5485 prompt 334/345 bkg rejected 18/22
+IsoMu24 endcap track MuhltTrackIso+calo target 0.995 calo 'HGCAL depth (menu)' cuts 0.3062 0.5485 prompt 337/345 bkg rejected 16/22
+IsoMu24 endcap track MuhltTrackIso only 0.97-even cut 0.0609 prompt 328/345 bkg rejected 16/22
+IsoMu24 endcap menu today prompt 337/345 bkg rejected 16/22
+IsoMu20 barrel track R03+calo target 0.500 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0333 0.2275 prompt 409/754 bkg rejected 136/136
+IsoMu20 barrel track R03+calo target 0.600 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0508 0.2556 prompt 484/754 bkg rejected 136/136
+IsoMu20 barrel track R03+calo target 0.700 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0840 0.2939 prompt 564/754 bkg rejected 136/136
+IsoMu20 barrel track R03+calo target 0.800 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0348 0.3605 prompt 608/754 bkg rejected 135/136
+IsoMu20 barrel track R03+calo target 0.850 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0498 0.3570 prompt 643/754 bkg rejected 135/136
+IsoMu20 barrel track R03+calo target 0.900 calo 'B1 veto 0.01 thr 1 k 0' cuts 0.0695 0.3635 prompt 672/754 bkg rejected 135/136
+IsoMu20 barrel track R03+calo target 0.930 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0711 0.6695 prompt 688/754 bkg rejected 134/136
+IsoMu20 barrel track R03+calo target 0.950 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0959 0.4855 prompt 716/754 bkg rejected 132/136
+IsoMu20 barrel track R03+calo target 0.960 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0956 0.5349 prompt 718/754 bkg rejected 132/136
+IsoMu20 barrel track R03+calo target 0.970 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.1092 0.8253 prompt 729/754 bkg rejected 129/136
+IsoMu20 barrel track R03+calo target 0.980 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.1448 0.7274 prompt 736/754 bkg rejected 125/136
+IsoMu20 barrel track R03+calo target 0.990 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.1640 0.9728 prompt 742/754 bkg rejected 121/136
+IsoMu20 barrel track R03+calo target 0.995 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.3614 1.2023 prompt 749/754 bkg rejected 101/136
+IsoMu20 barrel track R03 only 0.97-even cut 0.1047 prompt 730/754 bkg rejected 128/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.500 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0255 0.2213 prompt 407/754 bkg rejected 136/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.600 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0327 0.2605 prompt 491/754 bkg rejected 136/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.700 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0000 0.3600 prompt 542/754 bkg rejected 136/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.800 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0000 0.3503 prompt 598/754 bkg rejected 134/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.850 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0144 0.5329 prompt 614/754 bkg rejected 131/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.900 calo 'B1 veto 0.01 thr 1 k 0' cuts 0.0478 0.3635 prompt 676/754 bkg rejected 133/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.930 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0478 0.6574 prompt 687/754 bkg rejected 131/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.950 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0537 0.5312 prompt 698/754 bkg rejected 128/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.960 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0600 0.5329 prompt 701/754 bkg rejected 128/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.970 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.0744 0.5349 prompt 708/754 bkg rejected 128/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.980 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.0931 0.7602 prompt 729/754 bkg rejected 127/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.990 calo 'B1 veto 0.00 thr 1 k 0' cuts 0.1265 0.9728 prompt 740/754 bkg rejected 124/136
+IsoMu20 barrel track MuhltTrackIso+calo target 0.995 calo 'B1 veto 0.00 thr 0 k 0' cuts 0.3676 0.9540 prompt 748/754 bkg rejected 93/136
+IsoMu20 barrel track MuhltTrackIso only 0.97-even cut 0.0643 prompt 711/754 bkg rejected 119/136
+IsoMu20 barrel menu today prompt 749/754 bkg rejected 92/136
+IsoMu20 endcap track R03+calo target 0.500 calo 'HGCAL depth (menu)' cuts 0.0394 0.0587 prompt 138/261 bkg rejected 34/35
+IsoMu20 endcap track R03+calo target 0.600 calo 'HGCAL depth (menu)' cuts 0.0226 0.1660 prompt 172/261 bkg rejected 34/35
+IsoMu20 endcap track R03+calo target 0.700 calo 'HGCAL depth (menu)' cuts 0.0371 0.1661 prompt 188/261 bkg rejected 34/35
+IsoMu20 endcap track R03+calo target 0.800 calo 'HGCAL depth (menu)' cuts 0.1050 0.1760 prompt 223/261 bkg rejected 34/35
+IsoMu20 endcap track R03+calo target 0.850 calo 'HGCAL depth (menu)' cuts 0.0394 0.6694 prompt 220/261 bkg rejected 34/35
+IsoMu20 endcap track R03+calo target 0.900 calo 'HGCAL depth (menu)' cuts 0.0547 0.6694 prompt 229/261 bkg rejected 34/35
+IsoMu20 endcap track R03+calo target 0.930 calo 'HGCAL depth (menu)' cuts 0.0658 0.6694 prompt 237/261 bkg rejected 34/35
+IsoMu20 endcap track R03+calo target 0.950 calo 'HGCAL depth (menu)' cuts 0.0854 0.6694 prompt 245/261 bkg rejected 34/35
+IsoMu20 endcap track R03+calo target 0.960 calo 'HGCAL depth (menu)' cuts 0.1050 0.6694 prompt 251/261 bkg rejected 34/35
+IsoMu20 endcap track R03+calo target 0.970 calo 'HGCAL depth (menu)' cuts 0.1266 0.6694 prompt 253/261 bkg rejected 34/35
+IsoMu20 endcap track R03+calo target 0.980 calo 'HGCAL depth (menu)' cuts 0.1699 0.6694 prompt 255/261 bkg rejected 31/35
+IsoMu20 endcap track R03+calo target 0.990 calo 'HGCAL depth (menu)' cuts 0.2304 0.6694 prompt 255/261 bkg rejected 31/35
+IsoMu20 endcap track R03+calo target 0.995 calo 'HGCAL depth (menu)' cuts 0.2678 0.6694 prompt 256/261 bkg rejected 30/35
+IsoMu20 endcap track R03 only 0.97-even cut 0.1266 prompt 255/261 bkg rejected 32/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.500 calo 'HGCAL depth (menu)' cuts 0.0000 0.0575 prompt 131/261 bkg rejected 33/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.600 calo 'HGCAL depth (menu)' cuts 0.0000 0.1100 prompt 162/261 bkg rejected 32/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.700 calo 'HGCAL depth (menu)' cuts 0.0000 0.1716 prompt 187/261 bkg rejected 31/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.800 calo 'HGCAL depth (menu)' cuts 0.0547 0.1760 prompt 213/261 bkg rejected 31/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.850 calo 'HGCAL depth (menu)' cuts 0.0217 0.6694 prompt 213/261 bkg rejected 31/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.900 calo 'HGCAL depth (menu)' cuts 0.0306 0.6694 prompt 224/261 bkg rejected 30/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.930 calo 'HGCAL depth (menu)' cuts 0.0639 0.3846 prompt 236/261 bkg rejected 31/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.950 calo 'HGCAL depth (menu)' cuts 0.0487 0.6694 prompt 238/261 bkg rejected 30/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.960 calo 'HGCAL depth (menu)' cuts 0.0547 0.6694 prompt 239/261 bkg rejected 30/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.970 calo 'HGCAL depth (menu)' cuts 0.0639 0.6694 prompt 245/261 bkg rejected 30/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.980 calo 'HGCAL depth (menu)' cuts 0.0724 0.6694 prompt 249/261 bkg rejected 30/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.990 calo 'HGCAL depth (menu)' cuts 0.1633 0.6694 prompt 256/261 bkg rejected 28/35
+IsoMu20 endcap track MuhltTrackIso+calo target 0.995 calo 'HGCAL depth (menu)' cuts 0.2386 0.8390 prompt 256/261 bkg rejected 22/35
+IsoMu20 endcap track MuhltTrackIso only 0.97-even cut 0.0639 prompt 247/261 bkg rejected 24/35
+IsoMu20 endcap menu today prompt 255/261 bkg rejected 27/35
