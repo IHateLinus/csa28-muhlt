@@ -22,6 +22,7 @@
 <use name="TrackingTools/TrackAssociator"/>
 <use name="RecoMuon/MuonIdentification"/>
 <use name="DataFormats/MuonDetId"/>
+<use name="TrackingTools/KalmanUpdators"/>
 <library file="*.cc" name="MuhltGlobalFitPlugins">
   <flags EDM_PLUGIN="1"/>
 </library>

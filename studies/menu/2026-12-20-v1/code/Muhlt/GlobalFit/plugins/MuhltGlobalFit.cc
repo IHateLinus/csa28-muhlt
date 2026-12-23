@@ -15,6 +15,11 @@
 //   the muons of this collection (BelongsToTrack*, Arbitrated, BestInChamber*, BestInStation*). As MuonIdProducer::fillMuonId and
 //   fillArbitrationInfo of CMSSW_20_1_0_pre5, copied. The fits above still use the segments of our own matching (unchanged).
 //   FIXME: no GEM or ME0 matches and no ME1/a duplicate cleaning (arbClean), both endcap only. chamberSearch=False keeps V3 exactly.
+// V5 (22 Dec 2026, his "fix outliyers.", relayed by hltmenu), outlierChi2 > 0: before both fits, the segments are filtered as the
+//   release standalone muon filters them (MuonTrajectoryUpdator, Granularity 0, MaxChi2 25 in hltL2MuonsFromL1TkMuon): outwards from
+//   the tracker track's outer state, a segment with chi2 above outlierChi2 against the prediction is dropped. The release global refit
+//   (GlobalMuonRefitter, MuonHitsOption 1) keeps every hit of its standalone track, so this filter is the release's only outlier step.
+//   outlierChi2=0 keeps V4 exactly.
 #include <algorithm>
 #include <cmath>
 #include <memory>
@@ -53,6 +58,8 @@
 #include "TrackingTools/TrackAssociator/interface/TrackAssociatorParameters.h"
 #include "RecoMuon/MuonIdentification/interface/MuonArbitrationMethods.h"
 #include "DataFormats/MuonDetId/interface/MuonSubdetId.h"
+#include "TrackingTools/KalmanUpdators/interface/KFUpdator.h"
+#include "TrackingTools/KalmanUpdators/interface/Chi2MeasurementEstimator.h"
 
 class MuhltGlobalFit : public edm::stream::EDProducer<> {
 public:
@@ -68,7 +75,9 @@ public:
         errScale_(p.getParameter<double>("rescaleError")),
         minMuonHits_(p.getParameter<int>("minMuonHits")),
         debug_(p.existsAs<bool>("debug") ? p.getParameter<bool>("debug") : false),
-        chamberSearch_(p.existsAs<bool>("chamberSearch") ? p.getParameter<bool>("chamberSearch") : false) {
+        chamberSearch_(p.existsAs<bool>("chamberSearch") ? p.getParameter<bool>("chamberSearch") : false),
+        outlierChi2_(p.existsAs<double>("outlierChi2") ? p.getParameter<double>("outlierChi2") : 0.) {
+    if (outlierChi2_ > 0) outlierEst_ = std::make_unique<Chi2MeasurementEstimator>(outlierChi2_);
     if (chamberSearch_) {
       auto ic = consumesCollector();
       assocPars_.loadParameters(p.getParameter<edm::ParameterSet>("TrackAssociatorParameters"), ic);
@@ -109,10 +118,10 @@ public:
     std::vector<int> saOf, glbOf;                              // muon index of each trajectory
     for (unsigned i = 0; i < mus.size(); ++i) {
       const reco::Muon& m = mus[i];
-      // muon rechits: the 1D DT hits and 2D CSC hits of the matched segments (as MuonTrackLoader::unpackHit)
-      Trajectory::ConstRecHitContainer muHits;
+      const reco::Track& tk = *m.innerTrack();
       // one segment per chamber, the one closest to the track's extrapolated position (two segments of one chamber in the same fit
       // gave chi2/ndof 13 to 12000, 22 Dec 10:37 PT, out/globalfit_result.md)
+      Trajectory::ConstRecHitContainer segHits;
       for (const auto& ch : m.matches())
         for (const auto& s : ch.segmentMatches) {
           if (&s != &ch.segmentMatches[best(ch)]) continue;
@@ -120,16 +129,8 @@ public:
           if (s.dtSegmentRef.isNonnull()) seg = &*s.dtSegmentRef;
           else if (s.cscSegmentRef.isNonnull()) seg = &*s.cscSegmentRef;
           if (seg == nullptr) continue;
-          std::vector<const TrackingRecHit*> leaves;
-          unpack(seg, leaves);
-          for (const TrackingRecHit* h : leaves)
-            if (h->isValid()) muHits.push_back(muBuilder.build(h));
+          segHits.push_back(muBuilder.build(seg));
         }
-      if ((int)muHits.size() < minMuonHits_) { ++nFewHits_; continue; }
-      const reco::Track& tk = *m.innerTrack();
-      Trajectory::ConstRecHitContainer tkHits;
-      for (auto it = tk.recHitsBegin(); it != tk.recHitsEnd(); ++it)
-        if ((*it)->isValid()) tkHits.push_back(tkBuilder.build(&**it));
       // Order the hits along the track by where their detector plane crosses the straight line from the track's vertex along its
       // direction. The 1D DT hits and strip hits carry the wire or strip centre as position, so ordering by |position| put hits of
       // one chamber out of order and the KF fit stopped at the first backward step (instrumented 22 Dec 10:28 PT, out/globalfit_result.md).
@@ -143,6 +144,43 @@ public:
         return double(n.dot(sf.position() - v) / nd);
       };
       auto byPath = [&](const auto& a, const auto& b) { return along(a) < along(b); };
+      // V5 outlier rejection (outlierChi2 > 0): the segment filter of the release standalone muon (hltL2MuonsFromL1TkMuon,
+      // MuonTrajectoryUpdator with Granularity 0, MaxChi2 25, KFUpdator): walk the segments outwards, each segment as one measurement,
+      // and drop a segment whose chi2 against the predicted state is above outlierChi2. The prediction starts from the tracker
+      // track's outer state, where the release starts from its L1-seeded standalone state.
+      if (outlierChi2_ > 0) {
+        std::sort(segHits.begin(), segHits.end(), byPath);
+        Trajectory::ConstRecHitContainer kept;
+        TrajectoryStateOnSurface cur = trajectoryStateTransform::outerStateOnSurface(tk, geom, field);
+        for (const auto& sh : segHits) {
+          ++nSegIn_;
+          TrajectoryStateOnSurface pred = cur.isValid() ? prop->propagate(cur, sh->det()->surface()) : TrajectoryStateOnSurface();
+          if (!pred.isValid()) {  // FIXME: segment kept unjudged when the propagation fails (counted in the summary)
+            ++nSegPropFail_;
+            kept.push_back(sh);
+            continue;
+          }
+          const auto c = outlierEst_->estimate(pred, *sh);
+          if (!c.first) { ++nSegRejected_; continue; }
+          const TrajectoryStateOnSurface upd = kfUpdator_.update(pred, *sh);
+          if (!upd.isValid()) { ++nSegUpdFail_; continue; }  // as MuonTrajectoryUpdator: the hit is skipped, the state reverts
+          cur = upd;
+          kept.push_back(sh);
+        }
+        segHits.swap(kept);
+      }
+      // muon rechits: the 1D DT hits and 2D CSC hits of the kept segments (as MuonTrackLoader::unpackHit)
+      Trajectory::ConstRecHitContainer muHits;
+      for (const auto& sh : segHits) {
+        std::vector<const TrackingRecHit*> leaves;
+        unpack(sh->hit(), leaves);
+        for (const TrackingRecHit* h : leaves)
+          if (h->isValid()) muHits.push_back(muBuilder.build(h));
+      }
+      if ((int)muHits.size() < minMuonHits_) { ++nFewHits_; continue; }
+      Trajectory::ConstRecHitContainer tkHits;
+      for (auto it = tk.recHitsBegin(); it != tk.recHitsEnd(); ++it)
+        if ((*it)->isValid()) tkHits.push_back(tkBuilder.build(&**it));
       std::sort(muHits.begin(), muHits.end(), byPath);
       std::sort(tkHits.begin(), tkHits.end(), byPath);
       // standalone: muon hits only, from the tracker track's outer state
@@ -220,7 +258,9 @@ public:
                                     << "; standalone fit failed " << nSaFail_ << ", combined fit failed " << nGlbFail_
                                     << "; events with a track dropped by the loader " << nSkippedByLoader_
                                     << "; chamber search " << (chamberSearch_ ? "on" : "off") << ", chambers with a segment " << nChSearch_
-                                    << ", arbitrated chambers " << nChArb_;
+                                    << ", arbitrated chambers " << nChArb_ << "; outlier chi2 cut " << outlierChi2_
+                                    << ", segments judged " << nSegIn_ << ", rejected " << nSegRejected_ << ", kept unjudged (propagation failed) "
+                                    << nSegPropFail_ << ", dropped (update failed) " << nSegUpdFail_;
   }
 
 private:
@@ -376,6 +416,10 @@ private:
   int minMuonHits_;
   bool debug_;
   bool chamberSearch_;
+  double outlierChi2_;
+  std::unique_ptr<Chi2MeasurementEstimator> outlierEst_;
+  KFUpdator kfUpdator_;
+  unsigned long nSegIn_ = 0, nSegRejected_ = 0, nSegPropFail_ = 0, nSegUpdFail_ = 0;
   TrackDetectorAssociator assoc_;
   TrackAssociatorParameters assocPars_;
   edm::ESGetToken<Propagator, TrackingComponentsRecord> assocPropToken_;
