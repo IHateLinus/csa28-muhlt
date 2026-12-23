@@ -74,6 +74,9 @@ Every choice marked [his] is open for him. Nothing here is a result.
    - Rate on MinBias and TTbar, with intervals.
    - The same for the IsoMu20 leg.
 4. A blind recompute of the chosen point before it goes to him as a result.
+- Step 1 status, 22 Dec 21:57 PT, NOT CHECKED by a second reader.
+  - HCAL: a python recompute from the stored clusters equals the release map for 127 of 127 muons. 35 of them are nonzero, all in the barrel. The largest difference is 0. Code code/check_release_hcaliso.py, output out/check_release_hcaliso.txt, on the ZMM file of menu-v1/jobs/repro2-zmm-fix0.
+  - ECAL: our MuhltHgcalDepthIso with the release cone equalled the release ECAL isolation for 84 of 84 muons (22 Dec 09:57, studies/menu/2026-12-20-v1/out/check_depthiso_ebc5137.txt).
 - Size: 4 samples, a few files each, one-thread jobs, under 20 jobs in all, plus the python analysis. Its go comes with the plan.
 
 ## Questions for hgcal (endcap), to be sent as message text
