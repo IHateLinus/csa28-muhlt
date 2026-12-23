@@ -32,7 +32,7 @@ How the other muon fields compare.
 - segmentCompatibility uses the matches and the arbitration bits. Ours are filled as the release fills them, within the FIXME above.
 - Calo energy (fillEnergy) and global track quality (fillGlobalTrackQuality) are False in the release HLT too. Neither is set by us.
 - nTrackerHits <= 12 fails TrackerTight below |eta| 2.3 (PFMuonAlgo.cc 180-183). 83 of our muons fail there.
-  - [I] It is a Run-2 number. The Phase-2 tracker gives about 10 to 14 hits to a barrel track, so a good track can fail it.
+  - Withdrawn 08:10: my guess here that this is a Run-2 number. Prompt muons have 13 to 26 hits, and the cut loses 2 of 311 (PLAN_calocompat.md section 5).
   - This is the "track failures" point.
 
 ## 2. Which PF muon criteria make sense for HLT muons, and how PF could take them [P], his choice
