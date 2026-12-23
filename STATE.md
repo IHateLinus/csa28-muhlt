@@ -334,3 +334,9 @@ Type 2 study code to port (studies/io-match/):
 First step: write every table above to text (or a cfi) the C++ can read, then validate muon by muon against the python on the same events.
 Lessons today: read the clock in the same command that writes a time; never write an id (commit, file) before reading it; read the release code before saying what the release does (the "release refitter rejects outliers" error).
 - 22 Dec 18:12 PT: blind recompute CHECKED the V5 same-muons PF table exactly (reviews/check-v5-pf-2026-12-22). Barrel 701 = 701 of 845 (discordant 2 and 2, McNemar p = 1.0), endcap 745 = 745 of 747. CPU numbers not part of the check. This session stops here; the fresh session starts from the HANDOFF section above.
+
+## Session of 22 Dec from 18:17 PT (type 2)
+- 18:19 PT: type 2 tables exported, read back exact; plan studies/menu/2026-12-22-type2/PLAN.md (commit 5d512e3).
+- Relayed by the master 18:22 PT, his words (time not read): "yes to muhlt plan, go with first build". A, B, C of PLAN.md agreed: type 2 inside MuhltPromptMuons (off by default, per-muon type), muon-by-muon check against the python in plain pre5, then ZMM PF test in 52259. Go for the first build only (new plain-pre5 area, scram -j 4). The menu-v1-52259 rebuild goes back to him via the master after the check.
+- Master's standing rules (18:17 PT): all our jobs at most 32 threads; a measurement job of at most 4 threads and 1 hour goes ahead; builds and more than 10 jobs go to him first via the master; messages to it at most 5 lines.
+- Recorded 18:23 PT.

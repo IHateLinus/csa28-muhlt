@@ -1,4 +1,4 @@
-# Type 2 in the menu code, plan (22 Dec 2026, written about 18:30 PT)
+# Type 2 in the menu code, plan (22 Dec 2026, written 18:19 PT)
 His order (via the master 14:0x PT, his words 18:10 and 18:16 PT): port type 2, then type 3. No release L2 modules as stand-ins.
 Type 2 = DESIGN.md item 2: L1 standalone muon, standalone fit with the beam spot on the segments left by type 1, then the HLT track, search windows twice the 98% ones, track pT, a standalone without a track is not used (rule B).
 
