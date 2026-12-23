@@ -1,5 +1,6 @@
 import FWCore.ParameterSet.Config as cms
 from HLTrigger.Configuration.HLT_75e33.modules.hltPhase2L3MuonsNoID_cfi import hltPhase2L3MuonsNoID as _rel
+from RecoMuon.MuonIsolationProducers.trackExtractorBlocks_cff import MIsoTrackExtractorBlock as _isoTrk
 
 # muhlt global fit (MuhltGlobalFit V5), for the HLT menu. 22 Dec 2026, step A of studies/menu/2026-12-22-l3-gaps/PLAN.md.
 # Reads muhltL3Muons, adds standalone and global fits, the release's chamber search and arbitration (V4, chamberSearch) and the release
@@ -36,4 +37,9 @@ muhltGlobalMuons = cms.EDProducer('MuhltGlobalFit',
     maxAbsPullX = cms.double(_rel.maxAbsPullX.value()),
     maxAbsDy = cms.double(_rel.maxAbsDy.value()),
     maxAbsPullY = cms.double(_rel.maxAbsPullY.value()),
+    # V6 (23 Dec 2026, his "yes, release isolation, no cut on pileup muons." 06:45 PT): isolationR03/R05 track sums for PF's isolated route.
+    # The release offline definition (MuonIdProducer TrackExtractorPSet = MIsoTrackExtractorBlock: |dz| < 0.2 cm, |dxy(beam spot)| < 0.1 cm,
+    # no pT minimum, veto dR < 0.01), on the HLT tracks and beam spot. Off until his go on the PF test.
+    fillIsolation = cms.bool(False),
+    TrackExtractorPSet = _isoTrk.clone(inputTrackCollection = cms.InputTag('hltGeneralTracks'), BeamSpotLabel = cms.InputTag('hltOnlineBeamSpot')),
 )

@@ -94,3 +94,26 @@ What covering it would take, from the simplest step up:
   - This is a design question for L1 and for the menu, beyond our module.
 - **Above 2.8.** Only a track with an HGCAL MIP signature can serve. That would be a new object.
 - **First step [P], offline and cheap.** Count how many study B events have ME0 segments near the 2.4-2.8 generator muons, and whether any L1 standalone muon is there. The study B files store neither, so this needs a small cmsRun job, which needs his go.
+
+## 3. Decision and the code (23 Dec 2026)
+His words, 06:45 PT, relayed by the master: "yes, release isolation, no cut on pileup muons."
+
+**Code, V6 of MuhltGlobalFit.** It is in studies/menu/2026-12-20-v1/code/Muhlt/GlobalFit, the copy the master's build takes. It has not been built or run.
+- The option is fillIsolation, False by default. With False the output is V5 exactly.
+- With True, the module makes the release's own TrackExtractor through the IsoDepositExtractor factory, with the same call as MuonIdProducer. It reads TrackExtractorPSet, which is MIsoTrackExtractorBlock with hltGeneralTracks and hltOnlineBeamSpot.
+- For every output muon it fills the R03 and R05 sumPt, nTracks and trackerVetoPt, on the inner track, as MuonIdProducer::fillMuonIsolation does. setIsolation then sets isIsolationValid.
+- The calorimeter fields stay 0, with a FIXME. PF reads only sumPt.
+- The end-of-job summary line gives the number of muons with isolation filled.
+- The BuildFile gains PhysicsTools/IsolationAlgos and DataFormats/RecoCandidate. The cfi loads in python.
+
+**Build [P].** The master copies the 3 files into demo-dev and builds Muhlt/GlobalFit. That is one package, a few minutes.
+
+**PF test [P].**
+- Run study B side M again with fillIsolation True, on the same 7 inputs and events as studyB-5744401.
+  - ZMM 82 + 81 events, TTbar 3 x 100, QCD50 300, QCD80 300.
+  - 7 jobs, 1 thread each, run together, so 7 threads and about 35 GB (4.9 GB per job measured).
+  - About 26 minutes for the QCD jobs and 7-9 minutes for the rest, from the study B logs.
+- The comparison is against the existing side M outputs (isolation off). Same events, one change.
+  - Per-muon check: the module's R03 sumPt against my offline sums (code/r03_iso.py, same definition).
+  - PF muons by generator class, off against on, against the offline estimate: +48 (22 prompt, 5 non-prompt, 21 no match).
+  - Jets, MET and taus, off against on, with ana_studyB.py.

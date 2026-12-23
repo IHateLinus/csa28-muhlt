@@ -20,6 +20,12 @@
 //   the tracker track's outer state, a segment with chi2 above outlierChi2 against the prediction is dropped. The release global refit
 //   (GlobalMuonRefitter, MuonHitsOption 1) keeps every hit of its standalone track, so this filter is the release's only outlier step.
 //   outlierChi2=0 keeps V4 exactly.
+// V6 (23 Dec 2026, his "yes, release isolation, no cut on pileup muons." 06:45 PT, relayed by hltmenu), fillIsolation=True: the output
+//   muons get isolationR03 and isolationR05 (sumPt, nTracks, trackerVetoPt) and isIsolationValid, so PF's isolated-muon route
+//   (PFMuonAlgo::isIsolatedMuon) can open. The track deposit is the release's own TrackExtractor, made through the IsoDepositExtractor
+//   factory from TrackExtractorPSet and filled as MuonIdProducer::fillMuonIsolation does (CMSSW_20_1_0_pre5), on the muon's inner track.
+//   FIXME: the calorimeter fields (emEt, hadEt, hoEt) and nJets stay 0; PF's isolated route reads only sumPt.
+//   fillIsolation=False (default) keeps V5 exactly. Offline estimate: studies/menu/2026-12-23-pf-iso/NOTE.md.
 #include <algorithm>
 #include <cmath>
 #include <memory>
@@ -60,6 +66,9 @@
 #include "DataFormats/MuonDetId/interface/MuonSubdetId.h"
 #include "TrackingTools/KalmanUpdators/interface/KFUpdator.h"
 #include "TrackingTools/KalmanUpdators/interface/Chi2MeasurementEstimator.h"
+#include "PhysicsTools/IsolationAlgos/interface/IsoDepositExtractor.h"
+#include "PhysicsTools/IsolationAlgos/interface/IsoDepositExtractorFactory.h"
+#include "DataFormats/MuonReco/interface/MuonIsolation.h"
 
 class MuhltGlobalFit : public edm::stream::EDProducer<> {
 public:
@@ -76,7 +85,12 @@ public:
         minMuonHits_(p.getParameter<int>("minMuonHits")),
         debug_(p.existsAs<bool>("debug") ? p.getParameter<bool>("debug") : false),
         chamberSearch_(p.existsAs<bool>("chamberSearch") ? p.getParameter<bool>("chamberSearch") : false),
-        outlierChi2_(p.existsAs<double>("outlierChi2") ? p.getParameter<double>("outlierChi2") : 0.) {
+        outlierChi2_(p.existsAs<double>("outlierChi2") ? p.getParameter<double>("outlierChi2") : 0.),
+        fillIsolation_(p.existsAs<bool>("fillIsolation") ? p.getParameter<bool>("fillIsolation") : false) {
+    if (fillIsolation_) {  // V6: the release track deposit (MuonIdProducer constructor, same factory call)
+      const edm::ParameterSet& tp = p.getParameter<edm::ParameterSet>("TrackExtractorPSet");
+      isoTrack_ = IsoDepositExtractorFactory::get()->create(tp.getParameter<std::string>("ComponentName"), tp, consumesCollector());
+    }
     if (outlierChi2_ > 0) outlierEst_ = std::make_unique<Chi2MeasurementEstimator>(outlierChi2_);
     if (chamberSearch_) {
       auto ic = consumesCollector();
@@ -247,6 +261,21 @@ public:
       arbitrate(*out);
       for (const auto& m : *out) nChArb_ += m.numberOfMatches(reco::Muon::SegmentAndTrackArbitration);
     }
+    if (fillIsolation_) {  // V6: as MuonIdProducer::fillMuonIsolation, track part, on the inner track (every muon here has one)
+      for (auto& m : *out) {
+        const reco::IsoDeposit dep = isoTrack_->deposit(e, es, *m.innerTrack());
+        reco::MuonIsolation r03, r05;
+        r03.sumPt = dep.depositWithin(0.3);
+        r03.nTracks = dep.depositAndCountWithin(0.3).second;
+        r03.trackerVetoPt = dep.candEnergy();
+        r05.sumPt = dep.depositWithin(0.5);
+        r05.nTracks = dep.depositAndCountWithin(0.5).second;
+        r05.trackerVetoPt = dep.candEnergy();
+        m.setIsolation(r03, r05);
+        ++nIso_;
+        nIsoRel01_ += (r03.sumPt < 0.1 * m.pt());
+      }
+    }
     for (int x : glbTk) nGlb_ += (x >= 0);
     for (int x : saTk) nSa_ += (x >= 0);
     e.put(std::move(out));
@@ -260,7 +289,8 @@ public:
                                     << "; chamber search " << (chamberSearch_ ? "on" : "off") << ", chambers with a segment " << nChSearch_
                                     << ", arbitrated chambers " << nChArb_ << "; outlier chi2 cut " << outlierChi2_
                                     << ", segments judged " << nSegIn_ << ", rejected " << nSegRejected_ << ", kept unjudged (propagation failed) "
-                                    << nSegPropFail_ << ", dropped (update failed) " << nSegUpdFail_;
+                                    << nSegPropFail_ << ", dropped (update failed) " << nSegUpdFail_
+                                    << "; isolation " << (fillIsolation_ ? "filled" : "off") << " for " << nIso_ << " muons, R03 sumPt / muon pT < 0.1 for " << nIsoRel01_;
   }
 
 private:
@@ -417,6 +447,9 @@ private:
   bool debug_;
   bool chamberSearch_;
   double outlierChi2_;
+  bool fillIsolation_;                                                   // V6
+  std::unique_ptr<reco::isodeposit::IsoDepositExtractor> isoTrack_;     // V6
+  unsigned long nIso_ = 0, nIsoRel01_ = 0;                               // V6 summary
   std::unique_ptr<Chi2MeasurementEstimator> outlierEst_;
   KFUpdator kfUpdator_;
   unsigned long nSegIn_ = 0, nSegRejected_ = 0, nSegPropFail_ = 0, nSegUpdFail_ = 0;

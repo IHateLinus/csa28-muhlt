@@ -362,3 +362,4 @@ Lessons today: read the clock in the same command that writes a time; never writ
 - Notes on both items: studies/menu/2026-12-23-pf-iso/NOTE.md. Offline reads only, NOT CHECKED.
   - R03 isolation: the plan needs his choice of definition. I recommend the release offline one. With it, 48 muons would become PF muons, 22 of them prompt.
   - |eta| > 2.4: by design in both menus. L1 stops at 2.4, and ME0 is not used in the HLT. A small ME0 and L1 job is proposed and needs his go.
+- His words, 06:45 PT, relayed by the master: "yes, release isolation, no cut on pileup muons." MuhltGlobalFit V6 is written in the repo copy (fillIsolation, off by default). It is not built. The build and a 7-job PF test (NOTE.md section 3) wait on his go through the master.
