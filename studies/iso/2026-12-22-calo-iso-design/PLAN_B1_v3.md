@@ -114,3 +114,6 @@ The derivation is on even events and the evaluation on odd events.
 7. Cone 0.3 for all three variables, as in the release and our track isolation.
 8. The even/odd split for the derivation.
 9. The track variable: R03 with the release definition (vz 0.2 cm, no pT minimum), which differs from the paths' MuhltTrackIso (dz 0.05 cm, pT > 0.8). Scan both?
+   - Decided 07:17 PT, his words relayed by the master: "yes, keep the seven and scan both".
+   - Choices 2-8 stay as written.
+   - Both track definitions are scanned, alone and combined with B1. Both are computed offline from the stored hltGeneralTracks.
