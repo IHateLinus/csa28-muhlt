@@ -83,6 +83,13 @@ Every choice marked [his] is open for him. Nothing here is a result.
 4. Does the hgcal tower rho exclude anything around muons? Our 21 Dec setting is "exclude empty".
 5. Is any change planned to hltTopclusPFClusters or the tower map that would move our cut 0.738?
 
+## hgcal's answers (message 22 Dec about 21:45 PT, from their records, no jobs, not checked; details in their area, not opened by muhlt)
+1. v1 is outdated. v2 moved HAD2 to start at CE-H layer 8 (v1 used 13). v3-61e32d021dd = v2 + tower rho, "Use this one". Our menu build area (menu-v1-type2-pre5) already builds v3-61e32d021dd, and menu_cfg sets layer 8.
+2. Per-depth PFCluster collections EM1, EM2, HAD1, HAD2 exist, and any cone can be summed. No per-point or along-track producer. Towers are 7 eta x 12 phi, too coarse for a deposit. So the endcap deposit would be a small cone sum of clusters around the propagated position.
+3. Whether a muon MIP is above noise per depth at PU200, and whether a MIP forms a TOPCLUS cluster at all, is not known yet (never measured on muons). The endcap deposit variable needs that measurement first.
+4. The rho exclude is empty by his 21 Dec decision. excludeDR 0.4 exists if set.
+5. The digi plugin gives identical output. Their R2 touches PF candidates only. Their growth scan would change the clusters if adopted (undecided). The effect on our 0.738 cut is not known yet.
+
 ## Open for him
 - Barrel inputs: B1 (release clusters) or B2 (towers).
 - The target prompt efficiency of the joint barrel cut.
