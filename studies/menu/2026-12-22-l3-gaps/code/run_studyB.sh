@@ -28,5 +28,13 @@ one() {  # $1 name, $2 maxEvents, $3 input, $4 side
   echo "$(date) RUN END rc=$?" >> job.log; echo "$1 $4 done"
 }
 export -f one; export OUT PSET
-while read n m f; do echo "$n $m $f R"; echo "$n $m $f M"; done < $OUT/inputs.txt | xargs -P $NP -L 1 bash -c 'one "$0" "$1" "$2" "$3"'
+# Shared gate (the HLT menu session, 22 Dec 22:15 PT): before each job, all yagil cmsRun threads (threads= argument, else nlwp) plus this
+# job's 1 must stay within 32, else wait 2 min and retry. NP still caps this script's own jobs.
+used() { ps -u yagil -o nlwp=,args= | awk '$2 ~ /cmsRun$/ || $2 == "cmsRun" {t=$1; for(i=3;i<=NF;i++) if($i ~ /^threads=/){split($i,a,"="); t=a[2]} s+=t} END{print s+0}'; }
+while read n m f; do for side in R M; do
+  while [ $(( $(used) + 1 )) -gt 32 ] || [ $(jobs -rp | wc -l) -ge $NP ]; do sleep 120; done
+  echo "$(date +%H:%M:%S) start $n $side, yagil cmsRun threads before $(used)"; one $n $m $f $side &
+  sleep 5
+done; done < $OUT/inputs.txt
+wait
 echo "$(date) ALL DONE"
