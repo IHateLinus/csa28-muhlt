@@ -1,0 +1,2 @@
+455 genPt   37.1 genEta -1.122 chambers 3 | ours chi2/ndof   10.27 validMuHits  24 validTkHits  15 | release no global track
+3242 genPt   42.3 genEta +0.978 chambers 3 | ours chi2/ndof   11.04 validMuHits  18 validTkHits  13 | release no global track

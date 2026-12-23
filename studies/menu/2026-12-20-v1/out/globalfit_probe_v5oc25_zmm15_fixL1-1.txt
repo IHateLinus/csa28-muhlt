@@ -1,0 +1,102 @@
+
+hltPhase2L3Muons
+  barrel |eta|<1.2: generator muons 882, collection absent 9, matched 849
+    PF muon (isMuon)                               704 of 849  (83%)
+    PF loose muon (isLooseMuon)                    708 of 849  (83%)
+    GlobalTight                                    704 of 849  (83%)
+    TrackerTight                                     0 of 849  (0%)
+    Isolated                                         0 of 849  (0%)
+    GlobalLoose                                    708 of 849  (83%)
+    TrackerLoose                                     0 of 849  (0%)
+    TrackerTight part: tracker hits > 12           834 of 849  (98%)
+    TrackerTight part: AllArbitrated               849 of 849  (100%)
+    TrackerTight part: TM2DCompatibilityTight        0 of 849  (0%)
+    TrackerTight part: ptError/pt < 0.10           849 of 849  (100%)
+    Phase2Muon flag set                            849 of 849  (100%)
+    failing PF muon (isMuon): 145, by number of arbitrated chambers 1: 9, 2: 134, 3: 2
+    failing PF loose muon (isLooseMuon): 141, by number of arbitrated chambers 1: 9, 2: 33, 3: 58, 4: 40, 5: 1
+    failing GlobalTight: 145, by number of arbitrated chambers 1: 9, 2: 134, 3: 2
+  endcap 1.2-2.4: generator muons 787, collection absent 15, matched 750
+    PF muon (isMuon)                               747 of 750  (100%)
+    PF loose muon (isLooseMuon)                    667 of 750  (89%)
+    GlobalTight                                    732 of 750  (98%)
+    TrackerTight                                   515 of 750  (69%)
+    Isolated                                         0 of 750  (0%)
+    GlobalLoose                                    667 of 750  (89%)
+    TrackerLoose                                     1 of 750  (0%)
+    TrackerTight part: tracker hits > 12           741 of 750  (99%)
+    TrackerTight part: AllArbitrated               750 of 750  (100%)
+    TrackerTight part: TM2DCompatibilityTight      517 of 750  (69%)
+    TrackerTight part: ptError/pt < 0.10           750 of 750  (100%)
+    Phase2Muon flag set                            750 of 750  (100%)
+    failing PF muon (isMuon): 3, by number of arbitrated chambers 2: 3
+    failing PF loose muon (isLooseMuon): 83, by number of arbitrated chambers 2: 3, 3: 14, 4: 53, 5: 4, 6: 1, 7: 5, 8: 3
+    failing GlobalTight: 18, by number of arbitrated chambers 2: 3, 3: 3, 4: 12
+
+muhltL3Muons
+  barrel |eta|<1.2: generator muons 882, collection absent 9, matched 867
+    PF muon (isMuon)                                 0 of 867  (0%)
+    PF loose muon (isLooseMuon)                      0 of 867  (0%)
+    GlobalTight                                      0 of 867  (0%)
+    TrackerTight                                     0 of 867  (0%)
+    Isolated                                         0 of 867  (0%)
+    GlobalLoose                                      0 of 867  (0%)
+    TrackerLoose                                     0 of 867  (0%)
+    TrackerTight part: tracker hits > 12           833 of 867  (96%)
+    TrackerTight part: AllArbitrated                 0 of 867  (0%)
+    TrackerTight part: TM2DCompatibilityTight        0 of 867  (0%)
+    TrackerTight part: ptError/pt < 0.10           867 of 867  (100%)
+    Phase2Muon flag set                              0 of 867  (0%)
+    failing PF muon (isMuon): 867, by number of arbitrated chambers 0: 867
+    failing PF loose muon (isLooseMuon): 867, by number of arbitrated chambers 0: 867
+    failing GlobalTight: 867, by number of arbitrated chambers 0: 867
+  endcap 1.2-2.4: generator muons 787, collection absent 15, matched 769
+    PF muon (isMuon)                                 0 of 769  (0%)
+    PF loose muon (isLooseMuon)                      0 of 769  (0%)
+    GlobalTight                                      0 of 769  (0%)
+    TrackerTight                                     0 of 769  (0%)
+    Isolated                                         0 of 769  (0%)
+    GlobalLoose                                      0 of 769  (0%)
+    TrackerLoose                                     0 of 769  (0%)
+    TrackerTight part: tracker hits > 12           760 of 769  (99%)
+    TrackerTight part: AllArbitrated                 0 of 769  (0%)
+    TrackerTight part: TM2DCompatibilityTight        0 of 769  (0%)
+    TrackerTight part: ptError/pt < 0.10           768 of 769  (100%)
+    Phase2Muon flag set                              0 of 769  (0%)
+    failing PF muon (isMuon): 769, by number of arbitrated chambers 0: 769
+    failing PF loose muon (isLooseMuon): 769, by number of arbitrated chambers 0: 769
+    failing GlobalTight: 769, by number of arbitrated chambers 0: 769
+
+muhltGlobalMuons
+  barrel |eta|<1.2: generator muons 882, collection absent 9, matched 867
+    PF muon (isMuon)                               719 of 867  (83%)
+    PF loose muon (isLooseMuon)                    715 of 867  (82%)
+    GlobalTight                                    719 of 867  (83%)
+    TrackerTight                                     0 of 867  (0%)
+    Isolated                                         0 of 867  (0%)
+    GlobalLoose                                    715 of 867  (82%)
+    TrackerLoose                                     0 of 867  (0%)
+    TrackerTight part: tracker hits > 12           833 of 867  (96%)
+    TrackerTight part: AllArbitrated               867 of 867  (100%)
+    TrackerTight part: TM2DCompatibilityTight        0 of 867  (0%)
+    TrackerTight part: ptError/pt < 0.10           867 of 867  (100%)
+    Phase2Muon flag set                            867 of 867  (100%)
+    failing PF muon (isMuon): 148, by number of arbitrated chambers 1: 8, 2: 138, 3: 2
+    failing PF loose muon (isLooseMuon): 152, by number of arbitrated chambers 1: 8, 2: 42, 3: 61, 4: 40, 5: 1
+    failing GlobalTight: 148, by number of arbitrated chambers 1: 8, 2: 138, 3: 2
+  endcap 1.2-2.4: generator muons 787, collection absent 15, matched 769
+    PF muon (isMuon)                               767 of 769  (100%)
+    PF loose muon (isLooseMuon)                    704 of 769  (92%)
+    GlobalTight                                    767 of 769  (100%)
+    TrackerTight                                   528 of 769  (69%)
+    Isolated                                         0 of 769  (0%)
+    GlobalLoose                                    704 of 769  (92%)
+    TrackerLoose                                     1 of 769  (0%)
+    TrackerTight part: tracker hits > 12           760 of 769  (99%)
+    TrackerTight part: AllArbitrated               769 of 769  (100%)
+    TrackerTight part: TM2DCompatibilityTight      532 of 769  (69%)
+    TrackerTight part: ptError/pt < 0.10           768 of 769  (100%)
+    Phase2Muon flag set                            769 of 769  (100%)
+    failing PF muon (isMuon): 2, by number of arbitrated chambers 2: 2
+    failing PF loose muon (isLooseMuon): 65, by number of arbitrated chambers 2: 2, 3: 12, 4: 44, 5: 5, 6: 1, 7: 1
+    failing GlobalTight: 2, by number of arbitrated chambers 2: 2

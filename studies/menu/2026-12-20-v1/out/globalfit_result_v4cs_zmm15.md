@@ -22,3 +22,6 @@ The 23 barrel muons PF accepts only for the release all have 3 or 4 chambers and
 normalized chi2 from 10.15 to 1492 (cut 10), with 16 to 44 valid muon hits (out/fail_glb_v4cs_barrel.txt). 11 are below 15, 6 above 30.
 The release's global tracks are not in the output, so their chi2 is not compared here.
 Our combined fit has no outlier rejection (KF fitter alone). The release's L3 global fit (GlobalMuonRefitter in L3MuonProducer) has.
+
+Correction, 22 Dec 17:44 PT: the release's global refit has no outlier rejection (GlobalMuonRefitter, MuonHitsOption 1, keeps every hit).
+The release rejects outliers in its standalone muon (MuonTrajectoryUpdator, MaxChi2 25). See globalfit_result_v5oc25_zmm15.md.
