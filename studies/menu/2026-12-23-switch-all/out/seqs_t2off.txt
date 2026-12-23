@@ -1,0 +1,8 @@
+SEQ HLTMuonsSequence has L3Muons  | n modules 47
+SEQ HLTPhase2L3MuonGeneralTracksSequence  has MuonRegions | n modules 22
+SEQ HLTPhase2L3MuonsSequence has L3Muons  | n modules 7
+AK4 path: cms.Path(process.HLTBeginSequence+process.hltL1SeedsForPuppiJetFilter+process.HLTRawToDigiSequence+process.HLTLocalrecoSequence+process.HLTTICLLocalRecoSequence+process.HLTTrackingSequence+process.HLTMuonsSequence+process.HLTParticleFlowSequence+process.HLTAK4PFPuppiJetsReconstruction+process.hltSingleAK4PFPuppiJet520+process.HLTEndSequence)
+
+RUNS hltPhase2L3MuonPixelTracksAndHighPtTripletTrackingRegions 0
+RUNS hltPhase2L3MuonGeneralTracks 0
+RUNS hltPhase2L3Muons 13
