@@ -3,6 +3,7 @@
 <use name="DataFormats/TrackReco"/>
 <use name="DataFormats/RecoCandidate"/>
 <use name="DataFormats/Common"/>
+<use name="PhysicsTools/IsolationAlgos"/>
 <library file="*.cc" name="MuhltTrackIsoPlugins">
   <flags EDM_PLUGIN="1"/>
 </library>

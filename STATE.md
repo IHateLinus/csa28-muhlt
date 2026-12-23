@@ -381,3 +381,4 @@ Lessons today: read the clock in the same command that writes a time; never writ
 - B1 scan done 08:05 (NOT CHECKED): out/b1_scan_5815a3c.md. Open for him: a blind recompute, the end-to-end step, and the working point.
 - 08:25 PT, his words relayed by the master: "yes, type 2 off". [D] The 7 calo compatibility test jobs run with type 2 off, so only the calo compatibility changes against the isotest reference. Start after the master says "build done".
 - 08:54 calo compatibility test done, 7/7 exit 0 (NOT CHECKED): out/calocompat/RESULT_15a55ac.md. Open for him: whether V7 stays on.
+- 08:55 PT, his words relayed by the master: "yes, prepare it, working point after rates". [D] The IsoMu paths move from MuhltTrackIso (dz 0.05 cm, pT > 0.8) to the release R03 definition. Prepared 09:0x: MuhltTrackIso option releaseR03 (default False) and Muhlt/TrackIso/python/releaseR03.py apply(). No build and no jobs yet. The working point waits for the shared rate method.
