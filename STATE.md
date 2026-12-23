@@ -380,3 +380,4 @@ Lessons today: read the clock in the same command that writes a time; never writ
 - 08:14 PT, his words relayed by the master: "go for the calo compatibility build and 7 jobs". V7 pushed 08:24 (af5fda5): fillCaloCompatibility, default False. The master builds it in demo-dev, then I run run_calocompat.sh (7 one-thread jobs, isolation on). Open for him: type 2 on or off in this test. The isotest reference had type 2 off. My proposal is off, so only one thing changes.
 - B1 scan done 08:05 (NOT CHECKED): out/b1_scan_5815a3c.md. Open for him: a blind recompute, the end-to-end step, and the working point.
 - 08:25 PT, his words relayed by the master: "yes, type 2 off". [D] The 7 calo compatibility test jobs run with type 2 off, so only the calo compatibility changes against the isotest reference. Start after the master says "build done".
+- 08:54 calo compatibility test done, 7/7 exit 0 (NOT CHECKED): out/calocompat/RESULT_15a55ac.md. Open for him: whether V7 stays on.
