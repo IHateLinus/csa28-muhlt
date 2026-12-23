@@ -1,0 +1,4 @@
+IsoMu24 endcap: track only prompt 332/345 = 0.962 [0.949, 0.972] fakes 3/22 = 0.136 [0.063, 0.251] | with HGCAL < 0.738 prompt 330/345 = 0.957 [0.943, 0.967] fakes 2/22 = 0.091 [0.033, 0.198] | muons without HGCAL value 0
+   prompt lost by the HGCAL cut: 2; fakes removed: 1
+IsoMu20 endcap: track only prompt 252/261 = 0.966 [0.950, 0.977] fakes 3/35 = 0.086 [0.040, 0.162] | with HGCAL < 0.738 prompt 250/261 = 0.958 [0.942, 0.970] fakes 2/35 = 0.057 [0.020, 0.127] | muons without HGCAL value 0
+   prompt lost by the HGCAL cut: 2; fakes removed: 1
