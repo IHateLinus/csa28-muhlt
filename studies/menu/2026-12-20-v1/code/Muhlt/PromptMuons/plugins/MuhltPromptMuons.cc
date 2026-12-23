@@ -1,4 +1,5 @@
 #include <set>
+#include <iomanip>
 #include <sstream>
 // Prompt muons of our design for the menu, version 1 (20 Dec 2026). Copy of MuhltLightMatchV3 (studies/timing/2026-12-16-module-v3), changes marked V1.
 // A. Yagil 20 Dec: first menu version without standalone and GEM, drop-in for HLT_IsoMu24, Mu37_Mu27, Mu17_Mu8 (studies/menu/2026-12-20-plan/PLAN.md).
@@ -13,6 +14,11 @@
 //   muon, all off by default (defaults keep V1 exactly). gapScale: all matching cuts times gapScale at gapEtaMin <= |eta| < gapEtaMax (DT wheel 0/1 gap).
 //   maxChi2L1: chi2/ndof cut for L1-matched tracks. oneStationL1EtaMin: one station is enough with L1 at |eta| >= this value (endcap).
 // FIXME: segment arbitration flags are not set (a segment can belong to several muons), so selectors that ask for arbitrated segments find none.
+// V3 (22 Dec, plan studies/menu/2026-12-22-type2/PLAN.md, his "yes to muhlt plan"): type 2 of DESIGN.md, option type2 (default off = V2 exactly).
+//   On the segments that type-1 tracks with an L1 tracker muon leave (station rule and L1 match, before the chi2 cut, as objects.py), our standalone
+//   with the beam spot (MuhltType2.h); an L1 standalone muon at its first segment; the HLT track found in twice the 98% windows gives the muon (rule B).
+//   Product "type" per muon: 1 = with L1 tracker muon, 4 = without (two stations), 2 = type 2. Option type2Dump = file name: every standalone and
+//   its track search are written there, for the check against the python.
 // FIXME: no calorimeter energy, no quality, no standalone or global fit in the object. ID score and impact parameter not yet stored (plan module 1, next step).
 #include <algorithm>
 #include <cmath>
@@ -22,6 +28,8 @@
 #include "DataFormats/CSCRecHit/interface/CSCSegmentCollection.h"
 #include "DataFormats/DTRecHit/interface/DTRecSegment4DCollection.h"
 #include "DataFormats/L1TMuonPhase2/interface/TrackerMuon.h"
+#include "DataFormats/L1TMuonPhase2/interface/SAMuon.h"
+#include "MuhltType2.h"
 #include "DataFormats/Math/interface/deltaR.h"
 #include "DataFormats/MuonDetId/interface/CSCDetId.h"
 #include "DataFormats/MuonDetId/interface/DTChamberId.h"
@@ -58,8 +66,14 @@ public:
         debug_(p.existsAs<bool>("debug") && p.getParameter<bool>("debug")),
         gapScale_(p.existsAs<double>("gapScale") ? p.getParameter<double>("gapScale") : 1.), gapEtaMin_(p.existsAs<double>("gapEtaMin") ? p.getParameter<double>("gapEtaMin") : 0.),
         gapEtaMax_(p.existsAs<double>("gapEtaMax") ? p.getParameter<double>("gapEtaMax") : 0.), maxChi2L1_(p.existsAs<double>("maxChi2L1") ? p.getParameter<double>("maxChi2L1") : maxChi2_),
-        oneStL1EtaMin_(p.existsAs<double>("oneStationL1EtaMin") ? p.getParameter<double>("oneStationL1EtaMin") : 99.) {  // V2 options, defaults = V1  // V1. debug (21 Dec, diagnostic only): why barrel tracks above 15 GeV match no station
-    produces<reco::MuonCollection>(); produces<reco::RecoChargedCandidateCollection>(); produces<std::vector<int>>("stations"); produces<std::vector<int>>("l1");
+        oneStL1EtaMin_(p.existsAs<double>("oneStationL1EtaMin") ? p.getParameter<double>("oneStationL1EtaMin") : 99.),
+        type2_(p.existsAs<bool>("type2") && p.getParameter<bool>("type2")) {  // V2 options, defaults = V1  // V1. debug (21 Dec, diagnostic only): why barrel tracks above 15 GeV match no station
+    produces<reco::MuonCollection>(); produces<reco::RecoChargedCandidateCollection>(); produces<std::vector<int>>("stations"); produces<std::vector<int>>("l1"); produces<std::vector<int>>("type");
+    if (type2_) {  // V3
+      t2_.read(p.getParameter<std::string>("type2Tables"));
+      for (const auto& t : p.getParameter<std::vector<edm::InputTag>>("l1SaMuons")) sa_.push_back(consumes<l1t::SAMuonCollection>(t));
+      if (p.existsAs<std::string>("type2Dump") && !p.getParameter<std::string>("type2Dump").empty()) dump_.open(p.getParameter<std::string>("type2Dump"));
+    }
     const auto name = p.getParameter<std::string>("tables");
     std::ifstream f(name);
     int nc = 0;
@@ -83,6 +97,8 @@ public:
     auto out = std::make_unique<reco::MuonCollection>();
     auto st = std::make_unique<std::vector<int>>(tracks->size(), 0);
     auto l1i = std::make_unique<std::vector<int>>();
+    auto typ = std::make_unique<std::vector<int>>();  // V3
+    std::vector<char> io(tracks->size(), 0);  // V3: type-1 track with L1 (station rule), before the chi2 cut
     seg_.clear();
     int key = -1;
     std::ostringstream late;  // debug only: DT segments left out by the time window or for having no phi projection
@@ -146,19 +162,107 @@ public:
                                          << " dz " << dz << " segments in time " << seg_.size() << " |" << why.str() << " | DT segments left out (chamber id:reason):" << late.str();
       const int ns = __builtin_popcount(mask);
       if (ns < (cr == 2 && !(best >= 0 && ae >= oneStL1EtaMin_) ? 2 : 1)) continue;  // V2 one station with L1 at |eta| >= oneStationL1EtaMin
+      if (best >= 0 && type2_) { io[i] = 1; for (const Hit& h : hit_) claimed_.insert(h.g - seg_.data()); }  // V3
       if (pt <= chi2PtMax_ && t.chi2() / std::max(t.ndof(), 1.) >= (best >= 0 ? maxChi2L1_ : maxChi2_)) continue;  // V2 maxChi2L1  // V1, after the station mask so "stations" stays the matching of every track, track chi2/ndof, ndof at least 1 as the python (trackfit.py, nol1.py)
       if (best < 0 && ns < 2) continue;
       ++nFound_;
       out->push_back(muon(t, reco::TrackRef(tracks, i), dts, cscs));
-      l1i->push_back(best); nL1_ += best >= 0;
+      l1i->push_back(best); nL1_ += best >= 0; typ->push_back(best >= 0 ? 1 : 4);
     }
+    if (type2_) type2(ev, tracks, dts, cscs, io, *out, *l1i, *typ);  // V3
     nSeg_ += seg_.size();
     auto cands = std::make_unique<reco::RecoChargedCandidateCollection>();  // V1, aligned with the muons
     for (const auto& mu : *out) { reco::RecoChargedCandidate c(mu.charge(), mu.p4(), mu.vertex(), -13 * mu.charge()); c.setTrack(mu.innerTrack()); cands->push_back(c); }
-    ev.put(std::move(out)); ev.put(std::move(cands)); ev.put(std::move(st), "stations"); ev.put(std::move(l1i), "l1");
+    ev.put(std::move(out)); ev.put(std::move(cands)); ev.put(std::move(st), "stations"); ev.put(std::move(l1i), "l1"); ev.put(std::move(typ), "type");
+    claimed_.clear();
   }
-  void endStream() override { edm::LogPrint("MuhltPromptMuons") << "PROMPTMUONS events " << nEv_ << " tracks " << nTrk_ << " segments " << nSeg_ << " pairs " << nPair_ << " found " << nFound_ << " with L1 " << nL1_; }
+  void endStream() override { edm::LogPrint("MuhltPromptMuons") << "PROMPTMUONS events " << nEv_ << " tracks " << nTrk_ << " segments " << nSeg_ << " pairs " << nPair_ << " found " << nFound_ << " with L1 " << nL1_ << " type2 " << nType2_; }
 private:
+  // V3: type 2, the steps of MuhltType2.h and objects.py, cone.py, count.py
+  void type2(const edm::Event& ev, const edm::Handle<reco::TrackCollection>& tracks, const edm::Handle<DTRecSegment4DCollection>& dts, const edm::Handle<CSCSegmentCollection>& cscs,
+             const std::vector<char>& io, reco::MuonCollection& out, std::vector<int>& l1i, std::vector<int>& typ) {
+    using namespace muhlt2;
+    const Tables& T = t2_;
+    std::vector<SSeg> S;
+    for (size_t n = 0; n < seg_.size(); ++n) {
+      if (claimed_.count(n)) continue;
+      const Seg& s = seg_[n]; const Chamber& c = *s.c; const bool dt = c.s < 4, hz = s.my;
+      const double l[3] = {s.x, hz ? s.y : 0., 0.}, d[3] = {s.dx, hz ? s.dy : 0., 1.};
+      double X[3], V[3];
+      for (int i = 0; i < 3; ++i) { X[i] = c.p[i]; V[i] = 0; for (int j = 0; j < 3; ++j) { X[i] += double(c.r[j][i]) * l[j]; V[i] += double(c.r[j][i]) * d[j]; } }
+      const double sg = (V[0] * X[0] + V[1] * X[1] + V[2] * X[2]) > 0 ? 1. : -1.; for (double& v : V) v *= sg;
+      const double r = std::hypot(X[0], X[1]), phi = std::atan2(X[1], X[0]), z = X[2];
+      const double vr = V[0] * std::cos(phi) + V[1] * std::sin(phi), vp = -V[0] * std::sin(phi) + V[1] * std::cos(phi), vz = std::abs(V[2]);
+      const double b = dt ? std::atan2(vp, vr) : std::atan(vp / vz * std::abs(z) / r), t = dt ? V[2] / vr - z / r : vr / vz - r / std::abs(z);
+      if (!std::isfinite(b)) continue;
+      const double eb = std::min(std::sqrt(double(s.edx2)) * (dt ? std::cos(b) * std::cos(b) : std::abs(z) / r), 1.);
+      const int st = dt ? c.s : (c.t == 8 ? 4 : c.s + 1);
+      S.push_back({phi, std::asinh(z / r), b, t, eb, std::sqrt(double(s.ex2)) / r, st, SID[st], hz, int(n)});
+    }
+    std::vector<Cand> C = build(S, T);
+    std::vector<std::pair<double, double>> l1sa;  // eta, phi of every L1 standalone muon (prompt, then displaced)
+    for (const auto& tok : sa_) for (const auto& m : ev.get(tok)) l1sa.emplace_back(m.phEta(), m.phPhi());
+    std::set<int> usedTrk;
+    for (const Cand& c : C) {
+      if (!(1 / std::abs(c.k) > T.sa[0])) continue;  // SA pT > 3
+      const auto bend = [&](double k) { return (k > 0 ? 1 : k < 0 ? -1 : 0) * cubic(T.g[c.s][cell(c.eta)], std::abs(k)); };
+      const double ph = wrap(c.phi0 + bend(c.k));
+      double de = std::nan(""), dp = std::nan(""); int bl = -1;  // objects.py: L1 SA with |deta| < 0.6 and the smallest |dphi|
+      for (size_t x = 0; x < l1sa.size(); ++x) {
+        const double e_ = l1sa[x].first - c.eta, p_ = wrap(l1sa[x].second - ph);
+        if (std::abs(e_) < 0.6 && (bl < 0 || std::abs(p_) < std::abs(dp))) { bl = x; de = e_; dp = p_; }
+      }
+      const bool l1ok = std::abs(de) < T.sa[1] && std::abs(dp) < T.sa[2];
+      const double ae = std::abs(c.eta), pt = 1 / std::abs(c.k); const int rg = ae < T.reg[0] ? 0 : ae < T.reg[1] ? 1 : 2, pb = pt < T.ptb[0] ? 0 : pt < T.ptb[1] ? 1 : 2;
+      int bt = -1; double bq = 0;
+      for (size_t i = 0; i < tracks->size(); ++i) {
+        const auto& t = (*tracks)[i];
+        if (!(t.pt() > T.trk[2]) || io[i] || !(std::abs(t.eta() - c.eta) < T.trk[0])) continue;  // track > 2 GeV, not an in-out muon, |deta| < 0.3
+        const double kt = t.charge() / t.pt(), dphi = wrap(t.phi() - wrap(ph - bend(kt)));
+        if (!(std::abs(dphi) < 0.3)) continue;
+        const double q[3] = {std::abs(dphi) / T.tw[rg][pb][0], std::abs(t.eta() - c.eta) / T.tw[rg][pb][1], std::abs((kt - c.k) / c.sk) / T.tw[rg][pb][2]};
+        if (!(q[0] < 2 && q[1] < 2 && q[2] < 2) || !l1ok || !(t.pt() > T.trk[1])) continue;  // box f = 2, L1 SA start, track pT > 3
+        const double s2 = q[0] * q[0] + q[1] * q[1] + q[2] * q[2];
+        if (bt < 0 || s2 < bq) { bt = i; bq = s2; }
+      }
+      const bool first = bt >= 0 && usedTrk.insert(bt).second;  // one track counts once, the first standalone keeps it
+      if (dump_.is_open())
+        dump_ << "SA " << ev.id().run() << " " << ev.id().luminosityBlock() << " " << ev.id().event() << " " << std::setprecision(9) << c.k << " " << c.sk << " " << c.chi2 << " " << c.eta << " " << c.phi0
+              << " " << c.nst << " " << c.nseg << " " << c.s << " " << c.sj << " " << de << " " << dp << " " << l1ok << " " << bt << " " << (bt >= 0 ? (*tracks)[bt].pt() : 0.) << " " << first << "\n";
+      if (!first) continue;
+      const auto& t = (*tracks)[bt];
+      if (t.pt() <= chi2PtMax_ && t.chi2() / std::max(t.ndof(), 1.) >= maxChi2_) continue;  // DESIGN.md All: track chi2/ndof < 2.04 below 200 GeV
+      bool dup = false; for (const auto& m : out) dup |= m.innerTrack().key() == size_t(bt);
+      if (dup) continue;  // already a muon of type 4
+      out.push_back(muon2(t, reco::TrackRef(tracks, bt), c, dts, cscs)); l1i.push_back(-1); typ.push_back(2); ++nType2_;
+    }
+  }
+  // V3: the type-2 muon. Track p4; matches are the standalone's segments, one per station marked as type 1 does
+  reco::Muon muon2(const reco::Track& t, const reco::TrackRef& ref, const muhlt2::Cand& c, const edm::Handle<DTRecSegment4DCollection>& dts, const edm::Handle<CSCSegmentCollection>& cscs) {
+    constexpr double m = 0.1056583755;
+    reco::Muon mu(t.charge(), reco::Candidate::LorentzVector(t.px(), t.py(), t.pz(), std::sqrt(t.p() * t.p() + m * m)), t.vertex());
+    mu.setInnerTrack(ref); mu.setBestTrack(reco::Muon::InnerTrack); mu.setTunePBestTrack(reco::Muon::InnerTrack); mu.setType(reco::Muon::TrackerMuon);
+    std::vector<reco::MuonChamberMatch> cm;
+    for (int n : c.segs) {
+      const Seg& g = seg_[n];
+      auto k = std::find_if(cm.begin(), cm.end(), [&](const auto& x) { return x.id.rawId() == g.id; });
+      if (k == cm.end()) {
+        reco::MuonChamberMatch x; x.id = DetId(g.id); x.x = g.x; x.y = g.y; x.xErr = std::sqrt(g.ex2); x.yErr = std::sqrt(g.ey2); x.edgeX = -1; x.edgeY = -1;  // FIXME: no track prediction stored for type 2, the segment itself
+        x.dXdZ = g.dx; x.dYdZ = g.dy; x.dXdZErr = std::sqrt(g.edx2); x.dYdZErr = std::sqrt(g.edy2); x.nDigisInRange = 0; x.dPhidZ = 0;
+        cm.push_back(x); k = cm.end() - 1;
+      }
+      reco::MuonSegmentMatch s; s.x = g.x; s.y = g.y; s.xErr = std::sqrt(g.ex2); s.yErr = std::sqrt(g.ey2); s.dXdZ = g.dx; s.dYdZ = g.dy; s.dXdZErr = std::sqrt(g.edx2); s.dYdZErr = std::sqrt(g.edy2);
+      s.mask = 0; s.hasZed_ = g.my; s.hasPhi_ = true; s.t0 = 0;
+      if (g.c->s < 4) s.dtSegmentRef = DTRecSegment4DRef(dts, g.key); else s.cscSegmentRef = CSCSegmentRef(cscs, g.key);
+      k->segmentMatches.push_back(s);
+    }
+    std::set<std::pair<int, int>> done;
+    for (auto& k : cm)
+      if (!k.segmentMatches.empty() && done.insert({k.detector(), k.station()}).second)
+        k.segmentMatches.front().mask = reco::MuonSegmentMatch::BestInStationByDR | reco::MuonSegmentMatch::BelongsToTrackByDR;
+    mu.setMatches(cm);
+    return mu;
+  }
   template <class S> void add(const S& g, uint32_t id, bool my, int key) {
     auto f = ch_.find(id);
     if (f == ch_.end()) { edm::LogWarning("MuhltPromptMuons") << "FIXME chamber not in table, segment skipped, id " << id; return; }
@@ -195,6 +299,7 @@ private:
   }
   edm::EDGetTokenT<reco::TrackCollection> trk_; edm::EDGetTokenT<DTRecSegment4DCollection> dt_; edm::EDGetTokenT<CSCSegmentCollection> csc_; edm::EDGetTokenT<l1t::TrackerMuonCollection> l1_;
   double ptMin_, l1PtMin_; float l1DR2_, window_, t0DT_, t0CSC_; double maxChi2_, chi2PtMax_; bool debug_ = false; double gapScale_, gapEtaMin_, gapEtaMax_, maxChi2L1_, oneStL1EtaMin_; std::unordered_map<uint32_t, Chamber> ch_; Cell cell_[NT][NE]; float cut_[5][3][8][4]; std::vector<Seg> seg_; std::vector<Hit> hit_;
+  bool type2_ = false; muhlt2::Tables t2_; std::vector<edm::EDGetTokenT<l1t::SAMuonCollection>> sa_; std::ofstream dump_; std::set<size_t> claimed_; long nType2_ = 0;  // V3
   long nEv_ = 0, nTrk_ = 0, nSeg_ = 0, nPair_ = 0, nFound_ = 0, nL1_ = 0;
 };
 DEFINE_FWK_MODULE(MuhltPromptMuons);

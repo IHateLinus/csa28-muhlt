@@ -29,6 +29,8 @@ opts.register('keepTopclus', 0, S, I, '1 = also keep the TOPCLUS per-depth clust
 opts.register('debugKeep', 0, S, I, '1 = also keep the HCAL rechits, PF clusters and release isolation maps (reproduction debugging)')
 opts.register('lostFixes', 1, S, I, '1 = the three lost-muon fixes for L1-matched tracks, default since A. Yagil 22 Dec 2026 ~05:54 PT "b and review later on bigger sample and later w new tracking": wheel-gap cuts x1.25 at 0.15 <= |eta| < 0.30, chi2/ndof < 2.6 (one CSC station rule left out, his "leave it out" ~06:05 PT); 0 = V1 rule')
 opts.register('fixVariants', 0, S, I, '1 = also run the loosened clones of muhltL3Muons (gap, chi2, one CSC station) side by side, in every event, for the fake cost (A. Yagil 21 Dec "go, run the QCD and MinBias side by side")')
+opts.register('type2', 0, S, I, '1 = type 2 muons (L1 standalone, our standalone with the beam spot, HLT track), MuhltPromptMuons V3, plan studies/menu/2026-12-22-type2/PLAN.md agreed by A. Yagil 22 Dec 18:22 PT; 0 = V2')
+opts.register('type2Dump', '', S, T, 'file for the type-2 standalone dump (check against the python)')
 opts.parseArguments()
 sys.argv = sys.argv[:1]   # the driver file parses nothing, keep it from seeing our options
 from driver_l1p2gt_hlt_aging1000 import process
@@ -75,6 +77,11 @@ process.muhltL3Muons = cms.EDProducer('MuhltPromptMuons', tracks=cms.InputTag('h
     timeWindow=cms.double(12.5), timeOffsetDT=cms.double(-0.014), timeOffsetCSC=cms.double(-0.174), maxChi2=cms.double(2.04), chi2PtMax=cms.double(200.),
     tables=cms.string('/home/users/yagil/csa28/exchange/muhlt/studies/io-match/2026-12-16-z-table/out/tables-scale0.95.txt'))
 FIXES = dict(gapScale=1.25, gapEtaMin=0.15, gapEtaMax=0.30, maxChi2L1=2.6)   # lostFixes, his "b" 22 Dec ~05:54 PT; one-station rule left out, his "leave it out" ~06:05 PT
+if opts.type2 == 1:   # V3
+    process.muhltL3Muons.type2 = cms.bool(True)
+    process.muhltL3Muons.type2Tables = cms.string('/home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-22-type2/out/type2_tables.txt')
+    process.muhltL3Muons.l1SaMuons = cms.VInputTag(cms.InputTag('l1tSAMuonsGmt', 'prompt'), cms.InputTag('l1tSAMuonsGmt', 'displaced'))   # as stored, as the probe ntuples the python read
+    process.muhltL3Muons.type2Dump = cms.string(opts.type2Dump)
 if opts.lostFixes == 1:
     for x, y in FIXES.items():
         setattr(process.muhltL3Muons, x, cms.double(y))
