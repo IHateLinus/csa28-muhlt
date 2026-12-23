@@ -1,6 +1,7 @@
 import FWCore.ParameterSet.Config as cms
 from HLTrigger.Configuration.HLT_75e33.modules.hltPhase2L3MuonsNoID_cfi import hltPhase2L3MuonsNoID as _rel
 from RecoMuon.MuonIsolationProducers.trackExtractorBlocks_cff import MIsoTrackExtractorBlock as _isoTrk
+from TrackingTools.TrackAssociator.default_cfi import TrackAssociatorParameterBlock as _tad
 
 # muhlt global fit (MuhltGlobalFit V5), for the HLT menu. 22 Dec 2026, step A of studies/menu/2026-12-22-l3-gaps/PLAN.md.
 # Reads muhltL3Muons, adds standalone and global fits, the release's chamber search and arbitration (V4, chamberSearch) and the release
@@ -42,4 +43,16 @@ muhltGlobalMuons = cms.EDProducer('MuhltGlobalFit',
     # no pT minimum, veto dR < 0.01), on the HLT tracks and beam spot. Off until his go on the PF test.
     fillIsolation = cms.bool(False),
     TrackExtractorPSet = _isoTrk.clone(inputTrackCollection = cms.InputTag('hltGeneralTracks'), BeamSpotLabel = cms.InputTag('hltOnlineBeamSpot')),
+    # V7 (23 Dec 2026, his "yes, fill calo compatibility and add it upstream. note to report" 07:59 PT): calEnergy and caloCompatibility,
+    # so muon::TM2DCompatibilityTight can pass below |eta| 1.52. The associator settings are the release offline ones (muons1stStep, the
+    # TrackAssociatorParameterBlock default) with the muon part off and the HLT calorimeter rechits. The templates are the ones the release
+    # HLT muon config names (hltPhase2L3MuonsNoID MuonCaloCompatibility). Off until his look at the 7-job test.
+    fillCaloCompatibility = cms.bool(False),
+    CaloAssociatorParameters = _tad.TrackAssociatorParameters.clone(
+        useMuon = cms.bool(False), useEcal = cms.bool(True), useHcal = cms.bool(True), useHO = cms.bool(True), useCalo = cms.bool(False),
+        EBRecHitCollectionLabel = cms.InputTag('hltEcalRecHit', 'EcalRecHitsEB'), EERecHitCollectionLabel = cms.InputTag('hltEcalRecHit', 'EcalRecHitsEE'),
+        HBHERecHitCollectionLabel = cms.InputTag('hltHbhereco'), HORecHitCollectionLabel = cms.InputTag('hltHoreco'),
+        CaloTowerCollectionLabel = cms.InputTag('Notused'),
+        DTRecSegment4DCollectionLabel = cms.InputTag('hltDt4DSegments'), CSCSegmentCollectionLabel = cms.InputTag('hltCscSegments')),
+    MuonCaloCompatibility = _rel.MuonCaloCompatibility.clone(),
 )

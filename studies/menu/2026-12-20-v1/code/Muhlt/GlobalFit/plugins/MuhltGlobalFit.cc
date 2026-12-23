@@ -26,6 +26,15 @@
 //   factory from TrackExtractorPSet and filled as MuonIdProducer::fillMuonIsolation does (CMSSW_20_1_0_pre5), on the muon's inner track.
 //   FIXME: the calorimeter fields (emEt, hadEt, hoEt) and nJets stay 0; PF's isolated route reads only sumPt.
 //   fillIsolation=False (default) keeps V5 exactly. Offline estimate: studies/menu/2026-12-23-pf-iso/NOTE.md.
+// V7 (23 Dec 2026, his "yes, fill calo compatibility and add it upstream. note to report" 07:59 PT and "go for the calo compatibility
+//   build and 7 jobs" 08:14 PT, relayed by hltmenu), fillCaloCompatibility=True: every output muon gets calEnergy (em, had, ho, 3x3 and
+//   5x5 sums, max deposits and their times) from a TrackDetectorAssociator call on its inner track with ECAL, HCAL and HO on, and then
+//   caloCompatibility from MuonCaloCompatibility (release templates, isPhase2 true). As MuonIdProducer::fillMuonId (energy part) and the
+//   fillCaloCompatibility step of CMSSW_20_1_0_pre5, copied. Without the energy every barrel muon would get the fixed value 0.12345.
+//   Reason: caloCompatibility stays -9999 at HLT, so muon::TM2DCompatibilityTight never passes below |eta| 1.52 (NOTE_pfcriteria.md).
+//   FIXME: the templates (MuID_templates_*_lowPt_3_1_norm.root) were made with Run-1 calorimeter response, without PU200.
+//   FIXME: direction Any, where MuonIdProducer uses Any or InsideOut by track; crossedHadRecHits are not stored.
+//   fillCaloCompatibility=False (default) keeps V6 exactly. Plan: studies/menu/2026-12-23-pf-iso/PLAN_calocompat.md.
 #include <algorithm>
 #include <cmath>
 #include <memory>
@@ -69,6 +78,8 @@
 #include "PhysicsTools/IsolationAlgos/interface/IsoDepositExtractor.h"
 #include "PhysicsTools/IsolationAlgos/interface/IsoDepositExtractorFactory.h"
 #include "DataFormats/MuonReco/interface/MuonIsolation.h"
+#include "DataFormats/MuonReco/interface/MuonEnergy.h"
+#include "RecoMuon/MuonIdentification/interface/MuonCaloCompatibility.h"
 
 class MuhltGlobalFit : public edm::stream::EDProducer<> {
 public:
@@ -86,7 +97,8 @@ public:
         debug_(p.existsAs<bool>("debug") ? p.getParameter<bool>("debug") : false),
         chamberSearch_(p.existsAs<bool>("chamberSearch") ? p.getParameter<bool>("chamberSearch") : false),
         outlierChi2_(p.existsAs<double>("outlierChi2") ? p.getParameter<double>("outlierChi2") : 0.),
-        fillIsolation_(p.existsAs<bool>("fillIsolation") ? p.getParameter<bool>("fillIsolation") : false) {
+        fillIsolation_(p.existsAs<bool>("fillIsolation") ? p.getParameter<bool>("fillIsolation") : false),
+        fillCaloCompat_(p.existsAs<bool>("fillCaloCompatibility") ? p.getParameter<bool>("fillCaloCompatibility") : false) {
     if (fillIsolation_) {  // V6: the release track deposit (MuonIdProducer constructor, same factory call)
       const edm::ParameterSet& tp = p.getParameter<edm::ParameterSet>("TrackExtractorPSet");
       isoTrack_ = IsoDepositExtractorFactory::get()->create(tp.getParameter<std::string>("ComponentName"), tp, consumesCollector());
@@ -100,6 +112,12 @@ public:
       maxAbsPullX2_ = std::pow(p.getParameter<double>("maxAbsPullX"), 2);
       maxAbsDy_ = p.getParameter<double>("maxAbsDy");
       maxAbsPullY2_ = std::pow(p.getParameter<double>("maxAbsPullY"), 2);
+    }
+    if (fillCaloCompat_) {  // V7: as the MuonIdProducer constructor (TrackAssociatorParameters, MuonCaloCompatibility)
+      auto ic = consumesCollector();
+      caloPars_.loadParameters(p.getParameter<edm::ParameterSet>("CaloAssociatorParameters"), ic);
+      if (!chamberSearch_) assocPropToken_ = esConsumes(edm::ESInputTag("", "SteppingHelixPropagatorAny"));
+      caloCompat_.configure(p.getParameter<edm::ParameterSet>("MuonCaloCompatibility"), true);
     }
     service_ = std::make_unique<MuonServiceProxy>(p.getParameter<edm::ParameterSet>("ServiceParameters"), consumesCollector());
     edm::ParameterSet lp = p.getParameter<edm::ParameterSet>("TrackLoaderParameters");
@@ -261,6 +279,42 @@ public:
       arbitrate(*out);
       for (const auto& m : *out) nChArb_ += m.numberOfMatches(reco::Muon::SegmentAndTrackArbitration);
     }
+    if (fillCaloCompat_) {  // V7: MuonIdProducer::fillMuonId energy part, then the calo compatibility
+      assoc_.setPropagator(&es.getData(assocPropToken_));
+      for (auto& m : *out) {
+        TrackDetMatchInfo info = assoc_.associate(e, es, *m.innerTrack(), caloPars_, TrackDetectorAssociator::Any);
+        reco::MuonEnergy muonEnergy;
+        muonEnergy.em = info.crossedEnergy(TrackDetMatchInfo::EcalRecHits);
+        muonEnergy.had = info.crossedEnergy(TrackDetMatchInfo::HcalRecHits);
+        muonEnergy.ho = info.crossedEnergy(TrackDetMatchInfo::HORecHits);
+        muonEnergy.tower = info.crossedEnergy(TrackDetMatchInfo::TowerTotal);
+        muonEnergy.emS9 = info.nXnEnergy(TrackDetMatchInfo::EcalRecHits, 1);
+        muonEnergy.emS25 = info.nXnEnergy(TrackDetMatchInfo::EcalRecHits, 2);
+        muonEnergy.hadS9 = info.nXnEnergy(TrackDetMatchInfo::HcalRecHits, 1);
+        muonEnergy.hoS9 = info.nXnEnergy(TrackDetMatchInfo::HORecHits, 1);
+        muonEnergy.towerS9 = info.nXnEnergy(TrackDetMatchInfo::TowerTotal, 1);
+        muonEnergy.ecal_position = info.trkGlobPosAtEcal;
+        muonEnergy.hcal_position = info.trkGlobPosAtHcal;
+        if (!info.crossedEcalIds.empty()) muonEnergy.ecal_id = info.crossedEcalIds.front();
+        if (!info.crossedHcalIds.empty()) muonEnergy.hcal_id = info.crossedHcalIds.front();
+        DetId emMaxId = info.findMaxDeposition(TrackDetMatchInfo::EcalRecHits, 2);
+        for (const auto& hit : info.ecalRecHits) {
+          if (hit->id() != emMaxId) continue;
+          muonEnergy.emMax = hit->energy();
+          muonEnergy.ecal_time = hit->time();
+        }
+        DetId hadMaxId = info.findMaxDeposition(TrackDetMatchInfo::HcalRecHits, 1);
+        for (const auto& hit : info.hcalRecHits) {
+          if (hit->id() != hadMaxId) continue;
+          muonEnergy.hadMax = hit->energy();
+          muonEnergy.hcal_time = hit->time();
+        }
+        m.setCalEnergy(muonEnergy);
+        m.setCaloCompatibility(caloCompat_.evaluate(m));
+        ++nCalo_;
+        nCaloNoDep_ += (muonEnergy.em == 0. && muonEnergy.had == 0.);
+      }
+    }
     if (fillIsolation_) {  // V6: as MuonIdProducer::fillMuonIsolation, track part, on the inner track (every muon here has one)
       for (auto& m : *out) {
         const reco::IsoDeposit dep = isoTrack_->deposit(e, es, *m.innerTrack());
@@ -290,7 +344,8 @@ public:
                                     << ", arbitrated chambers " << nChArb_ << "; outlier chi2 cut " << outlierChi2_
                                     << ", segments judged " << nSegIn_ << ", rejected " << nSegRejected_ << ", kept unjudged (propagation failed) "
                                     << nSegPropFail_ << ", dropped (update failed) " << nSegUpdFail_
-                                    << "; isolation " << (fillIsolation_ ? "filled" : "off") << " for " << nIso_ << " muons, R03 sumPt / muon pT < 0.1 for " << nIsoRel01_;
+                                    << "; isolation " << (fillIsolation_ ? "filled" : "off") << " for " << nIso_ << " muons, R03 sumPt / muon pT < 0.1 for " << nIsoRel01_
+                                    << "; calo compatibility " << (fillCaloCompat_ ? "filled" : "off") << " for " << nCalo_ << " muons, no ECAL or HCAL deposit " << nCaloNoDep_;
   }
 
 private:
@@ -450,6 +505,10 @@ private:
   bool fillIsolation_;                                                   // V6
   std::unique_ptr<reco::isodeposit::IsoDepositExtractor> isoTrack_;     // V6
   unsigned long nIso_ = 0, nIsoRel01_ = 0;                               // V6 summary
+  bool fillCaloCompat_;                                                  // V7
+  TrackAssociatorParameters caloPars_;                                   // V7
+  MuonCaloCompatibility caloCompat_;                                     // V7
+  unsigned long nCalo_ = 0, nCaloNoDep_ = 0;                             // V7 summary
   std::unique_ptr<Chi2MeasurementEstimator> outlierEst_;
   KFUpdator kfUpdator_;
   unsigned long nSegIn_ = 0, nSegRejected_ = 0, nSegPropFail_ = 0, nSegUpdFail_ = 0;
