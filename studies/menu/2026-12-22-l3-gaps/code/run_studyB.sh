@@ -25,7 +25,7 @@ one() {  # $1 name, $2 maxEvents, $3 input, $4 side
   if [ $4 = M ]; then export HM_MUHLT=switch HM_MUHLTM1=1 HM_MUHLTPF=1; fi
   echo "$(date) RUN START $1 $4 $3 branch $(git -C $CMSSW_BASE/src rev-parse --abbrev-ref HEAD) $(git -C $CMSSW_BASE/src rev-parse --short HEAD)" > job.log
   /usr/bin/time -v nice -n 19 cmsRun $PSET threads=1 maxEvents=$2 inputFiles=$3 outputFile=$d/out.root >> job.log 2>&1
-  echo "$(date) RUN END rc=$?" >> job.log; echo "$1 $4 done"
+  rc=$?; echo "$(date) RUN END rc=$rc" >> job.log; echo "$1 $4 done"   # 22 Dec 23:28 fix: $(date) had reset $? to 0; run 5744401 checked by its time -v exit status
 }
 export -f one; export OUT PSET
 # Shared gate (the HLT menu session, 22 Dec 22:15 PT): before each job, all yagil cmsRun threads (threads= argument, else nlwp) plus this
