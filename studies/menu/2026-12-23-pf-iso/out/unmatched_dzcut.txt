@@ -1,0 +1,21 @@
+PF muons with release R03 filled (inferred), study B, 1063 events. Cut: |muon track vz - z_lead| < X, z_lead = crude track vertex (largest sum pT^2 in 0.1 cm). 68% CP intervals.
+prompt N = 310
+   X=0.1 cm kept 290/310 = 0.935 [0.918, 0.949]
+   X=0.2 cm kept 291/310 = 0.939 [0.922, 0.952]
+   X=0.5 cm kept 292/310 = 0.942 [0.926, 0.955]
+   X=1.0 cm kept 295/310 = 0.952 [0.936, 0.964]
+nonprompt N = 558
+   X=0.1 cm kept 413/558 = 0.740 [0.720, 0.759]
+   X=0.2 cm kept 451/558 = 0.808 [0.790, 0.825]
+   X=0.5 cm kept 467/558 = 0.837 [0.820, 0.853]
+   X=1.0 cm kept 486/558 = 0.871 [0.855, 0.885]
+nomatch N = 182
+   X=0.1 cm kept 20/182 = 0.110 [0.086, 0.138]
+   X=0.2 cm kept 22/182 = 0.121 [0.096, 0.150]
+   X=0.5 cm kept 31/182 = 0.170 [0.142, 0.203]
+   X=1.0 cm kept 48/182 = 0.264 [0.230, 0.300]
+prompt muons lost at X=0.2, by sample: [('tt', 46.3, -0.63, 0.0), ('tt', 43.8, 3.26, -0.003), ('tt', 32.8, 3.27, 0.001), ('tt', 4.5, -6.44, -0.02), ('tt', 3.3, -0.36, -0.359), ('zmm', 15.0, 4.56, 0.001), ('zmm', 14.5, -2.08, 0.003), ('zmm', 21.9, 9.53, 0.006), ('zmm', 23.6, 9.52, 0.001), ('zmm', 20.0, -3.43, -0.001), ('zmm', 16.5, 8.52, -0.0), ('zmm', 28.2, -7.48, -0.001), ('zmm', 35.7, -7.48, 0.002), ('zmm', 25.0, 10.49, -0.001), ('zmm', 28.3, 10.49, 0.0), ('zmm', 16.4, 2.14, -0.001), ('zmm', 7.9, 4.22, -0.004), ('zmm', 34.5, 0.54, 0.003), ('zmm', 53.9, 0.54, 0.001)]
+same cut with the generator vertex in place of z_lead (best case for a real HLT vertex):
+   prompt X=0.1 kept 308/310 = 0.994 [0.985, 0.998]
+   nonprompt X=0.1 kept 468/558 = 0.839 [0.822, 0.854]
+   nomatch X=0.1 kept 23/182 = 0.126 [0.101, 0.156]

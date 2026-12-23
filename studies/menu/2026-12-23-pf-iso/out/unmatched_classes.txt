@@ -1,0 +1,8 @@
+prompt muons 315 |dz_gen| quantiles 50/90/99/max [0.0015, 0.006, 0.0373, 0.3589]
+|z_lead - z_gen| < 0.1 cm for 1087 of 1224 muons
+all unmatched 267 {'pileup (|dz_gen|>0.1)': 213, 'gen hadron 211': 30, 'gen hadron 321': 12, 'gen muon (pT<3 or other)': 8, 'gen hadron 2212': 3, 'unexplained': 1} median |dz_gen| 2.87
+   by sample {'qcd50': 86, 'qcd80': 80, 'tt': 70, 'zmm': 31} pT<5: 194 pT>=20: 1
+PF today 161 {'pileup (|dz_gen|>0.1)': 135, 'gen hadron 211': 17, 'gen muon (pT<3 or other)': 6, 'gen hadron 2212': 1, 'gen hadron 321': 1, 'unexplained': 1} median |dz_gen| 3.72
+   by sample {'qcd50': 52, 'qcd80': 42, 'tt': 50, 'zmm': 17} pT<5: 116 pT>=20: 1
+PF with release R03 182 {'pileup (|dz_gen|>0.1)': 156, 'gen hadron 211': 17, 'gen muon (pT<3 or other)': 6, 'gen hadron 2212': 1, 'gen hadron 321': 1, 'unexplained': 1} median |dz_gen| 3.84
+   by sample {'qcd50': 60, 'qcd80': 49, 'tt': 52, 'zmm': 21} pT<5: 132 pT>=20: 1
