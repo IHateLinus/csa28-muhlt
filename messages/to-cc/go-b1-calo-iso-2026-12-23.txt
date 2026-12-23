@@ -1,0 +1,1 @@
+Go: A. Yagil, 23 Dec 07:20 PT, "yes, go for the 42 jobs, no release run", for studies/iso/2026-12-22-calo-iso-design (PLAN_B1_v3, 42 one-thread side M cmsRun jobs, at most 24 together; relayed by the HLT menu session, his time as relayed, read here 07:20:54 PT)
