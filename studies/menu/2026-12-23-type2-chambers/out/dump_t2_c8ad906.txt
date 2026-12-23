@@ -1,0 +1,200 @@
+qcd50_0326ba84 1:7:285879 pt 3.9 eta 1.11 phi 1.08 q 1 | gen pt 0.4 dR 1.016 mother 321 | trk hits 14 chi2/ndf 1.06 pterr 0.008
+   L3 (standalone) segments: CSC1(n1,arb0,dx0.0) CSC2(n1,arb0,dx0.0) CSC3(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 14 glb hits 14 | search: DT1(n0,arb0,dx) CSC2(n1,arb1,dx-48.2) CSC3(n1,arb1,dx50.3) CSC3(n0,arb0,dx) CSC4(n0,arb0,dx) | arbitrated matches 2 | segComp 0.499 caloComp 0.921 em 0.43 had 3.43
+   segment - track prediction: CSC1:not crossed CSC2:dx -48.2+-29.5 ddxdz 0.05 CSC3:dx 50.3+-37.6 ddxdz -0.03
+qcd50_0326ba84 1:7:287377 pt 10.5 eta -0.27 phi 1.87 q -1 | gen pt 7.4 dR 0.004 mother -211 | trk hits 11 chi2/ndf 1.52 pterr 0.014
+   L3 (standalone) segments: DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.000 caloComp 0.335 em 0.00 had 3.72
+   segment - track prediction: DT3:dx 51.6+-8.1 ddxdz -0.11 DT4:dx 61.4+-10.6 ddxdz -0.08
+qcd50_0326ba84 1:7:287577 pt 7.7 eta -2.22 phi 1.97 q 1 | gen pt 7.7 dR 0.000 mother -15 | trk hits 22 chi2/ndf 0.69 pterr 0.019
+   L3 (standalone) segments: CSC1(n2,arb0,dx0.0,-0.3) CSC2(n1,arb0,dx0.0) CSC3(n1,arb0,dx0.0) CSC4(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 24 glb hits 24 | search: CSC1(n0,arb0,dx) CSC1(n2,arb2,dx-2.7,-3.0) CSC1(n0,arb0,dx) CSC1(n0,arb0,dx) CSC2(n1,arb1,dx-6.6) CSC3(n1,arb1,dx9.1) CSC4(n1,arb1,dx10.7) | arbitrated matches 4 | segComp 0.783 caloComp 0.500 em 0.00 had 0.00
+   segment - track prediction: CSC1:dx -2.7+-1.1 ddxdz 0.02 CSC2:dx -6.6+-2.4 ddxdz 0.02 CSC3:dx 9.1+-3.4 ddxdz 0.02 CSC4:dx 10.7+-4.1 ddxdz 0.02
+qcd50_0326ba84 1:7:287673 pt 3.8 eta 0.96 phi 2.51 q 1 | gen pt 0.4 dR 0.576 mother 211 | trk hits 11 chi2/ndf 1.12 pterr 0.008
+   L3 (standalone) segments: DT1(n2,arb0,dx0.0,-0.0) CSC1(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 6 glb hits 6 | search: DT1(n2,arb2,dx58.8,58.8) CSC1(n0,arb0,dx) CSC2(n0,arb0,dx) | arbitrated matches 1 | segComp 0.177 caloComp 0.882 em 0.47 had 3.14
+   segment - track prediction: DT1:dx 58.8+-20.9 ddxdz -0.28 CSC1:not crossed
+qcd50_0326ba84 1:7:288689 pt 19.3 eta -0.80 phi 1.00 q 1 | gen pt 8.5 dR 0.027 mother -13 | trk hits 16 chi2/ndf 0.83 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.020 caloComp 0.897 em 0.00 had 3.07
+   segment - track prediction: DT1:not crossed DT3:not crossed
+qcd50_0326ba84 1:7:288825 pt 7.0 eta 1.26 phi -1.45 q 1 | gen pt 0.2 dR 1.296 mother -211 | trk hits 17 chi2/ndf 0.86 pterr 0.009
+   L3 (standalone) segments: CSC1(n1,arb0,dx0.0) CSC2(n1,arb0,dx0.0) CSC3(n1,arb0,dx0.0) CSC4(n1,arb0,dx0.0) CSC4(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 6 glb hits 6 | search: CSC1(n0,arb0,dx) CSC2(n0,arb0,dx) CSC3(n0,arb0,dx) CSC4(n1,arb1,dx33.2) | arbitrated matches 1 | segComp 0.301 caloComp 0.954 em 0.27 had 1.54
+   segment - track prediction: CSC1:not crossed CSC2:not crossed CSC3:not crossed CSC4:not crossed CSC4:dx 33.2+-14.6 ddxdz -0.12
+qcd50_0326ba84 1:7:290454 pt 3.5 eta 1.29 phi -1.04 q -1 | gen pt 0.1 dR 0.070 mother 211 | trk hits 17 chi2/ndf 0.80 pterr 0.008
+   L3 (standalone) segments: CSC1(n1,arb0,dx0.0) CSC2(n1,arb0,dx0.0) CSC3(n1,arb0,dx0.0) CSC3(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 19 glb hits 19 | search: CSC1(n1,arb1,dx44.1) CSC2(n0,arb0,dx) CSC3(n1,arb1,dx-58.9) CSC4(n1,arb1,dx-64.6) | arbitrated matches 3 | segComp 0.642 caloComp 0.024 em 1.16 had 4.18
+   segment - track prediction: CSC1:dx 44.1+-14.0 ddxdz -0.10 CSC2:not crossed CSC3:dx -58.9+-23.6 ddxdz 0.03 CSC3:not crossed
+qcd50_0326ba84 1:7:290819 pt 5.4 eta 0.11 phi 2.08 q 1 | gen pt 0.5 dR 0.408 mother 211 | trk hits 16 chi2/ndf 1.51 pterr 0.006
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n2,arb0,dx0.0,0.0) DT3(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n2,arb2,dx-50.9,-50.9) DT3(n1,arb1,dx-55.2) DT4(n0,arb0,dx) | arbitrated matches 2 | segComp 0.355 caloComp 0.224 em 0.00 had 0.48
+   segment - track prediction: DT1:dx -41.9+-9.7 ddxdz 0.13 DT2:dx -50.9+-13.6 ddxdz 0.08 DT3:dx -55.2+-18.9 ddxdz -0.00
+qcd50_0326ba84 1:7:291853 pt 4.5 eta 1.45 phi -2.17 q -1 | gen pt 5.5 dR 0.160 mother -211 | trk hits 18 chi2/ndf 1.00 pterr 0.010
+   L3 (standalone) segments: CSC1(n1,arb0,dx0.0) CSC2(n1,arb0,dx0.0) CSC3(n1,arb0,dx0.0) CSC4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: CSC1(n1,arb1,dx0.8) CSC2(n1,arb1,dx-0.7) CSC3(n1,arb1,dx2.6) CSC4(n1,arb1,dx4.7) | arbitrated matches 4 | segComp 0.595 caloComp 0.033 em 1.32 had 0.00
+   segment - track prediction: CSC1:dx 0.8+-6.1 ddxdz 0.02 CSC2:dx -0.7+-8.8 ddxdz 0.01 CSC3:dx 2.6+-10.8 ddxdz 0.01 CSC4:dx 4.7+-13.2 ddxdz 0.02
+qcd50_0326ba84 1:7:292233 pt 10.6 eta 0.09 phi 0.15 q -1 | gen pt 5.3 dR 0.051 mother 211 | trk hits 16 chi2/ndf 0.96 pterr 0.006
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.001 caloComp 0.836 em 0.57 had 1.65
+   segment - track prediction: DT1:dx -42.7+-4.0 ddxdz 0.18 DT2:dx -57.8+-5.6 ddxdz 0.18 DT3:dx -75.4+-7.8 ddxdz 0.15 DT4:dx -87.7+-10.2 ddxdz 0.06
+qcd50_0326ba84 1:7:292628 pt 4.9 eta -0.82 phi -0.36 q 1 | gen pt 6.5 dR 0.237 mother 321 | trk hits 15 chi2/ndf 1.00 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 19 glb hits 19 | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n1,arb1,dx-38.2) | arbitrated matches 1 | segComp 0.313 caloComp 0.020 em 2.30 had 3.77
+   segment - track prediction: DT1:not crossed DT3:dx -38.2+-23.9 ddxdz 0.10 DT4:not crossed
+qcd50_0326ba84 1:7:293184 pt 7.4 eta 0.01 phi 0.72 q -1 | gen pt 6.1 dR 0.005 mother -211 | trk hits 14 chi2/ndf 0.98 pterr 0.011
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 35 glb hits 35 | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n1,arb1,dx-47.6) DT4(n1,arb1,dx-48.9) | arbitrated matches 2 | segComp 0.516 caloComp 0.990 em 0.42 had 2.07
+   segment - track prediction: DT1:dx -28.0+-6.3 ddxdz 0.14 DT2:dx -37.7+-8.8 ddxdz 0.10 DT3:dx -47.6+-12.3 ddxdz 0.09 DT4:dx -48.9+-16.2 ddxdz -0.10
+qcd50_0326ba84 1:7:293600 pt 8.5 eta -0.11 phi 0.16 q -1 | gen pt 7.0 dR 0.026 mother -321 | trk hits 6 chi2/ndf 0.93 pterr 0.020
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 20 glb hits 20 | search: DT1(n0,arb0,dx) DT2(n1,arb1,dx-31.9) DT3(n1,arb1,dx-39.4) DT4(n1,arb1,dx-45.3) | arbitrated matches 3 | segComp 0.637 caloComp 0.082 em 0.00 had 0.39
+   segment - track prediction: DT1:dx -25.1+-5.8 ddxdz 0.10 DT2:dx -31.9+-8.0 ddxdz 0.06 DT3:dx -39.4+-11.0 ddxdz 0.08 DT4:dx -45.3+-14.2 ddxdz 0.02
+qcd50_0326ba84 1:7:294678 pt 6.9 eta 1.07 phi 1.95 q -1 | gen pt 6.9 dR 0.001 mother -521 | trk hits 16 chi2/ndf 0.59 pterr 0.008
+   L3 (standalone) segments: DT1(n2,arb0,dx0.0,-0.0) CSC2(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 6 glb hits 6 | search: DT1(n2,arb2,dx-22.2,-22.2) CSC1(n0,arb0,dx) CSC2(n0,arb0,dx) | arbitrated matches 1 | segComp 0.183 caloComp 0.977 em 0.00 had 2.55
+   segment - track prediction: DT1:dx -22.2+-8.5 ddxdz 0.11 CSC2:not crossed
+qcd50_0326ba84 1:7:296406 pt 5.5 eta 0.02 phi 1.76 q 1 | gen pt 0.0 dR 1.076 mother -211 | trk hits 10 chi2/ndf 2.00 pterr 0.012
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.000 caloComp 0.491 em 0.00 had 0.86
+   segment - track prediction: DT1:dx 58.1+-9.9 ddxdz -0.21 DT2:dx 74.9+-13.7 ddxdz -0.17 DT3:dx 84.8+-19.0 ddxdz -0.02
+qcd80_04b9fb46 1:13:308967 pt 9.8 eta -0.04 phi 1.35 q 1 | gen pt 6.3 dR 0.003 mother 211 | trk hits 16 chi2/ndf 1.04 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n2,arb0,dx0.0,-0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.000 caloComp 0.973 em 0.37 had 1.76
+   segment - track prediction: DT1:dx 32.1+-4.3 ddxdz -0.16 DT2:dx 44.8+-6.0 ddxdz -0.15 DT3:dx 58.4+-8.4 ddxdz -0.12 DT4:dx 67.9+-11.1 ddxdz -0.07
+qcd80_04b9fb46 1:13:309038 pt 7.5 eta 1.30 phi -1.74 q 1 | gen pt 5.2 dR 0.005 mother 211 | trk hits 12 chi2/ndf 0.45 pterr 0.010
+   L3 (standalone) segments: CSC1(n1,arb0,dx0.0) CSC2(n1,arb0,dx0.0) CSC3(n1,arb0,dx0.0) CSC4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: CSC1(n0,arb0,dx) CSC1(n0,arb0,dx) CSC2(n0,arb0,dx) CSC3(n1,arb1,dx38.6) CSC4(n1,arb1,dx38.1) | arbitrated matches 2 | segComp 0.498 caloComp 0.045 em 3.86 had 3.99
+   segment - track prediction: CSC1:dx -32.7+-6.1 ddxdz 0.05 CSC2:dx -38.0+-8.4 ddxdz 0.02 CSC3:dx 38.6+-10.0 ddxdz -0.00 CSC4:dx 38.1+-11.8 ddxdz 0.01
+qcd80_04b9fb46 1:13:309291 pt 10.6 eta -0.59 phi -1.51 q 1 | gen pt 7.4 dR 0.030 mother 321 | trk hits 14 chi2/ndf 0.50 pterr 0.008
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.136 caloComp 0.935 em 0.48 had 2.40
+   segment - track prediction: DT1:not crossed DT3:not crossed DT4:dx -83.8+-11.1 ddxdz 0.12
+qcd80_04b9fb46 1:13:311155 pt 16.7 eta -1.78 phi -1.77 q -1 | gen pt 2.1 dR 0.085 mother -13 | trk hits 21 chi2/ndf 0.72 pterr 0.011
+   L3 (standalone) segments: CSC1(n1,arb0,dx0.0) CSC4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: CSC1(n0,arb0,dx) CSC1(n0,arb0,dx) CSC2(n1,arb1,dx2.4) CSC3(n0,arb0,dx) | arbitrated matches 1 | segComp 0.125 caloComp 0.500 em 0.00 had 0.00
+   segment - track prediction: CSC1:dx 13.4+-0.9 ddxdz -0.09 CSC4:not crossed
+qcd80_04b9fb46 1:13:311184 pt 7.1 eta -0.80 phi -0.86 q -1 | gen pt 5.3 dR 0.006 mother -211 | trk hits 14 chi2/ndf 0.67 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.033 caloComp 0.088 em 0.48 had 6.57
+   segment - track prediction: DT1:not crossed DT2:dx 85.0+-9.9 ddxdz -0.18
+qcd80_04b9fb46 1:13:311744 pt 4.7 eta 0.73 phi -2.08 q 1 | gen pt 4.7 dR 0.000 mother 411 | trk hits 16 chi2/ndf 1.00 pterr 0.006
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 40 glb hits 40 | search: DT1(n1,arb1,dx-28.3) DT2(n1,arb1,dx-40.6) DT3(n1,arb1,dx-61.7) DT4(n1,arb1,dx-87.5) | arbitrated matches 4 | segComp 0.800 caloComp 0.509 em 0.00 had 3.86
+   segment - track prediction: DT1:dx -28.3+-13.5 ddxdz 0.15 DT2:dx -40.6+-18.6 ddxdz 0.16 DT3:dx -61.7+-25.1 ddxdz 0.23 DT4:dx -87.5+-34.8 ddxdz 0.33
+qcd80_04b9fb46 1:13:312467 pt 4.6 eta -0.82 phi -0.39 q -1 | gen pt 0.2 dR 0.771 mother -321 | trk hits 18 chi2/ndf 0.59 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 28 glb hits 28 | search: DT1(n1,arb1,dx45.5) DT2(n1,arb1,dx53.5) DT3(n0,arb0,dx) | arbitrated matches 2 | segComp 0.492 caloComp 0.852 em 0.45 had 1.83
+   segment - track prediction: DT1:dx 45.5+-16.1 ddxdz -0.23 DT2:dx 53.5+-19.9 ddxdz -0.22 DT3:not crossed
+qcd80_04b9fb46 1:13:313218 pt 3.7 eta -0.52 phi 2.90 q 1 | gen pt 0.2 dR 0.906 mother 211 | trk hits 17 chi2/ndf 1.02 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 22 glb hits 22 | search: DT1(n1,arb1,dx29.8) DT2(n1,arb1,dx41.6) | arbitrated matches 2 | segComp 0.943 caloComp 0.520 em 0.50 had 2.24
+   segment - track prediction: DT1:dx 29.8+-25.8 ddxdz -0.16 DT2:dx 41.6+-32.4 ddxdz -0.11
+qcd80_04b9fb46 1:13:313269 pt 4.4 eta 0.20 phi -0.18 q 1 | gen pt 0.1 dR 1.084 mother -13 | trk hits 16 chi2/ndf 0.60 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 10 glb hits 10 | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) | arbitrated matches 0 | segComp 0.156 caloComp 0.897 em 0.13 had 1.51
+   segment - track prediction: DT1:dx 74.2+-14.8 ddxdz -0.10 DT2:dx 81.2+-20.2 ddxdz -0.08 DT3:not crossed
+qcd80_04b9fb46 1:13:313421 pt 4.0 eta 0.85 phi -1.27 q -1 | gen pt 0.1 dR 0.549 mother -211 | trk hits 16 chi2/ndf 0.50 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n2,arb0,dx0.0,-0.0)
+   global: isSA 1 isGlb 1 sa hits 12 glb hits 12 | search: DT1(n0,arb0,dx) DT2(n1,arb1,dx97.0) CSC1(n0,arb0,dx) | arbitrated matches 1 | segComp 0.215 caloComp 0.006 em 1.28 had 0.71
+   segment - track prediction: DT1:not crossed DT2:dx 97.0+-24.8 ddxdz -0.23 DT3:not crossed
+qcd80_04b9fb46 1:13:314973 pt 4.1 eta -0.95 phi -1.37 q -1 | gen pt 0.2 dR 0.228 mother -211 | trk hits 14 chi2/ndf 0.85 pterr 0.009
+   L3 (standalone) segments: DT1(n2,arb0,dx0.0,0.0) CSC2(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 6 glb hits 6 | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) CSC1(n0,arb0,dx) CSC2(n0,arb0,dx) | arbitrated matches 0 | segComp 0.074 caloComp 0.669 em 0.00 had 1.56
+   segment - track prediction: DT1:dx 74.0+-17.6 ddxdz -0.18 CSC2:not crossed
+qcd80_04b9fb46 1:13:315188 pt 10.5 eta -0.39 phi -2.23 q -1 | gen pt 6.8 dR 0.033 mother -321 | trk hits 14 chi2/ndf 1.32 pterr 0.008
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.012 caloComp 0.978 em 0.18 had 1.66
+   segment - track prediction: DT1:dx 43.5+-4.2 ddxdz -0.18 DT3:dx 68.5+-8.1 ddxdz -0.08 DT4:not crossed
+qcd80_04b9fb46 1:13:315310 pt 11.9 eta -0.08 phi 2.62 q 1 | gen pt 8.3 dR 0.003 mother 211 | trk hits 11 chi2/ndf 0.73 pterr 0.008
+   L3 (standalone) segments: DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.091 caloComp 0.824 em 0.23 had 4.29
+   segment - track prediction: DT3:dx -51.1+-7.5 ddxdz 0.08 DT4:dx -55.7+-9.9 ddxdz -0.01
+qcd80_04b9fb46 1:13:315361 pt 6.7 eta 1.06 phi 0.19 q -1 | gen pt 5.1 dR 0.006 mother -211 | trk hits 9 chi2/ndf 1.03 pterr 0.011
+   L3 (standalone) segments: DT1(n2,arb0,dx0.0,0.0) CSC1(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) CSC1(n0,arb0,dx) CSC2(n0,arb0,dx) | arbitrated matches 0 | segComp 0.055 caloComp 0.836 em 0.00 had 3.06
+   segment - track prediction: DT1:dx -48.2+-8.3 ddxdz 0.23 CSC1:not crossed
+qcd80_04b9fb46 1:13:315491 pt 5.4 eta -0.93 phi -1.19 q -1 | gen pt 4.8 dR 0.005 mother -211 | trk hits 14 chi2/ndf 0.86 pterr 0.009
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) CSC1(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 21 glb hits 21 | search: DT2(n1,arb1,dx39.2) CSC1(n0,arb0,dx) | arbitrated matches 1 | segComp 0.260 caloComp 0.788 em 0.00 had 2.36
+   segment - track prediction: DT1:not crossed DT2:dx 39.2+-15.1 ddxdz -0.09 CSC1:not crossed
+qcd80_04b9fb46 1:13:315523 pt 10.4 eta -1.08 phi 0.76 q 1 | gen pt 7.5 dR 0.004 mother 211 | trk hits 15 chi2/ndf 0.61 pterr 0.010
+   L3 (standalone) segments: DT1(n2,arb0,dx0.0,0.0) DT2(n1,arb0,dx0.0) CSC2(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) CSC1(n0,arb0,dx) CSC2(n0,arb0,dx) | arbitrated matches 0 | segComp 0.081 caloComp 0.059 em 0.47 had 12.42
+   segment - track prediction: DT1:dx -25.8+-4.8 ddxdz 0.10 DT2:dx -32.8+-6.7 ddxdz 0.08 CSC2:dx 39.6+-9.7 ddxdz -0.02
+qcd80_04b9fb46 1:13:315516 pt 4.2 eta -0.39 phi 1.09 q 1 | gen pt 0.2 dR 0.482 mother -211 | trk hits 19 chi2/ndf 0.43 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) | arbitrated matches 0 | segComp 0.000 caloComp 0.438 em 0.63 had 2.20
+   segment - track prediction: DT1:not crossed DT2:not crossed
+qcd80_04b9fb46 1:13:315744 pt 6.3 eta -0.91 phi -2.87 q -1 | gen pt 5.3 dR 0.035 mother -321 | trk hits 15 chi2/ndf 0.64 pterr 0.006
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 23 glb hits 23 | search: DT1(n1,arb1,dx33.7) DT2(n0,arb0,dx) CSC1(n0,arb0,dx) | arbitrated matches 1 | segComp 0.160 caloComp 0.630 em 0.51 had 0.98
+   segment - track prediction: DT1:dx 33.7+-9.0 ddxdz -0.21 DT2:not crossed
+qcd80_04b9fb46 1:13:315910 pt 9.8 eta 1.26 phi 3.14 q -1 | gen pt 7.4 dR 0.004 mother -211 | trk hits 13 chi2/ndf 0.99 pterr 0.010
+   L3 (standalone) segments: CSC1(n1,arb0,dx0.0) CSC2(n1,arb0,dx0.0) CSC3(n1,arb0,dx0.0) CSC4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: CSC1(n0,arb0,dx) CSC2(n0,arb0,dx) CSC3(n0,arb0,dx) CSC4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.000 caloComp 0.930 em 0.02 had 3.36
+   segment - track prediction: CSC1:not crossed CSC2:not crossed CSC3:not crossed CSC4:not crossed
+qcd80_04b9fb46 1:13:316316 pt 5.9 eta -0.58 phi 2.45 q 1 | gen pt 0.1 dR 0.831 mother -211 | trk hits 15 chi2/ndf 0.63 pterr 0.008
+   L3 (standalone) segments: DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.131 caloComp 0.956 em 0.26 had 1.77
+   segment - track prediction: DT2:dx -58.1+-12.7 ddxdz 0.20 DT3:not crossed
+qcd80_04b9fb46 1:13:316489 pt 3.5 eta -0.46 phi -2.92 q -1 | gen pt 0.5 dR 0.236 mother 211 | trk hits 15 chi2/ndf 1.29 pterr 0.006
+   L3 (standalone) segments: DT3(n2,arb0,dx0.0,-0.0) DT4(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n1,arb1,dx-146.5) DT2(n0,arb0,dx) | arbitrated matches 0 | segComp 0.000 caloComp 0.001 em 2.53 had 0.14
+   segment - track prediction: DT3:not crossed DT4:not crossed DT4:not crossed
+tt_013c3a1c 1:29:2828 pt 26.9 eta 0.04 phi -1.81 q 1 | gen pt 27.0 dR 0.000 mother 24 | trk hits 16 chi2/ndf 1.25 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.015 caloComp 0.017 em 0.00 had 18.53
+   segment - track prediction: DT1:dx -11.4+-1.5 ddxdz 0.07 DT2:dx -16.8+-2.1 ddxdz 0.07 DT3:dx -22.5+-2.9 ddxdz 0.04 DT4:not crossed
+tt_013c3a1c 1:29:2844 pt 4.1 eta 0.34 phi 0.84 q 1 | gen pt 31.3 dR 1.062 mother 511 | trk hits 11 chi2/ndf 0.85 pterr 0.008
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 35 glb hits 35 | search: DT1(n1,arb1,dx-28.3) DT2(n1,arb1,dx-42.1) DT3(n1,arb1,dx-56.4) | arbitrated matches 3 | segComp 0.841 caloComp 0.033 em 1.53 had 1.81
+   segment - track prediction: DT1:dx -28.3+-16.5 ddxdz 0.16 DT2:dx -42.1+-22.4 ddxdz 0.17 DT3:dx -56.4+-29.9 ddxdz 0.10
+tt_013c3a1c 1:29:2897 pt 4.8 eta 1.24 phi 0.72 q 1 | gen pt 7.2 dR 2.969 mother 411 | trk hits 10 chi2/ndf 0.84 pterr 0.011
+   L3 (standalone) segments: CSC1(n1,arb0,dx0.0) CSC2(n1,arb0,dx0.0) CSC3(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 6 glb hits 6 | search: CSC1(n1,arb1,dx-6.0) CSC1(n0,arb0,dx) CSC2(n1,arb1,dx-60.7) CSC3(n1,arb1,dx64.2) CSC4(n1,arb1,dx74.3) | arbitrated matches 4 | segComp 0.734 caloComp 0.846 em 0.00 had 3.33
+   segment - track prediction: CSC1:dx -52.0+-10.9 ddxdz 0.08 CSC2:dx -60.7+-15.5 ddxdz 0.02 CSC3:dx 64.2+-20.8 ddxdz 0.04
+tt_03051ea8 1:76:7509 pt 5.0 eta 0.26 phi -2.78 q -1 | gen pt 29.8 dR 0.965 mother -511 | trk hits 13 chi2/ndf 1.33 pterr 0.009
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 28 glb hits 28 | search: DT2(n1,arb1,dx-62.2) DT3(n1,arb1,dx-58.7) DT4(n0,arb0,dx) | arbitrated matches 2 | segComp 0.401 caloComp 0.939 em 0.39 had 1.81
+   segment - track prediction: DT1:not crossed DT2:dx -62.2+-15.6 ddxdz 0.15 DT3:dx -58.7+-21.4 ddxdz -0.19
+tt_03051ea8 1:76:7545 pt 3.3 eta 0.37 phi -2.59 q 1 | no gen | trk hits 16 chi2/ndf 0.77 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 24 glb hits 24 | search: DT1(n0,arb0,dx) | arbitrated matches 0 | segComp 0.000 caloComp 0.804 em 0.00 had 1.66
+   segment - track prediction: DT1:not crossed DT2:not crossed
+tt_03051ea8 1:76:7572 pt 4.7 eta -0.78 phi -1.00 q -1 | no gen | trk hits 17 chi2/ndf 0.80 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 24 glb hits 24 | search: DT1(n1,arb1,dx51.5) DT2(n0,arb0,dx) DT3(n0,arb0,dx) | arbitrated matches 1 | segComp 0.164 caloComp 0.398 em 0.12 had 0.75
+   segment - track prediction: DT1:dx 51.5+-13.9 ddxdz -0.24 DT2:not crossed
+tt_07fe1bbd 1:66:6524 pt 6.2 eta -0.99 phi -0.13 q 1 | no gen | trk hits 6 chi2/ndf 1.86 pterr 0.033
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) CSC2(n1,arb0,dx0.0) CSC3(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) CSC1(n0,arb0,dx) CSC2(n0,arb0,dx) | arbitrated matches 0 | segComp 0.072 caloComp 0.924 em 0.03 had 2.86
+   segment - track prediction: DT1:not crossed CSC2:not crossed CSC3:not crossed
+tt_07fe1bbd 1:66:6542 pt 5.6 eta 0.47 phi -0.06 q 1 | gen pt 4.5 dR 3.273 mother 15 | trk hits 17 chi2/ndf 0.51 pterr 0.006
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 40 glb hits 41 | search: DT1(n1,arb1,dx35.9) DT2(n1,arb1,dx49.6) DT3(n1,arb1,dx62.4) DT4(n1,arb1,dx67.9) | arbitrated matches 4 | segComp 0.833 caloComp 0.810 em 0.00 had 2.06
+   segment - track prediction: DT1:dx 35.9+-9.4 ddxdz -0.20 DT2:dx 49.6+-13.1 ddxdz -0.15 DT3:dx 62.4+-18.0 ddxdz -0.07 DT4:dx 67.9+-23.7 ddxdz -0.03
+tt_07fe1bbd 1:66:6546 pt 6.9 eta 0.17 phi -1.51 q -1 | gen pt 52.0 dR 0.583 mother 421 | trk hits 16 chi2/ndf 1.46 pterr 0.006
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.139 caloComp 0.003 em 0.09 had 7.89
+   segment - track prediction: DT1:dx -59.0+-6.7 ddxdz 0.38 DT2:dx -86.3+-9.4 ddxdz 0.29 DT3:dx -103.9+-13.1 ddxdz 0.02
+tt_07fe1bbd 1:66:6566 pt 20.6 eta 0.14 phi -2.03 q -1 | gen pt 20.5 dR 0.000 mother -511 | trk hits 16 chi2/ndf 1.07 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n1,arb1,dx-15.3) | arbitrated matches 1 | segComp 0.310 caloComp 0.335 em 0.43 had 7.95
+   segment - track prediction: DT1:dx 10.4+-2.0 ddxdz -0.06 DT3:dx 16.6+-3.9 ddxdz 0.00
+zmm_040171cf 1:103:10281 pt 4.1 eta -1.09 phi 0.33 q -1 | gen pt 47.7 dR 2.346 mother -13 | trk hits 13 chi2/ndf 1.24 pterr 0.008
+   L3 (standalone) segments: CSC1(n1,arb0,dx0.0) CSC3(n1,arb0,dx0.0)
+   global: isSA 1 isGlb 1 sa hits 8 glb hits 12 | search: DT1(n0,arb0,dx) CSC2(n1,arb1,dx-55.4) CSC3(n0,arb0,dx) CSC3(n1,arb1,dx56.5) CSC4(n0,arb0,dx) | arbitrated matches 2 | segComp 0.435 caloComp 0.417 em 0.59 had 1.26
+   segment - track prediction: CSC1:not crossed CSC3:dx 56.5+-37.4 ddxdz 0.01
+zmm_1245615f 1:130:12921 pt 27.0 eta 0.55 phi 2.54 q -1 | gen pt 27.1 dR 0.000 mother 23 | trk hits 16 chi2/ndf 0.89 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.017 caloComp 0.031 em 0.00 had 20.12
+   segment - track prediction: DT1:dx -8.8+-1.5 ddxdz 0.05 DT2:dx -12.5+-2.1 ddxdz 0.04 DT3:dx -16.4+-2.9 ddxdz 0.03 DT4:dx -19.3+-3.7 ddxdz 0.03
+zmm_1245615f 1:130:12966 pt 6.2 eta -0.39 phi 2.31 q 1 | gen pt 37.6 dR 2.400 mother 23 | trk hits 11 chi2/ndf 1.61 pterr 0.010
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.001 caloComp 0.576 em 0.00 had 1.13
+   segment - track prediction: DT1:dx -47.8+-8.8 ddxdz 0.19 DT2:not crossed DT3:dx -82.9+-16.6 ddxdz 0.22 DT4:dx -90.7+-22.5 ddxdz -0.09
+zmm_1245615f 1:130:12992 pt 40.1 eta -0.74 phi 1.83 q 1 | gen pt 39.5 dR 0.000 mother -13 | trk hits 15 chi2/ndf 1.33 pterr 0.007
+   L3 (standalone) segments: DT1(n1,arb0,dx0.0) DT2(n1,arb0,dx0.0) DT3(n1,arb0,dx0.0) DT4(n1,arb0,dx0.0)
+   global: isSA 0 isGlb 0 sa hits - glb hits - | search: DT1(n0,arb0,dx) DT2(n0,arb0,dx) DT3(n0,arb0,dx) DT4(n0,arb0,dx) | arbitrated matches 0 | segComp 0.000 caloComp 0.232 em 0.23 had 38.01
+   segment - track prediction: DT1:dx -6.1+-1.1 ddxdz 0.04 DT2:dx -9.0+-1.5 ddxdz 0.04 DT3:dx -11.9+-2.1 ddxdz 0.02 DT4:dx -14.1+-2.7 ddxdz 0.02
