@@ -1,0 +1,1 @@
+Go: A. Yagil, 22 Dec 21:34 PT, "yes, run the type 2 check locally", for studies/menu/2026-12-22-type2 (25 more BsToMuMu files, C++ and python, about 50 one-thread jobs, in rounds that keep all yagil jobs under 32 threads; relayed by the HLT menu session at 21:34 PT, his time not read)
