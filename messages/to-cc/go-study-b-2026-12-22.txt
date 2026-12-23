@@ -1,0 +1,1 @@
+Go: A. Yagil, 22 Dec 21:51 PT, "go with the integration build and study B with MET on QCD", for studies/menu/2026-12-22-l3-gaps study B (PF end to end on our muons, about 14 one-thread jobs in the master menu with HM_MUHLTPF=1; relayed by the HLT menu session at 21:51 PT, his time not read)
