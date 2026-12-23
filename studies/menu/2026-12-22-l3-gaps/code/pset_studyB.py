@@ -2,7 +2,7 @@
 # which runs their pset_menu_cmp.py (MENU=switch, menu_switch_cfg.py, read only, not copied). Settings come from the environment, as theirs:
 #   side R: MENU=switch, HM_MUHLT unset (release muons everywhere)
 #   side M: MENU=switch HM_MUHLT=switch HM_MUHLTM1=1 HM_MUHLTPF=1 (our muons in the paths, PF reads muhltGlobalMuons)
-# L1 as stored (their menu; our menu_cfg checks used the fixed GMT). Added here: generator particles, generator jets and generator MET made in
+# L1: HM_FIXL1=1 on both sides (master decision MD-4, 22 Dec 21:58 PT), the fixed GMT as in our menu_cfg checks; set by run_studyB.sh. Added here: generator particles, generator jets and generator MET made in
 # the job (the RAW files carry only the HepMC record), and the keep list for the study.
 exec(open("/home/users/yagil/csa28/hltmenu/switch/pset_menu_cmp.py").read())
 for k in ("keep *_hltHgcalTowerRho_*_*", "keep *_muhltL3Muons_*_*", "keep *_muhltIso025_*_*", "keep *_muhltIso040_*_*", "keep *_muhltHgcalIso_*_*", "keep *_hltGeneralTracks_*_*", "keep *_hltOnlineBeamSpot_*_*", "keep *_hltDt4DSegments_*_*", "keep *_hltCscSegments_*_*"):
@@ -26,3 +26,22 @@ for _l in ("hltPhase2L3Muons", "hltHpsPFTauProducer", "hltHpsSelectedPFTauLooseT
 import os
 if os.environ.get("HM_MUHLTPF") == "1":
     assert hasattr(process, "muhltGlobalMuons")
+# Every event, both sides (the HLT menu session, 22 Dec 21:59 PT: in the menu paths PF runs only where the path's L1 seed passes).
+# muhltEveryEvent: all producers of the PUPPI MET path, the AK4 PUPPI jet path and the IsoMu20 + tau path, in path order, filters left out.
+# On side M these paths carry our muons (HM_MUHLT=switch), so muhltL3Muons and muhltGlobalMuons come before PF as in the menu.
+class _Collect(object):
+    def __init__(self): self.mods = []
+    def enter(self, v):
+        if isinstance(v, cms.EDProducer) and v.label_() not in [m.label_() for m in self.mods]: self.mods.append(v)
+    def leave(self, v): pass
+_c = _Collect()
+for _p in ("HLT_IsoMu20_eta2p1_LooseDeepTauPFTauHPS27_eta2p1_CrossL1", "HLT_PFPuppiMETTypeOne140_PFPuppiMHT140", "HLT_AK4PFPuppiJet520"):
+    getattr(process, _p).visit(_c)
+if os.environ.get("HM_MUHLTPF") == "1":
+    for _l in ("muhltL3Muons", "muhltGlobalMuons"):
+        assert _l in [m.label_() for m in _c.mods], _l + " not in the every-event path"
+_seq = _c.mods[0]
+for _m in _c.mods[1:]: _seq = _seq + _m
+process.muhltEveryEvent = cms.Path(_seq)
+process.schedule.insert(len(process.schedule) - 1, process.muhltEveryEvent)
+print("muhltEveryEvent producers", len(_c.mods), [m.label_() for m in _c.mods if 'muhlt' in m.label_() or 'Puppi' in m.label_() or 'Tau' in m.label_()][:12])

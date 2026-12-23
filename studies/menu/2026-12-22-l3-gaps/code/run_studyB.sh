@@ -21,7 +21,7 @@ one() {  # $1 name, $2 maxEvents, $3 input, $4 side
   d=$OUT/$1/$4; mkdir -p $d; cd $d
   source /cvmfs/cms.cern.ch/cmsset_default.sh >/dev/null 2>&1
   cd /ceph/users/yagil/hltmenu/demo-dev/CMSSW_20_1_0_pre5/src && eval $(scram runtime -sh) >/dev/null 2>&1; cd $d
-  export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 CUDA_VISIBLE_DEVICES= MENU=switch
+  export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 CUDA_VISIBLE_DEVICES= MENU=switch HM_FIXL1=1   # MD-4 (master, 22 Dec 21:58 PT): fixed L1 on both sides
   if [ $4 = M ]; then export HM_MUHLT=switch HM_MUHLTM1=1 HM_MUHLTPF=1; fi
   echo "$(date) RUN START $1 $4 $3 branch $(git -C $CMSSW_BASE/src rev-parse --abbrev-ref HEAD) $(git -C $CMSSW_BASE/src rev-parse --short HEAD)" > job.log
   /usr/bin/time -v nice -n 19 cmsRun $PSET threads=1 maxEvents=$2 inputFiles=$3 outputFile=$d/out.root >> job.log 2>&1
