@@ -4,6 +4,7 @@ Generator objects are made in the job (genParticles from HepMC, ak4GenJetsNoNu, 
 Definitions (mine, to strike, STUDY_B_DESIGN.md):
   muons.csv : every generator muon (status 1) with pT > 3 and |eta| < 2.4. prompt = isPromptFinalState. pf_mu = a PF candidate of type muon
               (particleId 3) within dR < 0.01, pf_ch = a PF charged hadron (particleId 1) within dR < 0.01 (hltParticleFlowTmp).
+              nearest_id = particleId of the nearest charged PF candidate within dR < 0.01, 0 if none (the blind check's definition, 22 Dec 23:03).
   jets.csv  : every generator jet (ak4GenJetsNoNu) with pT > 20 and |eta| < 4.7; reco pT of the closest hltAK4PFPuppiJetsCorrected within dR < 0.2
               (-1 if none); has_mu = a generator muon with pT > 3 within dR < 0.4 of the generator jet.
   met.csv   : generator MET (pt, phi), hltPFPuppiMETTypeOne (pt, phi), hltPFPuppiMHT pt and hltPFPuppiHT sumEt where they ran (-1 if not).
@@ -30,21 +31,22 @@ def closest(eta, phi, objs, rmax):
         if x < bd: best, bd = o, x
     return best
 out = {k: open(f'{od}/{sample}_{side}_{k}.csv', 'w') for k in ('muons', 'jets', 'met', 'taus', 'taufake', 'paths')}
-out['muons'].write('run,lumi,event,pt,eta,phi,prompt,pf_mu,pf_ch\n'); out['jets'].write('run,lumi,event,gen_pt,gen_eta,reco_pt,has_mu\n')
+out['muons'].write('run,lumi,event,pt,eta,phi,prompt,pf_mu,pf_ch,nearest_id\n'); out['jets'].write('run,lumi,event,gen_pt,gen_eta,reco_pt,has_mu\n')
 out['met'].write('run,lumi,event,gen_met,gen_phi,met,met_phi,mht,ht\n'); out['taus'].write('run,lumi,event,vis_pt,vis_eta,sel_pt,hps_pt\n')
 out['taufake'].write('run,lumi,event,mu_pt,mu_eta,prompt,sel_tau\n'); out['paths'].write('run,lumi,event,path,accept\n')
 n = 0
 for ev in Events(f):
     a = ev.eventAuxiliary(); key = f'{a.run()},{a.luminosityBlock()},{a.event()}'; n += 1
     ev.getByLabel('genParticles', '', 'HLTX', hg); G = hg.product()
-    ev.getByLabel('hltParticleFlowTmp', '', 'HLTX', hpf); PF = [(c.eta(), c.phi(), c.particleId()) for c in hpf.product() if c.particleId() in (1, 3)]
+    ev.getByLabel('hltParticleFlowTmp', '', 'HLTX', hpf); PF = [(c.eta(), c.phi(), c.particleId()) for c in hpf.product() if c.particleId() in (1, 3)]; PQ = [(c.eta(), c.phi(), c.particleId()) for c in hpf.product() if c.charge() != 0]
     PMU = [x for x in PF if x[2] == 3]; PCH = [x for x in PF if x[2] == 1]
     mus = [g for g in G if abs(g.pdgId()) == 13 and g.status() == 1 and g.pt() > 3 and abs(g.eta()) < 2.4]
     ev.getByLabel('hltHpsSelectedPFTauLooseTauWPDeepTau', '', 'HLTX', hts); TS = [(t.eta(), t.phi(), t.pt()) for t in hts.product()]
     ev.getByLabel('hltHpsPFTauProducer', '', 'HLTX', hta); TA = [(t.eta(), t.phi(), t.pt()) for t in hta.product()]
     for g in mus:
         pr = int(g.statusFlags().isPrompt())
-        out['muons'].write(f'{key},{g.pt():.4f},{g.eta():.5f},{g.phi():.5f},{pr},{int(closest(g.eta(), g.phi(), PMU, 0.01) is not None)},{int(closest(g.eta(), g.phi(), PCH, 0.01) is not None)}\n')
+        nq = closest(g.eta(), g.phi(), PQ, 0.01)
+        out['muons'].write(f'{key},{g.pt():.4f},{g.eta():.5f},{g.phi():.5f},{pr},{int(closest(g.eta(), g.phi(), PMU, 0.01) is not None)},{int(closest(g.eta(), g.phi(), PCH, 0.01) is not None)},{nq[2] if nq else 0}\n')
         out['taufake'].write(f'{key},{g.pt():.4f},{g.eta():.5f},{pr},{int(closest(g.eta(), g.phi(), TS, 0.1) is not None)}\n')
     ev.getByLabel('ak4GenJetsNoNu', '', 'HLTX', hgj); ev.getByLabel('hltAK4PFPuppiJetsCorrected', '', 'HLTX', hj)
     RJ = [(j.eta(), j.phi(), j.pt()) for j in hj.product()]

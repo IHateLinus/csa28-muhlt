@@ -29,8 +29,9 @@ print('Events per sample:', ', '.join(f'{group(s)} {ev[s]}' for s in SAMPLES))
 
 # 1. PF muons
 print('\n## 1. Generator muons (pT > 3, |eta| < 2.4) found as PF muons (dR < 0.01)')
-print('| sample | muons | pT GeV | N | PF muon R | PF muon M | both | R only | M only | charged hadron R | charged hadron M |')
-print('|---|---|---|---|---|---|---|---|---|---|---|')
+print('PF muon = a PF muon within dR 0.01. Nearest = the nearest charged PF candidate within 0.01 is a muon (the blind check definition). Double = a PF muon and a PF charged hadron both within 0.01.')
+print('| sample | muons | pT GeV | N | PF muon R | PF muon M | nearest is muon R | nearest is muon M | double R | double M | both | R only | M only | charged hadron R | charged hadron M |')
+print('|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|')
 MR, MM = read('muons', 'R'), read('muons', 'M')
 for s in SAMPLES:
     for pr, pn in ((1, 'prompt'), (0, 'not prompt')):
@@ -42,7 +43,9 @@ for s in SAMPLES:
             if not n: continue
             a = np.array([int(x['pf_mu']) for x in r]); b = np.array([int(x['pf_mu']) for x in m])
             ca = sum(int(x['pf_ch']) for x in r); cb = sum(int(x['pf_ch']) for x in m)
-            print(f'| {group(s)} | {pn} | {lo}-{hi if hi < 1e8 else "inf"} | {n} | {cp(a.sum(), n)} | {cp(b.sum(), n)} | {(a & b).sum()} | {(a & ~b.astype(bool)).sum()} | {(b & ~a.astype(bool)).sum()} | {ca} | {cb} |')
+            na = sum(int(x['nearest_id']) == 3 for x in r); nb = sum(int(x['nearest_id']) == 3 for x in m)
+            da = sum(int(x['pf_mu']) and int(x['pf_ch']) for x in r); db = sum(int(x['pf_mu']) and int(x['pf_ch']) for x in m)
+            print(f'| {group(s)} | {pn} | {lo}-{hi if hi < 1e8 else "inf"} | {n} | {cp(a.sum(), n)} | {cp(b.sum(), n)} | {cp(na, n)} | {cp(nb, n)} | {da} | {db} | {(a & b).sum()} | {(a & ~b.astype(bool)).sum()} | {(b & ~a.astype(bool)).sum()} | {ca} | {cb} |')
 
 # helper for response / resolution
 def resol(gen, reco, even):
