@@ -16,7 +16,7 @@ NM = 'k sk chi2 eta phi0 nst nseg s sj de dp l1ok trkpt first'.split()
 tot = dict(cpp=0, py=0, same=0, onlycpp=0, onlypy=0, diff=0, track_cpp=0, track_py=0)
 for cp, pp in zip(sys.argv[1::2], sys.argv[2::2]):
     C = rd(cp, True); P = rd(pp, False)
-    C = [c[:13] + c[14:] for c in C]   # drop the C++ track index
+    C = [c[:14] + c[15:] for c in C]   # drop the C++ track index (column 14 after the run is dropped)
     key = lambda v: (int(v[0]), int(v[1]), int(v[9]), int(v[10]), round(v[5], 3))
     dc = {}; dp = {}
     for v in C: dc.setdefault(key(v), []).append(v)

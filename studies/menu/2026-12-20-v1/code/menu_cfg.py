@@ -30,6 +30,7 @@ opts.register('debugKeep', 0, S, I, '1 = also keep the HCAL rechits, PF clusters
 opts.register('lostFixes', 1, S, I, '1 = the three lost-muon fixes for L1-matched tracks, default since A. Yagil 22 Dec 2026 ~05:54 PT "b and review later on bigger sample and later w new tracking": wheel-gap cuts x1.25 at 0.15 <= |eta| < 0.30, chi2/ndof < 2.6 (one CSC station rule left out, his "leave it out" ~06:05 PT); 0 = V1 rule')
 opts.register('fixVariants', 0, S, I, '1 = also run the loosened clones of muhltL3Muons (gap, chi2, one CSC station) side by side, in every event, for the fake cost (A. Yagil 21 Dec "go, run the QCD and MinBias side by side")')
 opts.register('type2', 0, S, I, '1 = type 2 muons (L1 standalone, our standalone with the beam spot, HLT track), MuhltPromptMuons V3, plan studies/menu/2026-12-22-type2/PLAN.md agreed by A. Yagil 22 Dec 18:22 PT; 0 = V2')
+opts.register('type2All', 0, S, I, '1 = also run muhltL3Muons on its own path in every event (for the type 2 check against the python, which uses every event)')
 opts.register('type2Dump', '', S, T, 'file for the type-2 standalone dump (check against the python)')
 opts.parseArguments()
 sys.argv = sys.argv[:1]   # the driver file parses nothing, keep it from seeing our options
@@ -168,6 +169,8 @@ if opts.fixVariants == 1:   # 21 Dec 2026, fake cost of the lost-muon fixes. Val
     for k in list(V)[1:]:
         fx += getattr(process, k)
     process.muhltFixVariants = cms.Path(process.HLTRawToDigiSequence + process.HLTMuonlocalrecoSequence + process.HLTTrackingSequence + fx)
+if opts.type2All == 1:   # V3 check: muhltL3Muons in every event, not only behind the L1 seeds of the paths
+    process.muhltAllEvents = cms.Path(process.HLTRawToDigiSequence + process.HLTMuonlocalrecoSequence + process.HLTTrackingSequence + process.muhltL3Muons)
 process.out = cms.OutputModule('PoolOutputModule', fileName=cms.untracked.string(opts.rootOut), outputCommands=cms.untracked.vstring(
     'drop *', 'keep edmTriggerResults_*_*_*', 'keep *_l1tGTAlgoBlockProducer_*_*', 'keep *_muhltL3Muons_*_*', 'keep recoMuons_fx*_*_*', 'keep *_fx*_l1_*', 'keep *_muhltIso025_*_*',
     'keep *_muhltIso040_*_*', 'keep *_muhltHgcalIso_*_*', 'keep *_hltHgcalTowerRho_*_*', 'keep *_hltPhase2L3Muons_*_*', 'keep *_hltPhase2L3MuonCandidates_*_*', 'keep *_muhltTkMuonsGmtFix_*_*',
@@ -184,7 +187,7 @@ if opts.testDepthIso == 1:   # producer runs in the release IsoMu24 path right a
     process.HLT_IsoMu24_FromL1TkMuon.replace(process.hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000, process.hltPhase2L3MuonsEcalIsodR0p3dRVeto0p000 + process.muhltDepthIsoTest)
     process.out.outputCommands += ['keep *_muhltDepthIsoTest_*_*', 'keep *_hltPhase2L3MuonsEcalIso*_*_*']
 process.outPath = cms.EndPath(process.out)
-process.schedule = cms.Schedule(*([p.muhltFixL1] + keep + [getattr(p, x) for x in REL] + [getattr(p, x) for x in MINE] + ([p.muhltFixVariants] if opts.fixVariants == 1 else []) + [p.outPath]))
+process.schedule = cms.Schedule(*([p.muhltFixL1] + keep + [getattr(p, x) for x in REL] + [getattr(p, x) for x in MINE] + ([p.muhltFixVariants] if opts.fixVariants == 1 else []) + ([p.muhltAllEvents] if opts.type2All == 1 else []) + [p.outPath]))
 # the GT emulation reads the GMT tracker muons; with fixL1=1 everything that names l1tTkMuonsGmt is pointed to the fixed ones
 n = []
 if opts.fixL1 == 1:
