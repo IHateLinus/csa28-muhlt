@@ -1,0 +1,38 @@
+muhlt workingPointB: muhltIso025 releaseR03 cut 0.1, endcap track < 0.1 and HGCAL depth < 0.738
+===== muhltIso025 CHANGED
+cms.EDProducer("MuhltTrackIso",
+    TrackExtractorPSet = cms.PSet(
+        BeamSpotLabel = cms.InputTag("hltOnlineBeamSpot"),
+        BeamlineOption = cms.string('BeamSpotFromEvent'),
+        Chi2Ndof_Max = cms.double(1e+64),
+        Chi2Prob_Min = cms.double(-1.0),
+        ComponentName = cms.string('TrackExtractor'),
+        DR_Max = cms.double(0.5),
+        DR_Veto = cms.double(0.01),
+        DepositLabel = cms.untracked.string(''),
+        Diff_r = cms.double(0.1),
+        Diff_z = cms.double(0.2),
+        NHits_Min = cms.uint32(0),
+        Pt_Min = cms.double(-1.0),
+        inputTrackCollection = cms.InputTag("hltGeneralTracks")
+    ),
+    candidates = cms.InputTag("muhltL3Muons"),
+    coneDR = cms.double(0.3),
+    cut = cms.double(0.1),
+    endcapCut = cms.double(0.1),
+    endcapEtaMin = cms.double(1.5),
+    hgcal = cms.InputTag("muhltHgcalIso","sumSub"),
+    hgcalCut = cms.double(0.738),
+    maxDz = cms.double(0.05),
+    releaseR03 = cms.bool(True),
+    trackPtMin = cms.double(0.8),
+    tracks = cms.InputTag("hltGeneralTracks")
+)
+
+===== muhltIso040 unchanged
+FILTER hltDiMuon178RelTrkIsoFiltered0p4 DepTag ['hltPhase2L3MuonsTrkIsoRegionalNewdR0p3dRVeto0p005dz0p25dr0p20ChisqInfPtMin0p0Cut0p4'] paths []
+FILTER hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk DepTag ['hltPhase2L3MuonsTrkIsoRegionalNewdR0p3dRVeto0p005dz0p25dr0p20ChisqInfPtMin0p0Cut0p07'] paths []
+FILTER hltL3crIsoL1TkSingleMu22TrkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk DepTag ['hltPhase2L3MuonsTrkIsoRegionalNewdR0p3dRVeto0p005dz0p25dr0p20ChisqInfPtMin0p0Cut0p07'] paths []
+FILTER muhltDiMuon178RelTrkIsoFiltered0p4 DepTag ['muhltIso040'] paths ['HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon']
+FILTER muhltL3crIsoL1TkSingleMu18f20TrkIso0p25 DepTag ['muhltIso025'] paths ['HLT_IsoMu20_eta2p1_LooseDeepTauPFTauHPS27_eta2p1_CrossL1', 'muhltEveryEvent']
+FILTER muhltL3crIsoL1TkSingleMu22L3f24QTrkIso0p25 DepTag ['muhltIso025'] paths ['HLT_IsoMu24_FromL1TkMuon']
