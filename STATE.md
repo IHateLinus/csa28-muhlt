@@ -363,3 +363,7 @@ Lessons today: read the clock in the same command that writes a time; never writ
   - R03 isolation: the plan needs his choice of definition. I recommend the release offline one. With it, 48 muons would become PF muons, 22 of them prompt.
   - |eta| > 2.4: by design in both menus. L1 stops at 2.4, and ME0 is not used in the HLT. A small ME0 and L1 job is proposed and needs his go.
 - His words, 06:45 PT, relayed by the master: "yes, release isolation, no cut on pileup muons." MuhltGlobalFit V6 is written in the repo copy (fillIsolation, off by default). It is not built. The build and a 7-job PF test (NOTE.md section 3) wait on his go through the master.
+- 06:57-07:00 PT, his words relayed by the master:
+  - "keep our vertex collection." "keeo all colelctions is true always." Every run from now on keeps every collection the threads' modules make, plus our vertex (hltSeededPrimaryVertex, HM_VTX=add) and the beam spot. The keep rule is in studies/menu/2026-12-23-pf-iso/code/pset_isotest.py (labels that are not release modules, hlt*/muhlt*/hgcal*, SerialSync clones left out).
+  - "only the cut on dz is a test". The dz cut with our vertex is studied offline on the PF test outputs only. Nothing goes into the menu.
+- 06:57 PT: V6 built by the master in demo-dev (exit 0; the 3 files are identical to the repo copy). 06:57-06:58 PT: the 7 PF test jobs started, output /ceph/users/yagil/muhlt/isotest-448f04e-vtxadd.
