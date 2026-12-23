@@ -27,7 +27,8 @@ All 7 ended with /usr/bin/time exit status 0 and no fatal exception (out/isotest
 
 ## 3. Jets, MET and taus, off against on (out/isotest/offon_448f04e-vtxadd.md)
 - This is ana_studyB.py, with side R = off and side M = on.
-- No bin shows a difference: 0 bins are better and 0 are worse.
+- No jet, MET or tau bin moves beyond its 16-84 % band: 0 bins are called better and 0 worse.
+- Per event, values do change. The blind check finds MET changes in 48 of 1063 events, 46 with a change in the PF muon set (corrected 23 Dec 08:0x, see NOTE_pfcriteria.md section 3).
 
 ## 4. The dz cut with our vertex, a test only (his "only the cut on dz is a test", 07:00 PT)
 - PF muons with the isolation on, cut on |muon track vz - hltSeededPrimaryVertex z|.
