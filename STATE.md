@@ -333,3 +333,4 @@ Type 2 study code to port (studies/io-match/):
   2026-12-17-combined/code/ruleb.py and 2026-12-20-option-c/code/ruleb_c10.py: rule B (standalone without track not used; duplicates).
 First step: write every table above to text (or a cfi) the C++ can read, then validate muon by muon against the python on the same events.
 Lessons today: read the clock in the same command that writes a time; never write an id (commit, file) before reading it; read the release code before saying what the release does (the "release refitter rejects outliers" error).
+- 22 Dec 18:12 PT: blind recompute CHECKED the V5 same-muons PF table exactly (reviews/check-v5-pf-2026-12-22). Barrel 701 = 701 of 845 (discordant 2 and 2, McNemar p = 1.0), endcap 745 = 745 of 747. CPU numbers not part of the check. This session stops here; the fresh session starts from the HANDOFF section above.
