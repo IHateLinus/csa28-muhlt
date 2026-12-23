@@ -7,6 +7,8 @@
 #   the isolation step" (the filter product exists only when the path got there; the path's L1 filter precedes it);
 #   track isolation, two definitions: r03 = isolationR03().sumPt of muhltGlobalMuons (release offline definition, V6), tki = MuhltTrackIso
 #   (hltGeneralTracks pT > 0.8, dR < 0.3 at the track direction, |dz - dz_mu| < 0.05 cm, own track excluded), both sums in GeV;
+#   hgsub = HGCAL depth isolation sumSub (muhltHgcalIso, GeV, endcap muons), l1pt = highest corrected L1 tracker muon pT
+#   (muhltTkMuonsGmtFix) within dR < 0.3, for the muon-only IsoMu20 option;
 #   menu decision iso025 (muhltIso025, barrel track < 0.25, endcap track < 0.15 and HGCAL depth < 0.738) and its value;
 #   calorimeter B1 inputs: ECAL and HCAL PF cluster pT summed in annuli of dR around the muon direction at the vertex (as the release
 #   producers), edges ANN, for cluster pT thresholds THR;
@@ -18,6 +20,7 @@ import sys, glob, json, math
 import ROOT
 ROOT.gSystem.Load("libFWCoreFWLite"); ROOT.FWLiteEnabler.enable(); ROOT.gSystem.Load("libDataFormatsFWLite"); ROOT.gSystem.Load("libDataFormatsMuonReco")
 from DataFormats.FWLite import Events, Handle
+sys.path.insert(0, "/home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-20-v1/code"); import amap   # stale-value-safe AssociationMap reader
 d, out = sys.argv[1], sys.argv[2]
 files = sorted(glob.glob("%s/out*.root" % d))
 ANN = [0., 0.01, 0.02, 0.05, 0.1, 0.2, 0.3]
@@ -28,6 +31,7 @@ hgen = H("std::vector<reco::io_v1::GenParticle>"); hx = H("ROOT::Math::PositionV
 hf = H("trigger::io_v1::TriggerFilterObjectWithRefs"); hgt = H("std::map<std::string,l1t::io_v1::P2GTAlgoBlock>")
 hrho = H("double"); hE = H("std::vector<reco::io_v1::PFCluster>"); hH = H("std::vector<reco::io_v1::PFCluster>")
 hiso = H("edm::ValueMap<bool>"); hisov = H("edm::ValueMap<float>")
+hhg = H("edm::AssociationMap<edm::OneToValue<std::vector<reco::io_v1::RecoChargedCandidate>,float,unsigned int> >"); hl1 = H("std::vector<l1t::io_v1::TrackerMuon>")
 REF = "edm::Ref<std::vector<reco::RecoChargedCandidate>,reco::RecoChargedCandidate,edm::refhelper::FindUsingAdvance<std::vector<reco::RecoChargedCandidate>,reco::RecoChargedCandidate> >"
 def dR(e1, p1, e2, p2):
     dp = abs(p1 - p2)
@@ -69,6 +73,8 @@ for f in files:
         mus = list(hm.product()); gms = list(hg_.product())
         assert len(mus) == len(gms) and all(abs(a.pt() - b.pt()) < 1e-6 for a, b in zip(mus, gms))
         iso_ok = e.getByLabel(("muhltIso025", "", "HLTX"), hiso); isov_ok = e.getByLabel(("muhltIso025", "value", "HLTX"), hisov)
+        hg_ok = e.getByLabel(("muhltHgcalIso", "sumSub", "HLTX"), hhg); HG = amap.values(hhg.product(), mus) if hg_ok and mus else {}
+        e.getByLabel(("muhltTkMuonsGmtFix", "", "HLTX"), hl1); L1 = [(x.phPt(), x.phEta(), x.phPhi()) for x in hl1.product()]
         tks = [(t.pt(), t.eta(), t.phi(), t.dz()) for t in ht.product()]
         ecl = [(c.pt(), c.eta(), c.phi()) for c in hE.product()]; hcl = [(c.pt(), c.eta(), c.phi()) for c in hH.product()]
         gens = [g for g in hgen.product() if g.status() == 1]
@@ -99,7 +105,8 @@ for f in files:
                                 r03=gm.isolationR03().sumPt, isovalid=gm.isIsolationValid(), tki=tki,
                                 iso025=(bool(hiso.product().get(i)) if iso_ok and hiso.product().size() == len(mus) else None),
                                 iso025v=(float(hisov.product().get(i)) if isov_ok and hisov.product().size() == len(mus) else None),
-                                ecal=ann(ecl), hcal=ann(hcl), rho=rho, cls=cls, gpt=gpt))
+                                ecal=ann(ecl), hcal=ann(hcl), rho=rho, cls=cls, gpt=gpt, hgsub=HG.get(i),
+                                l1pt=max([x[0] for x in L1 if dR(mu.eta(), mu.phi(), x[1], x[2]) < 0.3], default=0.)))
         for g, c in gmu:
             if c != "prompt" or abs(g.eta()) >= 2.4: continue
             b = min([(dR(g.eta(), g.phi(), mu.eta(), mu.phi()), i) for i, mu in enumerate(mus)], default=(99., -1))
