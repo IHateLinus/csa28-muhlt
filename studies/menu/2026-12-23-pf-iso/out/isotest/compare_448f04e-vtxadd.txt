@@ -1,0 +1,9 @@
+1. muons checked 1224 isIsolationValid 1224 max |module R03 sumPt - offline sum| 3e-05 GeV, muons above 1e-3: 0
+2. PF muons by generator class | N | off | on | gained | lost | gained, offline estimate | isMuon on
+   prompt | 315 | 288 | 310 | 22 | 0 | 22 | 309
+   nonprompt | 642 | 553 | 558 | 5 | 0 | 5 | 534
+   nomatch | 267 | 161 | 182 | 21 | 0 | 21 | 179
+3. dz cut, PF muons with isolation on, |muon vz - hltSeededPrimaryVertex z| < X (68% CP)
+   prompt X=0.05: 300/310 = 0.968 [0.954, 0.978] X=0.10: 302/310 = 0.974 [0.962, 0.983] X=0.20: 303/310 = 0.977 [0.966, 0.986] X=0.50: 304/310 = 0.981 [0.969, 0.988]
+   nonprompt X=0.05: 353/558 = 0.633 [0.611, 0.654] X=0.10: 400/558 = 0.717 [0.697, 0.736] X=0.20: 445/558 = 0.797 [0.779, 0.815] X=0.50: 465/558 = 0.833 [0.816, 0.849]
+   nomatch X=0.05: 19/182 = 0.104 [0.082, 0.132] X=0.10: 22/182 = 0.121 [0.096, 0.150] X=0.20: 24/182 = 0.132 [0.106, 0.162] X=0.50: 35/182 = 0.192 [0.162, 0.226]

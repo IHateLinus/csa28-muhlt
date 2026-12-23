@@ -1,0 +1,8 @@
+qcd50_0326ba84 on_bytes 1297354587 300 events off_bytes 563445738 300 events
+qcd80_04b9fb46 on_bytes 1307447980 300 events off_bytes 571817330 300 events
+tables_offon on_bytes   off_bytes  
+tt_013c3a1c on_bytes 443406047 100 events off_bytes 199439399 100 events
+tt_03051ea8 on_bytes 437620670 100 events off_bytes 195371883 100 events
+tt_07fe1bbd on_bytes 439873384 100 events off_bytes 197115652 100 events
+zmm_040171cf on_bytes 354389836 82 events off_bytes 156631936 82 events
+zmm_1245615f on_bytes 349339313 81 events off_bytes 154148370 81 events

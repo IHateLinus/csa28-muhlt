@@ -1,0 +1,16 @@
+tt_013c3a1c done
+qcd50_0326ba84 done
+qcd80_04b9fb46 done
+tt_03051ea8 done
+zmm_040171cf done
+tt_07fe1bbd done
+zmm_1245615f done
+compare rc=0
+ana rc=0
+ls: cannot access '/ceph/users/yagil/muhlt/isotest-448f04e-vtxadd/tables_offon/M/out*.root': No such file or directory
+ls: cannot access '/ceph/users/yagil/muhlt/studyB-5744401/tables_offon/M/out*.root': No such file or directory
+stat: missing operand
+Try 'stat --help' for more information.
+stat: missing operand
+Try 'stat --help' for more information.
+Wed Dec 23 07:25:52 PST 2026 POST DONE
