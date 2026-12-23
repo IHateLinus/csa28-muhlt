@@ -8,4 +8,4 @@ if os.environ.get("HM_MUHLTCALO") == "1":
 if os.environ.get("HM_TYPE2") == "1":
     process.muhltL3Muons.type2 = cms.bool(True)
 print("pset_calocompat: fillCaloCompatibility", process.muhltGlobalMuons.fillCaloCompatibility.value() if hasattr(process.muhltGlobalMuons, "fillCaloCompatibility") else "absent",
-      "type2", process.muhltL3Muons.type2.value(), "fillIsolation", process.muhltGlobalMuons.fillIsolation.value())
+      "type2", (process.muhltL3Muons.type2.value() if hasattr(process.muhltL3Muons, "type2") else "absent (module default)"), "fillIsolation", process.muhltGlobalMuons.fillIsolation.value())
