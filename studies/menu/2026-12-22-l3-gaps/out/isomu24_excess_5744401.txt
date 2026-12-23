@@ -1,0 +1,48 @@
+## qcd50_0326ba84: events 300, IsoMu24 R 4 M 8, M only 4, R only 0
+event 287737 lumi 7: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk (index 128)
+  ours pT 29.8 eta -1.02 track iso 0.000 isolated True | gen pT 29.1 not prompt mother 511 | release L3 pT 29.8 HGCAL iso 0.00 GeV
+event 287906 lumi 7: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70 (index 104)
+  ours pT 28.0 eta +2.35 track iso 0.135 isolated True | gen pT 28.4 not prompt mother -511 | release L3 pT 28.0 HGCAL iso 161.59 GeV
+event 294486 lumi 7: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70 (index 104)
+  ours pT 27.4 eta -2.35 track iso 0.079 isolated True | gen pT 27.5 not prompt mother 521 | release L3 pT 27.5 HGCAL iso 143.18 GeV
+event 295365 lumi 7: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk (index 128)
+  ours pT 26.8 eta -0.31 track iso 0.050 isolated True | gen pT 26.6 not prompt mother 531 | release L3 pT 26.8 HGCAL iso 0.00 GeV
+## qcd80_04b9fb46: events 300, IsoMu24 R 0 M 6, M only 6, R only 0
+event 308993 lumi 13: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41 (index 102)
+  ours pT 30.6 eta -0.00 track iso 0.192 isolated True | gen pT 30.4 not prompt mother 511 | release L3 pT 30.6 HGCAL iso 0.00 GeV
+event 311181 lumi 13: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk (index 128)
+  ours pT 43.8 eta -1.36 track iso 0.222 isolated True | gen pT 43.7 not prompt mother 511 | release L3 pT 44.4 HGCAL iso 15.94 GeV
+event 311597 lumi 13: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41 (index 102)
+  ours pT 36.7 eta -1.10 track iso 0.161 isolated True | gen pT 36.2 not prompt mother 521 | release L3 pT 36.8 HGCAL iso 0.00 GeV
+event 314678 lumi 13: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41 (index 102)
+  ours pT 39.2 eta +1.31 track iso 0.241 isolated True | gen pT 38.8 not prompt mother -511 | release L3 pT 39.2 HGCAL iso 4.30 GeV
+event 315828 lumi 13: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41 (index 102)
+  ours pT 54.0 eta +0.61 track iso 0.230 isolated True | gen pT 53.6 not prompt mother -511 | release L3 pT 54.0 HGCAL iso 0.00 GeV
+event 316282 lumi 13: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40 (index 103)
+  ours pT 32.3 eta -0.55 track iso 0.000 isolated True | gen pT 32.3 not prompt mother -511 | release L3 pT 32.3 HGCAL iso 0.00 GeV
+## zmm_1245615f: events 81, IsoMu24 R 55 M 57, M only 2, R only 0
+event 12980 lumi 130: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhgcalIsoFiltered4p70 (index 104)
+  ours pT 27.3 eta -2.32 track iso 0.000 isolated True | gen pT 24.7 prompt mother 23 | release L3 pT 27.3 HGCAL iso 182.56 GeV
+event 12997 lumi 130: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk (index 128)
+  ours pT 32.8 eta -1.08 track iso 0.091 isolated True | gen pT 32.4 prompt mother 23 | release L3 pT 32.8 HGCAL iso 0.00 GeV
+## zmm_040171cf: events 82, IsoMu24 R 45 M 46, M only 1, R only 0
+event 10201 lumi 103: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfhcalIsoFiltered0p40 (index 103)
+  ours pT 27.3 eta +0.87 track iso 0.000 isolated True | gen pT 27.3 prompt mother 23 | release L3 pT 27.3 HGCAL iso 0.00 GeV
+## tt_013c3a1c: events 100, IsoMu24 R 16 M 19, M only 3, R only 0
+event 2811 lumi 29: release path stopped at hltL3fL1TkSingleMu22L3Filtered24Q (index 65)
+  ours pT 41.0 eta -0.33 track iso 0.000 isolated True | gen pT 41.3 not prompt mother -531 | no release L3 candidate within 0.01
+  ours pT 38.2 eta -0.38 track iso 0.974 isolated False | no gen muon within 0.01 | no release L3 candidate within 0.01
+event 2824 lumi 29: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk (index 128)
+  ours pT 27.1 eta +0.47 track iso 0.127 isolated True | gen pT 27.2 prompt mother -24 | release L3 pT 27.1 HGCAL iso 0.00 GeV
+event 2891 lumi 29: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk (index 128)
+  ours pT 50.5 eta +0.52 track iso 0.192 isolated True | gen pT 50.6 not prompt mother -511 | release L3 pT 50.5 HGCAL iso 0.00 GeV
+## tt_03051ea8: events 100, IsoMu24 R 21 M 22, M only 1, R only 0
+event 7594 lumi 76: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3trkIsoRegionalNewFiltered0p07EcalHcalHgcalTrk (index 128)
+  ours pT 46.6 eta -0.34 track iso 0.000 isolated True | gen pT 47.0 prompt mother 24 | release L3 pT 46.5 HGCAL iso 0.00 GeV
+## tt_07fe1bbd: events 100, IsoMu24 R 12 M 15, M only 3, R only 0
+event 6508 lumi 66: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41 (index 102)
+  ours pT 28.8 eta +0.54 track iso 0.000 isolated True | gen pT 28.7 not prompt mother -521 | release L3 pT 28.8 HGCAL iso 0.00 GeV
+event 6531 lumi 66: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41 (index 102)
+  ours pT 34.1 eta +0.56 track iso 0.103 isolated True | gen pT 33.9 not prompt mother 511 | release L3 pT 34.0 HGCAL iso 0.00 GeV
+event 6586 lumi 66: release path stopped at hltL3crIsoL1TkSingleMu22L3f24QL3pfecalIsoFiltered0p41 (index 102)
+  ours pT 27.8 eta +1.20 track iso 0.000 isolated True | gen pT 28.0 not prompt mother -521 | release L3 pT 27.7 HGCAL iso 0.22 GeV
