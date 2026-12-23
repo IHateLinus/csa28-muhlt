@@ -1,0 +1,15 @@
+08:27:43 start zmm_1245615f M, yagil cmsRun threads before 0
+08:27:49 start zmm_040171cf M, yagil cmsRun threads before 1
+08:27:54 start tt_013c3a1c M, yagil cmsRun threads before 2
+08:27:59 start tt_03051ea8 M, yagil cmsRun threads before 3
+08:28:04 start tt_07fe1bbd M, yagil cmsRun threads before 4
+08:28:09 start qcd50_0326ba84 M, yagil cmsRun threads before 5
+08:28:15 start qcd80_04b9fb46 M, yagil cmsRun threads before 6
+zmm_1245615f M done
+zmm_040171cf M done
+tt_03051ea8 M done
+tt_013c3a1c M done
+tt_07fe1bbd M done
+qcd80_04b9fb46 M done
+qcd50_0326ba84 M done
+Wed Dec 23 08:52:07 PST 2026 ALL DONE
