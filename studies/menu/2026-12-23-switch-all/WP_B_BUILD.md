@@ -2,7 +2,7 @@
 
 Decisions: his 11:44 PT "good call" (WP B, release R03 tracks) and 11:51 PT "I'd go with .1 for both" (relayed by hltmenu).
 Config: studies/menu/2026-12-20-v1/code/Muhlt/TrackIso/python/releaseR03.py, function workingPointB(process, cut=0.1, dropHgcal=True).
-  Sets muhltIso025: releaseR03 = True, TrackExtractorPSet = MIsoTrackExtractorBlock on hltGeneralTracks / hltOnlineBeamSpot, cut 0.1, endcapCut 0.1.
+  Sets muhltIso025: releaseR03 = True, TrackExtractorPSet = MIsoTrackExtractorBlock on hltGeneralTracks / hltOnlineBeamSpot, cut 0.1 for all eta (hgcal, endcapCut, endcapEtaMin, hgcalCut removed).
   Both IsoMu24 and IsoMu20+tau filters read muhltIso025. muhltIso040 (Mu17_Mu8, 0.4) unchanged.
   Endcap HGCAL depth cut dropped (his 12:05 PT "y", track only everywhere). muhltHgcalIso is removed from the HLT_ paths (IsoMu24, IsoMu20+tau)
   and stays only in our diagnostic path muhltEveryEvent. Its inputs (HGCAL rechit towers, tower rho) are left in place, not checked.
