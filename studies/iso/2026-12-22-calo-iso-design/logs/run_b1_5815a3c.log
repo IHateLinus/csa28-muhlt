@@ -1,0 +1,85 @@
+07:24:35 start qcd50_0326ba84, yagil cmsRun threads before 2, other yagil memory 4 GB, own jobs 0
+07:24:41 start qcd50_070b943c, yagil cmsRun threads before 3, other yagil memory 4 GB, own jobs 1
+07:24:46 start qcd50_0a873423, yagil cmsRun threads before 4, other yagil memory 5 GB, own jobs 2
+07:24:51 start qcd50_0abb2e7c, yagil cmsRun threads before 8, other yagil memory 4 GB, own jobs 3
+07:24:57 start qcd50_0f0b4680, yagil cmsRun threads before 9, other yagil memory 5 GB, own jobs 4
+07:25:02 start qcd50_11a196a5, yagil cmsRun threads before 10, other yagil memory 5 GB, own jobs 5
+07:25:08 start qcd80_04b9fb46, yagil cmsRun threads before 11, other yagil memory 5 GB, own jobs 6
+07:25:13 start qcd80_130e2208, yagil cmsRun threads before 12, other yagil memory 5 GB, own jobs 7
+07:25:18 start qcd80_138d4599, yagil cmsRun threads before 13, other yagil memory 4 GB, own jobs 8
+07:25:24 start qcd80_19e020e2, yagil cmsRun threads before 14, other yagil memory 5 GB, own jobs 9
+07:25:29 start qcd80_1cf95653, yagil cmsRun threads before 15, other yagil memory 5 GB, own jobs 10
+07:25:35 start qcd80_28889732, yagil cmsRun threads before 16, other yagil memory 5 GB, own jobs 11
+07:25:40 start zmm_005e14a0, yagil cmsRun threads before 17, other yagil memory 5 GB, own jobs 12
+07:25:45 start zmm_0120e5aa, yagil cmsRun threads before 18, other yagil memory 5 GB, own jobs 13
+07:25:51 start zmm_026f9992, yagil cmsRun threads before 19, other yagil memory 5 GB, own jobs 14
+07:25:56 start zmm_02d8d9f2, yagil cmsRun threads before 20, other yagil memory 4 GB, own jobs 15
+07:26:02 start zmm_03e1cd6c, yagil cmsRun threads before 21, other yagil memory 4 GB, own jobs 16
+07:26:07 start zmm_040171cf, yagil cmsRun threads before 22, other yagil memory 4 GB, own jobs 17
+07:26:12 start zmm_04966f16, yagil cmsRun threads before 23, other yagil memory 4 GB, own jobs 18
+07:26:18 start zmm_06dce689, yagil cmsRun threads before 24, other yagil memory 4 GB, own jobs 19
+07:26:23 start zmm_0a6e824d, yagil cmsRun threads before 25, other yagil memory 4 GB, own jobs 20
+07:26:29 start zmm_0bbe00be, yagil cmsRun threads before 26, other yagil memory 4 GB, own jobs 21
+07:26:34 start zmm_0f4eeab5, yagil cmsRun threads before 27, other yagil memory 4 GB, own jobs 22
+zmm_005e14a0 done
+zmm_0120e5aa done
+zmm_0bbe00be done
+zmm_03e1cd6c done
+zmm_04966f16 done
+07:34:41 start zmm_110e2328, yagil cmsRun threads before 23, other yagil memory 5 GB, own jobs 18
+07:34:47 start zmm_1156f7aa, yagil cmsRun threads before 23, other yagil memory 5 GB, own jobs 19
+07:34:52 start zmm_115eb8a3, yagil cmsRun threads before 25, other yagil memory 5 GB, own jobs 20
+07:34:58 start zmm_1245615f, yagil cmsRun threads before 21, other yagil memory 1 GB, own jobs 21
+zmm_0f4eeab5 done
+07:35:03 start w_001bbdcc, yagil cmsRun threads before 21, other yagil memory 1 GB, own jobs 21
+zmm_0a6e824d done
+zmm_06dce689 done
+07:35:08 start w_00f6a180, yagil cmsRun threads before 20, other yagil memory 1 GB, own jobs 20
+07:35:14 start w_0acdf065, yagil cmsRun threads before 21, other yagil memory 1 GB, own jobs 21
+07:35:19 start w_0aeec214, yagil cmsRun threads before 22, other yagil memory 1 GB, own jobs 22
+zmm_040171cf done
+07:37:25 start w_0af372c2, yagil cmsRun threads before 24, other yagil memory 3 GB, own jobs 22
+zmm_02d8d9f2 done
+zmm_026f9992 done
+07:39:31 start w_0eae47ba, yagil cmsRun threads before 28, other yagil memory 8 GB, own jobs 21
+zmm_1156f7aa done
+zmm_1245615f done
+zmm_110e2328 done
+07:43:37 start w_0ffb82af, yagil cmsRun threads before 29, other yagil memory 15 GB, own jobs 19
+07:43:42 start w_10aa3ae3, yagil cmsRun threads before 30, other yagil memory 14 GB, own jobs 20
+zmm_115eb8a3 done
+07:44:48 start w_11b22d47, yagil cmsRun threads before 30, other yagil memory 11 GB, own jobs 20
+w_0aeec214 done
+07:44:54 start w_144f4dd0, yagil cmsRun threads before 30, other yagil memory 12 GB, own jobs 20
+w_00f6a180 done
+07:44:59 start tt_013c3a1c, yagil cmsRun threads before 30, other yagil memory 11 GB, own jobs 20
+w_0acdf065 done
+07:45:04 start tt_03051ea8, yagil cmsRun threads before 30, other yagil memory 11 GB, own jobs 20
+w_001bbdcc done
+07:46:10 start tt_07fe1bbd, yagil cmsRun threads before 30, other yagil memory 11 GB, own jobs 20
+w_0af372c2 done
+07:48:16 start tt_081b145f, yagil cmsRun threads before 30, other yagil memory 11 GB, own jobs 20
+w_0eae47ba done
+07:49:22 start tt_0842eab7, yagil cmsRun threads before 30, other yagil memory 11 GB, own jobs 20
+qcd80_28889732 done
+qcd50_0a873423 done
+qcd80_04b9fb46 done
+qcd80_19e020e2 done
+qcd50_070b943c done
+qcd50_0326ba84 done
+qcd80_130e2208 done
+qcd50_0f0b4680 done
+qcd80_138d4599 done
+w_0ffb82af done
+w_10aa3ae3 done
+qcd50_11a196a5 done
+w_11b22d47 done
+qcd50_0abb2e7c done
+w_144f4dd0 done
+tt_03051ea8 done
+tt_013c3a1c done
+tt_07fe1bbd done
+qcd80_1cf95653 done
+tt_081b145f done
+tt_0842eab7 done
+Wed Dec 23 07:58:11 PST 2026 ALL DONE
