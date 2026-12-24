@@ -1,0 +1,25 @@
+generator prompt muons in set A ZMM 227 found again in set B 227
+pT > 8 [(('A failed_type2_only', 'B failed_type2_only'), 1), (('A failed_type2_only', 'B not_found'), 1), (('A fit', 'B fit'), 204), (('A fit', 'B not_found'), 21)]
+pT > 24 [(('A failed_type2_only', 'B failed_type2_only'), 1), (('A failed_type2_only', 'B not_found'), 1), (('A fit', 'B fit'), 171), (('A fit', 'B not_found'), 4)]
+10203 pT 14.848 eta 0.3257 A: fit type 1 | B: not_found 
+10204 pT 14.269 eta 0.9747 A: fit type 1 | B: not_found 
+10207 pT 15.160 eta 1.3942 A: fit type 1 | B: not_found 
+10218 pT 15.073 eta 0.1706 A: fit type 1 | B: not_found 
+10222 pT 18.860 eta -0.0292 A: fit type 1 | B: not_found 
+10223 pT 18.118 eta 0.2714 A: fit type 1 | B: not_found 
+10229 pT 15.203 eta 1.6503 A: fit type 1 | B: not_found 
+10233 pT 19.880 eta -0.2162 A: fit type 1 | B: not_found 
+10239 pT 16.635 eta 0.6184 A: fit type 1 | B: not_found 
+10240 pT 34.677 eta -2.3263 A: fit type 4 | B: not_found 
+10280 pT 19.439 eta 0.0670 A: fit type 1 | B: not_found 
+10286 pT 17.003 eta -0.7286 A: fit type 4 | B: not_found 
+10298 pT 15.994 eta 1.0266 A: fit type 1 | B: not_found 
+12902 pT 8.910 eta 0.2414 A: fit type 1 | B: not_found 
+12909 pT 12.271 eta 0.5738 A: fit type 1 | B: not_found 
+12921 pT 27.062 eta 0.5454 A: failed_type2_only type 2 | B: not_found 
+12924 pT 16.277 eta 0.4141 A: fit type 1 | B: not_found 
+12926 pT 73.930 eta -0.2688 A: fit type 4 | B: not_found 
+12926 pT 17.422 eta -2.1678 A: fit type 1 | B: not_found 
+12960 pT 43.803 eta -1.2884 A: fit type 4 | B: not_found 
+12960 pT 37.839 eta -0.2509 A: fit type 4 | B: not_found 
+12971 pT 13.550 eta 0.0682 A: fit type 1 | B: not_found 

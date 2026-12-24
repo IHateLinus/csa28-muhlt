@@ -1,0 +1,20 @@
+EVENTS set A sample qcd50_0326ba84 file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/qcd50_0326ba84/M/out_numEvent300.root events 300 L3 muons 367 with global fit 353 type 2 15 type 2 failed 6
+EVENTS set A sample qcd80_04b9fb46 file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/qcd80_04b9fb46/M/out_numEvent300.root events 300 L3 muons 374 with global fit 344 type 2 21 type 2 failed 13
+EVENTS set A sample tt_013c3a1c file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/tt_013c3a1c/M/out.root events 100 L3 muons 85 with global fit 80 type 2 3 type 2 failed 1
+EVENTS set A sample tt_03051ea8 file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/tt_03051ea8/M/out.root events 100 L3 muons 94 with global fit 92 type 2 3 type 2 failed 0
+EVENTS set A sample tt_07fe1bbd file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/tt_07fe1bbd/M/out.root events 100 L3 muons 89 with global fit 82 type 2 4 type 2 failed 3
+EVENTS set A sample zmm_040171cf file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/zmm_040171cf/M/out.root events 82 L3 muons 125 with global fit 125 type 2 1 type 2 failed 0
+EVENTS set A sample zmm_1245615f file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/zmm_1245615f/M/out.root events 81 L3 muons 140 with global fit 136 type 2 3 type 2 failed 3
+EVENTS set B sample zmm15_job0 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job0/out.root events 84 L3 muons 146 with global fit 146 type 2 0 type 2 failed 0
+EVENTS set B sample zmm15_job1 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job1/out.root events 176 L3 muons 266 with global fit 264 type 2 0 type 2 failed 0
+EVENTS set B sample zmm15_job2 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job2/out.root events 175 L3 muons 277 with global fit 275 type 2 2 type 2 failed 0
+EVENTS set B sample zmm15_job3 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job3/out.root events 89 L3 muons 133 with global fit 133 type 2 0 type 2 failed 0
+EVENTS set B sample zmm15_job4 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job4/out.root events 180 L3 muons 285 with global fit 284 type 2 0 type 2 failed 0
+EVENTS set B sample zmm15_job5 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job5/out.root events 171 L3 muons 247 with global fit 243 type 2 3 type 2 failed 2
+EVENTS set B sample zmm15_job6 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job6/out.root events 163 L3 muons 269 with global fit 267 type 2 2 type 2 failed 0
+EVENTS set B sample zmm15_job7 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job7/out.root events 87 L3 muons 138 with global fit 133 type 2 2 type 2 failed 2
+EVENTS set B sample zmm15_job8 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job8/out.root events 0 L3 muons 0 with global fit 0 type 2 0 type 2 failed 0
+SKIPPED in set B (events already in set A): 163
+global-fit entries found at a different index than the L3 muon: 0
+WARNING type-2 muons whose tracker track is not stored (muon p4 used): 9
+done

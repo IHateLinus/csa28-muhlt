@@ -1,0 +1,6 @@
+EVENTS set B sample zmm15_job3 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job3/out.root events 171 L3 muons 240 with global fit 240 type 2 1 type 2 failed 0
+EVENTS set B sample zmm15_job8 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job8/out.root events 81 L3 muons 128 with global fit 126 type 2 2 type 2 failed 2
+SKIPPED in set B (events already in set A): 0
+global-fit entries found at a different index than the L3 muon: 0
+WARNING type-2 muons whose tracker track is not stored (muon p4 used): 3
+done

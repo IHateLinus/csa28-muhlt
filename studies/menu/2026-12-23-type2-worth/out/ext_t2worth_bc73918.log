@@ -1,0 +1,20 @@
+EVENTS set A sample qcd50_0326ba84 file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/qcd50_0326ba84/M/out_numEvent300.root events 300 L3 muons 367 with global fit 353 type 2 15 type 2 failed 6
+EVENTS set A sample qcd80_04b9fb46 file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/qcd80_04b9fb46/M/out_numEvent300.root events 300 L3 muons 374 with global fit 344 type 2 21 type 2 failed 13
+EVENTS set A sample tt_013c3a1c file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/tt_013c3a1c/M/out.root events 100 L3 muons 85 with global fit 80 type 2 3 type 2 failed 1
+EVENTS set A sample tt_03051ea8 file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/tt_03051ea8/M/out.root events 100 L3 muons 94 with global fit 92 type 2 3 type 2 failed 0
+EVENTS set A sample tt_07fe1bbd file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/tt_07fe1bbd/M/out.root events 100 L3 muons 89 with global fit 82 type 2 4 type 2 failed 3
+EVENTS set A sample zmm_040171cf file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/zmm_040171cf/M/out.root events 82 L3 muons 125 with global fit 125 type 2 1 type 2 failed 0
+EVENTS set A sample zmm_1245615f file /ceph/users/yagil/hltmenu/muint-2026-12-23/muint-c8ad906/zmm_1245615f/M/out.root events 81 L3 muons 140 with global fit 136 type 2 3 type 2 failed 3
+EVENTS set B sample zmm15_job0 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job0/out.root events 84 L3 muons 146 with global fit 146 type 2 0 type 2 failed 0
+EVENTS set B sample zmm15_job1 file /ceph/users/yagil/muhlt/menu-v1-52259/type2-pf-2b2558c-zmm15-fixL1-1/job1/out.root events 176 L3 muons 266 with global fit 264 type 2 0 type 2 failed 0
+Traceback (most recent call last):
+  File "/home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-23-type2-worth/code/ext_t2worth.py", line 92, in <module>
+    b = near(m.eta(), m.phi(), gmu); bt = near(tk.eta(), tk.phi(), gmu); bs = near(sa.eta(), sa.phi(), gmu) if sa else (99., -1)
+                                               ^^^^^^
+cppyy.gbl.edm.Exception: const reco::io_v1::Track& edm::Ref<vector<reco::io_v1::Track>,reco::io_v1::Track,edm::refhelper::FindUsingAdvance<vector<reco::io_v1::Track>,reco::io_v1::Track> >::operator*() =>
+    Exception: An exception of category 'ProductNotFound' occurred.
+Exception Message:
+RefCore: A request to resolve a reference to a product of type 'std::vector<reco::io_v1::Track>' with ProductID '3:485'
+can not be satisfied because the product cannot be found.
+Probably the branch containing the product is not stored in the input file.
+
