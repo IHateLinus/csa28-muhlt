@@ -1,0 +1,25 @@
+minbias-S7-plus-200.pkl
+mu1000-S7-plus-500.pkl
+  TRIMU prefilter ev 3426 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1)] [(9.9, 'type', 1, 'gen dR', 1.512), (1011.2, 'type', 1, 'gen dR', 0.0), (1049.7, 'type', 1, 'gen dR', 0.0)] n rel prefilter 3
+  SAME L1 ev 1903 L1 pt 256.0 [(754.4, 'dRL1 0.0014', 'hits', 15, 'npix', 10, 'chi2 0.91'), (8100.6, 'dRL1 0.0007', 'hits', 9, 'npix', 0, 'chi2 1.21')] gen [(1000.0, [0.0001, 0.0017])]
+ttbar-S7-plus-400.pkl
+  TRIMU prefilter ev 2884 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1)] [(20.1, 'type', 1, 'gen dR', 0.0), (8.1, 'type', 1, 'gen dR', 2.648), (37.6, 'type', 1, 'gen dR', 0.0)] n rel prefilter 3
+  TRIMU prefilter ev 7506 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1)] [(8.3, 'type', 1, 'gen dR', 0.003), (5.8, 'type', 1, 'gen dR', 0.0), (63.2, 'type', 1, 'gen dR', 0.0)] n rel prefilter 3
+  TRIMU prefilter ev 7509 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1)] [(111.6, 'type', 1, 'gen dR', 0.0), (29.8, 'type', 1, 'gen dR', 0.0), (11.6, 'type', 1, 'gen dR', 0.001)] n rel prefilter 3
+  TRIMU prefilter ev 7536 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1)] [(6.6, 'type', 1, 'gen dR', 0.0), (8.0, 'type', 1, 'gen dR', 0.001), (55.0, 'type', 1, 'gen dR', 0.0)] n rel prefilter 3
+  TRIMU prefilter ev 7580 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1)] [(7.9, 'type', 1, 'gen dR', 0.002), (21.6, 'type', 1, 'gen dR', 0.001), (5.5, 'type', 1, 'gen dR', 0.004)] n rel prefilter 3
+  SAME L1 ev 7598 L1 pt 9.5 [(9.1, 'dRL1 0.0162', 'hits', 15, 'npix', 4, 'chi2 0.63'), (9.5, 'dRL1 0.0061', 'hits', 16, 'npix', 4, 'chi2 1.09')] gen [(9.6, [0.0221, 0.0002])]
+  TRIMU prefilter ev 7598 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 0), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1)] [(52.6, 'type', 1, 'gen dR', 0.0), (9.1, 'type', 1, 'gen dR', 0.022), (9.5, 'type', 1, 'gen dR', 0.0)] n rel prefilter 2
+  TRIMU prefilter ev 4256 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1)] [(19.9, 'type', 1, 'gen dR', 0.0), (6.4, 'type', 1, 'gen dR', 0.002), (11.3, 'type', 1, 'gen dR', 0.0)] n rel prefilter 3
+zmm-S7-plus-1288.pkl
+  TRIMU prefilter ev 10277 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 0), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 0)] [(42.2, 'type', 1, 'gen dR', 0.0), (41.8, 'type', 1, 'gen dR', 0.0), (5.3, 'type', 1, 'gen dR', 1.829)] n rel prefilter 3
+  TRIMU prefilter ev 12123 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 0), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 0)] [(5.3, 'type', 1, 'gen dR', 2.634), (49.4, 'type', 1, 'gen dR', 0.0), (48.6, 'type', 1, 'gen dR', 0.0)] n rel prefilter 3
+  TRIMU prefilter ev 4192 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1)] [(56.4, 'type', 1, 'gen dR', 0.0), (37.2, 'type', 1, 'gen dR', 0.0), (9.0, 'type', 1, 'gen dR', 0.0)] n rel prefilter 3
+  TRIMU prefilter ev 4273 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1)] [(5.5, 'type', 1, 'gen dR', 2.388), (50.0, 'type', 1, 'gen dR', 0.0), (37.5, 'type', 1, 'gen dR', 0.0)] n rel prefilter 3
+  TRIMU prefilter ev 4774 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 0), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 0)] [(6.4, 'type', 1, 'gen dR', 2.916), (87.8, 'type', 1, 'gen dR', 0.0), (73.4, 'type', 1, 'gen dR', 0.0)] n rel prefilter 3
+zp6000-S7-plus-250.pkl
+  SAME L1 ev 772 L1 pt 256.0 [(316.9, 'dRL1 0.0131', 'hits', 11, 'npix', 0, 'chi2 0.89'), (160.7, 'dRL1 0.0095', 'hits', 10, 'npix', 0, 'chi2 2.00')] gen [(1444.9, [0.0078, 0.0128])]
+  SAME L1 ev 775 L1 pt 256.0 [(268.4, 'dRL1 0.0020', 'hits', 21, 'npix', 5, 'chi2 1.05'), (75.1, 'dRL1 0.0182', 'hits', 12, 'npix', 0, 'chi2 1.21')] gen [(267.1, [0.0001, 0.0164])]
+  TRIMU prefilter ev 1569 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 0), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 0)] [(322.7, 'type', 1, 'gen dR', 0.0), (5.3, 'type', 1, 'gen dR', 1.107), (307.2, 'type', 1, 'gen dR', 0.0)] n rel prefilter 3
+  TRIMU prefilter ev 1575 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1)] [(353.9, 'type', 1, 'gen dR', 0.0), (363.4, 'type', 1, 'gen dR', 0.0), (6.3, 'type', 1, 'gen dR', 1.454)] n rel prefilter 3
+  TRIMU prefilter ev 1598 acc [('HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1), ('MUHLTALL_HLT_TriMu_10_5_5_DZ_FromL1TkMuon', 1)] [(469.7, 'type', 1, 'gen dR', 0.0), (670.8, 'type', 1, 'gen dR', 0.0), (7.8, 'type', 4, 'gen dR', 2.195), (8.7, 'type', 1, 'gen dR', 2.166), (7.5, 'type', 4, 'gen dR', 2.216)] n rel prefilter 3
