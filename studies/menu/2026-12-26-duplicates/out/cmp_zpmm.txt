@@ -1,0 +1,4 @@
+  zpmm event 772 removed pT 160.7 hits 10 chi2 2.00 genmu dR 0.0128 pT 1444.9 | kept pT 316.9 hits 11 chi2 0.89 genmu dR 0.0078 pT 1444.9 dR to removed 0.021 | generator muons within 0.05: 1
+  zpmm event 775 removed pT 75.1 hits 12 chi2 1.21 genmu dR 0.0164 pT 267.1 | kept pT 268.4 hits 21 chi2 1.05 genmu dR 0.0001 pT 267.1 dR to removed 0.016 | generator muons within 0.05: 1
+zpmm events with inputs 241 | with stored muons 241, not identical to option off 0 | muons off 515 on 513 removed 2
+  accepts off -> on: mu50 230 -> 230 changed [], mu37 186 -> 186 changed [], trimu 2 -> 2 changed []

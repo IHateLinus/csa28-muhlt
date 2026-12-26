@@ -1,0 +1,3 @@
+#!/bin/bash
+# compare.py then dup_choice.py, one after the other (1 thread). usage: ana.sh <sample> ...
+H=$(dirname $(readlink -f $0)); for s in "$@"; do $H/cmp.sh $s; $H/choice.sh $s; done; echo done > $H/../out/ana_$1.done

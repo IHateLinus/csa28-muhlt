@@ -1,0 +1,6 @@
+zpmm event 772 L1 pT 256.0
+   keep pT  316.9 hits 11 chi2 0.89 dR(L1) 0.0131 segments 4 x match 1.13 | gen pT 1444.9 dR 0.0078
+   drop pT  160.7 hits 10 chi2 2.00 dR(L1) 0.0095 segments 4 x match 1.24 | gen pT 1444.9 dR 0.0128
+zpmm event 775 L1 pT 256.0
+   keep pT  268.4 hits 21 chi2 1.05 dR(L1) 0.0020 segments 4 x match 0.04 | gen pT 267.1 dR 0.0001
+   drop pT   75.1 hits 12 chi2 1.21 dR(L1) 0.0182 segments 4 x match 0.64 | gen pT 267.1 dR 0.0164

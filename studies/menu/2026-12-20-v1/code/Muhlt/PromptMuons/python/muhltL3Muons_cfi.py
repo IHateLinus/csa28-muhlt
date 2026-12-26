@@ -26,6 +26,8 @@ muhltL3Muons = cms.EDProducer('MuhltPromptMuons',
     gapEtaMin = cms.double(0.15),
     gapEtaMax = cms.double(0.30),
     maxChi2L1 = cms.double(2.6),
+    oneMuonPerL1 = cms.bool(False),   # V4, 26 Dec 2026: True = one muon per L1 tracker muon among those sharing a segment (TriMu duplicates), test in studies/menu/2026-12-26-duplicates
+    l1Matched = cms.bool(False),   # V5, 26 Dec 2026: True = also write type 1 muons only, instance l1Matched, for the path filters, path isolation and DZ tags
     type2 = cms.bool(False),
     type2Tables = cms.string('/home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-22-type2/out/type2_tables.txt'),
     l1SaMuons = cms.VInputTag(cms.InputTag('l1tSAMuonsGmt', 'prompt'), cms.InputTag('l1tSAMuonsGmt', 'displaced')),

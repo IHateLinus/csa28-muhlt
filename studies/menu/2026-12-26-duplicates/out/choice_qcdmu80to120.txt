@@ -1,0 +1,15 @@
+qcdmu80to120 event 319629 L1 pT 5.5
+   drop pT    5.6 hits 12 chi2 0.48 dR(L1) 0.0227 segments 4 x match 2.25 | gen pT 5.5 dR 0.0180
+   keep pT    5.5 hits 17 chi2 0.73 dR(L1) 0.0035 segments 4 x match 0.11 | gen pT 5.5 dR 0.0042
+qcdmu80to120 event 321939 L1 pT 18.9
+   drop pT   14.7 hits  6 chi2 0.62 dR(L1) 0.0109 segments 3 x match 1.95 | gen pT 19.3 dR 0.0052
+   keep pT   18.6 hits 20 chi2 0.87 dR(L1) 0.0011 segments 6 x match 0.22 | gen pT 19.3 dR 0.0105
+qcdmu80to120 event 323916 L1 pT 36.6
+   keep pT   15.4 hits 23 chi2 0.96 dR(L1) 0.0185 segments 3 x match 1.88 | gen pT 6.5 dR 0.0438
+   drop pT   35.6 hits 20 chi2 0.83 dR(L1) 0.0014 segments 4 x match 1.03 | gen pT 6.5 dR 0.0256
+qcdmu80to120 event 330114 L1 pT 38.2
+   drop pT   36.0 hits 17 chi2 0.52 dR(L1) 0.0017 segments 3 x match 0.01 | gen pT 36.0 dR 0.0007
+   keep pT   27.1 hits 22 chi2 1.40 dR(L1) 0.0167 segments 3 x match 2.47 | gen pT 36.0 dR 0.0152
+qcdmu80to120 event 330263 L1 pT 6.6
+   drop pT    6.5 hits 19 chi2 0.86 dR(L1) 0.0060 segments 4 x match 0.21 | gen pT 6.5 dR 0.0012
+   keep pT    6.6 hits 21 chi2 1.32 dR(L1) 0.0203 segments 4 x match 0.89 | gen pT 6.5 dR 0.0156

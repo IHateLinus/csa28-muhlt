@@ -1,0 +1,12 @@
+TClass::Init:0: RuntimeWarning: no dictionary for class edm::Wrapper<PortableHostCollection<HGCalTowerSoALayout<128,false> > > is available
+TClass::Init:0: RuntimeWarning: no dictionary for class PortableHostCollection<HGCalTowerSoALayout<128,false> > is available
+TClass::Init:0: RuntimeWarning: no dictionary for class HGCalTowerSoALayout<128,false> is available
+ttbar_p2 events 1500, seed objects checked against the L1 muon with their key 665, not agreeing 0
+  IsoMu24_FromL1 accepts  220 lost: type 4 out 0, types 4 and 2 out 0, own L1 muon fired the seed 0 | filters with two legs on one L1 muon 0
+  Mu50_FromL1TkM accepts  124 lost: type 4 out 0, types 4 and 2 out 0, own L1 muon fired the seed 0 | filters with two legs on one L1 muon 0
+  Mu37_Mu27_From accepts   21 lost: type 4 out 0, types 4 and 2 out 0, own L1 muon fired the seed 0 | filters with two legs on one L1 muon 0
+  Mu17_TrkIsoVVL accepts   34 lost: type 4 out 0, types 4 and 2 out 0, own L1 muon fired the seed 0 | filters with two legs on one L1 muon 0
+  TriMu_10_5_5_D accepts   19 lost: type 4 out 1, types 4 and 2 out 1, own L1 muon fired the seed 1 | filters with two legs on one L1 muon 0
+  IsoMu20_eta2p1 accepts   89 lost: type 4 out 0, types 4 and 2 out 0, own L1 muon fired the seed 0 | filters with two legs on one L1 muon 0
+  ttbar_p2 event 7481 TriMu_10_5_5: type 4 pT 8.8 eta 1.23 L1 pT - gen none
+rc 0

@@ -1,0 +1,5 @@
+  ttbar_p2 event 678 removed pT 13.8 hits 8 chi2 2.12 genmu dR 0.0069 pT 14.6 | kept pT 14.8 hits 10 chi2 1.25 genmu dR 0.0015 pT 14.6 dR to removed 0.005 | generator muons within 0.05: 1
+  ttbar_p2 event 6645 removed pT 3.4 hits 6 chi2 1.56 genmu dR 3.4044 pT 12.9 | kept pT 3.8 hits 10 chi2 0.91 genmu dR 3.4058 pT 12.9 dR to removed 0.011 | generator muons within 0.05: 0
+  ttbar_p2 event 352 removed pT 26.7 hits 16 chi2 1.31 genmu dR 0.0012 pT 26.4 | kept pT 30.4 hits 16 chi2 0.88 genmu dR 0.0136 pT 26.4 dR to removed 0.015 | generator muons within 0.05: 1
+ttbar_p2 events with inputs 1186 | with stored muons 1186, not identical to option off 0 | muons off 1088 on 1085 removed 3
+  accepts off -> on: mu50 124 -> 124 changed [], mu37 21 -> 21 changed [], trimu 19 -> 19 changed []

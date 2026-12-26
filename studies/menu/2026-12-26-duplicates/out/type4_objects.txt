@@ -1,0 +1,9 @@
+qcd30to50 type 4 muons in a filter 0 | counted once per filter 0
+qcd50to80 type 4 muons in a filter 0 | counted once per filter 0
+qcdmu50to80 type 4 muons in a filter 0 | counted once per filter 0
+qcdmu80to120 type 4 muons in a filter 6 | counted once per filter 8
+ttbar_p1 type 4 muons in a filter 11 | counted once per filter 16
+ttbar_p2 type 4 muons in a filter 11 | counted once per filter 29
+wmunu type 4 muons in a filter 1 | counted once per filter 2
+zmm type 4 muons in a filter 0 | counted once per filter 0
+zpmm type 4 muons in a filter 3 | counted once per filter 10

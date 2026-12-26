@@ -1,0 +1,9 @@
+TClass::Init:0: RuntimeWarning: no dictionary for class edm::Wrapper<PortableHostCollection<HGCalTowerSoALayout<128,false> > > is available
+TClass::Init:0: RuntimeWarning: no dictionary for class PortableHostCollection<HGCalTowerSoALayout<128,false> > is available
+TClass::Init:0: RuntimeWarning: no dictionary for class HGCalTowerSoALayout<128,false> is available
+wmunu events 1000, seed objects checked against the L1 muon with their key 483, not agreeing 0
+  IsoMu24_FromL1 accepts  429 lost: type 4 out 1, types 4 and 2 out 1, own L1 muon fired the seed 1 | filters with two legs on one L1 muon 0
+  Mu50_FromL1TkM accepts   38 lost: type 4 out 0, types 4 and 2 out 0, own L1 muon fired the seed 0 | filters with two legs on one L1 muon 0
+  IsoMu20_eta2p1 accepts   16 lost: type 4 out 0, types 4 and 2 out 0, own L1 muon fired the seed 0 | filters with two legs on one L1 muon 0
+  wmunu event 7124 IsoMu24_From: type 4 pT 43.5 eta 0.25 L1 pT - gen pT 43.4
+rc 0

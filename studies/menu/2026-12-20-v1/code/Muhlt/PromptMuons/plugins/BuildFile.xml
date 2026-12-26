@@ -8,6 +8,10 @@
 <use name="DataFormats/CSCRecHit"/>
 <use name="DataFormats/MuonDetId"/>
 <use name="DataFormats/L1TMuonPhase2"/>
+<use name="DataFormats/L1Trigger"/>
+<use name="DataFormats/HLTReco"/>
+<use name="DataFormats/Math"/>
+<use name="HLTrigger/HLTcore"/>
 <library file="*.cc" name="MuhltPromptMuonsPlugins">
   <flags EDM_PLUGIN="1"/>
 </library>

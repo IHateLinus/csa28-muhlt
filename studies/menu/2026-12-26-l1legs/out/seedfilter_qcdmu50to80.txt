@@ -1,0 +1,8 @@
+TClass::Init:0: RuntimeWarning: no dictionary for class edm::Wrapper<PortableHostCollection<HGCalTowerSoALayout<128,false> > > is available
+TClass::Init:0: RuntimeWarning: no dictionary for class PortableHostCollection<HGCalTowerSoALayout<128,false> > is available
+TClass::Init:0: RuntimeWarning: no dictionary for class HGCalTowerSoALayout<128,false> is available
+qcdmu50to80 events 1000
+  IsoMu24     stored    6 remade    6 l1Matched    6 | remade not as stored 0 | lost [] gained []
+  Mu50        stored    2 remade    2 l1Matched    2 | remade not as stored 0 | lost [] gained []
+  Mu17Mu8     stored    1 remade    1 l1Matched    1 | remade not as stored 0 | lost [] gained []
+  IsoMu20leg  stored    2 remade    2 l1Matched    2 | remade not as stored 0 | lost [] gained []

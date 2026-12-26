@@ -1,0 +1,9 @@
+ttbar_p2 event 678 L1 pT 15.6
+   keep pT   14.8 hits 10 chi2 1.25 dR(L1) 0.0025 segments 5 x match 0.59 | gen pT 14.6 dR 0.0015
+   drop pT   13.8 hits  8 chi2 2.12 dR(L1) 0.0078 segments 5 x match 0.57 | gen pT 14.6 dR 0.0069
+ttbar_p2 event 6645 L1 pT 3.8
+   keep pT    3.8 hits 10 chi2 0.91 dR(L1) 0.0056 segments 5 x match 2.08 | gen pT 12.9 dR 3.4058
+   drop pT    3.4 hits  6 chi2 1.56 dR(L1) 0.0056 segments 4 x match 0.51 | gen pT 12.9 dR 3.4044
+ttbar_p2 event 352 L1 pT 28.5
+   keep pT   30.4 hits 16 chi2 0.88 dR(L1) 0.0017 segments 4 x match 0.69 | gen pT 26.4 dR 0.0136
+   drop pT   26.7 hits 16 chi2 1.31 dR(L1) 0.0147 segments 4 x match 0.49 | gen pT 26.4 dR 0.0012

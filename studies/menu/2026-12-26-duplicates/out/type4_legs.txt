@@ -1,0 +1,45 @@
+sample         path            events accepts    a type 4 passes     rely on type 4     rely on type 2
+qcd30to50      IsoMu24_FromL1    1000       1                  0                  0                  0
+qcd50to80      IsoMu24_FromL1    1000       2                  0                  0                  0
+qcdmu50to80    IsoMu24_FromL1    1000       6                  0                  0                  0
+qcdmu50to80    Mu50_FromL1TkM    1000       2                  0                  0                  0
+qcdmu50to80    Mu17_TrkIsoVVL    1000       1                  0                  0                  0
+qcdmu50to80    IsoMu20_eta2p1    1000       2                  0                  0                  0
+qcdmu80to120   IsoMu24_FromL1     996       1                  0                  0                  0
+qcdmu80to120   Mu50_FromL1TkM     996       5                  0                  0                  0
+qcdmu80to120   Mu37_Mu27_From     996       1                  0                  0                  0
+qcdmu80to120   Mu17_TrkIsoVVL     996       1                  0                  0                  0
+qcdmu80to120   TriMu_10_5_5_D     996       1                  0                  0                  0
+ttbar_p1       IsoMu24_FromL1    1500     226                  1                  1                  1
+ttbar_p1       Mu50_FromL1TkM    1500     140                  0                  0                  1
+ttbar_p1       Mu37_Mu27_From    1500      13                  0                  0                  0
+ttbar_p1       Mu17_TrkIsoVVL    1500      31                  0                  0                  0
+ttbar_p1       TriMu_10_5_5_D    1500      14                  1                  1                  0
+ttbar_p1       IsoMu20_eta2p1    1500      79                  1                  1                  0
+ttbar_p2       IsoMu24_FromL1    1500     220                  0                  0                  0
+ttbar_p2       Mu50_FromL1TkM    1500     124                  0                  0                  0
+ttbar_p2       Mu37_Mu27_From    1500      21                  0                  0                  0
+ttbar_p2       Mu17_TrkIsoVVL    1500      34                  3                  0                  0
+ttbar_p2       TriMu_10_5_5_D    1500      19                  3                  1                  0
+ttbar_p2       IsoMu20_eta2p1    1500      89                  0                  0                  0
+wmunu          IsoMu24_FromL1    1000     429                  1                  1                  0
+wmunu          Mu50_FromL1TkM    1000      38                  0                  0                  0
+wmunu          IsoMu20_eta2p1    1000      16                  0                  0                  0
+zmm            IsoMu24_FromL1    1288     931                  0                  0                  0
+zmm            Mu50_FromL1TkM    1288     196                  0                  0                  0
+zmm            Mu37_Mu27_From    1288     431                  0                  0                  0
+zmm            Mu17_TrkIsoVVL    1288     658                  0                  0                  0
+zmm            TriMu_10_5_5_D    1288       2                  0                  0                  0
+zmm            IsoMu20_eta2p1    1288      36                  0                  0                  0
+zpmm           IsoMu24_FromL1     250     235                  1                  0                  0
+zpmm           Mu50_FromL1TkM     250     230                  1                  0                  0
+zpmm           Mu37_Mu27_From     250     186                  1                  0                  0
+zpmm           Mu17_TrkIsoVVL     250     186                  1                  0                  0
+zpmm           TriMu_10_5_5_D     250       2                  1                  0                  0
+zpmm           IsoMu20_eta2p1     250      41                  0                  0                  0
+legs without a unique muon match 0
+ttbar_p1 IsoMu24 (1, 41, 4024) [('ingleMu22L3Filtered24Q', 38.5, 0.18, 4, ('prompt', 38.6)), ('leMu22L3f24QTrkIso0p25', 38.5, 0.18, 4, ('prompt', 38.6))]
+ttbar_p1 TriMu_10_5_5_DZ (1, 21, 2065) [('pleMu533PreFiltered555', 5.5, 1.68, 4, 'no gen mu'), ('533L31055DZFiltered0p2', 5.5, 1.68, 4, 'no gen mu')]
+ttbar_p1 IsoMu20_eta2p1_Loo (1, 41, 4024) [('TkSingleMu18Filtered20', 38.5, 0.18, 4, ('prompt', 38.6)), ('ingleMu18f20TrkIso0p25', 38.5, 0.18, 4, ('prompt', 38.6))]
+ttbar_p2 TriMu_10_5_5_DZ (1, 75, 7481) [('pleMu533PreFiltered555', 8.8, 1.23, 4, 'no gen mu'), ('533L31055DZFiltered0p2', 8.8, 1.23, 4, 'no gen mu')]
+wmunu IsoMu24 (1, 72, 7124) [('ingleMu22L3Filtered24Q', 43.5, 0.25, 4, ('prompt', 43.4)), ('leMu22L3f24QTrkIso0p25', 43.5, 0.25, 4, ('prompt', 43.4))]

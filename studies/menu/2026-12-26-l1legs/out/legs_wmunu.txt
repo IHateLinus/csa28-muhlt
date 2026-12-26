@@ -1,0 +1,7 @@
+TClass::Init:0: RuntimeWarning: no dictionary for class edm::Wrapper<PortableHostCollection<HGCalTowerSoALayout<128,false> > > is available
+TClass::Init:0: RuntimeWarning: no dictionary for class PortableHostCollection<HGCalTowerSoALayout<128,false> > is available
+TClass::Init:0: RuntimeWarning: no dictionary for class HGCalTowerSoALayout<128,false> is available
+wmunu events 1000
+  IsoMu24     stored  429 remade  429 l1Matched  428 | remade not as stored 0 | lost [7124] gained []
+  Mu50        stored   38 remade   38 l1Matched   38 | remade not as stored 0 | lost [] gained []
+  IsoMu20leg  stored   16 remade   16 l1Matched   16 | remade not as stored 0 | lost [] gained []
