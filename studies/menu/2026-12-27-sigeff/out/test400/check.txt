@@ -1,0 +1,12 @@
+IsoMu24              ZMM    both menus pass L1: 266. HLT release 247 ours 259. only release 1 only ours 13
+   release {'l1': 266, 'both': 247, 'one': 266, 'bothone': 247, 'acc|l1': 247, 'hlt no l1': 0, 'seed': 272, 'same': 247}
+   ours    {'l1': 300, 'both': 293, 'one': 300, 'bothone': 293, 'acc|l1': 293, 'hlt no l1': 0, 'seed': 301, 'same': 293}
+Mu50                 ZMM    both menus pass L1: 48. HLT release 46 ours 47. only release 0 only ours 1
+   release {'l1': 48, 'both': 46, 'one': 48, 'bothone': 46, 'acc|l1': 46, 'hlt no l1': 0, 'seed': 52, 'same': 46}
+   ours    {'l1': 59, 'both': 58, 'one': 59, 'bothone': 58, 'acc|l1': 58, 'hlt no l1': 0, 'seed': 62, 'same': 58}
+Mu37_Mu27            ZMM    both menus pass L1: 60. HLT release 60 ours 60. only release 0 only ours 0
+   release {'l1': 60, 'both': 60, 'one': 60, 'bothone': 60, 'acc|l1': 60, 'hlt no l1': 0, 'seed': 61, 'same': 60}
+   ours    {'l1': 137, 'both': 137, 'one': 137, 'bothone': 137, 'acc|l1': 137, 'hlt no l1': 0, 'seed': 137, 'same': 137}
+Mu17_Mu8_TrkIso_DZ   ZMM    both menus pass L1: 91. HLT release 91 ours 91. only release 0 only ours 0
+   release {'l1': 91, 'both': 91, 'one': 91, 'bothone': 91, 'acc|l1': 91, 'hlt no l1': 0, 'seed': 93, 'same': 91}
+   ours    {'l1': 205, 'both': 204, 'one': 205, 'bothone': 204, 'acc|l1': 204, 'hlt no l1': 0, 'seed': 205, 'same': 204}
