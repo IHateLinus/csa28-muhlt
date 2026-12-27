@@ -6,7 +6,7 @@ if [ $2 = release ]; then
   source /cvmfs/cms.cern.ch/cmsset_default.sh >/dev/null 2>&1; export SCRAM_ARCH=el8_amd64_gcc14
   cd /cvmfs/cms.cern.ch/el8_amd64_gcc14/cms/cmssw/CMSSW_20_1_0_pre5/src && eval $(scram runtime -sh) >/dev/null 2>&1; cd $O
   X="$H/release-pre5-timing-2026-12-27/pset_release.py"
-else source $H/integration-2026-12-26/env.sh; export MENU_CFG=$H/switch/menu_all_cfg.py; X="$HERE/pset_ours.py variant=allA"; fi
+else source $H/integration-2026-12-26/env.sh; export MENU_CFG=$H/switch/menu_all_cfg.py; X="$H/integration-2026-12-26/pset_allon.py variant=allA"; fi
 for k in $(env | grep -o '^HM_[A-Z0-9_]*'); do unset $k; done
 export CUDA_VISIBLE_DEVICES= PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 echo "START $1 $2 $(date +%F_%T) base $CMSSW_BASE hltmenu $(git -C $H rev-parse --short HEAD) pset $X" > code-version.txt
