@@ -1,0 +1,6 @@
+RelValBsToMuMu_14TeV files 25 events 2815
+   Iso24      prompt thr 0 +10% 0 +5 0 | any thr 33 +10% 25 +5 15
+   Mu50       prompt thr 0 +10% 0 +5 0 | any thr 3 +10% 2 +5 2
+   Mu37_27    prompt thr 0 +10% 0 +5 0 | any thr 0 +10% 0 +5 0
+   Mu17_8     prompt thr 0 +10% 0 +5 0 | any thr 42 +10% 26 +5 13
+   Tri10_5_5  prompt thr 0 +10% 0 +5 0 | any thr 5 +10% 4 +5 0

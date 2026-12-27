@@ -1,0 +1,10 @@
+# DAS, 26 Dec 2026 17:1x PT, official Phase2Fall26DIGI PU200 QCD MuEnrichedPt5
+/QCD_Pt-120to170_MuEnrichedPt5_TuneCP5_14TeV_pythia8/Phase2Fall26DIGI-PU200_200X_mcRun4_realistic_v1-v2/GEN-SIM-DIGI-RAW | nevents nfiles size:  57973 61 5151587291411  | sites: T1_US_FNAL_Tape T2_CH_CERN 
+/QCD_Pt-15to20_MuEnrichedPt5_TuneCP5_14TeV_pythia8/Phase2Fall26DIGI-PU200_200X_mcRun4_realistic_v1-v2/GEN-SIM-DIGI-RAW | nevents nfiles size:  324373 300 28362100521731  | sites: T1_US_FNAL_Disk T1_US_FNAL_Tape T2_CH_CERN 
+/QCD_Pt-15to3000_MuEnrichedPt5_TuneCP5_14TeV_pythia8/Phase2Fall26DIGI-PU200_200X_mcRun4_realistic_v1-v2/GEN-SIM-DIGI-RAW | nevents nfiles size:  54929 50 4811025986056  | sites: T1_US_FNAL_Disk T1_US_FNAL_Tape 
+/QCD_Pt-170to300_MuEnrichedPt5_TuneCP5_14TeV_pythia8/Phase2Fall26DIGI-PU200_200X_mcRun4_realistic_v1-v2/GEN-SIM-DIGI-RAW | nevents nfiles size: 64429 61 5763149534604  | sites: T1_FR_CCIN2P3_Tape T1_US_FNAL_Disk 
+/QCD_Pt-20to30_MuEnrichedPt5_TuneCP5_14TeV_pythia8/Phase2Fall26DIGI-PU200_200X_mcRun4_realistic_v1-v2/GEN-SIM-DIGI-RAW | nevents nfiles size: 116336 104 10186350967677  | sites: T1_ES_PIC_Tape T1_US_FNAL_Disk T2_CH_CERN 
+/QCD_Pt-300toInf_MuEnrichedPt5_TuneCP5_14TeV_pythia8/Phase2Fall26DIGI-PU200_200X_mcRun4_realistic_v1-v3/GEN-SIM-DIGI-RAW | nevents nfiles size: 41036 39 3713256249052  | sites: T1_IT_CNAF_Tape T2_CH_CERN 
+/QCD_Pt-30to50_MuEnrichedPt5_TuneCP5_14TeV_pythia8/Phase2Fall26DIGI-PU200_200X_mcRun4_realistic_v1-v2/GEN-SIM-DIGI-RAW | nevents nfiles size:  36797 38 3229610823991  | sites: T1_IT_CNAF_Tape T1_US_FNAL_Disk T2_CH_CERN 
+/QCD_Pt-50to80_MuEnrichedPt5_TuneCP5_14TeV_pythia8/Phase2Fall26DIGI-PU200_200X_mcRun4_realistic_v1-v2/GEN-SIM-DIGI-RAW | nevents nfiles size: 68987 61 6076929112427  | sites: T1_RU_JINR_Tape T1_US_FNAL_Disk T2_CH_CERN 
+/QCD_Pt-80to120_MuEnrichedPt5_TuneCP5_14TeV_pythia8/Phase2Fall26DIGI-PU200_200X_mcRun4_realistic_v1-v2/GEN-SIM-DIGI-RAW | nevents nfiles size:  38737 40 3425995674847  | sites: T1_RU_JINR_Tape T1_US_FNAL_Disk 

@@ -1,0 +1,2 @@
+ttbar-off_vs_on events 400 paths 29 29 | muons 180 179 | events with different muons 1 | different tracks 0 | path decisions that differ 0 | accepts 509 509
+   event 7598 a [(52.633, 0.201, -3.098, 1118), (9.147, 0.575, -0.678, 1231), (9.541, 0.557, -0.665, 1233)] b [(52.633, 0.201, -3.098, 1118), (9.541, 0.557, -0.665, 1233)]

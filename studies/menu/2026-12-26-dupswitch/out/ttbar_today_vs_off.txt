@@ -1,0 +1,1 @@
+ttbar-today_vs_off events 400 paths 29 29 | muons 180 180 | events with different muons 0 | different tracks 0 | path decisions that differ 0 | accepts 509 509

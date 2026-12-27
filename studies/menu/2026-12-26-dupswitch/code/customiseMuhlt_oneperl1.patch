@@ -1,0 +1,27 @@
+--- a/muhlt/customiseMuhlt.py
++++ b/muhlt/customiseMuhlt.py
+@@ -57,6 +57,16 @@
+         p.muhltL3Muons.type2 = cms.bool(True)
+         p.muhltL3Muons.type2Tables = cms.string(_cfi.type2Tables.value())
+         p.muhltL3Muons.l1SaMuons = cms.VInputTag(*_cfi.l1SaMuons)
++    # 26 Dec 2026 17:12, his "yes" to the duplicate link rule as a switch (his 15:59 "that is the best metric IMO"): HM_MUHLTONEPERL1=1 keeps one
++    # muon per L1 tracker muon, the track with the better link to the muon segments, more hits only on a tie. Off by default.
++    one = os.environ.get('HM_MUHLTONEPERL1', '0')
++    if one not in ('', '0', '1'):
++        raise RuntimeError('customiseMuhlt: HM_MUHLTONEPERL1 must be unset, 0 or 1, got %r' % one)
++    if one == '1':
++        from Muhlt.PromptMuons.muhltL3Muons_cfi import muhltL3Muons as _cfi1
++        if not hasattr(_cfi1, 'oneMuonPerL1'):   # an older library would ignore the option without a message
++            raise RuntimeError('customiseMuhlt: HM_MUHLTONEPERL1 needs the muhlt library of csa28-muhlt ffb6fe4, this area has an older one')
++        p.muhltL3Muons.oneMuonPerL1 = cms.bool(True)
+     iso = dict(candidates=OURS, tracks=cms.InputTag('hltGeneralTracks'), coneDR=cms.double(0.3), trackPtMin=cms.double(0.8), maxDz=cms.double(0.05))
+     p.muhltIso025 = cms.EDProducer('MuhltTrackIso', cut=cms.double(0.25), **iso)
+     # endcap rule (rho=1): |eta| >= 1.5 track < 0.15 and rho-subtracted HGCAL / pT < 0.738; barrel stays 0.25
+@@ -277,6 +287,7 @@
+     seqs = _modules(process, m1)
+     done = _pf(process) if pf else []
+     done.append('muhltL3Muons type2 %s' % (process.muhltL3Muons.type2.value() if hasattr(process.muhltL3Muons, 'type2') else 'absent (off)'))
++    done.append('muhltL3Muons oneMuonPerL1 %s' % (process.muhltL3Muons.oneMuonPerL1.value() if hasattr(process.muhltL3Muons, 'oneMuonPerL1') else 'absent (off)'))
+     if pf:
+         done.append('muhltGlobalMuons fillIsolation %s fillCaloCompatibility %s' % (process.muhltGlobalMuons.fillIsolation.value(), process.muhltGlobalMuons.fillCaloCompatibility.value()))
+     # Path comparison step 1 (plans/pathcmp-redo-design-v1.md section 5, [MD-3] 22 Dec 21:5x): the trigger summary stores filters named hlt*
