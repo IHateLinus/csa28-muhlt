@@ -1,0 +1,12 @@
+IsoMu24              Zp     seed fired in both menus: 193. Path fired release 184 ours 193. only release 0 only ours 9
+   release {'l1': 192, 'both': 184, 'one': 192, 'bothone': 184, 'acc|l1': 184, 'hlt no l1': 0, 'seed': 193, 'fired': 184, 'same': 184}
+   ours    {'l1': 237, 'both': 235, 'one': 237, 'bothone': 235, 'acc|l1': 235, 'hlt no l1': 0, 'seed': 237, 'fired': 235, 'same': 235}
+Mu50                 Zp     seed fired in both menus: 187. Path fired release 182 ours 187. only release 0 only ours 5
+   release {'l1': 186, 'both': 182, 'one': 186, 'bothone': 182, 'acc|l1': 182, 'hlt no l1': 0, 'seed': 187, 'fired': 182, 'same': 182}
+   ours    {'l1': 230, 'both': 230, 'one': 230, 'bothone': 230, 'acc|l1': 230, 'hlt no l1': 0, 'seed': 230, 'fired': 230, 'same': 230}
+Mu37_Mu27            Zp     seed fired in both menus: 71. Path fired release 67 ours 69. only release 1 only ours 3
+   release {'l1': 69, 'both': 67, 'one': 69, 'bothone': 67, 'acc|l1': 67, 'hlt no l1': 0, 'seed': 71, 'fired': 67, 'same': 67}
+   ours    {'l1': 190, 'both': 186, 'one': 190, 'bothone': 186, 'acc|l1': 186, 'hlt no l1': 0, 'seed': 191, 'fired': 186, 'same': 186}
+Mu17_Mu8_TrkIso_DZ   Zp     seed fired in both menus: 73. Path fired release 69 ours 68. only release 4 only ours 3
+   release {'l1': 71, 'both': 69, 'one': 71, 'bothone': 69, 'acc|l1': 69, 'hlt no l1': 0, 'seed': 73, 'fired': 69, 'same': 69}
+   ours    {'l1': 193, 'both': 186, 'one': 193, 'bothone': 186, 'acc|l1': 186, 'hlt no l1': 0, 'seed': 194, 'fired': 186, 'same': 186}

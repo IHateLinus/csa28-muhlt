@@ -1,0 +1,176 @@
+IsoMu24 Zp L1 release 15 20 0 3
+IsoMu24 Zp L1 release 20 22 1 1
+IsoMu24 Zp L1 release 22 24 0 0
+IsoMu24 Zp L1 release 24 26 0 0
+IsoMu24 Zp L1 release 26 28 2 3
+IsoMu24 Zp L1 release 28 32 1 1
+IsoMu24 Zp L1 release 32 40 0 0
+IsoMu24 Zp L1 release 40 50 4 5
+IsoMu24 Zp L1 release 50 70 3 8
+IsoMu24 Zp L1 release 70 100 4 7
+IsoMu24 Zp L1 release 100 7000 249 422
+IsoMu24 Zp L1 release below 15 6 above 7000 0
+IsoMu24 Zp L1 ours 15 20 0 3
+IsoMu24 Zp L1 ours 20 22 1 1
+IsoMu24 Zp L1 ours 22 24 0 0
+IsoMu24 Zp L1 ours 24 26 0 0
+IsoMu24 Zp L1 ours 26 28 3 3
+IsoMu24 Zp L1 ours 28 32 1 1
+IsoMu24 Zp L1 ours 32 40 0 0
+IsoMu24 Zp L1 ours 40 50 4 5
+IsoMu24 Zp L1 ours 50 70 7 8
+IsoMu24 Zp L1 ours 70 100 7 7
+IsoMu24 Zp L1 ours 100 7000 407 422
+IsoMu24 Zp L1 ours below 15 6 above 7000 0
+IsoMu24 Zp HLT given L1 release 15 20 0 0
+IsoMu24 Zp HLT given L1 release 20 22 0 1
+IsoMu24 Zp HLT given L1 release 22 24 0 0
+IsoMu24 Zp HLT given L1 release 24 26 0 0
+IsoMu24 Zp HLT given L1 release 26 28 1 2
+IsoMu24 Zp HLT given L1 release 28 32 1 1
+IsoMu24 Zp HLT given L1 release 32 40 0 0
+IsoMu24 Zp HLT given L1 release 40 50 4 4
+IsoMu24 Zp HLT given L1 release 50 70 3 3
+IsoMu24 Zp HLT given L1 release 70 100 4 4
+IsoMu24 Zp HLT given L1 release 100 7000 238 249
+IsoMu24 Zp HLT given L1 release below 15 6 above 7000 0
+IsoMu24 Zp HLT given L1 ours 15 20 0 0
+IsoMu24 Zp HLT given L1 ours 20 22 0 1
+IsoMu24 Zp HLT given L1 ours 22 24 0 0
+IsoMu24 Zp HLT given L1 ours 24 26 0 0
+IsoMu24 Zp HLT given L1 ours 26 28 2 3
+IsoMu24 Zp HLT given L1 ours 28 32 1 1
+IsoMu24 Zp HLT given L1 ours 32 40 0 0
+IsoMu24 Zp HLT given L1 ours 40 50 4 4
+IsoMu24 Zp HLT given L1 ours 50 70 6 7
+IsoMu24 Zp HLT given L1 ours 70 100 7 7
+IsoMu24 Zp HLT given L1 ours 100 7000 398 407
+IsoMu24 Zp HLT given L1 ours below 15 6 above 7000 0
+Mu50 Zp L1 release 35 45 2 3
+Mu50 Zp L1 release 45 48 0 0
+Mu50 Zp L1 release 48 50 2 2
+Mu50 Zp L1 release 50 52 1 2
+Mu50 Zp L1 release 52 55 0 1
+Mu50 Zp L1 release 55 60 2 4
+Mu50 Zp L1 release 60 80 4 7
+Mu50 Zp L1 release 80 120 4 7
+Mu50 Zp L1 release 120 500 82 126
+Mu50 Zp L1 release 500 7000 163 290
+Mu50 Zp L1 release below 35 14 above 7000 0
+Mu50 Zp L1 ours 35 45 2 3
+Mu50 Zp L1 ours 45 48 0 0
+Mu50 Zp L1 ours 48 50 2 2
+Mu50 Zp L1 ours 50 52 2 2
+Mu50 Zp L1 ours 52 55 1 1
+Mu50 Zp L1 ours 55 60 4 4
+Mu50 Zp L1 ours 60 80 6 7
+Mu50 Zp L1 ours 80 120 6 7
+Mu50 Zp L1 ours 120 500 121 126
+Mu50 Zp L1 ours 500 7000 281 290
+Mu50 Zp L1 ours below 35 14 above 7000 0
+Mu50 Zp HLT given L1 release 35 45 0 2
+Mu50 Zp HLT given L1 release 45 48 0 0
+Mu50 Zp HLT given L1 release 48 50 1 2
+Mu50 Zp HLT given L1 release 50 52 1 1
+Mu50 Zp HLT given L1 release 52 55 0 0
+Mu50 Zp HLT given L1 release 55 60 2 2
+Mu50 Zp HLT given L1 release 60 80 4 4
+Mu50 Zp HLT given L1 release 80 120 4 4
+Mu50 Zp HLT given L1 release 120 500 81 82
+Mu50 Zp HLT given L1 release 500 7000 158 163
+Mu50 Zp HLT given L1 release below 35 14 above 7000 0
+Mu50 Zp HLT given L1 ours 35 45 0 2
+Mu50 Zp HLT given L1 ours 45 48 0 0
+Mu50 Zp HLT given L1 ours 48 50 1 2
+Mu50 Zp HLT given L1 ours 50 52 2 2
+Mu50 Zp HLT given L1 ours 52 55 1 1
+Mu50 Zp HLT given L1 ours 55 60 4 4
+Mu50 Zp HLT given L1 ours 60 80 6 6
+Mu50 Zp HLT given L1 ours 80 120 6 6
+Mu50 Zp HLT given L1 ours 120 500 121 121
+Mu50 Zp HLT given L1 ours 500 7000 277 281
+Mu50 Zp HLT given L1 ours below 35 14 above 7000 0
+Mu37_Mu27 Zp L1 release 15 20 0 1
+Mu37_Mu27 Zp L1 release 20 24 0 0
+Mu37_Mu27 Zp L1 release 24 27 0 0
+Mu37_Mu27 Zp L1 release 27 30 0 0
+Mu37_Mu27 Zp L1 release 30 35 0 0
+Mu37_Mu27 Zp L1 release 35 40 0 0
+Mu37_Mu27 Zp L1 release 40 50 1 2
+Mu37_Mu27 Zp L1 release 50 80 3 6
+Mu37_Mu27 Zp L1 release 80 7000 65 201
+Mu37_Mu27 Zp L1 release below 15 2 above 7000 0
+Mu37_Mu27 Zp L1 ours 15 20 1 1
+Mu37_Mu27 Zp L1 ours 20 24 0 0
+Mu37_Mu27 Zp L1 ours 24 27 0 0
+Mu37_Mu27 Zp L1 ours 27 30 0 0
+Mu37_Mu27 Zp L1 ours 30 35 0 0
+Mu37_Mu27 Zp L1 ours 35 40 0 0
+Mu37_Mu27 Zp L1 ours 40 50 1 2
+Mu37_Mu27 Zp L1 ours 50 80 5 6
+Mu37_Mu27 Zp L1 ours 80 7000 184 201
+Mu37_Mu27 Zp L1 ours below 15 2 above 7000 0
+Mu37_Mu27 Zp HLT given L1 release 15 20 0 0
+Mu37_Mu27 Zp HLT given L1 release 20 24 0 0
+Mu37_Mu27 Zp HLT given L1 release 24 27 0 0
+Mu37_Mu27 Zp HLT given L1 release 27 30 0 0
+Mu37_Mu27 Zp HLT given L1 release 30 35 0 0
+Mu37_Mu27 Zp HLT given L1 release 35 40 0 0
+Mu37_Mu27 Zp HLT given L1 release 40 50 1 1
+Mu37_Mu27 Zp HLT given L1 release 50 80 3 3
+Mu37_Mu27 Zp HLT given L1 release 80 7000 63 65
+Mu37_Mu27 Zp HLT given L1 release below 15 2 above 7000 0
+Mu37_Mu27 Zp HLT given L1 ours 15 20 0 1
+Mu37_Mu27 Zp HLT given L1 ours 20 24 0 0
+Mu37_Mu27 Zp HLT given L1 ours 24 27 0 0
+Mu37_Mu27 Zp HLT given L1 ours 27 30 0 0
+Mu37_Mu27 Zp HLT given L1 ours 30 35 0 0
+Mu37_Mu27 Zp HLT given L1 ours 35 40 0 0
+Mu37_Mu27 Zp HLT given L1 ours 40 50 1 1
+Mu37_Mu27 Zp HLT given L1 ours 50 80 5 5
+Mu37_Mu27 Zp HLT given L1 ours 80 7000 180 184
+Mu37_Mu27 Zp HLT given L1 ours below 15 2 above 7000 0
+Mu17_Mu8_TrkIso_DZ Zp L1 release 2 5 0 0
+Mu17_Mu8_TrkIso_DZ Zp L1 release 5 7 0 1
+Mu17_Mu8_TrkIso_DZ Zp L1 release 7 8 0 0
+Mu17_Mu8_TrkIso_DZ Zp L1 release 8 9 0 0
+Mu17_Mu8_TrkIso_DZ Zp L1 release 9 11 0 0
+Mu17_Mu8_TrkIso_DZ Zp L1 release 11 15 1 1
+Mu17_Mu8_TrkIso_DZ Zp L1 release 15 20 1 2
+Mu17_Mu8_TrkIso_DZ Zp L1 release 20 30 0 0
+Mu17_Mu8_TrkIso_DZ Zp L1 release 30 50 1 2
+Mu17_Mu8_TrkIso_DZ Zp L1 release 50 7000 68 207
+Mu17_Mu8_TrkIso_DZ Zp L1 release below 2 0 above 7000 0
+Mu17_Mu8_TrkIso_DZ Zp L1 ours 2 5 0 0
+Mu17_Mu8_TrkIso_DZ Zp L1 ours 5 7 0 1
+Mu17_Mu8_TrkIso_DZ Zp L1 ours 7 8 0 0
+Mu17_Mu8_TrkIso_DZ Zp L1 ours 8 9 0 0
+Mu17_Mu8_TrkIso_DZ Zp L1 ours 9 11 0 0
+Mu17_Mu8_TrkIso_DZ Zp L1 ours 11 15 1 1
+Mu17_Mu8_TrkIso_DZ Zp L1 ours 15 20 2 2
+Mu17_Mu8_TrkIso_DZ Zp L1 ours 20 30 0 0
+Mu17_Mu8_TrkIso_DZ Zp L1 ours 30 50 1 2
+Mu17_Mu8_TrkIso_DZ Zp L1 ours 50 7000 189 207
+Mu17_Mu8_TrkIso_DZ Zp L1 ours below 2 0 above 7000 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 release 2 5 0 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 release 5 7 0 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 release 7 8 0 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 release 8 9 0 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 release 9 11 0 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 release 11 15 1 1
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 release 15 20 1 1
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 release 20 30 0 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 release 30 50 1 1
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 release 50 7000 66 68
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 release below 2 0 above 7000 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 ours 2 5 0 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 ours 5 7 0 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 ours 7 8 0 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 ours 8 9 0 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 ours 9 11 0 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 ours 11 15 0 1
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 ours 15 20 2 2
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 ours 20 30 0 0
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 ours 30 50 0 1
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 ours 50 7000 184 189
+Mu17_Mu8_TrkIso_DZ Zp HLT given L1 ours below 2 0 above 7000 0
