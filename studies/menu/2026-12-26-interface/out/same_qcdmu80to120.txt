@@ -1,0 +1,1 @@
+qcdmu80to120 events 996 muon collections per event {0, 7} muons old menu 227 all rules 223 | events with different muons 0 different decisions 0

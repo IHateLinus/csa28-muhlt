@@ -1,0 +1,43 @@
+--- base/customiseMuhlt.py	2026-12-26 16:20:14.192164557 -0800
++++ patched/customiseMuhlt.py	2026-12-26 16:20:14.216165460 -0800
+@@ -125,8 +125,8 @@
+ def _pf(process):
+     """PF reads muhlt's global-fit muons (HM_MUHLTPF=1). 22 Dec 2026, A. Yagil "go with the integration build and study B with MET on QCD".
+     muhltGlobalMuons: Muhlt/GlobalFit V5 cfi from csa28-muhlt 7e50429, the config of muhlt's full-ZMM PF test (barrel PF muon 701 = 701 of 845
+-    against the release, endcap 745 = 745 of 747, blind recompute 22 Dec 18:12). Both muhlt modules are put right after hltPhase2L3Muons in
+-    every sequence that holds it, so they run wherever PF can run. The release L3 muons keep running for their other readers.
++    against the release, endcap 745 = 745 of 747, blind recompute 22 Dec 18:12). Both muhlt modules are put at the front of
++    HLTParticleFlowSequence, so they run on the PF paths only (26 Dec 2026). The release L3 muons keep running for their other readers.
+     Its effect on jets, MET and taus is study B (not measured yet)."""
+     p = process
+     from Muhlt.GlobalFit.muhltGlobalMuons_cfi import muhltGlobalMuons
+@@ -135,15 +135,10 @@
+     # fills the release R03 isolation (V6), HM_MUHLTCALO=1 the calo energy and compatibility (V7). Both off by default (= V5 output).
+     p.muhltGlobalMuons.fillIsolation = cms.bool(os.environ.get('HM_MUHLTISO') == '1')
+     p.muhltGlobalMuons.fillCaloCompatibility = cms.bool(os.environ.get('HM_MUHLTCALO') == '1')
+-    n = 0
+-    for name, seq in p.sequences_().items():
+-        # direct members only (dumpPython names nested sequences, not their modules), so nothing is inserted twice
+-        if 'process.hltPhase2L3Muons' in seq.dumpPython().replace('(', ' ').replace(')', ' ').replace('+', ' ').replace(',', ' ').split():
+-            seq.replace(p.hltPhase2L3Muons, p.hltPhase2L3Muons + p.muhltL3Muons + p.muhltGlobalMuons)
+-            n += 1
+-    if n == 0:
+-        raise RuntimeError('customiseMuhlt: hltPhase2L3Muons is in no sequence')
+-    done = ['muhltL3Muons and muhltGlobalMuons after hltPhase2L3Muons in %d sequences' % n]
++    # 26 Dec 2026, interface check H6: both modules go to the front of HLTParticleFlowSequence, so they run only on paths that run PF. Before, they sat
++    # after hltPhase2L3Muons in every sequence that holds it, which put them on the release TriMu and Mu50 paths too, without tracks or a reader.
++    p.HLTParticleFlowSequence.insert(0, p.muhltL3Muons + p.muhltGlobalMuons)
++    done = ['muhltL3Muons and muhltGlobalMuons at the front of HLTParticleFlowSequence']
+     for mod, par in PF_INPUTS:
+         if not hasattr(p, mod):
+             if mod == 'hltTopclusSubtractTracks':   # S7 only
+@@ -265,6 +260,9 @@
+     for name in rel:
+         if not hasattr(process, name):
+             raise RuntimeError('customiseMuhlt: release path %s not in the menu' % name)
++        # 26 Dec 2026, interface check H1: the path is rebuilt from the release tau modules, which would silently undo tauhlt's L1-seeded taus
++        if mode == 'switch' and 'tauhltL1SeededPFJets' in getattr(process, name).moduleNames():
++            raise RuntimeError('customiseMuhlt: %s already holds tauhltL1SeededPFJets, call customiseMuhlt before the L1-seeded taus' % name)
+     if not pf and (os.environ.get('HM_MUHLTISO') == '1' or os.environ.get('HM_MUHLTCALO') == '1'):
+         raise RuntimeError('customiseMuhlt: HM_MUHLTISO and HM_MUHLTCALO act on muhltGlobalMuons, which exists only with HM_MUHLTPF=1')
+     seqs = _modules(process, m1)

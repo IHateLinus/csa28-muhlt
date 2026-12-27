@@ -84,8 +84,8 @@ if opts.type2 == 1:   # V3
     process.muhltL3Muons.type2Tables = cms.string('/home/users/yagil/csa28/exchange/muhlt/studies/menu/2026-12-22-type2/out/type2_tables.txt')
     process.muhltL3Muons.l1SaMuons = cms.VInputTag(cms.InputTag('l1tSAMuonsGmt', 'prompt'), cms.InputTag('l1tSAMuonsGmt', 'displaced'))   # as stored, as the probe ntuples the python read
     process.muhltL3Muons.type2Dump = cms.string(opts.type2Dump)
-if opts.lostFixes == 1:
-    for x, y in FIXES.items():
+if opts.lostFixes in (0, 1):   # 0 = the V1 cuts, named since 26 Dec 2026 because the module no longer has defaults for them
+    for x, y in (FIXES if opts.lostFixes == 1 else dict(gapScale=1.0, gapEtaMin=0.0, gapEtaMax=0.0, maxChi2L1=2.04)).items():
         setattr(process.muhltL3Muons, x, cms.double(y))
 iso = dict(candidates=cms.InputTag('muhltL3Muons'), tracks=cms.InputTag('hltGeneralTracks'), coneDR=cms.double(0.3), trackPtMin=cms.double(0.8), maxDz=cms.double(0.05))
 process.muhltIso025 = cms.EDProducer('MuhltTrackIso', cut=cms.double(0.25), **iso)

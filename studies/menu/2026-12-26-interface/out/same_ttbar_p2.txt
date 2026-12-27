@@ -1,0 +1,1 @@
+ttbar_p2 events 1500 muon collections per event {0, 7} muons old menu 635 all rules 634 | events with different muons 0 different decisions 0

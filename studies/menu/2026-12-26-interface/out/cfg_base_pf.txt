@@ -1,0 +1,7 @@
+base pf | paths with muhltL3Muons 17 with muhltGlobalMuons 13 | TriMu holds ['muhltL3Muons', 'muhltGlobalMuons'] | problems 6
+    HLT_TriMu_10_5_5_DZ_FromL1TkMuon: muhltL3Muons input hltGeneralTracks not on the path
+    HLT_TriMu_10_5_5_DZ_FromL1TkMuon: muhltGlobalMuons has no reader
+    HLT_TriMu_10_5_5_DZ_FromL1TkMuon: muhltGlobalMuons input hltEcalRecHit not on the path
+    HLT_TriMu_10_5_5_DZ_FromL1TkMuon: muhltGlobalMuons input hltGeneralTracks not on the path
+    HLT_TriMu_10_5_5_DZ_FromL1TkMuon: muhltGlobalMuons input hltHbhereco not on the path
+    HLT_TriMu_10_5_5_DZ_FromL1TkMuon: muhltGlobalMuons input hltHoreco not on the path

@@ -52,7 +52,10 @@
 #include "FWCore/Framework/interface/MakerMacros.h"
 #include "FWCore/Framework/interface/stream/EDProducer.h"
 #include "FWCore/MessageLogger/interface/MessageLogger.h"
+#include "FWCore/ParameterSet/interface/ConfigurationDescriptions.h"
+#include "FWCore/ParameterSet/interface/FileInPath.h"
 #include "FWCore/ParameterSet/interface/ParameterSet.h"
+#include "FWCore/ParameterSet/interface/ParameterSetDescription.h"
 #include "FWCore/Utilities/interface/Exception.h"
 namespace {
   constexpr int NT = 9, NE = 52;
@@ -72,21 +75,22 @@ public:
         ptMin_(p.getParameter<double>("ptMin")), l1PtMin_(p.getParameter<double>("l1PtMin")), l1DR2_(std::pow(p.getParameter<double>("l1DR"), 2)),
         window_(p.getParameter<double>("timeWindow")), t0DT_(p.getParameter<double>("timeOffsetDT")), t0CSC_(p.getParameter<double>("timeOffsetCSC")),
         maxChi2_(p.getParameter<double>("maxChi2")), chi2PtMax_(p.getParameter<double>("chi2PtMax")),
-        debug_(p.existsAs<bool>("debug") && p.getParameter<bool>("debug")),
-        gapScale_(p.existsAs<double>("gapScale") ? p.getParameter<double>("gapScale") : 1.), gapEtaMin_(p.existsAs<double>("gapEtaMin") ? p.getParameter<double>("gapEtaMin") : 0.),
-        gapEtaMax_(p.existsAs<double>("gapEtaMax") ? p.getParameter<double>("gapEtaMax") : 0.), maxChi2L1_(p.existsAs<double>("maxChi2L1") ? p.getParameter<double>("maxChi2L1") : maxChi2_),
-        oneStL1EtaMin_(p.existsAs<double>("oneStationL1EtaMin") ? p.getParameter<double>("oneStationL1EtaMin") : 99.),
-        oneMuonPerL1_(p.existsAs<bool>("oneMuonPerL1") && p.getParameter<bool>("oneMuonPerL1")),  // V4
-        l1Matched_(p.existsAs<bool>("l1Matched") && p.getParameter<bool>("l1Matched")),  // V5
-        type2_(p.existsAs<bool>("type2") && p.getParameter<bool>("type2")) {  // V2 options, defaults = V1  // V1. debug (21 Dec, diagnostic only): why barrel tracks above 15 GeV match no station
+        debug_(p.getParameter<bool>("debug")),
+        gapScale_(p.getParameter<double>("gapScale")), gapEtaMin_(p.getParameter<double>("gapEtaMin")),
+        gapEtaMax_(p.getParameter<double>("gapEtaMax")), maxChi2L1_(p.getParameter<double>("maxChi2L1")),
+        oneStL1EtaMin_(p.getParameter<double>("oneStationL1EtaMin")),
+        oneMuonPerL1_(p.getParameter<bool>("oneMuonPerL1")),  // V4
+        l1Matched_(p.getParameter<bool>("l1Matched")),  // V5
+        type2_(p.getParameter<bool>("type2")) {  // V2 options, defaults = V1  // V1. debug (21 Dec, diagnostic only): why barrel tracks above 15 GeV match no station
     produces<reco::MuonCollection>(); produces<reco::RecoChargedCandidateCollection>(); produces<std::vector<int>>("stations"); produces<std::vector<int>>("l1"); produces<std::vector<int>>("type");
     if (l1Matched_) { produces<reco::MuonCollection>("l1Matched"); produces<reco::RecoChargedCandidateCollection>("l1Matched"); produces<std::vector<int>>("l1MatchedL1"); }  // V5
     if (type2_) {  // V3
-      t2_.read(p.getParameter<std::string>("type2Tables"));
+      t2_.read(tablePath(p.getParameter<std::string>("type2Tables")));
       for (const auto& t : p.getParameter<std::vector<edm::InputTag>>("l1SaMuons")) sa_.push_back(consumes<l1t::SAMuonCollection>(t));
-      if (p.existsAs<std::string>("type2Dump") && !p.getParameter<std::string>("type2Dump").empty()) dump_.open(p.getParameter<std::string>("type2Dump"));
+      if (sa_.empty()) throw cms::Exception("Configuration") << "MuhltPromptMuons: type2 is on and l1SaMuons is empty";
+      if (!p.getParameter<std::string>("type2Dump").empty()) dump_.open(p.getParameter<std::string>("type2Dump"));
     }
-    const auto name = p.getParameter<std::string>("tables");
+    const auto name = tablePath(p.getParameter<std::string>("tables"));
     std::ifstream f(name);
     int nc = 0;
     if (!(f >> nc)) throw cms::Exception("MuhltPromptMuons") << "cannot read " << name;
@@ -205,8 +209,23 @@ public:
     ev.put(std::move(out)); ev.put(std::move(cands)); ev.put(std::move(st), "stations"); ev.put(std::move(l1i), "l1"); ev.put(std::move(typ), "type");
     claimed_.clear();
   }
-  void endStream() override { edm::LogPrint("MuhltPromptMuons") << "PROMPTMUONS events " << nEv_ << " tracks " << nTrk_ << " segments " << nSeg_ << " pairs " << nPair_ << " found " << nFound_ << " with L1 " << nL1_ << " type2 " << nType2_ << " sameL1 dropped " << nSameL1_; }
+  // 26 Dec 2026 (interface check of the full menu, M6): a parameter this library does not know stops the job. Inputs, cuts and tables have no default,
+  // a missing one stops the job too. The on/off options default to off, so configs written before an option existed still run, and the end line names them.
+  static void fillDescriptions(edm::ConfigurationDescriptions& descriptions) {
+    edm::ParameterSetDescription d;
+    for (const char* n : {"tracks", "dtSegments", "cscSegments", "l1TkMuons"}) d.add<edm::InputTag>(n);
+    for (const char* n : {"ptMin", "l1PtMin", "l1DR", "timeWindow", "timeOffsetDT", "timeOffsetCSC", "maxChi2", "chi2PtMax", "gapScale", "gapEtaMin", "gapEtaMax", "maxChi2L1"}) d.add<double>(n);
+    d.add<std::string>("tables");
+    d.add<double>("oneStationL1EtaMin", 99.);  // 99 = off
+    for (const char* n : {"oneMuonPerL1", "l1Matched", "type2", "debug"}) d.add<bool>(n, false);
+    d.add<std::string>("type2Tables", ""); d.add<std::vector<edm::InputTag>>("l1SaMuons", {}); d.add<std::string>("type2Dump", "");  // read only with type2
+    descriptions.addWithDefaultLabel(d);
+  }
+  void endStream() override { edm::LogPrint("MuhltPromptMuons") << "PROMPTMUONS events " << nEv_ << " tracks " << nTrk_ << " segments " << nSeg_ << " pairs " << nPair_ << " found " << nFound_ << " with L1 " << nL1_ << " type2 " << nType2_ << " sameL1 dropped " << nSameL1_
+        << " | options type2 " << type2_ << " oneMuonPerL1 " << oneMuonPerL1_ << " l1Matched " << l1Matched_; }
 private:
+  // tables: an absolute path as before, or a path inside a CMSSW package (Muhlt/PromptMuons/data/...), found as any FileInPath
+  static std::string tablePath(const std::string& n) { return !n.empty() && n[0] == '/' ? n : edm::FileInPath(n).fullPath(); }
   // V4: one muon per L1 tracker muon among those that share a segment. The order of the muons that stay does not change.
   void dropSameL1(const edm::Event& ev, const std::vector<std::vector<const Seg*>>& used, const std::vector<float>& link, reco::MuonCollection& out, std::vector<int>& l1i, std::vector<int>& typ) {
     const size_t n = out.size();

@@ -1,0 +1,6 @@
+ttbar4-allpaths events 200 200 common 200
+  muhltL3Muons         made base 161 patched 161 | objects patched 153 | different where both made it 0 | only base 0 only patched 0
+  muhltGlobalMuons     made base 146 patched 146 | objects patched 128 | different where both made it 0 | only base 0 only patched 0
+  hltParticleFlowTmp   made base 146 patched 146 | objects patched 836539 | different where both made it 0 | only base 0 only patched 0
+  hltAK4PFPuppiJets    made base 136 patched 136 | objects patched 1300 | different where both made it 0 | only base 0 only patched 0
+  HLT path decisions that differ 0 [] | accepts summed over paths 264

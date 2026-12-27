@@ -1,0 +1,6 @@
+zmm-allpaths events 200 200 common 200
+  muhltL3Muons         made base 162 patched 162 | objects patched 315 | different where both made it 0 | only base 0 only patched 0
+  muhltGlobalMuons     made base 20 patched 20 | objects patched 39 | different where both made it 0 | only base 0 only patched 0
+  hltParticleFlowTmp   made base 20 patched 20 | objects patched 114456 | different where both made it 0 | only base 0 only patched 0
+  hltAK4PFPuppiJets    made base 12 patched 12 | objects patched 75 | different where both made it 0 | only base 0 only patched 0
+  HLT path decisions that differ 0 [] | accepts summed over paths 364

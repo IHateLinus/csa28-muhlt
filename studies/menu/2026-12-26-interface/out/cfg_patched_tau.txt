@@ -1,0 +1,1 @@
+patched tau STOPPED: customiseMuhlt: HLT_IsoMu20_eta2p1_LooseDeepTauPFTauHPS27_eta2p1_CrossL1 already holds tauhltL1SeededPFJets, call customiseMuhlt before the L1-seeded taus

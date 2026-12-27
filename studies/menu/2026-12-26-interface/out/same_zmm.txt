@@ -1,0 +1,1 @@
+zmm events 1288 muon collections per event {0, 7} muons old menu 1998 all rules 1998 | events with different muons 0 different decisions 0

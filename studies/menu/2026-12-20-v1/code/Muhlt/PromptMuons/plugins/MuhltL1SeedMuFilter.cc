@@ -18,7 +18,9 @@
 #include "DataFormats/TrackReco/interface/Track.h"
 #include "FWCore/Framework/interface/Event.h"
 #include "FWCore/Framework/interface/MakerMacros.h"
+#include "FWCore/ParameterSet/interface/ConfigurationDescriptions.h"
 #include "FWCore/ParameterSet/interface/ParameterSet.h"
+#include "FWCore/ParameterSet/interface/ParameterSetDescription.h"
 #include "FWCore/Utilities/interface/Exception.h"
 #include "HLTrigger/HLTcore/interface/HLTFilter.h"
 
@@ -31,6 +33,17 @@ public:
         maxChi2_(p.getParameter<double>("maxNormalizedChi2")), minN_(p.getParameter<unsigned int>("minN")), minTrkHits_(p.getParameter<int>("minTrkHits")),
         minMuonHits_(p.getParameter<int>("minMuonHits")), minStations_(p.getParameter<int>("minMuonStations")) {
     if (algos_.empty()) throw cms::Exception("Configuration") << "MuhltL1SeedMuFilter: l1GTAlgoNames is empty";
+  }
+
+  // no defaults: a missing or unknown parameter stops the job (saveTags comes from HLTFilter)
+  static void fillDescriptions(edm::ConfigurationDescriptions& descriptions) {
+    edm::ParameterSetDescription d; makeHLTFilterDescription(d);
+    for (const char* n : {"inputMuonCollection", "inputCandCollection", "l1Index", "l1TkMuons", "l1GTAlgoBlockTag"}) d.add<edm::InputTag>(n);
+    d.add<std::vector<std::string>>("l1GTAlgoNames");
+    for (const char* n : {"minTrkHits", "minMuonHits", "minMuonStations"}) d.add<int>(n);
+    for (const char* n : {"maxNormalizedChi2", "minPt", "maxAbsEta"}) d.add<double>(n);
+    d.add<unsigned int>("minN");
+    descriptions.addWithDefaultLabel(d);
   }
 
   bool hltFilter(edm::Event& ev, const edm::EventSetup&, trigger::TriggerFilterObjectWithRefs& fp) const override {
