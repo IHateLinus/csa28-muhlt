@@ -6,8 +6,8 @@ import FWCore.ParameterSet.Config as cms
 from FWCore.ParameterSet.VarParsing import VarParsing
 from FWCore.ParameterSet.MassReplace import massSearchReplaceAnyInputTag
 S, T = VarParsing.multiplicity.singleton, VarParsing.varType.string
-o = VarParsing('analysis'); o.register('rootOut', 'legs.root', S, T, 'output'); o.register('mode', 'legs', S, T, 'legs = l1Matched, seed = l1Matched and own L1 muon fired the seed'); o.parseArguments()
-assert o.mode in ('legs', 'seed'), o.mode
+o = VarParsing('analysis'); o.register('rootOut', 'legs.root', S, T, 'output'); o.register('mode', 'legs', S, T, 'legs = l1Matched, seed = l1Matched and own L1 muon fired the seed, all = seed and oneMuonPerL1, dup = oneMuonPerL1 only'); o.parseArguments()
+assert o.mode in ('legs', 'seed', 'all', 'dup'), o.mode
 g = {'cms': cms}
 exec(open('/ceph/users/yagil/hltmenu/muon-default-2026-12-23-v1/gate0/dump_ours-fixL1.py').read().split('import FWCore.ParameterSet.Config as cms\n', 1)[1], g); q = g['process']
 p = cms.Process('LEG')
@@ -29,7 +29,9 @@ CH = {'IsoMu24': ['hltSingleTkMuon22L1TkMuonFilter', 'muhltL3Muons', 'muhltL3fL1
 ALL = sorted({m for v in CH.values() for m in v}); OWN = [m for m in ALL if m.startswith('muhlt')]
 for m in ALL: setattr(p, m, getattr(q, m).clone())
 from Muhlt.PromptMuons import l1Matched
-(l1Matched.apply if o.mode == 'legs' else l1Matched.seedMatched)(q)
+if o.mode == 'legs': l1Matched.apply(q)
+if o.mode in ('seed', 'all'): l1Matched.seedMatched(q)
+if o.mode in ('all', 'dup'): q.muhltL3Muons.oneMuonPerL1 = cms.bool(True)
 for m in OWN: setattr(p, m + 'S', getattr(q, m).clone())
 sall = None
 for m in OWN: sall = getattr(p, m + 'S') if sall is None else sall + getattr(p, m + 'S')

@@ -1,0 +1,2 @@
+EtaBToJpsiJpsi-500 events with inputs 182 | with stored muons 182, not identical to option off 0 | muons off 423 on 423 removed 0
+  accepts off -> on: mu50 4 -> 4 changed [], mu37 1 -> 1 changed [], trimu 22 -> 22 changed []

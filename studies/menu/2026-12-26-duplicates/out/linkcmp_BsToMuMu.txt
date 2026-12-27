@@ -1,0 +1,2 @@
+BsToMuMu events with inputs 100 | with stored muons 100, not identical to option off 0 | muons off 153 on 153 removed 0
+  accepts off -> on: mu50 0 -> 0 changed [], mu37 0 -> 0 changed [], trimu 1 -> 1 changed []

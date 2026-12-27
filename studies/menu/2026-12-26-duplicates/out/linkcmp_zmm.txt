@@ -1,0 +1,2 @@
+zmm events with inputs 1033 | with stored muons 1033, not identical to option off 0 | muons off 2005 on 2005 removed 0
+  accepts off -> on: mu50 196 -> 196 changed [], mu37 431 -> 431 changed [], trimu 2 -> 2 changed []

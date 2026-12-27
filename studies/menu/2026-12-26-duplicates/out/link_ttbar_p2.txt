@@ -1,0 +1,9 @@
+ttbar_p2 event 678 L1 pT 15.6 shared segments 5 unclear 
+   pT   14.8 hits 10 chi2 1.25 segments 5 measurements 20 link all   8.19 shared   8.19 xonly   0.59 (x, dx, y, dy: 0.6 0.2 31.3 0.7) dR(L1) 0.0025 | gen pT 14.6 dR 0.0015 GOOD
+   pT   13.8 hits  8 chi2 2.12 segments 5 measurements 20 link all   7.17 shared   7.17 xonly   0.56 (x, dx, y, dy: 0.6 0.1 27.3 0.7) dR(L1) 0.0078 | gen pT 14.6 dR 0.0069 GOOD
+ttbar_p2 event 6645 L1 pT 3.8 shared segments 4 unclear 
+   pT    3.8 hits 10 chi2 0.91 segments 5 measurements 20 link all   1.39 shared   1.24 xonly   2.08 (x, dx, y, dy: 2.1 2.2 0.8 0.4) dR(L1) 0.0056 | gen pT 12.9 dR 3.4058 
+   pT    3.4 hits  6 chi2 1.56 segments 4 measurements 16 link all   0.77 shared   0.77 xonly   0.51 (x, dx, y, dy: 0.5 1.0 1.0 0.5) dR(L1) 0.0056 | gen pT 12.9 dR 3.4044 
+ttbar_p2 event 352 L1 pT 28.5 shared segments 4 CLEAR all:right shared:right xonly:right hits:WRONG dl1:WRONG
+   pT   30.4 hits 16 chi2 0.88 segments 4 measurements 14 link all   1.58 shared   1.58 xonly   0.69 (x, dx, y, dy: 0.7 0.7 4.6 1.0) dR(L1) 0.0017 | gen pT 26.4 dR 0.0136 
+   pT   26.7 hits 16 chi2 1.31 segments 4 measurements 14 link all   0.34 shared   0.34 xonly   0.49 (x, dx, y, dy: 0.5 0.4 0.1 0.3) dR(L1) 0.0147 | gen pT 26.4 dR 0.0012 GOOD

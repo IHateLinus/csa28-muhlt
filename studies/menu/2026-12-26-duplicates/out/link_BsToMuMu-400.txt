@@ -1,0 +1,3 @@
+BsToMuMu-400 event 174533 L1 pT 6.2 shared segments 2 CLEAR all:right shared:right xonly:right hits:right dl1:right
+   pT    6.3 hits 18 chi2 0.97 segments 4 measurements 14 link all   1.00 shared   0.83 xonly   1.85 (x, dx, y, dy: 1.8 1.5 0.0 0.2) dR(L1) 0.0041 | gen pT 6.2 dR 0.0001 GOOD
+   pT    6.5 hits 17 chi2 0.53 segments 2 measurements  8 link all   2.51 shared   2.51 xonly   5.22 (x, dx, y, dy: 5.2 4.6 0.1 0.1) dR(L1) 0.0170 | gen pT 6.2 dR 0.0193 

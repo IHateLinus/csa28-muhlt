@@ -1,0 +1,2 @@
+wmunu events with inputs 500 | with stored muons 500, not identical to option off 0 | muons off 611 on 611 removed 0
+  accepts off -> on: mu50 38 -> 38 changed [], mu37 0 -> 0 changed [], trimu 0 -> 0 changed []

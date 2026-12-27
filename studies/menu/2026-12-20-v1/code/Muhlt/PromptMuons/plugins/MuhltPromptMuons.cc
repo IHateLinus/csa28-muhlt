@@ -20,8 +20,10 @@
 //   Product "type" per muon: 1 = with L1 tracker muon, 4 = without (two stations), 2 = type 2. Option type2Dump = file name: every standalone and
 //   its track search are written there, for the check against the python.
 // V4 (26 Dec 2026, his "agree w all you said" relayed by the HLT menu session 15:09 PT, studies/menu/2026-12-26-duplicates): option oneMuonPerL1
-//   (default off = V3 exactly). Of the muons matched to the same L1 tracker muon that also share a segment, one is kept: more valid tracker hits,
-//   on a tie the lower track chi2/ndof. "stations" (per track) and the segments left to type 2 do not change. Muons without L1 are not touched.
+//   (default off = V3 exactly). Of the muons matched to the same L1 tracker muon that also share a segment, one is kept: the better link to the
+//   muon segments (his 26 Dec 15:58 PT, "which one has the better link to the muon hits/segments"). Link = sum of pull^2 / number of measurements over all
+//   its matched segments, pull = (segment - track prediction) / sqrt(sum of the two variances), for x, dx/dz and, where the segment has them, y, dy/dz,
+//   the same numbers the matching cuts on. Links equal after rounding to LINKTIE = 0.01 are a tie, then more valid tracker hits, then lower track chi2/ndof. "stations" (per track) and the segments left to type 2 do not change. Muons without L1 are not touched.
 // V5 (26 Dec 2026, his "yes to all three muon points" relayed by the HLT menu session 15:22 PT): option l1Matched (default off = V4 exactly).
 //   Writes the muons of type 1 only (own L1 tracker muon) a second time, instance "l1Matched" (muons and candidates, same order), with their L1
 //   index in "l1MatchedL1". The muon path filters, the path isolation and the DZ origin tags read this one. A muon without L1 (type 4) or with
@@ -109,7 +111,7 @@ public:
     auto l1i = std::make_unique<std::vector<int>>();
     auto typ = std::make_unique<std::vector<int>>();  // V3
     std::vector<char> io(tracks->size(), 0);  // V3: type-1 track with L1 (station rule), before the chi2 cut
-    std::vector<std::vector<const Seg*>> used;  // V4: segments of each muon in out, filled only with oneMuonPerL1
+    std::vector<std::vector<const Seg*>> used; std::vector<float> link;  // V4: segments and link of each muon in out, filled only with oneMuonPerL1
     seg_.clear();
     int key = -1;
     std::ostringstream late;  // debug only: DT segments left out by the time window or for having no phi projection
@@ -179,9 +181,17 @@ public:
       ++nFound_;
       out->push_back(muon(t, reco::TrackRef(tracks, i), dts, cscs));
       l1i->push_back(best); nL1_ += best >= 0; typ->push_back(best >= 0 ? 1 : 4);
-      if (oneMuonPerL1_) { used.emplace_back(); for (const Hit& h : hit_) used.back().push_back(h.g); }  // V4
+      if (oneMuonPerL1_) {  // V4
+        used.emplace_back(); float sum = 0; int n = 0;
+        for (const Hit& h : hit_) {
+          const Seg& g = *h.g; used.back().push_back(h.g);
+          sum += (g.x - h.x) * (g.x - h.x) / (h.sx2 + g.ex2) + (g.dx - h.lx) * (g.dx - h.lx) / (h.sdx2 + g.edx2); n += 2;
+          if (g.my) { sum += (g.y - h.y) * (g.y - h.y) / (h.sy2 + g.ey2) + (g.dy - h.ly) * (g.dy - h.ly) / (h.sdy2 + g.edy2); n += 2; }
+        }
+        link.push_back(sum / n);  // a muon has at least one segment
+      }
     }
-    if (oneMuonPerL1_) dropSameL1(ev, used, *out, *l1i, *typ);  // V4
+    if (oneMuonPerL1_) dropSameL1(ev, used, link, *out, *l1i, *typ);  // V4
     if (type2_) type2(ev, tracks, dts, cscs, io, *out, *l1i, *typ);  // V3
     nSeg_ += seg_.size();
     auto cands = std::make_unique<reco::RecoChargedCandidateCollection>();  // V1, aligned with the muons
@@ -198,13 +208,16 @@ public:
   void endStream() override { edm::LogPrint("MuhltPromptMuons") << "PROMPTMUONS events " << nEv_ << " tracks " << nTrk_ << " segments " << nSeg_ << " pairs " << nPair_ << " found " << nFound_ << " with L1 " << nL1_ << " type2 " << nType2_ << " sameL1 dropped " << nSameL1_; }
 private:
   // V4: one muon per L1 tracker muon among those that share a segment. The order of the muons that stay does not change.
-  void dropSameL1(const edm::Event& ev, const std::vector<std::vector<const Seg*>>& used, reco::MuonCollection& out, std::vector<int>& l1i, std::vector<int>& typ) {
+  void dropSameL1(const edm::Event& ev, const std::vector<std::vector<const Seg*>>& used, const std::vector<float>& link, reco::MuonCollection& out, std::vector<int>& l1i, std::vector<int>& typ) {
     const size_t n = out.size();
     const auto hits = [&](size_t i) { return out[i].innerTrack()->numberOfValidHits(); };
     const auto chi2 = [&](size_t i) { const auto& t = *out[i].innerTrack(); return t.chi2() / std::max(t.ndof(), 1.); };
+    constexpr float LINKTIE = 0.01;
+    // link rounded to steps of LINKTIE, so that the order is the same whatever the order of the muons
+    const auto step = [&](size_t i) { return std::lround(link[i] / LINKTIE); };
     std::vector<size_t> order(n);
     for (size_t i = 0; i < n; ++i) order[i] = i;
-    std::stable_sort(order.begin(), order.end(), [&](size_t a, size_t b) { return hits(a) != hits(b) ? hits(a) > hits(b) : chi2(a) < chi2(b); });
+    std::stable_sort(order.begin(), order.end(), [&](size_t a, size_t b) { return step(a) != step(b) ? step(a) < step(b) : hits(a) != hits(b) ? hits(a) > hits(b) : chi2(a) < chi2(b); });
     std::vector<char> keep(n, 0);
     bool any = false;
     for (size_t a = 0; a < n; ++a) {
@@ -214,8 +227,8 @@ private:
         if (!keep[k] || l1i[i] < 0 || l1i[i] != l1i[k]) continue;
         const bool share = std::any_of(used[i].begin(), used[i].end(), [&](const Seg* s) { return std::find(used[k].begin(), used[k].end(), s) != used[k].end(); });
         if (debug_)
-          edm::LogPrint("MuhltPromptMuons") << "SAMEL1 event " << ev.id().event() << " share " << share << " keep pT " << out[k].pt() << " eta " << out[k].eta() << " hits " << hits(k) << " chi2 " << chi2(k)
-                                           << " other pT " << out[i].pt() << " eta " << out[i].eta() << " hits " << hits(i) << " chi2 " << chi2(i);
+          edm::LogPrint("MuhltPromptMuons") << "SAMEL1 event " << ev.id().event() << " share " << share << " keep link " << link[k] << " pT " << out[k].pt() << " eta " << out[k].eta() << " hits " << hits(k) << " chi2 " << chi2(k)
+                                           << " other link " << link[i] << " pT " << out[i].pt() << " eta " << out[i].eta() << " hits " << hits(i) << " chi2 " << chi2(i);
         dup |= share;
       }
       keep[i] = !dup; any |= dup;
