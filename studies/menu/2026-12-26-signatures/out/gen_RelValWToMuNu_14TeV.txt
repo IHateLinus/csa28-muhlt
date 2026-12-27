@@ -1,0 +1,6 @@
+RelValWToMuNu_14TeV files 10 events 1000
+   Iso24      prompt thr 459 +10% 425 +5 381 | any thr 459 +10% 425 +5 381
+   Mu50       prompt thr 38 +10% 30 +5 30 | any thr 38 +10% 30 +5 30
+   Mu37_27    prompt thr 0 +10% 0 +5 0 | any thr 0 +10% 0 +5 0
+   Mu17_8     prompt thr 0 +10% 0 +5 0 | any thr 0 +10% 0 +5 0
+   Tri10_5_5  prompt thr 0 +10% 0 +5 0 | any thr 0 +10% 0 +5 0

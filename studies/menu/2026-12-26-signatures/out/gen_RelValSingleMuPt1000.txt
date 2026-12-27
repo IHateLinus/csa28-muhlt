@@ -1,0 +1,6 @@
+RelValSingleMuPt1000 files 5 events 500
+   Iso24      prompt thr 422 +10% 422 +5 422 | any thr 422 +10% 422 +5 422
+   Mu50       prompt thr 422 +10% 422 +5 422 | any thr 422 +10% 422 +5 422
+   Mu37_27    prompt thr 422 +10% 422 +5 422 | any thr 422 +10% 422 +5 422
+   Mu17_8     prompt thr 422 +10% 422 +5 422 | any thr 422 +10% 422 +5 422
+   Tri10_5_5  prompt thr 0 +10% 0 +5 0 | any thr 0 +10% 0 +5 0

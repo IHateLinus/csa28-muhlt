@@ -1,0 +1,6 @@
+RelValUpsilon1SToMuMu_14 files 10 events 309
+   Iso24      prompt thr 0 +10% 0 +5 0 | any thr 42 +10% 32 +5 25
+   Mu50       prompt thr 0 +10% 0 +5 0 | any thr 4 +10% 4 +5 4
+   Mu37_27    prompt thr 0 +10% 0 +5 0 | any thr 2 +10% 2 +5 1
+   Mu17_8     prompt thr 0 +10% 0 +5 0 | any thr 40 +10% 32 +5 17
+   Tri10_5_5  prompt thr 0 +10% 0 +5 0 | any thr 0 +10% 0 +5 0

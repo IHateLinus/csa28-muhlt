@@ -1,0 +1,6 @@
+RelValZMM_14 files 15 events 1288
+   Iso24      prompt thr 964 +10% 926 +5 875 | any thr 964 +10% 926 +5 875
+   Mu50       prompt thr 204 +10% 127 +5 127 | any thr 204 +10% 127 +5 127
+   Mu37_27    prompt thr 469 +10% 369 +5 321 | any thr 469 +10% 369 +5 321
+   Mu17_8     prompt thr 721 +10% 713 +5 683 | any thr 721 +10% 713 +5 683
+   Tri10_5_5  prompt thr 0 +10% 0 +5 0 | any thr 1 +10% 1 +5 0

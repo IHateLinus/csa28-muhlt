@@ -1,0 +1,6 @@
+RelValTTbar_14TeV files 25 events 2500
+   Iso24      prompt thr 405 +10% 386 +5 365 | any thr 517 +10% 474 +5 439
+   Mu50       prompt thr 211 +10% 178 +5 178 | any thr 232 +10% 193 +5 193
+   Mu37_27    prompt thr 16 +10% 15 +5 14 | any thr 25 +10% 22 +5 18
+   Mu17_8     prompt thr 23 +10% 23 +5 18 | any thr 130 +10% 115 +5 71
+   Tri10_5_5  prompt thr 0 +10% 0 +5 0 | any thr 26 +10% 25 +5 9

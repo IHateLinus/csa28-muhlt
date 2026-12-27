@@ -1,0 +1,6 @@
+RelValZpToMM_m6000_14TeV files 5 events 250
+   Iso24      prompt thr 237 +10% 237 +5 234 | any thr 237 +10% 237 +5 234
+   Mu50       prompt thr 230 +10% 229 +5 229 | any thr 230 +10% 229 +5 229
+   Mu37_27    prompt thr 209 +10% 209 +5 209 | any thr 209 +10% 209 +5 209
+   Mu17_8     prompt thr 212 +10% 212 +5 210 | any thr 212 +10% 212 +5 210
+   Tri10_5_5  prompt thr 0 +10% 0 +5 0 | any thr 1 +10% 1 +5 1
