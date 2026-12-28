@@ -1,0 +1,59 @@
+diff --git a/Muhlt/TrackIso/plugins/MuhltTrackIso.cc b/Muhlt/TrackIso/plugins/MuhltTrackIso.cc
+index b3030712174..7cdf35b90b7 100644
+--- a/Muhlt/TrackIso/plugins/MuhltTrackIso.cc
++++ b/Muhlt/TrackIso/plugins/MuhltTrackIso.cc
+@@ -16,6 +16,11 @@
+ // MuonIdProducer::fillMuonIsolation and MuhltGlobalFit V6 fill isolationR03().sumPt, divided by the muon track pT. coneDR, trackPtMin and
+ // maxDz are then not used. The cuts (cut, endcapCut) are the menu's until the working point is set from rates (his 08:55 words).
+ // releaseR03 = False (default) keeps the module exactly as before.
++// Option skipOtherMuons (28 Dec 2026, his "yes, reopen muons for the isolation fix only.", relayed by hltmenu 12:00 PT): the tracks of all other
++// candidates of "candidates" are left out of the sum too, as the release does (L3MuonCombinedRelativeIsolationProducer passes the vetoes of all
++// muons to every muon). In the default branch by track key. In the releaseR03 branch by a veto of dR 1e-4 around each other candidate's track
++// direction, which is that track alone, because the deposits carry no track key. False (default) keeps the module exactly as before.
++#include <algorithm>
+ #include <cmath>
+ #include <memory>
+ #include <string>
+@@ -46,6 +51,7 @@ public:
+       const edm::ParameterSet& tp = p.getParameter<edm::ParameterSet>("TrackExtractorPSet");
+       rel_ = IsoDepositExtractorFactory::get()->create(tp.getParameter<std::string>("ComponentName"), tp, consumesCollector());
+     }
++    skipOther_ = p.existsAs<bool>("skipOtherMuons") && p.getParameter<bool>("skipOtherMuons");
+     if (p.existsAs<edm::InputTag>("hgcal")) {
+       hg_ = consumes<Map>(p.getParameter<edm::InputTag>("hgcal")); useHg_ = true;
+       etaMin_ = p.getParameter<double>("endcapEtaMin"); ecut_ = p.getParameter<double>("endcapCut"); hcut_ = p.getParameter<double>("hgcalCut");
+@@ -55,14 +61,25 @@ public:
+     const auto cands = ev.getHandle(cand_); const auto tracks = ev.getHandle(trk_);
+     std::vector<bool> dec; std::vector<float> val;
+     const Map* hg = useHg_ ? &ev.get(hg_) : nullptr;
++    std::vector<size_t> muKeys;   // tracks of all candidates, skipOtherMuons only
++    if (skipOther_) for (const auto& c : *cands) {
++      if (c.track().isNull() || c.track().id() != tracks.id()) throw cms::Exception("MuhltTrackIso") << "candidate track is not from the track collection given";
++      muKeys.push_back(c.track().key());
++    }
+     for (size_t k = 0; k < cands->size(); ++k) {
+       const auto& c = (*cands)[k];
+       const reco::TrackRef mu = c.track();
+       if (mu.isNull() || mu.id() != tracks.id()) throw cms::Exception("MuhltTrackIso") << "candidate track is not from the track collection given";
+       double s = 0;
+-      if (rel_) s = rel_->deposit(ev, es, *mu).depositWithin(0.3);
++      if (rel_ && skipOther_) {
++        reco::IsoDeposit::Vetos others;
++        for (const size_t j : muKeys) if (j != mu.key()) others.emplace_back(reco::isodeposit::Direction((*tracks)[j].eta(), (*tracks)[j].phi()), 1.e-4);
++        s = rel_->deposit(ev, es, *mu).depositWithin(0.3, others);
++      }
++      else if (rel_) s = rel_->deposit(ev, es, *mu).depositWithin(0.3);
+       else for (size_t j = 0; j < tracks->size(); ++j) {
+         if (j == mu.key()) continue;
++        if (skipOther_ && std::find(muKeys.begin(), muKeys.end(), j) != muKeys.end()) continue;
+         const reco::Track& t = (*tracks)[j];
+         if (t.pt() > ptMin_ && reco::deltaR2(t.eta(), t.phi(), mu->eta(), mu->phi()) < dr2_ && std::abs(t.dz() - mu->dz()) < dz_) s += t.pt();
+       }
+@@ -83,6 +100,7 @@ private:
+   typedef edm::AssociationMap<edm::OneToValue<reco::RecoChargedCandidateCollection, float>> Map;
+   edm::EDGetTokenT<reco::RecoChargedCandidateCollection> cand_; edm::EDGetTokenT<reco::TrackCollection> trk_; double dr2_, ptMin_, dz_, cut_;
+   std::unique_ptr<reco::isodeposit::IsoDepositExtractor> rel_;   // releaseR03
++  bool skipOther_ = false;
+   edm::EDGetTokenT<Map> hg_; bool useHg_ = false; double etaMin_ = 99., ecut_ = 0., hcut_ = 0.;
+ };
+ DEFINE_FWK_MODULE(MuhltTrackIso);

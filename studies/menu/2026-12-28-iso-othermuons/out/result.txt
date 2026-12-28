@@ -1,0 +1,48 @@
+1. Option off against the stored menu. Muons compared, isolation values that differ, decisions that differ, path decisions that differ
+  etab     iso 0.4    1810 0 0 | iso R03    1381 0 0 | Mu17_Mu8 0 IsoMu24 0 muon leg of IsoMu20+tau 0 | lost with the option on: [0, 0, 0]
+  zmm      iso 0.4     449 0 0 | iso R03     555 0 0 | Mu17_Mu8 0 IsoMu24 0 muon leg of IsoMu20+tau 0 | lost with the option on: [0, 0, 0]
+  tt       iso 0.4   13897 0 0 | iso R03   35440 0 0 | Mu17_Mu8 0 IsoMu24 0 muon leg of IsoMu20+tau 0 | lost with the option on: [0, 0, 0]
+  minbias  iso 0.4      31 0 0 | iso R03     195 0 0 | Mu17_Mu8 0 IsoMu24 0 muon leg of IsoMu20+tau 0 | lost with the option on: [0, 0, 0]
+  qcdA     iso 0.4     104 0 0 | iso R03     787 0 0 | Mu17_Mu8 0 IsoMu24 0 muon leg of IsoMu20+tau 0 | lost with the option on: [0, 0, 0]
+  qcdB     iso 0.4    2100 0 0 | iso R03    6778 0 0 | Mu17_Mu8 0 IsoMu24 0 muon leg of IsoMu20+tau 0 | lost with the option on: [0, 0, 0]
+  qcdC     iso 0.4    1298 0 0 | iso R03    5505 0 0 | Mu17_Mu8 0 IsoMu24 0 muon leg of IsoMu20+tau 0 | lost with the option on: [0, 0, 0]
+
+2. Accepted events, same events in both menus. release, ours today, ours with the option, gained, lost
+  qcd20     663000 events Mu17_Mu8 0 0 0 (+0 -0) | IsoMu24 25 21 23 (+2 -0) | IsoMu20+tau27 3 0 0 (+0 -0)
+  qcd30      87000 events Mu17_Mu8 1 1 1 (+0 -0) | IsoMu24 3 6 6 (+0 -0) | IsoMu20+tau27 0 0 0 (+0 -0)
+  qcd50     135000 events Mu17_Mu8 4 4 5 (+1 -0) | IsoMu24 29 33 34 (+1 -0) | IsoMu20+tau27 2 2 2 (+0 -0)
+  qcd80      10000 events Mu17_Mu8 0 1 1 (+0 -0) | IsoMu24 4 2 2 (+0 -0) | IsoMu20+tau27 0 0 0 (+0 -0)
+  qcd120     72000 events Mu17_Mu8 9 5 7 (+2 -0) | IsoMu24 20 35 38 (+3 -0) | IsoMu20+tau27 0 2 3 (+1 -0)
+  qcd170    198000 events Mu17_Mu8 15 17 31 (+14 -0) | IsoMu24 52 122 137 (+15 -0) | IsoMu20+tau27 12 13 21 (+8 -0)
+  qcd300     19000 events Mu17_Mu8 3 3 5 (+2 -0) | IsoMu24 7 23 24 (+1 -0) | IsoMu20+tau27 1 1 2 (+1 -0)
+  qcd470     50000 events Mu17_Mu8 8 10 17 (+7 -0) | IsoMu24 12 105 111 (+6 -0) | IsoMu20+tau27 2 10 12 (+2 -0)
+  minbias   614000 events Mu17_Mu8 2 4 4 (+0 -0) | IsoMu24 13 15 15 (+0 -0) | IsoMu20+tau27 1 1 1 (+0 -0)
+  tt        100000 events Mu17_Mu8 1938 2199 2278 (+79 -0) | IsoMu24 14043 14766 14815 (+49 -0) | IsoMu20+tau27 4737 2958 2978 (+20 -0)
+  etab        3167 events Mu17_Mu8 179 54 331 (+277 -0) | IsoMu24 122 22 225 (+203 -0) | IsoMu20+tau27 3 0 14 (+14 -0)
+
+3. Efficiency in percent, 68 % interval. Signature: generator muons from Z, W, tau or J/psi, |eta| < 2.4, above 17 and 8 GeV, or one above 24 GeV. IsoMu20+tau is not listed, no tau signal here.
+   Given that the L1 seed of the path fired in both menus, so that the L1 difference between the menus is left out.
+  etab  Mu17_Mu8 N    239 with the seed | release  74.1 [71.1, 76.8]     | ours  11.3 [9.4, 13.5]      | option  81.2 [78.5, 83.6]     | gained 167
+  etab  IsoMu24  N    222 with the seed | release  54.5 [51.1, 57.8]     | ours   8.6 [6.9, 10.6]      | option  71.6 [68.5, 74.5]     | gained 140
+  tt    Mu17_Mu8 N   1132 with the seed | release  89.8 [88.8, 90.6]     | ours  90.9 [90.0, 91.7]     | option  92.1 [91.3, 92.9]     | gained 14
+  tt    IsoMu24  N  15551 with the seed | release  88.2 [87.9, 88.4]     | ours  92.4 [92.2, 92.6]     | option  92.5 [92.3, 92.8]     | gained 20
+  zmm   Mu17_Mu8 N    205 with the seed | release see text               | ours  99.5 [98.7, 99.8]     | option  99.5 [98.7, 99.8]     | gained 0
+  zmm   IsoMu24  N    301 with the seed | release see text               | ours  97.3 [96.2, 98.1]     | option  97.3 [96.2, 98.1]     | gained 0
+
+4. Rate in Hz from QCD and MinBias, PU200, 7.85e34, 30.98 MHz
+   events per range of the largest pT-hat, and Hz per event: 0-20 142431 50.6, 20-30 752018 18.8, 30-50 398478 20, 50-80 193702 7.04, 80-120 20070 10.8, 120-170 73808 0.503, 170-300 198456 0.0482, 300-470 19035 0.0351, 470-600 50002 0.00107, 600-inf 0 19
+  Mu17_Mu8       release    66.0 +-  23.5 | ours   101.9 +-  33.4 | option   110.7 +-  34.2 | gained    8.8 +-   7.1
+       release  events per range [0, 0, 0, 4, 3, 9, 15, 3, 8, 0]
+       ours     events per range [0, 0, 1, 5, 4, 5, 17, 3, 10, 0]
+       option   events per range [0, 0, 1, 6, 4, 7, 31, 5, 17, 0]
+       gained   events per range [0, 0, 0, 1, 0, 2, 14, 2, 7, 0]
+  IsoMu24        release   756.1 +-  98.8 | ours   915.4 +- 121.6 | option   951.7 +- 123.7 | gained   36.3 +-  22.4
+       release  events per range [0, 4, 13, 47, 7, 23, 52, 7, 12, 0]
+       ours     events per range [1, 5, 19, 41, 7, 39, 122, 23, 105, 0]
+       option   events per range [1, 5, 20, 43, 7, 42, 137, 24, 111, 0]
+       gained   events per range [0, 0, 1, 2, 0, 3, 15, 1, 6, 0]
+  IsoMu20+tau27  release    59.6 +-  26.7 | ours    66.4 +-  51.6 | option    67.3 +-  51.6 | gained    0.9 +-   0.5
+       release  events per range [0, 0, 1, 4, 1, 0, 12, 1, 2, 0]
+       ours     events per range [1, 0, 0, 2, 0, 2, 13, 1, 10, 0]
+       option   events per range [1, 0, 0, 2, 0, 3, 21, 2, 12, 0]
+       gained   events per range [0, 0, 0, 0, 0, 1, 8, 1, 2, 0]

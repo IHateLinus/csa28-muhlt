@@ -1,8 +1,15 @@
 # muhlt STATE
 
-Last updated 21 Dec 2026, handoff written 09:41 PT and fixed 09:5x PT after a fresh reader.
+Last updated 28 Dec 2026 (section below). Handoff of 21 Dec written 09:41 PT and fixed 09:5x PT after a fresh reader.
 
 muhlt is A. Yagil's redesign of the CMS HLT muon reconstruction after Run 3. The current design and its numbers are in DESIGN.md. The session rules are in ~/csa28/muhlt/CLAUDE.md. The full STATE as it stood on 19 Dec 12:42 PT is in STATE-history.md, unchanged. A new session starts here.
+
+## 28 Dec 2026, isolation fix, written 13:47 PT
+- His words, relayed by the hltmenu session 12:00 PT: "yes, reopen muons for the isolation fix only." Everything else on muons stays closed ("mu are fine and closed", 27 Dec). The frozen menu is untouched.
+- Done: option skipOtherMuons in MuhltTrackIso (default off), checks and numbers in studies/menu/2026-12-28-iso-othermuons/RESULT.md. NOT CHECKED by a second reader. Build and large files in /ceph/users/yagil/muhlt/muon-iso-2026-12-28.
+- Open, his choice: which paths get the fix. Mu17_Mu8 alone, or also IsoMu24 together with the muon leg of IsoMu20+tau.
+- Not done: a run of the full menu with the option on.
+- ~/csa28/exchange is a link to ceph since 28 Dec 11:48 PT.
 
 ## New session, 21 Dec 2026 from 09:47 PT
 His words, read about 09:50 PT, answering the start report of 09:47 PT: "run the owed depth-iso check for the menu session / 1. yes / 2. mu-enriched samples / 3. later / 4. send allow file command / HLT menu is the master / keep live page up to date".

@@ -1,0 +1,6 @@
+zmm accepted of 400 Mu17Mu8 release 91 ours 204 option 204
+   signature and both seeds N 93 | release 91  97.8 [95.8, 98.9] | ours 93 100.0 [98.9, 100.0] | option 93 100.0 [98.9, 100.0]
+zmm accepted of 400 IsoMu24 release 247 ours 293 option 293
+   signature and both seeds N 272 | release 247  90.8 [88.9, 92.4] | ours 264  97.1 [95.8, 97.9] | option 264  97.1 [95.8, 97.9]
+tt gained Mu17Mu8 {'signature': 14, 'none': 34, 'one generator muon above 8 GeV from Z, W, tau or J/psi': 31}
+tt gained IsoMu24 {'signature': 20, 'none': 29}
