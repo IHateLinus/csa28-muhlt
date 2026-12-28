@@ -45,9 +45,20 @@ Generator muons from Z, W, tau or J/psi, |eta| < 2.4, above 17 and 8 GeV (Mu17_M
 - Mu17_Mu8 gains 79. 14 have the signature, 31 have one such muon above 8 GeV and 34 have none. Most of the gain is therefore not the signature.
 - IsoMu24 gains 49. 20 have the signature.
 
+## Decision and full-menu run, 28 Dec afternoon
+His decision, relayed by the hltmenu session at 14:03 PT: "yes for muons iso fix". The option goes into the next version for Mu17_Mu8 only. IsoMu24 and IsoMu20+tau stay as they are.
+Full menu on pre7 (final settings), option off and on for muhltIso040, same events. One line differs in the whole configuration.
+| sample (pre5 RelVal) | events | Mu17_Mu8 off / on | lost | decisions that differ in the 74 other paths |
+|---|---|---|---|---|
+| etaB | 206, all there are on local disk | 4 / 26 | 0 | 0 of 15,244 |
+| tt-bar | 500 | 13 / 13 | 0 | 0 of 37,000 |
+- The 22 gained events are gained in the stored files too. No Mu17_Mu8 decision differs in the 45 events that both have.
+- In tt-bar 28 of the 29 HLT_ paths accept at least one event, so the test covers them. A gain in Mu17_Mu8 was not expected there, it is 79 in 100,000.
+- 26 minutes for the four runs, 4 threads. code/full, out/full-menu-compare.txt.
+
 ## Not checked, not done
 - No second reader.
-- No run of the full menu with the option on. Only the isolation and the filters after it were rerun.
+- The tables above come from the isolation and the filters after it, rerun on stored files. The full-menu run is in the section before this one.
 - IsoMu20+tau with the option is an upper limit. The DeepTau cut could not be applied to the gained events. No tau signal sample was used.
 - No W, Z or top rate. No QCD above 600. QCD 80 to 120 is thin (10,000 events).
 - Z to mumu is 400 events of pre5. The release L1 seed for Mu17_Mu8 fires less often there, so only 93 events have both seeds.

@@ -7,8 +7,8 @@ muhlt is A. Yagil's redesign of the CMS HLT muon reconstruction after Run 3. The
 ## 28 Dec 2026, isolation fix, written 13:47 PT
 - His words, relayed by the hltmenu session 12:00 PT: "yes, reopen muons for the isolation fix only." Everything else on muons stays closed ("mu are fine and closed", 27 Dec). The frozen menu is untouched.
 - Done: option skipOtherMuons in MuhltTrackIso (default off), checks and numbers in studies/menu/2026-12-28-iso-othermuons/RESULT.md. NOT CHECKED by a second reader. Build and large files in /ceph/users/yagil/muhlt/muon-iso-2026-12-28.
-- Open, his choice: which paths get the fix. Mu17_Mu8 alone, or also IsoMu24 together with the muon leg of IsoMu20+tau.
-- Not done: a run of the full menu with the option on.
+- Decided, relayed by the hltmenu session 14:03 PT: "yes for muons iso fix", for Mu17_Mu8 only (muhltIso040.skipOtherMuons = True), next version. IsoMu24 and IsoMu20+tau stay.
+- Full-menu run off against on, 14:33 PT: only Mu17_Mu8 changes, etaB 4 to 26 of 206 events, tt-bar 13 and 13 of 500. The hltmenu session takes commit 70f85e1248d when it builds the next version. Nothing is open on muons after that.
 - ~/csa28/exchange is a link to ceph since 28 Dec 11:48 PT.
 
 ## New session, 21 Dec 2026 from 09:47 PT

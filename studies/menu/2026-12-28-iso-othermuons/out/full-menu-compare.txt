@@ -1,0 +1,21 @@
+etab, 206 events, 75 paths, 29 of them HLT_
+  changes: HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon off 4 on 26, gained 22 lost 0
+  decisions compared in the other paths: 15244
+  HLT_IsoMu20_eta2p1_LooseDeepTauPFTauHPS27_eta2p1_CrossL1                    off    0 on    0
+  HLT_IsoMu24_FromL1TkMuon                                                    off    2 on    2
+  HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon                            off    4 on   26
+  HLT_Mu37_Mu27_FromL1TkMuon                                                  off    2 on    2
+  HLT_Mu50_FromL1TkMuon                                                       off    5 on    5
+  HLT_TriMu_10_5_5_DZ_FromL1TkMuon                                            off   27 on   27
+  same events in the stored files 45, Mu17_Mu8 decisions that differ off 0 on 0
+tt, 500 events, 75 paths, 29 of them HLT_
+  decisions compared in the other paths: 37000
+  HLT_IsoMu20_eta2p1_LooseDeepTauPFTauHPS27_eta2p1_CrossL1                    off   10 on   10
+  HLT_IsoMu24_FromL1TkMuon                                                    off   78 on   78
+  HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ_FromL1TkMuon                            off   13 on   13
+  HLT_Mu37_Mu27_FromL1TkMuon                                                  off    6 on    6
+  HLT_Mu50_FromL1TkMuon                                                       off   49 on   49
+  HLT_TriMu_10_5_5_DZ_FromL1TkMuon                                            off    8 on    8
+etab: HLT_ paths with at least one accepted event 5 of 29, accepted decisions in the HLT_ paths other than Mu17_Mu8 36
+tt: HLT_ paths with at least one accepted event 28 of 29, accepted decisions in the HLT_ paths other than Mu17_Mu8 575
+etab: gained events 22, in the stored files 22, gained there too 22
